@@ -38,6 +38,7 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 - **Asistente de creación** (varita en la cabecera de la ficha): tira características (3d6 / 4d6), las asigna según la clase, elige clase y especie, PG iniciales y dinero.
 - **Herramientas del Director** (botón en el directorio de Actores o `game.marca.toolkit()`): hoja de grupo (PG, CA, PX, oro), reparto de PX y botín, descanso del grupo, exploración por turnos (antorcha/linterna, monstruos errantes, tiempo del mundo), tiradas de grupo y tablas aleatorias del juego.
 - **Monstruos**: al colocar un token sin vincular se tiran sus PG y se numeran los duplicados (opción en ajustes).
+- **Iniciativa** individual o por bandos (ajuste); **ayudantes** (casilla en la ficha de monstruo: lealtad, sueldo, patrón); **tiradas de grupo** con tabla resumen y modo secreto; token por defecto con barra de PG y visión nocturna de 20 m con Infravisión.
 
 ## Publicación (GitHub Actions)
 Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.

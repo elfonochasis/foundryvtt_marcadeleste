@@ -214,6 +214,7 @@ export class MarcaNpcSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       rollDamage: function (e, t) { return M.rollDamage(this.document, itemOf(this, t)); },
       rollInitiative: function () { return rollInitiative(this.document); },
       toggleStatus: function (e, t) { return this.document.toggleStatusEffect(t.dataset.status); },
+      rollLoyalty: function () { return M.morale(this.document.system.loyalty, this.document); },
       rollMorale: function () { return M.morale(this.document.system.morale || null, this.document); },
       rollHP: async function () {
         const s = this.document.system, h = s.hd;

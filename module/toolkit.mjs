@@ -1,6 +1,6 @@
 /* Herramientas del Director: hoja de grupo, exploración, tiradas de grupo y generadores */
 import * as M from "./macros.mjs";
-import { card, ICONS } from "./chat.mjs";
+import { card, ICONS, buildCard } from "./chat.mjs";
 import { splitAmount } from "./util.mjs";
 const { HandlebarsApplicationMixin, ApplicationV2, DialogV2 } = foundry.applications.api;
 const L = k => game.i18n.localize(k);
@@ -30,9 +30,21 @@ export async function advanceTurn(n = 1) {
 export async function lightSource(name, turns) { const e = getExp(); e.light = turns; e.lightName = name; await setExp(e); }
 
 /** Tirada de grupo: cada actor tira su salvación (Aventuras) o prueba (Crónicas) */
-export async function groupRoll(actors, kind, key) {
-  const E = CONFIG.MARCA.engine;
-  for (const a of actors) await (kind === "save" ? E.rollSave(a, key) : E.rollAbility(a, key));
+export async function groupRoll(actors, kind, key, { secret = false } = {}) {
+  const E = CONFIG.MARCA.engine, rows = [], title = kind === "save" ? L("MARCA.Saves." + key) : L("MARCA.Abilities." + key);
+  CONFIG.MARCA.rollMode = secret ? "gmroll" : null;
+  try {
+    for (const a of actors) {
+      const msg = await (kind === "save" ? E.rollSave(a, key) : E.rollAbility(a, key));
+      const out = msg?.flags?.["marca-del-este"]?.outcome, total = msg?.rolls?.[0]?.total;
+      if (msg) rows.push([a.name, `${total ?? "—"} ${out === "success" ? "✔" : out === "fail" ? "✘" : ""}`]);
+    }
+  } finally { CONFIG.MARCA.rollMode = null; }
+  if (!rows.length) return;
+  const ok = rows.filter(r => r[1].includes("✔")).length;
+  const data = { content: buildCard({ title: L("MARCA.Tk.GroupSummary"), subtitle: title, icon: ICONS.save, rows, outcome: { type: "info", label: `${ok} / ${rows.length} ✔` } }) };
+  if (secret) ChatMessage.applyRollMode?.(data, "gmroll");
+  return ChatMessage.implementation.create(data);
 }
 
 class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
@@ -50,7 +62,7 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
       groupRoll: async function () {
         const f = this.element, v = f.querySelector("[name=roll]").value, [kind, key] = v.split(":");
         const sel = canvas.tokens?.controlled.map(t => t.actor).filter(Boolean), actors = sel?.length ? sel : party();
-        return groupRoll(actors, kind, key);
+        return groupRoll(actors, kind, key, { secret: f.querySelector("[name=secret]").checked });
       },
       drawTable: async function () { const t = await fromUuid(this.element.querySelector("[name=table]").value); return t?.draw(); },
       openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render(true); }

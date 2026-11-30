@@ -430,5 +430,15 @@
  "MARCA.Updated": "La Marca del Este actualizada a la versión {version}",
  "MARCA.Changelog": "<ul><li>Usos diarios y por encuentro en rasgos; Descansar recupera conjuros, usos y PG.</li><li>Chat: aplicar daño/mitad/curación con deshacer; salvación desde conjuros.</li><li>Inventario: búsqueda, favoritos, contenedores, dividir pilas.</li><li>Asistente de creación, PX con bono y aviso de nivel.</li><li>Herramientas del Director (botón en Actores).</li></ul>",
  "MARCA.Help.Title": "Guía rápida",
- "MARCA.Help.Body": "<h3>Jugadores</h3><ul><li><b>Asistente</b> (varita de la cabecera): crea tu personaje paso a paso.</li><li><b>Descansar</b> (pestaña Conjuros): recupera conjuros, usos diarios y PG.</li><li>Arrastra clases, especies y objetos a la ficha; los rasgos se conceden solos al subir de nivel.</li><li>En el chat, los botones aplican daño o curación a los tokens seleccionados (o marcados) y se pueden deshacer.</li></ul><h3>Director</h3><ul><li><b>Herramientas del Director</b>: botón en el directorio de Actores (grupo, PX, botín, exploración, tiradas de grupo, tablas).</li><li>Los monstruos tiran sus PG al colocarlos en la escena.</li><li>Ajustes del sistema: CA ascendente/descendente, flujo de ataque, moral automática.</li></ul>"
+ "MARCA.Help.Body": "<h3>Jugadores</h3><ul><li><b>Asistente</b> (varita de la cabecera): crea tu personaje paso a paso.</li><li><b>Descansar</b> (pestaña Conjuros): recupera conjuros, usos diarios y PG.</li><li>Arrastra clases, especies y objetos a la ficha; los rasgos se conceden solos al subir de nivel.</li><li>En el chat, los botones aplican daño o curación a los tokens seleccionados (o marcados) y se pueden deshacer.</li></ul><h3>Director</h3><ul><li><b>Herramientas del Director</b>: botón en el directorio de Actores (grupo, PX, botín, exploración, tiradas de grupo, tablas).</li><li>Los monstruos tiran sus PG al colocarlos en la escena.</li><li>Ajustes del sistema: CA ascendente/descendente, flujo de ataque, moral automática.</li></ul>",
+ "MARCA.Hireling": "Ayudante / mercenario",
+ "MARCA.Loyalty": "Lealtad",
+ "MARCA.Wage": "Sueldo",
+ "MARCA.Employer": "Patrón",
+ "MARCA.Tk.Secret": "Secreta",
+ "MARCA.Tk.GroupSummary": "Tirada de grupo",
+ "MARCA.Settings.initMode.name": "Iniciativa",
+ "MARCA.Settings.initMode.hint": "Individual (cada uno) o por bandos (un 1d6 para los personajes y otro para los enemigos).",
+ "MARCA.Settings.initMode.individual": "Individual",
+ "MARCA.Settings.initMode.side": "Por bandos"
 }

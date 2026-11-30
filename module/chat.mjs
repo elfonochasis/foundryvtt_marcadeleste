@@ -37,7 +37,8 @@ export function buildCard({ actor, item, title, subtitle, icon = ICONS.note, rol
 /* Crea el mensaje; si hay tirada, la adjunta para que Dice So Nice la anime */
 export function card(opts) {
   const { actor, roll } = opts;
-  const data = { content: buildCard(opts), flags: { "marca-del-este": { theme: CONFIG.MARCA.variant.theme } } };
+  const data = { content: buildCard(opts), flags: { "marca-del-este": { theme: CONFIG.MARCA.variant.theme, outcome: opts.outcome?.type ?? null } } };
+  if (CONFIG.MARCA.rollMode && ChatMessage.applyRollMode) ChatMessage.applyRollMode(data, CONFIG.MARCA.rollMode);
   if (actor) data.speaker = ChatMessage.getSpeaker({ actor });
   if (roll) { data.rolls = [roll]; data.sound = CONFIG.sounds.dice; }
   return ChatMessage.implementation.create(data);

@@ -7,6 +7,7 @@ import { registerRulesetHooks } from "./ruleset.mjs";
 import { registerChatHooks } from "./chat.mjs";
 import { AventurasSheet, CronicasSheet, ClasicosSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
 import { registerStatuses, registerStatusHooks } from "./status.mjs";
+import { MarcaCombat } from "./combat.mjs";
 import { openToolkit } from "./toolkit.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 const ID = "marca-del-este";
@@ -26,6 +27,8 @@ Hooks.once("init", () => {
   game.settings.register(ID, "critRule", { name: "MARCA.Settings.critRule.name", hint: "MARCA.Settings.critRule.hint", scope: "world", config: true, type: Boolean, default: true });
 
   game.settings.register(ID, "exploration", { scope: "world", config: false, type: Object, default: {} });
+  game.settings.register(ID, "initMode", { name: "MARCA.Settings.initMode.name", hint: "MARCA.Settings.initMode.hint", scope: "world", config: true, type: String, default: "individual",
+    choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
   game.settings.register(ID, "monsterHP", { name: "MARCA.Settings.monsterHP.name", hint: "MARCA.Settings.monsterHP.hint", scope: "world", config: true, type: Boolean, default: true });
   game.settings.register(ID, "lastVersion", { scope: "world", config: false, type: String, default: "" });
   const key = game.settings.get(ID, "variant");
@@ -37,6 +40,7 @@ Hooks.once("init", () => {
   CONFIG.Actor.dataModels = { character: D.CharacterData, npc: D.NpcData };
   CONFIG.Item.dataModels = { weapon: D.WeaponData, armor: D.ArmorData, equipment: D.EquipmentData, consumable: D.ConsumableData,
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
+  CONFIG.Combat.documentClass = MarcaCombat;
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
   game.marca = { ...macros, toolkit: openToolkit };
   game.marca.help = macros.help;
@@ -118,8 +122,14 @@ Hooks.on("renderActorDirectory", (app, html) => {   // botón de herramientas de
   (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
 });
 /* Monstruos: PG aleatorios y numeración de duplicados al colocar tokens sin vincular */
+Hooks.on("preCreateActor", actor => {   // ficha de token por defecto: barra de PG, disposición y visión nocturna
+  const npc = actor.type === "npc";
+  actor.updateSource({ prototypeToken: { bar1: { attribute: "hp" }, displayBars: npc ? 40 : 50, displayName: npc ? 30 : 50, actorLink: !npc, disposition: npc ? -1 : 1, sight: { enabled: !npc } } });
+});
 Hooks.on("preCreateToken", (token) => {
   if (!game.user.isGM) return;
+  const dark = token.actor?.items?.some(i => /infravisi[oó]n|visi[oó]n nocturna/i.test(i.name));
+  if (dark) token.updateSource({ sight: { enabled: true, visionMode: "darkvision", range: 20 } });
   const actor = token.actor; if (!actor || actor.type !== "npc" || token.actorLink) return;
   const base = actor.name, same = (token.parent?.tokens ?? []).filter(t => t.actorId === token.actorId);
   token.updateSource({ name: `${base} ${same.length + 1}` });

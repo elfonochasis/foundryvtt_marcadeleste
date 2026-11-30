@@ -53,6 +53,7 @@ export class NpcData extends foundry.abstract.TypeDataModel {
       saveText: str(), saveCat: str("F"),
       morale: int(8, { min: 0, max: 12 }), treasure: str(), alignment: str(), xp: int(0, { min: 0 }),
       count: str(), size: str(), intelligence: str(), kind: str(),
+      hireling: new f.BooleanField(), loyalty: int(7, { min: 0, max: 12 }), wage: str(), employer: str(),
       special: html(), notes: html()
     };
   }
