@@ -25,6 +25,20 @@ export async function castSpell(actor, item) {
   if (sv) buttons.push(sv);
   return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows, body: s.description, buttons });
 }
+/** Concede PX aplicando el bono por característica principal; avisa si ya puede subir de nivel */
+export async function awardXP(actor, amount, { bonus = true, silent = false } = {}) {
+  amount = Math.round(amount);
+  if (!amount) return 0;
+  const pct = bonus && amount > 0 ? actor.system.xpBonus ?? 0 : 0, total = Math.round(amount * (1 + pct / 100));
+  await actor.update({ "system.details.xp.value": actor.system.details.xp.value + total });
+  if (!silent) await card({ actor, title: L("MARCA.XPGain"), icon: ICONS.level, rows: [[L("MARCA.XP"), `+${total}${pct ? ` (${amount} +${pct} %)` : ""}`]],
+    outcome: actor.system.canLevel ? { type: "success", label: L("MARCA.CanLevelUp") } : undefined });
+  return total;
+}
+export async function xpDialog(actor) {
+  const n = await askNumber(L("MARCA.XPGain"), L("MARCA.XPAmount"), 0);
+  if (n) return awardXP(actor, n);
+}
 /** Recalcula máximos de usos de los rasgos según el nivel (solo los marcados como automáticos o sin configurar). */
 export async function refreshUses(actor) {
   const lvl = actor.system.details?.level ?? 1, engine = CONFIG.MARCA.variant.engine;

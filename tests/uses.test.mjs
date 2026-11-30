@@ -16,3 +16,13 @@ test("usesUpdate conserva usos y sube el máximo", () => {
   assert.equal(usesUpdate({ name: "X", system: { uses: { value: 0, max: 0, per: "", auto: false } } }, 5, "osr"), null);
   assert.equal(usesUpdate({ name: "Aguante (Bárbaro)", system: { uses: { value: 1, max: 1, per: "day", auto: true } } }, 6, "osr"), null);
 });
+import { install, useVariant } from "./harness.mjs";
+install(); globalThis.Actor = class {}; globalThis.Item = class {};
+const { xpBonusPct } = await import("../module/rules.mjs");
+test("bono de PX por característica principal", () => {
+  const sys = v => ({ class1: { system: { primaryAbility: "FUE" } }, abilities: { fue: { value: v, primary: false }, des: { value: 18, primary: false } } });
+  assert.equal(xpBonusPct(sys(12), "osr"), 0);
+  assert.equal(xpBonusPct(sys(13), "osr"), 5);
+  assert.equal(xpBonusPct(sys(16), "osr"), 10);
+  assert.equal(xpBonusPct(sys(18), "d20"), 0);
+});

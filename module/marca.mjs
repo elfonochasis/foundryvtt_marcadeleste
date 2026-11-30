@@ -91,6 +91,14 @@ Hooks.on("hotbarDrop", (bar, data, slot) => {
   })();
   return false;
 });
+Hooks.on("preUpdateActor", (actor, changes) => {   // aviso al alcanzar los PX del siguiente nivel
+  if (actor.type !== "character" || foundry.utils.getProperty(changes, "system.details.xp.value") === undefined) return;
+  actor._marcaCanLevel = !!actor.system.canLevel;
+});
+Hooks.on("updateActor", (actor, changes, opts, userId) => {
+  if (userId !== game.user.id || actor.type !== "character" || foundry.utils.getProperty(changes, "system.details.xp.value") === undefined) return;
+  if (!actor._marcaCanLevel && actor.system.canLevel) ui.notifications.info(game.i18n.format("MARCA.CanLevelUpName", { name: actor.name }));
+});
 Hooks.on("deleteCombat", combat => {   // fin de combate: los rasgos "por encuentro" se recuperan
   if (!game.user.isGM) return;
   for (const c of combat.combatants) if (c.actor) macros.resetEncounterUses(c.actor);

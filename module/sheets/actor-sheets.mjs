@@ -41,6 +41,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       prepUp: function (e, t) { const i = itemOf(this, t); return i.update({ "system.prepared": i.system.prepared + 1 }); },
       prepDown: function (e, t) { const i = itemOf(this, t), n = Math.max(0, i.system.prepared - 1); return i.update({ "system.prepared": n, "system.used": Math.min(i.system.used, n) }); },
       rest: function () { return M.rest(this.document); },
+      addXP: function () { return M.xpDialog(this.document); },
       toggleFav: function (e, t) { const i = itemOf(this, t); return i.update({ "system.favorite": !i.system.favorite }); },
       splitStack: function (e, t) { return M.splitStack(this.document, itemOf(this, t)); },
       onlyFavs: function () { this._onlyFavs = !this._onlyFavs; this._applyFilter(); },

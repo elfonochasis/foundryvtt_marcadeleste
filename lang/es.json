@@ -381,5 +381,10 @@
  "MARCA.SplitAmount": "¿Cuántas unidades separar?",
  "MARCA.CannotSplit": "No hay unidades suficientes para dividir.",
  "MARCA.IsContainer": "Es un contenedor (mochila, saco…)",
- "MARCA.Container": "Contenedor"
+ "MARCA.Container": "Contenedor",
+ "MARCA.XPGain": "Ganar experiencia",
+ "MARCA.XPAmount": "Puntos de experiencia",
+ "MARCA.XP": "PX",
+ "MARCA.CanLevelUp": "¡Puede subir de nivel!",
+ "MARCA.CanLevelUpName": "{name} ya puede subir de nivel."
 }
