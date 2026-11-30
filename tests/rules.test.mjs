@@ -1,0 +1,225 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { install, makeActor, item, queue, messages, last, outcome, rowsOf, useVariant, settings, dialogs } from "./harness.mjs";
+install();
+const { osr, d20, rowFor } = await import("../module/rules.mjs");
+const mkClass = (prog, extra = {}) => ({ type: "class", system: { progression: prog, hitDie: 8, maxLevel: 0, hpFixed: 0, hpFixedFrom: 0, casting: "", ...extra } });
+const ID = x => x;
+
+test.beforeEach(() => { messages.length = 0; queue.dice.length = 0; dialogs.next.length = 0; settings.critRule = true; settings.fixedND = false; globalThis.__target = null; });
+
+/* ---------- AVENTURAS (OSR) ---------- */
+test.describe("Aventuras: derivados", () => {
+  test.beforeEach(() => useVariant("aventuras"));
+  const prep = (abilities, items = [], level = 1, cls = null) => {
+    const { actor, sys } = makeActor({ abilities, level, items }); sys.class1 = cls; actor.items = items; sys.speciesItem = null;
+    osr.prepare(sys, actor); return sys;
+  };
+  test("modificadores por tramos (tabla de la Caja Roja)", () => {
+    const m = v => prep({ fue: v }).abilities.fue.mod;
+    assert.deepEqual([3, 4, 5, 6, 8, 9, 12, 13, 15, 16, 17, 18].map(m), [-3, -2, -2, -1, -1, 0, 0, 1, 1, 2, 2, 3]);
+  });
+  test("CA descendente base 9 y ajuste de DES invertido", () => {
+    assert.equal(prep({ des: 10 }).ac.value, 9);
+    assert.equal(prep({ des: 18 }).ac.value, 6);       // DES 18: ajuste −3
+    assert.equal(prep({ des: 3 }).ac.value, 12);
+  });
+  test("la armadura reduce la CA descendente", () => {
+    const sys = prep({}, [item("armor", { equipped: true, acBonus: 4, quantity: 1, weight: 0 })]);
+    assert.equal(sys.ac.value, 5);
+  });
+  test("muerte a −3", () => assert.equal(prep({}).hp.deathAt, -3));
+  test("salvaciones y THAC0 salen de la fila de la clase", () => {
+    const cls = mkClass(Array.from({ length: 20 }, (_, i) => ({ level: i + 1, saves: [12, 13, 14, 15, 16], thac0: 19, xp: 0, slots: [], cantrips: 0 })));
+    const sys = prep({}, [], 1, cls);
+    assert.equal(sys.saves.aliento, 15); assert.equal(sys.thac0Eff, 19);
+  });
+  test("peso en kg: 100 monedas pesan 1 kg", () => {
+    const { actor, sys } = makeActor({ items: [item("equipment", { quantity: 2, weight: 30, ve: 0 })], money: { oro: 100 } }); sys.class1 = null;
+    osr.prepare(sys, actor);
+    assert.equal(sys.encumbrance.value, 60 + 1);
+  });
+  test("carga pesada: humano desde 40 kg (movimiento a la mitad), ligera por debajo", () => {
+    const heavy = makeActor({ items: [item("equipment", { quantity: 1, weight: 40, ve: 0 })], money: {} }); heavy.sys.class1 = null; heavy.sys.movement = 30;
+    osr.prepare(heavy.sys, heavy.actor);
+    assert.equal(heavy.sys.encumbrance.cat, "pesada"); assert.equal(heavy.sys.moveEff, 15);
+    const light = makeActor({ items: [item("equipment", { quantity: 1, weight: 39, ve: 0 })], money: {} }); light.sys.class1 = null; light.sys.movement = 30;
+    osr.prepare(light.sys, light.actor);
+    assert.equal(light.sys.encumbrance.cat, "ligera"); assert.equal(light.sys.moveEff, 30);
+  });
+  test("carga excesiva a partir de más de 80 kg", () => {
+    const { actor, sys } = makeActor({ items: [item("equipment", { quantity: 1, weight: 81, ve: 0 })], money: {} }); sys.class1 = null;
+    osr.prepare(sys, actor);
+    assert.equal(sys.encumbrance.over, true);
+  });
+});
+
+test.describe("Aventuras: tiradas", () => {
+  test.beforeEach(() => useVariant("aventuras"));
+  const actor = (abilities = {}, level = 1) => { const { actor, sys } = makeActor({ abilities, level }); sys.class1 = null; actor.items = []; osr.prepare(sys, actor); return actor; };
+  test("prueba de atributo: 1d20 ≤ valor", async () => {
+    dialogs.next.push(0); queue.dice.push(12); await osr.rollAbility(actor({ fue: 12 }), "fue"); assert.equal(outcome(), "success");
+    dialogs.next.push(0); queue.dice.push(13); await osr.rollAbility(actor({ fue: 12 }), "fue"); assert.equal(outcome(), "fail");
+  });
+  test("el ajuste del Narrador se suma a la tirada, no al atributo", async () => {
+    dialogs.next.push(3); queue.dice.push(10); await osr.rollAbility(actor({ fue: 12 }), "fue"); assert.equal(outcome(), "fail");   // 10+3=13 > 12
+    dialogs.next.push(-3); queue.dice.push(14); await osr.rollAbility(actor({ fue: 12 }), "fue"); assert.equal(outcome(), "success"); // 14−3=11 ≤ 12
+  });
+  test("DES: el ajuste de CA (negativo) baja la tirada", async () => {
+    dialogs.next.push(0); queue.dice.push(18); await osr.rollAbility(actor({ des: 18 }), "des"); assert.equal(outcome(), "success"); // 18−3=15 ≤ 18
+    dialogs.next.push(0); queue.dice.push(20); await osr.rollAbility(actor({ des: 16 }), "des"); assert.equal(outcome(), "fail");    // 20−2=18 > 16
+  });
+  test("CAR: el ajuste de reacción se aplica igual", async () => {
+    dialogs.next.push(0); queue.dice.push(18); await osr.rollAbility(actor({ car: 18 }), "car"); assert.equal(outcome(), "success"); // 18−2=16 ≤ 18
+  });
+  test("salvación: 1d20 + mods ≥ objetivo; SAB (16 → +2) solo en varitas, parálisis y conjuros", async () => {
+    const a = actor({ sab: 16 }); a.system.saves.varitas = 14; a.system.saves.aliento = 14;
+    queue.dice.push(12); await osr.rollSave(a, "varitas"); assert.equal(outcome(), "success");   // 12+2 = 14
+    queue.dice.push(11); await osr.rollSave(a, "varitas"); assert.equal(outcome(), "fail");
+  });
+  test("salvación contra aliento y veneno no suma SAB", async () => {
+    const a = actor({ sab: 18 }); a.system.saves.aliento = 14; a.system.saves.veneno = 14;
+    queue.dice.push(12); await osr.rollSave(a, "aliento"); assert.equal(outcome(), "fail");       // 12 < 14 aunque SAB sea +3
+    queue.dice.push(12); await osr.rollSave(a, "veneno"); assert.equal(outcome(), "fail");
+  });
+  test("ataque: impacta si total ≥ THAC0 − CA", async () => {
+    const a = actor({ fue: 10 }); a.system.thac0Eff = 19; globalThis.__target = { actor: { system: { ac: { value: 5 } } } };
+    const w = item("weapon", { ranged: false, bonus: 0, damage: "1d8", name: "Espada" });
+    queue.dice.push(14); await osr.rollAttack(a, w); assert.equal(outcome(), "success");           // 14 ≥ 19−5
+    queue.dice.push(13); await osr.rollAttack(a, w); assert.equal(outcome(), "fail");
+  });
+  test("20 natural crítico y 1 natural pifia (regla opcional activable)", async () => {
+    const a = actor(); a.system.thac0Eff = 19; globalThis.__target = { actor: { system: { ac: { value: 9 } } } };
+    const w = item("weapon", { ranged: false, bonus: 0, damage: "1d8" });
+    queue.dice.push(20); await osr.rollAttack(a, w); assert.equal(outcome(), "crit");
+    queue.dice.push(1); await osr.rollAttack(a, w); assert.equal(outcome(), "fumble");
+    settings.critRule = false;
+    queue.dice.push(1); await osr.rollAttack(a, w); assert.notEqual(outcome(), "fumble");
+  });
+  test("daño: mínimo 1 y FUE solo en cuerpo a cuerpo", async () => {
+    const a = actor({ fue: 3 }); const w = item("weapon", { ranged: false, bonus: 0, damage: "1d4" });
+    queue.dice.push(1); await osr.rollDamage(a, w); assert.match(last().content, /class="total">1</);   // 1 −3 → mínimo 1
+    const arco = item("weapon", { ranged: true, bonus: 0, damage: "1d6" });
+    queue.dice.push(4); await osr.rollDamage(actor({ fue: 18 }), arco); assert.match(last().content, /class="total">4</);
+  });
+});
+
+/* ---------- CRÓNICAS (d20) ---------- */
+test.describe("Crónicas: derivados", () => {
+  test.beforeEach(() => useVariant("cronicas"));
+  const prep = (abilities = {}, o = {}) => {
+    const { actor, sys } = makeActor({ abilities, items: o.items ?? [], money: o.money, extra: { primary: o.primary } }); sys.class1 = null; sys.class2 = null; sys.speciesItem = null; actor.items = o.items ?? [];
+    d20.prepare(sys, actor); return sys;
+  };
+  test("modificadores de característica", () => {
+    const m = v => prep({ fue: v }).abilities.fue.mod;
+    assert.deepEqual([1, 3, 5, 8, 10, 13, 16, 18, 20].map(m), [-4, -3, -2, -1, 0, 1, 2, 3, 3]);
+  });
+  test("CA ascendente base 10 + DES + protecciones", () => {
+    assert.equal(prep({ des: 14 }).ac.value, 11);
+    const arm = item("armor", { equipped: true, acBonus: 5, maxDex: 2, checkPenalty: -3, ve: 4, quantity: 1 });
+    assert.equal(prep({ des: 18 }, { items: [arm] }).ac.value, 10 + 2 + 5);          // DES limitada por la armadura
+  });
+  test("LC = FUE; +3 si FUE es primaria; +3 más si CON también", () => {
+    assert.equal(prep({ fue: 14 }).encumbrance.max, 14);
+    assert.equal(prep({ fue: 14 }, { primary: ["fue"] }).encumbrance.max, 17);
+    assert.equal(prep({ fue: 14 }, { primary: ["fue", "con"] }).encumbrance.max, 20);
+  });
+  test("150 monedas = 1 VE", () => assert.equal(prep({ fue: 10 }, { money: { oro: 300 } }).encumbrance.value, 2));
+  test("carga ligera / media / sobrecarga y sus efectos", () => {
+    const ve = n => [item("equipment", { quantity: 1, ve: n, weight: 0 })];
+    const l = prep({ fue: 10 }, { items: ve(10) }); assert.equal(l.encumbrance.cat, "ligera"); assert.equal(l.moveEff, 12); assert.equal(l.dexPenalty, 0);
+    const m = prep({ fue: 10 }, { items: ve(11) }); assert.equal(m.encumbrance.cat, "media"); assert.equal(m.moveEff, 9); assert.equal(m.dexPenalty, -2);
+    const m2 = prep({ fue: 10 }, { items: ve(30) }); assert.equal(m2.encumbrance.cat, "media");
+    const s = prep({ fue: 10 }, { items: ve(31) }); assert.equal(s.encumbrance.cat, "sobrecarga"); assert.equal(s.moveEff, 3); assert.equal(s.dexAutoFail, true);
+  });
+  test("movimiento con carga media nunca baja de 3 m", () => {
+    const s = prep({ fue: 10 }, { items: [item("equipment", { quantity: 1, ve: 15, weight: 0 })] }); s.movement = 4; 
+    assert.ok(s.moveEff >= 3);
+  });
+  test("sobrecargado pierde el bono de DES a la CA", () => {
+    const s = prep({ fue: 10, des: 18 }, { items: [item("equipment", { quantity: 1, ve: 40, weight: 0 })] }); assert.equal(s.ac.value, 10);
+  });
+  test("muerte a −10 y Marcha deprisa / Correr en el resumen", () => {
+    const s = prep({}); assert.equal(s.hp.deathAt, -10);
+    const lab = s.extras.map(e => e.label).join("|"); assert.match(lab, /×2/); assert.match(lab, /×4/);
+  });
+});
+
+test.describe("Crónicas: tiradas", () => {
+  test.beforeEach(() => useVariant("cronicas"));
+  const actor = (abilities = {}, level = 1, primary = []) => { const { actor, sys } = makeActor({ abilities, level, extra: { primary } }); sys.class1 = null; sys.class2 = null; sys.speciesItem = null; actor.items = []; d20.prepare(sys, actor); return actor; };
+  const dlg = (gd, lvl = true) => dialogs.next.push({ gd, lvl });
+  test("tirada = d20 + mod + nivel + especie ≥ ND", async () => {
+    const a = actor({ fue: 14 }, 3, ["fue"]);     // mod +1, nivel 3 → +4
+    dlg(5); queue.dice.push(13); await d20.rollAbility(a, "fue"); assert.equal(outcome(), "success");   // 13+4=17 ≥ 12+5
+    dlg(5); queue.dice.push(12); await d20.rollAbility(a, "fue"); assert.equal(outcome(), "fail");
+    const b = actor({ int: 10 }, 3);                // CS: 18+GD
+    dlg(2); queue.dice.push(17); await d20.rollAbility(b, "int"); assert.equal(outcome(), "success"); // 17+3=20 ≥ 20
+    dlg(2); queue.dice.push(16); await d20.rollAbility(b, "int"); assert.equal(outcome(), "fail");
+  });
+  test("ND fijo 15+GD con ±3 según CP/CS", async () => {
+    settings.fixedND = true;
+    const a = actor({ fue: 10 }, 1, ["fue"]);
+    dlg(0); queue.dice.push(11); await d20.rollAbility(a, "fue"); assert.equal(outcome(), "success");   // 11+0+1+3=15 ≥ 15
+    const b = actor({ int: 10 }, 1);
+    dlg(0); queue.dice.push(13); await d20.rollAbility(b, "int"); assert.equal(outcome(), "fail");      // 13+1−3=11 < 15
+  });
+  test("no se suma el nivel si el Narrador lo deniega", async () => {
+    const a = actor({ fue: 10 }, 5, ["fue"]);
+    dlg(0, false); queue.dice.push(12); await d20.rollAbility(a, "fue"); assert.equal(outcome(), "success");  // 12 ≥ 12
+    dlg(0, false); queue.dice.push(11); await d20.rollAbility(a, "fue"); assert.equal(outcome(), "fail");
+  });
+  test("sobrecarga: las pruebas de DES fallan automáticamente", async () => {
+    const { actor: a, sys } = makeActor({ abilities: { des: 18 }, items: [item("equipment", { quantity: 1, ve: 40, weight: 0 })] }); sys.class1 = null; sys.class2 = null; sys.speciesItem = null; a.items = a.items; d20.prepare(sys, a);
+    dlg(1); queue.dice.push(20); await d20.rollAbility(a, "des"); assert.equal(outcome(), "fail");
+  });
+  test("ataque cuerpo a cuerpo: FUE; a distancia: DES", async () => {
+    const a = actor({ fue: 16, des: 10 }, 1); a.system.ba = 1; globalThis.__target = { actor: { system: { ac: { value: 15 } } } };
+    const melee = item("weapon", { ranged: false, bonus: 0, damage: "1d8" });
+    queue.dice.push(12); await d20.rollAttack(a, melee); assert.equal(outcome(), "success");   // 12+2+1=15
+    queue.dice.push(11); await d20.rollAttack(a, melee); assert.equal(outcome(), "fail");
+    const bow = item("weapon", { ranged: true, bonus: 0, damage: "1d8" });
+    queue.dice.push(14); await d20.rollAttack(a, bow); assert.equal(outcome(), "success");    // 14+0+1=15
+  });
+  test("daño a distancia sin FUE salvo arma arrojadiza", async () => {
+    const a = actor({ fue: 18 });
+    queue.dice.push(3); await d20.rollDamage(a, item("weapon", { ranged: true, thrown: false, bonus: 0, damage: "1d8" })); assert.match(last().content, /class="total">3</);
+    queue.dice.push(3); await d20.rollDamage(a, item("weapon", { ranged: true, thrown: true, bonus: 0, damage: "1d4" })); assert.match(last().content, /class="total">6</);
+  });
+  test("dos armas: el ataque usa DES", async () => {
+    const a = actor({ fue: 18, des: 10 }); a.system.ba = 0; globalThis.__target = { actor: { system: { ac: { value: 12 } } } };
+    dialogs.next.push({ circ: -3, useDex: true, notes: [] });
+    queue.dice.push(15); await d20.rollAttack(a, item("weapon", { ranged: false, bonus: 0, damage: "1d6" }), { ask: true }); assert.equal(outcome(), "success"); // 15+0−3 = 12
+  });
+});
+
+test("rowFor devuelve la fila del nivel o la última", () => {
+  const cls = { system: { progression: [{ level: 1 }, { level: 2 }] } };
+  assert.equal(rowFor(cls, 2).level, 2); assert.equal(rowFor(cls, 9).level, 2); assert.equal(rowFor(null, 1), null);
+});
+
+test.describe("Crónicas: especies (bonos situacionales y CA innata)", () => {
+  test.beforeEach(() => useVariant("cronicas"));
+  const withSpecies = (sp, abilities = {}) => {
+    const { actor, sys } = makeActor({ abilities, level: 1, extra: { primary: ["fue"] } });
+    sys.class1 = null; sys.class2 = null; sys.speciesItem = { system: { abilityMods: {}, ...sp } }; actor.items = [];
+    d20.prepare(sys, actor); return { actor, sys };
+  };
+  test("enano: +3 a la salvación contra conjuros solo si se marca", async () => {
+    const { actor } = withSpecies({ situational: [{ label: "Resistencia a la magia arcana", value: 3, applies: "save" }] }, { sab: 10 });
+    dialogs.next.push({ gd: 0, lvl: true, sit: 3, sitNotes: ["Resistencia a la magia arcana"] }); queue.dice.push(8);
+    await d20.rollSave(actor, "sab");
+    assert.ok(rowsOf().some(r => r[0].includes("Resistencia a la magia") && r[1] === "+3"));
+  });
+  test("semiorco: +1 CA solo sin armadura corporal (un escudo no cuenta)", () => {
+    const sp = { acNoArmor: 1 };
+    const a = withSpecies(sp, { des: 10 }); assert.equal(a.sys.ac.value, 11);
+    const body = { type: "armor", system: { equipped: true, acBonus: 3, slot: "body", maxDex: 99, checkPenalty: 0 } };
+    const shield = { type: "armor", system: { equipped: true, acBonus: 1, slot: "shield", maxDex: 99, checkPenalty: 0 } };
+    const { actor, sys } = makeActor({ abilities: { des: 10 }, level: 1, items: [shield] }); sys.class1 = null; sys.class2 = null; sys.speciesItem = { system: { abilityMods: {}, ...sp } };
+    d20.prepare(sys, actor); assert.equal(sys.ac.value, 10 + 1 + 1);   // escudo +1 y +1 de especie
+    const c = makeActor({ abilities: { des: 10 }, level: 1, items: [body] }); c.sys.class1 = null; c.sys.class2 = null; c.sys.speciesItem = { system: { abilityMods: {}, ...sp } };
+    d20.prepare(c.sys, c.actor); assert.equal(c.sys.ac.value, 13);       // con armadura se pierde el +1
+  });
+});

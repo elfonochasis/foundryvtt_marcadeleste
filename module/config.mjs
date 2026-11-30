@@ -1,0 +1,28 @@
+/** Configuración de runtime. Las tablas por clase viven en los objetos "Clase" (compendios). */
+const OSR_COINS = [
+  { key: "pt", short: "mpt", label: "Platino", value: 1000 }, { key: "oro", short: "mo", label: "Oro", value: 100 },
+  { key: "electrum", short: "me", label: "Electro", value: 50 }, { key: "plata", short: "mp", label: "Plata", value: 10 },
+  { key: "cobre", short: "mc", label: "Cobre", value: 1 }];
+const D20_COINS = [
+  { key: "pt", short: "mpt", label: "Platino", value: 1000 }, { key: "oro", short: "mo", label: "Oro", value: 100 },
+  { key: "electrum", short: "me", label: "Electro", value: 50 }, { key: "plata", short: "mp", label: "Plata", value: 10 },
+  { key: "cobre", short: "mc", label: "Cobre", value: 1 }];
+
+const GI = "systems/marca-del-este/icons/gi";
+const DEFAULT_IMG = { weapon: `${GI}/weapon/broadsword.svg`, armor: `${GI}/armor/chest-armor.svg`, equipment: `${GI}/equipment/backpack.svg`, consumable: `${GI}/consumable/round-bottom-flask.svg`,
+  spell: `${GI}/arcane/magic-swirl.svg`, spellDivine: `${GI}/divine/magic-swirl.svg`, feature: `${GI}/feature/scroll-unfurled.svg`, class: `${GI}/class/crossed-swords.svg`, species: `${GI}/species/inner-self.svg` };
+export const MARCA = {
+  defaultImg: DEFAULT_IMG,
+  abilities: ["fue", "des", "con", "int", "sab", "car"],
+  saves: ["veneno", "varitas", "paralisis", "aliento", "conjuros"],
+  rulesets: ["aventuras", "cronicas", "clasicos", "estelar"],
+  variants: {
+    aventuras: { label: "MARCA.Variants.aventuras", theme: "aventuras", engine: "osr", initiative: "1d6 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg" },
+    cronicas: { label: "MARCA.Variants.cronicas", theme: "cronicas", engine: "d20", initiative: "1d10 + @abilities.des.mod", coins: D20_COINS, coinsPerUnit: 150, weightUnit: "VE" },
+    clasicos: { label: "MARCA.Variants.clasicos", theme: "clasicos", engine: "osr", initiative: "1d10 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg", hidden: true }, // TODO sin datos: oculto del selector hasta que se desarrolle
+    estelar: { label: "MARCA.Variants.estelar", theme: "estelar", engine: "d20", initiative: "1d10 + @abilities.des.mod", coins: D20_COINS, coinsPerUnit: 150, weightUnit: "VE", hidden: true }       // TODO sin datos: oculto del selector hasta que se desarrolle
+  },
+  hdFaces: [4, 6, 8, 10, 12],
+  hdMatrix: [[[4,1],[4,1],[6,2],[6,2],[8,3]],[[4,1],[6,2],[6,2],[8,3],[8,3]],[[6,2],[6,2],[8,3],[8,3],[10,4]],[[6,2],[8,3],[8,3],[10,4],[10,4]],[[8,3],[8,3],[10,4],[10,4],[12,3]]],
+  reaction: [[2, "Amistoso, servicial."], [5, "Indiferente, dispuesto a parlamentar."], [8, "Neutral, incierto."], [11, "Desconfiado, intratable, puede atacar."], [12, "Hostil, ataca inmediatamente."]]
+};

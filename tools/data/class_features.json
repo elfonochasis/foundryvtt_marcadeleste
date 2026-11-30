@@ -1,0 +1,834 @@
+{
+ "aventuras": {
+  "Clérigo": [
+   {
+    "name": "Expulsar muertos vivientes",
+    "paras": [
+     "Los clérigos de Aventuras en la Marca del Este tienen el poder de expulsar o reprender a los muertos vivientes. La efectividad de esta cualidad está determinada por el nivel del clérigo. Las criaturas no-muertas expulsadas por el poder del clérigo huirán aterrorizadas ante su presencia.",
+     "La tabla de Expulsar muertos vivientes recoge toda la información necesaria para resolver estas situaciones. Básicamente consiste en:",
+     "•\t Una “T” en la tabla significa que el intento de expulsión tiene éxito automático. •\t La “D” nos indicará que la criatura es destruida completamente. •\t Un guión “--“ significará que el clérigo no dispone del poder necesario para expulsar a la criatura, por lo que el intento de expulsión no tendrá éxito. •\t Un número en la tabla indica la cifra que tenemos que alcanzar en una tirada de 2d6 para tener éxito, siempre que la tirada sea igual o mayor que dicho número.",
+     "Si la tirada es exitosa, o en la tabla nos da un resultado de “T”, el jugador deberá lanzar una vez más 2d6 y el resultado nos indicará el total de DG de muertos vivientes que el clérigo puede expulsar o destruir en su intento de expulsar muertos vivientes.",
+     "Por ejemplo: Steinkel, un clérigo de nivel 1, se enfrenta en las catacumbas a un grupo de cuatro esqueletos (1 DG cada uno). Al mirar en la tabla de expulsar muertos vivientes, vemos que la entrada del nivel del aventurero, que es 1, cruzada con los dados de golpe de los esqueletos, que también es 1, nos da una cifra de 7. Esa es la cantidad que el jugador debe alcanzar en una tirada de 2d6. Supongamos que el resultado le es favorable al jugador y obtiene un 8 en los dados. El resultado indica que el clérigo tiene la capacidad de expulsar algunos muertos vivientes. Para calcular a cuántos de ellos puede reprender, el jugador vuelve a lanzar una vez más 2d6 y obtiene un resultado de 3. Esta última tirada indica el total de DG que puede expulsar. Como los esqueletos son cuatro y cada uno tiene 1 DG, Steinkel expulsa a tres de ellos y queda enfrentado solamente a un esqueleto, que podrá volver a intentar expulsar o destruir en un nuevo asalto."
+    ]
+   }
+  ],
+  "Elfo": [
+   {
+    "name": "Progresión de conjuros para elfos",
+    "paras": [
+     "Los elfos emplean la misma tabla de progresión de conjuros que los magos, salvo que ellos sólo pueden alcanzar hasta nivel 10 de la tabla."
+    ]
+   }
+  ],
+  "Enano": [],
+  "Explorador": [],
+  "Guerrero": [
+   {
+    "name": "Reglas opcionales para los guerreros",
+    "paras": [
+     "A continuación, ofrecemos unas reglas básicas opcionales que nos servirá para mejorar esta clase de aventurero, equiparándola a otras que pudieran parecer más ventajosas, incluyendo la clases avanzadas que veremos más adelante.",
+     "En primer lugar, elevaremos el dado de golpe del guerrero de 1d8 a 1d10. En segundo lugar, podemos otorgarle un segundo ataque extra una vez alcance nivel 5. Y ya por último, si así lo considerase el Narrador, podríamos proporcionar a nuestro guerrero un tercer ataque extra a nivel 15. Aplicando estas modificaciones a la clase de guerrero, ayuna de otras características especiales, equilibraríamos ésta con las demás."
+    ]
+   }
+  ],
+  "Halfling": [],
+  "Ladrón": [
+   {
+    "name": "Abrir cerraduras",
+    "paras": [
+     "El ladrón es diestro en el arte de forzar cerraduras, aunque precisará de un juego de ganzúas para realizar esta acción (las ganzúas están incluidas en las herramientas de ladrón). Si falla una primera vez, sólo podrá volver a intentarlo una vez más. Si fallara en esta segunda ocasión, no podrá  intentarlo de nuevo hasta volver a subir de nivel.%"
+    ]
+   },
+   {
+    "name": "Encontrar y desactivar trampas",
+    "paras": [
+     "El ladrón sólo tiene una oportunidad de encontrar y desactivar una trampa en un área determinada. Es decir, primero deberá hallar la trampa, realizando su correspondiente tirada, y luego intentará desactivarla con otra nueva tirada."
+    ]
+   },
+   {
+    "name": "Hurtar",
+    "paras": [
+     "El ladrón, usando esta habilidad, puede intentar robar algo a una víctima determinada, ya sea su bolsa de monedas, objetos en una mochila, etc. Una tirada en la tabla de habilidades que sobrepase el doble, o más del doble, de la cifra necesaria, vendrá a significar que la víctima del hurto se ha percatado del mismo con las consecuencias que establezca el Narrador."
+    ]
+   },
+   {
+    "name": "Moverse en silencio",
+    "paras": [
+     "El ladrón podrá moverse de manera sigilosa, sin producir apenas ruido alguno, siempre que tenga éxito en la correspondiente tirada."
+    ]
+   },
+   {
+    "name": "Escalar muros",
+    "paras": [
+     "Los ladrones son hábiles trepadores y pueden escalar casi cualquier tipo de superficie con el material adecuado y con las condiciones necesarias. Cada 30 metros de altura escalada, será necesaria una nueva tirada de habilidad. Si caen, recibirán 1d6 de daño por cada 3 metros de caída."
+    ]
+   },
+   {
+    "name": "Esconderse en las sombras",
+    "paras": [
+     "Para esconderse en las sombras con efectividad, el ladrón debe permanecer quieto y en silencio, y tener éxito en la tirada, por supuesto."
+    ]
+   },
+   {
+    "name": "Escuchar ruidos",
+    "paras": [
+     "Si las condiciones lo permiten, el ladrón puede intentar escuchar ruidos. Al contrario que el resto de habilidades, escuchar ruidos precisa de una tirada de 1d6."
+    ]
+   }
+  ],
+  "Mago": [],
+  "Paladín": [],
+  "Asesino": [
+   {
+    "name": "Asesinato",
+    "paras": [
+     "Los personajes de esta clase pueden asesinar a un enemigo, matarlo de un solo y certero golpe, para ello deben intentar apuñalar por la espalda sorprendiendo a su víctima. La probabilidad de tener éxito en este ataque será de un 50% en una criatura del mismo nivel en DG que el asesino. Esta probabilidad se extiende o contrae en un 5% según la víctima tenga más o menos DG que el asesino, sumando o restando un 5% por diferencia de nivel. Por ejemplo, un asesino de nivel 10 intenta eliminar a un contrincante ladrón de nivel 12, su posibilidad será por tanto de un 40% (resta un 5% por cada nivel de diferencia entre ambos personajes, 2 concretamente, al 50% inicial), siempre que logre golpearlo con éxito por la espalda y por sorpresa.",
+     "Nota: El Narrador tendrá la última palabra en lo que toca a esta habilidad específica de clase. En ocasiones, según la",
+     "criatura y muchas circunstancias especiales que puedan concurrir, es posible que el Narrador decida que dicha habilidad no surta efecto. Esta decisión, como cualquier otra que tome el Narrador, es inapelable."
+    ]
+   },
+   {
+    "name": "Don de lenguas",
+    "paras": [
+     "Si el asesino tiene inteligencia (INT) 16 o superior, el aventurero adquiere este don, que le permite comunicarse a un nivel básico en cinco idiomas a su elección, aparte del común."
+    ]
+   },
+   {
+    "name": "Maestro del disfraz",
+    "paras": [
+     "Los asesinos son expertos en el uso del disfraz, habilidad que les sirve para pasar desapercibidos o bien hacerse pasar por otro individuo para así ocultar su identidad. Estos sujetos pueden, por tanto, disfrazarse para aparentar ser otra raza, clase o incluso sexo. La probabilidad base para disfrazarse es del 95%, con una penalización del 5% si se intenta hacerse pasar por un miembro de otra raza o especie distinta a la del asesino o un individuo de sexo opuesto al del asesino. A partir de este punto, debemos sumar la INT y SAB de la posible víctima, por cada punto por debajo de 20, deberíamos añadir 1% de posibilidad de éxito para el asesino. Por el contrario, por cada punto por encima de 24, deberíamos restar 1% a la posibilidad de éxito del asesino."
+    ]
+   },
+   {
+    "name": "Maestría con los venenos",
+    "paras": [
+     "Los asesinos son muy hábiles usando venenos, dada su familiaridad con ellos, y por ende reciben un bonificador de +2",
+     "a todas las tiradas de salvación de venenos. Además, pueden manipular (inyectar, verter, untar, etcétera) los venenos sin peligro de envenenarse ellos mismos (aunque el veneno actúe de forma cutánea), cinco de cada seis veces (1-5 en 1d6), en lugar de dos de cada seis veces (1-2 en 1d6) como les pasa al resto de personas."
+    ]
+   },
+   {
+    "name": "Bonificador de experiencia especial del asesino",
+    "paras": [
+     "Cuando un personaje asesino logra eliminar a un objetivo por encargo, obtendrá puntos de experiencia adicionales equivalente al 90% de la tarifa estipulada para dicho encargo de asesinato (ver la tabla). Para monstruos u otras criaturas, sus dados de golpe equivaldrían al nivel efectivo.",
+     "La tarifa típica que un asesino puede cobrar por llevar a cabo un encargo dependerá de su propio nivel y del nivel efectivo de su víctima (ver tabla)."
+    ]
+   },
+   {
+    "name": "Entrada en el gremio de asesinos",
+    "paras": [
+     "Cuando nuestro asesino alcance nivel 13, si quiere seguir avanzando de nivel hasta llegar a su máximo posible, nivel 15, el asesino deberá retar al cabecilla de un gremio de asesinos, típicamente un asesino de nivel 15, y acabar con él, ya sea conspirando contra él o bien asesinándolo, para convertirse en líder del gremio y así poder seguir avanzando en su carrera criminal. Un gremio de asesinos contará con 2d6  miembros, la mayoría de ellos asesinos de nivel inicial o medio, así como 1d4 ladrones de nivel medio. Aunque el Narrador puede configurar estos gremios según su propio criterio, así como las características del jefe del gremio, que no tiene necesariamente que ser un asesino."
+    ]
+   }
+  ],
+  "bárbaro": [],
+  "Bardo": [
+   {
+    "name": "Conocimiento de bardo",
+    "paras": [
+     "Los bardos aprenden muchas cosas mientras van de un lugar a otro y escuchan con atención las narraciones y relatos de otras gentes. Pueden realizar una prueba especial de conocimiento de bardo para determinar si saben de alguna información relevante acerca de personas importantes, objetos, artefactos o lugares legendarios. Esta prueba consistirá en una tirada por debajo del CAR del bardo más el nivel del bardo con los siguientes penalizadores:",
+     "+0 Información pública. -2 Poco sabido. -5 Muy poco conocido. -10 Prácticamente ignorado. El Narrador decidirá cuál es la información exacta que conoce el bardo."
+    ]
+   },
+   {
+    "name": "Encantar persona y/o monstruo",
+    "paras": [
+     "Gracias a su gran carisma y  talento artístico, los bardos pueden encantar a personas o monstruos con análogos resultados a los conjuros de mago homónimos de primer y cuarto nivel. No obstante, a diferencia del conjuro, los bardos emplearán una tabla especial porcentual que indicará si han tenido éxito en su intento de encantamiento. Podemos encontrar dicha tabla más adelante (tabla de habilidades del bardo)."
+    ]
+   },
+   {
+    "name": "Leer lenguajes antiguos y/o arcanos",
+    "paras": [
+     "Debido a su afán lector, sus viajes y diversos conocimientos, los bardos son capaces de reconocer y leer muchos lenguajes, algunos de ellos antiguos y olvidados o de naturaleza arcana."
+    ]
+   },
+   {
+    "name": "Usar pergaminos de mago o elfo",
+    "paras": [
+     "Por medio de su conocimiento de leyendas, ritos y usos arcanos, los bardos puede usar pergaminos conteniendo conjuros de mago o elfo. El éxito en esta tarea queda definido por el resultado de la tirada en la tabla porcentual. Un fallo significará que el conjuro no surte efecto o que, al contrario, desencadena un efecto imprevisto con consecuencias catastróficas. El Narrador decidirá la naturaleza de dicha circunstancia."
+    ]
+   }
+  ],
+  "Druida": [],
+  "Elfo oscuro": [
+   {
+    "name": "Ocultarse en las sombras",
+    "paras": [
+     "El elfo oscuro, habituado a moverse en la penumbra de los corredores cavernosos, es especialmente hábil a la hora de esconderse en las sombras y pasar desapercibido."
+    ]
+   },
+   {
+    "name": "Moverse en silencio",
+    "paras": [
+     "Los elfos de la sombra se mueven con una capacidad sobrenatural para no producir ruido alguno, siendo especialmente hábiles en este cometido."
+    ]
+   },
+   {
+    "name": "Resistencia a la magia y a los venenos",
+    "paras": [
+     "Cuando se lance un hechizo contra un elfo oscuro, tendrá derecho a realizar una tirada d100 de resistencia a la magia, si el resultado es igual o menor a la cifra listada en la tabla no será afectado por el conjuro. Obviamente, el elfo oscuro puede decidir recibir los efectos de un conjuro, para el caso de que sea lanzado por una criatura amistosa o para sí mismo. Adicionalmente, los elfos de la sombra son inmunes al veneno.",
+     "Los elfos oscuros pueden lanzar conjuros de mago/elfo con arreglo a la siguiente tabla."
+    ]
+   }
+  ],
+  "Gnomo": [
+   {
+    "name": "Ilusionista",
+    "paras": [
+     "En quinto nivel el gnomo ganará la habilidad de lanzar una vez al día el conjuro de Mago/Elfo de nivel 1 Ventriloquia. A nivel 10 ganará la habilidad de lanzar el hechizo de nivel 2 Fuerza fantasmal (también una vez al día)."
+    ]
+   },
+   {
+    "name": "Familiar",
+    "paras": [
+     "Al alcanzar el octavo nivel, el gnomo puede atraer un animal de compañía (ave rapaz, perro, lobo, felino, tejón, etcétera, siempre a discreción del Narrador). El gnomo tendrá una especial conexión con este animal y viceversa, pudiendo entrenarlo para que ataque, defienda o realice tareas sencillas. Si el animal de compañía muere, el gnomo no podrá volver a atraer otro hasta que no haya trascurrido al menos un mes."
+    ]
+   }
+  ],
+  "Semielfo": [
+   {
+    "name": "Hechizar persona",
+    "paras": [
+     "Dada su singularidad, donaire y carisma, estas criaturas pueden encantar a una persona como si dispusieran del conjuro homónimo de mago de nivel 1. No obstante, al contrario que en el conjuro de mago, el semielfo debe tener éxito en una tirada porcentual para lograr hechizar efectivamente a su víctima. El Narrador podrá repercutir penalizadores o bonificadores a esta tirada a voluntad, según su criterio para cada situación. En primer nivel, el semielfo puede intentar encantar una persona al día, dos veces al día a nivel 5, 3 veces al día en nivel 10 y 4 al alcanzar nivel 15."
+    ]
+   },
+   {
+    "name": "Esconderse en las sombras",
+    "paras": [
+     "Gracias a su natural agilidad y versatilidad, los semielfos pueden ocultarse en las sombras con la misma pericia que los ladrones. Para conseguir tal fin, deben permanecer quietos mientras esté ocultos."
+    ]
+   },
+   {
+    "name": "Moverse en silencio",
+    "paras": [
+     "Como sus parientes los elfos, los semielfos pueden moverse en silencio, si apenas producir ruido alguno, para sorprender así a sus enemigos o pasar desapercibidos."
+    ]
+   }
+  ],
+  "Semiorco": [
+   {
+    "name": "Habilidades de los semielfos",
+    "paras": [
+     "Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles,  destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente, poseyendo la capacidad de ver en la oscuridad hasta veinte metros gracias a su infravisión. El cabello y vello corporal de un semiorco es parduzco y grueso.",
+     "Los semiorcos pueden emplear cualquier tipo de arma o armadura, pero prefieren las hachas de batalla, las espadas de hoja curva y las grandes mazas erizadas de clavos y escarpias.",
+     "Estas criaturas emplean la tabla de ataque de los guerreros. Adicionalmente, y debido a su terrible aspecto, fiereza y corpulencia, provocan temor entre sus enemigos, ganando un bonificador +1 al ataque durante el primer asalto de un encuentro. A partir de nivel 5, un semiorco, según las condiciones del combate, tiene una probabilidad del 35% de entrar en un estado de furia incontrolada que le otorga un ataque extra, con un bonificador +2 al ataque y al daño a consta de perder un punto de armadura o CA (o dos puntos de armadura o CA si por las circunstancias del encuentro así lo considerase el Narrador). Estas condiciones son acumulables con el bonificador +1 otorgado en el primer asalto por el temor provocado por la criatura. Al alcanzar nivel 9 el semiorco gana un ataque extra.",
+     "Nota: En el escenario de Aventuras en la Marca del Este, estas criaturas no se contemplan, pues son consideradas abominaciones y se acaba con ellas nada más nacer. Aunque esto no es óbice para que, llegado el caso, el Narrador decida insertarlas en su campaña. No obstante, debería hacerse notar que estos seres no serán admitidos en la mayoría de las ciudades (incluso pueden ser apresados y ajusticiados por su mera condición, o tomados por trasgos y atacados nada más notar su presencia), y serán observados con temor y recelo por las gentes de Valion y Cirinea.",
+     "Igualmente, las naciones orcas no gustan de la compañía de estos híbridos, aunque son más tolerantes con su existencia y ocasionalmente pueden aceptarlos en sus tribus. Incluso, se ha sabido que algún semiorco excepcionalmente dotado e inteligente ha terminado dirigiendo una horda orca."
+    ]
+   }
+  ]
+ },
+ "cronicas": {
+  "Asesino": [
+   {
+    "name": "Ataque furtivo",
+    "paras": [
+     "Los asesinos son capaces de asestar rápidos y certeros ataques sobre objetivos desprevenidos. Un posible objetivo puede ser consciente de la presencia del asesino, pero si no espera ser atacado, nuestro aventurero podrá realizar un ataque furtivo sobre el mismo. La víctima no tendrá derecho a una tirada de iniciativa hasta el siguiente asalto. El asesino que lleve a cabo un ataque furtivo gozará de un bonificador +2 para atacar y de un +4 al daño que produzca si el ataque tiene éxito. Es posible efectuar ataques furtivos con armas a distancia siempre que la víctima se encuentre a menos de diez metros del asesino. Tal y como se indica en la descripción de la clase, esta habilidad se ve afectada negativamente si el asesino viste una armadura que no figure en su lista de armaduras permitidas."
+    ]
+   },
+   {
+    "name": "Ataque letal",
+    "paras": [
+     "Si el asesino estudia a su víctima durante 3 asaltos o más y lleva a cabo un ataque furtivo exitoso, podrá matar a su víctima de manera instantánea. El intento de asesinato deberá llevarse a cabo en los 3 asaltos posteriores a los 3 asaltos de observación. Mientras observa a su víctima, el asesino podrá realizar otras acciones, pero deberá mantener la atención sobre su objetivo. Si la posible víctima detecta al asesino antes de que este lleve a cabo el ataque, el ataque letal no podrá efectuarse. La víctima de un intento de asesinato tiene derecho a una tirada de salvación de constitución (CON), en caso de fallar dicha tirada, morirá de manera instantánea. Si el intento de ataque letal falla porque el objetivo supera la tirada de salvación, no podrá hacerse otro ataque letal sobre el sujeto. Por el contrario, si el ataque letal no tiene éxito, pero pasa inadvertido para la víctima; o si el asesino no ataca a su objetivo en los 3 asaltos posteriores a los asaltos de observación, se podrá repetir el ataque letal, si bien solo tras volver a estudiar a la víctima durante otros 3 asaltos."
+    ]
+   },
+   {
+    "name": "Detectar punto débil (SAB)",
+    "paras": [
+     "Esta habilidad, ligada a la sabiduría del aventurero (SAB), permite a nuestro asesino detectar los puntos débiles de sus posibles víctimas. Gracias a su entrenamiento, experiencia y capacidades deductivas y de observación, el asesino, siempre que emplee 1d3 x 10 minutos espiando a su objetivo, logrará averiguar: los dados de golpe (DG) de la víctima, alineamiento, armas ocultas u objetos inusuales o mágicos presentes, así como sus gestos y maneras y otros detalles triviales que pudieran no ser relevantes en una observación normal menos concienzuda. El Narrador, según el nivel y las circunstancias de la criatura o personalidad observada de este modo, podrá imponer penalizaciones adicionales a la tirada. Esta habilidad no se ve mermada ni penalizada en el caso que nuestro asesino vista una armadura no adecuada para su clase."
+    ]
+   },
+   {
+    "name": "Disfraz (CAR)",
+    "paras": [
+     "Con una tirada exitosa de esta habilidad, el asesino habrá conseguido disfrazarse y hacerse pasar por otro individuo. Según el sujeto al que se quiera suplantar, será preciso cumplir determinados requisitos. Por ejemplo, si queremos pasar por un mendigo, necesitaremos algo de maquillaje y vestimentas adecuadas, así como 1d3 x 10 minutos para preparar el atuendo. Cuando pretendamos acometer la tarea de asemejarnos a un individuo en particular, precisaremos al menos 1 mes de preparación para intentar llevar a cabo la tarea, tiempo que ocuparemos en estudiar los gestos y maneras del individuo, su tono de voz, etcétera, así como la preparación de los ropajes y atrezo pertinentes. El Narrador deberá llevar a cabo la tirada de esta habilidad en secreto, para que el jugador desconozca si su intento ha tenido éxito o si, por el contrario, ha sido desenmascarado. El Narrador aplicará los siguientes penalizadores a la tirada: -2 si el asesino trata de emular a una persona del sexo opuesto, -2 si nuestro aventurero trata de hacerse pasar por un miembro de otra especie, y un -2 si la diferencia de edad con el sujeto a emular es de más de 10 años.",
+     "De todos modos, debemos hacer notar que un intento con éxito en el uso de esta habilidad no confundirá a un observador atento, dependiendo mucho de las circunstancias. Es decir, una tirada con éxito nos dirá que el asesino ha conseguido disfrazarse adecuadamente, lo suficiente para engañar a personas desprevenidas o inadvertidas. Si el observador al que tratamos de engañar es un conocido de la persona que se está intentando",
+     "emular, la tirada de la habilidad de disfraz tendrá un penalizador de -4. Si el observador es un estrecho amigo de la persona imitada, el penalizador será de -8. Y si el observador es la pareja o amante, la madre, padre o hermano de la persona que pretendemos imitar, la tirada se verá penalizada con un -12. De todos modos, como los casos en los que se puede aplicar esta tirada son tan variados, el Narrador podrá permitir al observador, según las circunstancias, una tirada de inteligencia (INT) para ver si logra desenmascarar a nuestro héroe."
+    ]
+   },
+   {
+    "name": "Envenenar (INT)",
+    "paras": [
+     "Un buen asesino puede identificar, fabricar y usar potentes venenos con una tirada exitosa de esta habilidad. No obstante, para fabricar venenos precisará de materiales alquímicos, ingredientes y un laboratorio. Debido a su familiaridad en el uso y mezcla de ingredientes venenosos, el asesino gozará de un bonificador de +1 a sus tiradas de salvación contra venenos a partir del nivel 3. En esta misma página ofrecemos una breve lista de venenos comunes empleados por los asesinos."
+    ]
+   },
+   {
+    "name": "Escalar (DES)",
+    "paras": [
+     "Esta extraordinaria habilidad permite que un asesino suba, baje o se mueva a través de una pendiente, pared o incluso un techo con agarraderas, ya sea de origen natural o artificial, que para otros aventureros sería imposible superar. El asesino puede desplazarse por estas superficies a la mitad de su movimiento normal. Una prueba de escalada fallida significa que el aventurero no avanza. Si se falla por 5 o más puntos, significa que el asesino resbala y cae desde su posición actual, sufriendo el daño estipulado para esa altura. Los asesinos no pueden llevar nada en sus manos mientras escalan. Un asesino no necesita hacer tiradas de característica para escalar o moverse a través de superficies que otros aventureros podrían superar con una tirada de característica. Los asesinos no pueden usar esta habilidad si visten una armadura inadecuada."
+    ]
+   },
+   {
+    "name": "Esconderse (DES)",
+    "paras": [
+     "Cuando el asesino emplee con éxito esta habilidad, logrará esconderse de tal manera que pasará inadvertido. Es más, podrá incluso moverse a la mitad de su rango normal de movimiento sin dejarse ver. No obstante, si supera la mitad de su rango normal de movimiento e intenta esconderse, sufrirá un penalizador -2 a la tirada. Es imposible esconderse",
+     "mientras se está corriendo. De todos modos, el asesino no podrá esconderse si está siendo observado. Si el sujeto que lo está vigilando dejara de observarlo momentáneamente, el asesino podría tratar de esconderse, siempre que hubiera un lugar donde hacerlo, según las circunstancias, con un penalizador de -10 ya que el asesino debe actuar con mucha premura. Obviamente, nuestro aventurero no podrá esconderse si no hay un sitio físicamente viable donde hacerlo. Un asesino puede esconderse perfectamente en las zonas en penumbra como si estuvieran en completa oscuridad.",
+     "Un asesino no puede emplear simultáneamente las habilidades de moverse en silencio y esconderse hasta que no alcance el nivel 3. A partir de ese nivel, sí podrá utilizar ambas habilidades, aunque deberá realizar una tirada de habilidad para cada una con un penalizador de -5, y siempre que no se mueva a más velocidad de un cuarto de su rango normal de movimiento. Huelga decir que la habilidad de esconderse se ve afectada negativamente si el asesino viste una armadura que no figure en su lista de armaduras permitidas."
+    ]
+   },
+   {
+    "name": "Escuchar (SAB)",
+    "paras": [
+     "El asesino puede escuchar ruidos apenas audibles para personas no entrenadas, incluso desde detrás de una puerta u otros obstáculos similares. De forma general, un éxito en esta tirada nos indicará que nuestro asesino ha detectado un ruido, por tenue que sea, en un radio de 10 metros. Si el asesino tratara de escuchar a través de una puerta, deberá estar adyacente a la misma. Escuchar a través de algo más grueso que una puerta normal, como un muro de piedra, implica un penalizador de -10 a la tirada. De todos modos, lo que escuche nuestro aventurero dependerá del criterio del Narrador. El asesino podrá intentar escuchar solo una vez por asalto. Esta habilidad se ve afectada por las penalizaciones por armadura inadecuada solo si la armadura incluye yelmo."
+    ]
+   },
+   {
+    "name": "Montar y desmontar trampas (INT)",
+    "paras": [
+     "Un asesino puede usar esta habilidad para localizar, montar o desmontar trampas. Cada uso requerirá una tirada, y solo se podrá realizar una tirada según las circunstancias. Por ejemplo, nuestro asesino logra localizar una trampa empleando esta habilidad. Una vez localizada, intenta desmontarla, efectuando una nueva tirada. El resultado de la misma es un fallo, así que nuestro aventurero no logra comprender el mecanismo que la acciona y no puede inutilizarlo. El asesino no podrá volver a tirar para desmontar la misma trampa, y es posible que, a discreción del Narrador, su intento fallido provoque la activación de la trampa, sufriendo sus efectos. Localizar una trampa en un lugar preciso, como el pomo de una puerta o su cerradura, llevará al menos 1 asalto. Detectar una trampa en una habitación de unos cuatro por cuatro metros supondrá al menos 1 turno de tiempo. Un resultado positivo en la tirada revelará la trampa más simple en un objeto o en el área inspeccionada, pues es posible que existan más trampas en el sitio u objeto. En ese caso, se requerirá una tirada de buscar trampas para cada posible trampa presente. El asesino también podrá detectar trampas mágicas, pero será mucho más complicado que hacerlo con las más mundanas. En este caso, y también en el caso de trampas mecánicas complejas, el Narrador puede ajustar el nivel de desafío (ND) o establecer penalizadores a las tiradas basándose en el nivel o dado de golpe de aquel que montó la trampa. En cualquier caso, será necesario que el asesino disponga de herramientas de ladrón para localizar o montar trampas. Generalmente, dependiendo de su naturaleza,",
+     "un asesino tardará 1d4 asaltos en desmontar una trampa. Para montar una trampa nueva, o volver a montar una ya disparada, será necesaria una tirada de habilidad, además de los materiales y herramientas precisas. Si el asesino vuelve a montar una trampa que antes había desmontado con éxito, disfrutará de un bonificador de +5 a su tirada.",
+     "Localizar una trampa no se verá afectado por la armadura que se porte, al contrario que el proceso de montar y desmontarlas, que sí se ve penalizado."
+    ]
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "paras": [
+     "El asesino es un individuo hábil, sigiloso, silente y metódico. Es capaz de moverse sin apenas producir ruido, tanto en el interior de edificios como al aire libre. De esta manera, nuestro aventurero podrá moverse a la mitad de su rango normal de movimiento de forma silenciosa. A mayor velocidad, el asesino sufrirá un penalizador de -5 a la tirada. Es prácticamente imposible moverse en silencio al correr o cargar, pues implica un penalizador de -20.",
+     "Moverse en silencio se verá afectado por la armadura que se porte, especialmente si se viste una armadura que no figure en la lista, algo que imposibilitará el uso de esta habilidad."
+    ]
+   }
+  ],
+  "Bárbaro": [
+   {
+    "name": "Aguante",
+    "paras": [
+     "Cuando un bárbaro alcanza el nivel 6, y gracias a sus extraordinarias facultades físicas, reciedumbre natural, vigor y empuje, puede persistir en el combate más allá de lo razonable. Una vez al día, cuando sus puntos de golpe se vean reducidos a un número en concreto: 12 puntos de golpe o menos para los niveles 6-9; 18 puntos de golpe o menos en los niveles 10-14; y 24 puntos de golpe o menos para los niveles 15 y posteriores; podrá activar esta habilidad. En ese momento, el bárbaro gana inmediatamente 12 puntos de golpe adicionales. Cualquier daño infligido posteriormente se restará primero de esos puntos de golpe extra. Esta capacidad permanece activa mientras continúe el combate. Una",
+     "vez finalizan los efectos de la habilidad, el aventurero pierde los puntos de golpe extra que aún conservara, quedando como mínimo a 1 PG si al restar dichos puntos extra el resultado fuese menor o igual a 0.",
+     "Esta resiliencia salvaje otorga al bárbaro otra capacidad única. Si el aventurero sufre un daño tal que ve sus puntos de golpe reducidos a 0 o menos, y siempre que no haya utilizado ya esta habilidad previamente ese día, su férrea determinación entrará en juego proporcionándole 12 puntos de golpe adicionales de manera inmediata. Si los puntos de golpe adicionales permiten al bárbaro conservar un total de puntos de golpe superior a 0, se mantendrá en pie y podrá seguir luchando. Sin embargo, nada podrá salvar a nuestro bárbaro si un ataque reduce sus puntos de golpe por debajo de -9."
+    ]
+   },
+   {
+    "name": "Alerta",
+    "paras": [
+     "Acostumbrados a permanecer largos periodos de tiempo en territorio salvaje y hostil, los bárbaros han desarrollado sus sentidos de tal modo que se mantienen en un constante estado de alerta. Gracias a ello, los bárbaros ganan un bonificador de +2 a sus tiradas de sorpresa cuando intentan sorprenderlos. Además, si son atacados por el flanco, el atacante no disfrutará de bonificadores. Y si el bárbaro es atacado por la espalda, el bonificador del atacante se reducirá a la mitad, incluso para ataques especiales como el ataque furtivo del asesino. Así, un asesino que use la habilidad de ataque furtivo contra nuestro bárbaro solo obtendrá un bonificador +2 en lugar del +4 habitual."
+    ]
+   },
+   {
+    "name": "Furia desatada",
+    "paras": [
+     "Una vez alcanzado el nivel 4, el bárbaro es capaz de entrar en un estado de furia desatada en el que su capacidad de ataque se ve reforzada y le permite atacar a múltiples enemigos a la vez. El bárbaro debe anunciar que empleará esta habilidad antes de atacar, y no puede retirarse antes de utilizarla. Únicamente se puede entrar en este estado una vez por encuentro y reemplaza a la acción de ataque normal. Una vez en uso, el bárbaro puede atacar a dos oponentes diferentes, siempre que ambos estén a un máximo de  metro y medio del bárbaro, y este les supere en nivel por el doble o más. Por ejemplo, dos guerreros de segundo nivel intentan saltar sobre nuestro bárbaro en un callejón; el bárbaro declara que usará su furia desatada, ganando un ataque contra cada uno de sus enemigos, siempre que él mismo sea al menos de nivel 4. El número de enemigos a los que se puede atacar aumenta a medida que el bárbaro sube de nivel. Así, al alcanzar el nivel 6 se podrá atacar a 3 oponentes, y al obtener el décimo nivel se podrá atacar a 4 oponentes, siendo este el número máximo posible."
+    ]
+   },
+   {
+    "name": "Instintos primitivos",
+    "paras": [
+     "Los bárbaros son capaces de recurrir a una fuerza que va más allá de lo físico, alimentada por instintos más cercanos a los de los animales que a los de los humanos. Esta habilidad solo se puede emplear si el bárbaro se lanza a la acción, ya sea al comienzo del asalto o como un último esfuerzo desesperado. Cualquier intento de huir, recular o si la acción se discute o medita, niega inmediatamente el uso de esta habilidad. El bárbaro gana un bonificador de +4 si la acción que quiere llevar a cabo implica una tirada de característica por fuerza (FUE), destreza (DES) o constitución (CON). El bárbaro no puede usar esta habilidad si lleva una armadura que pese más de 12 kilos. Hay que tener presente que nuestro bárbaro tampoco podrá utilizar la habilidad, incluso tratándose de un último esfuerzo, si huyó con antelación del desafío que ha terminado desencadenando la situación actual.",
+     "Los instintos primitivos del bárbaro también permiten que nuestro aventurero contenga la respiración durante un período de tiempo más largo de lo normal, corra largas distancias, y sobreviva más tiempo en temperaturas y condiciones climáticas extremas. Ninguna de estas capacidades requiere una tirada de característica. En cambio, tienen una duración limitada. Los bárbaros pueden contener la respiración durante un número de asaltos igual a su puntuación de constitución (CON). Y podrán sobrevivir en ambientes, temperaturas y condiciones climáticas extremas durante un día más de lo que podría hacerlo una persona normal. Por último, la gran resistencia de los bárbaros les permite correr largas distancias sin cansarse, pudiendo recorrer en un día el doble de la distancia habitual."
+    ]
+   },
+   {
+    "name": "Intimidar (CON)",
+    "paras": [
+     "Los bárbaros pueden proyectar una imagen bestial y aterradora. Ya sea por pura fuerza de voluntad o por sus maneras salvajes, son capaces de infundir miedo en sus oponentes mediante su sola presencia. Estando en combate, y tras una tirada de constitución (CON) exitosa por parte del bárbaro, cualquier criatura que no supere en nivel a nuestro aventurero sufrirá un -2 a todas sus tiradas, incluidas entre otras, las pruebas de iniciativa, ataque, daño y características. Esta penalización se aplica tan pronto como el bárbaro indique que usa la habilidad, lo que debe anunciarse antes de tirar por iniciativa. Intimidar tiene un área de efecto de 5 metros, y únicamente puede activarse una vez por combate. A nivel 1 un bárbaro puede intimidar a una criatura como máximo. El número total de criaturas afectadas aumenta con el nivel del bárbaro de la siguiente manera: hasta 2 criaturas a nivel 3, hasta 4 criaturas a nivel 6, hasta 8 criaturas a nivel 10 y hasta 16 criaturas a nivel 15. Una criatura intimidada se librará de los efectos de esta habilidad si es atacada por el bárbaro y este no logra acertar."
+    ]
+   },
+   {
+    "name": "Llamada ancestral",
+    "paras": [
+     "Al alcanzar el nivel 10, la reputación y el prestigio de un bárbaro le permiten reunir a otros en torno a su persona, e inspirarles para que luchen al máximo de su capacidad. Esta habilidad afecta a un número de blancos igual al doble del nivel del bárbaro, que deben ser a su vez de un nivel menor al de nuestro aventurero. Aquellos bajo los efectos de la habilidad incrementan sus puntos de golpe en tantos puntos como el máximo de su dado de golpe. Por ejemplo, un guerrero afectado por la llamada del bárbaro verá sus puntos de golpe aumentados en 10 puntos adicionales.",
+     "Los efectos de esta habilidad duran un día como máximo, o hasta que se completa una tarea específica, o mientras el Narrador lo estime oportuno. El bárbaro solo puede usar esta habilidad una vez por semana, y no pueden combinarse sus efectos con el uso de la misma habilidad por parte de otro bárbaro."
+    ]
+   },
+   {
+    "name": "Rastreador nato",
+    "paras": [
+     "Los bárbaros disfrutan de una capacidad natural para sobrevivir en entornos que otros humanos más civilizados no soportarían. Mediante esta habilidad pueden:",
+     "•\t Proveerse de alimento, agua y refugio, siempre que haya en las cercanías recursos disponibles. El bárbaro obtiene estos beneficios sin la necesidad de una tirada de característica, aunque tendrá que invertir 1d6 + 2 horas dedicadas a la caza, el forrajeo o la construcción de un refugio. Lo obtenido solamente sirve para proveer al bárbaro, a nadie más. naturales, siempre que los materiales necesarios estén disponibles. ro debe encontrarse a cielo abierto para poder hacerlo. natural sin la necesidad de realizar tiradas de característica, como por ejemplo un acantilado rocoso.",
+     "Tanto al trepar como al nadar, el bárbaro se desplaza a la mitad de su movimiento normal. Un bárbaro no puede escalar o nadar si viste una armadura que pese más de 12 kilos, y debe dejar de lado cualquier otro objeto que pese más de 10 kilos o que sea especialmente voluminoso."
+    ]
+   }
+  ],
+  "Bardo": [
+   {
+    "name": "Conocimiento de bardo (CAR)",
+    "paras": [
+     "Los bardos son maestros en obtener información escuchando con atención las narraciones y relatos de otras gentes, deslizando las preguntas apropiadas en el momento apropiado. Eso les permite realizar una tirada de característica de carisma (CAR) para determinar si pueden obtener información relevante acerca de personas importantes, objetos, artefactos o lugares legendarios. Esta tirada no revelará los poderes exactos de un objeto o artefacto mágico, pero si puede aportar pistas sobre sus posibles usos, trasfondo e historia. El empleo de esta habilidad también permite al bardo comprender parcialmente algunos lenguajes o dialectos locales, así como el canto de los ladrones y el lenguaje druídico. El Narrador debería establecer el nivel de desafío (ND) para la tirada dependiendo de si la información es:",
+     "•\t Información pública: es un tema conocido por la mayoría de la población local. •\t Información poco común: es un asunto conocido por unas pocas, aunque accesibles, fuentes. •\t Información muy poco difundida: es un asunto conocido por unos pocos muy difíciles de contactar. •\t Información prácticamente desconocida: solo en poder de unos pocos sabios y estudiosos."
+    ]
+   },
+   {
+    "name": "Exaltar (CAR)",
+    "paras": [
+     "Nuestro bardo, gracias a su arte musical y oratoria, es capaz de insuflar ánimo en sus compañeros, ayudándoles a superar su nivel habitual de eficacia. Es decir, con una tirada de habilidad exitosa, el bardo ayudará a que sus compañeros realicen satisfactoriamente sus tareas. Así pues, si la tirada tiene éxito, los aliados del bardo recibirán un bonificador de +2 a cualquier",
+     "acción que requiera una tirada de característica, incluyendo habilidades de clase y tiradas de salvación. Esta habilidad no afecta a las tiradas de ataque. Los aventureros deben poder ver y escuchar al bardo, y no pueden encontrarse a más de 20 metros del mismo. El bardo podrá hacer uso de esta habilidad tantas veces al día como su nivel de bardo, manteniendo sus efectos por un número de asaltos también igual a su nivel. Según el bardo gana experiencia, incrementará el bonificador, así al alcanzar el nivel 6 el modificador será +3, +4 a nivel 12 y +5 a nivel 18."
+    ]
+   },
+   {
+    "name": "Fascinar",
+    "paras": [
+     "Gracias a su gran carisma y talento artístico, a partir de nivel 4 los bardos pueden fascinar a una persona o monstruo. Para caer fascinada, la criatura tiene que ver y escuchar al bardo, y viceversa. Cualquier distracción, como un combate, penalizará el éxito de la habilidad. Los bardos podrán emplear esta habilidad hasta tres veces al día, manteniendo sus efectos un número de asaltos igual a su nivel de bardo. La víctima tendrá derecho a una tirada de salvación de carisma (CAR) para evitar los efectos de esta habilidad. Si la tirada falla, la criatura tomará asiento y escuchará, arrobada y en calma, la canción o relato del bardo. Mientras utilice esta habilidad, el bardo debe mantener la concentración, como si estuviera lanzado un hechizo. Mientras la víctima se mantenga en estado de fascinación, sufrirá un penalizador de -4 a sus tiradas de salvación y de -5 a su armadura. Aunque cualquier amenaza evidente que se le presente, como alguien desenvainando su espada o lanzando un conjuro, romperá el encantamiento. Si la criatura tiene éxito en su tirada de salvación, el bardo no podrá intentar fascinarla de nuevo hasta transcurridas 24 horas.",
+     "Según el poder del bardo se acrecienta, la potencia del encantamiento se fortalece, permitiendo a nuestro aventurero sugestionar a su víctima. A nivel 5 el bardo podrá hechizar a una persona previamente fascinada, con efectos similares al hechizo del mismo nombre de magia arcana, gracias a un uso exitoso de la habilidad. A nivel 8 el bardo podrá sugestionar a una persona ya fascinada como si le hubiera lanzado el hechizo de sugestión. A nivel 12, el bardo podrá causar el efecto de un conjuro de antipatía/simpatía en un sujeto fascinado. Y a nivel 18, el bardo podrá aplicar los efectos de un conjuro de sugestión de masas en varias criaturas fascinadas previamente. En cada caso, las criaturas tendrán derecho a una tirada de salvación. De igual modo, según avanzamos de nivel con nuestro bardo, el número de criaturas que se verán afectadas por esta habilidad se incrementa. Un bardo podrá fascinar a un número de individuos iguales a su nivel -2, así, por ejemplo, un bardo de nivel 6 podrá fascinar a 4 criaturas."
+    ]
+   },
+   {
+    "name": "Infundir valor",
+    "paras": [
+     "Llegados a nivel 9, los bardos son capaces de infundir grandeza en el espíritu de otros individuos. Por cada dos niveles por encima del noveno, el bardo podrá usar esta habilidad en una criatura adicional. Mediante su canto y música, siempre que el bardo y el objetivo anden próximos, el uno a la vista del otro y a no más de 10 metros, el blanco afectado ganará puntos de vida adicionales y bonificadores al ataque mientras el bardo mantenga su canto. Este efecto tiene una duración de un turno (1 minuto), incrementándose la duración en 1 asalto (10 segundos) por cada nivel por encima del noveno que posea nuestro bardo. La criatura afectada ganará un bonificador de +2 a todas sus tiradas de ataque, y puntos de golpe adicionales equivalentes a 2 de sus dados de golpe. Por ejemplo, un bárbaro con su dado de golpe de d12, ganaría 2d12 puntos de golpe adicionales, incluyendo el bonificador de constitución (CON) si lo hubiera."
+    ]
+   },
+   {
+    "name": "Leer lenguajes antiguos y/o arcanos (INT)",
+    "paras": [
+     "Debido a su afán lector, sus viajes y diversos conocimientos, los bardos son capaces de reconocer y leer muchos lenguajes, algunos de ellos antiguos y olvidados o de naturaleza arcana. Nuestro bardo tardará al menos 10 turnos (10 minutos) en estudiar cada página del documento que está tratando de leer. Solo podrá realizarse una tirada de esta habilidad por texto. Gracias al uso de esta habilidad, el bardo es capaz también de leer, y usar después, pergaminos como podría un mago o un ilusionista, pero con un penalizador de -10 en la tirada. En ningún caso se puede utilizar esta habilidad para descifrar pergaminos de magia divina."
+    ]
+   }
+  ],
+  "Caballero": [
+   {
+    "name": "Código y medida del caballero recto y honorable",
+    "paras": [
+     "Coraje: huir con miedo de una batalla o de un enfrentamiento que podría ganarse es deshonroso y grosero. Mientras quede alguna esperanza, el caballero está obligado a luchar hasta la victoria final o la muerte. Sin embargo, el valor debe estar guiado por la sabiduría y la verdad. Los intereses personales nunca deben anteponerse al servicio a la causa. Un caballero siempre busca honrar los ideales de la caballería y se enfrenta a la muerte con valor.",
+     "Defensa: un caballero debe defender al señor, la tierra, la familia y todos aquellos que dependen del caballero, o todos aquellos considerados dignos de su protección. Sacrificarse por cualquiera de ellos se considera una muerte noble y digna.",
+     "Discreción: un caballero es discreto en sus asuntos. La calumnia nunca está justificada, y lo que no se ve ni se escucha por uno mismo no debe repetirse. Un caballero no debe degradar a los demás, chismorrear, difundir mentiras maliciosas o calumniar. Incluso los enemigos deben ser tratados con respeto.",
+     "Excelencia: un caballero debe esforzarse por alcanzar la excelencia en todo, ya sea en el arte de la guerra o en las artes más sutiles de la corte. La excelencia está marcada por el compromiso, el celo, la actitud y la conducta.",
+     "Fe: los caballeros deben tener fe en sus creencias, porque solo la fe proporciona valor y lealtad. La fe de un caballero proporciona un escudo contra la insidia de la desesperación.",
+     "Honor: un caballero debe ser honesto al tratar con los demás y ser rápido en remediar o restituir la injusticia. Cumple su palabra y sus compromisos, y busca lograr hazañas para honrar a su señor y a la caballería. Un caballero no atacará a un enemigo desarmado ni a uno que pida clemencia.",
+     "Humildad: un caballero valora las contribuciones de los demás, así como sus actos de valía. Contar las hazañas de otros glorifica a la caballería. Es impropio que los caballeros se jacten de sus propias hazañas, porque la fama de un caballero, si es verdaderamente merecida, será contada por sus compañeros. Solamente los débiles e inseguros pregonan sus propios logros.",
+     "Justicia: un caballero debe buscar el camino de la ley, libre de prejuicios e intereses personales. Un caballero se esfuerza por castigar al culpable, mientras recuerda que la justicia sin misericordia puede ser injusta en sí misma. Un caballero trata a los demás con equidad y honestidad, y media en las disputas sin buscar el beneficio personal.",
+     "Generosidad: se espera que un caballero sea lo más desinteresado posible. Debe estar dispuesto a brindar ayuda a amigos y aliados, e incluso a otros caballeros, sin pensar en el pago, ya que las acciones generosas siempre acaban beneficiando al hacedor de alguna forma.",
+     "Lealtad: la palabra del caballero es una promesa inquebrantable, salvo si la otra parte lo rompe con anterioridad o es deshonesta. Un caballero debe ser inquebrantable en su compromiso con el señor y la tierra, la familia y la fe, el código y los ideales. Un caballero atesora como sagrada cualquier confianza que le sea otorgada.",
+     "Nobleza: un caballero busca la grandeza defendiendo las virtudes de la caballería, aunque sabe que la perfección es imposible. Sin embargo, solo intentando alcanzar la perfección, se puede lograr la excelencia de carácter y espíritu."
+    ]
+   },
+   {
+    "name": "Inspirar coraje",
+    "paras": [
+     "La mera presencia del caballero en el campo de batalla es capaz de infundir coraje en sus compañeros de armas. Tanto es así que todos sus compañeros ganan un bonificador a la tirada de ataque equivalente al modificador de carisma (CAR) del caballero. Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles tenga el caballero. El número de blancos que se verán afectados por esta habilidad se incrementa según el caballero sube de nivel. A primer nivel podrá afectar hasta a 12 individuos, incrementándose a 25 a tercer nivel, a 50 a nivel 5, 250 a nivel 7, 1.000 a nivel 9, 5.000 a nivel 12 y 20.000 a nivel 16. Esta habilidad no puede emplearse en conjunción con arrojo o desmoralizar."
+    ]
+   },
+   {
+    "name": "Arrojo",
+    "paras": [
+     "A nivel 3, la valentía y denuedo del caballero ante el peligro infunden valor a sus compañeros y seguidores. Cualquier camarada de armas a menos de 10 metros del caballero gana un bonificador de +1 a las tiradas de salvación de fuerza (FUE), constitución (CON), destreza (DES) e inteligencia (INT), y un bonificador +2 a las tiradas de salvación de sabiduría (SAB) y carisma (CAR). Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles tenga el caballero. Sin embargo, no puede utilizarse en conjunción con inspirar coraje o desmoralizar."
+    ]
+   },
+   {
+    "name": "Desmoralizar",
+    "paras": [
+     "A nivel 5, el caballero causa miedo y congoja en sus enemigos. Los enemigos próximos a enfrentarse al caballero sufrirán un penalizador de -4 a sus tiradas de carisma (CAR). Adicionalmente, los enemigos deberán realizar una tirada de salvación contra miedo con un penalizador de -4, si fallan serán penalizados con un -1 a todas sus tiradas de ataque. Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles del caballero. El número de criaturas afectadas también dependerá del nivel del caballero. Así pues, a nivel 5 podrá afectar a 25 individuos, a 100 a nivel 7, a 250 a nivel 9, a 1.000 a nivel 12 y a 5.000 a nivel 16. Esta habilidad no puede emplearse en conjunción con inspirar coraje o arrojo."
+    ]
+   },
+   {
+    "name": "Dominio del campo de batalla",
+    "paras": [
+     "A nivel 8 el caballero puede utilizar esta habilidad una vez al día para obtener los mismos beneficios que si empleara a la vez sus habilidades de desmoralizar, arrojo e inspirar coraje durante el mismo asalto."
+    ]
+   },
+   {
+    "name": "Llamada a las armas",
+    "paras": [
+     "Una vez alcanzado el nivel 10, el caballero habrá alcanzado tal fama que comenzará a atraer seguidores. Siempre que consiga establecerse en un castillo o fortaleza, el caballero atraerá 2d10 seguidores de nivel 0 cada mes. Por cada 40 seguidores atraídos, aparecerá un caballero de nivel 1. Cuando se hayan sumado a la hueste de nuestro héroe más de 80 seguidores, aparecerá un caballero de nivel 5 dispuesto a unirse a la tropa, y así sucesivamente mientras el caballero pueda mantener a sus huestes (otro caballero de nivel 1 al alcanzar los 120 seguidores, otro caballero de nivel 5 al alcanzar los 160 seguidores, etc.). Los seguidores de nivel 0 requieren 2 monedas de oro al mes; mientras que los caballeros de primer nivel precisarán 100 monedas de oro y los de quinto nivel 500 (100 monedas de oro adicionales por cada nivel)"
+    ]
+   },
+   {
+    "name": "Montura de caballero",
+    "paras": [
+     "Poseer una montura digna es crucial para la posición y el estatus de un caballero. Además de su dinero inicial, los caballeros comienzan a jugar con un caballo de monta completamente equipado (silla, manta, alforjas, bocado y brida, arnés, herraduras y comida). Estas monturas son más resistentes que la mayoría, por lo que poseen 2d8+2 puntos de golpe. Un caballo de monta no está entrenado para el combate, por lo que nuestro caballero tendrá algunas dificultades para luchar desde esta montura (ver combate montado).",
+     "Caballo de monta: DG 2d8+2, CA 13, MV 20m, Salvación: F, Ataques: coz 1d4+1."
+    ]
+   },
+   {
+    "name": "Jinete experto (DES)",
+    "paras": [
+     "Adicionalmente, y gracias a su entrenamiento en tácticas de caballería y su pericia a lomos de una montura, el caballero no precisará realizar tiradas de característica para evitar penalizadores por: combatir desde su corcel, saltar obstáculos, maniobrar, montar o desmontar en situaciones adversas, mantenerse a lomos del caballo cuando se encabrite o dirigir al mismo sin las riendas valiéndose solo de sus rodillas. Los caballeros pueden determinar las fortalezas y debilidades de una montura y, en general, pueden determinar el caballo más fuerte, más rápido o más completo",
+     "de un grupo. Al luchar desde una montura entrenada para la guerra (tanto un caballo de guerra ligero como pesado), un caballero puede hacer que su montura ataque y, además, efectuar su propio ataque normalmente.",
+     "Por último, con una tirada exitosa, y renunciando a cualquier ataque u otra acción, los caballeros pueden realizar una de las siguientes acciones por asalto:",
+     "• Cubrirse: un caballero puede pegarse al costado de su montura para usarla como protección (cobertura de 3/4), ganando una bonificación de +6 a su CA contra aquellos que le ataquen desde el lado opuesto del caballo. El caballero no puede atacar ni sostener nada mientras emplea esta maniobra. ofrezca la máxima cobertura al caballero sin negar a la montura su capacidad para esquivar golpes. Esta maniobra otorga una bonificación de +4 a la CA del caballero y de +2 a la CA de la montura. • Amortiguar la caída: un caballero puede evitar el daño al caer de su montura rodando hacia un lado o saltando, incluso si es la propia montura la que se cae. El caballero recibe 1d6 puntos de daño si falla la tirada de característica. • Saltar: el caballero puede hacer que su montura salte obstáculos interpuestos en su camino mientras avanza. Dichos obstáculos no pueden superar los 2/3 de la altura del caballo. • Cargar: los caballeros están bien entrenados en el uso de la lanza. Por ello, cuando luchan desde una montura y cargan, los caballeros infligen el triple de daño si lo-"
+    ]
+   }
+  ],
+  "Clérigo": [
+   {
+    "name": "Conjuros divinos",
+    "paras": [
+     "El clérigo puede canalizar la energía divina y transformarla en conjuros, capaces de provocar muchos y muy diversos efectos. Los conjuros a los que el clérigo puede acceder están descritos más adelante en este manual. El clérigo puede",
+     "lanzar un número determinado de conjuros según su nivel, como podemos comprobar en la tabla de progresión de conjuros de clérigo y druida, que encontrarás más abajo.",
+     "Además de esto, dependiendo del bonificador de sabiduría (SAB) que posea el clérigo, recibirá conjuros adicionales. Así pues, si tiene sabiduría 13-15 recibirá un conjuro de nivel 1 extra. Si la puntuación de sabiduría es de 16 o 17 se verá gratificado con un hechizo extra de nivel 2, además de lo referido anteriormente. Y si la sabiduría del clérigo es de 18 o 19 obtendrá un sortilegio adicional de nivel 3, además de los conjuros extras señalados previamente. Los conjuros extra se ganan cuando el clérigo puede lanzar el primer conjuro de ese nivel."
+    ]
+   },
+   {
+    "name": "Expulsar muertos vivientes (SAB)",
+    "paras": [
+     "Los clérigos de Crónicas de la Marca del Este tienen el poder de expulsar a los muertos vivientes. Para expulsar a los muertos, el clérigo debe declarar que usará esta habilidad, elegir un grupo del mismo tipo de criaturas y realizar una tirada de característica de sabiduría (SAB) contra un ND igual a 12 más los dados de golpe del tipo de criatura objetivo. El uso de esta habilidad es una acción especial que dura todo un asalto y reemplaza a la acción de ataque con arma del clérigo. Por tanto, el clérigo solo puede intentar expulsar a un grupo de criaturas por asalto. De esta forma, si se enfrenta a unos cuantos zombis de 2 dados de golpe y unos esqueletos de 4, en un mismo asalto puede elegir tratar de expulsar a los zombis con un ND de 14 o a los esqueletos con ND 16, pero no a ambos. En el siguiente asalto podrá elegir tratar de expulsar al otro grupo.",
+     "La habilidad tiene un alcance máximo de 20 metros y el número de criaturas afectadas dependerá de su carisma (CAR), pues es la fuerza de voluntad del clérigo la que le permite canalizar la energía divina. El número de muertos vivientes afectados será de 1d12 más el bonificador de carisma (CAR).",
+     "Si el nivel del clérigo supera en cinco niveles a los dados de golpe de los muertos vivientes, estos serán destruidos en lugar de simplemente repelidos. Si los supera en diez niveles, el número de criaturas destruidas es el máximo posible, esto es, 12 más el bonificador de carisma. Si la tirada es un fallo, el clérigo no podrá tratar de expulsar a esas criaturas en particular hasta transcurridas 24 horas, aunque sí podría expulsar a otro grupo del mismo tipo de criaturas en un encuentro posterior.",
+     "Los muertos vivientes afectados huyen durante 10 asaltos a su rango de movimiento máximo. Si no pueden huir, quedan acobardados, otorgando una bonificación de +2 a todos los ataques contra ellos. Si el clérigo se acerca a 3 metros o ataca a un muerto viviente expulsado, los efectos de esta habilidad se interrumpen y la criatura atacará. Sin embargo, otros aventureros sí pueden atacar a una criatura acobardada sin interrumpir los efectos de la expulsión.",
+     "Los clérigos malignos no pueden expulsar muertos vivientes, a cambio pueden tratar de controlarlos. También pueden intentar repeler a los paladines siguiendo las reglas antes descritas. Para controlar muertos vivientes, el clérigo debe ser superior en 5 niveles a los dados de golpe del tipo de criatura seleccionada. Si la tirada tiene éxito, 1d12 criaturas pasan a estar bajo su control permanente hasta que el clérigo las libere.",
+     "Dar una orden cuenta como una acción de asalto completo. El clérigo maligno solo puede mantener controladas tantas criaturas como su nivel por cinco en dados de golpe totales. Así, por ejemplo, un clérigo maligno de nivel 7 podría controlar hasta 17 zombis de 2 dados de golpe."
+    ]
+   }
+  ],
+  "Druida": [
+   {
+    "name": "Conjuros divinos",
+    "paras": [
+     "El druida puede canalizar la energía divina y transformarla en conjuros, capaces de provocar muchos y muy diversos efectos. Los conjuros a los que el druida puede acceder están descritos más adelante en este manual. El druida puede lanzar un número determinado de conjuros según su nivel, para lo que siguen la misma tabla que los clérigos.",
+     "Además, dependiendo del bonificador de sabiduría (SAB) que posea el druida, recibirá conjuros adicionales. Así pues, con una sabiduría de 13-15 recibirá un conjuro de nivel 1 extra. Si la puntuación de sabiduría es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la sabiduría del druida es de 18 o 19, además de lo anterior, obtendrá un sortilegio adicional de nivel 3. Como los clérigos, los conjuros extra se ganan cuando el druida obtiene la capacidad, según la tabla de progresión, para lanzar conjuros de ese nivel en particular."
+    ]
+   },
+   {
+    "name": "Conocimiento de la naturaleza (SAB)",
+    "paras": [
+     "Los druidas poseen un exhaustivo y profundo conocimiento del medio natural, por ello pueden identificar sin mayor dificultad cualquier especie de flora y fauna presente en el entorno natural donde desarrolle su actividad: especie, cualidades especiales, etc. En otros entornos con los que esté menos familiarizado, el druida deberá realizar una tirada de sabiduría (SAB). Gracias a esta habilidad, el druida puede determinar si una planta o una fuente de agua es buena para comer o beber. Y también puede encontrar alimento en el entorno sin dificultad, amén de refugio. Si el druida desea encontrar sustento para otros además de para él, necesita invertir al menos 6 horas forrajeando y cazando. Este uso le permitirá mantener a 2d4 compañeros durante un día. El druida puede repetir el proceso hasta tres veces al día, si bien en el último intento solo podrá lograr sustento para 1d4 compañeros como máximo."
+    ]
+   },
+   {
+    "name": "Forma salvaje",
+    "paras": [
+     "A partir de nivel 6, el druida adquiere la facultad de transformarse en un animal pequeño o mediano (desde un ratón, a un lince, o un águila, tal vez un tejón o un lobo, quizás un puma, etcétera) una vez al día. Esta habilidad funciona de forma semejante al conjuro de polimorfar. Cuando el druida usa esta habilidad recupera 1d4 puntos de golpe. El druida debe elegir en qué animal se transformará, y solo podrá transformarse en dicho animal. Al alcanzar el nivel 7 y el 8, el druida podrá escoger otro animal adicional en el que poder transformarse. Una vez alcance el nivel 12, podrá escoger convertirse en una versión más grande de cualquiera de sus formas anteriores. Cuando lleva a cabo esta acción, recupera 5d8 puntos de golpe. Sin embargo, sigue pudiendo convertirse en animal (cualquiera de las formas disponibles) una sola vez al día. Al llegar a nivel 15, podrá transformarse dos veces al día. Y al alcanzar el nivel 18, podrá transformarse hasta tres veces."
+    ]
+   },
+   {
+    "name": "Lenguaje druídico",
+    "paras": [
+     "Los druidas hablan su propio idioma druídico, el cual tienen prohibido enseñar a cualquier otro que no sea un druida. Si el druida tiene una inteligencia lo suficientemente alta para ganar lenguajes adicionales, puede elegirlos de entre los siguientes: centauro, dracónico, dríada (idioma de hadas y",
+     "espíritus de la naturaleza, como nixies, sprites, árboles, etc.), élfico, enano, gnomo o saurial (lenguaje de los hombres saurio), siempre a discreción del Narrador."
+    ]
+   },
+   {
+    "name": "Resistencia a los elementos",
+    "paras": [
+     "Al alcanzar el nivel 2, el druida gana un bonificador de +2 a sus tiradas de salvación contra ataques basados en los elementos, como fuego, agua, tierra, aire, frío e incluso el rayo."
+    ]
+   },
+   {
+    "name": "Zancada de la floresta",
+    "paras": [
+     "Una vez alcanzado el nivel 3, nuestro druida es capaz de caminar entre la más densa floresta, incluyendo el tupido ramaje de arbustos y zarzales, así como boscaje enramado, sin apenas dificultad, a su rango de movimiento máximo y sin sufrir daño. De igual manera, el druida, cuando marcha por el bosque o en el entorno natural, no deja huella, y es casi imposible seguir su rastro."
+    ]
+   }
+  ],
+  "Explorador": [
+   {
+    "name": "Camuflaje (DES)",
+    "paras": [
+     "Los exploradores pueden mimetizarse con el entorno, esconderse y ocultarse con gran pericia, aprovechando la naturaleza circundante. Con una tirada exitosa de destreza (DES) pueden hacerlo tan bien que pasarán inadvertidos para la mayoría de transeúntes. Sin embargo, un explorador no podrá poner en uso sus habilidades de camuflaje y moverse en silencio a la par hasta que no alcance el nivel 5. A partir de ese nivel podrá hacerlo, pero precisará una tirada de característica para ambas habilidades con un penalizador de -5, y reduciéndose su rango de movimiento a un cuarto. Los exploradores no pueden camuflarse con éxito mientras están siendo observados. Sin embargo, si el observador se despista por unos segundos, nuestro aventurero podrá intentar camuflarse y esconderse con un penalizador de -10 debido a la premura en la acción. El uso de cualquier armadura que no esté presente en la lista de armaduras permitidas imposibilita el empleo de esta habilidad."
+    ]
+   },
+   {
+    "name": "Enemigo usual",
+    "paras": [
+     "Una vez alcanzado el nivel 6, nuestro explorador podrá escoger un enemigo con el que esté muy familiarizado, para así obtener bonificadores cuando pelee contra el mismo. El Narrador debería velar para que el jugador seleccione una criatura consistente con el trasfondo y pasado del explorador. No tiene mucho sentido que el aventurero pudiera escoger una criatura con la que apenas haya combatido, bien por no ser habitual en el entorno donde el explorador ha desarrollado la mayor parte su actividad o por cualquier otro motivo.",
+     "Cuando el explorador combate contra su enemigo usual, dada su dilatada experiencia en refriegas y escaramuzas contra dicha criatura, obtiene un +2 a la tirada de ataque. También recibe un +2 a su CA. De igual modo, nuestro explorador obtiene un bonificador de +2 a las tiradas para rastrear a su enemigo usual. El explorador también será capaz de neutralizar venenos habituales usados por su enemigo seleccionado, ya sean estos manufacturados o de origen natural, a través de su habilidad de neutralizar venenos.",
+     "El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras de esta clase de aventurero imposibilita el uso de la habilidad."
+    ]
+   },
+   {
+    "name": "Escalar (DES)",
+    "paras": [
+     "Con esta habilidad, los exploradores pueden superar y escalar pendientes o paredes naturales típicas, como cuestas empinadas o laderas rocosas. No se necesita una tirada de característica para esto.",
+     "Además, esta extraordinaria habilidad permite a un explorador subir, bajar o superar una pendiente natural peligrosa o una pared que otros encontrarían imposible de escalar. Al hacerlo, nuestro explorador se mueve a la mitad de su rango de movimiento habitual. Una tirada de característica fallida significa que el aventurero no avanza en absoluto. Si el fallo es por 5 o más puntos, el aventurero se cae desde la altura actual y debe sufrir el daño habitual por caída.",
+     "En todos los usos de esta habilidad, no está permitido llevar nada en las manos mientras se escala. Además, la habilidad no se puede usar si se viste una armadura diferente a las listadas como habituales."
+    ]
+   },
+   {
+    "name": "Maestría en combate",
+    "paras": [
+     "Gracias a su entrenamiento y las rudas condiciones en las que desarrollan su actividad, mayoritariamente al aire libre y en entornos salvajes hostiles, los exploradores poseen facultades marciales muy notables. Cuando lucha contra criaturas humanoides (como hobgoblins, goblins, orcos, gnolls, kobolds y demás) o gigantes (gigantes, ogros, cíclopes), los exploradores causan daño extra a razón de un +1 por nivel. Por ejemplo, un explorador de nivel 7 causará 7 puntos de daño adicionales. El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras para esta clase de aventurero negará el uso de esta habilidad."
+    ]
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "paras": [
+     "El explorador es un individuo dotado y habilidoso. Es capaz de moverse sin apenas producir ruido al aire libre con una tirada exitosa de esta habilidad. Nuestro aventurero podrá moverse hasta la mitad de su rango de movimiento normal sin penalizadores. A mayor velocidad, el explorador sufrirá un penalizador -5 a la tirada. Es prácticamente imposible moverse en silencio al correr o cargar, ya que deberá tirar con un -20 de penalizador.",
+     "Si se viste una armadura que no figura en la lista de las habituales, no se podrá usar esta habilidad. Moverse en silencio también cuenta con restricciones adicionales si se trata de usar junto a camuflaje, tal y como se recoge en la explicación de esta última habilidad."
+    ]
+   },
+   {
+    "name": "Neutralizar venenos (SAB)",
+    "paras": [
+     "Dada su experiencia en la naturaleza, el explorador se ha visto expuesto a muchas sustancias venenosas, bien de plantas o de animales que comparten con él su medio natural. Es por ello que conocen cómo aplicar remedios naturales para anular sus efectos o bien enlentecer los mismos. Esta habilidad solo puede ser empleada con venenos de origen natural, propios del entorno donde se desenvuelve nuestro explorador, y no con sustancias alquímicas o venenos mágicos (salvo los utilizados por su enemigo usual).",
+     "Cuando el explorador consigue una tirada exitosa con esta habilidad, retrasa temporalmente los efectos de la sustancia en la víctima una hora por nivel del explorador. Esto no cura ningún daño que ya haya producido la toxina. Se requiere al menos un asalto para conseguir diferir los efectos del veneno y el explorador solo dispondrá de un intento. Si la tirada de neutralizar venenos superara el nivel de desafío (ND) requerido por 6 o más puntos, nuestro aventurero habrá conseguido neutralizar el veneno. Aunque todo el daño ya producido no se revierte, algunos efectos secundarios nocivos, o todo ellos, a discreción del Narrador, si pueden eliminarse."
+    ]
+   },
+   {
+    "name": "Rastrear (SAB)",
+    "paras": [
+     "Un explorador puede seguir con éxito cualquier rastro discernible en campo abierto. Con una tirada de sabiduría (SAB) exitosa, nuestro explorador podrá encontrar y seguir el rastro de una criatura o grupo durante 5 horas. También podrá determinar las características básicas del blanco, como su número aproximado o el tipo de criatura (humanoide, animal, gigante, planta o distinto a los anteriores). Por último, un explorador puede ocultar rastros con el mismo nivel de habilidad.",
+     "Hay que recordar que el explotador obtiene un bonificador de +2 para rastrear a su enemigo usual. El Narrador puede establecer penalizadores o bonificadores adicionales según las circunstancias. Por ejemplo, es más fácil seguir el rastro de un gigante que el de un kobold, y es más complicado seguir un rastro con algunos días de antigüedad que uno más reciente.",
+     "Una vez alcanzado el nivel 3, el explorador, al encontrarse con un rastro, podrá determinar información adicional, como si el blanco se encuentra herido, sobrecargado, cansado, o incluso que",
+     "tipo de armadura lleva o si hay algún lanzador de conjuros en el grupo. Al alcanzar el nivel 5 podrá identificar con bastante certeza a qué criatura exacta pertenece el rastro, sobre todo si se trata de animales o monstruos habituales en su entorno más familiar, aunque la información exacta obtenida queda a discreción del Narrador."
+    ]
+   },
+   {
+    "name": "Supervivencia (SAB)",
+    "paras": [
+     "El explorador está acostumbrado a subsistir en la naturaleza, sobreviviendo por sí solo durante dilatados periodos de tiempo. Como resultado, podrá ubicar siempre el norte y desenvolverse con facilidad en la naturaleza. También será capaz de proveerse de comida y refugio sin dificultad y sin precisar una tirada de característica, tanto para él como para un grupo de 2d4 compañeros, aunque deberá invertir 8 horas en forrajear y cazar para lograrlo.",
+     "Si desea avituallar a un número mayor de aliados, necesitará invertir otras 8 horas y pasar con éxito una tirada de sabiduría (SAB). En ese caso logrará sustento para 2d4 compañeros adicionales. El explorador no puede invertir más de 16 horas en el uso de esta habilidad."
+    ]
+   },
+   {
+    "name": "Trampero (SAB)",
+    "paras": [
+     "Los exploradores son duchos en el montaje, detección y uso de trampas en la naturaleza. Al pasar a menos de diez metros de una trampa mundana, el explorador tiene derecho a realizar una tirada de sabiduría para descubrirla. Si está buscando trampas activamente a campo abierto, cuenta con un bonificador de +2 a la tirada. Cuesta al menos un asalto detectar una trampa en un área de 2 x 2 metros, y todo un turno (1 minuto) para hacer lo propio en un área de unos 10 x 10 metros. No es posible detectar trampas mágicas mediante esta habilidad.",
+     "Nuestro explorador también podrá montar trampas; trampas sencillas, empero, nada de complejas trampas mecánicas. Así pues, con una tirada satisfactoria, el explorador podrá montar una trampa de hoyo o de lazo para emboscar a una posible presa que no exceda de tamaño medio. Una trampa de pozo puede causar 1d4 puntos de daño, más aún si colocan estacas en ella, que pueden emponzoñarse incluso. El explorador también puede desactivar este mismo tipo de trampas sencillas sin necesidad de tirada alguna."
+    ]
+   }
+  ],
+  "Guerrero": [
+   {
+    "name": "Ataque extra",
+    "paras": [
+     "Cuando alcanzan el nivel 10, los guerreros tienen derecho a realizar un ataque adicional cada asalto. Esta habilidad no se apila con los ataques extra ganados gracias a la habilidad maestría en combate. Si durante un combate pueden usarse",
+     "ambas habilidades, el jugador debe elegir cuál desea emplear en cada asalto. Este ataque extra puede efectuarse con armas cuerpo a cuerpo o a distancia."
+    ]
+   },
+   {
+    "name": "Especialización en armas",
+    "paras": [
+     "Ya en primer nivel, el guerrero puede escoger de entre todas las existentes un arma en la que especializarse, incluyendo armas a distancia. Una vez seleccionada la misma, no podrá cambiarse. En niveles de 1 a 6, y siempre que se emplee el arma elegida, se obtendrá un bonificador de +1 a la tirada de ataque y al daño. A partir de nivel 7, este bonificador, tanto para atacar como al daño se incrementa a +2."
+    ]
+   },
+   {
+    "name": "Maestría en combate",
+    "paras": [
+     "Una vez alcancemos el nivel 4 con nuestro guerrero, ganaremos un ataque extra con cualquier arma siempre que nos enfrentemos a enemigos de 1 dado de golpe o de nivel 1, y todos los ataques posibles los hagamos contra ellos. Además, el guerrero puede hacer un ataque extra adicional cada cuatro niveles a partir de ese momento, siempre que cumplamos el requisito anterior. Así pues, por ejemplo, al llegar a nivel 8 nuestro guerrero tendrá derecho a dos ataques de maestría en combate contra criaturas de 1 DG, y a nivel 12 ya tendrá derecho a realizar un total de tres ataques adicionales. Esta habilidad no puede combinarse con la habilidad de ataque extra."
+    ]
+   }
+  ],
+  "Ilusionista": [
+   {
+    "name": "Conjuros arcanos",
+    "paras": [
+     "Al igual que los magos, los ilusionistas requieren de un libro de conjuros para anotar todos los hechizos que conocen. Pueden transcribir una gran cantidad de conjuros en su libro, aunque solo pueden lanzar al día los que sean capaces de memorizar con arreglo a su nivel de aventurero, como se recoge en la tabla de progresión de conjuros de ilusionista. Adicionalmente, y gracias a su bonificador de inteligencia (INT), el ilusionista puede recibir conjuros extra. Así pues, si tienen inteligencia 13-15 recibirá un conjuro extra de nivel 1. Si la puntuación de inteligencia es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la inteligencia del ilusionista es de 18 o 19, además de lo anterior, obtendrá un conjuro adicional de nivel 3. Cada uno de estos conjuros se obtienen en el momento en el que el ilusionista gana acceso a conjuros de ese nivel.",
+     "Tal y como se indica en la sección de conjuros iniciales del capítulo 8, los ilusionistas comienzan con un libro de conjuros que contendrá todos los hechizos que pueden lanzar según su tabla de progresión de conjuros de ilusionista más dos conjuros adicionales de nivel 1 y un conjuro adicional de nivel 2. Así, un ilusionista de primer nivel sin bonificadores por inteligencia, empezaría con 4 conjuros de nivel 0, 4 conjuros de nivel 1 y 1 conjuro de nivel 2."
+    ]
+   },
+   {
+    "name": "Sentidos agudizados",
+    "paras": [
+     "La habilidad innata de los ilusionistas para distinguir entre lo real y lo irreal les proporciona un bonificador de +1 a cualquier tirada de salvación contra ilusiones. La bonificación aumenta a +2 al alcanzar el nivel 4, a +3 al nivel 7, +4 en el nivel 10, +5 en el nivel 13 y queda en +6 a partir del nivel 16."
+    ]
+   },
+   {
+    "name": "Disfraz (CAR)",
+    "paras": [
+     "Usando magia y accesorios varios, un ilusionista puede disfrazarse y hacerse pasar por otros. Prepararse requiere 1d3 x 10 minutos de trabajo. El disfraz puede disimular una diferencia en peso o altura con respecto al sujeto a",
+     "suplantar de no más de una décima parte. El Narrador debe hacer la tirada de característica en secreto, de modo que el jugador no sepa con seguridad si el disfraz tuvo éxito. El Narrador puede aplicar los siguientes penalizadores según corresponda: -2 si difieren en sexo; -2 si difieren de especie y -2 por cada 10 años de diferencia en la edad. Un ilusionista puede potenciar su disfraz con conjuros, como polimorfar, aumentando así sus probabilidades de éxito al eliminar o mitigar algunos de los penalizadores anteriores.",
+     "Un éxito en la tirada de característica indica un disfraz lo suficientemente bueno como para engañar a un observador tica por inteligencia (INT) para comprobar si un observador suspicaz se da cuenta del engaño. Si el observador está familiarizado con la persona que está siendo suplantada, puede aplicar una bonificación de +4 a su tirada de inteligencia (INT), aumentando a +8 si la persona suplantada es un estrecho colaborador, amigo cercano o familiar. Por último, el ilusionista debería cambiar de disfraz cada cierto tiempo, no abusando de una misma personificación durante largos periodos, pues de otra forma terminará por levantar sospechas (a discreción del Narrador)."
+    ]
+   }
+  ],
+  "Ladrón": [
+   {
+    "name": "Abrir cerraduras (DES)",
+    "paras": [
+     "Un ladrón puede usar esta habilidad para abrir cualquier tipo de cerradura mecánica que normalmente requeriría de una llave. Necesita, eso sí, una tirada de destreza exitosa y disponer de un juego de ganzúas (las ganzúas están incluidas en las herramientas de ladrón). Un ladrón solo puede hacer un intento por cerradura. Si la tirada es un fallo, no podrá intentar abrir la misma cerradura hasta subir de nivel. Esta capacidad no se puede utilizar llevando guantes gruesos o de metal."
+    ]
+   },
+   {
+    "name": "Ataque por la espalda",
+    "paras": [
+     "El ladrón evitará en lo posible enfrentarse a sus enemigos cara a cara, prefiriendo atacar arteramente por la espalda para asegurarse así toda ventaja posible. Para ello, primero debe tener éxito en una tirada de moverse en silencio o bien de esconderse, según lo que mejor aplique. Si tiene éxito, podrá realizar una tirada de ataque por la espalda con un bonificador de +4. Si tiene éxito, causará doble de daño a la víctima (por ejemplo, si emplea una daga, causará 1d4 x 2 más cualquier otro modificador aplicable). Para poder usar esta habilidad, la víctima escogida debe poseer unas características físicas determinadas y discernibles, pues es imposible hacer, por ejemplo, un ataque por la espalda contra un cubo gelatinoso, un cieno gris u otras criaturas similares.",
+     "Según el ladrón gana experiencia, el daño causado por este ataque se incrementa. A nivel 5 el ataque causa el triple de daño, y a partir del nivel 9, causa el cuádruple. No se puede combinar el ataque por la espalda con el ataque furtivo. Esta habilidad recibe penalizadores si el ladrón porta una armadura que no figura en su lista de armaduras permitidas."
+    ]
+   },
+   {
+    "name": "Ataque furtivo",
+    "paras": [
+     "Los ladrones son capaces de asestar rápidos y certeros ataques sobre objetivos desprevenidos a partir del nivel 4. Un posible objetivo puede ser consciente de la presencia del ladrón, pero si no espera ser atacado, nuestro aventurero podrá realizar un ataque furtivo sobre el mismo. La víctima no tendrá derecho a una tirada de iniciativa hasta el siguiente salto. El ladrón que lleve a cabo un ataque furtivo con éxito, gozará de un bonificador de +2 al ataque, y si logra acertar, de un +4 al daño que produzca. Es posible efectuar ataques furtivos con armas a distancia siempre que la víctima se encuentre a menos de diez metros de nuestro aventurero. Esta habilidad se ve afectada negativamente si el ladrón porta una armadura que no figure en su lista de armaduras permitidas. No se puede usar el ataque furtivo junto al ataque por la espalda."
+    ]
+   },
+   {
+    "name": "Descifrar escritura (INT)",
+    "paras": [
+     "El ladrón es hábil descifrando lenguajes poco conocidos o arcaicos, incluso mensajes en código o incompletos. Si tiene",
+     "éxito en la tirada de característica, el ladrón conseguirá entender el mensaje de manera general, que no detallada. Este método lleva tiempo, no menos de 2d8 turnos para descifrar cada hoja del posible mensaje. Incluso es posible emplear esta habilidad para descifrar mensajes arcanos, como pergaminos mágicos (nunca pergaminos de magia divina), pero con un penalizador de -10 y aún descifrándolos no podrá utilizarlos."
+    ]
+   },
+   {
+    "name": "Escalar muros (DES)",
+    "paras": [
+     "Los ladrones son hábiles trepadores y pueden escalar superficies que otros aventureros encontrarían imposibles de superar, aunque necesitan contar con el equipo y las condiciones adecuadas. Así pues, podrán escalar con soltura a la mitad de su rango de movimiento normal. Un fallo en la tirada supondrá que el ladrón no avanza, solo un fallo por una diferencia de 5 puntos o más significará que el ladrón se cae.",
+     "El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras de esta clase de aventurero imposibilita el uso de la habilidad."
+    ]
+   },
+   {
+    "name": "Esconderse (DES)",
+    "paras": [
+     "Cuando el ladrón emplea con éxito esta habilidad, logrará esconderse de tal manera que pasará inadvertido. Es más, podrá incluso moverse a la mitad de su rango de movimiento normal sin dejarse ver. No obstante, puede tratar de avanzar a más de la mitad de su rango normal, pero sufrirá un penalizador de -5 a la tirada. Es imposible esconderse mientras se está corriendo. El ladrón tampoco podrá esconderse si está siendo observado. Si el sujeto que lo está vigilando dejara de observarlo momentáneamente, el ladrón podría tratar de esconderse, siempre que hubiera un lugar donde hacerlo, según las circunstancias, con un penalizador de -10, ya que el ladrón debe actuar con mucha premura. Obviamente, nuestro aventurero no podrá esconderse si no hay un lugar físicamente viable donde hacerlo. Un ladrón puede esconderse perfectamente en la penumbra o en la oscuridad.",
+     "Un ladrón no puede emplear las habilidades de moverse en silencio y esconderse a la par hasta que no alcance el nivel 3. A partir de ese momento, podrá moverse en silencio y permanecer escondido a la vez, aunque deberá realizar una tirada de habilidad para cada una con un penalizador de -5, y siempre que no se desplace a más velocidad de un cuarto de su rango de movimiento normal. Huelga decir que la habilidad de esconderse se ve afectada negativamente si el ladrón porta una armadura que no figure en su lista de armaduras permitidas."
+    ]
+   },
+   {
+    "name": "Escuchar (SAB)",
+    "paras": [
+     "Los ladrones pueden escuchar ruidos apenas audibles para personas no entrenadas, incluso desde detrás de una puerta u otros obstáculos similares. De forma general, un éxito en esta tirada nos indicará que nuestro ladrón ha detectado un ruido, por tenue que sea, en un radio de 10 metros. Si el ladrón tratara de escuchar a través de una puerta, deberá estar adyacente a la misma. Escuchar a través de algo más grueso que una puerta normal, como un muro de piedra, añadirá un penalizador de -10 a la tirada. De todos modos, lo que escuche nuestro aventurero dependerá del criterio del Narrador en todos los casos. El ladrón puede intentar escuchar solo una vez por asalto. Si el ladrón está usando un yelmo metálico o especialmente grueso, recibe penalizaciones adicionales tal y como se explica en la descripción de la clase."
+    ]
+   },
+   {
+    "name": "Germanía",
+    "paras": [
+     "Los ladrones de todas las cofradías diseminadas por el ancho mundo emplean un ancestral lenguaje exclusivo de estos rufianes, conocido como germanía. Esta lengua consta de símbolos e incluso gestos, además de palabras adaptadas de diversos idiomas, algunos incluso hoy desaparecidos."
+    ]
+   },
+   {
+    "name": "Montar y desmontar trampas (INT)",
+    "paras": [
+     "Un ladrón puede usar esta habilidad para localizar, montar o desmontar trampas. Cada uso requerirá su propia tirada. Por ejemplo, nuestro ladrón logra localizar una trampa haciendo uso de esta habilidad. Una vez localizada, intenta desmontarla, realizando una nueva tirada. El resultado de la misma es negativo, así que nuestro aventurero no logra comprender el mecanismo que activa la misma para desmontarlo, y es posible que, a discreción del Narrador, su fallido intento de desmontar la trampa provoque la activación de la misma.",
+     "Localizar una trampa en un lugar preciso, como el pomo de una puerta o su cerradura, llevará al menos 1 asalto. Detectar una trampa en una habitación de unos cuatro por cuatro metros supondrá al menos 1 turno de tiempo (1 minuto). Un resultado positivo en la tirada revelará la trampa más simple en un objeto o en el área inspeccionada, pues es posible que existan más trampas en el lugar u objeto. En este caso, se requerirá una tirada de buscar trampas para cada posible trampa presente. El ladrón también podrá detectar trampas mágicas, pero será mucho más complicado que hacerlo con las más mundanas. En este caso, y también en el caso de trampas mecánicas complejas, el Narrador puede incrementar el nivel de desafío basándose en el nivel o dados de golpe de aquel que montó la trampa.",
+     "En cualquier caso, será necesario que el ladrón disponga de herramientas propias de su oficio para tratar de desmontar o montar trampas. Generalmente, dependiendo de su naturaleza, un ladrón tarda 1d4 asaltos en desmontar una trampa. Para montar una trampa nueva, o volver a montar una ya descargada, será necesaria una tirada de habilidad, además de los materiales y herramientas precisas. Si el ladrón vuelve a montar una trampa que antes había desmontado con éxito, disfrutará de un bonificador +5 a su tirada.",
+     "Localizar una trampa no se verá afectado por la armadura que se porte, al contrario que el proceso de montar y desmontarlas, que sí resultará penalizado."
+    ]
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "paras": [
+     "El ladrón es un individuo hábil, sigiloso, silente y metódico. Es capaz de moverse sin apenas producir ruido, tanto en el interior de edificios como al aire libre. De esta manera, nuestro aventurero podrá moverse a la mitad de su rango de movimiento normal de forma silenciosa. A mayor velocidad, el ladrón sufrirá un penalizador de -5 a la tirada. Es prácticamente imposible moverse en silencio al correr o cargar, pues implica un penalizador de -20.",
+     "Moverse en silencio solo se puede combinar con esconderse tal y como se describe en esta última habilidad. El uso de una armadura que no figure en el listado de armaduras permitidas, penalizará el uso de esta habilidad como se explica en la descripción de la clase."
+    ]
+   },
+   {
+    "name": "Hurtar (DES)",
+    "paras": [
+     "El ladrón, usando esta habilidad, puede intentar robar algo a una víctima determinada, ya sea su bolsa de monedas, un objeto de la mochila, etc. El Narrador puede ajustar el nivel de desafío (ND) o imponer una penalización a la tirada según el nivel o dados de golpe de la víctima elegida.",
+     "Esta habilidad también permite al ladrón realizar trucos de manos. Una prueba de destreza exitosa indica que nuestro aventurero ha podido esconder o mover un pequeño objeto de tal manera que los observadores no saben exactamente qué ha pasado. Algunas de estas maniobras típicas son esconder una moneda, deslizar una carta por la manga y cosas por el estilo. Se puede aplicar una penalización (o incrementar el nivel de desafío) a la tirada si hay un observador especialmente atento a los movimientos del ladrón. Esta penalización es igual a la bonificación del atributo de sabiduría para el observador.",
+     "Esta habilidad se ve afectada por vestir armaduras no incluidas en la lista de armaduras habituales para esta clase."
+    ]
+   }
+  ],
+  "Mago": [
+   {
+    "name": "Conjuros arcanos",
+    "paras": [
+     "Como es sabido, los magos requieren de un libro de conjuros para anotar todos los hechizos que conocen. Pueden transcribir una gran cantidad de conjuros en su libro, aunque solo pueden lanzar al día los que sean capaces de memorizar con arreglo a su nivel de aventurero, como se recoge en la tabla de progresión de conjuros de mago. Adicionalmente, y gracias a su bonificador de inteligencia, el mago recibirá conjuros extra. Así pues, si tienen inteligencia 13-15 recibirá un conjuro extra de nivel 1. Si la puntuación de inteligencia",
+     "es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la inteligencia del mago es de 18 o 19, además de lo anterior, obtendrá un sortilegio adicional de nivel 3. Cada uno de estos conjuros se obtienen en el momento en el que el mago gana acceso a conjuros de ese nivel.",
+     "Tal y como se indica en la sección de conjuros iniciales del capítulo 8, los magos comienzan con un libro de conjuros que contendrá todos los hechizos que pueden lanzar según la tabla de progresión de conjuros de mago más dos conjuros adicionales de nivel 1 y un conjuro adicional de nivel 2. Así, un mago de primer nivel sin bonificadores por inteligencia, empezaría con 4 conjuros de nivel 0, 4 conjuros de nivel 1 y 1 conjuro de nivel 2."
+    ]
+   }
+  ],
+  "Místico": [
+   {
+    "name": "Artes marciales",
+    "paras": [
+     "El entrenamiento marcial y pericia de los místicos les permiten emplear sus puños y piernas como si de armas se tratasen, siendo capaces de golpear a sus enemigos con una destreza, agilidad y potencia inusitadas. Por esta razón, sus golpes, según el nivel del místico, pueden considerarse a la altura de aquellos producidos por armas de combate, progresando según gane experiencia y ocasionando el daño que se recoge en la tabla de progresión de las habilidades del",
+     "místico. Además, una vez llegue a nivel 6, nuestro místico utiliza ambos brazos y piernas con igual pericia, ganando un ataque secundario. Un místico siempre podrá decidir si sus puñetazos o patadas infligen daño normal o atenuado. Por último, los místicos obtienen un bonificador de +2 a las tiradas para agarrar, maniobra que se explica en la sección de combate sin armas.",
+     "De igual modo, el constante entrenamiento de los místicos les permite mejorar sus condiciones físicas hasta el nivel de poder desviar y esquivar los golpes, mejorando así su categoría de armadura como se recoge también en la tabla de progresión de habilidades."
+    ]
+   },
+   {
+    "name": "Ataque aturdidor",
+    "paras": [
+     "Cuando nuestro místico tiene éxito con este tipo de ataque, además de ocasionar el daño normal, obliga a su objetivo a realizar una tirada de salvación de CON o quedará aturdido y por ende imposibilitado para actuar durante 1d4 asaltos. El místico podrá usar esta habilidad 1 vez al día por nivel. Además, su uso está limitado a 1 por asalto. El místico debe declarar su intención de efectuar un ataque aturdidor antes de proceder con la tirada de ataque."
+    ]
+   },
+   {
+    "name": "Caída ralentizada",
+    "paras": [
+     "A nivel 4, si el místico sufre una caída y tiene una pared a menos de 3 metros, puede usar el control de su cuerpo y la superficie cercana para mitigar la caída, de forma que sufre daño como si hubiera caído desde una altura 5 metros menor. Es decir, gracias a esta habilidad, si nuestro místico se cae por un pozo de 9 metros de altura,  sufrirá daño como si la caída fuera de 4 metros en lugar de los 9 reales. La reducción en altura aumenta a la par que el nivel de nuestro místico, así a nivel 6 será de 7 metros, 9 metros a nivel 9, 11 metros a nivel 13 y 13 metros a nivel 18."
+    ]
+   },
+   {
+    "name": "Curación rápida",
+    "paras": [
+     "Una vez alcanzado el nivel 7, el cuerpo del místico puede sanar a una velocidad superior a la normal. De esta forma, cada día puede recuperar hasta 1d4+1 puntos de daño por nivel que atesore, siempre que descanse y se alimente adecuadamente, duerma no menos de 12 horas y medite en un lugar tranquilo sin presiones ni estrés mental."
+    ]
+   },
+   {
+    "name": "Enlentecimiento vital",
+    "paras": [
+     "A nivel 6, el control sobre su cuerpo que ejerce el místico es tan perfecto, que es capaz de ralentizar sus constantes vitales y aparentar estar muerto. Podrá mantener este estado por un número de turnos (minutos) equivalentes a su nivel."
+    ]
+   },
+   {
+    "name": "Esquivar proyectiles (DES)",
+    "paras": [
+     "Ya a nivel 2, nuestro místico podrá tratar de esquivar proyectiles no mágicos como flechas y similares, incluyendo lanzas y jabalinas, dardos, hachas arrojadizas, virotes, etcétera. Si uno de estos ataques impacta a nuestro místico, podrá realizar una tirada de destreza. Si la tirada tiene éxito habrá conseguido desviar el proyectil y no recibirá daño. Esto puede hacerse solo una vez por asalto mientras sea de nivel 2 al 5, dos veces por asalto entre los niveles 6 al 10, tres veces por asalto de nivel 11 a 15 y cuatro por asalto de nivel 16 al 19. Por supuesto,",
+     "el místico deberá ser consciente del ataque para poder desviar el proyectil. Un intento de desviar una flecha o similar niega el siguiente ataque principal del místico, que se pierde. Si este posee suficiente nivel para contar con un ataque secundario, podrá realizar este último de forma normal, salvo que se haya tratado de desviar tres o más proyectiles, momento en el que el ataque secundario también se perderá."
+    ]
+   },
+   {
+    "name": "Impacto letal",
+    "paras": [
+     "Cuando nuestro místico alcanza el nivel 10, y gracias a la experiencia acumulada, habrá desarrollado la capacidad de infligir un golpe mortal a sus enemigos. Solo podremos emplear esta técnica una vez a la semana. Para ello, el místico debe superar en nivel a su posible víctima y anunciar que usará la habilidad antes de tirar. Si tiene éxito y causa daño, su contrincante deberá realizar una tirada de salvación de CON. Si falla, la víctima muere. Al alcanzar el nivel 12, nuestro místico podrá controlar el momento exacto de la muerte, declarando tras el golpe en qué asalto posterior ocurre el fatal desenlace, y siendo su nivel actual el máximo número de asaltos que pueden transcurrir de esta forma. En este último caso, el místico puede incluso cancelar la muerte antes del asalto designado si tiene éxito en un ataque de toque.",
+     "El impacto letal no tiene efecto contra muertos vivientes o criaturas que solo pueden ser dañadas por armas mágicas o especiales, como armas de plata."
+    ]
+   },
+   {
+    "name": "Mente preclara",
+    "paras": [
+     "A nivel 9, el místico percibe todo lo que le rodea de manera preclara, ganando un bonificador de +3 para sus tiradas de salvación contra efectos de confusión, miedo, encantamientos, ilusiones y alteraciones similares de la realidad. Este bonificador se incrementa hasta un +4 a nivel 11 y +5 a nivel 14."
+    ]
+   },
+   {
+    "name": "Movimiento rápido",
+    "paras": [
+     "La agilidad desarrollada por los místicos les permite moverse más rápido de lo normal. La tabla de avance de habilidades del místico recoge el rango de movimiento del que es capaz por asalto sin importar su especie.  Si el místico transporta una carga media o se encuentra sobrecargado, pierde esta velocidad extra y pasa a moverse según el rango de movimiento normal para su especie (aplicando cualquier modificador que indiquen las reglas habituales sobre carga)."
+    ]
+   },
+   {
+    "name": "Puño de hierro",
+    "paras": [
+     "A nivel 3, el místico puede transferir energía espiritual a sus golpetazos. No obtendrá bonificadores para atacar o al daño, pero sus golpes se tratarán como si fueran hechos por un arma mágica +1. La energía espiritual del místico aumenta según progresa de nivel, de forma que sus golpes a nivel 5 contarán como armas mágicas +2, +3 a nivel 8, +4 a nivel 12 y +5 a partir de nivel 17."
+    ]
+   },
+   {
+    "name": "Resistencia superior",
+    "paras": [
+     "A través del entrenamiento y el control corporal, los místicos logran una resistencia sobrenatural a las toxinas y enfermedades, así como a los efectos de parálisis o muerte. Por eso, a nivel 1, nuestro aventurero obtiene un bonificador de +1 a las tiradas de salvación contra enfermedades, venenos, parálisis, polimorfismo, petrificación y ataques mortales. La bonificación pasa a ser de +2 a nivel 3, de +3 a nivel 6, +4 a nivel 10 y de +5 a nivel 15."
+    ]
+   }
+  ],
+  "Paladín": [
+   {
+    "name": "Aura divina",
+    "paras": [
+     "La energía divina que desprende el paladín es capaz de crear un aura beatífica a su alrededor que le protege contra criaturas malignas, ofreciendo ante sus ataques un bonificador de +2 a la armadura y a las tiradas de salvación. El aura también impide el contacto con criaturas invocadas de alineamiento maligno. En este último caso cualquier ataque por parte de estas criaturas que implique toque fallará automáticamente. Además, dichas criaturas se verán repelidas y recularán ante el paladín."
+    ]
+   },
+   {
+    "name": "Aura de coraje",
+    "paras": [
+     "Cuando nuestro paladín alcance el nivel 6, creará en torno a su persona un aura de coraje (3 metros de radio) que imbuirá excepcionales facultades a sus compañeros y a él mismo. El paladín será inmune al miedo, incluso aquel de origen arcano, mientras sus aliados ganarán un bonificador de +4 a las tiradas de salvación contra miedo."
+    ]
+   },
+   {
+    "name": "Castigar el mal",
+    "paras": [
+     "Una vez al día, desde nivel 9, el paladín podrá reunir toda su fuerza de voluntad para castigar el mal. El paladín debe anunciar que usará esta habilidad antes de realizar un ataque, añadiendo su modificador de carisma a la tirada para golpear. Si consigue impactar, causará tantos puntos de daño extras como su nivel actual."
+    ]
+   },
+   {
+    "name": "Curar enfermedad",
+    "paras": [
+     "A primer nivel, nuestro paladín puede curar cualquier enfermedad 1 vez por semana. Esta habilidad mejora según progresa en experiencia, pues a nivel 6 podrá hacerlo dos veces por semana y a partir de nivel 12, tres veces por semana."
+    ]
+   },
+   {
+    "name": "Curación divina",
+    "paras": [
+     "Al alcanzar el nivel 12, nuestro paladín podrá sanarse a sí mismo o a un sujeto de su elección. Esta habilidad restaura todos los puntos de golpe perdidos y elimina cualquier enfermedad, veneno, tara o amputación, alteración de los sentidos, efectos de conjuros que afecten a la mente, así como pérdidas temporales de puntos de característica. Sin embargo, no restaurará niveles ni puntos de característica perdidos de manera permanente. El paladín podrá usar esta habilidad solo una vez por semana."
+    ]
+   },
+   {
+    "name": "Detectar el mal",
+    "paras": [
+     "El paladín es capaz de detectar el mal ya desde el nivel 1, con los mismos efectos del conjuro detectar alineamiento, aunque solo podrá discernir si las criaturas u objetos son malvadas o no. Puede usar esta capacidad todas las veces al día que lo desee, concentrándose durante 1 asalto completo y encarándose hacia una zona o blanco a no más de 20 metros."
+    ]
+   },
+   {
+    "name": "Expulsar muertos vivientes",
+    "paras": [
+     "A partir de nivel 3, un paladín gana la habilidad de expulsar muertos vivientes como si fuese un clérigo de dos niveles menos que su nivel. Es decir, un paladín de nivel 3 puede expulsar muertos vivientes como un clérigo de nivel 1, un paladín de nivel 4 como un clérigo del 2, un paladín de nivel 5 como un clérigo del 3 y así en adelante."
+    ]
+   },
+   {
+    "name": "Montura divina",
+    "paras": [
+     "Al alcanzar el nivel 4, el paladín obtiene la capacidad de invocar un caballo de guerra u otra montura parecida. La deidad del paladín confiere esta gracia como recompensa por su servicio fiel. La montura es inusualmente inteligente, fuerte, leal y está consagrada al servicio del paladín en su cruzada contra el mal. Esta montura suele ser un caballo de guerra pesado (para un paladín de tamaño mediano) o un poni de guerra (para un paladín de tamaño pequeño). El Narrador es en última instancia quien decide qué montura responde a la llamada y cuáles son sus características concretas. Si la montura del paladín muere, debe pasar un año y un día antes de que se pueda llamar a una nueva"
+    ]
+   },
+   {
+    "name": "Resistencia divina",
+    "paras": [
+     "Los paladines son inmunes a todo tipo de enfermedades sin importar si son de origen mágico."
+    ]
+   },
+   {
+    "name": "Sanar con las manos",
+    "paras": [
+     "Un paladín puede sanar 2 puntos de golpe por nivel una vez al día imponiendo sus manos. Puede hacerlo sobre sí mismo o sobre otra criatura, aunque no se le permite fraccionar esta curación entre varios objetivos."
+    ]
+   }
+  ]
+ }
+}

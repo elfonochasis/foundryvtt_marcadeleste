@@ -1,0 +1,45 @@
+import { foreign } from "../ruleset.mjs";
+const { HandlebarsApplicationMixin } = foundry.applications.api;
+const { ItemSheetV2 } = foundry.applications.sheets;
+const TE = () => foundry.applications.ux.TextEditor.implementation;
+const L = k => game.i18n.localize(k);
+
+export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
+  static DEFAULT_OPTIONS = {
+    classes: ["marca", "sheet", "item"], position: { width: 640, height: 640 }, window: { resizable: true }, form: { submitOnChange: true },
+    actions: {
+      addFeature: function () { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.push({ name: "", description: "" }); return this.document.update({ "system.features": a }); },
+      removeFeature: function (e, t) { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.features": a }); }
+    }
+  };
+  static PARTS = { body: { template: "systems/marca-del-este/templates/item/item-sheet.hbs", scrollable: [".item-scroll"] } };
+  async render(options = {}, _options = {}) { if (foreign(this.document)) return this; return super.render(options, _options); }
+
+  async _prepareContext(options) {
+    const ctx = await super._prepareContext(options);
+    const t = this.document.type, sys = this.document.system, M = CONFIG.MARCA;
+    return Object.assign(ctx, {
+      item: this.document, system: sys, type: t, editable: this.isEditable, typeLabel: L(`TYPES.Item.${t}`), isD20: M.variant.engine === "d20",
+      isPhysical: ["weapon", "armor", "equipment", "consumable"].includes(t),
+      isWeapon: t === "weapon", isArmor: t === "armor", isEquipment: t === "equipment", isConsumable: t === "consumable",
+      isSpell: t === "spell", isClass: t === "class", isSpecies: t === "species",
+      abilityList: M.abilities.map(k => ({ key: k, short: `MARCA.AbilitiesShort.${k}` })),
+      theme: M.variant.theme, unit: M.variant.weightUnit,
+      castingChoices: { "": "—", arcane: L("MARCA.Arcane"), divine: L("MARCA.Divine") },
+      primaryChoices: Object.fromEntries([["", "—"], ...M.abilities.map(k => [k, L(`MARCA.Abilities.${k}`)])]),
+      rulesetChoices: Object.fromEntries(M.rulesets.map(r => [r, L(M.variants[r].label)])),
+      progression: t === "class" ? sys.progression.map((r, i) => ({ ...r, i, savesText: r.saves.join(","), slotsText: r.slots.join(",") })) : [],
+      enriched: await TE().enrichHTML(sys.description, { relativeTo: this.document })
+    });
+  }
+  /** "12,13,14" -> [12,13,14] en la tabla de progresión. */
+  _processFormData(event, form, formData) {
+    const data = super._processFormData(event, form, formData);
+    const prog = data.system?.progression;
+    if (prog) {
+      const toArr = v => (typeof v === "string" ? v.split(/[,\s]+/).filter(x => x !== "").map(Number).filter(n => !Number.isNaN(n)) : v);
+      for (const r of Object.values(prog)) { r.saves = toArr(r.saves ?? ""); r.slots = toArr(r.slots ?? ""); }
+    }
+    return data;
+  }
+}

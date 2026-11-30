@@ -1,0 +1,37 @@
+<section class="tab {{tab.cssClass}}" data-tab="combat" data-group="primary">
+  <div class="combat-banner">
+    <div class="cb"><small>{{#if isOSR}}THAC0{{else}}BA{{/if}}</small><b>{{#if isOSR}}{{system.thac0Eff}}{{else}}{{numberFormat system.ba sign=true}}{{/if}}</b>
+      {{#if isOSR}}{{#unless system.thac0Auto}}<input type="number" name="system.thac0" value="{{system.thac0}}" title="{{localize 'MARCA.Thac0Manual'}}">{{/unless}}{{/if}}</div>
+    <div class="cb"><small>{{localize "MARCA.OtherAttackBonus"}}</small><input type="number" name="system.attackBonus" value="{{system.attackBonus}}"></div>
+    <div class="cb"><small>{{localize "MARCA.ACBonus"}}</small><input type="number" name="system.ac.bonus" value="{{system.ac.bonus}}"></div>
+    <div class="cb"><small>{{localize "MARCA.AC"}}</small><b>{{system.ac.value}}</b></div>
+  </div>
+<div class="stances">
+  {{#each stance}}<a class="stance {{#if on}}on{{/if}}" data-action="toggleStatus" data-status="{{id}}" title="{{localize hint}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
+  {{#each others}}<a class="stance on cond" data-action="toggleStatus" data-status="{{id}}" title="{{localize 'MARCA.RemoveStatus'}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
+</div>
+  <p class="hint">{{localize "MARCA.ShiftHint"}}</p>
+  <h3 class="ribbon"><span>{{localize "MARCA.Weapons"}}</span></h3>
+  <ul class="items">
+    {{#each weapons}}
+    <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
+      <span class="n">{{name}}<small>{{system.properties}}{{#if system.crit}} · {{system.crit}}{{/if}}</small></span>
+      <span class="tag dmg">{{system.damage}}{{#if system.bonus}} {{numberFormat system.bonus sign=true}}{{/if}}</span>
+      <a data-action="rollAttack" title="{{localize 'MARCA.Attack'}}"><i class="gi gi-attack"></i></a>
+      <a data-action="rollDamage" title="{{localize 'MARCA.Damage'}}"><i class="gi gi-damage"></i></a>
+      <a data-action="itemEquip" class="{{#if system.equipped}}on{{/if}}" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-weapon"></i></a>
+      <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+    {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
+  </ul>
+  <h3 class="ribbon"><span>{{localize "MARCA.Armor"}}</span></h3>
+  <ul class="items">
+    {{#each armors}}
+    <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
+      <span class="n">{{name}}<small>{{system.onlyFor}}</small></span>
+      <span class="tag">{{numberFormat system.acBonus sign=true}} {{localize "MARCA.AC"}}</span>
+      {{#if ../isD20}}{{#if system.checkPenalty}}<span class="tag pen">{{system.checkPenalty}}</span>{{/if}}{{/if}}
+      <a data-action="itemEquip" class="{{#if system.equipped}}on{{/if}}" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-armor"></i></a>
+      <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+    {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
+  </ul>
+</section>

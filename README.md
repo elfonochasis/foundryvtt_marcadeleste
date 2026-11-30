@@ -1,0 +1,36 @@
+# La Marca del Este para FoundryVTT (v13)
+Instalación: copia esta carpeta en `Data/systems/marca-del-este`, reinicia Foundry y crea un mundo.
+Elige el juego en Configuración → Ajustes del juego → "Juego / Variante de reglas" (requiere recargar).
+Las reglas por variante están en `module/config.mjs` (marcadas con TODO donde hay que verificar contra el manual).
+
+## Créditos de iconos
+Los iconos de objetos, conjuros, clases y de la interfaz proceden de [game-icons.net](https://game-icons.net) (licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); autores en `icons/gi/CREDITS.md`).
+Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/icons>` y el mapa de `tools/icon_map.py`.
+
+
+## Desarrollo (v0.9)
+- `npm test` (Node 22) ejecuta las pruebas de reglas, estados de combate, compendios e idioma sin necesidad de Foundry (`tests/harness.mjs` simula lo mínimo del VTT).
+- **Todo el contenido sale de los dos PDF** y se regenera con scripts (PyMuPDF; ejecútalos con `python3 -I`):
+  - conjuros: `tools/spells_from_pdf.py caja_roja.pdf Cronicasdelamarca.pdf` → `tools/data/`;
+  - clases y progresiones: `tools/classes_aventuras_pdf.py`, `tools/classes_from_pdf.py` (Crónicas), `tools/species_data.py` (especies);
+  - equipo, armas, armaduras y transporte: `tools/equipment_data.py`; objetos mágicos: `tools/magic_data.py`;
+  - bestiarios: `tools/bestiary_aventuras_pdf.py` y `tools/bestiary_cronicas_pdf.py` extraen las fichas; `tools/bestiary_aventuras.py` / `tools/bestiary_cronicas.py` añaden las tablas en columnas (dragones, elementales, gigantes, gólems…);
+  - tablas aleatorias (RollTables): `tools/tables_data.py`, más las tablas de objetos mágicos enlazadas al compendio.
+- Los compendios se regeneran con `python3 tools/generate_packs.py` y se compilan con `node tools/build_packs.mjs` (requiere `@foundryvtt/foundryvtt-cli`). Después hay que copiar `tools/packs-manifest.json` al campo `packs` de `system.json`.
+- Aislamiento entre juegos: los compendios `aventuras-*`/`cronicas-*` (incluidas las tablas) solo se muestran en el juego correspondiente.
+
+## v0.10
+- Compendios `*-rasgos`: habilidades de clase (ambos manuales) y rasgos de especie (Crónicas). Al asignar una clase o especie a un personaje se crean como objetos "Rasgo" agrupados por origen; al quitarla se retiran. Desde la pestaña Habilidades se envían al chat (clic en el nombre o en el icono de comentario).
+- Clásicos de la Marca y La Marca Estelar quedan ocultos del selector de juego hasta que se desarrollen (`hidden: true` en `module/config.mjs`).
+- Los rasgos se conceden todos al asignar la clase; el nivel en que se obtienen figura en el texto de cada uno.
+
+## v0.11 — subida de nivel y rasgos
+- Cada rasgo tiene un nivel de obtención (`system.level`, según el texto del manual). Al asignar una clase solo se conceden los del nivel actual; **Subir de nivel** concede los nuevos y los anuncia en el chat. El botón «Actualizar rasgos» (pestaña Habilidades) concede los que falten (personajes antiguos o cambios de nivel manuales).
+- La segunda clase (Crónicas) usa la mitad del nivel del personaje.
+
+## Publicación (GitHub Actions)
+Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.
+- **Manifest para instalar en Foundry:** `https://github.com/<usuario>/<repo>/releases/latest/download/system.json`
+- Para subir el MAYOR.MENOR, cambia `version` en `system.json` (p. ej. `0.12.0`). El patch lo calcula la acción.
+- Un commit con `[skip release]` en el mensaje no genera release.
+- Desarrollo local: `npm install && npm run build:packs && npm test`. Los fuentes de los compendios se regeneran con `tools/generate_packs.py` (necesita los PDF).

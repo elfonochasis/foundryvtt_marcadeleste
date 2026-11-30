@@ -1,0 +1,37 @@
+<section class="tab {{tab.cssClass}}" data-tab="inventory" data-group="primary">
+  <div class="purse">
+    <div class="coins">{{#each coins}}<label class="coin {{key}}" title="{{label}}"><span class="disc">{{short}}</span><input type="number" min="0" name="system.money.{{key}}" value="{{count}}"></label>{{/each}}</div>
+    <div class="purse-tools">
+      <a class="btn" data-action="payMoney"><i class="gi gi-pay"></i> {{localize "MARCA.Pay"}}</a>
+      <a class="btn" data-action="receiveMoney"><i class="gi gi-receive"></i> {{localize "MARCA.Receive"}}</a>
+      <span class="wealth">≈ {{system.wealth.gold}} {{#if isD20}}MO{{else}}PO{{/if}}</span>
+    </div>
+  </div>
+  <div class="bar enc {{system.encumbrance.cat}}"><div class="fill" style="width:{{system.encumbrance.pct}}%"></div>
+    <span>{{#if isD20}}{{localize "MARCA.VE"}}: {{system.encumbrance.value}} · LC {{system.encumbrance.max}} · {{localize (mconcat "MARCA.Load." system.encumbrance.cat)}}
+      {{else}}{{localize "MARCA.Encumbrance"}}: {{system.encumbrance.value}} {{unit}} (máx. {{system.encumbrance.max}}) · {{localize "MARCA.HeavyFrom"}} <input type="number" name="system.capacity" value="{{system.capacity}}" placeholder="{{system.encumbrance.heavy}}" title="{{localize 'MARCA.CapacityHint'}}"> · {{localize (mconcat "MARCA.Load." system.encumbrance.cat)}}{{/if}}</span></div>
+  <div class="line mov"><label>{{localize "MARCA.Move"}} <input type="number" name="system.movement" value="{{system.movement}}"></label></div>
+  <h3 class="ribbon"><span>{{localize "MARCA.Gear"}}</span></h3>
+  <ul class="items">
+    {{#each gear}}
+    <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
+      <span class="n">{{name}}{{#if system.equipped}}<small>{{localize "MARCA.Equipped"}}</small>{{/if}}</span>
+      <span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a></span>
+      <span class="tag load">{{load}} {{../unit}}</span>
+      {{#if (or system.acBonus system.saveBonus)}}<a data-action="itemEquip" class="{{#if system.equipped}}on{{/if}}" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-ring"></i></a>{{/if}}
+      <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+    {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
+  </ul>
+  <h3 class="ribbon"><span>{{localize "MARCA.Consumables"}}</span></h3>
+  <ul class="items">
+    {{#each consumables}}
+    <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
+      <span class="n">{{name}}{{#if system.formula}}<small>{{system.formula}}</small>{{/if}}</span>
+      {{#if system.charges.enabled}}<span class="tag charges"><i class="fa-solid fa-bolt"></i> {{system.charges.value}}/{{system.charges.max}}</span>
+      {{else}}<span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a></span>{{/if}}
+      <span class="tag load">{{load}} {{../unit}}</span>
+      <a data-action="consume" title="{{localize 'MARCA.Use'}}"><i class="gi gi-item"></i></a>
+      <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+    {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
+  </ul>
+</section>

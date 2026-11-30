@@ -1,0 +1,37 @@
+<header class="sheet-header">
+  <div class="portrait-wrap"><img class="portrait" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}"></div>
+  <div class="head-main">
+    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'MARCA.Name'}}">
+    <div class="slots">
+      {{#each slotList}}{{#if show}}
+      <div class="slot {{#unless item}}empty{{/unless}}">
+        <span class="slot-label">{{localize label}}</span>
+        {{#if item}}
+          <img src="{{item.img}}" alt=""><a class="slot-name" data-action="itemOpen" data-uuid="{{item.uuid}}">{{item.name}}</a>
+          <a class="slot-x" data-action="removeSlot" data-id="{{item.id}}" title="{{localize 'MARCA.Remove'}}"><i class="fa-solid fa-xmark"></i></a>
+        {{else}}<a class="slot-pick" data-action="chooseSlot" data-slot="{{key}}"><i class="gi gi-pick"></i> {{localize "MARCA.ChooseOrDrop"}}</a>{{/if}}
+      </div>
+      {{/if}}{{/each}}
+    </div>
+    <div class="vitals">
+      <div class="level-orb" title="{{localize 'MARCA.Level'}}"><small>{{localize "MARCA.LevelShort"}}</small>
+        <input type="number" name="system.details.level" value="{{system.details.level}}">{{#if system.level2}}<em>{{system.level2}}</em>{{/if}}</div>
+      <div class="bars">
+        <div class="bar xp"><div class="fill" style="width:{{xpPercent}}%"></div>
+          <span>XP <input type="number" name="system.details.xp.value" value="{{system.details.xp.value}}"> /
+            {{#if system.classXpKnown}}<b>{{system.xpNext}}</b>{{else}}<input type="number" name="system.details.xp.next" value="{{system.details.xp.next}}">{{/if}}</span>
+          {{#if system.canLevel}}<a class="levelup" data-action="levelUp"><i class="gi gi-levelup"></i> {{localize "MARCA.LevelUp"}}</a>{{/if}}</div>
+        <div class="bar hp {{system.status}}"><div class="fill" style="width:{{system.hp.pct}}%"></div>
+          <span><i class="gi gi-hp"></i> <input type="number" name="system.hp.value" value="{{system.hp.value}}"> / <input type="number" name="system.hp.max" value="{{system.hp.max}}"> {{localize "MARCA.HP"}}</span>
+          {{#if (eq system.status "down")}}<em class="status">{{localize "MARCA.Unconscious"}}</em>{{/if}}{{#if (eq system.status "dead")}}<em class="status">{{localize "MARCA.Dead"}}</em>{{/if}}</div>
+      </div>
+      <div class="hp-tools"><a data-action="initialHP" title="{{localize 'MARCA.InitialHP'}}"><i class="gi gi-initial-hp"></i></a>
+        <a data-action="levelUp" title="{{localize 'MARCA.LevelUp'}}"><i class="gi gi-levelup"></i></a></div>
+    </div>
+  </div>
+  <div class="head-badges">
+    <div class="shield" title="{{localize 'MARCA.AC'}}"><b>{{system.ac.value}}</b><small>{{localize "MARCA.AC"}}</small></div>
+    <a class="badge init" data-action="rollInitiative" title="{{localize 'MARCA.Initiative'}}"><i class="gi gi-d20"></i><b>{{numberFormat initMod sign=true}}</b><small>{{localize "MARCA.InitShort"}}</small></a>
+    <div class="badge" title="{{localize 'MARCA.Move'}}"><b>{{system.moveEff}}</b><small>{{localize "MARCA.Move"}}</small></div>
+  </div>
+</header>

@@ -1,0 +1,22 @@
+<section class="tab {{tab.cssClass}}" data-tab="spells" data-group="primary">
+  <div class="spell-top"><a class="btn" data-action="rest"><i class="gi gi-rest"></i> {{localize "MARCA.Rest"}}</a>
+    {{#if system.cantrips}}<span class="tag">{{localize "MARCA.Cantrips"}}: <b>{{system.cantrips}}</b></span>{{/if}}
+    {{#if slotsAuto}}<span class="tag">{{localize "MARCA.AutoFromClass"}}</span>{{/if}}</div>
+  {{#each spellLevels}}
+  <div class="spell-level {{#if over}}over{{/if}}">
+    <h3 class="ribbon"><span>{{#if cantrip}}{{localize "MARCA.Cantrips"}}{{else}}{{localize "MARCA.Level"}} {{level}}{{/if}}</span>
+      {{#unless cantrip}}<em>{{localize "MARCA.Prepared"}} {{prepared}} / <input type="number" name="system.spells.slots.{{level}}.max" value="{{max}}" {{#if ../slotsAuto}}readonly{{/if}}></em>{{/unless}}</h3>
+    <ul class="items spells">
+      {{#each spells}}
+      <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
+        <span class="n">{{name}}<small>{{system.range}}{{#if system.duration}} · {{system.duration}}{{/if}}</small></span>
+        {{#if ../cantrip}}<a data-action="castSpell" title="{{localize 'MARCA.Cast'}}"><i class="gi gi-spell"></i></a>{{/if}}
+        <span class="pips">{{#each pips}}{{#if spent}}<a class="pip spent" data-action="uncastSpell" title="{{localize 'MARCA.Recover'}}"></a>{{else}}<a class="pip" data-action="castSpell" title="{{localize 'MARCA.Cast'}}"></a>{{/if}}{{/each}}</span>
+        {{#unless ../cantrip}}<a data-action="prepDown"><i class="fa-solid fa-minus"></i></a><a data-action="prepUp" title="{{localize 'MARCA.Memorize'}}"><i class="fa-solid fa-plus"></i></a>{{/unless}}
+        <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+      {{/each}}
+    </ul>
+  </div>
+  {{else}}<p class="hint">{{localize "MARCA.NoSpells"}}</p>{{/each}}
+  <p class="hint">{{localize "MARCA.DropHint"}}</p>
+</section>

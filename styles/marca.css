@@ -1,0 +1,358 @@
+/* ====================== La Marca del Este — estilo "hoja de papel" ====================== */
+body { --m-ink:#2a1a0b; --m-ink-soft:#5b4630; --m-parch:#efe0bb; --m-card:#f6ebcd; --m-accent:#8c1d18; --m-accent-2:#b8862b; --m-line:#a9894f; --m-leather:#3b2414; --m-gold:#d8a93a;
+  --m-font-title:"Modesto Condensed","Palatino Linotype","Book Antiqua",Georgia,serif; --m-font:"Amiri","Palatino Linotype","Book Antiqua",Georgia,serif; }
+body.marca-cronicas { --m-ink:#1d2a2b; --m-ink-soft:#3f5559; --m-parch:#e6dfc6; --m-card:#f1ecd8; --m-accent:#175b63; --m-line:#8d9a8b; --m-leather:#1f3436; }
+body.marca-clasicos { --m-parch:#e8d8b5; --m-card:#f3e8c9; --m-accent:#6e4a12; --m-accent-2:#a8312a; --m-line:#9c8153; --m-leather:#3a2a12; }
+body.marca-estelar { --m-ink:#d6f1ff; --m-ink-soft:#8fb7cc; --m-parch:#0f1a2b; --m-card:#1a2d47; --m-accent:#18d3c8; --m-accent-2:#7aa7ff; --m-line:#2b5b7a; --m-leather:#07101d; --m-gold:#18d3c8; }
+
+.marca.sheet { font-family:var(--m-font); }
+.marca.sheet .window-header { background:linear-gradient(180deg,var(--m-leather),#1a0f07); color:#f2e3bd; border-bottom:2px solid var(--m-gold); }
+.marca.sheet .window-header .window-title { font-family:var(--m-font-title); letter-spacing:.06em; }
+.marca.sheet .window-content { color:var(--m-ink); padding:10px 12px 12px; gap:6px; font-size:15px;
+  background:radial-gradient(ellipse at 15% 0%,rgba(255,255,255,.55),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(110,60,15,.28),transparent 60%),
+  url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .28  0 0 0 0 .1  0 0 0 .2 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),var(--m-parch);
+  box-shadow:inset 0 0 0 3px var(--m-parch),inset 0 0 0 5px var(--m-line),inset 0 0 40px rgba(90,50,10,.35); }
+.marca input,.marca select,.marca textarea { font-family:var(--m-font); color:var(--m-ink); }
+.marca input[type=text],.marca input[type=number],.marca select { background:transparent; border:none; border-bottom:1px dashed var(--m-line); border-radius:0; box-shadow:none; height:24px; padding:0 3px; }
+.marca input[type=number] { text-align:center; }
+.marca input:focus,.marca select:focus { border-bottom:1px solid var(--m-accent); background:rgba(255,255,255,.35); outline:none; box-shadow:none; }
+.marca a { color:inherit; text-decoration:none; cursor:pointer; transition:color .12s,transform .12s; } .marca a:hover { color:var(--m-accent); }
+.marca .hint { text-align:center; opacity:.65; font-size:.85em; font-style:italic; margin:6px 0; }
+.marca .warn { color:var(--m-accent); background:rgba(140,29,24,.08); border-left:3px solid var(--m-accent); padding:4px 8px; font-size:.9em; }
+
+.marca h3.ribbon,.marca h4.ribbon { margin:14px 0 8px; padding:0; border:none; display:flex; justify-content:center; align-items:center; gap:10px; }
+.marca .ribbon::before,.marca .ribbon::after { content:""; flex:1; height:2px; background:linear-gradient(90deg,transparent,var(--m-line) 30%,var(--m-line) 70%,transparent); }
+.marca .ribbon > span { font-family:var(--m-font-title); font-weight:400; font-size:1.25rem; letter-spacing:.12em; text-transform:uppercase; color:#fff4d6;
+  background:linear-gradient(180deg,var(--m-accent),color-mix(in srgb,var(--m-accent) 70%,black)); padding:2px 22px;
+  clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%,10px 50%); text-shadow:0 1px 2px rgba(0,0,0,.5); }
+.marca .ribbon > em { font-style:normal; font-size:.9em; white-space:nowrap; color:var(--m-ink-soft); } .marca .ribbon > em input { width:40px; }
+
+.marca .sheet-header { display:grid; grid-template-columns:112px 1fr 92px; gap:12px; padding-bottom:8px; border-bottom:3px double var(--m-line); }
+.marca .portrait-wrap { padding:5px; background:linear-gradient(135deg,var(--m-gold),#7a5a1c); border-radius:6px; box-shadow:0 3px 8px rgba(0,0,0,.45),inset 0 0 0 2px rgba(255,255,255,.35); align-self:start; }
+.marca .portrait { width:100%; height:118px; object-fit:cover; border:2px solid var(--m-leather); border-radius:3px; cursor:pointer; display:block; }
+.marca .head-main { display:flex; flex-direction:column; gap:5px; min-width:0; }
+.marca input.name { font-family:var(--m-font-title); font-size:2.1rem; line-height:1.1; height:42px; letter-spacing:.04em; border-bottom:2px solid var(--m-accent) !important; color:var(--m-accent); width:100%; }
+.marca .slots { display:flex; gap:6px; flex-wrap:wrap; }
+.marca .slot { position:relative; flex:1 1 140px; min-width:130px; display:flex; align-items:center; gap:6px; padding:12px 8px 4px; background:var(--m-card); border:1px solid var(--m-line); border-radius:4px; }
+.marca .slot.empty { border-style:dashed; background:transparent; justify-content:center; }
+.marca .slot-label { position:absolute; top:-1px; left:8px; font-size:.62rem; font-family:var(--m-font-title); letter-spacing:.15em; text-transform:uppercase; color:var(--m-ink-soft); background:var(--m-parch); padding:0 4px; transform:translateY(-50%); }
+.marca .slot img { width:22px; height:22px; border:none; } .marca .slot-name { flex:1; font-weight:bold; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.marca .slot-x { opacity:.4; } .marca .slot-x:hover { opacity:1; } .marca .slot-pick { opacity:.75; font-style:italic; font-size:.9rem; }
+.marca .vitals { display:flex; gap:8px; align-items:center; }
+.marca .level-orb { position:relative; flex:none; width:52px; height:52px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#f6d889,var(--m-gold) 55%,#7a5a1c); border:2px solid var(--m-leather); box-shadow:0 2px 4px rgba(0,0,0,.4); text-align:center; color:#2a1a0b; }
+.marca .level-orb small { position:absolute; top:3px; left:0; right:0; font-size:.55rem; letter-spacing:.1em; font-family:var(--m-font-title); }
+.marca .level-orb input { position:absolute; bottom:4px; left:8px; width:36px; height:28px; font-size:1.45rem; font-weight:bold; font-family:var(--m-font-title); border:none; color:#2a1a0b; }
+.marca .level-orb em { position:absolute; right:-4px; top:-4px; font-style:normal; background:var(--m-accent); color:#fff; border-radius:50%; width:18px; height:18px; font-size:.7rem; line-height:18px; }
+.marca .bars { flex:1; display:flex; flex-direction:column; gap:4px; min-width:0; }
+.marca .bar { position:relative; height:22px; background:rgba(0,0,0,.22); border:1px solid var(--m-leather); border-radius:11px; overflow:hidden; box-shadow:inset 0 2px 4px rgba(0,0,0,.35); }
+.marca .bar .fill { height:100%; transition:width .3s; }
+.marca .bar.xp .fill { background:linear-gradient(180deg,#7aa7ff,#3158b8); } .marca .bar.hp .fill { background:linear-gradient(180deg,#d9534f,#8c1d18); }
+.marca .bar.hp.down .fill { background:linear-gradient(180deg,#e0a030,#9a5a00); } .marca .bar.hp.dead .fill { background:#333; }
+.marca .bar.enc .fill { background:linear-gradient(180deg,#7cc27a,#3d7a3a); } .marca .bar.enc.media .fill { background:linear-gradient(180deg,#e0b24a,#a8741a); } .marca .bar.enc.sobrecarga .fill { background:linear-gradient(180deg,#d9534f,#8c1d18); }
+.marca .bar span { position:absolute; inset:0; display:flex; justify-content:center; align-items:center; gap:4px; color:#fff; font-weight:bold; font-size:.88rem; text-shadow:0 1px 2px #000,0 0 3px #000; }
+.marca .bar input { width:46px; height:18px; color:#fff; border-bottom:1px dashed rgba(255,255,255,.6); text-shadow:0 1px 2px #000; }
+.marca .bar .status { position:absolute; right:10px; font-size:.75rem; font-style:normal; text-transform:uppercase; letter-spacing:.1em; }
+.marca .bar .levelup { position:absolute; right:6px; top:1px; background:var(--m-gold); color:#2a1a0b; border-radius:9px; padding:0 8px; font-size:.75rem; font-weight:bold; text-shadow:none; animation:pulse 1.4s infinite; }
+@keyframes pulse { 50% { box-shadow:0 0 8px 2px var(--m-gold); } }
+.marca .hp-tools { display:flex; flex-direction:column; gap:4px; color:var(--m-ink-soft); }
+.marca .head-badges { display:flex; flex-direction:column; gap:7px; align-items:center; }
+.marca .shield { width:70px; height:78px; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff4d6; background:linear-gradient(160deg,var(--m-accent),color-mix(in srgb,var(--m-accent) 55%,black)); clip-path:polygon(0 0,100% 0,100% 58%,50% 100%,0 58%); padding-bottom:8px; }
+.marca .shield b { font-family:var(--m-font-title); font-size:2rem; line-height:1; } .marca .shield small { font-size:.65rem; letter-spacing:.2em; font-family:var(--m-font-title); }
+.marca .badge { width:62px; display:flex; flex-direction:column; align-items:center; padding:3px 0; border:2px solid var(--m-line); border-radius:8px; background:var(--m-card); }
+.marca .badge b,.marca .badge i { font-size:1.15rem; font-family:var(--m-font-title); } .marca .badge small { font-size:.6rem; letter-spacing:.15em; font-family:var(--m-font-title); color:var(--m-ink-soft); }
+.marca a.badge:hover { border-color:var(--m-accent); transform:rotate(-4deg); }
+
+.marca nav.tabs { display:flex; gap:3px; border-bottom:2px solid var(--m-leather); padding:0 4px; margin:0; }
+.marca nav.tabs a { flex:1; display:flex; gap:6px; align-items:center; justify-content:center; padding:4px; font-family:var(--m-font-title); letter-spacing:.08em; font-size:1rem; text-transform:uppercase; color:#f2e3bd; background:linear-gradient(180deg,color-mix(in srgb,var(--m-leather) 80%,white),var(--m-leather)); border-radius:8px 8px 0 0; opacity:.75; }
+.marca nav.tabs a.active { opacity:1; background:linear-gradient(180deg,var(--m-accent),color-mix(in srgb,var(--m-accent) 70%,black)); box-shadow:0 -2px 0 var(--m-gold) inset; }
+.marca nav.tabs a:hover { opacity:1; color:#fff; } .marca section.tab { padding:4px 6px 12px; }
+
+.marca .two-col { display:grid; grid-template-columns:1.25fr 1fr; gap:16px; }
+.marca .abilities { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+.marca .ability { position:relative; display:flex; flex-direction:column; align-items:center; gap:3px; padding:6px 4px 8px; background:var(--m-card); border:2px solid var(--m-line); border-radius:12px 12px 26px 26px; box-shadow:0 2px 4px rgba(0,0,0,.25),inset 0 0 0 2px rgba(255,255,255,.4); }
+.marca .ability.primary { border-color:var(--m-accent-2); box-shadow:0 0 0 2px var(--m-accent-2),0 2px 6px rgba(0,0,0,.3); }
+.marca .ab-name { font-family:var(--m-font-title); letter-spacing:.1em; text-transform:uppercase; font-size:.95rem; color:var(--m-accent); }
+.marca .ab-score input { width:64px; height:50px; font-family:var(--m-font-title); font-size:2.3rem; border:none; text-align:center; background:radial-gradient(circle,rgba(255,255,255,.6),transparent 70%); }
+.marca .ab-mod { position:absolute; right:-8px; top:22px; min-width:30px; height:30px; line-height:26px; text-align:center; font-family:var(--m-font-title); font-size:1.15rem; color:#fff4d6; background:var(--m-accent); border:2px solid var(--m-leather); border-radius:50%; }
+.marca .ab-extra { display:flex; gap:8px; font-size:.75rem; align-items:center; } .marca .ab-extra label { display:flex; gap:3px; align-items:center; } .marca .ab-extra .sp input { width:30px; height:18px; }
+.marca .ab-extra .cp input { appearance:none; width:14px; height:14px; border:2px solid var(--m-accent-2); border-radius:50%; margin:0; } .marca .ab-extra .cp input:checked { background:var(--m-accent-2); box-shadow:inset 0 0 0 2px var(--m-card); }
+.marca .ab-save { font-size:.78rem; color:var(--m-ink-soft); border:1px solid var(--m-line); border-radius:10px; padding:0 8px; }
+.marca ul.saves,.marca ul.extras { list-style:none; margin:0; padding:0; }
+.marca ul.saves li { display:flex; align-items:center; justify-content:space-between; padding:3px 8px; border-bottom:1px dotted var(--m-line); } .marca ul.saves li input { width:48px; font-family:var(--m-font-title); font-size:1.2rem; } .marca ul.saves li input[readonly] { border-bottom:none; }
+.marca ul.extras li { display:flex; justify-content:space-between; gap:8px; padding:2px 8px; border-bottom:1px dotted var(--m-line); font-size:.92rem; } .marca ul.extras b { font-family:var(--m-font-title); color:var(--m-accent); white-space:nowrap; }
+
+.marca ul.items { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:4px; }
+.marca ul.items li { display:flex; align-items:center; gap:8px; padding:3px 8px; background:var(--m-card); border:1px solid var(--m-line); border-left:4px solid var(--m-accent-2); border-radius:4px; cursor:grab; box-shadow:0 1px 2px rgba(0,0,0,.15); }
+.marca ul.items li:hover { border-left-color:var(--m-accent); }
+.marca ul.items li img { width:30px; height:30px; border:1px solid var(--m-line); border-radius:3px; flex:none; }
+.marca ul.items li .n { flex:1; font-weight:bold; display:flex; flex-direction:column; line-height:1.15; min-width:0; }
+.marca ul.items li .n small { font-weight:normal; font-size:.76rem; color:var(--m-ink-soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.marca ul.items li > a { color:var(--m-ink-soft); padding:0 2px; } .marca ul.items li > a.on { color:var(--m-accent); }
+.marca ul.items li.empty-row { justify-content:center; font-style:italic; opacity:.6; border-style:dashed; cursor:default; box-shadow:none; background:transparent; }
+.marca .tag { display:inline-block; padding:0 8px; border-radius:10px; background:color-mix(in srgb,var(--m-accent-2) 25%,transparent); border:1px solid var(--m-accent-2); font-size:.8rem; white-space:nowrap; }
+.marca .tag.dmg { background:var(--m-accent); color:#fff4d6; border-color:var(--m-leather); font-family:var(--m-font-title); font-size:.95rem; } .marca .tag.pen { background:rgba(140,29,24,.15); border-color:var(--m-accent); }
+.marca .qty { display:inline-flex; align-items:center; gap:6px; background:rgba(0,0,0,.08); border-radius:12px; padding:0 8px; } .marca .qty b { min-width:18px; text-align:center; font-family:var(--m-font-title); font-size:1.05rem; }
+.marca .combat-banner { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-top:4px; }
+.marca .cb { display:flex; flex-direction:column; align-items:center; background:var(--m-card); border:2px solid var(--m-line); border-radius:8px; padding:4px; }
+.marca .cb small { font-family:var(--m-font-title); letter-spacing:.12em; text-transform:uppercase; font-size:.7rem; color:var(--m-ink-soft); text-align:center; }
+.marca .cb b { font-family:var(--m-font-title); font-size:1.9rem; color:var(--m-accent); line-height:1.1; } .marca .cb input { width:56px; font-size:1.2rem; }
+
+.marca .purse { background:var(--m-card); border:2px solid var(--m-line); border-radius:10px; padding:8px; margin-bottom:8px; }
+.marca .coins { display:flex; gap:10px; justify-content:space-around; flex-wrap:wrap; } .marca .coin { display:flex; flex-direction:column; align-items:center; gap:2px; }
+.marca .coin .disc { width:42px; height:42px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:var(--m-font-title); font-size:.85rem; color:#3a2a0a; border:3px double rgba(0,0,0,.4); box-shadow:0 2px 3px rgba(0,0,0,.45),inset 0 0 6px rgba(255,255,255,.6); background:radial-gradient(circle at 35% 30%,#ffe9a3,#d8a93a 60%,#8a6314); }
+.marca .coin.pt .disc { background:radial-gradient(circle at 35% 30%,#fff,#cfd8dc 60%,#78909c); } .marca .coin.electrum .disc { background:radial-gradient(circle at 35% 30%,#fff6c8,#c9c27a 60%,#8a8440); }
+.marca .coin.plata .disc { background:radial-gradient(circle at 35% 30%,#fff,#bfbfbf 60%,#777); } .marca .coin.cobre .disc { background:radial-gradient(circle at 35% 30%,#ffd9bd,#c47a3d 60%,#7a3f14); color:#fff4d6; }
+.marca .coin input { width:64px; font-size:1.15rem; font-family:var(--m-font-title); }
+.marca .purse-tools { display:flex; gap:8px; justify-content:center; align-items:center; margin-top:6px; } .marca .wealth { font-style:italic; color:var(--m-ink-soft); }
+.marca a.btn { display:inline-flex; align-items:center; gap:5px; padding:2px 12px; border-radius:14px; color:#fff4d6; background:linear-gradient(180deg,var(--m-accent),color-mix(in srgb,var(--m-accent) 65%,black)); border:1px solid var(--m-leather); font-size:.9rem; box-shadow:0 1px 3px rgba(0,0,0,.4); }
+.marca a.btn:hover { color:#fff; filter:brightness(1.15); } .marca .line { display:flex; gap:10px; align-items:center; flex-wrap:wrap; } .marca .line input[type=number] { width:56px; }
+
+.marca .spell-top { display:flex; gap:10px; align-items:center; justify-content:center; } .marca .spell-level.over .ribbon > em { color:#c00; }
+.marca .pips { display:inline-flex; gap:4px; } .marca .pip { width:16px; height:16px; border-radius:50%; border:2px solid var(--m-accent); background:radial-gradient(circle at 35% 30%,#ffb3a8,var(--m-accent)); box-shadow:0 0 5px rgba(140,29,24,.6); }
+.marca .pip.spent { background:transparent; box-shadow:none; opacity:.5; }
+
+.marca .card { background:var(--m-card); border:2px solid var(--m-line); border-radius:10px; padding:8px 12px; margin-bottom:10px; }
+.marca .card > header { display:flex; align-items:center; gap:10px; border-bottom:2px solid var(--m-accent); padding-bottom:4px; margin-bottom:6px; } .marca .card > header img { width:40px; height:40px; border:none; }
+.marca .card > header h3 { flex:1; margin:0; border:none; font-family:var(--m-font-title); font-size:1.5rem; color:var(--m-accent); letter-spacing:.05em; } .marca .card h3 small { font-size:.65em; color:var(--m-ink-soft); }
+.marca .card dl { display:grid; grid-template-columns:max-content 1fr; gap:2px 12px; margin:0; } .marca .card dt { font-weight:bold; color:var(--m-ink-soft); } .marca .card dd { margin:0; }
+.marca .lvl-feature { margin-top:6px; padding-left:8px; border-left:3px solid var(--m-accent-2); } .marca .lvl-feature b { color:var(--m-accent); margin-right:6px; } .marca .next { font-style:italic; color:var(--m-ink-soft); font-size:.9rem; }
+
+.marca.item .window-content { display:flex; flex-direction:column; } .marca .item-body { display:flex; flex-direction:column; height:100%; gap:6px; }
+.marca .item-header { grid-template-columns:88px 1fr; } .marca .item-header .portrait { height:84px; }
+.marca .chips { display:flex; gap:8px; align-items:center; } .marca .chip { padding:1px 12px; border-radius:12px; background:var(--m-card); border:1px solid var(--m-line); font-size:.85rem; }
+.marca .item-scroll { flex:1; overflow-y:auto; padding-right:4px; }
+.marca fieldset { border:1px solid var(--m-line); border-radius:8px; margin:6px 0; padding:4px 10px 8px; background:rgba(255,255,255,.18); }
+.marca fieldset legend { font-family:var(--m-font-title); letter-spacing:.1em; text-transform:uppercase; color:var(--m-accent); padding:0 8px; }
+.marca fieldset.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:4px 14px; } .marca fieldset.grid.req { grid-template-columns:repeat(6,1fr); } .marca fieldset.grid.one { grid-template-columns:1fr; }
+.marca fieldset label { display:flex; gap:6px; align-items:center; } .marca fieldset label input[type=text],.marca fieldset label select { flex:1; } .marca fieldset label input[type=number] { width:60px; }
+.marca fieldset.one { display:block; } .marca .feat-row { display:grid; grid-template-columns:1fr 2fr 24px; gap:6px; margin:3px 0; }
+.marca .prog-wrap { overflow-x:auto; } .marca table.prog { width:100%; border-collapse:collapse; font-size:.85rem; }
+.marca table.prog th { font-family:var(--m-font-title); letter-spacing:.08em; background:var(--m-leather); color:#f2e3bd; padding:2px 4px; } .marca table.prog td { border-bottom:1px dotted var(--m-line); padding:1px 2px; text-align:center; }
+.marca table.prog input[type=number] { width:54px; } .marca table.prog input[type=text] { width:100%; min-width:90px; }
+.marca prose-mirror { min-height:120px; background:rgba(255,255,255,.25); border:1px solid var(--m-line); border-radius:6px; padding:4px; }
+.marca-chat h3 { color:var(--m-accent); font-family:var(--m-font-title); margin:0 0 2px; }
+.marca nav.tabs a { white-space:nowrap; font-size:.92rem; letter-spacing:.04em; }
+.marca .bar input { width:58px; }
+
+/* ====================== v0.4 — pulido: casillas, iniciativa, barras, filas ====================== */
+/* Casillas de verificación propias (no dependen del estilo del núcleo) */
+.marca input[type=checkbox] { -webkit-appearance:none; appearance:none; flex:none; width:18px; height:18px; min-width:18px; max-width:18px; margin:0; padding:0; position:relative; cursor:pointer;
+  border:2px solid var(--m-accent-2); border-radius:4px; background:var(--m-card); box-shadow:inset 0 1px 2px rgba(0,0,0,.25); vertical-align:middle; transition:background .12s,border-color .12s; }
+.marca input[type=checkbox]::before { content:""; position:absolute; inset:2px; background:var(--m-accent); transform:scale(0); transition:transform .1s; font-size:0;
+  clip-path:polygon(14% 52%,0 66%,38% 100%,100% 18%,86% 4%,38% 70%); }
+.marca input[type=checkbox]::after { content:none; display:none; }
+.marca input[type=checkbox]:checked { border-color:var(--m-accent); background:color-mix(in srgb,var(--m-accent) 12%,var(--m-card)); }
+.marca input[type=checkbox]:checked::before { transform:scale(1); }
+.marca input[type=checkbox]:hover { border-color:var(--m-accent); }
+.marca input[type=checkbox]:focus,.marca input[type=checkbox]:focus-visible { border:2px solid var(--m-accent); background:var(--m-card); outline:2px solid var(--m-gold); outline-offset:1px; box-shadow:none; }
+.marca input[type=checkbox]:disabled { opacity:.5; cursor:default; }
+.marca label.check { display:flex; align-items:center; gap:8px; cursor:pointer; }
+/* CP: pastilla conmutable */
+.marca .ab-extra .cp { position:relative; cursor:pointer; }
+.marca .ab-extra .cp input[type=checkbox] { position:absolute; opacity:0; width:0; height:0; min-width:0; border:0; pointer-events:none; }
+.marca .ab-extra .cp span { display:inline-block; padding:0 10px; border:2px solid var(--m-accent-2); border-radius:12px; font-family:var(--m-font-title); letter-spacing:.12em; font-size:.74rem; line-height:1.4;
+  color:var(--m-ink-soft); background:transparent; transition:all .12s; }
+.marca .ab-extra .cp:hover span { border-color:var(--m-accent); }
+.marca .ab-extra .cp input:checked + span { background:var(--m-accent-2); color:#2a1a0b; box-shadow:0 0 0 2px color-mix(in srgb,var(--m-accent-2) 35%,transparent); }
+.marca .ab-extra .cp input:focus-visible + span { outline:2px solid var(--m-gold); outline-offset:2px; }
+
+/* Iniciativa: dado d20 pulsable */
+.marca .badge.init { width:66px; height:72px; padding:0; gap:0; justify-content:center; border:none; border-radius:0; color:#2a1a0b; cursor:pointer;
+  background:linear-gradient(160deg,var(--m-gold),color-mix(in srgb,var(--m-gold) 50%,#4a2f00)); clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); transition:filter .12s,transform .12s; }
+.marca .badge.init i { font-size:.85rem; opacity:.65; }
+.marca .badge.init b { font-size:1.45rem; line-height:1; color:#2a1a0b; }
+.marca .badge.init small { color:#2a1a0b; opacity:.8; font-size:.55rem; }
+.marca a.badge.init:hover { border:none; filter:brightness(1.18); transform:rotate(-8deg) scale(1.05); }
+.marca a.badge.init:active { transform:rotate(8deg) scale(.96); }
+
+/* Barras: brillo y números legibles */
+.marca .bar { height:24px; border-radius:12px; }
+.marca .bar::after { content:""; position:absolute; inset:0 0 50% 0; background:linear-gradient(rgba(255,255,255,.3),transparent); pointer-events:none; border-radius:12px 12px 0 0; }
+.marca .bar input { background:rgba(0,0,0,.28); border-radius:4px; border-bottom:1px solid rgba(255,255,255,.55); font-weight:bold; height:18px; }
+.marca .bar input:focus { background:rgba(0,0,0,.5); border-bottom-color:#fff; }
+
+/* Filas de objetos: botones redondos */
+.marca ul.items li { transition:transform .1s,box-shadow .1s; min-height:38px; }
+.marca ul.items li:hover { transform:translateX(2px); box-shadow:0 2px 6px rgba(0,0,0,.25); }
+.marca ul.items li > a { width:26px; height:26px; display:inline-flex; align-items:center; justify-content:center; border-radius:50%; border:1px solid transparent; font-size:.82rem; flex:none; }
+.marca ul.items li > a:hover { background:color-mix(in srgb,var(--m-accent) 15%,transparent); border-color:var(--m-accent); color:var(--m-accent); }
+.marca ul.items li > a.on { background:var(--m-accent-2); color:#2a1a0b; border-color:var(--m-leather); }
+.marca ul.items li > a[data-action=rollAttack],.marca ul.items li > a[data-action=rollDamage],.marca ul.items li > a[data-action=castSpell],.marca ul.items li > a[data-action=consume] {
+  background:linear-gradient(180deg,var(--m-accent),color-mix(in srgb,var(--m-accent) 65%,black)); color:#fff4d6; border-color:var(--m-leather); box-shadow:0 1px 2px rgba(0,0,0,.4); }
+.marca ul.items li > a[data-action=rollAttack]:hover,.marca ul.items li > a[data-action=rollDamage]:hover,.marca ul.items li > a[data-action=castSpell]:hover,.marca ul.items li > a[data-action=consume]:hover { filter:brightness(1.2); color:#fff; }
+.marca nav.tabs a { transition:opacity .12s,transform .12s; } .marca nav.tabs a:not(.active):hover { transform:translateY(-1px); }
+.marca .ability { transition:transform .12s,box-shadow .12s; } .marca .ability:hover { transform:translateY(-2px); box-shadow:0 4px 10px rgba(0,0,0,.25); }
+
+/* ====================== Chat: tarjetas de tirada ====================== */
+.chat-message.marca-msg { background:transparent; border:none; box-shadow:none; padding:3px 0; }
+.chat-message.marca-msg .message-header { margin-bottom:2px; font-size:.75rem; opacity:.85; }
+.chat-message.marca-msg .message-content { padding:0; }
+.marca-card { --c-ink:#2a1a0b; --c-soft:#5b4630; --c-paper:#efe0bb; --c-card:#f8eecf; --c-accent:#8c1d18; --c-gold:#c9962f; --c-line:#a9894f; --c-dark:#3b2414;
+  --c-title:"Modesto Condensed","Palatino Linotype","Book Antiqua",Georgia,serif; --c-font:"Amiri","Palatino Linotype","Book Antiqua",Georgia,serif;
+  font-family:var(--c-font); color:var(--c-ink); text-align:left; line-height:1.3; border:2px solid var(--c-line); border-radius:8px; overflow:hidden; font-size:.95rem;
+  background:radial-gradient(ellipse at 10% 0%,rgba(255,255,255,.5),transparent 60%),var(--c-paper);
+  box-shadow:inset 0 0 0 2px var(--c-paper),inset 0 0 0 3px var(--c-line),0 2px 6px rgba(0,0,0,.4); }
+.marca-card.th-cronicas { --c-ink:#1d2a2b; --c-soft:#3f5559; --c-paper:#e6dfc6; --c-card:#f1ecd8; --c-accent:#175b63; --c-gold:#6fa9a0; --c-line:#8d9a8b; --c-dark:#1f3436; }
+.marca-card.th-clasicos { --c-paper:#e8d8b5; --c-card:#f3e8c9; --c-accent:#6e4a12; --c-gold:#a8312a; --c-line:#9c8153; --c-dark:#3a2a12; }
+.marca-card.th-estelar { --c-ink:#d6f1ff; --c-soft:#8fb7cc; --c-paper:#0f1a2b; --c-card:#1a2d47; --c-accent:#18a9a0; --c-gold:#18d3c8; --c-line:#2b5b7a; --c-dark:#07101d;
+  background:radial-gradient(ellipse at 10% 0%,rgba(24,211,200,.18),transparent 60%),var(--c-paper); }
+.marca-card.success { border-color:#3d7a3a; } .marca-card.fail { border-color:#8c1d18; } .marca-card.crit { border-color:#d8a93a; box-shadow:inset 0 0 0 2px var(--c-paper),0 0 10px 2px rgba(216,169,58,.6); } .marca-card.fumble { border-color:#4a1030; }
+.marca-card header { display:flex; align-items:center; gap:8px; padding:5px 8px; color:#f2e3bd; border-bottom:2px solid var(--c-gold);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--c-dark) 85%,white),var(--c-dark)); }
+.marca-card header img { width:34px; height:34px; flex:none; object-fit:cover; border:2px solid var(--c-gold); border-radius:5px; background:#0003; }
+.marca-card .head-text { display:flex; flex-direction:column; min-width:0; }
+.marca-card h4 { margin:0; padding:0; border:none; font-family:var(--c-title); font-weight:400; font-size:1.2rem; letter-spacing:.06em; line-height:1.1; color:#fff4d6; text-shadow:0 1px 2px #000; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.marca-card header small { font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; opacity:.8; }
+.marca-card .kind { margin-left:auto; font-size:1.25rem; color:var(--c-gold); opacity:.9; }
+.marca-card .dice-line { display:flex; align-items:center; justify-content:center; gap:8px; padding:8px 8px 0; flex-wrap:wrap; }
+.marca-card .chips { display:flex; gap:4px; align-items:center; justify-content:center; flex-wrap:wrap; }
+.marca-card .die { min-width:30px; height:30px; padding:0 4px; display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box; font-family:var(--c-title); font-size:1.15rem; line-height:1;
+  color:#2a1a0b; background:linear-gradient(160deg,#fffaf0,#e9d7a5); border:2px solid var(--c-dark); border-radius:6px; box-shadow:inset 0 -3px 0 rgba(0,0,0,.12),0 1px 3px rgba(0,0,0,.35); }
+.marca-card .die.d20 { width:36px; height:38px; border:none; border-radius:0; clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); background:linear-gradient(160deg,#fffaf0,#d8c48e); box-shadow:none; }
+.marca-card .die.max { background:linear-gradient(160deg,#fff6bd,var(--c-gold)); color:#3a2400; }
+.marca-card .die.min { background:linear-gradient(160deg,#ffd9d4,#d9534f); color:#4a0b07; }
+.marca-card .die.dropped { opacity:.35; text-decoration:line-through; }
+.marca-card .mod { font-family:var(--c-title); font-size:1.15rem; color:var(--c-soft); padding:0 2px; }
+.marca-card .eq { font-size:1.3rem; opacity:.55; }
+.marca-card .total { min-width:48px; text-align:center; font-family:var(--c-title); font-weight:400; font-size:2.1rem; line-height:1.05; padding:0 10px; color:#fff4d6; border-radius:8px; border:2px solid var(--c-dark);
+  background:linear-gradient(180deg,var(--c-accent),color-mix(in srgb,var(--c-accent) 60%,black)); text-shadow:0 2px 3px rgba(0,0,0,.6); box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 2px 4px rgba(0,0,0,.35); }
+.marca-card .formula { text-align:center; font-size:.7rem; letter-spacing:.06em; color:var(--c-soft); padding:2px 8px 0; }
+.marca-card .outcome { margin:6px 10px 2px; padding:3px 8px; text-align:center; font-family:var(--c-title); font-size:1.1rem; letter-spacing:.16em; text-transform:uppercase; color:#fff; border-radius:4px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--c-dark) 80%,white),var(--c-dark)); text-shadow:0 1px 2px #000; clip-path:polygon(0 0,100% 0,calc(100% - 8px) 50%,100% 100%,0 100%,8px 50%); }
+.marca-card .outcome.success { background:linear-gradient(180deg,#58a553,#2f6a2c); } .marca-card .outcome.fail { background:linear-gradient(180deg,#cf5a52,#8c1d18); }
+.marca-card .outcome.crit { background:linear-gradient(180deg,#ffe58a,#c9962f); color:#3a2400; text-shadow:0 1px 0 rgba(255,255,255,.5); animation:marca-glow 1.6s infinite; }
+.marca-card .outcome.fumble { background:linear-gradient(180deg,#6b2a55,#2a0a1e); }
+@keyframes marca-glow { 50% { filter:brightness(1.25) drop-shadow(0 0 4px #ffd75a); } }
+.marca-card .rows { list-style:none; margin:6px 10px 2px; padding:0; font-size:.86rem; }
+.marca-card .rows li { display:flex; justify-content:space-between; gap:10px; padding:1px 2px; border-bottom:1px dotted var(--c-line); }
+.marca-card .rows li span { color:var(--c-soft); } .marca-card .rows li b { font-family:var(--c-title); font-weight:400; letter-spacing:.04em; }
+.marca-card .body { padding:6px 10px 8px; font-size:.88rem; max-height:240px; overflow:auto; } .marca-card .body p { margin:.3em 0; } .marca-card .body h4 { font-size:1rem; color:var(--c-accent); text-shadow:none; white-space:normal; }
+.marca-card .actions { display:flex; gap:6px; padding:4px 10px 8px; }
+.marca-card .actions button { flex:1; height:auto; min-height:26px; line-height:1.2; cursor:pointer; font-family:var(--c-title); letter-spacing:.08em; font-size:.9rem; color:#fff4d6; border:1px solid var(--c-dark); border-radius:5px;
+  background:linear-gradient(180deg,var(--c-accent),color-mix(in srgb,var(--c-accent) 60%,black)); box-shadow:0 1px 2px rgba(0,0,0,.4); }
+.marca-card .actions button:hover { filter:brightness(1.2); }
+/* Insignias de cabecera compactas: escudo arriba, iniciativa y movimiento debajo */
+.marca .head-badges { flex-direction:row; flex-wrap:wrap; justify-content:center; align-content:flex-start; gap:6px 4px; width:92px; }
+.marca .head-badges .shield { margin:0 auto; flex:0 0 70px; }
+.marca .badge.init { width:46px; height:52px; } .marca .badge.init i { display:none; } .marca .badge.init b { font-size:1.15rem; } .marca .badge.init small { font-size:.5rem; }
+.marca .head-badges .badge:not(.init) { width:42px; height:50px; padding:2px 0; box-sizing:border-box; justify-content:center; } .marca .head-badges .badge:not(.init) b { font-size:1rem; } .marca .head-badges .badge:not(.init) small { font-size:.5rem; letter-spacing:.05em; }
+
+/* ====================== Iconos game-icons.net ====================== */
+.marca .gi { width:1.2em; height:1.2em; }
+.marca .ab-name { display:flex; flex-direction:column; align-items:center; gap:0; } .marca .ab-name .gi { width:1.5em; height:1.5em; color:var(--m-accent); margin-bottom:1px; }
+.marca ul.saves li .roll .gi { width:1.35em; height:1.35em; margin-right:4px; color:var(--m-accent); }
+.marca .ab-save .gi { width:1.1em; height:1.1em; }
+.marca .shield + .badge .gi,.marca .badge .gi { width:1em; height:1em; }
+.marca nav.tabs a .gi { width:1.3em; height:1.3em; }
+.marca ul.items li > a .gi { width:1.05em; height:1.05em; vertical-align:middle; }
+.marca ul.items li > img { background:#1b1109; padding:0; border-radius:5px; width:34px; height:34px; border:1px solid var(--m-leather); box-shadow:0 1px 3px rgba(0,0,0,.4); }
+.marca .bar span .gi { width:1.05em; height:1.05em; color:#ffd9d4; filter:drop-shadow(0 1px 1px #000); }
+.marca .btn .gi { width:1.1em; height:1.1em; margin-right:2px; }
+.marca .hp-tools a .gi { width:1.3em; height:1.3em; }
+.marca .levelup .gi { width:1.1em; height:1.1em; }
+.marca .slot img,.marca .class-card header img { background:#1b1109; border-radius:5px; }
+.marca-card .kind.gi { width:1.5em; height:1.5em; }
+.marca-card .actions button .gi { width:1.1em; height:1.1em; margin-right:3px; }
+
+/* ====================== v0.5.2 — tamaños de texto mínimos legibles ====================== */
+.marca.sheet .window-content { font-size:16px; }
+.marca .slot-label { font-size:.74rem; } .marca .level-orb small { font-size:.7rem; } .marca .level-orb em { font-size:.8rem; }
+.marca .bar .status,.marca .bar .levelup { font-size:.82rem; } .marca .bar span { font-size:1rem; }
+.marca .shield small { font-size:.78rem; } .marca .badge small { font-size:.74rem; }
+.marca .badge.init small,.marca .head-badges .badge:not(.init) small { font-size:.68rem; letter-spacing:.06em; }
+.marca .head-badges .badge:not(.init) b { font-size:1.1rem; } .marca .badge.init b { font-size:1.25rem; }
+.marca .ab-extra { font-size:.86rem; } .marca .ab-extra .cp span { font-size:.8rem; } .marca .ab-save { font-size:.88rem; } .marca .ab-name { font-size:1.02rem; }
+.marca ul.items li .n { font-size:1.02rem; } .marca ul.items li .n small { font-size:.86rem; }
+.marca .cb small { font-size:.8rem; } .marca .card h3 small { font-size:.8em; }
+.marca .tag { font-size:.86rem; } .marca .hint { font-size:.92em; } .marca .warn { font-size:.95em; }
+.marca ul.extras li { font-size:.98rem; } .marca table.prog { font-size:.92rem; } .marca .chip { font-size:.9rem; } .marca a.btn { font-size:.95rem; }
+.marca nav.tabs a { font-size:.98rem; } .marca label { font-size:.95rem; }
+.chat-message.marca-msg .message-header { font-size:.82rem; }
+.marca-card { font-size:1rem; } .marca-card header small { font-size:.78rem; } .marca-card .formula { font-size:.8rem; }
+.marca-card .rows { font-size:.95rem; } .marca-card .body { font-size:.95rem; } .marca-card .actions button { font-size:.98rem; }
+.marca .ab-name { font-size:.98rem; letter-spacing:.02em; white-space:nowrap; padding:0 14px; } .marca .ability .ab-mod { z-index:1; }
+.marca .ab-extra .sp input { font-size:.9rem; width:34px; height:20px; }
+.marca .bar input { font-size:.95rem; }
+.marca .abilities { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.marca .ab-name { padding:0; letter-spacing:0; font-size:.94rem; }
+.marca .ability .ab-mod { top:-9px; right:-7px; }
+
+/* v0.6 diálogo de circunstancias */
+.marca-circ { display: grid; gap: 4px; max-height: 60vh; overflow-y: auto; }
+.marca-circ label.circ { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.marca-circ label.circ span { flex: 1; }
+.marca-circ label.circ b { min-width: 34px; text-align: right; }
+
+/* v0.7 hoja de monstruo */
+.marca.npc .npc-tags { display:flex; flex-wrap:wrap; gap:4px; margin:2px 0 6px; }
+.marca.npc .npc-tags .tag { font-size:.9rem; }
+.marca.npc .npc-body { padding:2px 4px 12px; }
+.marca.npc .npc-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:6px 12px; }
+.marca.npc .npc-grid label { display:flex; flex-direction:column; font-size:.9rem; font-family:var(--m-font-title); }
+.marca.npc .npc-grid input { font-size:1rem; }
+.marca.npc .hd-in { display:flex; align-items:center; gap:4px; } .marca.npc .hd-in input { width:3.2em; } .marca.npc .hd-in { font-size:0; } .marca.npc .hd-in input { font-size:1rem; }
+.marca.npc .npc-abilities { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin:6px 0; }
+.marca.npc .npc-abilities .ab-save { display:flex; align-items:center; gap:6px; padding:5px 8px; border:1px solid var(--m-line); border-radius:6px; background:color-mix(in srgb,var(--m-paper,#f3e8cc) 85%,white); font-size:.95rem; }
+.marca.npc .npc-abilities .ab-save.primary { border-color:var(--m-accent); font-weight:700; }
+.marca.npc .npc-savecat { display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:.95rem; }
+.marca.npc .npc-special,.marca.npc .npc-notes { font-size:1rem; line-height:1.4; padding:4px 2px; }
+.marca.npc .combat-banner .cb input { width:3.4em; }
+
+/* v0.8 posturas y condiciones */
+.marca .stances { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 8px; }
+.marca .stance { display:inline-flex; align-items:center; gap:6px; padding:3px 10px 3px 4px; border:1px solid var(--m-line); border-radius:999px; font-size:.95rem; cursor:pointer; background:color-mix(in srgb,var(--m-paper,#f3e8cc) 85%,white); }
+.marca .stance img { width:22px; height:22px; border:0; border-radius:50%; object-fit:cover; }
+.marca .stance.on { background:var(--m-accent); color:#fff4d6; border-color:var(--m-accent); }
+.marca .stance.cond { background:#5b3d7a; border-color:#5b3d7a; }
+
+/* v0.9.1 — scroll vertical en hojas (personaje, PNJ/enemigo, objeto) */
+.marca.sheet .window-content { display:flex; flex-direction:column; overflow:hidden; min-height:0; }
+.marca.sheet .window-content > form, .marca.sheet form.window-content { min-height:0; }
+.marca.sheet .window-content > .sheet-header, .marca.sheet .window-content > nav.tabs { flex:none; }
+.marca.sheet .window-content > section.tab { flex:1 1 0; min-height:0; overflow-y:auto; overflow-x:hidden; scrollbar-gutter:stable; }
+.marca.sheet .window-content > .npc-body, .marca.sheet .window-content > .item-body { flex:1 1 0; min-height:0; overflow-y:auto; overflow-x:hidden; display:flex; flex-direction:column; gap:6px; scrollbar-gutter:stable; }
+.marca.sheet .item-body .item-scroll { flex:1 1 auto; min-height:0; overflow-y:auto; }
+.marca.sheet .item-body > .sheet-header, .marca.sheet .npc-body > .sheet-header { flex:none; }
+
+/* v0.9.3 — check centrado en su recuadro */
+.marca input[type=checkbox] { box-sizing:border-box; display:inline-block; }
+.marca input[type=checkbox]::before { box-sizing:border-box; position:absolute; inset:0; top:0; left:0; right:0; bottom:0; margin:auto; width:10px; height:9px;
+  clip-path:polygon(0 52%,14% 38%,38% 62%,86% 8%,100% 22%,38% 92%); }
+.marca label.check, .marca label.cp { line-height:18px; }
+
+/* v0.10 — rasgos agrupados y enviables al chat */
+.marca h4.feat-group { margin:10px 0 2px; font-family:var(--m-font-title); letter-spacing:.1em; text-transform:uppercase; font-size:.9rem; color:var(--m-accent); border-bottom:1px solid var(--m-line); }
+.marca ul.items li .n a { cursor:pointer; }
+
+/* v0.11.1 — rasgos desplegables y texto legible en hojas de objeto (clase, especie…) */
+.marca ul.items li.feat { display:block; padding:0; }
+.marca li.feat .feat-head { display:flex; align-items:center; gap:6px; padding:2px 4px; }
+.marca li.feat .feat-head .n { flex:1; min-width:0; }
+.marca li.feat .chev i { transition:transform .15s; font-size:.8rem; opacity:.7; } .marca li.feat.open .chev i { transform:rotate(90deg); }
+.marca li.feat .feat-desc { display:none; margin:2px 6px 6px 30px; padding:4px 8px; border-left:3px solid var(--m-accent-2); background:rgba(255,255,255,.18); font-size:.92em; line-height:1.35; }
+.marca li.feat.open .feat-desc { display:block; } .marca li.feat .feat-desc p { margin:.3em 0; }
+.marca li.feat.open .feat-desc { color:var(--m-ink); }
+/* legibilidad: tinta del tema en campos, selectores y editor de texto aunque el tema de Foundry sea oscuro */
+.marca.sheet { color-scheme:light; } body.marca-estelar .marca.sheet { color-scheme:dark; }
+.marca.sheet input, .marca.sheet select, .marca.sheet textarea, .marca.sheet label, .marca.sheet legend { color:var(--m-ink) !important; -webkit-text-fill-color:var(--m-ink); }
+.marca.sheet input::placeholder { color:var(--m-ink-soft) !important; -webkit-text-fill-color:var(--m-ink-soft); opacity:.7; }
+.marca.sheet option { color:#1a1a1a; background:#f3ead2; }
+.marca.sheet prose-mirror, .marca.sheet prose-mirror .editor-content, .marca.sheet prose-mirror .editor-container, .marca.sheet prose-mirror .ProseMirror,
+.marca.sheet prose-mirror p, .marca.sheet prose-mirror li, .marca.sheet prose-mirror td, .marca.sheet prose-mirror th, .marca.sheet prose-mirror b, .marca.sheet prose-mirror strong { color:var(--m-ink) !important; }
+.marca.sheet .tag, .marca.sheet .chip { color:var(--m-ink); }
+.marca.sheet .ribbon > span { color:#fff4d6 !important; -webkit-text-fill-color:#fff4d6; }
+.marca.sheet .portrait-wrap + .head-main input.name { -webkit-text-fill-color:var(--m-accent); }
+.marca.sheet .btn, .marca.sheet button.btn { -webkit-text-fill-color:currentColor; }
+.marca.sheet .level-orb input { color:#2a1a0b !important; -webkit-text-fill-color:#2a1a0b; }
+.marca.sheet input.name { color:var(--m-accent) !important; -webkit-text-fill-color:var(--m-accent); }
+.marca.sheet .bar input, .marca.sheet .bar label { color:#fff !important; -webkit-text-fill-color:#fff; }
+
+/* v0.11.2 — datos de clase/especie (idiomas, tamaño, armas, armaduras, alineamiento…) con la tinta del tema, igual que las descripciones de rasgos */
+.marca .card dd, .marca .card dd *, .marca dl dd, .marca .lvl-feature, .marca .lvl-feature *:not(b), .marca .card p, .marca .card li, .marca .card .next { color:var(--m-ink) !important; -webkit-text-fill-color:var(--m-ink); }
+.marca .card dt, .marca dl dt, .marca .card h3 small { color:var(--m-ink-soft) !important; -webkit-text-fill-color:var(--m-ink-soft); }
+.marca .lvl-feature b { color:var(--m-accent) !important; -webkit-text-fill-color:var(--m-accent); }
+.marca .card h3, .marca .card h3 a { color:var(--m-accent) !important; -webkit-text-fill-color:var(--m-accent); }
+.marca .card .tag { color:var(--m-ink) !important; }
+
+/* v0.11.3 — daño de armas: texto claro sobre el fondo oscuro */
+.marca .tag.dmg, .marca.sheet .tag.dmg, .marca .card .tag.dmg { color:#fff4d6 !important; -webkit-text-fill-color:#fff4d6; text-shadow:0 1px 2px rgba(0,0,0,.6); }

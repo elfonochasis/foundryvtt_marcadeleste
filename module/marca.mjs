@@ -1,0 +1,92 @@
+import { MARCA } from "./config.mjs";
+import * as D from "./data-models.mjs";
+import * as macros from "./macros.mjs";
+import { ENGINES } from "./rules.mjs";
+import { MarcaActor, MarcaItem } from "./documents.mjs";
+import { registerRulesetHooks } from "./ruleset.mjs";
+import { registerChatHooks } from "./chat.mjs";
+import { AventurasSheet, CronicasSheet, ClasicosSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
+import { registerStatuses, registerStatusHooks } from "./status.mjs";
+import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
+const ID = "marca-del-este";
+
+Hooks.once("init", () => {
+  CONFIG.MARCA = MARCA;
+  game.settings.register(ID, "variant", { name: "MARCA.Settings.variant.name", hint: "MARCA.Settings.variant.hint", scope: "world", config: true, type: String,
+    default: "aventuras", requiresReload: true, choices: Object.fromEntries(Object.entries(MARCA.variants).filter(([, v]) => !v.hidden).map(([k, v]) => [k, game.i18n.localize(v.label)])) });
+  game.settings.register(ID, "variantChosen", { scope: "world", config: false, type: Boolean, default: false });
+  game.settings.register(ID, "fixedND", { name: "MARCA.Settings.fixedND.name", hint: "MARCA.Settings.fixedND.hint", scope: "world", config: true, type: Boolean, default: false });
+
+  game.settings.register(ID, "autoMorale", { name: "MARCA.Settings.autoMorale.name", hint: "MARCA.Settings.autoMorale.hint", scope: "world", config: true, type: Boolean, default: false });
+  game.settings.register(ID, "critRule", { name: "MARCA.Settings.critRule.name", hint: "MARCA.Settings.critRule.hint", scope: "world", config: true, type: Boolean, default: true });
+
+  const key = game.settings.get(ID, "variant");
+  MARCA.variantKey = key; MARCA.variant = MARCA.variants[key]; MARCA.engine = ENGINES[MARCA.variant.engine];
+
+  CONFIG.Actor.documentClass = MarcaActor; CONFIG.Item.documentClass = MarcaItem;
+  const track = { bar: ["hp"], value: ["details.level", "attackBonus", "movement", "thac0"] };
+  CONFIG.Actor.trackableAttributes = { character: track, npc: { bar: ["hp"], value: ["hp", "ac.value", "movement", "morale"] } };
+  CONFIG.Actor.dataModels = { character: D.CharacterData, npc: D.NpcData };
+  CONFIG.Item.dataModels = { weapon: D.WeaponData, armor: D.ArmorData, equipment: D.EquipmentData, consumable: D.ConsumableData,
+    spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
+  CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
+  game.marca = macros;
+  registerStatuses();
+
+  for (const [n, fn] of Object.entries({ or: (...a) => a.slice(0, -1).some(Boolean), and: (...a) => a.slice(0, -1).every(Boolean), eq: (a, b) => a === b }))
+    if (!Handlebars.helpers[n]) Handlebars.registerHelper(n, fn);
+  Handlebars.registerHelper("mconcat", (...a) => a.slice(0, -1).join(""));
+
+  const sheets = { aventuras: AventurasSheet, cronicas: CronicasSheet, clasicos: ClasicosSheet, estelar: EstelarSheet };
+  const { DocumentSheetConfig } = foundry.applications.apps;
+  DocumentSheetConfig.unregisterSheet(Actor, "core", foundry.appv1.sheets.ActorSheet);
+  DocumentSheetConfig.unregisterSheet(Item, "core", foundry.appv1.sheets.ItemSheet);
+  DocumentSheetConfig.registerSheet(Actor, ID, sheets[key], { types: ["character"], makeDefault: true, label: MARCA.variant.label });
+  DocumentSheetConfig.registerSheet(Actor, ID, MarcaNpcSheet, { types: ["npc"], makeDefault: true, label: "MARCA.NpcSheet" });
+  DocumentSheetConfig.registerSheet(Item, ID, MarcaItemSheet, { makeDefault: true, label: "MARCA.ItemSheet" });
+});
+
+/* Primera vez en un mundo: el Narrador elige a qué juego se dedica (solo los desarrollados) */
+async function askVariant() {
+  const L = k => game.i18n.localize(k), keys = Object.entries(MARCA.variants).filter(([, v]) => !v.hidden).map(([k]) => k);
+  const cur = keys.includes(game.settings.get(ID, "variant")) ? game.settings.get(ID, "variant") : keys[0];
+  const content = `<p>${L("MARCA.ChooseGameText")}</p><div class="form-group"><label>${L("MARCA.Settings.variant.name")}</label><select name="v">${keys.map(k => `<option value="${k}" ${k === cur ? "selected" : ""}>${L(MARCA.variants[k].label)}</option>`).join("")}</select></div><p class="hint">${L("MARCA.ChooseGameHint")}</p>`;
+  const v = await foundry.applications.api.DialogV2.prompt({ window: { title: L("MARCA.ChooseGameTitle"), icon: "fa-solid fa-dice-d20" }, content, rejectClose: false, modal: true,
+    ok: { label: L("MARCA.Accept"), callback: (e, b) => b.form.elements.v.value } });
+  const chosen = v || cur;
+  await game.settings.set(ID, "variantChosen", true);
+  if (chosen !== game.settings.get(ID, "variant")) {
+    await game.settings.set(ID, "variant", chosen);
+    foundry.utils.debouncedReload ? foundry.utils.debouncedReload() : window.location.reload();
+  }
+}
+
+Hooks.once("ready", async () => {
+  document.body.classList.add(`marca-${CONFIG.MARCA.variant.theme}`);
+  if (game.user.isGM && !game.settings.get(ID, "variantChosen")) askVariant();
+  // Diagnóstico: comprueba que la carpeta de iconos está instalada y se sirve
+  const url = foundry.utils.getRoute(CONFIG.MARCA.defaultImg.weapon);
+  try {
+    const r = await fetch(url, { method: "HEAD" });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  } catch (e) {
+    console.error(`La Marca del Este | No se encuentra ${url} (${e.message}). Reinstala el sistema completo: falta la carpeta "icons".`);
+    ui.notifications.error(game.i18n.format("MARCA.IconsMissing", { url }), { permanent: true });
+  }
+});
+
+Hooks.on("deleteItem", (item, opts, userId) => {   // al quitar una clase o especie, se quitan los rasgos que concedió
+  if (userId === game.user.id && item.parent && ["class", "species"].includes(item.type)) macros.removeGranted(item.parent, item.id);
+});
+Hooks.on("hotbarDrop", (bar, data, slot) => {
+  if (data.type !== "Item") return;
+  (async () => {
+    const item = await fromUuid(data.uuid); if (!item) return;
+    const macro = await Macro.create({ name: item.name, type: "script", img: item.img, command: `game.marca.useItem("${data.uuid}");` });
+    game.user.assignHotbarMacro(macro, slot);
+  })();
+  return false;
+});
+registerRulesetHooks();
+registerChatHooks();
+registerStatusHooks();

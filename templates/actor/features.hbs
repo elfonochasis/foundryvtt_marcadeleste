@@ -1,0 +1,32 @@
+<section class="tab {{tab.cssClass}}" data-tab="features" data-group="primary">
+  {{#each classCards}}
+  <article class="card class-card">
+    <header><img src="{{img}}" alt=""><h3><a data-action="itemOpen" data-uuid="{{uuid}}">{{name}}</a> <small>{{localize "MARCA.Level"}} {{level}}</small></h3>{{#if system.hitDie}}<span class="tag">d{{system.hitDie}}</span>{{/if}}</header>
+    <dl>
+      {{#if reqs}}<dt>{{localize "MARCA.Requirements"}}</dt><dd>{{reqs}}</dd>{{/if}}
+      {{#if system.armorText}}<dt>{{localize "MARCA.ArmorAllowed"}}</dt><dd>{{system.armorText}}</dd>{{/if}}
+      {{#if system.weaponText}}<dt>{{localize "MARCA.WeaponsAllowed"}}</dt><dd>{{system.weaponText}}</dd>{{/if}}
+      {{#if system.alignmentText}}<dt>{{localize "MARCA.AlignmentAllowed"}}</dt><dd>{{system.alignmentText}}</dd>{{/if}}
+    </dl>
+    {{#each rows}}<div class="lvl-feature"><b>{{localize "MARCA.Level"}} {{level}}</b>{{{features}}}</div>{{/each}}
+    {{#if next}}<p class="next">{{localize "MARCA.NextLevel"}}: {{#if next.ba}}BA {{numberFormat next.ba sign=true}} {{/if}}{{#if next.thac0}}THAC0 {{next.thac0}}{{/if}}</p>{{/if}}
+  </article>
+  {{/each}}
+  {{#if speciesCard}}
+  <article class="card"><header><img src="{{speciesCard.img}}" alt=""><h3><a data-action="itemOpen" data-uuid="{{speciesCard.uuid}}">{{speciesCard.name}}</a></h3></header>
+    <dl>{{#if speciesCard.system.size}}<dt>{{localize "MARCA.Size"}}</dt><dd>{{speciesCard.system.size}}</dd>{{/if}}
+      {{#if speciesCard.system.languages}}<dt>{{localize "MARCA.Languages"}}</dt><dd>{{speciesCard.system.languages}}</dd>{{/if}}</dl>
+    {{#unless hasGranted}}{{#each speciesCard.system.features}}<div class="lvl-feature"><b>{{name}}</b>{{{description}}}</div>{{/each}}{{/unless}}</article>
+  {{/if}}
+  <h3 class="ribbon"><span>{{localize "MARCA.Features"}}</span><em><a class="btn" data-action="syncFeatures" title="{{localize 'MARCA.SyncFeaturesHint'}}"><i class="fa-solid fa-rotate"></i> {{localize "MARCA.SyncFeatures"}}</a></em></h3>
+  {{#each featureGroups}}
+  <h4 class="feat-group">{{label}}</h4>
+  <ul class="items">
+    {{#each items}}<li class="feat {{#if open}}open{{/if}}" data-item-id="{{id}}" draggable="true">
+      <div class="feat-head"><a data-action="toggleFeature" class="chev" title="{{localize 'MARCA.ToggleDesc'}}"><i class="fa-solid fa-chevron-right"></i></a><img src="{{img}}" alt="">
+        <span class="n"><a data-action="toggleFeature">{{name}}</a>{{#if (gt system.level 1)}} <small>({{localize "MARCA.Level"}} {{system.level}})</small>{{/if}}</span>
+        <a data-action="itemChat" title="{{localize 'MARCA.ToChat'}}"><i class="fa-solid fa-comment-dots"></i></a><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></div>
+      <div class="feat-desc">{{{system.description}}}</div></li>{{/each}}
+  </ul>
+  {{else}}<ul class="items"><li class="empty-row">{{localize "MARCA.DropHint"}}</li></ul>{{/each}}
+</section>

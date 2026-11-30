@@ -1,0 +1,239 @@
+import { rowFor, askNumber } from "./rules.mjs";
+const E = () => CONFIG.MARCA.engine;
+import { card, ICONS } from "./chat.mjs";
+const speaker = a => ChatMessage.getSpeaker({ actor: a });
+const L = k => game.i18n.localize(k);
+const Dialog = () => foundry.applications.api.DialogV2;
+
+export const rollAbility = (a, k) => E().rollAbility(a, k);
+export const rollSave = (a, k) => E().rollSave(a, k);
+export const rollAttack = (a, i, o) => E().rollAttack(a, i, o);
+export const rollDamage = (a, i) => E().rollDamage(a, i);
+
+export async function castSpell(actor, item) {
+  const s = item.system;
+  if (s.level > 0 && s.used >= s.prepared) return ui.notifications.warn(game.i18n.format("MARCA.NotPrepared", { name: item.name }));
+  if (s.level > 0) await item.update({ "system.used": s.used + 1 });
+  if (s.formula) {
+    const r = await new Roll(s.formula, actor.getRollData()).evaluate();
+    return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r,
+      rows: [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])], body: s.description });
+  }
+  return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell,
+    rows: [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])], body: s.description });
+}
+export async function rest(actor) {
+  const updates = actor.items.filter(i => i.type === "spell").map(i => ({ _id: i.id, "system.used": 0 }));
+  if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
+  return card({ actor, title: L("MARCA.Chat.Rest"), subtitle: L("MARCA.RestDone"), icon: ICONS.rest });
+}
+
+/* Consumibles y cantidades */
+export async function consume(actor, item) {
+  const s = item.system;
+  if (s.charges.enabled) {
+    if (s.charges.value <= 0) return ui.notifications.warn(game.i18n.format("MARCA.NoCharges", { name: item.name }));
+    await item.update({ "system.charges.value": s.charges.value - 1 });
+  } else {
+    if (s.quantity <= 0) return ui.notifications.warn(game.i18n.format("MARCA.NoUnits", { name: item.name }));
+    await item.update({ "system.quantity": s.quantity - 1 });
+  }
+  if (s.formula) {
+    const r = await new Roll(s.formula, actor.getRollData()).evaluate();
+    await card({ actor, item, title: item.name, subtitle: s.heals ? L("MARCA.Healing") : L("MARCA.Chat.Use"), icon: s.heals ? ICONS.heal : ICONS.item, roll: r,
+      body: s.heals ? `<em>${L("MARCA.Chat.Healed")}</em>` : "" });
+    if (s.heals) await actor.applyHealing(r.total);
+  } else await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Use"), icon: ICONS.item, body: `<em>${game.i18n.format("MARCA.Uses", { name: item.name })}</em>` });
+}
+export const changeQty = (item, d) => item.update({ "system.quantity": Math.max(0, item.system.quantity + d) });
+
+/* Monedas */
+export async function moneyDialog(actor, mode) {
+  const opts = actor.coinDefs.map(c => `<option value="${c.key}" ${c.key === "oro" ? "selected" : ""}>${c.label} (${c.short})</option>`).join("");
+  const res = await Dialog().prompt({ window: { title: L(mode === "pay" ? "MARCA.Pay" : "MARCA.Receive") }, rejectClose: false,
+    content: `<div class="form-group"><label>${L("MARCA.Amount")}</label><input type="number" name="n" value="1" step="any" min="0" autofocus><select name="c">${opts}</select></div>`,
+    ok: { label: L("MARCA.Accept"), callback: (ev, b) => ({ n: Number(b.form.elements.n.value), c: b.form.elements.c.value }) } });
+  if (!res || !(res.n > 0)) return;
+  if (mode === "receive") return actor.addCoins(res.c, Math.round(res.n));
+  const ok = await actor.spendCopper(Math.round(res.n * actor.coinValue(res.c)));
+  if (!ok) ui.notifications.warn(L("MARCA.NotEnoughMoney"));
+  else card({ actor, title: L("MARCA.Pay"), icon: ICONS.coins, rows: [[L("MARCA.Paid"), `${res.n} ${actor.coinDefs.find(c => c.key === res.c).short}`]] });
+}
+
+/* PG y niveles */
+export async function initialHP(actor) {
+  const s = actor.system, die = s.hdEff[0], con = s.abilities.con.mod;
+  if (!die) return ui.notifications.warn(L("MARCA.NoHitDie"));
+  const hp = Math.max(1, die + con);
+  await actor.update({ "system.hp.max": hp, "system.hp.value": hp });
+  return card({ actor, title: L("MARCA.InitialHP"), subtitle: `d${die} ${con >= 0 ? "+" : "−"} ${Math.abs(con)} CON`, icon: ICONS.hp, rows: [[L("MARCA.HP"), hp]], outcome: { type: "info", label: `${hp} ${L("MARCA.HP")}` } });
+}
+export async function levelUp(actor) {
+  const s = actor.system, lvl = s.details.level + 1, [die, fixed, from = 10] = s.hdEff;
+  if (!die) return ui.notifications.warn(L("MARCA.NoHitDie"));
+  if (s.maxLevel && lvl > s.maxLevel) return ui.notifications.warn(game.i18n.format("MARCA.MaxLevel", { max: s.maxLevel }));
+  if (s.xpNext && s.details.xp.value < s.xpNext) {
+    const go = await Dialog().confirm({ window: { title: L("MARCA.LevelUp") }, content: `<p>${game.i18n.format("MARCA.NotEnoughXP", { have: s.details.xp.value, need: s.xpNext })}</p>` });
+    if (!go) return;
+  }
+  let gain;
+  if (CONFIG.MARCA.variant.engine === "d20" && lvl > 12) {   // Crónicas: a partir del nivel 13 no aumentan PG ni BA
+    gain = 0;
+    await card({ actor, title: L("MARCA.LevelUp"), subtitle: `${L("MARCA.Level")} ${lvl}`, icon: ICONS.level, rows: [[L("MARCA.HP"), "—"]] });
+  } else if (fixed && lvl >= from) {
+    gain = fixed;
+    await card({ actor, title: L("MARCA.LevelUp"), subtitle: `${L("MARCA.Level")} ${lvl}`, icon: ICONS.level, rows: [[L("MARCA.FixedHP"), `+${fixed}`]] });
+  } else {
+    const r = await new Roll(`max(1, 1d${die} + @c)`, { c: s.abilities.con.mod }).evaluate();
+    gain = r.total;
+    await card({ actor, title: L("MARCA.LevelUp"), subtitle: `${L("MARCA.Level")} ${lvl} · d${die} ${s.abilities.con.mod >= 0 ? "+" : "−"} ${Math.abs(s.abilities.con.mod)} CON`, icon: ICONS.level, roll: r });
+  }
+  await actor.update({ "system.details.level": lvl, "system.hp.max": s.hp.max + gain, "system.hp.value": s.hp.value + gain });
+  const news = [], granted = await syncFeatures(actor, { announce: false });
+  if (granted.length) news.push(`<p><b>${L("MARCA.NewFeatures")}:</b></p><ul>${granted.map(f => `<li><b>${f.name}</b> — <em>${f.system.source}</em></li>`).join("")}</ul>`);
+  for (const [cls, l] of [[s.class1, lvl], [s.class2, Math.floor(lvl / 2)]]) {
+    const row = cls && rowFor(cls, l), prev = cls && rowFor(cls, l - 1);
+    if (row?.features) news.push(`<h4>${cls.name} ${l}</h4>${row.features}`);
+    if (row?.slots?.length && prev && JSON.stringify(prev.slots) !== JSON.stringify(row.slots)) news.push(`<p><b>${L("MARCA.NewSlots")}:</b> ${row.slots.filter(n => n).join(" / ")}</p>`);
+    if (row && prev && row.ba !== prev.ba) news.push(`<p><b>BA:</b> ${row.ba >= 0 ? "+" : ""}${row.ba}</p>`);
+    if (row?.thac0 && prev?.thac0 !== row.thac0) news.push(`<p><b>THAC0:</b> ${row.thac0}</p>`);
+  }
+  if (news.length) card({ actor, title: L("MARCA.LevelImprovements"), subtitle: `${L("MARCA.Level")} ${lvl}`, icon: ICONS.level, body: news.join("") });
+}
+
+/* Clases y especies como objetos */
+export async function gatherChoices(type) {
+  const rs = CONFIG.MARCA.variantKey, out = new Map();
+  for (const pack of game.packs) {
+    if (pack.documentName !== "Item") continue;
+    const idx = await pack.getIndex({ fields: ["system.ruleset"] });
+    for (const e of idx) if (e.type === type && e.system?.ruleset === rs) out.set(e.name, { uuid: e.uuid, name: e.name, src: pack.title });
+  }
+  for (const i of game.items) if (i.type === type && i.system.ruleset === rs) out.set(i.name, { uuid: i.uuid, name: i.name, src: L("MARCA.World") });
+  return [...out.values()].sort((a, b) => a.name.localeCompare(b.name, "es"));
+}
+export async function chooseFromList(slot, actor) {
+  const list = await gatherChoices(slot === "species" ? "species" : "class");
+  if (!list.length) return ui.notifications.warn(L("MARCA.NoChoices"));
+  const content = `<div class="form-group"><label>${L("MARCA.Choose")}</label><select name="u">${list.map(c => `<option value="${c.uuid}">${c.name} — ${c.src}</option>`).join("")}</select></div>`;
+  const uuid = await Dialog().prompt({ window: { title: L(`MARCA.Slot.${slot}`) }, content, rejectClose: false, ok: { label: L("MARCA.Accept"), callback: (e, b) => b.form.elements.u.value } });
+  if (uuid) return assignItem(actor, await fromUuid(uuid), slot === "class2");
+}
+export function requirementWarnings(actor, cls) {
+  const A = actor.system.abilities;
+  return Object.entries(cls.system.requirements).filter(([k, v]) => v && A[k].value < v).map(([k, v]) => `${L("MARCA.Abilities." + k)} ${v}`);
+}
+/* Rasgos y habilidades de clase/especie -> objetos "feature" en el personaje (se pueden enviar al chat) */
+const FLAG = "marca-del-este";
+const normName = x => String(x ?? "").toLowerCase().replace(/\s+/g, " ").trim();
+const ownerLevel = (actor, owner) => owner.type === "class" && owner.system.secondary ? (actor.system.level2 ?? 0) : actor.system.details.level;
+/** Crea en el personaje los rasgos de la clase/especie que ya le corresponden por nivel y aún no tiene. Devuelve los nuevos. */
+export async function grantFeatures(actor, owner) {
+  const prefix = owner.type === "class" ? "Clase: " : "Especie: ", src = prefix + owner.name, lvl = ownerLevel(actor, owner);
+  const pack = game.packs.get(`${FLAG}.${CONFIG.MARCA.variantKey}-rasgos`);
+  let docs = [];
+  if (pack) docs = (await pack.getDocuments()).filter(d => normName(d.system.source) === normName(src));
+  let data = docs.map(d => d.toObject());
+  if (!data.length && owner.type === "species") {   // especies del mundo sin compendio: se usan los rasgos de la propia ficha
+    for (const f of owner.system.features ?? []) data.push({ name: `${f.name} (${owner.name})`, type: "feature", img: ICONS_FEATURE, system: { ruleset: owner.system.ruleset, description: `<p>${f.description}</p>`, source: src, level: 1 } });
+  }
+  const have = new Set(actor.items.filter(i => i.type === "feature" && i.getFlag(FLAG, "grantedBy") === owner.id).map(i => normName(i.name)));
+  data = data.filter(d => (d.system.level ?? 1) <= lvl && !have.has(normName(d.name)));
+  if (!data.length) return [];
+  for (const d of data) { delete d._id; d.flags = { ...(d.flags ?? {}), [FLAG]: { grantedBy: owner.id } }; }
+  return actor.createEmbeddedDocuments("Item", data);
+}
+/** Concede los rasgos que falten a todas las clases y a la especie del personaje (p. ej. personajes creados antes). */
+export async function syncFeatures(actor, { announce = true } = {}) {
+  const owners = actor.items.filter(i => ["class", "species"].includes(i.type)), made = [];
+  for (const o of owners) made.push(...await grantFeatures(actor, o));
+  if (announce) {
+    if (made.length) await card({ actor, title: L("MARCA.NewFeatures"), subtitle: `${L("MARCA.Level")} ${actor.system.details.level}`, icon: ICONS.level,
+      body: `<ul>${made.map(f => `<li><b>${f.name}</b></li>`).join("")}</ul>` });
+    else ui.notifications.info(L("MARCA.NoNewFeatures"));
+  }
+  return made;
+}
+const ICONS_FEATURE = "icons/svg/book.svg";
+export async function removeGranted(actor, ownerId) {
+  const ids = actor.items.filter(i => i.type === "feature" && i.getFlag(FLAG, "grantedBy") === ownerId).map(i => i.id);
+  if (ids.length) await actor.deleteEmbeddedDocuments("Item", ids);
+}
+/* Envía un rasgo o habilidad al chat para que lo vean todos */
+export function chatFeature(actor, item) {
+  const src = item.system.source;
+  return card({ actor, item, title: item.name.replace(/\s*\([^)]*\)\s*$/, "") || item.name, subtitle: src || L("MARCA.Features"), icon: ICONS.note, body: item.system.description });
+}
+export async function assignItem(actor, item, secondary = false) {
+  if (!item) return;
+  const rs = item.system.ruleset;
+  if (rs && rs !== CONFIG.MARCA.variantKey) return ui.notifications.warn(L("MARCA.WrongRuleset"));
+  const data = item.toObject();
+  if (item.type === "class") {
+    data.system.secondary = secondary;
+    const old = actor.items.find(i => i.type === "class" && !!i.system.secondary === secondary);
+    if (old) await old.delete();
+    const [created] = await actor.createEmbeddedDocuments("Item", [data]);
+    const bad = requirementWarnings(actor, created);
+    if (bad.length) ui.notifications.warn(game.i18n.format("MARCA.ReqWarn", { cls: created.name, req: bad.join(", ") }));
+    await grantFeatures(actor, created);
+    if (!secondary && actor.system.hp.max <= 1 && actor.system.hdEff?.[0]) await initialHP(actor);
+    return created;
+  }
+  if (item.type === "species") {
+    await actor.deleteEmbeddedDocuments("Item", actor.items.filter(i => i.type === "species").map(i => i.id));
+    const [created] = await actor.createEmbeddedDocuments("Item", [data]);
+    await grantFeatures(actor, created);
+    return created;
+  }
+}
+export function checkRestrictions(actor, item) {
+  if (item.type !== "armor") return true;
+  const strict = CONFIG.MARCA.variant.engine === "osr";   // Aventuras bloquea; Crónicas solo avisa (el Narrador puede conceder excepciones)
+  const cls = actor.system.class1?.name; if (!cls) return true;
+  const list = s => s.split(",").map(x => x.trim()).filter(Boolean);
+  const { onlyFor, forbidden } = item.system;
+  const bad = (onlyFor && !list(onlyFor).includes(cls)) || list(forbidden).includes(cls);
+  if (bad) ui.notifications.warn(game.i18n.format(strict ? "MARCA.ArmorRestricted" : "MARCA.ArmorRestrictedWarn", { cls, item: item.name }));
+  return strict ? !bad : true;
+}
+
+/* Utilidades de narrador */
+export async function reaction() {
+  const osr = CONFIG.MARCA.variant.engine === "osr";
+  const tok = canvas.tokens?.controlled[0]?.actor ?? game.user.character;
+  const adj = osr ? await askNumber(L("MARCA.Reaction"), "Ajuste de reacción (CAR del grupo; negativo = mejor)", tok?.system.abilities?.car?.react ?? 0) : 0;
+  if (adj === null) return;
+  const r = await new Roll("2d6 + @a", { a: adj }).evaluate();
+  const t = Math.clamp(r.total, 2, 12);
+  return card({ title: L("MARCA.Reaction"), subtitle: "2d6", icon: ICONS.reaction, roll: r, outcome: { type: "info", label: CONFIG.MARCA.reaction.find(([m]) => t <= m)[1] } });
+}
+/* Moral (regla opcional): 2d6 superior a la Moral → huye o se rinde. Moral 2 nunca lucha; 12 no chequea */
+export async function morale(value, actor) {
+  const m = value ?? await askNumber(L("MARCA.Morale"), "Moral de la criatura (2–12)", 7);
+  if (m === null) return;
+  if (m >= 12 || m <= 2) return card({ actor, title: L("MARCA.Morale"), icon: ICONS.reaction, outcome: { type: "info", label: m >= 12 ? "Lucha hasta la muerte" : "Nunca lucha" } });
+  const r = await new Roll("2d6").evaluate(), flee = r.total > m;
+  return card({ actor, title: L("MARCA.Morale"), subtitle: "2d6 > " + m, icon: ICONS.reaction, roll: r, outcome: { type: flee ? "success" : "fail", label: flee ? "Huye o se rinde" : "Sigue luchando" } });
+}
+export async function distance() { const r = await new Roll("2d6 * 3").evaluate(); return card({ title: L("MARCA.InitialDistance"), subtitle: "2d6 × 3 m", icon: ICONS.distance, roll: r, outcome: { type: "info", label: `${r.total} m` } }); }
+export async function surprise() {
+  if (CONFIG.MARCA.variant.engine === "osr") {
+    const a = await new Roll("1d6").evaluate(), b = await new Roll("1d6").evaluate();
+    const f = r => (r.total <= 2 ? L("MARCA.Surprised") : "—");
+    return card({ title: L("MARCA.Surprise"), subtitle: "1d6 · 1–2", icon: ICONS.surprise,
+      rows: [[L("MARCA.SideA"), `${a.total} — ${f(a)}`], [L("MARCA.SideB"), `${b.total} — ${f(b)}`]] });
+  }
+  // Crónicas: tirada de SAB del personaje con mayor percepción; el bando que falla no actúa el primer asalto
+  const actor = canvas.tokens?.controlled[0]?.actor ?? game.user.character;
+  if (!actor) return ui.notifications.info(L("MARCA.SurpriseD20"));
+  return CONFIG.MARCA.engine.roll(actor, "sab", "check");
+}
+export async function useItem(uuid) {
+  const item = await fromUuid(uuid);
+  if (!item?.actor) return ui.notifications.warn(L("MARCA.ItemNotFound"));
+  if (item.type === "spell") return castSpell(item.actor, item);
+  if (item.type === "weapon") return rollAttack(item.actor, item);
+  if (item.type === "consumable") return consume(item.actor, item);
+  return item.sheet.render(true);
+}

@@ -1,0 +1,94 @@
+<div class="npc-body">
+<header class="sheet-header npc-header">
+  <div class="portrait-wrap"><img class="portrait" src="{{actor.img}}" data-action="editImage" data-edit="img" alt="{{actor.name}}"></div>
+  <div class="head-main">
+    <input class="name" type="text" name="name" value="{{actor.name}}" placeholder="{{localize 'MARCA.Name'}}">
+    <div class="npc-tags">
+      <span class="tag">{{localize "MARCA.Npc.HD"}}: <b>{{system.hdText}}</b></span>
+      {{#if system.kind}}<span class="tag">{{system.kind}}</span>{{/if}}
+      {{#if system.size}}<span class="tag">{{system.size}}</span>{{/if}}
+      {{#if system.alignment}}<span class="tag">{{system.alignment}}</span>{{/if}}
+      {{#if system.count}}<span class="tag">{{localize "MARCA.Npc.Count"}}: {{system.count}}</span>{{/if}}
+    </div>
+    <div class="vitals">
+      <div class="bars"><div class="bar hp {{system.status}}"><div class="fill" style="width:{{system.hp.pct}}%"></div>
+        <span><i class="gi gi-hp"></i> <input type="number" name="system.hp.value" value="{{system.hp.value}}"> / <input type="number" name="system.hp.max" value="{{system.hp.max}}"> {{localize "MARCA.HP"}}</span>
+        {{#if (eq system.status "dead")}}<em class="status">{{localize "MARCA.Dead"}}</em>{{/if}}</div></div>
+      <div class="hp-tools"><a data-action="rollHP" title="{{localize 'MARCA.Npc.RollHP'}}"><i class="gi gi-initial-hp"></i></a></div>
+    </div>
+  </div>
+  <div class="head-badges">
+    <div class="shield" title="{{localize 'MARCA.AC'}}"><b>{{system.ac.value}}</b><small>{{localize "MARCA.AC"}}</small></div>
+    <a class="badge init" data-action="rollInitiative" title="{{localize 'MARCA.Initiative'}}"><i class="gi gi-d20"></i><b>d{{#if isOSR}}6{{else}}10{{/if}}</b><small>{{localize "MARCA.InitShort"}}</small></a>
+    <div class="badge" title="{{localize 'MARCA.Move'}}"><b>{{system.movement}}</b><small>{{localize "MARCA.Move"}}</small></div>
+  </div>
+</header>
+
+<div class="combat-banner">
+  <div class="cb"><small>{{#if isOSR}}BA{{else}}BA (= DG){{/if}}</small>{{#if isOSR}}<input type="number" name="system.ba" value="{{system.ba}}">{{else}}<b>{{numberFormat system.ba sign=true}}</b>{{/if}}</div>
+  {{#if isOSR}}<div class="cb"><small>THAC0</small><b>{{system.thac0Eff}}</b></div>{{/if}}
+  <div class="cb"><small>{{localize "MARCA.Npc.ACField"}}</small><input type="number" name="system.ac.value" value="{{system.ac.value}}"></div>
+  <div class="cb"><small>{{localize "MARCA.Npc.Morale"}}</small><a class="roll" data-action="rollMorale" title="{{localize 'MARCA.Morale'}}"><i class="gi gi-reaction"></i> <input type="number" name="system.morale" value="{{system.morale}}"></a></div>
+  <div class="cb"><small>{{localize "MARCA.Npc.XP"}}</small><input type="number" name="system.xp" value="{{system.xp}}"></div>
+</div>
+
+<div class="stances">
+  {{#each stance}}<a class="stance {{#if on}}on{{/if}}" data-action="toggleStatus" data-status="{{id}}" title="{{localize hint}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
+  {{#each others}}<a class="stance on cond" data-action="toggleStatus" data-status="{{id}}" title="{{localize 'MARCA.RemoveStatus'}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
+</div>
+<h3 class="ribbon"><span>{{localize "MARCA.Npc.Attacks"}}</span></h3>
+<p class="hint">{{localize "MARCA.ShiftHint"}}</p>
+<ul class="items">
+  {{#each attacks}}
+  <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
+    <span class="n">{{name}}<small>{{system.properties}}</small></span>
+    <span class="tag dmg">{{system.damage}}{{#if system.bonus}} {{numberFormat system.bonus sign=true}}{{/if}}</span>
+    <a data-action="rollAttack" title="{{localize 'MARCA.Attack'}}"><i class="gi gi-attack"></i></a>
+    <a data-action="rollDamage" title="{{localize 'MARCA.Damage'}}"><i class="gi gi-damage"></i></a>
+    <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+  {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
+</ul>
+
+<h3 class="ribbon"><span>{{localize "MARCA.Saves.title"}}{{#if system.saveText}} · {{system.saveText}}{{/if}}</span></h3>
+{{#if isOSR}}
+<ul class="saves">
+  {{#each saves}}<li><a class="roll" data-action="rollSave" data-key="{{key}}"><i class="gi gi-{{key}}"></i> {{localize label}}</a>
+    <input type="number" name="system.saves.{{key}}" value="{{value}}"></li>{{/each}}
+</ul>
+{{else}}
+<div class="npc-savecat"><label>{{localize "MARCA.Npc.SaveCat"}}
+  <select name="system.saveCat">
+    <option value="F" {{#if (eq system.saveCat "F")}}selected{{/if}}>{{localize "MARCA.Npc.SaveF"}}</option>
+    <option value="M" {{#if (eq system.saveCat "M")}}selected{{/if}}>{{localize "MARCA.Npc.SaveM"}}</option>
+    <option value="FM" {{#if (eq system.saveCat "FM")}}selected{{/if}}>{{localize "MARCA.Npc.SaveFM"}}</option>
+    <option value="N" {{#if (eq system.saveCat "N")}}selected{{/if}}>{{localize "MARCA.Npc.SaveN"}}</option>
+  </select></label><span class="hint">{{localize "MARCA.Npc.SaveHint"}}</span></div>
+<div class="npc-abilities">
+  {{#each abilities}}<a class="ab-save {{#if primary}}primary{{/if}}" data-action="rollSave" data-key="{{key}}"><i class="gi gi-{{key}}"></i> {{localize label}} <small>{{#if primary}}12{{else}}18{{/if}}+GD</small></a>{{/each}}
+</div>
+{{/if}}
+
+<h3 class="ribbon"><span>{{localize "MARCA.Npc.Special"}}</span></h3>
+<div class="npc-special">{{{enrichedSpecial}}}</div>
+
+{{#if spells.length}}
+<h3 class="ribbon"><span>{{localize "MARCA.Tabs.spells"}}</span></h3>
+<ul class="items">{{#each spells}}<li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt=""><span class="n">{{name}}<small>{{localize "MARCA.Level"}} {{system.level}}</small></span>
+  <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>{{/each}}</ul>
+{{/if}}
+
+<h3 class="ribbon"><span>{{localize "MARCA.Npc.Data"}}</span></h3>
+<div class="npc-grid">
+  <label>{{localize "MARCA.Npc.HD"}}<span class="hd-in"><input type="number" name="system.hd.count" value="{{system.hd.count}}">d<input type="number" name="system.hd.faces" value="{{system.hd.faces}}"><input type="number" name="system.hd.bonus" value="{{system.hd.bonus}}"></span></label>
+  <label>{{localize "MARCA.Move"}}<input type="number" name="system.movement" value="{{system.movement}}"></label>
+  <label>{{localize "MARCA.Npc.MoveText"}}<input type="text" name="system.movementText" value="{{system.movementText}}"></label>
+  <label>{{localize "MARCA.Npc.Count"}}<input type="text" name="system.count" value="{{system.count}}"></label>
+  <label>{{localize "MARCA.Npc.Size"}}<input type="text" name="system.size" value="{{system.size}}"></label>
+  <label>{{localize "MARCA.Npc.Kind"}}<input type="text" name="system.kind" value="{{system.kind}}"></label>
+  <label>{{localize "MARCA.Npc.Intelligence"}}<input type="text" name="system.intelligence" value="{{system.intelligence}}"></label>
+  <label>{{localize "MARCA.Npc.Alignment"}}<input type="text" name="system.alignment" value="{{system.alignment}}"></label>
+  <label>{{localize "MARCA.Npc.Treasure"}}<input type="text" name="system.treasure" value="{{system.treasure}}"></label>
+  <label>{{localize "MARCA.Npc.SaveText"}}<input type="text" name="system.saveText" value="{{system.saveText}}"></label>
+</div>
+<div class="npc-notes">{{{enrichedNotes}}}</div>
+</div>

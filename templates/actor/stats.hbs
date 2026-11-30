@@ -1,0 +1,44 @@
+<section class="tab {{tab.cssClass}}" data-tab="stats" data-group="primary">
+  <div class="two-col">
+    <div class="col">
+      <h3 class="ribbon"><span>{{localize "MARCA.Abilities.title"}}</span></h3>
+      <div class="abilities">
+        {{#each abilities}}
+        <div class="ability {{#if isPrimary}}primary{{/if}}">
+          <a class="ab-name" data-action="rollAbility" data-key="{{key}}" title="{{#if ../isD20}}{{localize 'MARCA.CheckD20'}}{{else}}{{localize 'MARCA.RollUnder'}}{{/if}}"><i class="gi gi-{{key}}"></i> {{localize label}}</a>
+          <div class="ab-score"><input type="number" name="system.abilities.{{key}}.value" value="{{value}}"></div>
+          <div class="ab-mod" title="{{localize 'MARCA.Modifier'}}">{{numberFormat mod sign=true}}</div>
+          {{#if ../isD20}}
+          <div class="ab-extra">
+            <label class="cp" title="{{localize 'MARCA.PrimaryHint'}}"><input type="checkbox" name="system.abilities.{{key}}.primary" {{checked primary}}><span>CP</span></label>
+            <label class="sp" title="{{localize 'MARCA.SpeciesMod'}}"><span>{{localize "MARCA.SpeciesShort"}}</span><input type="number" name="system.abilities.{{key}}.species" value="{{species}}"></label>
+          </div>
+          <a class="ab-save" data-action="rollSave" data-key="{{key}}" title="{{localize (mconcat 'MARCA.SaveHint.' key)}}"><i class="gi gi-save"></i> {{localize "MARCA.Save"}}</a>
+          {{/if}}
+        </div>
+        {{/each}}
+      </div>
+    </div>
+    <div class="col">
+      {{#if isOSR}}
+      <h3 class="ribbon"><span>{{localize "MARCA.Saves.title"}}</span></h3>
+      <ul class="saves">
+        {{#each saves}}<li><a class="roll" data-action="rollSave" data-key="{{key}}"><i class="gi gi-{{key}}"></i> {{localize label}}</a>
+          <input type="number" name="system.saves.{{key}}" value="{{value}}" {{#if ../savesAuto}}readonly title="{{localize 'MARCA.AutoFromClass'}}"{{/if}}></li>{{/each}}
+      </ul>
+      <h3 class="ribbon"><span>{{localize "MARCA.Derived"}}</span></h3>
+      <ul class="extras">{{#each extras}}<li><span>{{label}}</span><b>{{value}}</b></li>{{/each}}</ul>
+      {{else}}
+      <h3 class="ribbon"><span>{{localize "MARCA.Summary"}}</span></h3>
+      <ul class="extras">
+        <li><span>{{localize "MARCA.BA"}}</span><b>{{numberFormat system.ba sign=true}}</b></li>
+        <li><span>{{localize "MARCA.LC"}}</span><b>{{system.encumbrance.max}}</b></li>
+        <li><span>{{localize "MARCA.VE"}}</span><b>{{system.encumbrance.value}}</b></li>
+        <li><span>{{localize "MARCA.HD"}}</span><b>d{{system.hdEff.[0]}}{{#if system.hdEff.[1]}}/{{system.hdEff.[1]}}{{/if}}</b></li>
+        <li><span>ND</span><b>CP 12 · CS 18 + GD</b></li>
+      </ul>
+      {{/if}}
+      {{#if reqWarnings.length}}<p class="warn"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "MARCA.ReqNotMet"}}: {{#each reqWarnings}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}
+    </div>
+  </div>
+</section>
