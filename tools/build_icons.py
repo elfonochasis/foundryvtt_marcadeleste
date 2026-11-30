@@ -19,11 +19,11 @@ def glyph_d(name):
     m = PATH_RE.search(s); assert m, name
     return m.group(1)
 def tile(color, d):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">'
             f'<stop offset="0" stop-color="{color}"/><stop offset="1" stop-color="#1b1109"/></linearGradient></defs>'
             f'<rect width="512" height="512" rx="72" fill="url(#g)"/><rect x="10" y="10" width="492" height="492" rx="64" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="6"/>'
             f'<path fill="#fff" d="{d}"/></svg>')
-def glyph(d): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="{d}"/></svg>'
+def glyph(d): return f'<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512"><path d="{d}"/></svg>'
 if os.path.isdir(OUT): shutil.rmtree(OUT)
 need = set()   # (categoria, icono)
 for c, rx, i in M.RULES:

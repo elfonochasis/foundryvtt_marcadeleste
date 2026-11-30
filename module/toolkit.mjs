@@ -1,6 +1,7 @@
 /* Herramientas del Director: hoja de grupo, exploración, tiradas de grupo y generadores */
 import * as M from "./macros.mjs";
 import { card, ICONS, buildCard } from "./chat.mjs";
+import { assignSelected, SIDES } from "./combat.mjs";
 import { askNumber } from "./rules.mjs";
 import { splitAmount } from "./util.mjs";
 import { EXPLORATION } from "./manual.mjs";
@@ -99,6 +100,7 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
         const adj = CONFIG.MARCA.variant.engine === "osr" ? await askNumber(L("MARCA.Reaction"), L("MARCA.Man.ReactionAdj"), 0) : 0;
         if (adj !== null) return M.encounterReaction(adj);
       },
+      setSide: function (e, t) { return assignSelected(t.dataset.side); },
       openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render(true); }
     }
   };
@@ -122,7 +124,7 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
     return {
       members: party().map(a => ({ id: a.id, name: a.name, img: a.img, hp: a.system.hp.value, max: a.system.hp.max, ac: a.system.acShown ?? a.system.ac?.value, xp: a.system.details.xp.value,
         gold: a.system.wealth?.gold ?? 0, cls: a.system.class1?.name ?? "" })),
-      coins: v.coins, exp: e, tables, isOSR: osr,
+      sides: SIDES.map(k => ({ key: k, label: L(`MARCA.Side.${k}`) })), coins: v.coins, exp: e, tables, isOSR: osr,
       rolls: osr ? CONFIG.MARCA.saves.map(k => ({ v: `save:${k}`, label: L("MARCA.Saves." + k) })) : CONFIG.MARCA.abilities.map(k => ({ v: `check:${k}`, label: L("MARCA.Abilities." + k) }))
     };
   }

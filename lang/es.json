@@ -436,7 +436,7 @@
  "MARCA.Tk.Secret": "Secreta",
  "MARCA.Tk.GroupSummary": "Tirada de grupo",
  "MARCA.Settings.initMode.name": "Iniciativa",
- "MARCA.Settings.initMode.hint": "Aventuras: por bandos (1d6 por grupo, regla base) o individual con DES (regla opcional). En Crónicas siempre es individual.",
+ "MARCA.Settings.initMode.hint": "Por bandos: una tirada por bando (Aventuras 1d6, Crónicas 1d10), el más alto actúa primero. Individual: la tirada de cada combatiente (en Aventuras con el ajuste opcional de DES). Aventuras usa por defecto bandos; Crónicas, individual.",
  "MARCA.Settings.initMode.individual": "Individual",
  "MARCA.Settings.initMode.side": "Por bandos",
  "MARCA.Tk.DrawCreate": "Tirar y crear objetos",
@@ -505,5 +505,18 @@
  "MARCA.Objects": "objetos",
  "MARCA.Eject": "Sacar del contenedor",
  "MARCA.NoDescription": "Sin descripción.",
- "MARCA.ContainerLoop": "Un contenedor no puede guardarse dentro de su propio contenido."
+ "MARCA.ContainerLoop": "Un contenedor no puede guardarse dentro de su propio contenido.",
+ "MARCA.Side.pc": "Aventureros",
+ "MARCA.Side.foe": "Enemigos",
+ "MARCA.Side.other": "Otros",
+ "MARCA.Side.Title": "Bandos",
+ "MARCA.Side.Hint": "Iniciativa por bandos: una tirada por bando. Pulsa la etiqueta de un combatiente para cambiar su bando.",
+ "MARCA.Side.Change": "Cambiar de bando",
+ "MARCA.Side.ToolkitHint": "Selecciona tokens en la escena y asígnalos a un bando. Por defecto: héroes, ayudantes, compañeros y monturas con los aventureros; el resto según la disposición del token.",
+ "MARCA.Side.NoSelection": "Selecciona antes algún token de la escena.",
+ "MARCA.Side.Assigned": "{n} token(s) asignados a «{side}».",
+ "MARCA.Side.Initiative": "Iniciativa por bandos",
+ "MARCA.Side.Tie": "Empate: actúan a la vez",
+ "MARCA.Side.First": "Actúa primero: {side}",
+ "MARCA.Round": "Asalto"
 }

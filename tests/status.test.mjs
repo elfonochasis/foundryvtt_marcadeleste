@@ -100,3 +100,13 @@ test("daño automático al objetivo, salvo tras un fallo", async () => {
   settings.autoDamage = false; assert.equal(await run("always", 18, 5), 0);
   delete settings.attackFlow; delete settings.autoDamage;
 });
+
+test("bando por defecto", async () => {
+  globalThis.Combat ??= class {};
+  const { defaultSide } = await import("../module/combat.mjs");
+  assert.equal(defaultSide({ type: "character" }, -1), "pc");
+  assert.equal(defaultSide({ type: "npc", system: { role: "mount" } }, -1), "pc");
+  assert.equal(defaultSide({ type: "npc", system: {} }, -1), "foe");
+  assert.equal(defaultSide({ type: "npc", system: {} }, 0), "other");
+  assert.equal(defaultSide({ type: "npc", system: {} }, 1), "pc");
+});

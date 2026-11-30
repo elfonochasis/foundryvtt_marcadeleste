@@ -11,6 +11,9 @@
     <select name="coin">{{#each coins}}<option value="{{key}}" {{#if (eq key "oro")}}selected{{/if}}>{{short}}</option>{{/each}}</select><a class="btn" data-action="giveCoins">{{localize "MARCA.Tk.ShareLoot"}}</a>
     <a class="btn" data-action="restAll"><i class="gi gi-rest"></i> {{localize "MARCA.Tk.RestAll"}}</a></div>
 
+  <h3 class="ribbon"><span>{{localize "MARCA.Side.Title"}}</span></h3>
+  <p class="hint">{{localize "MARCA.Side.ToolkitHint"}}</p>
+  <div class="tk-row">{{#each sides}}<a class="btn side-btn side-{{key}}" data-action="setSide" data-side="{{key}}">→ {{label}}</a>{{/each}}</div>
   <h3 class="ribbon"><span>{{localize "MARCA.Tk.Exploration"}}</span></h3>
   <div class="tk-row"><b>{{localize "MARCA.Tk.TurnN"}} {{exp.turns}}</b>
     {{#if exp.light}}<span class="tag">{{#if exp.lightName}}{{exp.lightName}}{{else}}{{localize "MARCA.Tk.Light"}}{{/if}}: {{exp.light}} {{localize "MARCA.Tk.TurnsLeft"}}</span>{{else}}<span class="tag">{{localize "MARCA.Tk.Dark"}}</span>{{/if}}</div>

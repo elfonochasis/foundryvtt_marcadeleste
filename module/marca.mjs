@@ -7,7 +7,7 @@ import { registerRulesetHooks } from "./ruleset.mjs";
 import { registerChatHooks } from "./chat.mjs";
 import { AventurasSheet, CronicasSheet, ClasicosSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
 import { registerStatuses, registerStatusHooks } from "./status.mjs";
-import { MarcaCombat } from "./combat.mjs";
+import { MarcaCombat, registerCombatUI } from "./combat.mjs";
 import { infravisionRange, tokenSizeFor, RING_COLORS } from "./manual.mjs";
 import { registerSocket } from "./damage.mjs";
 import { markShift } from "./rules.mjs";
@@ -143,6 +143,7 @@ Hooks.on("preCreateToken", (token) => {
   if (!game.user.isGM) return;
   if (game.settings.get(ID, "tokenDefaults") && token.actor) {
     const a = token.actor, role = a.type === "npc" && a.system.role ? a.system.role : a.type;
+    if (a.type === "npc" && a.system.role && token.disposition < 0) token.updateSource({ disposition: 1 });   // ayudantes, compañeros y monturas son amistosos
     // Tamaño según la criatura (solo si el token está sin personalizar)
     const sz = tokenSizeFor(a.type === "npc" ? a.system.size : a.system.speciesItem?.system.size);
     if (token.width === 1 && token.height === 1 && (sz.dim > 1 || sz.scale !== 1)) token.updateSource({ width: sz.dim, height: sz.dim, "texture.scaleX": sz.scale, "texture.scaleY": sz.scale });
@@ -163,6 +164,7 @@ Hooks.on("preCreateToken", (token) => {
     token.updateSource({ delta: { system: { hp: { value: hp, max: hp } } } });
   }
 });
+registerCombatUI();
 registerRulesetHooks();
 registerChatHooks();
 registerStatusHooks();
