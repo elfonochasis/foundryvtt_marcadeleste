@@ -73,6 +73,17 @@ async function circDialog(title, engine, extra = []) {
     } } });
 }
 const critOn = () => game.settings.get("marca-del-este", "critRule");
+const opt = (k, d) => { try { return game.settings.get("marca-del-este", k) ?? d; } catch { return d; } };
+/** CA ascendente opcional en Aventuras: internamente la CA es descendente (base 9) y la ascendente es 19 − CA, como el valor entre corchetes del manual. */
+const ascAC = () => CONFIG.MARCA.variant.engine === "osr" && opt("acMode", "desc") === "asc";
+const acShow = v => (v === undefined ? v : ascAC() ? 19 - v : v);
+/** Flujo del ataque con arma: "attackOnly" (solo ataque), "onHit" (daño solo si impacta), "always" (ataque y daño siempre). */
+async function followUp(engine, actor, item, msg, hit) {
+  const mode = opt("attackFlow", "attackOnly");
+  if (mode === "always" || (mode === "onHit" && hit === true)) await engine.rollDamage(actor, item);
+  else if (mode === "onHit" && hit === undefined) ui.notifications.info(L("MARCA.NoTargetDamage"));
+  return msg;
+}
 const targetActor = () => game.user.targets.first()?.actor;
 const targetAC = () => targetActor()?.system.ac?.value;
 const hitTxt = ok => (ok ? L("MARCA.Hit") : L("MARCA.Miss"));
@@ -112,6 +123,7 @@ export const osr = {
     if (sys.savesAuto) CONFIG.MARCA.saves.forEach((k, i) => (sys.saves[k] = row.saves[i]));
     sys.thac0Auto = !!row?.thac0;
     sys.thac0Eff = sys.thac0Auto ? row.thac0 : sys.thac0;
+    sys.ascAC = ascAC(); sys.acShown = acShow(sys.ac.value); sys.baShown = 19 - sys.thac0Eff + 0;
     const c1 = sys.class1?.system, hasFix = c1?.hpFixed > 0;
     sys.hdEff = [c1?.hitDie || sys.details.hd, hasFix ? c1.hpFixed : null, hasFix ? c1.hpFixedFrom : 10];
     sys.maxLevel = c1?.maxLevel || 0;
@@ -164,8 +176,9 @@ export const osr = {
     const hit = (crit && nat === 20) || (!(crit && nat === 1) && ac !== undefined && roll.total >= s.thac0Eff - ac);
     const outcome = crit && nat === 20 ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
       : ac !== undefined ? { type: hit ? "success" : "fail", label: hitTxt(hit) } : { type: "info", label: `${L("MARCA.HitsAC")} ${Math.max(hitAC, s.thac0Eff - 20)}` };
-    return card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll,
-      rows: [["THAC0", s.thac0Eff], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), ac], ["Tirada mínima", s.thac0Eff - ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll,
+      rows: [ascAC() ? ["BA", sgn(19 - s.thac0Eff)] : ["THAC0", s.thac0Eff], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), acShow(ac)], ["Tirada mínima", s.thac0Eff - ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
+    return followUp(osr, actor, item, msg, crit && nat === 20 ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
   },
   async rollDamage(actor, item) {
     const mod = item.system.ranged ? 0 : actor.system.abilities.fue.mod;
@@ -247,8 +260,9 @@ export const d20 = {
     const hit = (crit && nat === 20) || (!(crit && nat === 1) && ac !== undefined && roll.total >= ac);
     const outcome = crit && nat === 20 ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
       : ac !== undefined ? { type: hit ? "success" : "fail", label: hitTxt(hit) } : { type: "info", label: L("MARCA.NoTarget") };
-    return card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll,
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll,
       rows: [["BA", sgn(s.ba + s.attackBonus)], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
+    return followUp(d20, actor, item, msg, crit && nat === 20 ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
   },
   async rollDamage(actor, item) {
     const w = item.system, useStr = !w.ranged || w.thrown;

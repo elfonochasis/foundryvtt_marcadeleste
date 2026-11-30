@@ -18,6 +18,10 @@ Hooks.once("init", () => {
   game.settings.register(ID, "fixedND", { name: "MARCA.Settings.fixedND.name", hint: "MARCA.Settings.fixedND.hint", scope: "world", config: true, type: Boolean, default: false });
 
   game.settings.register(ID, "autoMorale", { name: "MARCA.Settings.autoMorale.name", hint: "MARCA.Settings.autoMorale.hint", scope: "world", config: true, type: Boolean, default: false });
+  game.settings.register(ID, "acMode", { name: "MARCA.Settings.acMode.name", hint: "MARCA.Settings.acMode.hint", scope: "world", config: true, type: String, default: "desc", requiresReload: true,
+    choices: { desc: game.i18n.localize("MARCA.Settings.acMode.desc"), asc: game.i18n.localize("MARCA.Settings.acMode.asc") } });
+  game.settings.register(ID, "attackFlow", { name: "MARCA.Settings.attackFlow.name", hint: "MARCA.Settings.attackFlow.hint", scope: "world", config: true, type: String, default: "attackOnly",
+    choices: { attackOnly: game.i18n.localize("MARCA.Settings.attackFlow.attackOnly"), onHit: game.i18n.localize("MARCA.Settings.attackFlow.onHit"), always: game.i18n.localize("MARCA.Settings.attackFlow.always") } });
   game.settings.register(ID, "critRule", { name: "MARCA.Settings.critRule.name", hint: "MARCA.Settings.critRule.hint", scope: "world", config: true, type: Boolean, default: true });
 
   const key = game.settings.get(ID, "variant");

@@ -356,3 +356,4 @@ body.marca-estelar { --m-ink:#d6f1ff; --m-ink-soft:#8fb7cc; --m-parch:#0f1a2b; -
 
 /* v0.11.3 — daño de armas: texto claro sobre el fondo oscuro */
 .marca .tag.dmg, .marca.sheet .tag.dmg, .marca .card .tag.dmg { color:#fff4d6 !important; -webkit-text-fill-color:#fff4d6; text-shadow:0 1px 2px rgba(0,0,0,.6); }
+.marca .cb small.alt { display:inline; font-size:.7em; opacity:.8; margin-left:3px; }

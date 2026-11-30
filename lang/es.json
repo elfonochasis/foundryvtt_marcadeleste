@@ -329,5 +329,16 @@
  "MARCA.ToggleDesc": "Desplegar / colapsar",
  "MARCA.ChooseGameTitle": "¿A qué juego se dedica este mundo?",
  "MARCA.ChooseGameText": "Elige el juego de La Marca del Este que usará este mundo. Las fichas, reglas y compendios se adaptan a tu elección, y los de los demás juegos quedan ocultos.",
- "MARCA.ChooseGameHint": "Podrás cambiarlo más tarde en Ajustes del juego → Configuración del sistema (el mundo se recargará)."
+ "MARCA.ChooseGameHint": "Podrás cambiarlo más tarde en Ajustes del juego → Configuración del sistema (el mundo se recargará).",
+ "MARCA.Settings.acMode.name": "Clase de armadura (solo Aventuras)",
+ "MARCA.Settings.acMode.hint": "Descendente: CA base 9 y THAC0 (como el texto principal del manual). Ascendente: el valor entre corchetes del manual, con BA. Solo cambia cómo se muestra y se informa; las reglas son las mismas.",
+ "MARCA.Settings.acMode.desc": "Descendente (CA y THAC0)",
+ "MARCA.Settings.acMode.asc": "Ascendente (CA [ ] y BA)",
+ "MARCA.Settings.attackFlow.name": "Ataque con arma",
+ "MARCA.Settings.attackFlow.hint": "Qué se tira al usar un arma desde la ficha.",
+ "MARCA.Settings.attackFlow.attackOnly": "Solo ataque (el daño se tira aparte)",
+ "MARCA.Settings.attackFlow.onHit": "Ataque y daño solo si se supera la tirada",
+ "MARCA.Settings.attackFlow.always": "Ataque y daño siempre",
+ "MARCA.NoTargetDamage": "Sin objetivo seleccionado no se sabe si impacta: tira el daño aparte.",
+ "MARCA.AscACHint": "Se edita la CA descendente; entre corchetes, su equivalente ascendente."
 }

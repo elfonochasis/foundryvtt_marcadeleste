@@ -34,3 +34,7 @@ Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compend
 - Para subir el MAYOR.MENOR, cambia `version` en `system.json` (p. ej. `0.12.0`). El patch lo calcula la acción.
 - Un commit con `[skip release]` en el mensaje no genera release.
 - Desarrollo local: `npm install && npm run build:packs && npm test`. Los fuentes de los compendios se regeneran con `tools/generate_packs.py` (necesita los PDF).
+
+## v0.13 — opciones de juego
+- **CA ascendente (solo Aventuras):** Ajustes del sistema → «Clase de armadura». En ascendente la ficha muestra la CA entre corchetes del manual (19 − CA) y el BA en lugar del THAC0; las reglas no cambian.
+- **Ataque con arma (ambos juegos):** «Solo ataque», «Ataque y daño solo si se supera la tirada» o «Ataque y daño siempre». Con «solo si se supera», sin objetivo seleccionado no se sabe si impacta y se avisa para tirar el daño aparte.

@@ -66,3 +66,22 @@ test("registerStatuses funciona con CONFIG.statusEffects como array (v13) y como
   const ids = S.statusList().map(s => s.id); assert.ok(ids.includes("ciego") && ids.includes("unconscious") && ids.length === 2 + S.STATUS_IDS.length);
   CONFIG.statusEffects = [];
 });
+
+for (const [variant, engine] of [["aventuras", osr], ["cronicas", d20]]) {
+  test(`${variant}: flujo del ataque con arma (solo ataque / daño al impactar / siempre)`, async () => {
+    const run = async (mode, atk, ac) => {
+      settings.attackFlow = mode; messages.length = 0; queue.dice.length = 0; queue.dice.push(atk, 5);
+      const a = mk(variant); target(ac); await engine.rollAttack(a, sword); return messages.length;
+    };
+    assert.equal(await run("attackOnly", 18, 5), 1);
+    assert.equal(await run("always", 2, 5), 2);
+    assert.equal(await run("onHit", 18, variant === "aventuras" ? 9 : 5), 2);   // impacta: ataque + daño
+    assert.equal(await run("onHit", 3, variant === "aventuras" ? 0 : 25), 1);   // falla: solo ataque
+    delete settings.attackFlow;
+  });
+}
+test("Aventuras: CA ascendente es 19 − CA descendente y no cambia la tirada", () => {
+  settings.acMode = "asc"; const a = mk("aventuras");
+  assert.equal(a.system.ac.value, 9); assert.equal(a.system.acShown, 10); assert.equal(a.system.ascAC, true);
+  settings.acMode = "desc"; const b = mk("aventuras"); assert.equal(b.system.acShown, 9); delete settings.acMode;
+});
