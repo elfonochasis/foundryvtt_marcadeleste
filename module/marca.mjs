@@ -27,6 +27,7 @@ Hooks.once("init", () => {
 
   game.settings.register(ID, "exploration", { scope: "world", config: false, type: Object, default: {} });
   game.settings.register(ID, "monsterHP", { name: "MARCA.Settings.monsterHP.name", hint: "MARCA.Settings.monsterHP.hint", scope: "world", config: true, type: Boolean, default: true });
+  game.settings.register(ID, "lastVersion", { scope: "world", config: false, type: String, default: "" });
   const key = game.settings.get(ID, "variant");
   MARCA.variantKey = key; MARCA.variant = MARCA.variants[key]; MARCA.engine = ENGINES[MARCA.variant.engine];
 
@@ -38,6 +39,7 @@ Hooks.once("init", () => {
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
   game.marca = { ...macros, toolkit: openToolkit };
+  game.marca.help = macros.help;
   registerStatuses();
 
   for (const [n, fn] of Object.entries({ or: (...a) => a.slice(0, -1).some(Boolean), and: (...a) => a.slice(0, -1).every(Boolean), eq: (a, b) => a === b }))
@@ -131,3 +133,15 @@ Hooks.on("preCreateToken", (token) => {
 registerRulesetHooks();
 registerChatHooks();
 registerStatusHooks();
+
+/* Migraciones y registro de cambios al actualizar el sistema */
+Hooks.once("ready", async () => {
+  if (!game.user.isGM) return;
+  const cur = game.system.version, last = game.settings.get(ID, "lastVersion");
+  if (last === cur) return;
+  if (last) {   // personajes anteriores: conceder rasgos que falten y calcular usos limitados
+    for (const a of game.actors.filter(a => a.type === "character")) { try { await macros.syncFeatures(a, { announce: false }); } catch (e) { console.warn(ID, "migración", a.name, e); } }
+    await ChatMessage.create({ whisper: [game.user.id], content: `<div class="marca-card"><h4>${game.i18n.format("MARCA.Updated", { version: cur })}</h4><div class="body">${game.i18n.localize("MARCA.Changelog")}</div></div>` });
+  }
+  await game.settings.set(ID, "lastVersion", cur);
+});

@@ -343,3 +343,9 @@ export async function createWizard(actor) {
   }
   return card({ actor, title: L("MARCA.Wizard"), subtitle: cls.name, icon: ICONS.level, rows: [...ABIL.map(k => [L("MARCA.Abilities." + k), scores[k]]), ...(money ? [[L("MARCA.WizardMoney"), money]] : [])] });
 }
+
+/* Ayuda rápida dentro del juego */
+export function help() {
+  return foundry.applications.api.DialogV2.prompt({ window: { title: L("MARCA.Help.Title") }, rejectClose: false, position: { width: 520 },
+    content: `<div class="marca-help">${L("MARCA.Help.Body")}</div>`, ok: { label: L("MARCA.Accept") } });
+}

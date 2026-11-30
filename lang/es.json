@@ -426,5 +426,9 @@
  "MARCA.Tk.Draw": "Tirar en la tabla",
  "MARCA.Tk.GMOnly": "Solo el Director puede usar las herramientas.",
  "MARCA.Settings.monsterHP.name": "PG aleatorios de monstruos",
- "MARCA.Settings.monsterHP.hint": "Al colocar un monstruo en la escena se tiran sus dados de golpe y se numeran los duplicados."
+ "MARCA.Settings.monsterHP.hint": "Al colocar un monstruo en la escena se tiran sus dados de golpe y se numeran los duplicados.",
+ "MARCA.Updated": "La Marca del Este actualizada a la versión {version}",
+ "MARCA.Changelog": "<ul><li>Usos diarios y por encuentro en rasgos; Descansar recupera conjuros, usos y PG.</li><li>Chat: aplicar daño/mitad/curación con deshacer; salvación desde conjuros.</li><li>Inventario: búsqueda, favoritos, contenedores, dividir pilas.</li><li>Asistente de creación, PX con bono y aviso de nivel.</li><li>Herramientas del Director (botón en Actores).</li></ul>",
+ "MARCA.Help.Title": "Guía rápida",
+ "MARCA.Help.Body": "<h3>Jugadores</h3><ul><li><b>Asistente</b> (varita de la cabecera): crea tu personaje paso a paso.</li><li><b>Descansar</b> (pestaña Conjuros): recupera conjuros, usos diarios y PG.</li><li>Arrastra clases, especies y objetos a la ficha; los rasgos se conceden solos al subir de nivel.</li><li>En el chat, los botones aplican daño o curación a los tokens seleccionados (o marcados) y se pueden deshacer.</li></ul><h3>Director</h3><ul><li><b>Herramientas del Director</b>: botón en el directorio de Actores (grupo, PX, botín, exploración, tiradas de grupo, tablas).</li><li>Los monstruos tiran sus PG al colocarlos en la escena.</li><li>Ajustes del sistema: CA ascendente/descendente, flujo de ataque, moral automática.</li></ul>"
 }
