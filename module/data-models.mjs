@@ -21,6 +21,7 @@ class ActorBase extends foundry.abstract.TypeDataModel {
       money: new f.SchemaField(Object.fromEntries(["pt", "oro", "electrum", "plata", "cobre"].map(k => [k, int(0, { min: 0 })]))),
       spells: new f.SchemaField({ slots: new f.SchemaField(Object.fromEntries(Array.fromRange(9, 1).map(l => [l, new f.SchemaField({ max: int(0, { min: 0 }) })]))) }),
       notes: html(),
+      journal: new f.ArrayField(new f.SchemaField({ world: str(), real: str(), title: str(), text: str(), tags: str() })),
       situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") }))
     };
   }
@@ -41,6 +42,7 @@ class ActorBase extends foundry.abstract.TypeDataModel {
 export class CharacterData extends ActorBase {}
 /* Monstruo: ficha plana de bestiario. Las salvaciones de Aventuras son números fijos; las de Crónicas salen de la categoría F/M. */
 export class NpcData extends foundry.abstract.TypeDataModel {
+  static migrateData(d) { if (d.hireling && !d.role) d.role = "hireling"; return super.migrateData(d); }
   static defineSchema() {
     return {
       ruleset: str(),
@@ -53,7 +55,7 @@ export class NpcData extends foundry.abstract.TypeDataModel {
       saveText: str(), saveCat: str("F"),
       morale: int(8, { min: 0, max: 12 }), treasure: str(), alignment: str(), xp: int(0, { min: 0 }),
       count: str(), size: str(), intelligence: str(), kind: str(),
-      hireling: new f.BooleanField(), loyalty: int(7, { min: 0, max: 12 }), wage: str(), employer: str(),
+      hireling: new f.BooleanField(), role: str(""), loyalty: int(7, { min: 0, max: 12 }), wage: str(), employer: str(),
       special: html(), notes: html()
     };
   }

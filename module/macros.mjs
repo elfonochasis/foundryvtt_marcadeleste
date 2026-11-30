@@ -18,6 +18,7 @@ export async function castSpell(actor, item) {
   if (s.level > 0 && s.used >= s.prepared) return ui.notifications.warn(game.i18n.format("MARCA.NotPrepared", { name: item.name }));
   if (s.level > 0) await item.update({ "system.used": s.used + 1 });
   const rows = [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])];
+  if (/concentraci/i.test(s.duration)) rows.push([L("MARCA.Man.Concentration"), L("MARCA.Man.KeepConcentration")]);
   const sv = saveButton(item), buttons = [];
   let r = null;
   if (s.formula) {
@@ -371,4 +372,28 @@ export async function memorize(actor, spell, delta = 1) {
   }
   const n = Math.max(0, s.prepared - 1);
   return spell.update({ "system.prepared": n, "system.used": Math.min(s.used, n) });
+}
+
+export { disarm, grapple, concentration, encounterReaction } from "./maneuvers.mjs";
+
+/* Diario del personaje */
+export function worldDate() {
+  const t = game.time?.worldTime ?? 0;
+  try { const c = game.time.calendar?.timeToComponents?.(t); if (c && c.year !== undefined) return `${(c.dayOfMonth ?? c.day ?? 0) + 1}/${(c.month ?? 0) + 1}/${c.year}`; } catch (e) { /* calendario sin componentes */ }
+  return new Date(t * 1000).toISOString().slice(0, 10);
+}
+export async function journalDialog(actor) {
+  const res = await Dialog().prompt({ window: { title: L("MARCA.AddJournal") }, rejectClose: false,
+    content: `<div class="form-group"><label>${L("MARCA.Name")}</label><input type="text" name="t" autofocus></div>
+      <div class="form-group"><label>${L("MARCA.Tags")}</label><input type="text" name="g" placeholder="sesión 3, mazmorra"></div>
+      <div class="form-group"><textarea name="x" rows="6"></textarea></div>`,
+    ok: { label: L("MARCA.Accept"), callback: (e, b) => ({ title: b.form.elements.t.value, tags: b.form.elements.g.value, text: b.form.elements.x.value }) } });
+  if (!res) return;
+  const list = foundry.utils.deepClone(actor.system.journal ?? []);
+  list.push({ ...res, world: worldDate(), real: new Date().toISOString().slice(0, 10) });
+  return actor.update({ "system.journal": list });
+}
+export function deleteJournal(actor, index) {
+  const list = foundry.utils.deepClone(actor.system.journal ?? []); list.splice(index, 1);
+  return actor.update({ "system.journal": list });
 }

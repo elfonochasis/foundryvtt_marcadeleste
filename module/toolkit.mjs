@@ -1,6 +1,7 @@
 /* Herramientas del Director: hoja de grupo, exploración, tiradas de grupo y generadores */
 import * as M from "./macros.mjs";
 import { card, ICONS, buildCard } from "./chat.mjs";
+import { askNumber } from "./rules.mjs";
 import { splitAmount } from "./util.mjs";
 import { EXPLORATION } from "./manual.mjs";
 const { HandlebarsApplicationMixin, ApplicationV2, DialogV2 } = foundry.applications.api;
@@ -93,6 +94,10 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
       drawCreate: async function () {
         const t = await fromUuid(this.element.querySelector("[name=table]").value), id = this.element.querySelector("[name=target]").value;
         return t && drawAndCreate(t, id ? game.actors.get(id) : null);
+      },
+      encounterReaction: async function () {
+        const adj = CONFIG.MARCA.variant.engine === "osr" ? await askNumber(L("MARCA.Reaction"), L("MARCA.Man.ReactionAdj"), 0) : 0;
+        if (adj !== null) return M.encounterReaction(adj);
       },
       openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render(true); }
     }

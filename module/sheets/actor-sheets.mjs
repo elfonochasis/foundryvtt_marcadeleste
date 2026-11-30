@@ -41,6 +41,11 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       prepUp: function (e, t) { return M.memorize(this.document, itemOf(this, t), 1); },
       prepDown: function (e, t) { return M.memorize(this.document, itemOf(this, t), -1); },
       rest: function () { return M.rest(this.document); },
+      disarm: function () { return M.disarm(this.document); },
+      grapple: function () { return M.grapple(this.document); },
+      concentration: function () { return M.concentration(this.document); },
+      addJournal: function () { return M.journalDialog(this.document); },
+      delJournal: function (e, t) { return M.deleteJournal(this.document, Number(t.dataset.index)); },
       wizard: function () { return M.createWizard(this.document); },
       addXP: function () { return M.xpDialog(this.document); },
       toggleFav: function (e, t) { const i = itemOf(this, t); return i.update({ "system.favorite": !i.system.favorite }); },
@@ -149,6 +154,8 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       permissions: { dragstart: () => this.isEditable, drop: () => this.isEditable },
       callbacks: { dragstart: this._onDragStart.bind(this), drop: this._onDrop.bind(this) } });
     this._marcaDD.bind(this.element);
+    const js = this.element.querySelector("input.journal-search");
+    if (js) js.addEventListener("input", () => this.element.querySelectorAll(".journal-entry").forEach(e => { e.style.display = !js.value || e.dataset.text.toLowerCase().includes(js.value.toLowerCase()) ? "" : "none"; }));
     const q = this.element.querySelector("input.inv-search");
     if (q) { q.value = this._invQuery ?? ""; q.addEventListener("input", () => { this._invQuery = q.value; this._applyFilter(); }); this._applyFilter(); }
   }
@@ -244,6 +251,7 @@ export class MarcaNpcSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const ctx = await super._prepareContext(options), actor = this.document, sys = actor.system, isD20 = CONFIG.MARCA.variant.engine === "d20";
     const rows = t => actor.items.filter(i => i.type === t).sort((a, b) => a.sort - b.sort).map(i => ({ id: i.id, name: i.name, img: i.img, system: i.system }));
     return Object.assign(ctx, { actor, system: sys, editable: this.isEditable, isD20, isOSR: !isD20, theme: CONFIG.MARCA.variant.theme,
+      roleChoices: { "": "—", hireling: L("MARCA.Role.hireling"), companion: L("MARCA.Role.companion"), mount: L("MARCA.Role.mount") },
       saves: CONFIG.MARCA.saves.map(k => ({ key: k, label: `MARCA.Saves.${k}`, value: sys.saves[k] })),
       abilities: CONFIG.MARCA.abilities.map(k => ({ key: k, label: `MARCA.Abilities.${k}`, primary: sys.abilities[k].isPrimary })),
       ...stanceList(actor), attacks: rows("weapon"), spells: rows("spell"), features: rows("feature"), initMod: isD20 ? 0 : 0,

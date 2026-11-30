@@ -11,6 +11,8 @@
   {{#each others}}<a class="stance on cond" data-action="toggleStatus" data-status="{{id}}" title="{{localize 'MARCA.RemoveStatus'}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
 </div>
   <p class="hint">{{localize "MARCA.ShiftHint"}}</p>
+  {{#if isD20}}<div class="tk-row maneuvers"><b>{{localize "MARCA.Man.Title"}}</b>
+    <a class="btn" data-action="disarm"><i class="gi gi-attack"></i> {{localize "MARCA.Man.Disarm"}}</a><a class="btn" data-action="grapple"><i class="gi gi-attack"></i> {{localize "MARCA.Man.Grapple"}}</a></div>{{/if}}
   <h3 class="ribbon"><span>{{localize "MARCA.Weapons"}}</span></h3>
   <ul class="items">
     {{#each weapons}}

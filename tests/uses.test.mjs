@@ -53,3 +53,9 @@ test("reglas de los manuales", () => {
   assert.equal(man.infravisionRange(it(""), "d20"), 18);
   assert.equal(man.infravisionRange([{ name: "Otro", system: {} }], "osr"), 0);
 });
+const { disarmDC, grappleDC } = await import("../module/maneuvers.mjs");
+test("maniobras de Crónicas", () => {
+  assert.equal(disarmDC(5), 23);                                           // ejemplo del manual: orco de 5 DG
+  assert.equal(grappleDC({ fuePrimary: true, ba: 2, sizeDiff: 0 }), 20);
+  assert.equal(grappleDC({ fuePrimary: false, ba: 0, sizeDiff: 2 }), 8);  // halfling apresado por un trol: −4 a su CA
+});

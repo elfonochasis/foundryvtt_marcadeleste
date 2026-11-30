@@ -43,6 +43,12 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 - **Generadores**: «Tirar y crear objetos» crea en un personaje (o en el mundo) los objetos que salgan: pociones, varitas, objetos maravillosos del compendio y gemas, joyas y arte con su valor.
 
 - **Memorización**: arrastra un conjuro de tu libro a su nivel para memorizarlo (respeta las ranuras); «+» y «−» siguen disponibles.
+- **Crónicas**: maniobras *Desarmar* (ataque contra CA 18 + DG) y *Presa* (CA 18/12 + BA, ±2 por tamaño) en la pestaña Combate; tirada de **Concentración** (INT/SAB) en Conjuros; los conjuros con duración «concentración» lo indican en su tarjeta.
+- **Reacción del encuentro** (Herramientas del Director): una sola tirada de 2d6 para todos los monstruos seleccionados (Aventuras: tabla de reacción; Crónicas: 6-12 = persiguen).
+- **Compañeros y monturas**: la ficha de monstruo permite marcar ayudante, compañero animal o montura (lealtad, sueldo, dueño).
+- **Diario del personaje** en la pestaña de biografía: entradas con fecha del mundo, título, etiquetas y búsqueda.
+
+**Revisado en los manuales y no aplicable** (no existe regla, así que no se ha añadido): conjuros a nivel superior, conjuros rituales, tabla de críticos, flanqueo como regla propia (solo el +1 de la tabla de circunstancias de Crónicas, ya incluido), maniobras en Aventuras, recarga diaria o lunar de objetos (las varitas y bastones tienen cargas, 50 al crearse o 5d10 al encontrarlos, y recargarlas queda a discreción del Narrador).
 
 ### Criterio y ajustes
 Solo se automatizan reglas que aparecen en los manuales (curación natural 1d4 PG/día en Aventuras y 1 PG + CON en Crónicas, dinero inicial, iniciativa por bandos en Aventuras, infravisión, duración de luces, VE de contenedores en Crónicas…). Las comodidades (botones de chat, favoritos, numeración de monstruos…) no cambian reglas. Todo se puede desactivar en *Ajustes del sistema*: rasgos automáticos, usos limitados, curación al descansar, botones de chat, límite de memorización, avisos, PG aleatorios, numeración, ajustes de token, infravisión, iniciativa y recordatorio de errantes.

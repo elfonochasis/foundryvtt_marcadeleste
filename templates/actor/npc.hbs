@@ -31,8 +31,8 @@
   <div class="cb"><small>{{localize "MARCA.Npc.Morale"}}</small><a class="roll" data-action="rollMorale" title="{{localize 'MARCA.Morale'}}"><i class="gi gi-reaction"></i> <input type="number" name="system.morale" value="{{system.morale}}"></a></div>
   <div class="cb"><small>{{localize "MARCA.Npc.XP"}}</small><input type="number" name="system.xp" value="{{system.xp}}"></div>
 </div>
-<div class="line hireling"><label class="check"><input type="checkbox" name="system.hireling" {{checked system.hireling}}> {{localize "MARCA.Hireling"}}</label>
-  {{#if system.hireling}}<label>{{localize "MARCA.Loyalty"}} <a class="roll" data-action="rollLoyalty"><i class="gi gi-reaction"></i></a> <input type="number" name="system.loyalty" value="{{system.loyalty}}"></label>
+<div class="line hireling"><label>{{localize "MARCA.RoleLabel"}} <select name="system.role">{{selectOptions roleChoices selected=system.role}}</select></label>
+  {{#if system.role}}<label>{{localize "MARCA.Loyalty"}} <a class="roll" data-action="rollLoyalty"><i class="gi gi-reaction"></i></a> <input type="number" name="system.loyalty" value="{{system.loyalty}}"></label>
   <label>{{localize "MARCA.Wage"}} <input type="text" name="system.wage" value="{{system.wage}}"></label>
   <label>{{localize "MARCA.Employer"}} <input type="text" name="system.employer" value="{{system.employer}}"></label>{{/if}}</div>
 

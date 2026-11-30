@@ -21,6 +21,7 @@
   <div class="tk-row"><select name="roll">{{#each rolls}}<option value="{{v}}">{{label}}</option>{{/each}}</select><label class="check"><input type="checkbox" name="secret"> {{localize "MARCA.Tk.Secret"}}</label><a class="btn" data-action="groupRoll"><i class="gi gi-d20"></i> {{localize "MARCA.Tk.RollGroup"}}</a></div>
   <p class="hint">{{localize "MARCA.Tk.GroupHint"}}</p>
 
+  <div class="tk-row"><a class="btn" data-action="encounterReaction"><i class="gi gi-reaction"></i> {{localize "MARCA.Man.EncounterReaction"}}</a></div>
   <h3 class="ribbon"><span>{{localize "MARCA.Tk.Generators"}}</span></h3>
   <div class="tk-row"><select name="table">{{#each tables}}<option value="{{uuid}}">{{name}}</option>{{/each}}</select><a class="btn" data-action="drawTable"><i class="gi gi-d20"></i> {{localize "MARCA.Tk.Draw"}}</a>
     <select name="target"><option value="">{{localize "MARCA.World"}}</option>{{#each members}}<option value="{{id}}">{{name}}</option>{{/each}}</select>

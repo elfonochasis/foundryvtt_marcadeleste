@@ -1,5 +1,6 @@
 <section class="tab {{tab.cssClass}}" data-tab="spells" data-group="primary">
   <div class="spell-top"><a class="btn" data-action="rest"><i class="gi gi-rest"></i> {{localize "MARCA.Rest"}}</a>
+    {{#if isD20}}<a class="btn" data-action="concentration" title="{{localize 'MARCA.Man.ConcentrationHint'}}"><i class="gi gi-spell"></i> {{localize "MARCA.Man.Concentration"}}</a>{{/if}}
     {{#if system.cantrips}}<span class="tag">{{localize "MARCA.Cantrips"}}: <b>{{system.cantrips}}</b></span>{{/if}}
     {{#if slotsAuto}}<span class="tag">{{localize "MARCA.AutoFromClass"}}</span>{{/if}}</div>
   {{#each spellLevels}}

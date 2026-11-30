@@ -1,4 +1,12 @@
 <section class="tab {{tab.cssClass}}" data-tab="bio" data-group="primary">
   <label class="line">{{localize "MARCA.Alignment"}} <input type="text" name="system.details.alignment" value="{{system.details.alignment}}"></label>
   <prose-mirror name="system.notes" value="{{system.notes}}" toggled="true" collaborate="false">{{{enrichedNotes}}}</prose-mirror>
+  <h3 class="ribbon"><span>{{localize "MARCA.Journal"}}</span><em><a class="btn small" data-action="addJournal"><i class="fa-solid fa-plus"></i> {{localize "MARCA.AddJournal"}}</a></em></h3>
+  <input type="search" class="journal-search" placeholder="{{localize 'MARCA.JournalSearch'}}">
+  {{#each system.journal}}<div class="journal-entry" data-text="{{title}} {{tags}} {{text}}">
+    <div class="feat-row"><small>{{#if world}}{{world}}{{else}}{{real}}{{/if}}</small>
+      <input type="text" name="system.journal.{{@index}}.title" value="{{title}}" placeholder="{{localize 'MARCA.Name'}}">
+      <input type="text" name="system.journal.{{@index}}.tags" value="{{tags}}" placeholder="{{localize 'MARCA.Tags'}}">
+      <a data-action="delJournal" data-index="{{@index}}"><i class="fa-solid fa-trash"></i></a></div>
+    <textarea rows="3" name="system.journal.{{@index}}.text">{{text}}</textarea></div>{{/each}}
 </section>
