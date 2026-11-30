@@ -3,7 +3,7 @@
     {{#if system.cantrips}}<span class="tag">{{localize "MARCA.Cantrips"}}: <b>{{system.cantrips}}</b></span>{{/if}}
     {{#if slotsAuto}}<span class="tag">{{localize "MARCA.AutoFromClass"}}</span>{{/if}}</div>
   {{#each spellLevels}}
-  <div class="spell-level {{#if over}}over{{/if}}">
+  <div class="spell-level {{#if over}}over{{/if}}" data-level="{{level}}" title="{{localize 'MARCA.MemorizeDrop'}}">
     <h3 class="ribbon"><span>{{#if cantrip}}{{localize "MARCA.Cantrips"}}{{else}}{{localize "MARCA.Level"}} {{level}}{{/if}}</span>
       {{#unless cantrip}}<em>{{localize "MARCA.Prepared"}} {{prepared}} / <input type="number" name="system.spells.slots.{{level}}.max" value="{{max}}" {{#if ../slotsAuto}}readonly{{/if}}></em>{{/unless}}</h3>
     <ul class="items spells">

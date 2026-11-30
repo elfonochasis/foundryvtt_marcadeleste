@@ -349,3 +349,17 @@ export function help() {
   return foundry.applications.api.DialogV2.prompt({ window: { title: L("MARCA.Help.Title") }, rejectClose: false, position: { width: 520 },
     content: `<div class="marca-help">${L("MARCA.Help.Body")}</div>`, ok: { label: L("MARCA.Accept") } });
 }
+
+/** Memoriza (+1) o desmemoriza (−1) un conjuro respetando las ranuras del nivel. */
+export async function memorize(actor, spell, delta = 1) {
+  const s = spell.system, lvl = s.level;
+  if (lvl < 1) return;
+  if (delta > 0) {
+    const max = actor.system.spells.slots[lvl]?.max ?? 0;
+    const used = actor.items.filter(i => i.type === "spell" && i.system.level === lvl).reduce((t, i) => t + i.system.prepared, 0);
+    if ((max > 0 || actor.system.slotsAuto) && used >= max) return ui.notifications.warn(game.i18n.format("MARCA.NoSlots", { level: lvl }));
+    return spell.update({ "system.prepared": s.prepared + 1 });
+  }
+  const n = Math.max(0, s.prepared - 1);
+  return spell.update({ "system.prepared": n, "system.used": Math.min(s.used, n) });
+}

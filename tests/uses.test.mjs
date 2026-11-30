@@ -35,3 +35,11 @@ test("reparto de características del asistente", () => {
 });
 const { splitAmount } = await import("../module/util.mjs");
 test("reparto equitativo", () => { assert.deepEqual(splitAmount(10, 3), [4, 3, 3]); assert.deepEqual(splitAmount(0, 2), [0, 0]); });
+const { memorize } = await import("../module/macros.mjs");
+test("memorizar respeta las ranuras", async () => {
+  const mk = (prep, max) => { const up = []; const sp = { type: "spell", system: { level: 1, prepared: prep, used: 0 }, update: async d => up.push(d) };
+    return { actor: { system: { spells: { slots: { 1: { max } } } }, items: [sp] }, sp, up }; };
+  let { actor, sp, up } = mk(1, 2); await memorize(actor, sp, 1); assert.equal(up.length, 1);
+  ({ actor, sp, up } = mk(2, 2)); globalThis.ui = { notifications: { warn() {} } }; await memorize(actor, sp, 1); assert.equal(up.length, 0);
+  ({ actor, sp, up } = mk(2, 2)); await memorize(actor, sp, -1); assert.equal(up[0]["system.prepared"], 1);
+});

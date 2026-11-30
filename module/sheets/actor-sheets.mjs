@@ -38,8 +38,8 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       toggleStatus: function (e, t) { return this.document.toggleStatusEffect(t.dataset.status); },
       castSpell: function (e, t) { return M.castSpell(this.document, itemOf(this, t)); },
       uncastSpell: function (e, t) { const i = itemOf(this, t); return i.update({ "system.used": Math.max(0, i.system.used - 1) }); },
-      prepUp: function (e, t) { const i = itemOf(this, t); return i.update({ "system.prepared": i.system.prepared + 1 }); },
-      prepDown: function (e, t) { const i = itemOf(this, t), n = Math.max(0, i.system.prepared - 1); return i.update({ "system.prepared": n, "system.used": Math.min(i.system.used, n) }); },
+      prepUp: function (e, t) { return M.memorize(this.document, itemOf(this, t), 1); },
+      prepDown: function (e, t) { return M.memorize(this.document, itemOf(this, t), -1); },
       rest: function () { return M.rest(this.document); },
       wizard: function () { return M.createWizard(this.document); },
       addXP: function () { return M.xpDialog(this.document); },
@@ -170,6 +170,13 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const data = TE().getDragEventData(event);
     if (data?.type !== "Item") return;
     const item = await Item.implementation.fromDropData(data);
+    if (item?.parent === this.document && item.type === "spell") {   // arrastrar un conjuro del libro a un nivel = memorizarlo
+      const zone = event.target.closest?.(".spell-level[data-level]");
+      if (zone) {
+        if (Number(zone.dataset.level) !== item.system.level) return ui.notifications.warn(L("MARCA.WrongSpellLevel"));
+        return M.memorize(this.document, item, 1);
+      }
+    }
     if (!item || item.parent === this.document) return;
     const rs = item.system.ruleset;
     if (rs && rs !== CONFIG.MARCA.variantKey) return ui.notifications.warn(L("MARCA.WrongRuleset"));

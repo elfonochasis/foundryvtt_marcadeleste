@@ -374,3 +374,5 @@ body.marca-estelar { --m-ink:#d6f1ff; --m-ink-soft:#8fb7cc; --m-parch:#0f1a2b; -
 .marca-tk-btn { margin:4px; flex:none; }
 .marca.toolkit .tk { padding:8px; } .marca.toolkit table.party { width:100%; } .marca.toolkit .tk-row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:6px 0; }
 .marca.toolkit .tk-row input[type=number] { width:70px; }
+
+.marca .spell-level.drag-over { outline:2px dashed var(--m-accent-2); }

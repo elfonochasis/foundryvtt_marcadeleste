@@ -443,5 +443,8 @@
  "MARCA.Settings.initMode.side": "Por bandos",
  "MARCA.Tk.DrawCreate": "Tirar y crear objetos",
  "MARCA.Tk.NothingToCreate": "El resultado no corresponde a ningún objeto.",
- "MARCA.Tk.Created": "Objetos creados"
+ "MARCA.Tk.Created": "Objetos creados",
+ "MARCA.NoSlots": "No quedan ranuras de nivel {level} libres para memorizar.",
+ "MARCA.WrongSpellLevel": "Ese conjuro es de otro nivel.",
+ "MARCA.MemorizeDrop": "Arrastra aquí un conjuro de este nivel para memorizarlo"
 }
