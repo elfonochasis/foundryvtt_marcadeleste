@@ -35,6 +35,8 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       prepUp: function (e, t) { const i = itemOf(this, t); return i.update({ "system.prepared": i.system.prepared + 1 }); },
       prepDown: function (e, t) { const i = itemOf(this, t), n = Math.max(0, i.system.prepared - 1); return i.update({ "system.prepared": n, "system.used": Math.min(i.system.used, n) }); },
       rest: function () { return M.rest(this.document); },
+      addQuickMod: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 2, applies: "save" }); return this.document.update({ "system.situational": a }); },
+      removeQuickMod: function (e, t) { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
       consume: function (e, t) { return M.consume(this.document, itemOf(this, t)); },
       qtyUp: function (e, t) { return M.changeQty(itemOf(this, t), 1); },
       qtyDown: function (e, t) { return M.changeQty(itemOf(this, t), -1); },
@@ -86,6 +88,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   async _prepareContext(options) {
     const ctx = await super._prepareContext(options);
     const actor = this.document, sys = actor.system, v = CONFIG.MARCA.variant, M_ = CONFIG.MARCA;
+    ctx.appliesChoices = { save: L("MARCA.AppliesSave"), check: L("MARCA.AppliesCheck"), attack: L("MARCA.AppliesAttack") };
     const isD20 = v.engine === "d20", lvl = sys.details.level;
     const load = i => Math.round((isD20 ? i.system.ve : i.system.weight) * i.system.quantity * 100) / 100;
     const rows = list => list.map(i => ({ id: i.id, name: i.name, img: i.img, system: i.system, load: load(i), type: i.type }));

@@ -1,7 +1,7 @@
 import { rowFor, askNumber } from "./rules.mjs";
 import { usesUpdate } from "./uses.mjs";
 const E = () => CONFIG.MARCA.engine;
-import { card, ICONS } from "./chat.mjs";
+import { card, ICONS, damageButtons, healButton, saveButton } from "./chat.mjs";
 const speaker = a => ChatMessage.getSpeaker({ actor: a });
 const L = k => game.i18n.localize(k);
 const Dialog = () => foundry.applications.api.DialogV2;
@@ -15,13 +15,15 @@ export async function castSpell(actor, item) {
   const s = item.system;
   if (s.level > 0 && s.used >= s.prepared) return ui.notifications.warn(game.i18n.format("MARCA.NotPrepared", { name: item.name }));
   if (s.level > 0) await item.update({ "system.used": s.used + 1 });
+  const rows = [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])];
+  const sv = saveButton(item), buttons = [];
+  let r = null;
   if (s.formula) {
-    const r = await new Roll(s.formula, actor.getRollData()).evaluate();
-    return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r,
-      rows: [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])], body: s.description });
+    r = await new Roll(s.formula, actor.getRollData()).evaluate();
+    if (/cura|sana|restaur/i.test(item.name)) buttons.push(healButton(r.total)); else buttons.push(...damageButtons(r.total));
   }
-  return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell,
-    rows: [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])], body: s.description });
+  if (sv) buttons.push(sv);
+  return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows, body: s.description, buttons });
 }
 /** Recalcula máximos de usos de los rasgos según el nivel (solo los marcados como automáticos o sin configurar). */
 export async function refreshUses(actor) {

@@ -28,7 +28,7 @@ export function buildCard({ actor, item, title, subtitle, icon = ICONS.note, rol
   const img = item?.img ?? actor?.img;
   const out = outcome ? `<div class="outcome ${outcome.type ?? "info"}">${esc(outcome.label)}</div>` : "";
   const rws = rows.length ? `<ul class="rows">${rows.map(([k, v]) => `<li><span>${esc(k)}</span><b>${esc(v)}</b></li>`).join("")}</ul>` : "";
-  const btn = buttons.length ? `<div class="actions">${buttons.map(b => `<button type="button" data-marca="${b.action}" data-amount="${b.amount ?? ""}"><i class="gi gi-${b.icon}"></i> ${esc(b.label)}</button>`).join("")}</div>` : "";
+  const btn = buttons.length ? `<div class="actions">${buttons.map(b => `<button type="button" data-marca="${b.action}" data-amount="${b.amount ?? ""}"${Object.entries(b.data ?? {}).map(([k, v]) => ` data-${k}="${esc(v)}"`).join("")}><i class="gi gi-${b.icon}"></i> ${esc(b.label)}</button>`).join("")}</div>` : "";
   return `<div class="marca-card th-${th} ${outcome?.type ?? ""}">
     <header>${img ? `<img src="${img}" alt="">` : ""}<div class="head-text"><h4>${esc(title)}</h4>${subtitle ? `<small>${esc(subtitle)}</small>` : ""}</div><i class="kind gi gi-${icon}"></i></header>
     ${roll ? diceLine(roll) : ""}${out}${rws}${body ? `<div class="body">${body}</div>` : ""}${btn}</div>`;
@@ -43,19 +43,47 @@ export function card(opts) {
   return ChatMessage.implementation.create(data);
 }
 
+/** Tirada de salvación pedida desde una tarjeta: clave de salvación (Aventuras) o característica (Crónicas) */
+async function saveFor(actor, key) {
+  const E = CONFIG.MARCA.engine;
+  return CONFIG.MARCA.saves.includes(key) ? E.rollSave(actor, key) : E.rollAbility(actor, key);
+}
+/** Botones de aplicar daño: normal, mitad y atenuado */
+export const damageButtons = total => [
+  { action: "damage", amount: total, icon: "damage", label: L("MARCA.Chat.ApplyDamage") },
+  { action: "half", amount: total, icon: "damage", label: L("MARCA.Chat.HalfDamage") },
+  { action: "nonlethal", amount: total, icon: "rest", label: L("MARCA.Chat.NonLethal") }];
+export const healButton = total => ({ action: "heal", amount: total, icon: "heal", label: L("MARCA.Chat.ApplyHeal") });
+/** Botón de salvación según el texto del conjuro. Aventuras: TS contra conjuros; Crónicas: «DES mitad», «INT niega»… */
+export function saveButton(spell) {
+  const t = spell.system.save ?? "";
+  if (!t || /^(no|ninguna)/i.test(t)) return null;
+  if (CONFIG.MARCA.variant.engine === "osr") return /TS|salvaci/i.test(t) ? { action: "save", icon: "save", label: L("MARCA.Chat.RollSave"), data: { key: "conjuros" } } : null;
+  const m = t.match(/\b(FUE|DES|CON|INT|SAB|CAR)\b/);
+  return m ? { action: "save", icon: "save", label: `${L("MARCA.Chat.RollSave")} (${m[1]})`, data: { key: m[1].toLowerCase() } } : null;
+}
+
 export function registerChatHooks() {
   Hooks.on("renderChatMessageHTML", (msg, html) => {
     if (!html.querySelector(".marca-card")) return;
     html.classList.add("marca-msg");
     html.querySelectorAll("button[data-marca]").forEach(b => b.addEventListener("click", async ev => {
       ev.preventDefault();
-      const amount = Number(b.dataset.amount), mode = b.dataset.marca;
+      const mode = b.dataset.marca, amount = Number(b.dataset.amount);
+      if (mode === "undo") {
+        const actor = await fromUuid(b.dataset.actor);
+        if (!actor?.isOwner) return ui.notifications.warn(game.i18n.format("MARCA.Chat.NoPermission", { name: actor?.name ?? "?" }));
+        b.disabled = true;
+        return actor.update({ "system.hp.value": Number(b.dataset.hp) });
+      }
       const tokens = canvas.tokens?.controlled.length ? canvas.tokens.controlled : [...game.user.targets];
       if (!tokens.length) return ui.notifications.warn(L("MARCA.Chat.NoTargets"));
       for (const t of tokens) {
         if (!t.actor?.isOwner) { ui.notifications.warn(game.i18n.format("MARCA.Chat.NoPermission", { name: t.name })); continue; }
         if (mode === "damage") await t.actor.applyDamage(amount);
+        else if (mode === "half") await t.actor.applyDamage(Math.floor(amount / 2));
         else if (mode === "nonlethal") await t.actor.applyDamage(amount, { nonlethal: true });
+        else if (mode === "save") await saveFor(t.actor, b.dataset.key);
         else await t.actor.applyHealing(amount);
       }
     }));

@@ -31,6 +31,8 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 ## v0.15 – Calidad de vida (1.ª tanda)
 - **Usos limitados** en rasgos (por día / por encuentro): Imposición de manos, Furia desatada, Forma animal, Hechizar persona, etc. se configuran solos según el nivel y se pueden editar en el rasgo.
 - **Descansar** recupera conjuros, usos diarios y PG (fórmula configurable); los usos «por encuentro» se recuperan al terminar el combate.
+- **Chat**: botones de aplicar daño / mitad / atenuado / curación a los tokens seleccionados o marcados, con **Deshacer**; los conjuros con salvación añaden un botón de tirada para los objetivos.
+- **Modificadores guardados** del personaje (pestaña Combate), p. ej. «+2 contra veneno», que aparecen como casillas al tirar.
 
 ## Publicación (GitHub Actions)
 Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.

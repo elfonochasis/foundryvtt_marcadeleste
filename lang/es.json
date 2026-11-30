@@ -260,7 +260,7 @@
  "MARCA.Chat.Attack": "Ataque",
  "MARCA.Chat.TargetAC": "CA del objetivo",
  "MARCA.Chat.ApplyDamage": "Aplicar daño",
- "MARCA.Chat.ApplyHeal": "Curar",
+ "MARCA.Chat.ApplyHeal": "Aplicar curación",
  "MARCA.Chat.Healed": "Curación aplicada.",
  "MARCA.Chat.Use": "Uso",
  "MARCA.Chat.NoTargets": "Selecciona o marca como objetivo al menos un token.",
@@ -367,5 +367,11 @@
  "MARCA.UsesPer": "Se recuperan",
  "MARCA.UsesNone": "Sin límite",
  "MARCA.UsesAuto": "Calcular según nivel",
- "MARCA.UsesLegend": "Usos limitados"
+ "MARCA.UsesLegend": "Usos limitados",
+ "MARCA.Chat.HalfDamage": "Mitad",
+ "MARCA.Chat.Undo": "Deshacer",
+ "MARCA.Chat.RollSave": "Tirar salvación",
+ "MARCA.QuickMods": "Modificadores guardados",
+ "MARCA.QuickModsHint": "Aparecen como casillas al tirar (p. ej. «+2 contra veneno»).",
+ "MARCA.AddQuickMod": "Añadir modificador"
 }

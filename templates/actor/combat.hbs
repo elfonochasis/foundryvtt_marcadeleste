@@ -34,4 +34,11 @@
       <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
     {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
   </ul>
+  <h3 class="ribbon"><span>{{localize "MARCA.QuickMods"}}</span><em><a class="btn small" data-action="addQuickMod"><i class="fa-solid fa-plus"></i> {{localize "MARCA.AddQuickMod"}}</a></em></h3>
+  <p class="hint">{{localize "MARCA.QuickModsHint"}}</p>
+  {{#each system.situational}}<div class="feat-row sit">
+    <input type="text" name="system.situational.{{@index}}.label" value="{{label}}" placeholder="{{localize 'MARCA.Name'}}">
+    <input type="number" name="system.situational.{{@index}}.value" value="{{value}}">
+    <select name="system.situational.{{@index}}.applies">{{selectOptions ../appliesChoices selected=applies}}</select>
+    <a data-action="removeQuickMod" data-index="{{@index}}"><i class="fa-solid fa-trash"></i></a></div>{{/each}}
 </section>

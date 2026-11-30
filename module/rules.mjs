@@ -1,7 +1,7 @@
 /** Motores de reglas ("osr" = Caja Roja, "d20" = Crónicas). Las tablas salen de los objetos Clase. */
 const L = k => game.i18n.localize(k);
 const sgn = n => (n >= 0 ? `+${n}` : `${n}`);
-import { card, ICONS } from "./chat.mjs";
+import { card, ICONS, damageButtons } from "./chat.mjs";
 import { attackModifiers, acStance, consumeAim } from "./status.mjs";
 const band = v => (v <= 3 ? 0 : v <= 5 ? 1 : v <= 8 ? 2 : v <= 12 ? 3 : v <= 15 ? 4 : v <= 17 ? 5 : 6);
 const BX = [-3, -2, -1, 0, 1, 2, 3];
@@ -16,8 +16,8 @@ const physical = a => a.items.filter(i => typeof i.system.quantity === "number")
 const equipped = (a, t) => a.items.filter(i => i.type === t && i.system.equipped);
 const armorSum = a => equipped(a, "armor").reduce((t, i) => t + i.system.acBonus, 0) + equipped(a, "equipment").reduce((t, i) => t + i.system.acBonus, 0);
 /** Bonificadores situacionales (de especie y clase): «+3 contra conjuros», «+1 al atacar a goblins»… */
-export const situational = (actor, applies) => [actor.system.class1, actor.system.class2, actor.system.speciesItem].filter(Boolean)
-  .flatMap(i => (i.system.situational ?? []).map(s => ({ label: s.label, value: s.value, applies: s.applies }))).filter(s => s.applies === applies);
+export const situational = (actor, applies) => [actor.system, actor.system.class1, actor.system.class2, actor.system.speciesItem].filter(Boolean)
+  .flatMap(i => ((i.system ?? i).situational ?? []).map(s => ({ label: s.label, value: s.value, applies: s.applies }))).filter(s => s.applies === applies);
 const sitRows = list => list.map((s, i) => `<label class="circ"><input type="checkbox" name="s${i}"> <span>${s.label}</span> <b>${sgn(s.value)}</b></label>`).join("");
 const sitPick = (list, f) => { let total = 0; const notes = []; list.forEach((s, i) => { if (f[`s${i}`]?.checked) { total += s.value; notes.push(s.label); } }); return { total, notes }; };
 const saveBonus = a => equipped(a, "equipment").reduce((t, i) => t + i.system.saveBonus, 0);
@@ -184,7 +184,7 @@ export const osr = {
     const mod = item.system.ranged ? 0 : actor.system.abilities.fue.mod;
     const roll = await new Roll(`max(1, ${item.system.damage} + @m + @b)`, { m: mod, b: item.system.bonus }).evaluate();
     return card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll,
-      buttons: [{ action: "damage", amount: roll.total, icon: "damage", label: L("MARCA.Chat.ApplyDamage") }, { action: "nonlethal", amount: roll.total, icon: "rest", label: L("MARCA.Chat.NonLethal") }] });
+      buttons: damageButtons(roll.total) });
   }
 };
 
@@ -268,7 +268,7 @@ export const d20 = {
     const w = item.system, useStr = !w.ranged || w.thrown;
     const roll = await new Roll(`${w.damage} + @m + @b`, { m: useStr ? actor.system.abilities.fue.mod : 0, b: w.bonus }).evaluate();
     return card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll,
-      buttons: [{ action: "damage", amount: roll.total, icon: "damage", label: L("MARCA.Chat.ApplyDamage") }, { action: "nonlethal", amount: roll.total, icon: "rest", label: L("MARCA.Chat.NonLethal") }] });
+      buttons: damageButtons(roll.total) });
   }
 };
 export const ENGINES = { osr, d20 };
