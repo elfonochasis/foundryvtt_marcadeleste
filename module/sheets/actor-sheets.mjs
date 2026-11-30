@@ -11,6 +11,12 @@ const itemOf = (sheet, el) => sheet.document.items.get(el.closest("[data-item-id
 
 
 /* Posturas y condiciones: botones de la hoja (la lista completa está en el HUD del token) */
+/** Favoritos primero y contenidos junto a su contenedor; añade `inName` con el nombre del contenedor */
+function arrange(actor, list) {
+  const name = id => actor.items.get(id)?.name ?? "";
+  list.forEach(r => { r.inName = r.system.container ? name(r.system.container) : ""; r.fav = !!r.system.favorite; });
+  return list.sort((a, b) => (b.fav - a.fav) || a.inName.localeCompare(b.inName) || 0);
+}
 function stanceList(actor) {
   const d20 = CONFIG.MARCA.variant.engine === "d20", ids = d20 ? ["defensiva", "apuntando"] : ["carga", "apuntando"];
   const on = new Set(actor.effects.filter(e => !e.disabled).flatMap(e => [...e.statuses]));
@@ -35,6 +41,9 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       prepUp: function (e, t) { const i = itemOf(this, t); return i.update({ "system.prepared": i.system.prepared + 1 }); },
       prepDown: function (e, t) { const i = itemOf(this, t), n = Math.max(0, i.system.prepared - 1); return i.update({ "system.prepared": n, "system.used": Math.min(i.system.used, n) }); },
       rest: function () { return M.rest(this.document); },
+      toggleFav: function (e, t) { const i = itemOf(this, t); return i.update({ "system.favorite": !i.system.favorite }); },
+      splitStack: function (e, t) { return M.splitStack(this.document, itemOf(this, t)); },
+      onlyFavs: function () { this._onlyFavs = !this._onlyFavs; this._applyFilter(); },
       addQuickMod: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 2, applies: "save" }); return this.document.update({ "system.situational": a }); },
       removeQuickMod: function (e, t) { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
       consume: function (e, t) { return M.consume(this.document, itemOf(this, t)); },
@@ -120,7 +129,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       saves: M_.saves.map(k => ({ key: k, label: `MARCA.Saves.${k}`, value: sys.saves[k] })),
       extras: sys.extras,
       reqWarnings: sys.class1 ? M.requirementWarnings(actor, sys.class1) : [],
-      weapons: rows(byType("weapon")), armors: rows(byType("armor")), gear: rows(byType("equipment")), consumables: rows(byType("consumable")),
+      weapons: rows(byType("weapon")), armors: rows(byType("armor")), gear: arrange(actor, rows(byType("equipment"))), consumables: arrange(actor, rows(byType("consumable"))),
       coins: v.coins.map(c => ({ ...c, count: sys.money[c.key] })),
       spellLevels: levels, ...stanceList(actor),
       classCards: [classCard(sys.class1, lvl), classCard(sys.class2, sys.level2)].filter(Boolean),
@@ -138,6 +147,16 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       permissions: { dragstart: () => this.isEditable, drop: () => this.isEditable },
       callbacks: { dragstart: this._onDragStart.bind(this), drop: this._onDrop.bind(this) } });
     this._marcaDD.bind(this.element);
+    const q = this.element.querySelector("input.inv-search");
+    if (q) { q.value = this._invQuery ?? ""; q.addEventListener("input", () => { this._invQuery = q.value; this._applyFilter(); }); this._applyFilter(); }
+  }
+  _applyFilter() {
+    const q = (this._invQuery ?? "").trim().toLowerCase(), fav = !!this._onlyFavs;
+    this.element?.querySelector('[data-tab="inventory"]')?.querySelectorAll("ul.items li[data-item-id]").forEach(li => {
+      const hit = (!q || li.textContent.toLowerCase().includes(q)) && (!fav || li.classList.contains("fav"));
+      li.style.display = hit ? "" : "none";
+    });
+    this.element?.querySelector("a[data-action=onlyFavs]")?.classList.toggle("on", fav);
   }
   _onDragStart(event) {
     const item = itemOf(this, event.currentTarget); if (!item) return;

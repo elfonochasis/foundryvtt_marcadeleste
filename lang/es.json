@@ -373,5 +373,13 @@
  "MARCA.Chat.RollSave": "Tirar salvación",
  "MARCA.QuickMods": "Modificadores guardados",
  "MARCA.QuickModsHint": "Aparecen como casillas al tirar (p. ej. «+2 contra veneno»).",
- "MARCA.AddQuickMod": "Añadir modificador"
+ "MARCA.AddQuickMod": "Añadir modificador",
+ "MARCA.Search": "Buscar en el inventario…",
+ "MARCA.OnlyFavs": "Solo favoritos",
+ "MARCA.Favorite": "Favorito",
+ "MARCA.Split": "Dividir pila",
+ "MARCA.SplitAmount": "¿Cuántas unidades separar?",
+ "MARCA.CannotSplit": "No hay unidades suficientes para dividir.",
+ "MARCA.IsContainer": "Es un contenedor (mochila, saco…)",
+ "MARCA.Container": "Contenedor"
 }

@@ -10,7 +10,9 @@
       <label>{{localize "MARCA.Quantity"}} <input type="number" name="system.quantity" value="{{system.quantity}}"></label>
       <label>{{localize "MARCA.Weight"}} ({{localize "MARCA.Coins"}}) <input type="number" step="0.1" name="system.weight" value="{{system.weight}}"></label>
       <label>{{localize "MARCA.VE"}} <input type="number" step="0.5" name="system.ve" value="{{system.ve}}"></label>
-      <label>{{localize "MARCA.Cost"}} ({{localize "MARCA.InGold"}}) <input type="number" step="0.1" name="system.cost" value="{{system.cost}}"></label></fieldset>{{/if}}
+      <label>{{localize "MARCA.Cost"}} ({{localize "MARCA.InGold"}}) <input type="number" step="0.1" name="system.cost" value="{{system.cost}}"></label>
+      <label class="check"><input type="checkbox" name="system.isContainer" {{checked system.isContainer}}> {{localize "MARCA.IsContainer"}}</label>
+      {{#if containerChoices}}<label>{{localize "MARCA.Container"}} <select name="system.container">{{selectOptions containerChoices selected=system.container}}</select></label>{{/if}}</fieldset>{{/if}}
     {{#if isFeature}}<fieldset class="grid"><legend>{{localize "MARCA.UsesLegend"}}</legend>
       <label>{{localize "MARCA.UsesMax"}} <input type="number" min="0" name="system.uses.max" value="{{system.uses.max}}"></label>
       <label>{{localize "MARCA.UsesPer"}} <select name="system.uses.per">{{selectOptions usesChoices selected=system.uses.per}}</select></label>

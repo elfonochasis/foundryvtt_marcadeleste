@@ -33,6 +33,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     return Object.assign(ctx, {
       item: this.document, system: sys, type: t, editable: this.isEditable, typeLabel: L(`TYPES.Item.${t}`), isD20: M.variant.engine === "d20",
       isFeature: t === "feature",
+      containerChoices: this.document.parent ? Object.fromEntries([["", "—"], ...this.document.parent.items.filter(i => i.system.isContainer && i.id !== this.document.id).map(i => [i.id, i.name])]) : null,
       usesChoices: { "": game.i18n.localize("MARCA.UsesNone"), day: game.i18n.localize("MARCA.PerDay"), encounter: game.i18n.localize("MARCA.PerEncounter") },
       isPhysical: ["weapon", "armor", "equipment", "consumable"].includes(t),
       isWeapon: t === "weapon", isArmor: t === "armor", isEquipment: t === "equipment", isConsumable: t === "consumable",

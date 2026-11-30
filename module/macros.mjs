@@ -83,6 +83,16 @@ export async function consume(actor, item) {
     if (s.heals) await actor.applyHealing(r.total);
   } else await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Use"), icon: ICONS.item, body: `<em>${game.i18n.format("MARCA.Uses", { name: item.name })}</em>` });
 }
+/** Divide una pila: crea una copia con la cantidad indicada y se la resta al original */
+export async function splitStack(actor, item) {
+  const have = item.system.quantity;
+  if (have < 2) return ui.notifications.warn(L("MARCA.CannotSplit"));
+  const n = await askNumber(L("MARCA.Split"), L("MARCA.SplitAmount"), Math.floor(have / 2));
+  if (!n || n < 1 || n >= have) return;
+  const data = item.toObject(); delete data._id; data.system.quantity = Math.round(n);
+  await item.update({ "system.quantity": have - Math.round(n) });
+  return actor.createEmbeddedDocuments("Item", [data]);
+}
 export const changeQty = (item, d) => item.update({ "system.quantity": Math.max(0, item.system.quantity + d) });
 
 /* Monedas */

@@ -78,7 +78,7 @@ export class NpcData extends foundry.abstract.TypeDataModel {
 }
 
 const base = () => ({ ruleset: str(), description: html() });
-const physical = () => ({ ...base(), quantity: int(1, { min: 0 }), weight: num(0, { min: 0 }), ve: num(0, { min: 0 }), cost: num(0, { min: 0 }) });
+const physical = () => ({ ...base(), favorite: new f.BooleanField(), isContainer: new f.BooleanField(), container: str(), quantity: int(1, { min: 0 }), weight: num(0, { min: 0 }), ve: num(0, { min: 0 }), cost: num(0, { min: 0 }) });
 export class EquipmentData extends foundry.abstract.TypeDataModel {
   static defineSchema() { return { ...physical(), equipped: new f.BooleanField(), acBonus: int(0), saveBonus: int(0) }; }
 }

@@ -366,3 +366,7 @@ body.marca-estelar { --m-ink:#d6f1ff; --m-ink-soft:#8fb7cc; --m-parch:#0f1a2b; -
 .marca h4.ribbon em { margin-left:auto; font-style:normal; display:flex; gap:6px; }
 
 .marca li.feat .uses { display:inline-flex; gap:6px; align-items:center; font-size:.85em; padding:0 6px; border:1px solid var(--m-accent-2); border-radius:10px; white-space:nowrap; }
+
+.marca .inv-tools { display:flex; gap:6px; margin:4px 0; } .marca .inv-tools input { flex:1; }
+.marca .favstar { opacity:.35; } .marca .favstar.on, .marca a.on .fa-star { opacity:1; color:#c9a227; }
+.marca li.fav { background:rgba(201,162,39,.10); }

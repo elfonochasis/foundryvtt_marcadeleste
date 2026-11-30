@@ -11,12 +11,13 @@
     <span>{{#if isD20}}{{localize "MARCA.VE"}}: {{system.encumbrance.value}} · LC {{system.encumbrance.max}} · {{localize (mconcat "MARCA.Load." system.encumbrance.cat)}}
       {{else}}{{localize "MARCA.Encumbrance"}}: {{system.encumbrance.value}} {{unit}} (máx. {{system.encumbrance.max}}) · {{localize "MARCA.HeavyFrom"}} <input type="number" name="system.capacity" value="{{system.capacity}}" placeholder="{{system.encumbrance.heavy}}" title="{{localize 'MARCA.CapacityHint'}}"> · {{localize (mconcat "MARCA.Load." system.encumbrance.cat)}}{{/if}}</span></div>
   <div class="line mov"><label>{{localize "MARCA.Move"}} <input type="number" name="system.movement" value="{{system.movement}}"></label></div>
+  <div class="inv-tools"><input type="search" class="inv-search" placeholder="{{localize 'MARCA.Search'}}"><a class="btn small" data-action="onlyFavs" title="{{localize 'MARCA.OnlyFavs'}}"><i class="fa-solid fa-star"></i></a></div>
   <h3 class="ribbon"><span>{{localize "MARCA.Gear"}}</span></h3>
   <ul class="items">
     {{#each gear}}
-    <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
-      <span class="n">{{name}}{{#if system.equipped}}<small>{{localize "MARCA.Equipped"}}</small>{{/if}}</span>
-      <span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a></span>
+    <li data-item-id="{{id}}" draggable="true" class="{{#if fav}}fav{{/if}}"><a data-action="toggleFav" class="favstar {{#if fav}}on{{/if}}" title="{{localize 'MARCA.Favorite'}}"><i class="fa-solid fa-star"></i></a><img src="{{img}}" alt="">
+      <span class="n">{{name}}{{#if inName}}<small>↳ {{inName}}</small>{{/if}}{{#if system.isContainer}}<small>{{localize "MARCA.Container"}}</small>{{/if}}{{#if system.equipped}}<small>{{localize "MARCA.Equipped"}}</small>{{/if}}</span>
+      <span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a><a data-action="splitStack" title="{{localize 'MARCA.Split'}}"><i class="fa-solid fa-code-branch"></i></a></span>
       <span class="tag load">{{load}} {{../unit}}</span>
       {{#if (or system.acBonus system.saveBonus)}}<a data-action="itemEquip" class="{{#if system.equipped}}on{{/if}}" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-ring"></i></a>{{/if}}
       <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
@@ -25,7 +26,7 @@
   <h3 class="ribbon"><span>{{localize "MARCA.Consumables"}}</span></h3>
   <ul class="items">
     {{#each consumables}}
-    <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
+    <li data-item-id="{{id}}" draggable="true" class="{{#if fav}}fav{{/if}}"><a data-action="toggleFav" class="favstar {{#if fav}}on{{/if}}" title="{{localize 'MARCA.Favorite'}}"><i class="fa-solid fa-star"></i></a><img src="{{img}}" alt="">
       <span class="n">{{name}}{{#if system.formula}}<small>{{system.formula}}</small>{{/if}}</span>
       {{#if system.charges.enabled}}<span class="tag charges"><i class="fa-solid fa-bolt"></i> {{system.charges.value}}/{{system.charges.max}}</span>
       {{else}}<span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a></span>{{/if}}
