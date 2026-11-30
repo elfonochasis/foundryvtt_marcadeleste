@@ -128,20 +128,24 @@ const FLAG = "marca-del-este";
 const normName = x => String(x ?? "").toLowerCase().replace(/\s+/g, " ").trim();
 const ownerLevel = (actor, owner) => owner.type === "class" && owner.system.secondary ? (actor.system.level2 ?? 0) : actor.system.details.level;
 /** Crea en el personaje los rasgos de la clase/especie que ya le corresponden por nivel y aún no tiene. Devuelve los nuevos. */
+/** Nombre sin el sufijo "(Clase)" que llevan los rasgos del compendio; conserva paréntesis propios como "(DES)". */
+const baseNameOf = owner => n => normName(String(n ?? "")).replace(new RegExp(`\\s*\\(${normName(owner.name).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\)$`), "");
+const asHTML = t => (/[<>]/.test(t ?? "") ? t : `<p>${t ?? ""}</p>`);
 export async function grantFeatures(actor, owner) {
   const prefix = owner.type === "class" ? "Clase: " : "Especie: ", src = prefix + owner.name, lvl = ownerLevel(actor, owner);
   const pack = game.packs.get(`${FLAG}.${CONFIG.MARCA.variantKey}-rasgos`);
-  let docs = [];
-  if (pack) docs = (await pack.getDocuments()).filter(d => normName(d.system.source) === normName(src));
-  let data = docs.map(d => d.toObject());
-  if (!data.length && owner.type === "species") {   // especies del mundo sin compendio: se usan los rasgos de la propia ficha
-    for (const f of owner.system.features ?? []) data.push({ name: `${f.name} (${owner.name})`, type: "feature", img: ICONS_FEATURE, system: { ruleset: owner.system.ruleset, description: `<p>${f.description}</p>`, source: src, level: 1 } });
-  }
-  const have = new Set(actor.items.filter(i => i.type === "feature" && i.getFlag(FLAG, "grantedBy") === owner.id).map(i => normName(i.name)));
-  data = data.filter(d => (d.system.level ?? 1) <= lvl && !have.has(normName(d.name)));
-  if (!data.length) return [];
-  for (const d of data) { delete d._id; d.flags = { ...(d.flags ?? {}), [FLAG]: { grantedBy: owner.id } }; }
-  return actor.createEmbeddedDocuments("Item", data);
+  const same = d => normName(d.system.source) === normName(src);
+  const found = [...(pack ? (await pack.getDocuments()).filter(same) : []), ...game.items.filter(i => i.type === "feature" && same(i))].map(d => d.toObject());
+  // rasgos escritos en la propia clase/especie (clases propias, copias de las del compendio…)
+  const own = (owner.system.features ?? []).filter(f => f.name).map(f => ({ name: f.name, type: "feature", img: ICONS_FEATURE,
+    system: { ruleset: owner.system.ruleset, description: asHTML(f.description), source: src, level: f.level || 1 } }));
+  const baseName = baseNameOf(owner), seen = new Set(), data = [];
+  for (const d of [...found, ...own]) { const k = baseName(d.name); if (seen.has(k)) continue; seen.add(k); data.push(d); }
+  const have = new Set(actor.items.filter(i => i.type === "feature" && i.getFlag(FLAG, "grantedBy") === owner.id).map(i => baseName(i.name)));
+  const todo = data.filter(d => (d.system.level ?? 1) <= lvl && !have.has(baseName(d.name)));
+  if (!todo.length) return [];
+  for (const d of todo) { delete d._id; d.flags = { ...(d.flags ?? {}), [FLAG]: { grantedBy: owner.id } }; }
+  return actor.createEmbeddedDocuments("Item", todo);
 }
 /** Concede los rasgos que falten a todas las clases y a la especie del personaje (p. ej. personajes creados antes). */
 export async function syncFeatures(actor, { announce = true } = {}) {

@@ -486,6 +486,14 @@ def feature_pack(game, rs):
                 add(pack, rs, "feature", f"{f['name']} ({sp['name']})", {"description": f"<p>{f['description']}</p>", "source": f"Especie: {sp['name']}", "level": 1}, seed=f"{pack}:especie:{sp['name']}:{f['name']}")
     return len(packs[pack])
 print("rasgos:", {"aventuras": feature_pack("aventuras", A), "cronicas": feature_pack("cronicas", C)})
+# Las clases y especies llevan también sus rasgos dentro (así una copia personalizada es autosuficiente)
+for _g in ("aventuras", "cronicas"):
+    _by = {}
+    for _d in packs[f"{_g}-rasgos"]: _by.setdefault(_d["system"]["source"], []).append(_d)
+    for _kind, _pk, _pre in (("class", f"{_g}-clases", "Clase: "), ("species", f"{_g}-especies", "Especie: ")):
+        for _d in packs.get(_pk, []):
+            _d["system"]["features"] = [{"name": re.sub(r"\s*\([^)]*\)\s*$", "", f["name"]), "description": f["system"]["description"], "level": f["system"]["level"]}
+                                      for f in sorted(_by.get(_pre + _d["name"], []), key=lambda x: (x["system"]["level"], x["name"]))]
 
 LAB2={"bestiario":"Bestiario","armas":"Armas","armaduras":"Armaduras","equipo":"Equipo","transporte":"Transporte y servicios","conjuros":"Conjuros","objetos-magicos":"Objetos mágicos","clases":"Clases","especies":"Especies","tablas":"Tablas aleatorias","rasgos":"Rasgos y habilidades"}
 # ================= TABLAS ALEATORIAS (RollTable) =================

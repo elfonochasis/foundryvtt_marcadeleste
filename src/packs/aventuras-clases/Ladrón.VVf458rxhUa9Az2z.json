@@ -346,7 +346,44 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Abrir cerraduras",
+    "description": "<p>El ladrón es diestro en el arte de forzar cerraduras, aunque precisará de un juego de ganzúas para realizar esta acción (las ganzúas están incluidas en las herramientas de ladrón). Si falla una primera vez, sólo podrá volver a intentarlo una vez más. Si fallara en esta segunda ocasión, no podrá  intentarlo de nuevo hasta volver a subir de nivel.%</p>",
+    "level": 1
+   },
+   {
+    "name": "Encontrar y desactivar trampas",
+    "description": "<p>El ladrón sólo tiene una oportunidad de encontrar y desactivar una trampa en un área determinada. Es decir, primero deberá hallar la trampa, realizando su correspondiente tirada, y luego intentará desactivarla con otra nueva tirada.</p>",
+    "level": 1
+   },
+   {
+    "name": "Escalar muros",
+    "description": "<p>Los ladrones son hábiles trepadores y pueden escalar casi cualquier tipo de superficie con el material adecuado y con las condiciones necesarias. Cada 30 metros de altura escalada, será necesaria una nueva tirada de habilidad. Si caen, recibirán 1d6 de daño por cada 3 metros de caída.</p>",
+    "level": 1
+   },
+   {
+    "name": "Esconderse en las sombras",
+    "description": "<p>Para esconderse en las sombras con efectividad, el ladrón debe permanecer quieto y en silencio, y tener éxito en la tirada, por supuesto.</p>",
+    "level": 1
+   },
+   {
+    "name": "Escuchar ruidos",
+    "description": "<p>Si las condiciones lo permiten, el ladrón puede intentar escuchar ruidos. Al contrario que el resto de habilidades, escuchar ruidos precisa de una tirada de 1d6.</p>",
+    "level": 1
+   },
+   {
+    "name": "Hurtar",
+    "description": "<p>El ladrón, usando esta habilidad, puede intentar robar algo a una víctima determinada, ya sea su bolsa de monedas, objetos en una mochila, etc. Una tirada en la tabla de habilidades que sobrepase el doble, o más del doble, de la cifra necesaria, vendrá a significar que la víctima del hurto se ha percatado del mismo con las consecuencias que establezca el Narrador.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio",
+    "description": "<p>El ladrón podrá moverse de manera sigilosa, sin producir apenas ruido alguno, siempre que tenga éxito en la correspondiente tirada.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

@@ -20,7 +20,8 @@
   "features": [
    {
     "name": "Versatilidad",
-    "description": "Características primarias: una según la clase y dos de libre elección (el resto de especies solo una)."
+    "description": "<p>Características primarias: una según la clase y dos de libre elección (el resto de especies solo una).</p>",
+    "level": 1
    }
   ],
   "acNoArmor": 0,

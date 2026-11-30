@@ -346,7 +346,14 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Ataques adicionales",
+    "description": "<p>A nivel 5 obtiene un ataque adicional por asalto y otro más cada cinco niveles desde el 15, hasta un máximo de cuatro ataques por asalto.</p>",
+    "level": 5
+   }
+  ]
  },
  "effects": [],
  "folder": null,

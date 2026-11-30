@@ -19,32 +19,39 @@
   "languages": "Elfo, común, enano, orco, goblin, mediano, dracónico",
   "features": [
    {
-    "name": "Visión en la penumbra",
-    "description": "Ven en la noche iluminada solo por la luna o las estrellas; distinguen colores y detalles generales a algo más de 1,5 km. No mejora la visión en plena oscuridad."
-   },
-   {
     "name": "Detectar puertas secretas (SAB)",
-    "description": "Pasando a 3 m o menos de una puerta o compartimiento secreto tienen derecho a una tirada de SAB; si buscan activamente, +2."
+    "description": "<p>Pasando a 3 m o menos de una puerta o compartimiento secreto tienen derecho a una tirada de SAB; si buscan activamente, +2.</p>",
+    "level": 1
    },
    {
     "name": "Entrenamiento marcial",
-    "description": "+1 al ataque con un arma a elegir: un tipo de arco, espada larga o espada corta."
-   },
-   {
-    "name": "Moverse en silencio (DES)",
-    "description": "Sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo."
-   },
-   {
-    "name": "Resistencia a conjuros (SAB)",
-    "description": "+10 a las tiradas de salvación contra encantamiento o sueño, incluso contra dormir (que normalmente no permite tirada)."
-   },
-   {
-    "name": "Sentidos afinados",
-    "description": "Ven mucho mejor que un humano y reciben +2 a las tiradas de característica relacionadas con escuchar."
+    "description": "<p>+1 al ataque con un arma a elegir: un tipo de arco, espada larga o espada corta.</p>",
+    "level": 1
    },
    {
     "name": "Modificadores de clase",
-    "description": "Como explorador: +2 moverse en silencio, +2 encontrar trampas. Como asesino o ladrón: +2 escuchar, +2 moverse en silencio, +2 encontrar trampas."
+    "description": "<p>Como explorador: +2 moverse en silencio, +2 encontrar trampas. Como asesino o ladrón: +2 escuchar, +2 moverse en silencio, +2 encontrar trampas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "description": "<p>Sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia a conjuros (SAB)",
+    "description": "<p>+10 a las tiradas de salvación contra encantamiento o sueño, incluso contra dormir (que normalmente no permite tirada).</p>",
+    "level": 1
+   },
+   {
+    "name": "Sentidos afinados",
+    "description": "<p>Ven mucho mejor que un humano y reciben +2 a las tiradas de característica relacionadas con escuchar.</p>",
+    "level": 1
+   },
+   {
+    "name": "Visión en la penumbra",
+    "description": "<p>Ven en la noche iluminada solo por la luna o las estrellas; distinguen colores y detalles generales a algo más de 1,5 km. No mejora la visión en plena oscuridad.</p>",
+    "level": 1
    }
   ],
   "acNoArmor": 0,

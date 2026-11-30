@@ -19,28 +19,34 @@
   "languages": "Halfling, común, enano, gnomo, elfo, goblin",
   "features": [
    {
-    "name": "Osadía",
-    "description": "+2 a las tiradas de salvación contra miedo."
-   },
-   {
     "name": "Esconderse (DES)",
-    "description": "Pasan inadvertidos; pueden moverse a la mitad de su movimiento con −5 (−10 a más velocidad). No pueden esconderse si los observan."
-   },
-   {
-    "name": "Moverse en silencio (DES)",
-    "description": "Sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo."
-   },
-   {
-    "name": "Visión en la penumbra",
-    "description": "Ven en la noche iluminada por la luna o las estrellas como un humano al ocaso."
-   },
-   {
-    "name": "Vitalidad",
-    "description": "+1 a las tiradas de salvación de CON."
+    "description": "<p>Pasan inadvertidos; pueden moverse a la mitad de su movimiento con −5 (−10 a más velocidad). No pueden esconderse si los observan.</p>",
+    "level": 1
    },
    {
     "name": "Modificadores de clase",
-    "description": "Como explorador: +2 camuflaje, +2 moverse en silencio. Como asesino o ladrón: +2 moverse en silencio, +2 esconderse."
+    "description": "<p>Como explorador: +2 camuflaje, +2 moverse en silencio. Como asesino o ladrón: +2 moverse en silencio, +2 esconderse.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "description": "<p>Sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Osadía",
+    "description": "<p>+2 a las tiradas de salvación contra miedo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Visión en la penumbra",
+    "description": "<p>Ven en la noche iluminada por la luna o las estrellas como un humano al ocaso.</p>",
+    "level": 1
+   },
+   {
+    "name": "Vitalidad",
+    "description": "<p>+1 a las tiradas de salvación de CON.</p>",
+    "level": 1
    }
   ],
   "acNoArmor": 0,

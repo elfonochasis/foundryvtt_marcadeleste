@@ -298,7 +298,34 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Detectar construcciones",
+    "description": "<p>Detecta trampas, muros falsos, pendientes y construcciones ocultas con 1-2 en 1d6.</p>",
+    "level": 1
+   },
+   {
+    "name": "Fortaleza enana",
+    "description": "<p>Su tabla de tiradas de salvación refleja su férrea voluntad, sobre todo frente a la magia.</p>",
+    "level": 1
+   },
+   {
+    "name": "Idiomas subterráneos",
+    "description": "<p>Puede comunicarse de forma básica con goblins, kobolds, gnomos y orcos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Infravisión",
+    "description": "<p>Ve en la oscuridad hasta 20 metros.</p>",
+    "level": 1
+   },
+   {
+    "name": "Tamaño pequeño",
+    "description": "<p>No puede usar armas grandes de dos manos ni arcos largos.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

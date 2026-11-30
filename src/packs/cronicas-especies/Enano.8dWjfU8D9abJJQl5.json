@@ -19,44 +19,54 @@
   "languages": "Enano, común, gnomo, orco, goblin, mediano, ogro, gigante, trol",
   "features": [
    {
-    "name": "Desconfianza hacia los elfos",
-    "description": "−2 a las tiradas de CAR al tratar con elfos con los que no tengan relación estrecha."
-   },
-   {
-    "name": "Enemistad ancestral",
-    "description": "+1 a las tiradas de ataque contra goblins y orcos. −4 a las tiradas de CAR con goblins, orcos o semiorcos."
-   },
-   {
-    "name": "Infravisión",
-    "description": "Ven en la oscuridad hasta 35 metros."
-   },
-   {
-    "name": "Resistencia a la magia arcana",
-    "description": "+3 a las tiradas de salvación contra conjuros."
-   },
-   {
     "name": "Afinidad con la piedra (SAB)",
-    "description": "A menos de 3 m de construcciones, alteraciones, paredes corredizas, techos inestables, puertas secretas o trampas en piedra, tirada de SAB con +2 (+4 si buscan activamente)."
+    "description": "<p>A menos de 3 m de construcciones, alteraciones, paredes corredizas, techos inestables, puertas secretas o trampas en piedra, tirada de SAB con +2 (+4 si buscan activamente).</p>",
+    "level": 1
    },
    {
     "name": "Agallas",
-    "description": "+2 a las tiradas de salvación contra miedo."
+    "description": "<p>+2 a las tiradas de salvación contra miedo.</p>",
+    "level": 1
    },
    {
-    "name": "Resistencia a los venenos (CON)",
-    "description": "+2 a las tiradas de salvación contra venenos."
+    "name": "Desconfianza hacia los elfos",
+    "description": "<p>−2 a las tiradas de CAR al tratar con elfos con los que no tengan relación estrecha.</p>",
+    "level": 1
    },
    {
-    "name": "Sentido subterráneo",
-    "description": "Sienten de forma natural a qué profundidad se encuentran y se orientan bajo tierra."
+    "name": "Enemistad ancestral",
+    "description": "<p>+1 a las tiradas de ataque contra goblins y orcos. −4 a las tiradas de CAR con goblins, orcos o semiorcos.</p>",
+    "level": 1
    },
    {
-    "name": "Técnicas defensivas",
-    "description": "+4 a la CA al enfrentarse a gigantes y ogros."
+    "name": "Infravisión",
+    "description": "<p>Ven en la oscuridad hasta 35 metros.</p>",
+    "level": 1
    },
    {
     "name": "Modificadores de clase",
-    "description": "Como asesino o ladrón: +2 a encontrar trampas en el interior de construcciones."
+    "description": "<p>Como asesino o ladrón: +2 a encontrar trampas en el interior de construcciones.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia a la magia arcana",
+    "description": "<p>+3 a las tiradas de salvación contra conjuros.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia a los venenos (CON)",
+    "description": "<p>+2 a las tiradas de salvación contra venenos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Sentido subterráneo",
+    "description": "<p>Sienten de forma natural a qué profundidad se encuentran y se orientan bajo tierra.</p>",
+    "level": 1
+   },
+   {
+    "name": "Técnicas defensivas",
+    "description": "<p>+4 a la CA al enfrentarse a gigantes y ogros.</p>",
+    "level": 1
    }
   ],
   "acNoArmor": 0,

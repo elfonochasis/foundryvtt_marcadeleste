@@ -426,7 +426,39 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Conjuros divinos",
+    "description": "<p>El druida puede canalizar la energía divina y transformarla en conjuros, capaces de provocar muchos y muy diversos efectos. Los conjuros a los que el druida puede acceder están descritos más adelante en este manual. El druida puede lanzar un número determinado de conjuros según su nivel, para lo que siguen la misma tabla que los clérigos.</p><p>Además, dependiendo del bonificador de sabiduría (SAB) que posea el druida, recibirá conjuros adicionales. Así pues, con una sabiduría de 13-15 recibirá un conjuro de nivel 1 extra. Si la puntuación de sabiduría es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la sabiduría del druida es de 18 o 19, además de lo anterior, obtendrá un sortilegio adicional de nivel 3. Como los clérigos, los conjuros extra se ganan cuando el druida obtiene la capacidad, según la tabla de progresión, para lanzar conjuros de ese nivel en particular.</p>",
+    "level": 1
+   },
+   {
+    "name": "Conocimiento de la naturaleza (SAB)",
+    "description": "<p>Los druidas poseen un exhaustivo y profundo conocimiento del medio natural, por ello pueden identificar sin mayor dificultad cualquier especie de flora y fauna presente en el entorno natural donde desarrolle su actividad: especie, cualidades especiales, etc. En otros entornos con los que esté menos familiarizado, el druida deberá realizar una tirada de sabiduría (SAB). Gracias a esta habilidad, el druida puede determinar si una planta o una fuente de agua es buena para comer o beber. Y también puede encontrar alimento en el entorno sin dificultad, amén de refugio. Si el druida desea encontrar sustento para otros además de para él, necesita invertir al menos 6 horas forrajeando y cazando. Este uso le permitirá mantener a 2d4 compañeros durante un día. El druida puede repetir el proceso hasta tres veces al día, si bien en el último intento solo podrá lograr sustento para 1d4 compañeros como máximo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Lenguaje druídico",
+    "description": "<p>Los druidas hablan su propio idioma druídico, el cual tienen prohibido enseñar a cualquier otro que no sea un druida. Si el druida tiene una inteligencia lo suficientemente alta para ganar lenguajes adicionales, puede elegirlos de entre los siguientes: centauro, dracónico, dríada (idioma de hadas y</p><p>espíritus de la naturaleza, como nixies, sprites, árboles, etc.), élfico, enano, gnomo o saurial (lenguaje de los hombres saurio), siempre a discreción del Narrador.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia a los elementos",
+    "description": "<p>Al alcanzar el nivel 2, el druida gana un bonificador de +2 a sus tiradas de salvación contra ataques basados en los elementos, como fuego, agua, tierra, aire, frío e incluso el rayo.</p>",
+    "level": 2
+   },
+   {
+    "name": "Zancada de la floresta",
+    "description": "<p>Una vez alcanzado el nivel 3, nuestro druida es capaz de caminar entre la más densa floresta, incluyendo el tupido ramaje de arbustos y zarzales, así como boscaje enramado, sin apenas dificultad, a su rango de movimiento máximo y sin sufrir daño. De igual manera, el druida, cuando marcha por el bosque o en el entorno natural, no deja huella, y es casi imposible seguir su rastro.</p>",
+    "level": 3
+   },
+   {
+    "name": "Forma salvaje",
+    "description": "<p>A partir de nivel 6, el druida adquiere la facultad de transformarse en un animal pequeño o mediano (desde un ratón, a un lince, o un águila, tal vez un tejón o un lobo, quizás un puma, etcétera) una vez al día. Esta habilidad funciona de forma semejante al conjuro de polimorfar. Cuando el druida usa esta habilidad recupera 1d4 puntos de golpe. El druida debe elegir en qué animal se transformará, y solo podrá transformarse en dicho animal. Al alcanzar el nivel 7 y el 8, el druida podrá escoger otro animal adicional en el que poder transformarse. Una vez alcance el nivel 12, podrá escoger convertirse en una versión más grande de cualquiera de sus formas anteriores. Cuando lleva a cabo esta acción, recupera 5d8 puntos de golpe. Sin embargo, sigue pudiendo convertirse en animal (cualquiera de las formas disponibles) una sola vez al día. Al llegar a nivel 15, podrá transformarse dos veces al día. Y al alcanzar el nivel 18, podrá transformarse hasta tres veces.</p>",
+    "level": 6
+   }
+  ]
  },
  "effects": [],
  "folder": null,

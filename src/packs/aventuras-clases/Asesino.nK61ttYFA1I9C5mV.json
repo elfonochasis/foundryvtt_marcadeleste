@@ -316,7 +316,39 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Asesinato",
+    "description": "<p>Los personajes de esta clase pueden asesinar a un enemigo, matarlo de un solo y certero golpe, para ello deben intentar apuñalar por la espalda sorprendiendo a su víctima. La probabilidad de tener éxito en este ataque será de un 50% en una criatura del mismo nivel en DG que el asesino. Esta probabilidad se extiende o contrae en un 5% según la víctima tenga más o menos DG que el asesino, sumando o restando un 5% por diferencia de nivel. Por ejemplo, un asesino de nivel 10 intenta eliminar a un contrincante ladrón de nivel 12, su posibilidad será por tanto de un 40% (resta un 5% por cada nivel de diferencia entre ambos personajes, 2 concretamente, al 50% inicial), siempre que logre golpearlo con éxito por la espalda y por sorpresa.</p><p>Nota: El Narrador tendrá la última palabra en lo que toca a esta habilidad específica de clase. En ocasiones, según la</p><p>criatura y muchas circunstancias especiales que puedan concurrir, es posible que el Narrador decida que dicha habilidad no surta efecto. Esta decisión, como cualquier otra que tome el Narrador, es inapelable.</p>",
+    "level": 1
+   },
+   {
+    "name": "Bonificador de experiencia especial del asesino",
+    "description": "<p>Cuando un personaje asesino logra eliminar a un objetivo por encargo, obtendrá puntos de experiencia adicionales equivalente al 90% de la tarifa estipulada para dicho encargo de asesinato (ver la tabla). Para monstruos u otras criaturas, sus dados de golpe equivaldrían al nivel efectivo.</p><p>La tarifa típica que un asesino puede cobrar por llevar a cabo un encargo dependerá de su propio nivel y del nivel efectivo de su víctima (ver tabla).</p>",
+    "level": 1
+   },
+   {
+    "name": "Don de lenguas",
+    "description": "<p>Si el asesino tiene inteligencia (INT) 16 o superior, el aventurero adquiere este don, que le permite comunicarse a un nivel básico en cinco idiomas a su elección, aparte del común.</p>",
+    "level": 1
+   },
+   {
+    "name": "Maestro del disfraz",
+    "description": "<p>Los asesinos son expertos en el uso del disfraz, habilidad que les sirve para pasar desapercibidos o bien hacerse pasar por otro individuo para así ocultar su identidad. Estos sujetos pueden, por tanto, disfrazarse para aparentar ser otra raza, clase o incluso sexo. La probabilidad base para disfrazarse es del 95%, con una penalización del 5% si se intenta hacerse pasar por un miembro de otra raza o especie distinta a la del asesino o un individuo de sexo opuesto al del asesino. A partir de este punto, debemos sumar la INT y SAB de la posible víctima, por cada punto por debajo de 20, deberíamos añadir 1% de posibilidad de éxito para el asesino. Por el contrario, por cada punto por encima de 24, deberíamos restar 1% a la posibilidad de éxito del asesino.</p>",
+    "level": 1
+   },
+   {
+    "name": "Maestría con los venenos",
+    "description": "<p>Los asesinos son muy hábiles usando venenos, dada su familiaridad con ellos, y por ende reciben un bonificador de +2</p><p>a todas las tiradas de salvación de venenos. Además, pueden manipular (inyectar, verter, untar, etcétera) los venenos sin peligro de envenenarse ellos mismos (aunque el veneno actúe de forma cutánea), cinco de cada seis veces (1-5 en 1d6), en lugar de dos de cada seis veces (1-2 en 1d6) como les pasa al resto de personas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Entrada en el gremio de asesinos",
+    "description": "<p>Cuando nuestro asesino alcance nivel 13, si quiere seguir avanzando de nivel hasta llegar a su máximo posible, nivel 15, el asesino deberá retar al cabecilla de un gremio de asesinos, típicamente un asesino de nivel 15, y acabar con él, ya sea conspirando contra él o bien asesinándolo, para convertirse en líder del gremio y así poder seguir avanzando en su carrera criminal. Un gremio de asesinos contará con 2d6  miembros, la mayoría de ellos asesinos de nivel inicial o medio, así como 1d4 ladrones de nivel medio. Aunque el Narrador puede configurar estos gremios según su propio criterio, así como las características del jefe del gremio, que no tiene necesariamente que ser un asesino.</p>",
+    "level": 13
+   }
+  ]
  },
  "effects": [],
  "folder": null,

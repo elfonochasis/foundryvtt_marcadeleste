@@ -316,7 +316,24 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Esconderse en las sombras",
+    "description": "<p>Gracias a su natural agilidad y versatilidad, los semielfos pueden ocultarse en las sombras con la misma pericia que los ladrones. Para conseguir tal fin, deben permanecer quietos mientras esté ocultos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Hechizar persona",
+    "description": "<p>Dada su singularidad, donaire y carisma, estas criaturas pueden encantar a una persona como si dispusieran del conjuro homónimo de mago de nivel 1. No obstante, al contrario que en el conjuro de mago, el semielfo debe tener éxito en una tirada porcentual para lograr hechizar efectivamente a su víctima. El Narrador podrá repercutir penalizadores o bonificadores a esta tirada a voluntad, según su criterio para cada situación. En primer nivel, el semielfo puede intentar encantar una persona al día, dos veces al día a nivel 5, 3 veces al día en nivel 10 y 4 al alcanzar nivel 15.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio",
+    "description": "<p>Como sus parientes los elfos, los semielfos pueden moverse en silencio, si apenas producir ruido alguno, para sorprender así a sus enemigos o pasar desapercibidos.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

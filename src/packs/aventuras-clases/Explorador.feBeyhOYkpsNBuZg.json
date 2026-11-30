@@ -346,7 +346,29 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Difícil de sorprender",
+    "description": "<p>Solo es sorprendido con un 1 en 1d6 y sorprende a los demás con 1-3 en 1d6.</p>",
+    "level": 1
+   },
+   {
+    "name": "Enemigos favoritos",
+    "description": "<p>+1 por nivel al ataque contra goblinoides y gigantes (osgos, orcos, kobolds, goblins, hobgoblins, ogros, ettins, gigantes y trolls).</p>",
+    "level": 1
+   },
+   {
+    "name": "Rastrear",
+    "description": "<p>Identifica y sigue rastros: 1-5 en 1d6 al aire libre y 1-4 en 1d6 en grutas y cavernas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Compañero animal",
+    "description": "<p>Al nivel 8 atrae a un animal de compañía (rapaz, perro, lobo, felino…) que puede entrenar. Si muere, no podrá atraer otro hasta pasado un mes.</p>",
+    "level": 8
+   }
+  ]
  },
  "effects": [],
  "folder": null,

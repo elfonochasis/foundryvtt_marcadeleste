@@ -226,7 +226,54 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Camuflaje (DES)",
+    "description": "<p>Los exploradores pueden mimetizarse con el entorno, esconderse y ocultarse con gran pericia, aprovechando la naturaleza circundante. Con una tirada exitosa de destreza (DES) pueden hacerlo tan bien que pasarán inadvertidos para la mayoría de transeúntes. Sin embargo, un explorador no podrá poner en uso sus habilidades de camuflaje y moverse en silencio a la par hasta que no alcance el nivel 5. A partir de ese nivel podrá hacerlo, pero precisará una tirada de característica para ambas habilidades con un penalizador de -5, y reduciéndose su rango de movimiento a un cuarto. Los exploradores no pueden camuflarse con éxito mientras están siendo observados. Sin embargo, si el observador se despista por unos segundos, nuestro aventurero podrá intentar camuflarse y esconderse con un penalizador de -10 debido a la premura en la acción. El uso de cualquier armadura que no esté presente en la lista de armaduras permitidas imposibilita el empleo de esta habilidad.</p>",
+    "level": 1
+   },
+   {
+    "name": "Escalar (DES)",
+    "description": "<p>Con esta habilidad, los exploradores pueden superar y escalar pendientes o paredes naturales típicas, como cuestas empinadas o laderas rocosas. No se necesita una tirada de característica para esto.</p><p>Además, esta extraordinaria habilidad permite a un explorador subir, bajar o superar una pendiente natural peligrosa o una pared que otros encontrarían imposible de escalar. Al hacerlo, nuestro explorador se mueve a la mitad de su rango de movimiento habitual. Una tirada de característica fallida significa que el aventurero no avanza en absoluto. Si el fallo es por 5 o más puntos, el aventurero se cae desde la altura actual y debe sufrir el daño habitual por caída.</p><p>En todos los usos de esta habilidad, no está permitido llevar nada en las manos mientras se escala. Además, la habilidad no se puede usar si se viste una armadura diferente a las listadas como habituales.</p>",
+    "level": 1
+   },
+   {
+    "name": "Maestría en combate",
+    "description": "<p>Gracias a su entrenamiento y las rudas condiciones en las que desarrollan su actividad, mayoritariamente al aire libre y en entornos salvajes hostiles, los exploradores poseen facultades marciales muy notables. Cuando lucha contra criaturas humanoides (como hobgoblins, goblins, orcos, gnolls, kobolds y demás) o gigantes (gigantes, ogros, cíclopes), los exploradores causan daño extra a razón de un +1 por nivel. Por ejemplo, un explorador de nivel 7 causará 7 puntos de daño adicionales. El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras para esta clase de aventurero negará el uso de esta habilidad.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "description": "<p>El explorador es un individuo dotado y habilidoso. Es capaz de moverse sin apenas producir ruido al aire libre con una tirada exitosa de esta habilidad. Nuestro aventurero podrá moverse hasta la mitad de su rango de movimiento normal sin penalizadores. A mayor velocidad, el explorador sufrirá un penalizador -5 a la tirada. Es prácticamente imposible moverse en silencio al correr o cargar, ya que deberá tirar con un -20 de penalizador.</p><p>Si se viste una armadura que no figura en la lista de las habituales, no se podrá usar esta habilidad. Moverse en silencio también cuenta con restricciones adicionales si se trata de usar junto a camuflaje, tal y como se recoge en la explicación de esta última habilidad.</p>",
+    "level": 1
+   },
+   {
+    "name": "Neutralizar venenos (SAB)",
+    "description": "<p>Dada su experiencia en la naturaleza, el explorador se ha visto expuesto a muchas sustancias venenosas, bien de plantas o de animales que comparten con él su medio natural. Es por ello que conocen cómo aplicar remedios naturales para anular sus efectos o bien enlentecer los mismos. Esta habilidad solo puede ser empleada con venenos de origen natural, propios del entorno donde se desenvuelve nuestro explorador, y no con sustancias alquímicas o venenos mágicos (salvo los utilizados por su enemigo usual).</p><p>Cuando el explorador consigue una tirada exitosa con esta habilidad, retrasa temporalmente los efectos de la sustancia en la víctima una hora por nivel del explorador. Esto no cura ningún daño que ya haya producido la toxina. Se requiere al menos un asalto para conseguir diferir los efectos del veneno y el explorador solo dispondrá de un intento. Si la tirada de neutralizar venenos superara el nivel de desafío (ND) requerido por 6 o más puntos, nuestro aventurero habrá conseguido neutralizar el veneno. Aunque todo el daño ya producido no se revierte, algunos efectos secundarios nocivos, o todo ellos, a discreción del Narrador, si pueden eliminarse.</p>",
+    "level": 1
+   },
+   {
+    "name": "Rastrear (SAB)",
+    "description": "<p>Un explorador puede seguir con éxito cualquier rastro discernible en campo abierto. Con una tirada de sabiduría (SAB) exitosa, nuestro explorador podrá encontrar y seguir el rastro de una criatura o grupo durante 5 horas. También podrá determinar las características básicas del blanco, como su número aproximado o el tipo de criatura (humanoide, animal, gigante, planta o distinto a los anteriores). Por último, un explorador puede ocultar rastros con el mismo nivel de habilidad.</p><p>Hay que recordar que el explotador obtiene un bonificador de +2 para rastrear a su enemigo usual. El Narrador puede establecer penalizadores o bonificadores adicionales según las circunstancias. Por ejemplo, es más fácil seguir el rastro de un gigante que el de un kobold, y es más complicado seguir un rastro con algunos días de antigüedad que uno más reciente.</p><p>Una vez alcanzado el nivel 3, el explorador, al encontrarse con un rastro, podrá determinar información adicional, como si el blanco se encuentra herido, sobrecargado, cansado, o incluso que</p><p>tipo de armadura lleva o si hay algún lanzador de conjuros en el grupo. Al alcanzar el nivel 5 podrá identificar con bastante certeza a qué criatura exacta pertenece el rastro, sobre todo si se trata de animales o monstruos habituales en su entorno más familiar, aunque la información exacta obtenida queda a discreción del Narrador.</p>",
+    "level": 1
+   },
+   {
+    "name": "Supervivencia (SAB)",
+    "description": "<p>El explorador está acostumbrado a subsistir en la naturaleza, sobreviviendo por sí solo durante dilatados periodos de tiempo. Como resultado, podrá ubicar siempre el norte y desenvolverse con facilidad en la naturaleza. También será capaz de proveerse de comida y refugio sin dificultad y sin precisar una tirada de característica, tanto para él como para un grupo de 2d4 compañeros, aunque deberá invertir 8 horas en forrajear y cazar para lograrlo.</p><p>Si desea avituallar a un número mayor de aliados, necesitará invertir otras 8 horas y pasar con éxito una tirada de sabiduría (SAB). En ese caso logrará sustento para 2d4 compañeros adicionales. El explorador no puede invertir más de 16 horas en el uso de esta habilidad.</p>",
+    "level": 1
+   },
+   {
+    "name": "Trampero (SAB)",
+    "description": "<p>Los exploradores son duchos en el montaje, detección y uso de trampas en la naturaleza. Al pasar a menos de diez metros de una trampa mundana, el explorador tiene derecho a realizar una tirada de sabiduría para descubrirla. Si está buscando trampas activamente a campo abierto, cuenta con un bonificador de +2 a la tirada. Cuesta al menos un asalto detectar una trampa en un área de 2 x 2 metros, y todo un turno (1 minuto) para hacer lo propio en un área de unos 10 x 10 metros. No es posible detectar trampas mágicas mediante esta habilidad.</p><p>Nuestro explorador también podrá montar trampas; trampas sencillas, empero, nada de complejas trampas mecánicas. Así pues, con una tirada satisfactoria, el explorador podrá montar una trampa de hoyo o de lazo para emboscar a una posible presa que no exceda de tamaño medio. Una trampa de pozo puede causar 1d4 puntos de daño, más aún si colocan estacas en ella, que pueden emponzoñarse incluso. El explorador también puede desactivar este mismo tipo de trampas sencillas sin necesidad de tirada alguna.</p>",
+    "level": 1
+   },
+   {
+    "name": "Enemigo usual",
+    "description": "<p>Una vez alcanzado el nivel 6, nuestro explorador podrá escoger un enemigo con el que esté muy familiarizado, para así obtener bonificadores cuando pelee contra el mismo. El Narrador debería velar para que el jugador seleccione una criatura consistente con el trasfondo y pasado del explorador. No tiene mucho sentido que el aventurero pudiera escoger una criatura con la que apenas haya combatido, bien por no ser habitual en el entorno donde el explorador ha desarrollado la mayor parte su actividad o por cualquier otro motivo.</p><p>Cuando el explorador combate contra su enemigo usual, dada su dilatada experiencia en refriegas y escaramuzas contra dicha criatura, obtiene un +2 a la tirada de ataque. También recibe un +2 a su CA. De igual modo, nuestro explorador obtiene un bonificador de +2 a las tiradas para rastrear a su enemigo usual. El explorador también será capaz de neutralizar venenos habituales usados por su enemigo seleccionado, ya sean estos manufacturados o de origen natural, a través de su habilidad de neutralizar venenos.</p><p>El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras de esta clase de aventurero imposibilita el uso de la habilidad.</p>",
+    "level": 6
+   }
+  ]
  },
  "effects": [],
  "folder": null,

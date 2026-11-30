@@ -226,7 +226,64 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Artes marciales",
+    "description": "<p>El entrenamiento marcial y pericia de los místicos les permiten emplear sus puños y piernas como si de armas se tratasen, siendo capaces de golpear a sus enemigos con una destreza, agilidad y potencia inusitadas. Por esta razón, sus golpes, según el nivel del místico, pueden considerarse a la altura de aquellos producidos por armas de combate, progresando según gane experiencia y ocasionando el daño que se recoge en la tabla de progresión de las habilidades del</p><p>místico. Además, una vez llegue a nivel 6, nuestro místico utiliza ambos brazos y piernas con igual pericia, ganando un ataque secundario. Un místico siempre podrá decidir si sus puñetazos o patadas infligen daño normal o atenuado. Por último, los místicos obtienen un bonificador de +2 a las tiradas para agarrar, maniobra que se explica en la sección de combate sin armas.</p><p>De igual modo, el constante entrenamiento de los místicos les permite mejorar sus condiciones físicas hasta el nivel de poder desviar y esquivar los golpes, mejorando así su categoría de armadura como se recoge también en la tabla de progresión de habilidades.</p>",
+    "level": 1
+   },
+   {
+    "name": "Ataque aturdidor",
+    "description": "<p>Cuando nuestro místico tiene éxito con este tipo de ataque, además de ocasionar el daño normal, obliga a su objetivo a realizar una tirada de salvación de CON o quedará aturdido y por ende imposibilitado para actuar durante 1d4 asaltos. El místico podrá usar esta habilidad 1 vez al día por nivel. Además, su uso está limitado a 1 por asalto. El místico debe declarar su intención de efectuar un ataque aturdidor antes de proceder con la tirada de ataque.</p>",
+    "level": 1
+   },
+   {
+    "name": "Movimiento rápido",
+    "description": "<p>La agilidad desarrollada por los místicos les permite moverse más rápido de lo normal. La tabla de avance de habilidades del místico recoge el rango de movimiento del que es capaz por asalto sin importar su especie.  Si el místico transporta una carga media o se encuentra sobrecargado, pierde esta velocidad extra y pasa a moverse según el rango de movimiento normal para su especie (aplicando cualquier modificador que indiquen las reglas habituales sobre carga).</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia superior",
+    "description": "<p>A través del entrenamiento y el control corporal, los místicos logran una resistencia sobrenatural a las toxinas y enfermedades, así como a los efectos de parálisis o muerte. Por eso, a nivel 1, nuestro aventurero obtiene un bonificador de +1 a las tiradas de salvación contra enfermedades, venenos, parálisis, polimorfismo, petrificación y ataques mortales. La bonificación pasa a ser de +2 a nivel 3, de +3 a nivel 6, +4 a nivel 10 y de +5 a nivel 15.</p>",
+    "level": 1
+   },
+   {
+    "name": "Esquivar proyectiles (DES)",
+    "description": "<p>Ya a nivel 2, nuestro místico podrá tratar de esquivar proyectiles no mágicos como flechas y similares, incluyendo lanzas y jabalinas, dardos, hachas arrojadizas, virotes, etcétera. Si uno de estos ataques impacta a nuestro místico, podrá realizar una tirada de destreza. Si la tirada tiene éxito habrá conseguido desviar el proyectil y no recibirá daño. Esto puede hacerse solo una vez por asalto mientras sea de nivel 2 al 5, dos veces por asalto entre los niveles 6 al 10, tres veces por asalto de nivel 11 a 15 y cuatro por asalto de nivel 16 al 19. Por supuesto,</p><p>el místico deberá ser consciente del ataque para poder desviar el proyectil. Un intento de desviar una flecha o similar niega el siguiente ataque principal del místico, que se pierde. Si este posee suficiente nivel para contar con un ataque secundario, podrá realizar este último de forma normal, salvo que se haya tratado de desviar tres o más proyectiles, momento en el que el ataque secundario también se perderá.</p>",
+    "level": 2
+   },
+   {
+    "name": "Puño de hierro",
+    "description": "<p>A nivel 3, el místico puede transferir energía espiritual a sus golpetazos. No obtendrá bonificadores para atacar o al daño, pero sus golpes se tratarán como si fueran hechos por un arma mágica +1. La energía espiritual del místico aumenta según progresa de nivel, de forma que sus golpes a nivel 5 contarán como armas mágicas +2, +3 a nivel 8, +4 a nivel 12 y +5 a partir de nivel 17.</p>",
+    "level": 3
+   },
+   {
+    "name": "Caída ralentizada",
+    "description": "<p>A nivel 4, si el místico sufre una caída y tiene una pared a menos de 3 metros, puede usar el control de su cuerpo y la superficie cercana para mitigar la caída, de forma que sufre daño como si hubiera caído desde una altura 5 metros menor. Es decir, gracias a esta habilidad, si nuestro místico se cae por un pozo de 9 metros de altura,  sufrirá daño como si la caída fuera de 4 metros en lugar de los 9 reales. La reducción en altura aumenta a la par que el nivel de nuestro místico, así a nivel 6 será de 7 metros, 9 metros a nivel 9, 11 metros a nivel 13 y 13 metros a nivel 18.</p>",
+    "level": 4
+   },
+   {
+    "name": "Enlentecimiento vital",
+    "description": "<p>A nivel 6, el control sobre su cuerpo que ejerce el místico es tan perfecto, que es capaz de ralentizar sus constantes vitales y aparentar estar muerto. Podrá mantener este estado por un número de turnos (minutos) equivalentes a su nivel.</p>",
+    "level": 6
+   },
+   {
+    "name": "Curación rápida",
+    "description": "<p>Una vez alcanzado el nivel 7, el cuerpo del místico puede sanar a una velocidad superior a la normal. De esta forma, cada día puede recuperar hasta 1d4+1 puntos de daño por nivel que atesore, siempre que descanse y se alimente adecuadamente, duerma no menos de 12 horas y medite en un lugar tranquilo sin presiones ni estrés mental.</p>",
+    "level": 7
+   },
+   {
+    "name": "Mente preclara",
+    "description": "<p>A nivel 9, el místico percibe todo lo que le rodea de manera preclara, ganando un bonificador de +3 para sus tiradas de salvación contra efectos de confusión, miedo, encantamientos, ilusiones y alteraciones similares de la realidad. Este bonificador se incrementa hasta un +4 a nivel 11 y +5 a nivel 14.</p>",
+    "level": 9
+   },
+   {
+    "name": "Impacto letal",
+    "description": "<p>Cuando nuestro místico alcanza el nivel 10, y gracias a la experiencia acumulada, habrá desarrollado la capacidad de infligir un golpe mortal a sus enemigos. Solo podremos emplear esta técnica una vez a la semana. Para ello, el místico debe superar en nivel a su posible víctima y anunciar que usará la habilidad antes de tirar. Si tiene éxito y causa daño, su contrincante deberá realizar una tirada de salvación de CON. Si falla, la víctima muere. Al alcanzar el nivel 12, nuestro místico podrá controlar el momento exacto de la muerte, declarando tras el golpe en qué asalto posterior ocurre el fatal desenlace, y siendo su nivel actual el máximo número de asaltos que pueden transcurrir de esta forma. En este último caso, el místico puede incluso cancelar la muerte antes del asalto designado si tiene éxito en un ataque de toque.</p><p>El impacto letal no tiene efecto contra muertos vivientes o criaturas que solo pueden ser dañadas por armas mágicas o especiales, como armas de plata.</p>",
+    "level": 10
+   }
+  ]
  },
  "effects": [],
  "folder": null,

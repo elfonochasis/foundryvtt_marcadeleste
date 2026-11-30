@@ -386,7 +386,29 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Conjuros de elfo",
+    "description": "<p>Lanza conjuros como un mago, usando su tabla de progresión pero solo hasta el nivel 10 de la tabla.</p>",
+    "level": 1
+   },
+   {
+    "name": "Detectar puertas secretas",
+    "description": "<p>Detecta puertas secretas y compartimientos ocultos con 1-2 en 1d6.</p>",
+    "level": 1
+   },
+   {
+    "name": "Infravisión",
+    "description": "<p>Ve en la oscuridad hasta 20 metros.</p>",
+    "level": 1
+   },
+   {
+    "name": "Inmunidad a la parálisis",
+    "description": "<p>Es inmune a la parálisis.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

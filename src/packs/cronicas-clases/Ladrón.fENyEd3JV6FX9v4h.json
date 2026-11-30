@@ -226,7 +226,64 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Abrir cerraduras (DES)",
+    "description": "<p>Un ladrón puede usar esta habilidad para abrir cualquier tipo de cerradura mecánica que normalmente requeriría de una llave. Necesita, eso sí, una tirada de destreza exitosa y disponer de un juego de ganzúas (las ganzúas están incluidas en las herramientas de ladrón). Un ladrón solo puede hacer un intento por cerradura. Si la tirada es un fallo, no podrá intentar abrir la misma cerradura hasta subir de nivel. Esta capacidad no se puede utilizar llevando guantes gruesos o de metal.</p>",
+    "level": 1
+   },
+   {
+    "name": "Ataque por la espalda",
+    "description": "<p>El ladrón evitará en lo posible enfrentarse a sus enemigos cara a cara, prefiriendo atacar arteramente por la espalda para asegurarse así toda ventaja posible. Para ello, primero debe tener éxito en una tirada de moverse en silencio o bien de esconderse, según lo que mejor aplique. Si tiene éxito, podrá realizar una tirada de ataque por la espalda con un bonificador de +4. Si tiene éxito, causará doble de daño a la víctima (por ejemplo, si emplea una daga, causará 1d4 x 2 más cualquier otro modificador aplicable). Para poder usar esta habilidad, la víctima escogida debe poseer unas características físicas determinadas y discernibles, pues es imposible hacer, por ejemplo, un ataque por la espalda contra un cubo gelatinoso, un cieno gris u otras criaturas similares.</p><p>Según el ladrón gana experiencia, el daño causado por este ataque se incrementa. A nivel 5 el ataque causa el triple de daño, y a partir del nivel 9, causa el cuádruple. No se puede combinar el ataque por la espalda con el ataque furtivo. Esta habilidad recibe penalizadores si el ladrón porta una armadura que no figura en su lista de armaduras permitidas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Descifrar escritura (INT)",
+    "description": "<p>El ladrón es hábil descifrando lenguajes poco conocidos o arcaicos, incluso mensajes en código o incompletos. Si tiene</p><p>éxito en la tirada de característica, el ladrón conseguirá entender el mensaje de manera general, que no detallada. Este método lleva tiempo, no menos de 2d8 turnos para descifrar cada hoja del posible mensaje. Incluso es posible emplear esta habilidad para descifrar mensajes arcanos, como pergaminos mágicos (nunca pergaminos de magia divina), pero con un penalizador de -10 y aún descifrándolos no podrá utilizarlos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Escalar muros (DES)",
+    "description": "<p>Los ladrones son hábiles trepadores y pueden escalar superficies que otros aventureros encontrarían imposibles de superar, aunque necesitan contar con el equipo y las condiciones adecuadas. Así pues, podrán escalar con soltura a la mitad de su rango de movimiento normal. Un fallo en la tirada supondrá que el ladrón no avanza, solo un fallo por una diferencia de 5 puntos o más significará que el ladrón se cae.</p><p>El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras de esta clase de aventurero imposibilita el uso de la habilidad.</p>",
+    "level": 1
+   },
+   {
+    "name": "Esconderse (DES)",
+    "description": "<p>Cuando el ladrón emplea con éxito esta habilidad, logrará esconderse de tal manera que pasará inadvertido. Es más, podrá incluso moverse a la mitad de su rango de movimiento normal sin dejarse ver. No obstante, puede tratar de avanzar a más de la mitad de su rango normal, pero sufrirá un penalizador de -5 a la tirada. Es imposible esconderse mientras se está corriendo. El ladrón tampoco podrá esconderse si está siendo observado. Si el sujeto que lo está vigilando dejara de observarlo momentáneamente, el ladrón podría tratar de esconderse, siempre que hubiera un lugar donde hacerlo, según las circunstancias, con un penalizador de -10, ya que el ladrón debe actuar con mucha premura. Obviamente, nuestro aventurero no podrá esconderse si no hay un lugar físicamente viable donde hacerlo. Un ladrón puede esconderse perfectamente en la penumbra o en la oscuridad.</p><p>Un ladrón no puede emplear las habilidades de moverse en silencio y esconderse a la par hasta que no alcance el nivel 3. A partir de ese momento, podrá moverse en silencio y permanecer escondido a la vez, aunque deberá realizar una tirada de habilidad para cada una con un penalizador de -5, y siempre que no se desplace a más velocidad de un cuarto de su rango de movimiento normal. Huelga decir que la habilidad de esconderse se ve afectada negativamente si el ladrón porta una armadura que no figure en su lista de armaduras permitidas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Escuchar (SAB)",
+    "description": "<p>Los ladrones pueden escuchar ruidos apenas audibles para personas no entrenadas, incluso desde detrás de una puerta u otros obstáculos similares. De forma general, un éxito en esta tirada nos indicará que nuestro ladrón ha detectado un ruido, por tenue que sea, en un radio de 10 metros. Si el ladrón tratara de escuchar a través de una puerta, deberá estar adyacente a la misma. Escuchar a través de algo más grueso que una puerta normal, como un muro de piedra, añadirá un penalizador de -10 a la tirada. De todos modos, lo que escuche nuestro aventurero dependerá del criterio del Narrador en todos los casos. El ladrón puede intentar escuchar solo una vez por asalto. Si el ladrón está usando un yelmo metálico o especialmente grueso, recibe penalizaciones adicionales tal y como se explica en la descripción de la clase.</p>",
+    "level": 1
+   },
+   {
+    "name": "Germanía",
+    "description": "<p>Los ladrones de todas las cofradías diseminadas por el ancho mundo emplean un ancestral lenguaje exclusivo de estos rufianes, conocido como germanía. Esta lengua consta de símbolos e incluso gestos, además de palabras adaptadas de diversos idiomas, algunos incluso hoy desaparecidos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Hurtar (DES)",
+    "description": "<p>El ladrón, usando esta habilidad, puede intentar robar algo a una víctima determinada, ya sea su bolsa de monedas, un objeto de la mochila, etc. El Narrador puede ajustar el nivel de desafío (ND) o imponer una penalización a la tirada según el nivel o dados de golpe de la víctima elegida.</p><p>Esta habilidad también permite al ladrón realizar trucos de manos. Una prueba de destreza exitosa indica que nuestro aventurero ha podido esconder o mover un pequeño objeto de tal manera que los observadores no saben exactamente qué ha pasado. Algunas de estas maniobras típicas son esconder una moneda, deslizar una carta por la manga y cosas por el estilo. Se puede aplicar una penalización (o incrementar el nivel de desafío) a la tirada si hay un observador especialmente atento a los movimientos del ladrón. Esta penalización es igual a la bonificación del atributo de sabiduría para el observador.</p><p>Esta habilidad se ve afectada por vestir armaduras no incluidas en la lista de armaduras habituales para esta clase.</p>",
+    "level": 1
+   },
+   {
+    "name": "Montar y desmontar trampas (INT)",
+    "description": "<p>Un ladrón puede usar esta habilidad para localizar, montar o desmontar trampas. Cada uso requerirá su propia tirada. Por ejemplo, nuestro ladrón logra localizar una trampa haciendo uso de esta habilidad. Una vez localizada, intenta desmontarla, realizando una nueva tirada. El resultado de la misma es negativo, así que nuestro aventurero no logra comprender el mecanismo que activa la misma para desmontarlo, y es posible que, a discreción del Narrador, su fallido intento de desmontar la trampa provoque la activación de la misma.</p><p>Localizar una trampa en un lugar preciso, como el pomo de una puerta o su cerradura, llevará al menos 1 asalto. Detectar una trampa en una habitación de unos cuatro por cuatro metros supondrá al menos 1 turno de tiempo (1 minuto). Un resultado positivo en la tirada revelará la trampa más simple en un objeto o en el área inspeccionada, pues es posible que existan más trampas en el lugar u objeto. En este caso, se requerirá una tirada de buscar trampas para cada posible trampa presente. El ladrón también podrá detectar trampas mágicas, pero será mucho más complicado que hacerlo con las más mundanas. En este caso, y también en el caso de trampas mecánicas complejas, el Narrador puede incrementar el nivel de desafío basándose en el nivel o dados de golpe de aquel que montó la trampa.</p><p>En cualquier caso, será necesario que el ladrón disponga de herramientas propias de su oficio para tratar de desmontar o montar trampas. Generalmente, dependiendo de su naturaleza, un ladrón tarda 1d4 asaltos en desmontar una trampa. Para montar una trampa nueva, o volver a montar una ya descargada, será necesaria una tirada de habilidad, además de los materiales y herramientas precisas. Si el ladrón vuelve a montar una trampa que antes había desmontado con éxito, disfrutará de un bonificador +5 a su tirada.</p><p>Localizar una trampa no se verá afectado por la armadura que se porte, al contrario que el proceso de montar y desmontarlas, que sí resultará penalizado.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "description": "<p>El ladrón es un individuo hábil, sigiloso, silente y metódico. Es capaz de moverse sin apenas producir ruido, tanto en el interior de edificios como al aire libre. De esta manera, nuestro aventurero podrá moverse a la mitad de su rango de movimiento normal de forma silenciosa. A mayor velocidad, el ladrón sufrirá un penalizador de -5 a la tirada. Es prácticamente imposible moverse en silencio al correr o cargar, pues implica un penalizador de -20.</p><p>Moverse en silencio solo se puede combinar con esconderse tal y como se describe en esta última habilidad. El uso de una armadura que no figure en el listado de armaduras permitidas, penalizará el uso de esta habilidad como se explica en la descripción de la clase.</p>",
+    "level": 1
+   },
+   {
+    "name": "Ataque furtivo",
+    "description": "<p>Los ladrones son capaces de asestar rápidos y certeros ataques sobre objetivos desprevenidos a partir del nivel 4. Un posible objetivo puede ser consciente de la presencia del ladrón, pero si no espera ser atacado, nuestro aventurero podrá realizar un ataque furtivo sobre el mismo. La víctima no tendrá derecho a una tirada de iniciativa hasta el siguiente salto. El ladrón que lleve a cabo un ataque furtivo con éxito, gozará de un bonificador de +2 al ataque, y si logra acertar, de un +4 al daño que produzca. Es posible efectuar ataques furtivos con armas a distancia siempre que la víctima se encuentre a menos de diez metros de nuestro aventurero. Esta habilidad se ve afectada negativamente si el ladrón porta una armadura que no figure en su lista de armaduras permitidas. No se puede usar el ataque furtivo junto al ataque por la espalda.</p>",
+    "level": 4
+   }
+  ]
  },
  "effects": [],
  "folder": null,

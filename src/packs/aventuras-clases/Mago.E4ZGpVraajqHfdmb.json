@@ -546,7 +546,19 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Libro de conjuros",
+    "description": "<p>Necesita un libro de conjuros donde anota los que conoce; cada día solo lanza los que memoriza según su nivel.</p>",
+    "level": 1
+   },
+   {
+    "name": "Sin armadura",
+    "description": "<p>No puede llevar armadura ni escudo; solo armas pequeñas (dagas, bastones, ballestas ligeras, arcos cortos).</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

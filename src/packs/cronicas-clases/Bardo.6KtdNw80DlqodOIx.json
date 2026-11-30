@@ -226,7 +226,34 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Conocimiento de bardo (CAR)",
+    "description": "<p>Los bardos son maestros en obtener información escuchando con atención las narraciones y relatos de otras gentes, deslizando las preguntas apropiadas en el momento apropiado. Eso les permite realizar una tirada de característica de carisma (CAR) para determinar si pueden obtener información relevante acerca de personas importantes, objetos, artefactos o lugares legendarios. Esta tirada no revelará los poderes exactos de un objeto o artefacto mágico, pero si puede aportar pistas sobre sus posibles usos, trasfondo e historia. El empleo de esta habilidad también permite al bardo comprender parcialmente algunos lenguajes o dialectos locales, así como el canto de los ladrones y el lenguaje druídico. El Narrador debería establecer el nivel de desafío (ND) para la tirada dependiendo de si la información es:</p><p>•\t Información pública: es un tema conocido por la mayoría de la población local. •\t Información poco común: es un asunto conocido por unas pocas, aunque accesibles, fuentes. •\t Información muy poco difundida: es un asunto conocido por unos pocos muy difíciles de contactar. •\t Información prácticamente desconocida: solo en poder de unos pocos sabios y estudiosos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Exaltar (CAR)",
+    "description": "<p>Nuestro bardo, gracias a su arte musical y oratoria, es capaz de insuflar ánimo en sus compañeros, ayudándoles a superar su nivel habitual de eficacia. Es decir, con una tirada de habilidad exitosa, el bardo ayudará a que sus compañeros realicen satisfactoriamente sus tareas. Así pues, si la tirada tiene éxito, los aliados del bardo recibirán un bonificador de +2 a cualquier</p><p>acción que requiera una tirada de característica, incluyendo habilidades de clase y tiradas de salvación. Esta habilidad no afecta a las tiradas de ataque. Los aventureros deben poder ver y escuchar al bardo, y no pueden encontrarse a más de 20 metros del mismo. El bardo podrá hacer uso de esta habilidad tantas veces al día como su nivel de bardo, manteniendo sus efectos por un número de asaltos también igual a su nivel. Según el bardo gana experiencia, incrementará el bonificador, así al alcanzar el nivel 6 el modificador será +3, +4 a nivel 12 y +5 a nivel 18.</p>",
+    "level": 1
+   },
+   {
+    "name": "Leer lenguajes antiguos y/o arcanos (INT)",
+    "description": "<p>Debido a su afán lector, sus viajes y diversos conocimientos, los bardos son capaces de reconocer y leer muchos lenguajes, algunos de ellos antiguos y olvidados o de naturaleza arcana. Nuestro bardo tardará al menos 10 turnos (10 minutos) en estudiar cada página del documento que está tratando de leer. Solo podrá realizarse una tirada de esta habilidad por texto. Gracias al uso de esta habilidad, el bardo es capaz también de leer, y usar después, pergaminos como podría un mago o un ilusionista, pero con un penalizador de -10 en la tirada. En ningún caso se puede utilizar esta habilidad para descifrar pergaminos de magia divina.</p>",
+    "level": 1
+   },
+   {
+    "name": "Fascinar",
+    "description": "<p>Gracias a su gran carisma y talento artístico, a partir de nivel 4 los bardos pueden fascinar a una persona o monstruo. Para caer fascinada, la criatura tiene que ver y escuchar al bardo, y viceversa. Cualquier distracción, como un combate, penalizará el éxito de la habilidad. Los bardos podrán emplear esta habilidad hasta tres veces al día, manteniendo sus efectos un número de asaltos igual a su nivel de bardo. La víctima tendrá derecho a una tirada de salvación de carisma (CAR) para evitar los efectos de esta habilidad. Si la tirada falla, la criatura tomará asiento y escuchará, arrobada y en calma, la canción o relato del bardo. Mientras utilice esta habilidad, el bardo debe mantener la concentración, como si estuviera lanzado un hechizo. Mientras la víctima se mantenga en estado de fascinación, sufrirá un penalizador de -4 a sus tiradas de salvación y de -5 a su armadura. Aunque cualquier amenaza evidente que se le presente, como alguien desenvainando su espada o lanzando un conjuro, romperá el encantamiento. Si la criatura tiene éxito en su tirada de salvación, el bardo no podrá intentar fascinarla de nuevo hasta transcurridas 24 horas.</p><p>Según el poder del bardo se acrecienta, la potencia del encantamiento se fortalece, permitiendo a nuestro aventurero sugestionar a su víctima. A nivel 5 el bardo podrá hechizar a una persona previamente fascinada, con efectos similares al hechizo del mismo nombre de magia arcana, gracias a un uso exitoso de la habilidad. A nivel 8 el bardo podrá sugestionar a una persona ya fascinada como si le hubiera lanzado el hechizo de sugestión. A nivel 12, el bardo podrá causar el efecto de un conjuro de antipatía/simpatía en un sujeto fascinado. Y a nivel 18, el bardo podrá aplicar los efectos de un conjuro de sugestión de masas en varias criaturas fascinadas previamente. En cada caso, las criaturas tendrán derecho a una tirada de salvación. De igual modo, según avanzamos de nivel con nuestro bardo, el número de criaturas que se verán afectadas por esta habilidad se incrementa. Un bardo podrá fascinar a un número de individuos iguales a su nivel -2, así, por ejemplo, un bardo de nivel 6 podrá fascinar a 4 criaturas.</p>",
+    "level": 4
+   },
+   {
+    "name": "Infundir valor",
+    "description": "<p>Llegados a nivel 9, los bardos son capaces de infundir grandeza en el espíritu de otros individuos. Por cada dos niveles por encima del noveno, el bardo podrá usar esta habilidad en una criatura adicional. Mediante su canto y música, siempre que el bardo y el objetivo anden próximos, el uno a la vista del otro y a no más de 10 metros, el blanco afectado ganará puntos de vida adicionales y bonificadores al ataque mientras el bardo mantenga su canto. Este efecto tiene una duración de un turno (1 minuto), incrementándose la duración en 1 asalto (10 segundos) por cada nivel por encima del noveno que posea nuestro bardo. La criatura afectada ganará un bonificador de +2 a todas sus tiradas de ataque, y puntos de golpe adicionales equivalentes a 2 de sus dados de golpe. Por ejemplo, un bárbaro con su dado de golpe de d12, ganaría 2d12 puntos de golpe adicionales, incluyendo el bonificador de constitución (CON) si lo hubiera.</p>",
+    "level": 9
+   }
+  ]
  },
  "effects": [],
  "folder": null,

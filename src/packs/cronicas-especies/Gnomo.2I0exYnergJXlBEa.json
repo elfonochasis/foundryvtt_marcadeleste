@@ -20,27 +20,33 @@
   "features": [
    {
     "name": "Afinidad animal",
-    "description": "Comunicación telepática básica con tejones, hurones, topos y otros pequeños mamíferos de madriguera."
+    "description": "<p>Comunicación telepática básica con tejones, hurones, topos y otros pequeños mamíferos de madriguera.</p>",
+    "level": 1
    },
    {
     "name": "Afinidad mágica",
-    "description": "Una vez al día, como ilusionista de nivel 1: prestidigitación, luces danzantes y sonido fantasma."
+    "description": "<p>Una vez al día, como ilusionista de nivel 1: prestidigitación, luces danzantes y sonido fantasma.</p>",
+    "level": 1
    },
    {
     "name": "Enemistad ancestral",
-    "description": "+1 a las tiradas de ataque contra goblins y kobolds."
+    "description": "<p>+1 a las tiradas de ataque contra goblins y kobolds.</p>",
+    "level": 1
    },
    {
     "name": "Infravisión",
-    "description": "Ven en la oscuridad hasta 18 metros."
-   },
-   {
-    "name": "Oído excepcional",
-    "description": "+3 a las tiradas para escuchar."
+    "description": "<p>Ven en la oscuridad hasta 18 metros.</p>",
+    "level": 1
    },
    {
     "name": "Modificadores de clase",
-    "description": "Como asesino o ladrón: +3 a escuchar."
+    "description": "<p>Como asesino o ladrón: +3 a escuchar.</p>",
+    "level": 1
+   },
+   {
+    "name": "Oído excepcional",
+    "description": "<p>+3 a las tiradas para escuchar.</p>",
+    "level": 1
    }
   ],
   "acNoArmor": 0,

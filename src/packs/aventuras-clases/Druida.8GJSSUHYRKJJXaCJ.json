@@ -450,7 +450,44 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Lenguaje druídico",
+    "description": "<p>Habla la lengua druídica; al nivel 3 aprende otro idioma a su elección (a discreción del Narrador).</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia elemental",
+    "description": "<p>+2 a las salvaciones contra electricidad y fuego.</p>",
+    "level": 1
+   },
+   {
+    "name": "Sin poder sobre muertos vivientes",
+    "description": "<p>No puede expulsar, destruir ni controlar muertos vivientes. Usa objetos mágicos de clérigo pero no pergaminos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Identificar naturaleza",
+    "description": "<p>Desde el nivel 3 identifica cualquier animal o planta y sabe si el agua o la comida están envenenadas.</p>",
+    "level": 3
+   },
+   {
+    "name": "Forma animal",
+    "description": "<p>Desde el nivel 7, tres veces al día adopta la forma de un animal normal (de tamaño de rata a oso), conserva su mente pero no puede lanzar conjuros; el cambio le cura 1d8 PG.</p>",
+    "level": 7
+   },
+   {
+    "name": "Inmunidad a encantamientos de la naturaleza",
+    "description": "<p>Desde el nivel 8 es inmune a los encantamientos de seres de la naturaleza.</p>",
+    "level": 8
+   },
+   {
+    "name": "Aprendices",
+    "description": "<p>Al nivel 9 atrae 1d6 aprendices de druida (50 % de nivel 1 y 50 % de nivel 2).</p>",
+    "level": 9
+   }
+  ]
  },
  "effects": [],
  "folder": null,

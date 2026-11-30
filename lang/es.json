@@ -340,5 +340,19 @@
  "MARCA.Settings.attackFlow.onHit": "Ataque y daño solo si se supera la tirada",
  "MARCA.Settings.attackFlow.always": "Ataque y daño siempre",
  "MARCA.NoTargetDamage": "Sin objetivo seleccionado no se sabe si impacta: tira el daño aparte.",
- "MARCA.AscACHint": "Se edita la CA descendente; entre corchetes, su equivalente ascendente."
+ "MARCA.AscACHint": "Se edita la CA descendente; entre corchetes, su equivalente ascendente.",
+ "MARCA.FeaturesGranted": "Rasgos y habilidades que concede",
+ "MARCA.FeaturesGrantedHint": "Cada rasgo se entrega al personaje (como objeto que se puede enviar al chat) cuando alcanza su nivel. El texto admite HTML.",
+ "MARCA.AddFeature": "Añadir rasgo",
+ "MARCA.Situational": "Bonos situacionales",
+ "MARCA.SituationalHint": "Bonos que se ofrecen al tirar (p. ej. «+2 contra veneno»): nombre, valor y a qué tirada se aplican.",
+ "MARCA.AddSituational": "Añadir bono",
+ "MARCA.AppliesSave": "Salvación",
+ "MARCA.AppliesCheck": "Prueba",
+ "MARCA.AppliesAttack": "Ataque",
+ "MARCA.AddLevel": "Añadir nivel",
+ "MARCA.RemoveLevel": "Quitar último",
+ "MARCA.Defense": "Defensa",
+ "MARCA.ACNoArmor": "Bono de CA sin armadura",
+ "MARCA.ACNoArmorHint": "Bono natural a la CA cuando no se lleva armadura corporal"
 }

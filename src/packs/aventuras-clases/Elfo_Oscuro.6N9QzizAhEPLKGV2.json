@@ -386,7 +386,24 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Moverse en silencio",
+    "description": "<p>Los elfos de la sombra se mueven con una capacidad sobrenatural para no producir ruido alguno, siendo especialmente hábiles en este cometido.</p>",
+    "level": 1
+   },
+   {
+    "name": "Ocultarse en las sombras",
+    "description": "<p>El elfo oscuro, habituado a moverse en la penumbra de los corredores cavernosos, es especialmente hábil a la hora de esconderse en las sombras y pasar desapercibido.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia a la magia y a los venenos",
+    "description": "<p>Cuando se lance un hechizo contra un elfo oscuro, tendrá derecho a realizar una tirada d100 de resistencia a la magia, si el resultado es igual o menor a la cifra listada en la tabla no será afectado por el conjuro. Obviamente, el elfo oscuro puede decidir recibir los efectos de un conjuro, para el caso de que sea lanzado por una criatura amistosa o para sí mismo. Adicionalmente, los elfos de la sombra son inmunes al veneno.</p><p>Los elfos oscuros pueden lanzar conjuros de mago/elfo con arreglo a la siguiente tabla.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

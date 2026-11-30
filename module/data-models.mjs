@@ -108,7 +108,7 @@ export class FeatureData extends foundry.abstract.TypeDataModel {
 export class ClassData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return { ...base(), hitDie: int(0, { min: 0 }), primaryAbility: str(), requirements: perAbility(() => int(0, { min: 0 })),
-      casting: str(), armorText: str(), weaponText: str(), alignmentText: str(), xpIncrement: int(0, { min: 0 }), maxLevel: int(0, { min: 0 }), hpFixedFrom: int(0, { min: 0 }), hpFixed: int(0, { min: 0 }), secondary: new f.BooleanField(), situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") })),
+      casting: str(), armorText: str(), weaponText: str(), alignmentText: str(), xpIncrement: int(0, { min: 0 }), maxLevel: int(0, { min: 0 }), hpFixedFrom: int(0, { min: 0 }), hpFixed: int(0, { min: 0 }), secondary: new f.BooleanField(), features: new f.ArrayField(new f.SchemaField({ name: str(), description: str(), level: int(1, { min: 1 }) })), situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") })),
       progression: new f.ArrayField(new f.SchemaField({ level: int(1, { min: 1 }), xp: int(0, { min: 0 }), ba: int(0), thac0: int(0, { min: 0 }),
         saves: new f.ArrayField(int(0)), slots: new f.ArrayField(int(0)), cantrips: int(0, { min: 0 }), features: str() })) };
   }
@@ -116,6 +116,6 @@ export class ClassData extends foundry.abstract.TypeDataModel {
 export class SpeciesData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return { ...base(), abilityMods: perAbility(() => int(0)), size: str(), movement: int(0, { min: 0 }), languages: str(),
-      features: new f.ArrayField(new f.SchemaField({ name: str(), description: str() })), acNoArmor: int(0), situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") })) };
+      features: new f.ArrayField(new f.SchemaField({ name: str(), description: str(), level: int(1, { min: 1 }) })), acNoArmor: int(0), situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") })) };
   }
 }

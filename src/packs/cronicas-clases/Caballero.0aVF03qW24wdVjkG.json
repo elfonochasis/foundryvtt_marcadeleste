@@ -226,7 +226,49 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Código y medida del caballero recto y honorable",
+    "description": "<p>Coraje: huir con miedo de una batalla o de un enfrentamiento que podría ganarse es deshonroso y grosero. Mientras quede alguna esperanza, el caballero está obligado a luchar hasta la victoria final o la muerte. Sin embargo, el valor debe estar guiado por la sabiduría y la verdad. Los intereses personales nunca deben anteponerse al servicio a la causa. Un caballero siempre busca honrar los ideales de la caballería y se enfrenta a la muerte con valor.</p><p>Defensa: un caballero debe defender al señor, la tierra, la familia y todos aquellos que dependen del caballero, o todos aquellos considerados dignos de su protección. Sacrificarse por cualquiera de ellos se considera una muerte noble y digna.</p><p>Discreción: un caballero es discreto en sus asuntos. La calumnia nunca está justificada, y lo que no se ve ni se escucha por uno mismo no debe repetirse. Un caballero no debe degradar a los demás, chismorrear, difundir mentiras maliciosas o calumniar. Incluso los enemigos deben ser tratados con respeto.</p><p>Excelencia: un caballero debe esforzarse por alcanzar la excelencia en todo, ya sea en el arte de la guerra o en las artes más sutiles de la corte. La excelencia está marcada por el compromiso, el celo, la actitud y la conducta.</p><p>Fe: los caballeros deben tener fe en sus creencias, porque solo la fe proporciona valor y lealtad. La fe de un caballero proporciona un escudo contra la insidia de la desesperación.</p><p>Honor: un caballero debe ser honesto al tratar con los demás y ser rápido en remediar o restituir la injusticia. Cumple su palabra y sus compromisos, y busca lograr hazañas para honrar a su señor y a la caballería. Un caballero no atacará a un enemigo desarmado ni a uno que pida clemencia.</p><p>Humildad: un caballero valora las contribuciones de los demás, así como sus actos de valía. Contar las hazañas de otros glorifica a la caballería. Es impropio que los caballeros se jacten de sus propias hazañas, porque la fama de un caballero, si es verdaderamente merecida, será contada por sus compañeros. Solamente los débiles e inseguros pregonan sus propios logros.</p><p>Justicia: un caballero debe buscar el camino de la ley, libre de prejuicios e intereses personales. Un caballero se esfuerza por castigar al culpable, mientras recuerda que la justicia sin misericordia puede ser injusta en sí misma. Un caballero trata a los demás con equidad y honestidad, y media en las disputas sin buscar el beneficio personal.</p><p>Generosidad: se espera que un caballero sea lo más desinteresado posible. Debe estar dispuesto a brindar ayuda a amigos y aliados, e incluso a otros caballeros, sin pensar en el pago, ya que las acciones generosas siempre acaban beneficiando al hacedor de alguna forma.</p><p>Lealtad: la palabra del caballero es una promesa inquebrantable, salvo si la otra parte lo rompe con anterioridad o es deshonesta. Un caballero debe ser inquebrantable en su compromiso con el señor y la tierra, la familia y la fe, el código y los ideales. Un caballero atesora como sagrada cualquier confianza que le sea otorgada.</p><p>Nobleza: un caballero busca la grandeza defendiendo las virtudes de la caballería, aunque sabe que la perfección es imposible. Sin embargo, solo intentando alcanzar la perfección, se puede lograr la excelencia de carácter y espíritu.</p>",
+    "level": 1
+   },
+   {
+    "name": "Inspirar coraje",
+    "description": "<p>La mera presencia del caballero en el campo de batalla es capaz de infundir coraje en sus compañeros de armas. Tanto es así que todos sus compañeros ganan un bonificador a la tirada de ataque equivalente al modificador de carisma (CAR) del caballero. Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles tenga el caballero. El número de blancos que se verán afectados por esta habilidad se incrementa según el caballero sube de nivel. A primer nivel podrá afectar hasta a 12 individuos, incrementándose a 25 a tercer nivel, a 50 a nivel 5, 250 a nivel 7, 1.000 a nivel 9, 5.000 a nivel 12 y 20.000 a nivel 16. Esta habilidad no puede emplearse en conjunción con arrojo o desmoralizar.</p>",
+    "level": 1
+   },
+   {
+    "name": "Jinete experto (DES)",
+    "description": "<p>Adicionalmente, y gracias a su entrenamiento en tácticas de caballería y su pericia a lomos de una montura, el caballero no precisará realizar tiradas de característica para evitar penalizadores por: combatir desde su corcel, saltar obstáculos, maniobrar, montar o desmontar en situaciones adversas, mantenerse a lomos del caballo cuando se encabrite o dirigir al mismo sin las riendas valiéndose solo de sus rodillas. Los caballeros pueden determinar las fortalezas y debilidades de una montura y, en general, pueden determinar el caballo más fuerte, más rápido o más completo</p><p>de un grupo. Al luchar desde una montura entrenada para la guerra (tanto un caballo de guerra ligero como pesado), un caballero puede hacer que su montura ataque y, además, efectuar su propio ataque normalmente.</p><p>Por último, con una tirada exitosa, y renunciando a cualquier ataque u otra acción, los caballeros pueden realizar una de las siguientes acciones por asalto:</p><p>• Cubrirse: un caballero puede pegarse al costado de su montura para usarla como protección (cobertura de 3/4), ganando una bonificación de +6 a su CA contra aquellos que le ataquen desde el lado opuesto del caballo. El caballero no puede atacar ni sostener nada mientras emplea esta maniobra. ofrezca la máxima cobertura al caballero sin negar a la montura su capacidad para esquivar golpes. Esta maniobra otorga una bonificación de +4 a la CA del caballero y de +2 a la CA de la montura. • Amortiguar la caída: un caballero puede evitar el daño al caer de su montura rodando hacia un lado o saltando, incluso si es la propia montura la que se cae. El caballero recibe 1d6 puntos de daño si falla la tirada de característica. • Saltar: el caballero puede hacer que su montura salte obstáculos interpuestos en su camino mientras avanza. Dichos obstáculos no pueden superar los 2/3 de la altura del caballo. • Cargar: los caballeros están bien entrenados en el uso de la lanza. Por ello, cuando luchan desde una montura y cargan, los caballeros infligen el triple de daño si lo-</p>",
+    "level": 1
+   },
+   {
+    "name": "Montura de caballero",
+    "description": "<p>Poseer una montura digna es crucial para la posición y el estatus de un caballero. Además de su dinero inicial, los caballeros comienzan a jugar con un caballo de monta completamente equipado (silla, manta, alforjas, bocado y brida, arnés, herraduras y comida). Estas monturas son más resistentes que la mayoría, por lo que poseen 2d8+2 puntos de golpe. Un caballo de monta no está entrenado para el combate, por lo que nuestro caballero tendrá algunas dificultades para luchar desde esta montura (ver combate montado).</p><p>Caballo de monta: DG 2d8+2, CA 13, MV 20m, Salvación: F, Ataques: coz 1d4+1.</p>",
+    "level": 1
+   },
+   {
+    "name": "Arrojo",
+    "description": "<p>A nivel 3, la valentía y denuedo del caballero ante el peligro infunden valor a sus compañeros y seguidores. Cualquier camarada de armas a menos de 10 metros del caballero gana un bonificador de +1 a las tiradas de salvación de fuerza (FUE), constitución (CON), destreza (DES) e inteligencia (INT), y un bonificador +2 a las tiradas de salvación de sabiduría (SAB) y carisma (CAR). Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles tenga el caballero. Sin embargo, no puede utilizarse en conjunción con inspirar coraje o desmoralizar.</p>",
+    "level": 3
+   },
+   {
+    "name": "Desmoralizar",
+    "description": "<p>A nivel 5, el caballero causa miedo y congoja en sus enemigos. Los enemigos próximos a enfrentarse al caballero sufrirán un penalizador de -4 a sus tiradas de carisma (CAR). Adicionalmente, los enemigos deberán realizar una tirada de salvación contra miedo con un penalizador de -4, si fallan serán penalizados con un -1 a todas sus tiradas de ataque. Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles del caballero. El número de criaturas afectadas también dependerá del nivel del caballero. Así pues, a nivel 5 podrá afectar a 25 individuos, a 100 a nivel 7, a 250 a nivel 9, a 1.000 a nivel 12 y a 5.000 a nivel 16. Esta habilidad no puede emplearse en conjunción con inspirar coraje o arrojo.</p>",
+    "level": 5
+   },
+   {
+    "name": "Dominio del campo de batalla",
+    "description": "<p>A nivel 8 el caballero puede utilizar esta habilidad una vez al día para obtener los mismos beneficios que si empleara a la vez sus habilidades de desmoralizar, arrojo e inspirar coraje durante el mismo asalto.</p>",
+    "level": 8
+   },
+   {
+    "name": "Llamada a las armas",
+    "description": "<p>Una vez alcanzado el nivel 10, el caballero habrá alcanzado tal fama que comenzará a atraer seguidores. Siempre que consiga establecerse en un castillo o fortaleza, el caballero atraerá 2d10 seguidores de nivel 0 cada mes. Por cada 40 seguidores atraídos, aparecerá un caballero de nivel 1. Cuando se hayan sumado a la hueste de nuestro héroe más de 80 seguidores, aparecerá un caballero de nivel 5 dispuesto a unirse a la tropa, y así sucesivamente mientras el caballero pueda mantener a sus huestes (otro caballero de nivel 1 al alcanzar los 120 seguidores, otro caballero de nivel 5 al alcanzar los 160 seguidores, etc.). Los seguidores de nivel 0 requieren 2 monedas de oro al mes; mientras que los caballeros de primer nivel precisarán 100 monedas de oro y los de quinto nivel 500 (100 monedas de oro adicionales por cada nivel)</p>",
+    "level": 10
+   }
+  ]
  },
  "effects": [],
  "folder": null,

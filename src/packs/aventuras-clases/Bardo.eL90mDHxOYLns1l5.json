@@ -346,7 +346,29 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Conocimiento de bardo",
+    "description": "<p>Los bardos aprenden muchas cosas mientras van de un lugar a otro y escuchan con atención las narraciones y relatos de otras gentes. Pueden realizar una prueba especial de conocimiento de bardo para determinar si saben de alguna información relevante acerca de personas importantes, objetos, artefactos o lugares legendarios. Esta prueba consistirá en una tirada por debajo del CAR del bardo más el nivel del bardo con los siguientes penalizadores:</p><p>+0 Información pública. -2 Poco sabido. -5 Muy poco conocido. -10 Prácticamente ignorado. El Narrador decidirá cuál es la información exacta que conoce el bardo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Encantar persona y/o monstruo",
+    "description": "<p>Gracias a su gran carisma y  talento artístico, los bardos pueden encantar a personas o monstruos con análogos resultados a los conjuros de mago homónimos de primer y cuarto nivel. No obstante, a diferencia del conjuro, los bardos emplearán una tabla especial porcentual que indicará si han tenido éxito en su intento de encantamiento. Podemos encontrar dicha tabla más adelante (tabla de habilidades del bardo).</p>",
+    "level": 1
+   },
+   {
+    "name": "Leer lenguajes antiguos y/o arcanos",
+    "description": "<p>Debido a su afán lector, sus viajes y diversos conocimientos, los bardos son capaces de reconocer y leer muchos lenguajes, algunos de ellos antiguos y olvidados o de naturaleza arcana.</p>",
+    "level": 1
+   },
+   {
+    "name": "Usar pergaminos de mago o elfo",
+    "description": "<p>Por medio de su conocimiento de leyendas, ritos y usos arcanos, los bardos puede usar pergaminos conteniendo conjuros de mago o elfo. El éxito en esta tarea queda definido por el resultado de la tirada en la tabla porcentual. Un fallo significará que el conjuro no surte efecto o que, al contrario, desencadena un efecto imprevisto con consecuencias catastróficas. El Narrador decidirá la naturaleza de dicha circunstancia.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

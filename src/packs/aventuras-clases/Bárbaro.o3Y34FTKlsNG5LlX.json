@@ -316,7 +316,44 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Escalar",
+    "description": "<p>Escala como un ladrón de un nivel superior al suyo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Furia desatada",
+    "description": "<p>Una vez al día, hasta 10 asaltos: +2 al ataque y al daño cuerpo a cuerpo, +5 PG y +2 a las salvaciones contra conjuros y miedo; pero empeora su CA en 2 puntos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio",
+    "description": "<p>Se mueve en silencio como un ladrón.</p>",
+    "level": 1
+   },
+   {
+    "name": "Pobreza inicial",
+    "description": "<p>Tira dos veces el dinero inicial y se queda con el menor (3d6 mo en vez de 3d8×10). Usa la tabla de ataque del guerrero.</p>",
+    "level": 1
+   },
+   {
+    "name": "Rastrear",
+    "description": "<p>Sigue rastros: 1-4 en 1d6 al aire libre y 1-2 en 1d6 en grutas y cavernas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia al veneno",
+    "description": "<p>+1 a las tiradas de salvación contra veneno.</p>",
+    "level": 1
+   },
+   {
+    "name": "Doble ataque",
+    "description": "<p>Desde el nivel 8 realiza dos ataques por asalto.</p>",
+    "level": 8
+   }
+  ]
  },
  "effects": [],
  "folder": null,

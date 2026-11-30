@@ -226,7 +226,24 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Especialización en armas",
+    "description": "<p>Ya en primer nivel, el guerrero puede escoger de entre todas las existentes un arma en la que especializarse, incluyendo armas a distancia. Una vez seleccionada la misma, no podrá cambiarse. En niveles de 1 a 6, y siempre que se emplee el arma elegida, se obtendrá un bonificador de +1 a la tirada de ataque y al daño. A partir de nivel 7, este bonificador, tanto para atacar como al daño se incrementa a +2.</p>",
+    "level": 1
+   },
+   {
+    "name": "Maestría en combate",
+    "description": "<p>Una vez alcancemos el nivel 4 con nuestro guerrero, ganaremos un ataque extra con cualquier arma siempre que nos enfrentemos a enemigos de 1 dado de golpe o de nivel 1, y todos los ataques posibles los hagamos contra ellos. Además, el guerrero puede hacer un ataque extra adicional cada cuatro niveles a partir de ese momento, siempre que cumplamos el requisito anterior. Así pues, por ejemplo, al llegar a nivel 8 nuestro guerrero tendrá derecho a dos ataques de maestría en combate contra criaturas de 1 DG, y a nivel 12 ya tendrá derecho a realizar un total de tres ataques adicionales. Esta habilidad no puede combinarse con la habilidad de ataque extra.</p>",
+    "level": 4
+   },
+   {
+    "name": "Ataque extra",
+    "description": "<p>Cuando alcanzan el nivel 10, los guerreros tienen derecho a realizar un ataque adicional cada asalto. Esta habilidad no se apila con los ataques extra ganados gracias a la habilidad maestría en combate. Si durante un combate pueden usarse</p><p>ambas habilidades, el jugador debe elegir cuál desea emplear en cada asalto. Este ataque extra puede efectuarse con armas cuerpo a cuerpo o a distancia.</p>",
+    "level": 10
+   }
+  ]
  },
  "effects": [],
  "folder": null,

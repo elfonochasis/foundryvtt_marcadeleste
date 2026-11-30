@@ -298,7 +298,29 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Aspecto temible",
+    "description": "<p>+1 al ataque durante el primer asalto de un encuentro por el temor que provoca.</p>",
+    "level": 1
+   },
+   {
+    "name": "Infravisión",
+    "description": "<p>Ve en la oscuridad hasta 20 metros.</p>",
+    "level": 1
+   },
+   {
+    "name": "Furia incontrolada",
+    "description": "<p>Desde el nivel 5 tiene un 35 % de probabilidad de entrar en furia en combate: un ataque extra con +2 al ataque y al daño a cambio de perder 1 punto de CA (2 si el Narrador lo decide).</p>",
+    "level": 5
+   },
+   {
+    "name": "Ataque extra",
+    "description": "<p>Al nivel 9 gana un ataque extra. Usa la tabla de ataque del guerrero.</p>",
+    "level": 9
+   }
+  ]
  },
  "effects": [],
  "folder": null,

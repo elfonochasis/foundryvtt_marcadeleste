@@ -546,7 +546,19 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Expulsar muertos vivientes",
+    "description": "<p>Los clérigos de Aventuras en la Marca del Este tienen el poder de expulsar o reprender a los muertos vivientes. La efectividad de esta cualidad está determinada por el nivel del clérigo. Las criaturas no-muertas expulsadas por el poder del clérigo huirán aterrorizadas ante su presencia.</p><p>La tabla de Expulsar muertos vivientes recoge toda la información necesaria para resolver estas situaciones. Básicamente consiste en:</p><p>•\t Una “T” en la tabla significa que el intento de expulsión tiene éxito automático. •\t La “D” nos indicará que la criatura es destruida completamente. •\t Un guión “--“ significará que el clérigo no dispone del poder necesario para expulsar a la criatura, por lo que el intento de expulsión no tendrá éxito. •\t Un número en la tabla indica la cifra que tenemos que alcanzar en una tirada de 2d6 para tener éxito, siempre que la tirada sea igual o mayor que dicho número.</p><p>Si la tirada es exitosa, o en la tabla nos da un resultado de “T”, el jugador deberá lanzar una vez más 2d6 y el resultado nos indicará el total de DG de muertos vivientes que el clérigo puede expulsar o destruir en su intento de expulsar muertos vivientes.</p><p>Por ejemplo: Steinkel, un clérigo de nivel 1, se enfrenta en las catacumbas a un grupo de cuatro esqueletos (1 DG cada uno). Al mirar en la tabla de expulsar muertos vivientes, vemos que la entrada del nivel del aventurero, que es 1, cruzada con los dados de golpe de los esqueletos, que también es 1, nos da una cifra de 7. Esa es la cantidad que el jugador debe alcanzar en una tirada de 2d6. Supongamos que el resultado le es favorable al jugador y obtiene un 8 en los dados. El resultado indica que el clérigo tiene la capacidad de expulsar algunos muertos vivientes. Para calcular a cuántos de ellos puede reprender, el jugador vuelve a lanzar una vez más 2d6 y obtiene un resultado de 3. Esta última tirada indica el total de DG que puede expulsar. Como los esqueletos son cuatro y cada uno tiene 1 DG, Steinkel expulsa a tres de ellos y queda enfrentado solamente a un esqueleto, que podrá volver a intentar expulsar o destruir en un nuevo asalto.</p>",
+    "level": 1
+   },
+   {
+    "name": "Restricción de armas",
+    "description": "<p>Puede usar cualquier armadura, pero solo armas contundentes (martillos, mazas, hondas…); las de filo cortante están prohibidas (regla opcional: permitirlas).</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

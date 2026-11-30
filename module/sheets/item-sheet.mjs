@@ -8,8 +8,20 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "item"], position: { width: 640, height: 640 }, window: { resizable: true }, form: { submitOnChange: true },
     actions: {
-      addFeature: function () { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.push({ name: "", description: "" }); return this.document.update({ "system.features": a }); },
-      removeFeature: function (e, t) { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.features": a }); }
+      addFeature: function () { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.push({ name: "", description: "", level: 1 }); return this.document.update({ "system.features": a }); },
+      removeFeature: function (e, t) { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.features": a }); },
+      addSituational: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 1, applies: "save" }); return this.document.update({ "system.situational": a }); },
+      removeSituational: function (e, t) { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
+      /* Tabla de progresión de una clase propia: añadir el siguiente nivel (copia el anterior y suma el incremento de PX) o quitar el último */
+      addLevel: function () {
+        const sys = this.document.system, a = foundry.utils.deepClone(sys.progression ?? []), last = a.at(-1), prev = a.at(-2);
+        const step = sys.xpIncrement || (last && prev ? last.xp - prev.xp : 0) || (last?.xp ?? 0);
+        const nsave = CONFIG.MARCA.saves.length;
+        a.push(last ? { ...foundry.utils.deepClone(last), level: last.level + 1, xp: last.xp + step, features: "" }
+          : { level: 1, xp: 0, ba: 0, thac0: 0, saves: Array(nsave).fill(0), slots: [], cantrips: 0, features: "" });
+        return this.document.update({ "system.progression": a });
+      },
+      removeLevel: function () { const a = foundry.utils.deepClone(this.document.system.progression ?? []); a.pop(); return this.document.update({ "system.progression": a }); }
     }
   };
   static PARTS = { body: { template: "systems/marca-del-este/templates/item/item-sheet.hbs", scrollable: [".item-scroll"] } };
@@ -22,7 +34,8 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       item: this.document, system: sys, type: t, editable: this.isEditable, typeLabel: L(`TYPES.Item.${t}`), isD20: M.variant.engine === "d20",
       isPhysical: ["weapon", "armor", "equipment", "consumable"].includes(t),
       isWeapon: t === "weapon", isArmor: t === "armor", isEquipment: t === "equipment", isConsumable: t === "consumable",
-      isSpell: t === "spell", isClass: t === "class", isSpecies: t === "species",
+      appliesChoices: { save: L("MARCA.AppliesSave"), check: L("MARCA.AppliesCheck"), attack: L("MARCA.AppliesAttack") },
+      isSpell: t === "spell", isClass: t === "class", isSpecies: t === "species", isCustomizable: ["class", "species"].includes(t),
       abilityList: M.abilities.map(k => ({ key: k, short: `MARCA.AbilitiesShort.${k}` })),
       theme: M.variant.theme, unit: M.variant.weightUnit,
       castingChoices: { "": "—", arcane: L("MARCA.Arcane"), divine: L("MARCA.Divine") },

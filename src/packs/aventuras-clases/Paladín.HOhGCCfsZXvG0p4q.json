@@ -466,7 +466,44 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Bendición divina",
+    "description": "<p>+2 a todas sus tiradas de salvación.</p>",
+    "level": 1
+   },
+   {
+    "name": "Curar enfermedad",
+    "description": "<p>Sana una enfermedad una vez al día por cada cinco niveles. Es inmune a enfermedades convencionales y mágicas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Detectar el mal",
+    "description": "<p>Detecta el mal en 20 metros (como el conjuro) y emite un aura permanente de Protección contra el mal en 3 metros.</p>",
+    "level": 1
+   },
+   {
+    "name": "Diezmo",
+    "description": "<p>Debe donar a la caridad el 20 % de todo el tesoro que obtenga.</p>",
+    "level": 1
+   },
+   {
+    "name": "Imposición de manos",
+    "description": "<p>Una vez al día cura 2 PG por nivel a quien imponga las manos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Expulsar muertos vivientes",
+    "description": "<p>Desde el nivel 3 expulsa muertos vivientes como un clérigo de dos niveles menos.</p>",
+    "level": 3
+   },
+   {
+    "name": "Conjuros de clérigo",
+    "description": "<p>Desde el nivel 9 lanza conjuros de clérigo (no puede usar pergaminos).</p>",
+    "level": 9
+   }
+  ]
  },
  "effects": [],
  "folder": null,

@@ -426,7 +426,24 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Conjuros arcanos",
+    "description": "<p>Al igual que los magos, los ilusionistas requieren de un libro de conjuros para anotar todos los hechizos que conocen. Pueden transcribir una gran cantidad de conjuros en su libro, aunque solo pueden lanzar al día los que sean capaces de memorizar con arreglo a su nivel de aventurero, como se recoge en la tabla de progresión de conjuros de ilusionista. Adicionalmente, y gracias a su bonificador de inteligencia (INT), el ilusionista puede recibir conjuros extra. Así pues, si tienen inteligencia 13-15 recibirá un conjuro extra de nivel 1. Si la puntuación de inteligencia es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la inteligencia del ilusionista es de 18 o 19, además de lo anterior, obtendrá un conjuro adicional de nivel 3. Cada uno de estos conjuros se obtienen en el momento en el que el ilusionista gana acceso a conjuros de ese nivel.</p><p>Tal y como se indica en la sección de conjuros iniciales del capítulo 8, los ilusionistas comienzan con un libro de conjuros que contendrá todos los hechizos que pueden lanzar según su tabla de progresión de conjuros de ilusionista más dos conjuros adicionales de nivel 1 y un conjuro adicional de nivel 2. Así, un ilusionista de primer nivel sin bonificadores por inteligencia, empezaría con 4 conjuros de nivel 0, 4 conjuros de nivel 1 y 1 conjuro de nivel 2.</p>",
+    "level": 1
+   },
+   {
+    "name": "Disfraz (CAR)",
+    "description": "<p>Usando magia y accesorios varios, un ilusionista puede disfrazarse y hacerse pasar por otros. Prepararse requiere 1d3 x 10 minutos de trabajo. El disfraz puede disimular una diferencia en peso o altura con respecto al sujeto a</p><p>suplantar de no más de una décima parte. El Narrador debe hacer la tirada de característica en secreto, de modo que el jugador no sepa con seguridad si el disfraz tuvo éxito. El Narrador puede aplicar los siguientes penalizadores según corresponda: -2 si difieren en sexo; -2 si difieren de especie y -2 por cada 10 años de diferencia en la edad. Un ilusionista puede potenciar su disfraz con conjuros, como polimorfar, aumentando así sus probabilidades de éxito al eliminar o mitigar algunos de los penalizadores anteriores.</p><p>Un éxito en la tirada de característica indica un disfraz lo suficientemente bueno como para engañar a un observador tica por inteligencia (INT) para comprobar si un observador suspicaz se da cuenta del engaño. Si el observador está familiarizado con la persona que está siendo suplantada, puede aplicar una bonificación de +4 a su tirada de inteligencia (INT), aumentando a +8 si la persona suplantada es un estrecho colaborador, amigo cercano o familiar. Por último, el ilusionista debería cambiar de disfraz cada cierto tiempo, no abusando de una misma personificación durante largos periodos, pues de otra forma terminará por levantar sospechas (a discreción del Narrador).</p>",
+    "level": 1
+   },
+   {
+    "name": "Sentidos agudizados",
+    "description": "<p>La habilidad innata de los ilusionistas para distinguir entre lo real y lo irreal les proporciona un bonificador de +1 a cualquier tirada de salvación contra ilusiones. La bonificación aumenta a +2 al alcanzar el nivel 4, a +3 al nivel 7, +4 en el nivel 10, +5 en el nivel 13 y queda en +6 a partir del nivel 16.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

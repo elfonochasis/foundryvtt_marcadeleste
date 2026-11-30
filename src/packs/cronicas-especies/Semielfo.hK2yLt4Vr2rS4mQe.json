@@ -20,27 +20,33 @@
   "features": [
    {
     "name": "Detectar puertas secretas (SAB)",
-    "description": "Pasando a 3 m o menos de una puerta secreta tienen derecho a una tirada de SAB; si buscan activamente, +1."
+    "description": "<p>Pasando a 3 m o menos de una puerta secreta tienen derecho a una tirada de SAB; si buscan activamente, +1.</p>",
+    "level": 1
    },
    {
     "name": "Empatía",
-    "description": "+2 a cualquier tirada de CAR relacionada con el trato con los demás."
-   },
-   {
-    "name": "Moverse en silencio (DES)",
-    "description": "En la naturaleza: sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo."
-   },
-   {
-    "name": "Resistencia a conjuros (SAB)",
-    "description": "+4 a las tiradas de salvación por SAB contra encantamiento y dormir."
-   },
-   {
-    "name": "Sentidos afinados",
-    "description": "Su vista es el doble de buena que la de un humano; +2 a las tiradas relacionadas con escuchar."
+    "description": "<p>+2 a cualquier tirada de CAR relacionada con el trato con los demás.</p>",
+    "level": 1
    },
    {
     "name": "Modificadores de clase",
-    "description": "Como explorador: +2 moverse en silencio, +2 encontrar trampas. Como asesino o ladrón: +2 escuchar, +2 moverse en silencio, +2 encontrar trampas."
+    "description": "<p>Como explorador: +2 moverse en silencio, +2 encontrar trampas. Como asesino o ladrón: +2 escuchar, +2 moverse en silencio, +2 encontrar trampas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "description": "<p>En la naturaleza: sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia a conjuros (SAB)",
+    "description": "<p>+4 a las tiradas de salvación por SAB contra encantamiento y dormir.</p>",
+    "level": 1
+   },
+   {
+    "name": "Sentidos afinados",
+    "description": "<p>Su vista es el doble de buena que la de un humano; +2 a las tiradas relacionadas con escuchar.</p>",
+    "level": 1
    }
   ],
   "acNoArmor": 0,

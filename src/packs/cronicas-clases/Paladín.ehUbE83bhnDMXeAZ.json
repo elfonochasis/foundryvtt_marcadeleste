@@ -226,7 +226,59 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Aura divina",
+    "description": "<p>La energía divina que desprende el paladín es capaz de crear un aura beatífica a su alrededor que le protege contra criaturas malignas, ofreciendo ante sus ataques un bonificador de +2 a la armadura y a las tiradas de salvación. El aura también impide el contacto con criaturas invocadas de alineamiento maligno. En este último caso cualquier ataque por parte de estas criaturas que implique toque fallará automáticamente. Además, dichas criaturas se verán repelidas y recularán ante el paladín.</p>",
+    "level": 1
+   },
+   {
+    "name": "Curar enfermedad",
+    "description": "<p>A primer nivel, nuestro paladín puede curar cualquier enfermedad 1 vez por semana. Esta habilidad mejora según progresa en experiencia, pues a nivel 6 podrá hacerlo dos veces por semana y a partir de nivel 12, tres veces por semana.</p>",
+    "level": 1
+   },
+   {
+    "name": "Detectar el mal",
+    "description": "<p>El paladín es capaz de detectar el mal ya desde el nivel 1, con los mismos efectos del conjuro detectar alineamiento, aunque solo podrá discernir si las criaturas u objetos son malvadas o no. Puede usar esta capacidad todas las veces al día que lo desee, concentrándose durante 1 asalto completo y encarándose hacia una zona o blanco a no más de 20 metros.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia divina",
+    "description": "<p>Los paladines son inmunes a todo tipo de enfermedades sin importar si son de origen mágico.</p>",
+    "level": 1
+   },
+   {
+    "name": "Sanar con las manos",
+    "description": "<p>Un paladín puede sanar 2 puntos de golpe por nivel una vez al día imponiendo sus manos. Puede hacerlo sobre sí mismo o sobre otra criatura, aunque no se le permite fraccionar esta curación entre varios objetivos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Expulsar muertos vivientes",
+    "description": "<p>A partir de nivel 3, un paladín gana la habilidad de expulsar muertos vivientes como si fuese un clérigo de dos niveles menos que su nivel. Es decir, un paladín de nivel 3 puede expulsar muertos vivientes como un clérigo de nivel 1, un paladín de nivel 4 como un clérigo del 2, un paladín de nivel 5 como un clérigo del 3 y así en adelante.</p>",
+    "level": 3
+   },
+   {
+    "name": "Montura divina",
+    "description": "<p>Al alcanzar el nivel 4, el paladín obtiene la capacidad de invocar un caballo de guerra u otra montura parecida. La deidad del paladín confiere esta gracia como recompensa por su servicio fiel. La montura es inusualmente inteligente, fuerte, leal y está consagrada al servicio del paladín en su cruzada contra el mal. Esta montura suele ser un caballo de guerra pesado (para un paladín de tamaño mediano) o un poni de guerra (para un paladín de tamaño pequeño). El Narrador es en última instancia quien decide qué montura responde a la llamada y cuáles son sus características concretas. Si la montura del paladín muere, debe pasar un año y un día antes de que se pueda llamar a una nueva</p>",
+    "level": 4
+   },
+   {
+    "name": "Aura de coraje",
+    "description": "<p>Cuando nuestro paladín alcance el nivel 6, creará en torno a su persona un aura de coraje (3 metros de radio) que imbuirá excepcionales facultades a sus compañeros y a él mismo. El paladín será inmune al miedo, incluso aquel de origen arcano, mientras sus aliados ganarán un bonificador de +4 a las tiradas de salvación contra miedo.</p>",
+    "level": 6
+   },
+   {
+    "name": "Castigar el mal",
+    "description": "<p>Una vez al día, desde nivel 9, el paladín podrá reunir toda su fuerza de voluntad para castigar el mal. El paladín debe anunciar que usará esta habilidad antes de realizar un ataque, añadiendo su modificador de carisma a la tirada para golpear. Si consigue impactar, causará tantos puntos de daño extras como su nivel actual.</p>",
+    "level": 9
+   },
+   {
+    "name": "Curación divina",
+    "description": "<p>Al alcanzar el nivel 12, nuestro paladín podrá sanarse a sí mismo o a un sujeto de su elección. Esta habilidad restaura todos los puntos de golpe perdidos y elimina cualquier enfermedad, veneno, tara o amputación, alteración de los sentidos, efectos de conjuros que afecten a la mente, así como pérdidas temporales de puntos de característica. Sin embargo, no restaurará niveles ni puntos de característica perdidos de manera permanente. El paladín podrá usar esta habilidad solo una vez por semana.</p>",
+    "level": 12
+   }
+  ]
  },
  "effects": [],
  "folder": null,

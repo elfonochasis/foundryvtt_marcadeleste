@@ -274,7 +274,34 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Armas pequeñas",
+    "description": "<p>No usa armas grandes de dos manos; las de tamaño medio (espada larga) las maneja a dos manos.</p>",
+    "level": 1
+   },
+   {
+    "name": "Camuflaje",
+    "description": "<p>Se oculta en la naturaleza o entre sombras con 1-4 en 1d6, siempre que actúe con sigilo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Iniciativa",
+    "description": "<p>+1 a la iniciativa por su tamaño.</p>",
+    "level": 1
+   },
+   {
+    "name": "Pequeño",
+    "description": "<p>+2 a la CA (CA −2) contra criaturas mayores que un humano.</p>",
+    "level": 1
+   },
+   {
+    "name": "Puntería",
+    "description": "<p>+1 a las tiradas de ataque a distancia.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

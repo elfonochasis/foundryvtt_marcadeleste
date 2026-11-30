@@ -228,3 +228,16 @@ test("clases de Aventuras: restricciones de armas y alineamiento rellenados", { 
   const c = n => load("aventuras-clases").find(d => d.name === n).system;
   assert.match(c("Mago").weaponText, /pequeñas/); assert.equal(c("Druida").alignmentText, "Neutral"); assert.match(c("Clérigo").weaponText, /contundentes/);
 });
+
+test("clases y especies llevan sus rasgos dentro (copias propias autosuficientes)", { skip: !has }, () => {
+  for (const game of ["aventuras", "cronicas"]) {
+    const rasgos = load(`${game}-rasgos`);
+    for (const c of load(`${game}-clases`)) {
+      const n = rasgos.filter(f => f.system.source === `Clase: ${c.name}`).length;
+      assert.equal(c.system.features.length, n, `${game}: ${c.name}`);
+      for (const f of c.system.features) { assert.ok(f.name && f.description && f.level >= 1); assert.ok(!/\)$/.test(f.name) || !f.name.includes(`(${c.name})`)); }
+    }
+  }
+  const elfo = load("cronicas-especies").find(d => d.name === "Elfo");
+  assert.ok(elfo.system.features.length > 0 && elfo.system.features.every(f => f.level === 1));
+});

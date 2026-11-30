@@ -20,23 +20,28 @@
   "features": [
    {
     "name": "Infravisión",
-    "description": "Ven en la oscuridad hasta 18 metros."
+    "description": "<p>Ven en la oscuridad hasta 18 metros.</p>",
+    "level": 1
    },
    {
     "name": "Instinto de supervivencia",
-    "description": "+1 a la CA siempre que no vistan una armadura (se combina con escudos, anillos mágicos, túnicas y objetos que no sean armadura convencional)."
-   },
-   {
-    "name": "Olfato desarrollado",
-    "description": "Detectan e identifican olores a unos 10 m, o más de 30 con viento a favor; pueden reconocer a una persona concreta si se han habituado a su olor."
-   },
-   {
-    "name": "Resistencia a las enfermedades",
-    "description": "+2 a las tiradas de salvación contra enfermedades."
+    "description": "<p>+1 a la CA siempre que no vistan una armadura (se combina con escudos, anillos mágicos, túnicas y objetos que no sean armadura convencional).</p>",
+    "level": 1
    },
    {
     "name": "Modificadores de clase",
-    "description": "Como explorador: +2 a rastrear."
+    "description": "<p>Como explorador: +2 a rastrear.</p>",
+    "level": 1
+   },
+   {
+    "name": "Olfato desarrollado",
+    "description": "<p>Detectan e identifican olores a unos 10 m, o más de 30 con viento a favor; pueden reconocer a una persona concreta si se han habituado a su olor.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia a las enfermedades",
+    "description": "<p>+2 a las tiradas de salvación contra enfermedades.</p>",
+    "level": 1
    }
   ],
   "acNoArmor": 1,

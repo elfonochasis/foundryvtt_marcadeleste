@@ -226,7 +226,44 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Alerta",
+    "description": "<p>Acostumbrados a permanecer largos periodos de tiempo en territorio salvaje y hostil, los bárbaros han desarrollado sus sentidos de tal modo que se mantienen en un constante estado de alerta. Gracias a ello, los bárbaros ganan un bonificador de +2 a sus tiradas de sorpresa cuando intentan sorprenderlos. Además, si son atacados por el flanco, el atacante no disfrutará de bonificadores. Y si el bárbaro es atacado por la espalda, el bonificador del atacante se reducirá a la mitad, incluso para ataques especiales como el ataque furtivo del asesino. Así, un asesino que use la habilidad de ataque furtivo contra nuestro bárbaro solo obtendrá un bonificador +2 en lugar del +4 habitual.</p>",
+    "level": 1
+   },
+   {
+    "name": "Instintos primitivos",
+    "description": "<p>Los bárbaros son capaces de recurrir a una fuerza que va más allá de lo físico, alimentada por instintos más cercanos a los de los animales que a los de los humanos. Esta habilidad solo se puede emplear si el bárbaro se lanza a la acción, ya sea al comienzo del asalto o como un último esfuerzo desesperado. Cualquier intento de huir, recular o si la acción se discute o medita, niega inmediatamente el uso de esta habilidad. El bárbaro gana un bonificador de +4 si la acción que quiere llevar a cabo implica una tirada de característica por fuerza (FUE), destreza (DES) o constitución (CON). El bárbaro no puede usar esta habilidad si lleva una armadura que pese más de 12 kilos. Hay que tener presente que nuestro bárbaro tampoco podrá utilizar la habilidad, incluso tratándose de un último esfuerzo, si huyó con antelación del desafío que ha terminado desencadenando la situación actual.</p><p>Los instintos primitivos del bárbaro también permiten que nuestro aventurero contenga la respiración durante un período de tiempo más largo de lo normal, corra largas distancias, y sobreviva más tiempo en temperaturas y condiciones climáticas extremas. Ninguna de estas capacidades requiere una tirada de característica. En cambio, tienen una duración limitada. Los bárbaros pueden contener la respiración durante un número de asaltos igual a su puntuación de constitución (CON). Y podrán sobrevivir en ambientes, temperaturas y condiciones climáticas extremas durante un día más de lo que podría hacerlo una persona normal. Por último, la gran resistencia de los bárbaros les permite correr largas distancias sin cansarse, pudiendo recorrer en un día el doble de la distancia habitual.</p>",
+    "level": 1
+   },
+   {
+    "name": "Intimidar (CON)",
+    "description": "<p>Los bárbaros pueden proyectar una imagen bestial y aterradora. Ya sea por pura fuerza de voluntad o por sus maneras salvajes, son capaces de infundir miedo en sus oponentes mediante su sola presencia. Estando en combate, y tras una tirada de constitución (CON) exitosa por parte del bárbaro, cualquier criatura que no supere en nivel a nuestro aventurero sufrirá un -2 a todas sus tiradas, incluidas entre otras, las pruebas de iniciativa, ataque, daño y características. Esta penalización se aplica tan pronto como el bárbaro indique que usa la habilidad, lo que debe anunciarse antes de tirar por iniciativa. Intimidar tiene un área de efecto de 5 metros, y únicamente puede activarse una vez por combate. A nivel 1 un bárbaro puede intimidar a una criatura como máximo. El número total de criaturas afectadas aumenta con el nivel del bárbaro de la siguiente manera: hasta 2 criaturas a nivel 3, hasta 4 criaturas a nivel 6, hasta 8 criaturas a nivel 10 y hasta 16 criaturas a nivel 15. Una criatura intimidada se librará de los efectos de esta habilidad si es atacada por el bárbaro y este no logra acertar.</p>",
+    "level": 1
+   },
+   {
+    "name": "Rastreador nato",
+    "description": "<p>Los bárbaros disfrutan de una capacidad natural para sobrevivir en entornos que otros humanos más civilizados no soportarían. Mediante esta habilidad pueden:</p><p>•\t Proveerse de alimento, agua y refugio, siempre que haya en las cercanías recursos disponibles. El bárbaro obtiene estos beneficios sin la necesidad de una tirada de característica, aunque tendrá que invertir 1d6 + 2 horas dedicadas a la caza, el forrajeo o la construcción de un refugio. Lo obtenido solamente sirve para proveer al bárbaro, a nadie más. naturales, siempre que los materiales necesarios estén disponibles. ro debe encontrarse a cielo abierto para poder hacerlo. natural sin la necesidad de realizar tiradas de característica, como por ejemplo un acantilado rocoso.</p><p>Tanto al trepar como al nadar, el bárbaro se desplaza a la mitad de su movimiento normal. Un bárbaro no puede escalar o nadar si viste una armadura que pese más de 12 kilos, y debe dejar de lado cualquier otro objeto que pese más de 10 kilos o que sea especialmente voluminoso.</p>",
+    "level": 1
+   },
+   {
+    "name": "Furia desatada",
+    "description": "<p>Una vez alcanzado el nivel 4, el bárbaro es capaz de entrar en un estado de furia desatada en el que su capacidad de ataque se ve reforzada y le permite atacar a múltiples enemigos a la vez. El bárbaro debe anunciar que empleará esta habilidad antes de atacar, y no puede retirarse antes de utilizarla. Únicamente se puede entrar en este estado una vez por encuentro y reemplaza a la acción de ataque normal. Una vez en uso, el bárbaro puede atacar a dos oponentes diferentes, siempre que ambos estén a un máximo de  metro y medio del bárbaro, y este les supere en nivel por el doble o más. Por ejemplo, dos guerreros de segundo nivel intentan saltar sobre nuestro bárbaro en un callejón; el bárbaro declara que usará su furia desatada, ganando un ataque contra cada uno de sus enemigos, siempre que él mismo sea al menos de nivel 4. El número de enemigos a los que se puede atacar aumenta a medida que el bárbaro sube de nivel. Así, al alcanzar el nivel 6 se podrá atacar a 3 oponentes, y al obtener el décimo nivel se podrá atacar a 4 oponentes, siendo este el número máximo posible.</p>",
+    "level": 4
+   },
+   {
+    "name": "Aguante",
+    "description": "<p>Cuando un bárbaro alcanza el nivel 6, y gracias a sus extraordinarias facultades físicas, reciedumbre natural, vigor y empuje, puede persistir en el combate más allá de lo razonable. Una vez al día, cuando sus puntos de golpe se vean reducidos a un número en concreto: 12 puntos de golpe o menos para los niveles 6-9; 18 puntos de golpe o menos en los niveles 10-14; y 24 puntos de golpe o menos para los niveles 15 y posteriores; podrá activar esta habilidad. En ese momento, el bárbaro gana inmediatamente 12 puntos de golpe adicionales. Cualquier daño infligido posteriormente se restará primero de esos puntos de golpe extra. Esta capacidad permanece activa mientras continúe el combate. Una</p><p>vez finalizan los efectos de la habilidad, el aventurero pierde los puntos de golpe extra que aún conservara, quedando como mínimo a 1 PG si al restar dichos puntos extra el resultado fuese menor o igual a 0.</p><p>Esta resiliencia salvaje otorga al bárbaro otra capacidad única. Si el aventurero sufre un daño tal que ve sus puntos de golpe reducidos a 0 o menos, y siempre que no haya utilizado ya esta habilidad previamente ese día, su férrea determinación entrará en juego proporcionándole 12 puntos de golpe adicionales de manera inmediata. Si los puntos de golpe adicionales permiten al bárbaro conservar un total de puntos de golpe superior a 0, se mantendrá en pie y podrá seguir luchando. Sin embargo, nada podrá salvar a nuestro bárbaro si un ataque reduce sus puntos de golpe por debajo de -9.</p>",
+    "level": 6
+   },
+   {
+    "name": "Llamada ancestral",
+    "description": "<p>Al alcanzar el nivel 10, la reputación y el prestigio de un bárbaro le permiten reunir a otros en torno a su persona, e inspirarles para que luchen al máximo de su capacidad. Esta habilidad afecta a un número de blancos igual al doble del nivel del bárbaro, que deben ser a su vez de un nivel menor al de nuestro aventurero. Aquellos bajo los efectos de la habilidad incrementan sus puntos de golpe en tantos puntos como el máximo de su dado de golpe. Por ejemplo, un guerrero afectado por la llamada del bárbaro verá sus puntos de golpe aumentados en 10 puntos adicionales.</p><p>Los efectos de esta habilidad duran un día como máximo, o hasta que se completa una tarea específica, o mientras el Narrador lo estime oportuno. El bárbaro solo puede usar esta habilidad una vez por semana, y no pueden combinarse sus efectos con el uso de la misma habilidad por parte de otro bárbaro.</p>",
+    "level": 10
+   }
+  ]
  },
  "effects": [],
  "folder": null,

@@ -286,7 +286,19 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Ilusionista",
+    "description": "<p>En quinto nivel el gnomo ganará la habilidad de lanzar una vez al día el conjuro de Mago/Elfo de nivel 1 Ventriloquia. A nivel 10 ganará la habilidad de lanzar el hechizo de nivel 2 Fuerza fantasmal (también una vez al día).</p>",
+    "level": 5
+   },
+   {
+    "name": "Familiar",
+    "description": "<p>Al alcanzar el octavo nivel, el gnomo puede atraer un animal de compañía (ave rapaz, perro, lobo, felino, tejón, etcétera, siempre a discreción del Narrador). El gnomo tendrá una especial conexión con este animal y viceversa, pudiendo entrenarlo para que ataque, defienda o realice tareas sencillas. Si el animal de compañía muere, el gnomo no podrá volver a atraer otro hasta que no haya trascurrido al menos un mes.</p>",
+    "level": 8
+   }
+  ]
  },
  "effects": [],
  "folder": null,

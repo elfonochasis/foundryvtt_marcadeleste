@@ -38,3 +38,6 @@ Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compend
 ## v0.13 — opciones de juego
 - **CA ascendente (solo Aventuras):** Ajustes del sistema → «Clase de armadura». En ascendente la ficha muestra la CA entre corchetes del manual (19 − CA) y el BA en lugar del THAC0; las reglas no cambian.
 - **Ataque con arma (ambos juegos):** «Solo ataque», «Ataque y daño solo si se supera la tirada» o «Ataque y daño siempre». Con «solo si se supera», sin objetivo seleccionado no se sabe si impacta y se avisa para tirar el daño aparte.
+
+## v0.14 — clases y especies propias
+Las hojas de clase y especie permiten definir todo: dados de golpe, requisitos, restricciones, tabla de progresión (añadir/quitar niveles, PX, BA/THAC0, salvaciones, conjuros por día), rasgos y habilidades con su nivel y descripción (se entregan al personaje al alcanzar el nivel), bonos situacionales y, en especies, modificadores de característica, tamaño, movimiento, idiomas y CA sin armadura. Las clases y especies del compendio llevan sus rasgos dentro, así que una copia editada es autosuficiente. En Aventuras las razas son clases; las especies se usan en Crónicas.

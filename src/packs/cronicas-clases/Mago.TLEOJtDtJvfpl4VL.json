@@ -426,7 +426,14 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Conjuros arcanos",
+    "description": "<p>Como es sabido, los magos requieren de un libro de conjuros para anotar todos los hechizos que conocen. Pueden transcribir una gran cantidad de conjuros en su libro, aunque solo pueden lanzar al día los que sean capaces de memorizar con arreglo a su nivel de aventurero, como se recoge en la tabla de progresión de conjuros de mago. Adicionalmente, y gracias a su bonificador de inteligencia, el mago recibirá conjuros extra. Así pues, si tienen inteligencia 13-15 recibirá un conjuro extra de nivel 1. Si la puntuación de inteligencia</p><p>es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la inteligencia del mago es de 18 o 19, además de lo anterior, obtendrá un sortilegio adicional de nivel 3. Cada uno de estos conjuros se obtienen en el momento en el que el mago gana acceso a conjuros de ese nivel.</p><p>Tal y como se indica en la sección de conjuros iniciales del capítulo 8, los magos comienzan con un libro de conjuros que contendrá todos los hechizos que pueden lanzar según la tabla de progresión de conjuros de mago más dos conjuros adicionales de nivel 1 y un conjuro adicional de nivel 2. Así, un mago de primer nivel sin bonificadores por inteligencia, empezaría con 4 conjuros de nivel 0, 4 conjuros de nivel 1 y 1 conjuro de nivel 2.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,
