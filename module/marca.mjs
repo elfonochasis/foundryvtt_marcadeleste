@@ -7,6 +7,7 @@ import { registerRulesetHooks } from "./ruleset.mjs";
 import { registerChatHooks } from "./chat.mjs";
 import { AventurasSheet, CronicasSheet, ClasicosSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
 import { registerStatuses, registerStatusHooks } from "./status.mjs";
+import { openToolkit } from "./toolkit.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 const ID = "marca-del-este";
 
@@ -24,6 +25,8 @@ Hooks.once("init", () => {
     choices: { attackOnly: game.i18n.localize("MARCA.Settings.attackFlow.attackOnly"), onHit: game.i18n.localize("MARCA.Settings.attackFlow.onHit"), always: game.i18n.localize("MARCA.Settings.attackFlow.always") } });
   game.settings.register(ID, "critRule", { name: "MARCA.Settings.critRule.name", hint: "MARCA.Settings.critRule.hint", scope: "world", config: true, type: Boolean, default: true });
 
+  game.settings.register(ID, "exploration", { scope: "world", config: false, type: Object, default: {} });
+  game.settings.register(ID, "monsterHP", { name: "MARCA.Settings.monsterHP.name", hint: "MARCA.Settings.monsterHP.hint", scope: "world", config: true, type: Boolean, default: true });
   const key = game.settings.get(ID, "variant");
   MARCA.variantKey = key; MARCA.variant = MARCA.variants[key]; MARCA.engine = ENGINES[MARCA.variant.engine];
 
@@ -34,7 +37,7 @@ Hooks.once("init", () => {
   CONFIG.Item.dataModels = { weapon: D.WeaponData, armor: D.ArmorData, equipment: D.EquipmentData, consumable: D.ConsumableData,
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
-  game.marca = macros;
+  game.marca = { ...macros, toolkit: openToolkit };
   registerStatuses();
 
   for (const [n, fn] of Object.entries({ or: (...a) => a.slice(0, -1).some(Boolean), and: (...a) => a.slice(0, -1).every(Boolean), eq: (a, b) => a === b }))
@@ -102,6 +105,28 @@ Hooks.on("updateActor", (actor, changes, opts, userId) => {
 Hooks.on("deleteCombat", combat => {   // fin de combate: los rasgos "por encuentro" se recuperan
   if (!game.user.isGM) return;
   for (const c of combat.combatants) if (c.actor) macros.resetEncounterUses(c.actor);
+});
+Hooks.on("renderActorDirectory", (app, html) => {   // botón de herramientas del Director
+  if (!game.user.isGM) return;
+  const root = html instanceof HTMLElement ? html : html[0];
+  if (root.querySelector(".marca-tk-btn")) return;
+  const b = document.createElement("button"); b.type = "button"; b.className = "marca-tk-btn";
+  b.innerHTML = `<i class="fa-solid fa-toolbox"></i> ${game.i18n.localize("MARCA.Tk.Title")}`;
+  b.addEventListener("click", () => openToolkit());
+  (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
+});
+/* Monstruos: PG aleatorios y numeración de duplicados al colocar tokens sin vincular */
+Hooks.on("preCreateToken", (token) => {
+  if (!game.user.isGM) return;
+  const actor = token.actor; if (!actor || actor.type !== "npc" || token.actorLink) return;
+  const base = actor.name, same = (token.parent?.tokens ?? []).filter(t => t.actorId === token.actorId);
+  token.updateSource({ name: `${base} ${same.length + 1}` });
+  if (game.settings.get(ID, "monsterHP")) {
+    const hd = actor.system.hd; if (!hd?.count) return;
+    let hp = hd.bonus; for (let i = 0; i < hd.count; i++) hp += 1 + Math.floor(Math.random() * hd.faces);
+    hp = Math.max(1, hp);
+    token.updateSource({ delta: { system: { hp: { value: hp, max: hp } } } });
+  }
 });
 registerRulesetHooks();
 registerChatHooks();

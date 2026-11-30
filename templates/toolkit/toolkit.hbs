@@ -1,0 +1,26 @@
+<div class="tk">
+  <h3 class="ribbon"><span>{{localize "MARCA.Tk.Party"}}</span></h3>
+  <table class="party">
+    <thead><tr><th></th><th>{{localize "MARCA.Name"}}</th><th>{{localize "MARCA.HP"}}</th><th>{{localize "MARCA.AC"}}</th><th>{{localize "MARCA.XP"}}</th><th>{{localize "MARCA.Tk.Gold"}}</th></tr></thead>
+    <tbody>{{#each members}}<tr><td><input type="checkbox" class="pick" value="{{id}}" checked></td>
+      <td><a data-action="openActor" data-id="{{id}}"><img src="{{img}}" alt="" width="22" height="22"> {{name}}</a> <small>{{cls}}</small></td>
+      <td>{{hp}}/{{max}}</td><td>{{ac}}</td><td>{{xp}}</td><td>{{gold}}</td></tr>
+    {{else}}<tr><td colspan="6">{{localize "MARCA.Tk.NoParty"}}</td></tr>{{/each}}</tbody></table>
+  <div class="tk-row"><label>{{localize "MARCA.XP"}} <input type="number" name="xp" min="0" value="0"></label><a class="btn" data-action="giveXP">{{localize "MARCA.Tk.ShareXP"}}</a>
+    <label>{{localize "MARCA.Tk.Loot"}} <input type="number" name="coins" min="0" value="0"></label>
+    <select name="coin">{{#each coins}}<option value="{{key}}" {{#if (eq key "oro")}}selected{{/if}}>{{short}}</option>{{/each}}</select><a class="btn" data-action="giveCoins">{{localize "MARCA.Tk.ShareLoot"}}</a>
+    <a class="btn" data-action="restAll"><i class="gi gi-rest"></i> {{localize "MARCA.Tk.RestAll"}}</a></div>
+
+  <h3 class="ribbon"><span>{{localize "MARCA.Tk.Exploration"}}</span></h3>
+  <div class="tk-row"><b>{{localize "MARCA.Tk.TurnN"}} {{exp.turns}}</b>
+    {{#if exp.light}}<span class="tag">{{#if exp.lightName}}{{exp.lightName}}{{else}}{{localize "MARCA.Tk.Light"}}{{/if}}: {{exp.light}} {{localize "MARCA.Tk.TurnsLeft"}}</span>{{else}}<span class="tag">{{localize "MARCA.Tk.Dark"}}</span>{{/if}}</div>
+  <div class="tk-row"><a class="btn" data-action="turn">{{localize "MARCA.Tk.AdvanceTurn"}}</a><a class="btn" data-action="turn6">{{localize "MARCA.Tk.AdvanceHour"}}</a>
+    <a class="btn" data-action="torch">{{localize "MARCA.Tk.Torch"}}</a><a class="btn" data-action="lantern">{{localize "MARCA.Tk.Lantern"}}</a><a class="btn" data-action="resetExp">{{localize "MARCA.Tk.Reset"}}</a></div>
+
+  <h3 class="ribbon"><span>{{localize "MARCA.Tk.GroupRolls"}}</span></h3>
+  <div class="tk-row"><select name="roll">{{#each rolls}}<option value="{{v}}">{{label}}</option>{{/each}}</select><a class="btn" data-action="groupRoll"><i class="gi gi-d20"></i> {{localize "MARCA.Tk.RollGroup"}}</a></div>
+  <p class="hint">{{localize "MARCA.Tk.GroupHint"}}</p>
+
+  <h3 class="ribbon"><span>{{localize "MARCA.Tk.Generators"}}</span></h3>
+  <div class="tk-row"><select name="table">{{#each tables}}<option value="{{uuid}}">{{name}}</option>{{/each}}</select><a class="btn" data-action="drawTable"><i class="gi gi-d20"></i> {{localize "MARCA.Tk.Draw"}}</a></div>
+</div>

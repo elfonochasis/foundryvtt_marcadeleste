@@ -1,0 +1,85 @@
+/* Herramientas del Director: hoja de grupo, exploración, tiradas de grupo y generadores */
+import * as M from "./macros.mjs";
+import { card, ICONS } from "./chat.mjs";
+import { splitAmount } from "./util.mjs";
+const { HandlebarsApplicationMixin, ApplicationV2, DialogV2 } = foundry.applications.api;
+const L = k => game.i18n.localize(k);
+const ID = "marca-del-este";
+
+export const party = () => game.actors.filter(a => a.type === "character" && a.hasPlayerOwner);
+const getExp = () => foundry.utils.mergeObject({ turns: 0, light: 0, lightName: "", every: 2, since: 0 }, game.settings.get(ID, "exploration") ?? {});
+const setExp = v => game.settings.set(ID, "exploration", v);
+
+export async function advanceTurn(n = 1) {
+  for (let i = 0; i < n; i++) {
+    const e = getExp(); e.turns++; e.since++;
+    const notes = [];
+    if (e.light > 0) { e.light--; if (e.light === 0) notes.push(game.i18n.format("MARCA.Tk.LightOut", { name: e.lightName || L("MARCA.Tk.Light") })); }
+    let roll = null;
+    if (e.every > 0 && e.since >= e.every) {
+      e.since = 0; roll = await new Roll("1d6").evaluate();
+      notes.push(roll.total === 1 ? L("MARCA.Tk.Wandering") : L("MARCA.Tk.NoWandering"));
+    }
+    await setExp(e);
+    if (game.time?.advance) await game.time.advance(600);
+    await card({ title: L("MARCA.Tk.Turn"), subtitle: `${L("MARCA.Tk.TurnN")} ${e.turns}`, icon: ICONS.distance, roll: roll ?? undefined,
+      rows: [...(e.light > 0 ? [[e.lightName || L("MARCA.Tk.Light"), `${e.light} ${L("MARCA.Tk.TurnsLeft")}`]] : [])],
+      outcome: notes.length ? { type: roll?.total === 1 ? "fail" : "info", label: notes.join(" · ") } : undefined });
+  }
+}
+export async function lightSource(name, turns) { const e = getExp(); e.light = turns; e.lightName = name; await setExp(e); }
+
+/** Tirada de grupo: cada actor tira su salvación (Aventuras) o prueba (Crónicas) */
+export async function groupRoll(actors, kind, key) {
+  const E = CONFIG.MARCA.engine;
+  for (const a of actors) await (kind === "save" ? E.rollSave(a, key) : E.rollAbility(a, key));
+}
+
+class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
+  static DEFAULT_OPTIONS = {
+    id: "marca-toolkit", classes: ["marca", "toolkit"], position: { width: 560, height: "auto" }, window: { title: "MARCA.Tk.Title", resizable: true },
+    actions: {
+      giveXP: async function () { return this.#share("xp"); },
+      giveCoins: async function () { return this.#share("coins"); },
+      restAll: async function () { for (const a of party()) await M.applyRest(a, {}); },
+      turn: async function () { await advanceTurn(1); this.render(); },
+      turn6: async function () { await advanceTurn(6); this.render(); },
+      torch: async function () { await lightSource(L("MARCA.Tk.Torch"), 6); this.render(); },
+      lantern: async function () { await lightSource(L("MARCA.Tk.Lantern"), 24); this.render(); },
+      resetExp: async function () { await setExp({ turns: 0, light: 0, lightName: "", every: getExp().every, since: 0 }); this.render(); },
+      groupRoll: async function () {
+        const f = this.element, v = f.querySelector("[name=roll]").value, [kind, key] = v.split(":");
+        const sel = canvas.tokens?.controlled.map(t => t.actor).filter(Boolean), actors = sel?.length ? sel : party();
+        return groupRoll(actors, kind, key);
+      },
+      drawTable: async function () { const t = await fromUuid(this.element.querySelector("[name=table]").value); return t?.draw(); },
+      openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render(true); }
+    }
+  };
+  static PARTS = { body: { template: "systems/marca-del-este/templates/toolkit/toolkit.hbs" } };
+  async #share(what) {
+    const sel = [...this.element.querySelectorAll("input.pick:checked")].map(i => game.actors.get(i.value)).filter(Boolean);
+    const n = Number(this.element.querySelector(`[name=${what}]`).value);
+    if (!sel.length || !(n > 0)) return ui.notifications.warn(L("MARCA.Tk.PickMembers"));
+    const parts = splitAmount(Math.round(n), sel.length);
+    for (const [i, a] of sel.entries()) {
+      if (what === "xp") await M.awardXP(a, parts[i]);
+      else await a.addCoins(this.element.querySelector("[name=coin]").value, parts[i]);
+    }
+    await card({ title: L(what === "xp" ? "MARCA.Tk.XPShared" : "MARCA.Tk.LootShared"), icon: ICONS.coins, rows: sel.map((a, i) => [a.name, `+${parts[i]}`]) });
+  }
+  async _prepareContext() {
+    const v = CONFIG.MARCA.variant, osr = v.engine === "osr", e = getExp();
+    const tables = [];
+    for (const p of game.packs.filter(p => p.documentName === "RollTable" && p.metadata.name.startsWith(CONFIG.MARCA.variantKey))) for (const x of await p.getIndex()) tables.push({ uuid: x.uuid, name: x.name });
+    tables.sort((a, b) => a.name.localeCompare(b.name, "es"));
+    return {
+      members: party().map(a => ({ id: a.id, name: a.name, img: a.img, hp: a.system.hp.value, max: a.system.hp.max, ac: a.system.acShown ?? a.system.ac?.value, xp: a.system.details.xp.value,
+        gold: a.system.wealth?.gold ?? 0, cls: a.system.class1?.name ?? "" })),
+      coins: v.coins, exp: e, tables, isOSR: osr,
+      rolls: osr ? CONFIG.MARCA.saves.map(k => ({ v: `save:${k}`, label: L("MARCA.Saves." + k) })) : CONFIG.MARCA.abilities.map(k => ({ v: `check:${k}`, label: L("MARCA.Abilities." + k) }))
+    };
+  }
+}
+let app = null;
+export const openToolkit = () => { if (!game.user.isGM) return ui.notifications.warn(L("MARCA.Tk.GMOnly")); (app ??= new Toolkit()).render(true); return app; };

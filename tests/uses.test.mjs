@@ -33,3 +33,5 @@ test("reparto de características del asistente", () => {
   const o = arrangeScores([8, 15, 11, 17, 9, 12], "order");
   assert.equal(o.fue, 8); assert.equal(o.car, 12);
 });
+const { splitAmount } = await import("../module/util.mjs");
+test("reparto equitativo", () => { assert.deepEqual(splitAmount(10, 3), [4, 3, 3]); assert.deepEqual(splitAmount(0, 2), [0, 0]); });

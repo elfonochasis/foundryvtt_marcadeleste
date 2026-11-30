@@ -370,3 +370,7 @@ body.marca-estelar { --m-ink:#d6f1ff; --m-ink-soft:#8fb7cc; --m-parch:#0f1a2b; -
 .marca .inv-tools { display:flex; gap:6px; margin:4px 0; } .marca .inv-tools input { flex:1; }
 .marca .favstar { opacity:.35; } .marca .favstar.on, .marca a.on .fa-star { opacity:1; color:#c9a227; }
 .marca li.fav { background:rgba(201,162,39,.10); }
+
+.marca-tk-btn { margin:4px; flex:none; }
+.marca.toolkit .tk { padding:8px; } .marca.toolkit table.party { width:100%; } .marca.toolkit .tk-row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:6px 0; }
+.marca.toolkit .tk-row input[type=number] { width:70px; }
