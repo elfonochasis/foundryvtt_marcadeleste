@@ -26,3 +26,10 @@ test("bono de PX por característica principal", () => {
   assert.equal(xpBonusPct(sys(16), "osr"), 10);
   assert.equal(xpBonusPct(sys(18), "d20"), 0);
 });
+const { arrangeScores } = await import("../module/macros.mjs");
+test("reparto de características del asistente", () => {
+  const a = arrangeScores([8, 15, 11, 17, 9, 12], "best", ["fue"]);
+  assert.equal(a.fue, 17); assert.equal(a.con, 15); assert.equal(Object.keys(a).length, 6);
+  const o = arrangeScores([8, 15, 11, 17, 9, 12], "order");
+  assert.equal(o.fue, 8); assert.equal(o.car, 12);
+});

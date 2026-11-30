@@ -25,7 +25,7 @@
           <span><i class="gi gi-hp"></i> <input type="number" name="system.hp.value" value="{{system.hp.value}}"> / <input type="number" name="system.hp.max" value="{{system.hp.max}}"> {{localize "MARCA.HP"}}</span>
           {{#if (eq system.status "down")}}<em class="status">{{localize "MARCA.Unconscious"}}</em>{{/if}}{{#if (eq system.status "dead")}}<em class="status">{{localize "MARCA.Dead"}}</em>{{/if}}</div>
       </div>
-      <div class="hp-tools"><a data-action="addXP" title="{{localize 'MARCA.XPGain'}}{{#if system.xpBonus}} (+{{system.xpBonus}} %){{/if}}"><i class="fa-solid fa-star-half-stroke"></i></a><a data-action="initialHP" title="{{localize 'MARCA.InitialHP'}}"><i class="gi gi-initial-hp"></i></a>
+      <div class="hp-tools"><a data-action="wizard" title="{{localize 'MARCA.Wizard'}}"><i class="fa-solid fa-wand-magic-sparkles"></i></a><a data-action="addXP" title="{{localize 'MARCA.XPGain'}}{{#if system.xpBonus}} (+{{system.xpBonus}} %){{/if}}"><i class="fa-solid fa-star-half-stroke"></i></a><a data-action="initialHP" title="{{localize 'MARCA.InitialHP'}}"><i class="gi gi-initial-hp"></i></a>
         <a data-action="levelUp" title="{{localize 'MARCA.LevelUp'}}"><i class="gi gi-levelup"></i></a></div>
     </div>
   </div>

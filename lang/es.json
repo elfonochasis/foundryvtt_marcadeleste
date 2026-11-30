@@ -386,5 +386,12 @@
  "MARCA.XPAmount": "Puntos de experiencia",
  "MARCA.XP": "PX",
  "MARCA.CanLevelUp": "¡Puede subir de nivel!",
- "MARCA.CanLevelUpName": "{name} ya puede subir de nivel."
+ "MARCA.CanLevelUpName": "{name} ya puede subir de nivel.",
+ "MARCA.Wizard": "Asistente de creación",
+ "MARCA.WizardMethod": "Características",
+ "MARCA.Wiz.3d6order": "3d6 por orden",
+ "MARCA.Wiz.3d6best": "3d6 y asignar lo mejor a la clase",
+ "MARCA.Wiz.4d6best": "4d6 (descarta el más bajo) y asignar",
+ "MARCA.WizardMoney": "Dinero inicial (3d6×10 MO)",
+ "MARCA.WizardGo": "Crear personaje"
 }

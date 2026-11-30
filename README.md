@@ -35,6 +35,7 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 - **Modificadores guardados** del personaje (pestaña Combate), p. ej. «+2 contra veneno», que aparecen como casillas al tirar.
 - **Inventario**: búsqueda, favoritos (aparecen primero), contenedores (mochilas) y dividir pilas; pagar ya devuelve el cambio automáticamente.
 - **Experiencia**: botón «Ganar experiencia» (con bono +5 %/+10 % por característica principal en Aventuras) y aviso cuando el personaje puede subir de nivel.
+- **Asistente de creación** (varita en la cabecera de la ficha): tira características (3d6 / 4d6), las asigna según la clase, elige clase y especie, PG iniciales y dinero.
 
 ## Publicación (GitHub Actions)
 Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.

@@ -304,3 +304,42 @@ export async function useItem(uuid) {
   if (item.type === "consumable") return consume(item.actor, item);
   return item.sheet.render(true);
 }
+
+/* Asistente de creación de personaje: tira características, elige clase y especie, PG y dinero inicial */
+const ABIL = ["fue", "des", "con", "int", "sab", "car"];
+const ROLL_METHODS = { "3d6": "3d6", "4d6": "4d6kh3" };
+/** Reparte los seis valores: «orden» tal cual salen; «mejor» asigna de mayor a menor según la prioridad de la clase. */
+export function arrangeScores(values, method, primary = []) {
+  if (method === "order") return Object.fromEntries(ABIL.map((k, i) => [k, values[i]]));
+  const sorted = [...values].sort((a, b) => b - a);
+  const prio = [...new Set([...primary, "con", "des", "sab", "int", "car", "fue"])].filter(k => ABIL.includes(k));
+  return Object.fromEntries(prio.map((k, i) => [k, sorted[i]]));
+}
+export async function createWizard(actor) {
+  const classes = await gatherChoices("class"), species = CONFIG.MARCA.variant.engine === "d20" ? await gatherChoices("species") : [];
+  if (!classes.length) return ui.notifications.warn(L("MARCA.NoChoices"));
+  const opt = l => l.map(c => `<option value="${c.uuid}">${c.name}</option>`).join("");
+  const res = await Dialog().prompt({ window: { title: L("MARCA.Wizard") }, rejectClose: false, content: `
+    <div class="form-group"><label>${L("MARCA.WizardMethod")}</label><select name="m">
+      <option value="3d6:order">${L("MARCA.Wiz.3d6order")}</option><option value="3d6:best">${L("MARCA.Wiz.3d6best")}</option>
+      <option value="4d6:best">${L("MARCA.Wiz.4d6best")}</option></select></div>
+    <div class="form-group"><label>${L("MARCA.Slot.class1")}</label><select name="c">${opt(classes)}</select></div>
+    ${species.length ? `<div class="form-group"><label>${L("MARCA.Slot.species")}</label><select name="s">${opt(species)}</select></div>` : ""}
+    <div class="form-group"><label>${L("MARCA.WizardMoney")}</label><input type="checkbox" name="g" checked></div>`,
+    ok: { label: L("MARCA.WizardGo"), callback: (e, b) => { const f = b.form.elements; return { m: f.m.value, c: f.c.value, s: f.s?.value, g: f.g.checked }; } } });
+  if (!res) return;
+  const [dice, how] = res.m.split(":"), vals = [];
+  for (let i = 0; i < 6; i++) vals.push((await new Roll(ROLL_METHODS[dice]).evaluate()).total);
+  const cls = await fromUuid(res.c), primary = (cls.system.primaryAbility ?? "").toLowerCase().split(/[^a-z]+/).filter(Boolean);
+  const scores = arrangeScores(vals, how, primary);
+  await actor.update(Object.fromEntries(ABIL.map(k => [`system.abilities.${k}.value`, scores[k]])));
+  await assignItem(actor, cls);
+  if (res.s) await assignItem(actor, await fromUuid(res.s));
+  await initialHP(actor);
+  let money = "";
+  if (res.g) {
+    const r = await new Roll("3d6 * 10").evaluate();
+    await actor.update({ "system.money.oro": (actor.system.money.oro ?? 0) + r.total }); money = `${r.total} ${actor.coinDefs.find(c => c.key === "oro")?.short ?? ""}`;
+  }
+  return card({ actor, title: L("MARCA.Wizard"), subtitle: cls.name, icon: ICONS.level, rows: [...ABIL.map(k => [L("MARCA.Abilities." + k), scores[k]]), ...(money ? [[L("MARCA.WizardMoney"), money]] : [])] });
+}
