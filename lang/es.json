@@ -462,7 +462,7 @@
  "MARCA.Settings.numberTokens.name": "Numerar monstruos duplicados",
  "MARCA.Settings.numberTokens.hint": "Añade un número al nombre de cada token repetido.",
  "MARCA.Settings.tokenDefaults.name": "Ajustes de token por defecto",
- "MARCA.Settings.tokenDefaults.hint": "Barra de PG, disposición y nombre visible al crear actores.",
+ "MARCA.Settings.tokenDefaults.hint": "Barra de PG, disposición y nombre visible al crear actores; anillo de color y tamaño según la criatura en los tokens que no tienen imagen propia.",
  "MARCA.Settings.nightVision.name": "Infravisión en los tokens",
  "MARCA.Settings.nightVision.hint": "Los tokens con el rasgo Infravisión ven en la oscuridad con el alcance que indica el manual (30 m en Aventuras; 18 m en Crónicas, salvo que el rasgo diga otro).",
  "MARCA.Settings.wanderingEvery.name": "Recordatorio de monstruos errantes",
@@ -496,5 +496,14 @@
  "MARCA.Journal": "Diario",
  "MARCA.AddJournal": "Nueva entrada",
  "MARCA.JournalSearch": "Buscar por título, etiqueta o texto…",
- "MARCA.Tags": "Etiquetas"
+ "MARCA.Tags": "Etiquetas",
+ "MARCA.Chat.TargetName": "Objetivo",
+ "MARCA.Settings.autoDamage.name": "Daño automático al objetivo",
+ "MARCA.Settings.autoDamage.hint": "Al tirar el daño de un arma con un objetivo marcado se descuenta directamente de sus PG (si el ataque no ha fallado). Si el jugador no es propietario, lo aplica el Director conectado.",
+ "MARCA.ExtraMod": "Modificador adicional",
+ "MARCA.Expand": "Mostrar / ocultar descripción",
+ "MARCA.Objects": "objetos",
+ "MARCA.Eject": "Sacar del contenedor",
+ "MARCA.NoDescription": "Sin descripción.",
+ "MARCA.ContainerLoop": "Un contenedor no puede guardarse dentro de su propio contenido."
 }

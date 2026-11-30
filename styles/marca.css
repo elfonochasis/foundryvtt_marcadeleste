@@ -376,3 +376,9 @@ body.marca-estelar { --m-ink:#d6f1ff; --m-ink-soft:#8fb7cc; --m-parch:#0f1a2b; -
 .marca.toolkit .tk-row input[type=number] { width:70px; }
 
 .marca .spell-level.drag-over { outline:2px dashed var(--m-accent-2); }
+
+.marca ul.items li { flex-wrap:wrap; }
+.marca ul.items li .item-desc { display:none; flex-basis:100%; padding:4px 8px 4px 40px; font-size:.9rem; border-top:1px dashed var(--m-line); color:var(--m-ink); }
+.marca ul.items li.open .item-desc { display:block; }
+.marca ul.items li .chev { transition:transform .15s; } .marca ul.items li.open .chev { transform:rotate(90deg); }
+.marca ul.items li.depth1 { margin-left:18px; } .marca ul.items li.depth2 { margin-left:36px; } .marca ul.items li.depth3 { margin-left:54px; }

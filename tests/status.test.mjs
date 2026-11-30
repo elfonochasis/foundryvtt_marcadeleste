@@ -85,3 +85,18 @@ test("Aventuras: CA ascendente es 19 − CA descendente y no cambia la tirada", 
   assert.equal(a.system.ac.value, 9); assert.equal(a.system.acShown, 10); assert.equal(a.system.ascAC, true);
   settings.acMode = "desc"; const b = mk("aventuras"); assert.equal(b.system.acShown, 9); delete settings.acMode;
 });
+
+test("daño automático al objetivo, salvo tras un fallo", async () => {
+  settings.autoDamage = true;
+  const hits = [];
+  const run = async (mode, atk, ac) => {
+    settings.attackFlow = mode; messages.length = 0; queue.dice.length = 0; queue.dice.push(atk, 5); hits.length = 0;
+    const a = mk("aventuras"); target(ac);
+    globalThis.__target.actor.isOwner = true; globalThis.__target.actor.applyDamage = async n => { hits.push(n); };
+    await osr.rollAttack(a, sword); return hits.length;
+  };
+  assert.equal(await run("always", 18, 5), 1);     // impacta: se descuenta
+  assert.equal(await run("always", 2, 5), 0);      // falla: no se descuenta aunque se tire el daño
+  settings.autoDamage = false; assert.equal(await run("always", 18, 5), 0);
+  delete settings.attackFlow; delete settings.autoDamage;
+});

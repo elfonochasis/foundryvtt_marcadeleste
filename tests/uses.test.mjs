@@ -59,3 +59,11 @@ test("maniobras de Crónicas", () => {
   assert.equal(grappleDC({ fuePrimary: true, ba: 2, sizeDiff: 0 }), 20);
   assert.equal(grappleDC({ fuePrimary: false, ba: 0, sizeDiff: 2 }), 8);  // halfling apresado por un trol: −4 a su CA
 });
+test("tamaño de token según la criatura", () => {
+  assert.deepEqual(man.tokenSizeFor("Grande"), { dim: 2, scale: 1 });
+  assert.deepEqual(man.tokenSizeFor("Pequeño"), { dim: 1, scale: 0.8 });
+  assert.deepEqual(man.tokenSizeFor("Pequeña"), { dim: 1, scale: 0.8 });
+  assert.deepEqual(man.tokenSizeFor("Enorme"), { dim: 3, scale: 1 });
+  assert.deepEqual(man.tokenSizeFor("Mediano"), { dim: 1, scale: 1 });
+  assert.deepEqual(man.tokenSizeFor("Especial"), { dim: 1, scale: 1 });
+});

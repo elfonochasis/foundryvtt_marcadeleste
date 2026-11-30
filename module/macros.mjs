@@ -1,4 +1,5 @@
-import { rowFor, askNumber } from "./rules.mjs";
+import { rowFor, askNumber, extraMod } from "./rules.mjs";
+import { currentTargets } from "./damage.mjs";
 import { usesUpdate } from "./uses.mjs";
 import { restHealFormula, startingMoney } from "./manual.mjs";
 const opt = k => game.settings.get("marca-del-este", k);
@@ -22,11 +23,12 @@ export async function castSpell(actor, item) {
   const sv = saveButton(item), buttons = [];
   let r = null;
   if (s.formula) {
-    r = await new Roll(s.formula, actor.getRollData()).evaluate();
+    const xm = await extraMod(item.name); if (xm === null) return;
+    r = await new Roll(xm ? `${s.formula} + ${xm}` : s.formula, actor.getRollData()).evaluate();
     if (/cura|sana|restaur/i.test(item.name)) { const hb = healButton(r.total); if (hb) buttons.push(hb); } else buttons.push(...damageButtons(r.total));
   }
   if (sv) buttons.push(sv);
-  return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows, body: s.description, buttons });
+  return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows, body: s.description, buttons, targets: currentTargets() });
 }
 /** Concede PX; avisa si ya puede subir de nivel */
 export async function awardXP(actor, amount, { silent = false } = {}) {
@@ -94,7 +96,8 @@ export async function consume(actor, item) {
     await item.update({ "system.quantity": s.quantity - 1 });
   }
   if (s.formula) {
-    const r = await new Roll(s.formula, actor.getRollData()).evaluate();
+    const xm = await extraMod(item.name); if (xm === null) return;
+    const r = await new Roll(xm ? `${s.formula} + ${xm}` : s.formula, actor.getRollData()).evaluate();
     await card({ actor, item, title: item.name, subtitle: s.heals ? L("MARCA.Healing") : L("MARCA.Chat.Use"), icon: s.heals ? ICONS.heal : ICONS.item, roll: r,
       body: s.heals ? `<em>${L("MARCA.Chat.Healed")}</em>` : "" });
     if (s.heals) await actor.applyHealing(r.total);

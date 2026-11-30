@@ -11,11 +11,29 @@ const itemOf = (sheet, el) => sheet.document.items.get(el.closest("[data-item-id
 
 
 /* Posturas y condiciones: botones de la hoja (la lista completa está en el HUD del token) */
-/** Favoritos primero y contenidos junto a su contenedor; añade `inName` con el nombre del contenedor */
+/** ¿`id` está dentro de `ancestor` (directa o indirectamente)? Evita ciclos de contenedores. */
+export function insideContainer(actor, id, ancestor) {
+  const seen = new Set();
+  for (let c = actor.items.get(id)?.system.container; c && !seen.has(c); c = actor.items.get(c)?.system.container) { if (c === ancestor) return true; seen.add(c); }
+  return false;
+}
+/** Favoritos primero; el contenido de cada contenedor aparece justo debajo, sangrado, con el resumen de su carga. */
 function arrange(actor, list) {
-  const name = id => actor.items.get(id)?.name ?? "";
-  list.forEach(r => { r.inName = r.system.container ? name(r.system.container) : ""; r.fav = !!r.system.favorite; });
-  return list.sort((a, b) => (b.fav - a.fav) || a.inName.localeCompare(b.inName) || 0);
+  const byId = new Map(list.map(r => [r.id, r])), kids = new Map(), roots = [];
+  for (const r of list) {
+    const c = r.system.container;
+    r.fav = !!r.system.favorite; r.depth = 0;
+    r.inName = c && !byId.has(c) ? (actor.items.get(c)?.name ?? "") : "";   // contenedor en otra lista: se indica con su nombre
+    if (c && byId.has(c) && c !== r.id && !insideContainer(actor, c, r.id)) { if (!kids.has(c)) kids.set(c, []); kids.get(c).push(r); } else roots.push(r);
+    if (r.system.isContainer) {
+      const inside = actor.items.filter(i => i.system.container === r.id);
+      r.contents = inside.length; r.contentsLoad = Math.round(inside.reduce((t, i) => t + (CONFIG.MARCA.variant.engine === "d20" ? i.system.ve : i.system.weight) * i.system.quantity, 0) * 100) / 100;
+    }
+  }
+  const out = [], cmp = (x, y) => (y.fav - x.fav);
+  const walk = (r, d) => { r.depth = d; out.push(r); for (const k of (kids.get(r.id) ?? []).sort(cmp)) walk(k, d + 1); };
+  roots.sort(cmp).forEach(r => walk(r, 0));
+  return out;
 }
 function stanceList(actor) {
   const d20 = CONFIG.MARCA.variant.engine === "d20", ids = d20 ? ["defensiva", "apuntando"] : ["carga", "apuntando"];
@@ -48,6 +66,11 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       delJournal: function (e, t) { return M.deleteJournal(this.document, Number(t.dataset.index)); },
       wizard: function () { return M.createWizard(this.document); },
       addXP: function () { return M.xpDialog(this.document); },
+      toggleItem: function (e, t) {
+        const li = t.closest("li"), id = li.dataset.itemId; this._openItems ??= new Set();
+        li.classList.toggle("open") ? this._openItems.add(id) : this._openItems.delete(id);
+      },
+      ejectItem: function (e, t) { return itemOf(this, t).update({ "system.container": "" }); },
       toggleFav: function (e, t) { const i = itemOf(this, t); return i.update({ "system.favorite": !i.system.favorite }); },
       splitStack: function (e, t) { return M.splitStack(this.document, itemOf(this, t)); },
       onlyFavs: function () { this._onlyFavs = !this._onlyFavs; this._applyFilter(); },
@@ -154,6 +177,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       permissions: { dragstart: () => this.isEditable, drop: () => this.isEditable },
       callbacks: { dragstart: this._onDragStart.bind(this), drop: this._onDrop.bind(this) } });
     this._marcaDD.bind(this.element);
+    this.element.querySelectorAll("ul.items li[data-item-id]").forEach(li => li.classList.toggle("open", !!this._openItems?.has(li.dataset.itemId)));
     const js = this.element.querySelector("input.journal-search");
     if (js) js.addEventListener("input", () => this.element.querySelectorAll(".journal-entry").forEach(e => { e.style.display = !js.value || e.dataset.text.toLowerCase().includes(js.value.toLowerCase()) ? "" : "none"; }));
     const q = this.element.querySelector("input.inv-search");
@@ -182,6 +206,13 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       if (zone) {
         if (Number(zone.dataset.level) !== item.system.level) return ui.notifications.warn(L("MARCA.WrongSpellLevel"));
         return M.memorize(this.document, item, 1);
+      }
+    }
+    if (item?.parent === this.document && item.system?.quantity !== undefined) {   // arrastrar un objeto sobre un contenedor lo guarda dentro
+      const li = event.target.closest?.("li[data-item-id]"), box = li && this.document.items.get(li.dataset.itemId);
+      if (box?.system.isContainer && box.id !== item.id) {
+        if (insideContainer(this.document, box.id, item.id)) return ui.notifications.warn(L("MARCA.ContainerLoop"));
+        return item.update({ "system.container": box.id });
       }
     }
     if (!item || item.parent === this.document) return;

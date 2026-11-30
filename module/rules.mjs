@@ -2,6 +2,7 @@
 const L = k => game.i18n.localize(k);
 const sgn = n => (n >= 0 ? `+${n}` : `${n}`);
 import { card, ICONS, damageButtons } from "./chat.mjs";
+import { currentTargets, noteAttack, autoApply } from "./damage.mjs";
 import { attackModifiers, acStance, consumeAim } from "./status.mjs";
 const band = v => (v <= 3 ? 0 : v <= 5 ? 1 : v <= 8 ? 2 : v <= 12 ? 3 : v <= 15 ? 4 : v <= 17 ? 5 : 6);
 const BX = [-3, -2, -1, 0, 1, 2, 3];
@@ -79,12 +80,20 @@ const ascAC = () => CONFIG.MARCA.variant.engine === "osr" && opt("acMode", "desc
 const acShow = v => (v === undefined ? v : ascAC() ? 19 - v : v);
 /** Flujo del ataque con arma: "attackOnly" (solo ataque), "onHit" (daño solo si impacta), "always" (ataque y daño siempre). */
 async function followUp(engine, actor, item, msg, hit) {
+  noteAttack(actor, hit);
   const mode = opt("attackFlow", "attackOnly");
   if (mode === "always" || (mode === "onHit" && hit === true)) await engine.rollDamage(actor, item);
   else if (mode === "onHit" && hit === undefined) ui.notifications.info(L("MARCA.NoTargetDamage"));
   return msg;
 }
 const targetActor = () => game.user.targets.first()?.actor;
+/* Mayús + clic en cualquier tirada: pide un modificador adicional */
+let shiftAt = 0;
+export const markShift = () => { shiftAt = Date.now(); };
+export const takeShift = () => { const ok = Date.now() - shiftAt < 1500; shiftAt = 0; return ok; };
+/** 0 si no se pulsó Mayús; el número escrito si se pulsó; null si se cancela */
+export async function extraMod(title) { return takeShift() ? await askNumber(title, L("MARCA.ExtraMod"), 0) : 0; }
+const extraRow = x => (x ? [[L("MARCA.ExtraMod"), (x < 0 ? "−" : "+") + Math.abs(x)]] : []);
 const targetAC = () => targetActor()?.system.ac?.value;
 const hitTxt = ok => (ok ? L("MARCA.Hit") : L("MARCA.Miss"));
 
@@ -158,6 +167,8 @@ export const osr = {
         content: `<div class="marca-circ">${sitRows(sit)}</div>`, ok: { label: L("MARCA.Roll"), callback: (ev, btn) => sitPick(sit, btn.form.elements) } });
       if (!pick) return; extra = pick.total; notes = pick.notes;
     }
+    const xm = await extraMod(L("MARCA.Saves." + key)); if (xm === null) return;
+    extra += xm;
     const roll = await new Roll("1d20 + @m + @e + @x", { m: magic, e: s.saveBonus, x: extra }).evaluate();
     const ok = roll.total >= target;
     return card({ actor, title: L("MARCA.Saves." + key), subtitle: L("MARCA.Chat.SaveOSR"), icon: ICONS.save, roll,
@@ -165,6 +176,7 @@ export const osr = {
       outcome: { type: ok ? "success" : "fail", label: ok ? L("MARCA.Success") : L("MARCA.Failure") } });
   },
   async rollAttack(actor, item, { ask } = {}) {
+    takeShift();
     const s = actor.system, w = item.system, A = s.abilities;
     let circ = 0, useDex = false, notes = [];
     if (ask) { const r = await circDialog(item.name, "osr", situational(actor, "attack")); if (!r) return; ({ circ, useDex, notes } = r); }
@@ -176,15 +188,19 @@ export const osr = {
     const hit = (crit && nat === 20) || (!(crit && nat === 1) && ac !== undefined && roll.total >= s.thac0Eff - ac);
     const outcome = crit && nat === 20 ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
       : ac !== undefined ? { type: hit ? "success" : "fail", label: hitTxt(hit) } : { type: "info", label: `${L("MARCA.HitsAC")} ${Math.max(hitAC, s.thac0Eff - 20)}` };
-    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll,
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll, targets: currentTargets(),
       rows: [ascAC() ? ["BA", sgn(19 - s.thac0Eff)] : ["THAC0", s.thac0Eff], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), acShow(ac)], ["Tirada mínima", s.thac0Eff - ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
     return followUp(osr, actor, item, msg, crit && nat === 20 ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
   },
   async rollDamage(actor, item) {
     const mod = item.system.ranged ? 0 : actor.system.abilities.fue.mod;
-    const roll = await new Roll(`max(1, ${item.system.damage} + @m + @b)`, { m: mod, b: item.system.bonus }).evaluate();
-    return card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll,
+    const xm = await extraMod(item.name); if (xm === null) return;
+    const roll = await new Roll(`max(1, ${item.system.damage} + @m + @b + @x)`, { m: mod, b: item.system.bonus, x: xm }).evaluate();
+    const targets = currentTargets();
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: extraRow(xm),
       buttons: damageButtons(roll.total) });
+    await autoApply(actor, roll.total);
+    return msg;
   }
 };
 
@@ -248,6 +264,7 @@ export const d20 = {
   rollAbility(actor, key) { return this.roll(actor, key, "check"); },
   rollSave(actor, key) { return this.roll(actor, key, "save"); },
   async rollAttack(actor, item, { ask } = {}) {
+    takeShift();
     const s = actor.system, w = item.system;
     let circ = 0, useDex = false, notes = [];
     if (ask) { const r = await circDialog(item.name, "d20", situational(actor, "attack")); if (!r) return; ({ circ, useDex, notes } = r); }
@@ -260,15 +277,19 @@ export const d20 = {
     const hit = (crit && nat === 20) || (!(crit && nat === 1) && ac !== undefined && roll.total >= ac);
     const outcome = crit && nat === 20 ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
       : ac !== undefined ? { type: hit ? "success" : "fail", label: hitTxt(hit) } : { type: "info", label: L("MARCA.NoTarget") };
-    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll,
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll, targets: currentTargets(),
       rows: [["BA", sgn(s.ba + s.attackBonus)], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
     return followUp(d20, actor, item, msg, crit && nat === 20 ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
   },
   async rollDamage(actor, item) {
     const w = item.system, useStr = !w.ranged || w.thrown;
-    const roll = await new Roll(`${w.damage} + @m + @b`, { m: useStr ? actor.system.abilities.fue.mod : 0, b: w.bonus }).evaluate();
-    return card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll,
+    const xm = await extraMod(item.name); if (xm === null) return;
+    const roll = await new Roll(`${w.damage} + @m + @b + @x`, { m: useStr ? actor.system.abilities.fue.mod : 0, b: w.bonus, x: xm }).evaluate();
+    const targets = currentTargets();
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: extraRow(xm),
       buttons: damageButtons(roll.total) });
+    await autoApply(actor, roll.total);
+    return msg;
   }
 };
 export const ENGINES = { osr, d20 };

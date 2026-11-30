@@ -22,3 +22,15 @@ export function infravisionRange(items, engine) {
   const m = String(f.system?.description ?? "").replace(/<[^>]+>/g, " ").match(/infravisi[oó]n[^.]{0,60}?(\d+)\s*(?:m\b|metros)/i);
   return m ? Number(m[1]) : engine === "osr" ? 30 : 18;
 }
+
+/** Tamaño de token a partir del tamaño de la criatura (texto libre del bestiario): Grande 2×2, Enorme 3×3, Colosal 4×4, Pequeño 1×1 reducido. */
+export function tokenSizeFor(text = "") {
+  const t = String(text).toLowerCase();
+  if (/colosal/.test(t)) return { dim: 4, scale: 1 };
+  if (/enorm|gigante/.test(t)) return { dim: 3, scale: 1 };
+  if (/grande/.test(t)) return { dim: 2, scale: 1 };
+  if (/peque/.test(t)) return { dim: 1, scale: 0.8 };
+  return { dim: 1, scale: 1 };
+}
+/** Color del anillo del token según la función del actor */
+export const RING_COLORS = { character: "#2b6cb0", npc: "#a31515", hireling: "#b7791f", companion: "#2f855a", mount: "#2c7a7b" };

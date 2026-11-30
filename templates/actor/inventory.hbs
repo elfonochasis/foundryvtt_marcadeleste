@@ -15,24 +15,26 @@
   <h3 class="ribbon"><span>{{localize "MARCA.Gear"}}</span></h3>
   <ul class="items">
     {{#each gear}}
-    <li data-item-id="{{id}}" draggable="true" class="{{#if fav}}fav{{/if}}"><a data-action="toggleFav" class="favstar {{#if fav}}on{{/if}}" title="{{localize 'MARCA.Favorite'}}"><i class="fa-solid fa-star"></i></a><img src="{{img}}" alt="">
-      <span class="n">{{name}}{{#if inName}}<small>↳ {{inName}}</small>{{/if}}{{#if system.isContainer}}<small>{{localize "MARCA.Container"}}</small>{{/if}}{{#if system.equipped}}<small>{{localize "MARCA.Equipped"}}</small>{{/if}}</span>
+    <li data-item-id="{{id}}" draggable="true" class="depth{{depth}} {{#if fav}}fav{{/if}}"><a data-action="toggleItem" class="chev" title="{{localize 'MARCA.Expand'}}"><i class="fa-solid fa-chevron-right"></i></a><a data-action="toggleFav" class="favstar {{#if fav}}on{{/if}}" title="{{localize 'MARCA.Favorite'}}"><i class="fa-solid fa-star"></i></a><img src="{{img}}" alt="">
+      <span class="n">{{name}}{{#if inName}}<small>↳ {{inName}}</small>{{/if}}{{#if system.isContainer}}<small>{{localize "MARCA.Container"}} · {{contents}} {{localize "MARCA.Objects"}} · {{contentsLoad}} {{../unit}}</small>{{/if}}{{#if system.equipped}}<small>{{localize "MARCA.Equipped"}}</small>{{/if}}</span>
       <span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a><a data-action="splitStack" title="{{localize 'MARCA.Split'}}"><i class="fa-solid fa-code-branch"></i></a></span>
       <span class="tag load">{{load}} {{../unit}}</span>
       {{#if (or system.acBonus system.saveBonus)}}<a data-action="itemEquip" class="{{#if system.equipped}}on{{/if}}" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-ring"></i></a>{{/if}}
-      <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+      {{#if system.container}}<a data-action="ejectItem" title="{{localize 'MARCA.Eject'}}"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>{{/if}}<a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>
+      <div class="item-desc">{{#if system.description}}{{{system.description}}}{{else}}<em>{{localize "MARCA.NoDescription"}}</em>{{/if}}</div></li>
     {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
   </ul>
   <h3 class="ribbon"><span>{{localize "MARCA.Consumables"}}</span></h3>
   <ul class="items">
     {{#each consumables}}
-    <li data-item-id="{{id}}" draggable="true" class="{{#if fav}}fav{{/if}}"><a data-action="toggleFav" class="favstar {{#if fav}}on{{/if}}" title="{{localize 'MARCA.Favorite'}}"><i class="fa-solid fa-star"></i></a><img src="{{img}}" alt="">
+    <li data-item-id="{{id}}" draggable="true" class="depth{{depth}} {{#if fav}}fav{{/if}}"><a data-action="toggleItem" class="chev" title="{{localize 'MARCA.Expand'}}"><i class="fa-solid fa-chevron-right"></i></a><a data-action="toggleFav" class="favstar {{#if fav}}on{{/if}}" title="{{localize 'MARCA.Favorite'}}"><i class="fa-solid fa-star"></i></a><img src="{{img}}" alt="">
       <span class="n">{{name}}{{#if system.formula}}<small>{{system.formula}}</small>{{/if}}</span>
       {{#if system.charges.enabled}}<span class="tag charges"><i class="fa-solid fa-bolt"></i> {{system.charges.value}}/{{system.charges.max}}</span>
       {{else}}<span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a></span>{{/if}}
       <span class="tag load">{{load}} {{../unit}}</span>
       <a data-action="consume" title="{{localize 'MARCA.Use'}}"><i class="gi gi-item"></i></a>
-      <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
+      {{#if system.container}}<a data-action="ejectItem" title="{{localize 'MARCA.Eject'}}"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>{{/if}}<a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>
+      <div class="item-desc">{{#if system.description}}{{{system.description}}}{{else}}<em>{{localize "MARCA.NoDescription"}}</em>{{/if}}</div></li>
     {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
   </ul>
 </section>

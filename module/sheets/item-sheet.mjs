@@ -4,6 +4,7 @@ const { ItemSheetV2 } = foundry.applications.sheets;
 const TE = () => foundry.applications.ux.TextEditor.implementation;
 const L = k => game.i18n.localize(k);
 
+import { insideContainer } from "./actor-sheets.mjs";
 export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "item"], position: { width: 640, height: 640 }, window: { resizable: true }, form: { submitOnChange: true },
@@ -33,7 +34,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     return Object.assign(ctx, {
       item: this.document, system: sys, type: t, editable: this.isEditable, typeLabel: L(`TYPES.Item.${t}`), isD20: M.variant.engine === "d20",
       isFeature: t === "feature",
-      containerChoices: this.document.parent ? Object.fromEntries([["", "—"], ...this.document.parent.items.filter(i => i.system.isContainer && i.id !== this.document.id).map(i => [i.id, i.name])]) : null,
+      containerChoices: this.document.parent ? Object.fromEntries([["", "—"], ...this.document.parent.items.filter(i => i.system.isContainer && i.id !== this.document.id && !insideContainer(this.document.parent, i.id, this.document.id)).map(i => [i.id, i.name])]) : null,
       usesChoices: { "": game.i18n.localize("MARCA.UsesNone"), day: game.i18n.localize("MARCA.PerDay"), encounter: game.i18n.localize("MARCA.PerEncounter") },
       isPhysical: ["weapon", "armor", "equipment", "consumable"].includes(t),
       isWeapon: t === "weapon", isArmor: t === "armor", isEquipment: t === "equipment", isConsumable: t === "consumable",

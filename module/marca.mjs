@@ -8,7 +8,9 @@ import { registerChatHooks } from "./chat.mjs";
 import { AventurasSheet, CronicasSheet, ClasicosSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
 import { registerStatuses, registerStatusHooks } from "./status.mjs";
 import { MarcaCombat } from "./combat.mjs";
-import { infravisionRange } from "./manual.mjs";
+import { infravisionRange, tokenSizeFor, RING_COLORS } from "./manual.mjs";
+import { registerSocket } from "./damage.mjs";
+import { markShift } from "./rules.mjs";
 import { openToolkit } from "./toolkit.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 const ID = "marca-del-este";
@@ -33,7 +35,7 @@ Hooks.once("init", () => {
     default: MARCA.variants[game.settings.get(ID, "variant")]?.engine === "osr" ? "side" : "individual",
     choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
   flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
-  flag("monsterHP"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
+  flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
   game.settings.register(ID, "wanderingEvery", { name: "MARCA.Settings.wanderingEvery.name", hint: "MARCA.Settings.wanderingEvery.hint", scope: "world", config: true, type: Number, default: 0 });
   game.settings.register(ID, "lastVersion", { scope: "world", config: false, type: String, default: "" });
   const key = game.settings.get(ID, "variant");
@@ -93,6 +95,11 @@ Hooks.once("ready", async () => {
   }
 });
 
+Hooks.on("preDeleteItem", item => {   // al borrar un contenedor su contenido queda suelto
+  const a = item.parent; if (!a || !item.system?.isContainer) return;
+  const ups = a.items.filter(i => i.system.container === item.id).map(i => ({ _id: i.id, "system.container": "" }));
+  if (ups.length) a.updateEmbeddedDocuments("Item", ups);
+});
 Hooks.on("deleteItem", (item, opts, userId) => {   // al quitar una clase o especie, se quitan los rasgos que concedió
   if (userId === game.user.id && item.parent && ["class", "species"].includes(item.type)) macros.removeGranted(item.parent, item.id);
 });
@@ -134,6 +141,16 @@ Hooks.on("preCreateActor", actor => {
 });
 Hooks.on("preCreateToken", (token) => {
   if (!game.user.isGM) return;
+  if (game.settings.get(ID, "tokenDefaults") && token.actor) {
+    const a = token.actor, role = a.type === "npc" && a.system.role ? a.system.role : a.type;
+    // Tamaño según la criatura (solo si el token está sin personalizar)
+    const sz = tokenSizeFor(a.type === "npc" ? a.system.size : a.system.speciesItem?.system.size);
+    if (token.width === 1 && token.height === 1 && (sz.dim > 1 || sz.scale !== 1)) token.updateSource({ width: sz.dim, height: sz.dim, "texture.scaleX": sz.scale, "texture.scaleY": sz.scale });
+    // Anillo distintivo para los tokens sin imagen propia (usan el icono por defecto)
+    const src = token.texture?.src ?? "";
+    if (!src || src.startsWith("icons/svg/") || src.includes("/marca-del-este/icons/"))
+      token.updateSource({ ring: { enabled: true, colors: { ring: RING_COLORS[role] ?? RING_COLORS.npc, background: "#1a1a1a" } } });
+  }
   const range = game.settings.get(ID, "nightVision") ? infravisionRange(token.actor?.items ?? [], CONFIG.MARCA.variant.engine) : 0;
   if (range) token.updateSource({ sight: { enabled: true, visionMode: "darkvision", range } });
   const actor = token.actor; if (!actor || actor.type !== "npc" || token.actorLink) return;
@@ -152,6 +169,8 @@ registerStatusHooks();
 
 /* Migraciones y registro de cambios al actualizar el sistema */
 Hooks.once("ready", async () => {
+  registerSocket();
+  document.addEventListener("click", ev => { if (ev.shiftKey) markShift(); }, true);
   if (!game.user.isGM) return;
   const cur = game.system.version, last = game.settings.get(ID, "lastVersion");
   if (last === cur) return;

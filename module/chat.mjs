@@ -1,4 +1,5 @@
 /* Tarjetas de chat con el estilo de la hoja y del juego activo */
+import { resolveTargets, applyTo } from "./damage.mjs";
 const L = k => game.i18n.localize(k);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const sgn = n => (n < 0 ? "−" : "+") + Math.abs(n);
@@ -37,7 +38,9 @@ export function buildCard({ actor, item, title, subtitle, icon = ICONS.note, rol
 /* Crea el mensaje; si hay tirada, la adjunta para que Dice So Nice la anime */
 export function card(opts) {
   const { actor, roll } = opts;
-  const data = { content: buildCard(opts), flags: { "marca-del-este": { theme: CONFIG.MARCA.variant.theme, outcome: opts.outcome?.type ?? null } } };
+  const tg = (opts.targets ?? []).filter(t => t.actor);
+  if (tg.length) opts = { ...opts, rows: [[L("MARCA.Chat.TargetName"), tg.map(t => t.name).join(", ")], ...(opts.rows ?? [])] };
+  const data = { content: buildCard(opts), flags: { "marca-del-este": { theme: CONFIG.MARCA.variant.theme, outcome: opts.outcome?.type ?? null, targets: tg.map(t => t.document?.uuid).filter(Boolean) } } };
   if (CONFIG.MARCA.rollMode && ChatMessage.applyRollMode) ChatMessage.applyRollMode(data, CONFIG.MARCA.rollMode);
   if (actor) data.speaker = ChatMessage.getSpeaker({ actor });
   if (roll) { data.rolls = [roll]; data.sound = CONFIG.sounds.dice; }
@@ -78,15 +81,11 @@ export function registerChatHooks() {
         b.disabled = true;
         return actor.update({ "system.hp.value": Number(b.dataset.hp) });
       }
-      const tokens = canvas.tokens?.controlled.length ? canvas.tokens.controlled : [...game.user.targets];
-      if (!tokens.length) return ui.notifications.warn(L("MARCA.Chat.NoTargets"));
-      for (const t of tokens) {
-        if (!t.actor?.isOwner) { ui.notifications.warn(game.i18n.format("MARCA.Chat.NoPermission", { name: t.name })); continue; }
-        if (mode === "damage") await t.actor.applyDamage(amount);
-        else if (mode === "half") await t.actor.applyDamage(Math.floor(amount / 2));
-        else if (mode === "nonlethal") await t.actor.applyDamage(amount, { nonlethal: true });
-        else if (mode === "save") await saveFor(t.actor, b.dataset.key);
-        else await t.actor.applyHealing(amount);
+      const list = await resolveTargets(msg, mode);
+      if (!list.length) return ui.notifications.warn(L("MARCA.Chat.NoTargets"));
+      for (const t of list) {
+        if (mode === "save") { if (t.actor.isOwner) await saveFor(t.actor, b.dataset.key); else ui.notifications.warn(game.i18n.format("MARCA.Chat.NoPermission", { name: t.name })); }
+        else await applyTo(t.actor, mode, amount);
       }
     }));
   });

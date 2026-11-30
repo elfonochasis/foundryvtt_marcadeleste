@@ -87,7 +87,7 @@
     "distance": 1.5,
     "units": "m"
   },
-  "socket": false,
+  "socket": true,
   "initiative": "1d6",
   "packs": [
     {
