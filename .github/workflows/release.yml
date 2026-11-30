@@ -1,0 +1,72 @@
+name: Release
+
+# Cada commit en main compila los compendios, genera una release con el zip del sistema
+# y publica el system.json con las URLs de manifest y descarga que necesita Foundry.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["README.md", "docs/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: "!contains(github.event.head_commit.message, '[skip release]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # necesario para contar commits (número de versión)
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm install --no-audit --no-fund
+
+      - name: Compilar compendios
+        run: npm run build:packs
+
+      - name: Tests
+        run: npm test
+
+      - name: Calcular versión y actualizar system.json
+        id: ver
+        run: |
+          BASE=$(jq -r '.version' system.json)               # MAYOR.MENOR.x guardado en el repo
+          MAJOR_MINOR=$(echo "$BASE" | cut -d. -f1,2)
+          VERSION="${MAJOR_MINOR}.$(git rev-list --count HEAD)"
+          REPO="${GITHUB_REPOSITORY}"
+          jq --arg v "$VERSION" \
+             --arg url "https://github.com/${REPO}" \
+             --arg manifest "https://github.com/${REPO}/releases/latest/download/system.json" \
+             --arg download "https://github.com/${REPO}/releases/download/v${VERSION}/marca-del-este.zip" \
+             '.version=$v | .url=$url | .manifest=$manifest | .download=$download | .bugs=($url + "/issues")' \
+             system.json > system.tmp && mv system.tmp system.json
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          cat system.json | head -20
+
+      - name: Empaquetar
+        run: |
+          zip -r marca-del-este.zip system.json module styles templates lang icons packs \
+            -x '*.DS_Store'
+          unzip -l marca-del-este.zip | tail -1
+
+      - name: Publicar release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: |
+          gh release create "v${VERSION}" marca-del-este.zip system.json \
+            --target "${GITHUB_SHA}" \
+            --title "v${VERSION}" \
+            --notes "$(git log -1 --pretty=%B)" \
+            --latest
