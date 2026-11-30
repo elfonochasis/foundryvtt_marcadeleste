@@ -1,0 +1,30 @@
+{
+ "_id": "fanjbW0XGcxc8ytM",
+ "name": "Libro de conjuros (vacío)",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>100 pergaminos en blanco; un conjuro ocupa tantas páginas como su nivel.</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 1,
+  "cost": 15.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fanjbW0XGcxc8ytM"
+}

@@ -1,0 +1,444 @@
+{
+ "_id": "sHd7jzO9miVMPfSS",
+ "name": "Ilusionista",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/magic-hat.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p><b>Característica primaria:</b> INT. <b>Dado de golpe:</b> 1d4. <b>Alineamiento:</b> Cualquiera.</p><p><b>Armas:</b> Bastón, daga, dardo y garrote.</p><p><b>Armaduras:</b> Ninguna.</p><p><b>PG:</b> 1d4 por nivel hasta el nivel 10; niveles 11-12: +1 PG fijos; a partir del 13 no aumentan dados ni PG ni BA. <b>PX:</b> +150.000 por nivel desde el nivel 13.</p><p>Conjuros por nivel según la tabla de la clase (los de nivel 0 son trucos).</p>",
+  "hitDie": 4,
+  "primaryAbility": "int",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "arcane",
+  "armorText": "Ninguna",
+  "weaponText": "Bastón, daga, dardo y garrote",
+  "alignmentText": "Cualquiera",
+  "xpIncrement": 150000,
+  "maxLevel": 0,
+  "hpFixedFrom": 11,
+  "hpFixed": 1,
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 4,
+    "features": ""
+   },
+   {
+    "level": 2,
+    "xp": 2601,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 4,
+    "features": ""
+   },
+   {
+    "level": 3,
+    "xp": 5201,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     3,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 4,
+    "features": ""
+   },
+   {
+    "level": 4,
+    "xp": 10401,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 4,
+    "features": ""
+   },
+   {
+    "level": 5,
+    "xp": 20801,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     4,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 5,
+    "features": ""
+   },
+   {
+    "level": 6,
+    "xp": 42501,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     4,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 5,
+    "features": ""
+   },
+   {
+    "level": 7,
+    "xp": 85001,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     4,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 5,
+    "features": ""
+   },
+   {
+    "level": 8,
+    "xp": 170001,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     4,
+     3,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 5,
+    "features": ""
+   },
+   {
+    "level": 9,
+    "xp": 340001,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     5,
+     4,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 5,
+    "features": ""
+   },
+   {
+    "level": 10,
+    "xp": 500001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     5,
+     4,
+     3,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 6,
+    "features": ""
+   },
+   {
+    "level": 11,
+    "xp": 750001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     5,
+     4,
+     4,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 6,
+    "features": ""
+   },
+   {
+    "level": 12,
+    "xp": 900001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     5,
+     4,
+     4,
+     3,
+     3,
+     2,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 6,
+    "features": ""
+   },
+   {
+    "level": 13,
+    "xp": 1050001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     5,
+     5,
+     4,
+     4,
+     3,
+     2,
+     1,
+     0,
+     0
+    ],
+    "cantrips": 6,
+    "features": ""
+   },
+   {
+    "level": 14,
+    "xp": 1200001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     6,
+     5,
+     4,
+     4,
+     3,
+     3,
+     2,
+     0,
+     0
+    ],
+    "cantrips": 6,
+    "features": ""
+   },
+   {
+    "level": 15,
+    "xp": 1350001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     6,
+     5,
+     5,
+     4,
+     4,
+     3,
+     2,
+     1,
+     0
+    ],
+    "cantrips": 6,
+    "features": ""
+   },
+   {
+    "level": 16,
+    "xp": 1500001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     6,
+     5,
+     5,
+     4,
+     4,
+     3,
+     3,
+     2,
+     0
+    ],
+    "cantrips": 7,
+    "features": ""
+   },
+   {
+    "level": 17,
+    "xp": 1650001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     6,
+     5,
+     5,
+     5,
+     4,
+     4,
+     3,
+     2,
+     1
+    ],
+    "cantrips": 7,
+    "features": ""
+   },
+   {
+    "level": 18,
+    "xp": 1800001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     4,
+     3,
+     3,
+     2
+    ],
+    "cantrips": 7,
+    "features": ""
+   },
+   {
+    "level": 19,
+    "xp": 1950001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     6,
+     6,
+     5,
+     5,
+     5,
+     4,
+     4,
+     3,
+     2
+    ],
+    "cantrips": 7,
+    "features": ""
+   },
+   {
+    "level": 20,
+    "xp": 2100001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [
+     7,
+     6,
+     6,
+     5,
+     5,
+     4,
+     4,
+     3,
+     3
+    ],
+    "cantrips": 7,
+    "features": ""
+   }
+  ],
+  "secondary": false
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sHd7jzO9miVMPfSS"
+}

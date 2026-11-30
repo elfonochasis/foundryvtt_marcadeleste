@@ -1,0 +1,34 @@
+{
+ "_id": "5VHSZd7vq3hReTBb",
+ "name": "Carro de Steinkel",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al lanzar este conjuro aparece delante del portador (y dentro del alcance del conjuro) un enorme carro tirado por dos caballos de fuego. El índice de movimiento del carro es de veinticinco metros en tierra y cincuenta metros por el aire. El carro puede transportar hasta ocho criaturas más el peso máximo que pueda acarrear cada una de ellas. Los caballos siguen las órdenes del lanzador. Cualquier criatura que se acerque a menos de dos metros del carro, excepto aquellas designadas por el lanzador, sufren 2d4 puntos de golpe por fuego. Cada uno de los caballos tiene una CA 0 y 40 puntos de golpe; y sólo sufren daño si son atacados por armas mágicas, conjuros o agua (cada litro de agua que se les eche encima les causa un punto de golpe de daño).</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "12 horas",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "2d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5VHSZd7vq3hReTBb"
+}

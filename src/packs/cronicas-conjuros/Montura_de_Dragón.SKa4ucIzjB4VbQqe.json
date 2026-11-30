@@ -1,0 +1,34 @@
+{
+ "_id": "SKa4ucIzjB4VbQqe",
+ "name": "Montura de Dragón",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea un dragón ilusorio que puede usarse como montura por el lanzador y hasta otras tres criaturas de tamaño humano. El dragón vuela, camina o nada con un rango de movimiento de 20 metros. Las criaturas que vean el dragón y superen una tirada de salvación de INT sabrán que es una mera ilusión.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "2 asaltos",
+  "range": "8 metros",
+  "duration": "1 min/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SKa4ucIzjB4VbQqe"
+}

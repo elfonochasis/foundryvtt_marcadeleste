@@ -1,0 +1,37 @@
+{
+ "_id": "xn9L7emvFb69H5rL",
+ "name": "Espada corta",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/gladius.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Arma</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 2,
+  "cost": 5.0,
+  "damage": "1d6",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xn9L7emvFb69H5rL"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "HMqOE2Gks9ELhTpm",
+ "name": "León montañés",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 15,
+   "max": 15
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "800 mo",
+  "alignment": "Neutral",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>De costumbres como el león, pero más atrevido: puede encontrarse en mazmorras y cuevas subterráneas.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "JcBMEzqu4InWgb7a",
+   "name": "Zarpa",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HMqOE2Gks9ELhTpm.JcBMEzqu4InWgb7a"
+  },
+  {
+   "_id": "OggBPQF7P5YAEzuf",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HMqOE2Gks9ELhTpm.OggBPQF7P5YAEzuf"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "León montañés",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!HMqOE2Gks9ELhTpm"
+}

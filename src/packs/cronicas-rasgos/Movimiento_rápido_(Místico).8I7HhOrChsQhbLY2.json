@@ -1,0 +1,25 @@
+{
+ "_id": "8I7HhOrChsQhbLY2",
+ "name": "Movimiento rápido (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La agilidad desarrollada por los místicos les permite moverse más rápido de lo normal. La tabla de avance de habilidades del místico recoge el rango de movimiento del que es capaz por asalto sin importar su especie.  Si el místico transporta una carga media o se encuentra sobrecargado, pierde esta velocidad extra y pasa a moverse según el rango de movimiento normal para su especie (aplicando cualquier modificador que indiquen las reglas habituales sobre carga).</p>",
+  "source": "Clase: Místico",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8I7HhOrChsQhbLY2"
+}

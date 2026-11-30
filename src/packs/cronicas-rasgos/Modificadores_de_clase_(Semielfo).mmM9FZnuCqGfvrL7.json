@@ -1,0 +1,25 @@
+{
+ "_id": "mmM9FZnuCqGfvrL7",
+ "name": "Modificadores de clase (Semielfo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Como explorador: +2 moverse en silencio, +2 encontrar trampas. Como asesino o ladrón: +2 escuchar, +2 moverse en silencio, +2 encontrar trampas.</p>",
+  "source": "Especie: Semielfo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mmM9FZnuCqGfvrL7"
+}

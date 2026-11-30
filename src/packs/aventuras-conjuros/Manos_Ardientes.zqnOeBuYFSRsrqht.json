@@ -1,0 +1,34 @@
+{
+ "_id": "zqnOeBuYFSRsrqht",
+ "name": "Manos Ardientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado este conjuro, brotan a través de las puntas de los dedos del lanzador unas llamas abrasadoras que arrasan lo que encuentran a su paso hasta una distancia de dos metros. Salen diez chorros en forma de abanico y abarcan un arco aproximado de ciento veinte grados, cualquiera que se hallé dentro del área de efecto del conjuro sufrirán 1d4 puntos de golpe, + 1 PG por nivel del lanzador, hasta un máximo de 20 (1d4+20 si el lanzador es de nivel veinte, o 1d4+5 si el lanzador es de nivel 5, por poner dos ejemplos). Las criaturas y objetos que se vean afectadas por el conjuro tienen derecho a una tirada de salvación contra conjuros para sufrir sólo mitad de daño. Cualquier material inflamable dentro de la zona arde automáticamente sin ningún tipo de tirada de salvación, el resto de objetos han de realizar la tirada de salvación o sufrir los efectos del fuego.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Instantáneo",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zqnOeBuYFSRsrqht"
+}

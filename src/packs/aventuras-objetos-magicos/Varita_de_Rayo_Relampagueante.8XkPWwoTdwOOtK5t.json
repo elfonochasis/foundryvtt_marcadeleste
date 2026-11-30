@@ -1,0 +1,34 @@
+{
+ "_id": "8XkPWwoTdwOOtK5t",
+ "name": "Varita de Rayo Relampagueante",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cada uso proyecta un conjuro de rayo eléctrico contra la criatura designada, como un mago de nivel 15.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 13500,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8XkPWwoTdwOOtK5t"
+}

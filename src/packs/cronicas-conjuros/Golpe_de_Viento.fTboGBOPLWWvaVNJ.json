@@ -1,0 +1,34 @@
+{
+ "_id": "fTboGBOPLWWvaVNJ",
+ "name": "Golpe de Viento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un potente golpe de viento surge de las manos extendidas del lanzador, disipando nubes gaseosas o brumas ligeras, apagando pequeños fuegos, como velas y antorchas. Además, puede derribar a criaturas pequeñas o medianas si no tienen éxito en una tirada de salvación de FUE.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "30 metros",
+  "duration": "1 asalto/nivel",
+  "save": "FUE niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fTboGBOPLWWvaVNJ"
+}

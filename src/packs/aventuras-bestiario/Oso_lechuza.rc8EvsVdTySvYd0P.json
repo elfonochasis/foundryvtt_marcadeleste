@@ -1,0 +1,144 @@
+{
+ "_id": "rc8EvsVdTySvYd0P",
+ "name": "Oso lechuza",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "1.500 mo",
+  "alignment": "Neutral",
+  "xp": 175,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Una de las criaturas más temidas de todos aquellos aventureros que se atreven a cruzar los bosques es el conocido como oso lechuza. Un enorme monstruo que sobrepasa con facilidad los 3 metros de altura. Su cuerpo se asemeja al de un oso y su hocico es similar a la de una gran ave que puede recordar a las lechuzas gigantes. Son seres altamente territoriales y de temperamento colérico. Al menor atisbo de algo extraño moviéndose por su territorio, no dudan en atacar. Si logra golpear a su enemigo con las dos zarpas en un mismo asalto, el oso lechuza abraza a su oponente y le inflige 2d8 puntos de golpe adicionales.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 5 (32 pg), ATQ 2 x zarpazos (1d8/1d8) o mordedura (1d4), BA +4, MV 12, TS G3, ML 9, VT 1.500, AL Neutral, PX 175.</p>"
+ },
+ "items": [
+  {
+   "_id": "NxXsoBrdTRhB2mwV",
+   "name": "Zarpazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d8/1d8</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d8/1d8"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rc8EvsVdTySvYd0P.NxXsoBrdTRhB2mwV"
+  },
+  {
+   "_id": "AMonweyWJsYN0X4J",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rc8EvsVdTySvYd0P.AMonweyWJsYN0X4J"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Oso lechuza",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!rc8EvsVdTySvYd0P"
+}

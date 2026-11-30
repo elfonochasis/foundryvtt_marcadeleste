@@ -1,0 +1,25 @@
+{
+ "_id": "UCr0hYauab5aTMZR",
+ "name": "Resistencia superior (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A través del entrenamiento y el control corporal, los místicos logran una resistencia sobrenatural a las toxinas y enfermedades, así como a los efectos de parálisis o muerte. Por eso, a nivel 1, nuestro aventurero obtiene un bonificador de +1 a las tiradas de salvación contra enfermedades, venenos, parálisis, polimorfismo, petrificación y ataques mortales. La bonificación pasa a ser de +2 a nivel 3, de +3 a nivel 6, +4 a nivel 10 y de +5 a nivel 15.</p>",
+  "source": "Clase: Místico",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UCr0hYauab5aTMZR"
+}

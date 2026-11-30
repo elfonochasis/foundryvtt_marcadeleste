@@ -1,0 +1,144 @@
+{
+ "_id": "D08lZ2eFceCeySt3",
+ "name": "Oso pardo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 28,
+   "max": 28
+  },
+  "ac": {
+   "value": 8,
+   "alt": "11"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G2",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "1.500 mo",
+  "alignment": "Neutral",
+  "xp": 300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 8 [11], DG 5 (28 pg), ATQ 2 x zarpazos (1d4/1d4) o mordedura (1d8), BA +4, MV 12, TS G2, ML 9, VT 1.500, AL Neutral, PX 300.</p>"
+ },
+ "items": [
+  {
+   "_id": "SkMMM5rjItb5GW2D",
+   "name": "Zarpazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d4/1d4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d4/1d4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!D08lZ2eFceCeySt3.SkMMM5rjItb5GW2D"
+  },
+  {
+   "_id": "3LjHRunQfOQUWYBO",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!D08lZ2eFceCeySt3.3LjHRunQfOQUWYBO"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Oso pardo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!D08lZ2eFceCeySt3"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "hf5iLNd3GkMg7pDs",
+ "name": "Infravisión (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Ven en la oscuridad hasta 35 metros.</p>",
+  "source": "Especie: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hf5iLNd3GkMg7pDs"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "CaToXL4r0eVr39eg",
+ "name": "Bote Plegable",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cajita de madera que con la palabra de mando se vuelve un bote de 3×1×1 m (remos, ancla, vela y mástil; 5 criaturas medianas; 3 m por asalto). Con otra palabra pasa a barcaza de 10×3×2 m (6 remos, cabina; hasta 15 individuos). Una tercera palabra la devuelve a su forma de caja.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 7200,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CaToXL4r0eVr39eg"
+}

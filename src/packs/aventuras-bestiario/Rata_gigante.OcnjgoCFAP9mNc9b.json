@@ -1,0 +1,107 @@
+{
+ "_id": "OcnjgoCFAP9mNc9b",
+ "name": "Rata gigante",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 9,
+   "alt": "10"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G2",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 5,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 9 [10], DG 1 (4 pg), ATQ 1 x mordisco por rata (1d4 + enfermedad), BA 0, MV 6, TS G2, ML 8, VT Ninguno, AL Neutral, PX 5.</p>"
+ },
+ "items": [
+  {
+   "_id": "CQM9yZoLgbgeFGNX",
+   "name": "Mordisco por rata",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d4 + enfermedad</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d4 + enfermedad"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!OcnjgoCFAP9mNc9b.CQM9yZoLgbgeFGNX"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Rata gigante",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!OcnjgoCFAP9mNc9b"
+}

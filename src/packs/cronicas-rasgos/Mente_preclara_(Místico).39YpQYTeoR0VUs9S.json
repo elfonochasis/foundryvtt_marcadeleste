@@ -1,0 +1,25 @@
+{
+ "_id": "39YpQYTeoR0VUs9S",
+ "name": "Mente preclara (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A nivel 9, el místico percibe todo lo que le rodea de manera preclara, ganando un bonificador de +3 para sus tiradas de salvación contra efectos de confusión, miedo, encantamientos, ilusiones y alteraciones similares de la realidad. Este bonificador se incrementa hasta un +4 a nivel 11 y +5 a nivel 14.</p>",
+  "source": "Clase: Místico",
+  "level": 9
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!39YpQYTeoR0VUs9S"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "QJVVGFJqmHLf9C9x",
+ "name": "Muro de Fuego (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea un muro de fuego de un máximo de un cuadrado de cinco metros de lado por nivel de lanzador, o de un anillo de dos metros de radio por nivel y cinco metros de altura. Uno de los lados del muro, a elección del lanzador, lanzará llamas de fuego que causarán 2d6 puntos de daño a todas las criaturas que se hallen a menos de dos metros del muro y 1d6 a aquellas que se encuentren entre dos y cinco metros, sin derecho a tirada de salvación. Cualquier criatura que atraviese el muro sufrirá 4d6 puntos de daño +1 punto adicional por nivel del lanzador. La duración del conjuro es de un turno por nivel de lanzador, a partir de ese momento si el clérigo desea mantener el muro ha de concentrarse y no podrá realizar ninguna otra acción que no sea mantener el muro de fuego activo.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "2d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QJVVGFJqmHLf9C9x"
+}

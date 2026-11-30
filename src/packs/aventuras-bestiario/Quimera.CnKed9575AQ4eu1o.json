@@ -1,0 +1,255 @@
+{
+ "_id": "CnKed9575AQ4eu1o",
+ "name": "Quimera",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/hydra.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40 m, 60 volando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "9.000 mo",
+  "alignment": "Caótico",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>La quimera es una horrible combinación mágica de criaturas diferentes. Posee tres cabezas (león, cabra y dragón) y su cuerpo presenta rasgos también de esta abominable combinación. Durante su ataque, la cabeza de la cabra corneará, el león morderá y el dragón puede morder o lanzar su arma de aliento (un cono de quince metros de largo por tres metros de ancho en su parte final que causa 3d6 puntos de golpe). La quimera sólo puede utilizar su arma de aliento tres veces por día.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 4 [15], DG 9 (40 pg), ATQ 2 x zarpazos (1d4/1d4), cabra cornear (2d4), león mordisco (2d4), dragón mordisco (3d4) o aliento (3d6), BA +7, MV 40, 60 volando, TS G9, ML 9, VT 9.000, AL Caótico, PX 2.300.</p>"
+ },
+ "items": [
+  {
+   "_id": "bNo0rBXwPzImUlng",
+   "name": "Zarpazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d4/1d4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d4/1d4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!CnKed9575AQ4eu1o.bNo0rBXwPzImUlng"
+  },
+  {
+   "_id": "xxRvUFz7FqAGoR87",
+   "name": "Cabra cornear",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cabra cornear</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!CnKed9575AQ4eu1o.xxRvUFz7FqAGoR87"
+  },
+  {
+   "_id": "0exrz0zCp3DydM7A",
+   "name": "León mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>León mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!CnKed9575AQ4eu1o.0exrz0zCp3DydM7A"
+  },
+  {
+   "_id": "0KgKlpHlX1At4Uil",
+   "name": "Dragón mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Dragón mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!CnKed9575AQ4eu1o.0KgKlpHlX1At4Uil"
+  },
+  {
+   "_id": "izfXzYf1B33qqbCJ",
+   "name": "Aliento",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fire-breath.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Aliento</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!CnKed9575AQ4eu1o.izfXzYf1B33qqbCJ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Quimera",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!CnKed9575AQ4eu1o"
+}

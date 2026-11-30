@@ -1,0 +1,100 @@
+{
+ "_id": "WbCBwl0Uk3DFKbec",
+ "name": "Araña mediana",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "2",
+  "alignment": "Neutral (N)",
+  "xp": 40,
+  "count": "2-5",
+  "size": "Mediano",
+  "intelligence": "Animal",
+  "kind": "animal",
+  "special": "<p><b>Especial:</b> Veneno</p><p>Las arañas aguardan pacientes tejiendo redes con las que atrapar a sus víctimas. Suelen habitar lugares sombríos y oscuros y no les agrada el fuego ni la luz intensa. El veneno se inocula con cada ataque con éxito (TS de CON): 1d6 puntos de daño el primer asalto; el segundo, 1d4 de daño y parálisis durante 2d6 horas.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "QmJnH2AsjASYZGl1",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "veneno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!WbCBwl0Uk3DFKbec.QmJnH2AsjASYZGl1"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Araña mediana",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!WbCBwl0Uk3DFKbec"
+}

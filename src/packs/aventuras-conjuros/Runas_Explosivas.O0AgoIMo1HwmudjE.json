@@ -1,0 +1,34 @@
+{
+ "_id": "O0AgoIMo1HwmudjE",
+ "name": "Runas Explosivas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez desencadenado el conjuro, el mago traza unas runas mágicas en un libro, pergamino, mapa u objeto similar, estas runas sólo podrán ser leídas por las personas que designe el lanzador. Si alguien intenta leer las runas y no está autorizado, explotan causando 6d4 + 6 puntos de golpe en un área de 5 metros de diámetro. No hay tirada de salvación que evite el daño y afectará a todas las criaturas dentro del área. Las runas se podrán ver perfectamente y sólo hay un 10% de probabilidades de ser detectadas como runas explosivas, aunque el ladrón puede identificarlas con su habilidad de buscar trampas. Las runas sólo pueden eliminarse a voluntad del lanzador o mediante un conjuro de Disipar magia.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "6d4+6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!O0AgoIMo1HwmudjE"
+}

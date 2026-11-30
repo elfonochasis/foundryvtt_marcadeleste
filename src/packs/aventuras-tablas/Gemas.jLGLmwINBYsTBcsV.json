@@ -1,0 +1,243 @@
+{
+ "_id": "jLGLmwINBYsTBcsV",
+ "name": "Gemas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Gema aleatoria (de menor a mayor valor).</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "NoxDiOfUy8t3seaK",
+   "type": "text",
+   "name": "Jaspe (50 mo)",
+   "text": "Jaspe (50 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.NoxDiOfUy8t3seaK"
+  },
+  {
+   "_id": "YVSmC5v7AOJQhr6U",
+   "type": "text",
+   "name": "Ónice (100 mo)",
+   "text": "Ónice (100 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.YVSmC5v7AOJQhr6U"
+  },
+  {
+   "_id": "JVgPQO0gfijdUnHv",
+   "type": "text",
+   "name": "Jade (200 mo)",
+   "text": "Jade (200 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.JVgPQO0gfijdUnHv"
+  },
+  {
+   "_id": "hyzNMzYAmxok7WoF",
+   "type": "text",
+   "name": "Perla blanca (500 mo)",
+   "text": "Perla blanca (500 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.hyzNMzYAmxok7WoF"
+  },
+  {
+   "_id": "qfCNTnLIRk4v9eNo",
+   "type": "text",
+   "name": "Agua marina (1.000 mo)",
+   "text": "Agua marina (1.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.qfCNTnLIRk4v9eNo"
+  },
+  {
+   "_id": "wQvUjrbRZ7ZdmFhu",
+   "type": "text",
+   "name": "Perla negra (2.000 mo)",
+   "text": "Perla negra (2.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.wQvUjrbRZ7ZdmFhu"
+  },
+  {
+   "_id": "jPInZcwLtufAc5H4",
+   "type": "text",
+   "name": "Esmeralda (4.000 mo)",
+   "text": "Esmeralda (4.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.jPInZcwLtufAc5H4"
+  },
+  {
+   "_id": "RB60IXzR14tDkfWc",
+   "type": "text",
+   "name": "Zafiro (5.000 mo)",
+   "text": "Zafiro (5.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.RB60IXzR14tDkfWc"
+  },
+  {
+   "_id": "AeTkSl30bJQQs2Ao",
+   "type": "text",
+   "name": "Rubí (7.500 mo)",
+   "text": "Rubí (7.500 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.AeTkSl30bJQQs2Ao"
+  },
+  {
+   "_id": "gWXmpLyqGLT0NxeE",
+   "type": "text",
+   "name": "Diamante azulado (10.000 mo)",
+   "text": "Diamante azulado (10.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jLGLmwINBYsTBcsV.gWXmpLyqGLT0NxeE"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!jLGLmwINBYsTBcsV"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "KNzeDN9eCaXXfd2M",
+ "name": "Regenerar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al receptor regenerar las partes amputadas y órganos dañados de su cuerpo. Este proceso requiere un único asalto si los miembros amputados se hallan en la zona. Si no se encuentran a la vista, el proceso dura 2d4 asalto. Además, si las heridas tienen más de un día o los miembros no se encuentran presentes, el receptor ha de superar una tirada de salvación para poder regenerar. El reverso de este conjuro (Necrosis) permite marchitar los miembros u órganos que toque el lanzador. Si la criatura no tiene éxito en la tirada de salvación, el miembro u órgano tocado deja de funcionar en el siguiente asalto y se convierte en polvo en el asalto siguiente.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KNzeDN9eCaXXfd2M"
+}

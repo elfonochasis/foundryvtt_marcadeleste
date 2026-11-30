@@ -1,0 +1,34 @@
+{
+ "_id": "59kWZ9qrLdQUaxJ0",
+ "name": "Aura Sagrada / Impía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador provocará por medio de este conjuro divino que un aura mágica envuelva a todas las criaturas (hasta 1 criatura por nivel dentro de un radio de 6 metros) aumentando sus defensas ante cualquier ataque, incluso contra los efectos de conjuros. De este modo, las criaturas así protegidas ganan un +4 a sus CA y una resistencia a conjuros de 16 contra conjuros lanzados por criaturas malignas. El aura sagrada también impide que conjuros de posesión o dominación y control mental surtan efecto. Y, por último, cualquier criatura maligna que consiga golpear a los sujetos protegidos será cegada por una poderosa luz, y deberá realizar una tirada de salvación de INT para no quedar cegada durante 1d6 asaltos. El reverso de este conjuro produce los mismos efectos pero contra criaturas del bien.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 asalto/nivel",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!59kWZ9qrLdQUaxJ0"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "tYxpffJWHebaLcQu",
+ "name": "Conjuros divinos (Clérigo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El clérigo puede canalizar la energía divina y transformarla en conjuros, capaces de provocar muchos y muy diversos efectos. Los conjuros a los que el clérigo puede acceder están descritos más adelante en este manual. El clérigo puede</p><p>lanzar un número determinado de conjuros según su nivel, como podemos comprobar en la tabla de progresión de conjuros de clérigo y druida, que encontrarás más abajo.</p><p>Además de esto, dependiendo del bonificador de sabiduría (SAB) que posea el clérigo, recibirá conjuros adicionales. Así pues, si tiene sabiduría 13-15 recibirá un conjuro de nivel 1 extra. Si la puntuación de sabiduría es de 16 o 17 se verá gratificado con un hechizo extra de nivel 2, además de lo referido anteriormente. Y si la sabiduría del clérigo es de 18 o 19 obtendrá un sortilegio adicional de nivel 3, además de los conjuros extras señalados previamente. Los conjuros extra se ganan cuando el clérigo puede lanzar el primer conjuro de ese nivel.</p>",
+  "source": "Clase: Clérigo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tYxpffJWHebaLcQu"
+}

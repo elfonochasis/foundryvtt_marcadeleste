@@ -1,0 +1,30 @@
+{
+ "_id": "DB0P9XVIloF1npIW",
+ "name": "Burro",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Animal de carga.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 8.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DB0P9XVIloF1npIW"
+}

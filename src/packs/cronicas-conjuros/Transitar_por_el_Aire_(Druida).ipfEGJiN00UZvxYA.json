@@ -1,0 +1,34 @@
+{
+ "_id": "ipfEGJiN00UZvxYA",
+ "name": "Transitar por el Aire (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador y a una criatura adicional por cada ocho niveles en la clase que otorga este poder, transformar su cuerpo en gas y formar una nube. Una vez en ese estado, un viento mágico impulsa la nube con un rango de movimiento de 20 metros/asalto como máximo. La nube se puede mover en la dirección que desee el lanzador. Mientras está en forma gaseosa, no puede realizar ninguna acción que no sea desplazarse, aunque verá perfectamente lo que tiene alrededor.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ipfEGJiN00UZvxYA"
+}

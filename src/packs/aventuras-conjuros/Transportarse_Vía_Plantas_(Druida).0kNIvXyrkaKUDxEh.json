@@ -1,0 +1,34 @@
+{
+ "_id": "0kNIvXyrkaKUDxEh",
+ "name": "Transportarse Vía Plantas (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro funciona exactamente igual que el conjuro homónimo de clérigo de nivel 6 que se describe en este manual.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0kNIvXyrkaKUDxEh"
+}

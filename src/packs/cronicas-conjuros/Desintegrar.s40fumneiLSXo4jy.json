@@ -1,0 +1,34 @@
+{
+ "_id": "s40fumneiLSXo4jy",
+ "name": "Desintegrar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al usar este hechizo, un brillante haz de luz verde surgirá del dedo índice del lanzador para golpear a la víctima elegida con una explosión de energía que desintegrará a la criatura golpeada, independientemente de su tamaño. Este rayo desintegrador puede usarse también contra objetos y estructuras, aunque en este caso solo afectará a una porción de 3 x 3 x 3 metros de la misma. Las criaturas que tenga éxito en su tirada de salvación de CAR esquivan el conjuro parcialmente, sufriendo 5d6 puntos de daño.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "Instantáneo",
+  "save": "CAR mitad",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "5d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!s40fumneiLSXo4jy"
+}

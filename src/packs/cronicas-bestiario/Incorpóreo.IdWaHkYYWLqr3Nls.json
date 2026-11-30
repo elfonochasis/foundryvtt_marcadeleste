@@ -1,0 +1,100 @@
+{
+ "_id": "IdWaHkYYWLqr3Nls",
+ "name": "Incorpóreo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/shadow-follower.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 5,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 20 metros volando",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 12,
+  "treasure": "5",
+  "alignment": "Legal maligno (LM)",
+  "xp": 450,
+  "count": "1-4",
+  "size": "Mediano",
+  "intelligence": "Alta",
+  "kind": "muerto viviente",
+  "special": "<p><b>Especial:</b> infravisión, drenaje de CON, aura antinatural, incorpóreo</p><p>Los incorpóreos son poderosas entidades de ultratumba, que vagan por lugares abandonados, cementerios, criptas y ruinas de antaño. Su odio por toda criatura viviente es legendario, y atacará con furia nada más entrar en contacto. Su ataque es especialmente peligroso, causando 1d8 puntos de merma en la característica de CON a las víctimas que fallen una tirada de salvación de CON. La pérdida de CON se recupera a relación de 1 punto de CON por hora de descanso. Cualquier criatura muerta por un incorpóreo se convertirá en uno en apenas unas horas desde su muerte. La presencia de un incorpóreo crea un aura antinatural en un área de 50 metros cuadrados. Ningún animal se atreverá a penetrar en esta zona preternatural, donde además la temperatura es muy fría, signo inequívoco de la presencia de entes sobrenaturales.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "CvDk2JUlVleC6vci",
+   "name": "Toque incorpóreo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>1d12 + drenaje de CON</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d12 + drenaje de CON"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!IdWaHkYYWLqr3Nls.CvDk2JUlVleC6vci"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Incorpóreo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!IdWaHkYYWLqr3Nls"
+}

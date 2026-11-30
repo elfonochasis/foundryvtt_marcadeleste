@@ -1,0 +1,34 @@
+{
+ "_id": "hnZgaF8biS6efWNm",
+ "name": "Abrir las Aguas (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/padlock-open.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador puede crear un pasillo transitable de tres metros de anchura y un máximo de cuarenta metros de largo a través de una superficie cubierta de agua, tal como un lago, charca, pantano, corriente de agua, río, etc. El lanzador podrá finalizar el conjuro en cualquier momento antes de agotar el límite de seis turnos.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hnZgaF8biS6efWNm"
+}

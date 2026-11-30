@@ -1,0 +1,30 @@
+{
+ "_id": "eg3Tc1tWf8uZRcS0",
+ "name": "Armadura +2",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Armadura convencional mágica: bonificador +2 a la CA sobre el de la armadura base. Se puede aplicar a cualquier armadura. No se acumula con anillos de protección: solo cuenta el mayor.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 6000,
+  "equipped": false,
+  "acBonus": 2,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eg3Tc1tWf8uZRcS0"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "XjcYwHY0GOTWOhKP",
+ "name": "Vestimenta Mágica de Nomolos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A través de este conjuro el lanzador realiza un encantamiento sobre el atuendo que lleve en ese momento que pasará a proporcionarle una protección equivalente a CA 5, añadiendo un -1 a esta protección por cada tres niveles de clérigo que tenga el lanzador, hasta un máximo de CA 0. Si ha existido alguna vez un clérigo chamán de renombre en toda Cirinea, desde los faros de Utmose hasta las agrestes cordilleras de los hombres cobra, allende Ofir, este ha sido Nomolos el Negro, del país de Barambali. Vestimenta mágica era uno de sus sortilegios favoritos, de ahí que lleve su nombre.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "5 asaltos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XjcYwHY0GOTWOhKP"
+}

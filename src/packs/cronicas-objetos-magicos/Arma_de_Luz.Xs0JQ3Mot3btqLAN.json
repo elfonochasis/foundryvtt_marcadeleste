@@ -1,0 +1,30 @@
+{
+ "_id": "Xs0JQ3Mot3btqLAN",
+ "name": "Arma de Luz",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El arma ilumina como si estuviera bajo el conjuro del mismo nombre.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 10000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Xs0JQ3Mot3btqLAN"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "xHOeltSoBJKf28Pd",
+ "name": "Cuerda – cáñamo (15 metros)",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/rope-coil.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuerda – cáñamo (15 metros)</p>",
+  "quantity": 1,
+  "weight": 5.0,
+  "ve": 3,
+  "cost": 1.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xHOeltSoBJKf28Pd"
+}

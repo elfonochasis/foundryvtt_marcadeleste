@@ -1,0 +1,34 @@
+{
+ "_id": "tVcrpCC7FEBUJVdo",
+ "name": "Restablecimiento Mayor",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Restablecimiento mayor elimina todos los efectos que reducen o penalizan los bonificadores de característica, restaura todos los puntos de característica perdidos, sin importar si la pérdida era temporal o permanente. También sana todas las formas de locura, confusión, debilidad mental y otros efectos mentales similares. Incluso es capaz de restaurar todos los niveles perdidos a causa del toque de los muertos vivientes (restituyendo todos los beneficios de clase perdidos, como los puntos de golpe o las habilidades especiales). Sin embargo, este último uso solo funciona si el hechizo se lanza antes de que transcurra más de 1 semana desde la pérdida.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 hora",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tVcrpCC7FEBUJVdo"
+}

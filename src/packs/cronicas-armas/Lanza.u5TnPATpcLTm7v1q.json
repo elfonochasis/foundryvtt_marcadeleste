@@ -1,0 +1,37 @@
+{
+ "_id": "u5TnPATpcLTm7v1q",
+ "name": "Lanza",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/spears.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Asta: doble daño si se aguanta firme contra una carga</p>",
+  "quantity": 1,
+  "weight": 1.5,
+  "ve": 2,
+  "cost": 4.0,
+  "damage": "1d6",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": true,
+  "range": "9 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Asta: doble daño si se aguanta firme contra una carga"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!u5TnPATpcLTm7v1q"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "qsG7Wozdx6dzXqRj",
+ "name": "Entrada en el gremio de asesinos (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando nuestro asesino alcance nivel 13, si quiere seguir avanzando de nivel hasta llegar a su máximo posible, nivel 15, el asesino deberá retar al cabecilla de un gremio de asesinos, típicamente un asesino de nivel 15, y acabar con él, ya sea conspirando contra él o bien asesinándolo, para convertirse en líder del gremio y así poder seguir avanzando en su carrera criminal. Un gremio de asesinos contará con 2d6  miembros, la mayoría de ellos asesinos de nivel inicial o medio, así como 1d4 ladrones de nivel medio. Aunque el Narrador puede configurar estos gremios según su propio criterio, así como las características del jefe del gremio, que no tiene necesariamente que ser un asesino.</p>",
+  "source": "Clase: Asesino",
+  "level": 13
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qsG7Wozdx6dzXqRj"
+}

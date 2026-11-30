@@ -1,0 +1,144 @@
+{
+ "_id": "0eDpdbp6Y7ppN2kf",
+ "name": "Gigante de las nubes",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 13,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 57,
+   "max": 57
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40 m",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "24.000 mo",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los gigantes son humanoides colosales, bárbaros que desprecian a otras razas. Lanzan enormes rocas (3d6 PG). Hasta 8 m; piel azulada, irascible; vive sobre las cimas con halcones gigantes y lobos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Ds2huORdDS1HWjwS",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "6d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0eDpdbp6Y7ppN2kf.Ds2huORdDS1HWjwS"
+  },
+  {
+   "_id": "XDV7evJ0K5zkhqof",
+   "name": "Roca arrojada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/bone-mace.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Roca arrojada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0eDpdbp6Y7ppN2kf.XDV7evJ0K5zkhqof"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gigante de las nubes",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!0eDpdbp6Y7ppN2kf"
+}

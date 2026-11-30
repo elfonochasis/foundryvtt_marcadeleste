@@ -1,0 +1,34 @@
+{
+ "_id": "DqGogeyaG1BNaTzL",
+ "name": "Subyugar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo puede subyugar o someter a todas las criaturas que sean capaces de oírlo y entenderlo en un radio de treinta metros. Todas las criaturas dentro del área de efecto han de realizar una tirada de salvación contra conjuros, si la superan el conjuro no tendrá ningún efecto sobre ellas, en caso contrario prestarán toda su atención al clérigo y dejaran de realizar cualquier otra acción que no sea escuchar al lanzador. El conjuro no afecta a criaturas con más de cuatro dados de golpe ni con una sabiduría superior a quince. El conjuro dura todo el tiempo que el lanzador siga hablando, lo que le impide realizar cualquier acción excepto moverse. Si el lanzador sufre algún tipo de daño, el conjuro expira en ese momento; una vez que deje de hablar, las criaturas sometidas continuarán sin hacer nada durante 1d4 de turnos. Cualquier criatura que sea atacada mientras esta bajo los efectos del conjuro dejará de estar subyugada al recibir cualquier tipo de daño.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DqGogeyaG1BNaTzL"
+}

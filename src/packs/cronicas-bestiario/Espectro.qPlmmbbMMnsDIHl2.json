@@ -1,0 +1,100 @@
+{
+ "_id": "qPlmmbbMMnsDIHl2",
+ "name": "Espectro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 46,
+   "max": 46
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros levitando",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 10,
+  "treasure": "7",
+  "alignment": "Legal maligno (LM)",
+  "xp": 720,
+  "count": "1-6",
+  "size": "Mediano",
+  "intelligence": "Alta",
+  "kind": "muerto viviente",
+  "special": "<p><b>Especial:</b> infravisión, drenaje de energía, incorpóreo, aura preternatural</p><p>Los espectros son poderosas entidades muertas vivientes, remanentes terrenales de individuos de gran poder y sabiduría. Estas criaturas extraordinarias son muy inteligentes, y aunque no todas ellas son malignas, la gran mayoría de los espectros tienen inclinaciones malvadas, alimentadas por un malsano odio y envidia por toda criatura viviente. Los espectros son muy temidos, ya que el mero toque de una de estas criaturas es capaz de drenar 2 niveles de experiencia, que solo pueden ser restaurados por un conjuro de deseo o restablecimiento mayor. Por cada nivel que drene el espectro, este recuperará 5 puntos de vida. Además, cualquier criatura asesinada por un espectro se convertirá en uno en 1d4 asaltos tras el fallecimiento, pasando a quedar bajo las órdenes del espectro que la haya dado muerte. Por si fuera poco, los espectros solo pueden ser dañados por armas mágicas y conjuros. La esencia espectral de estas monstruosidades de ultratumba se manifiesta como un aura antinatural que puede ser percibida por los animales, que no se acercarán a menos de 30 metros de estas criaturas. Pese a todos sus poderes, los espectros se debilitan cuando son expuestos a la luz diurna, huyendo despavoridos y perdiendo momentáneamente sus poderes.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "bUpYbLLxtUDYKZfF",
+   "name": "Toque incorpóreo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Toque incorpóreo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!qPlmmbbMMnsDIHl2.bUpYbLLxtUDYKZfF"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Espectro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!qPlmmbbMMnsDIHl2"
+}

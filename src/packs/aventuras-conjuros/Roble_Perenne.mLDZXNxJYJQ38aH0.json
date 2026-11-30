@@ -1,0 +1,34 @@
+{
+ "_id": "mLDZXNxJYJQ38aH0",
+ "name": "Roble Perenne",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo hechiza a un roble o un árbol de características similares, el árbol ha de estar situado en un radio de cien metros de lo que desea proteger el lanzador, ya sea su morada, algún objeto enterrado, etc. El lanzador le da instrucciones al árbol para que ataque a cualquier criatura que se acerque a lo que quiere proteger y no pronuncie la contraseña que designe el clérigo. El árbol tiene como características CA 0, dos ataque por turno que infligen 2d8 cada uno y veinte puntos de golpe. Este encantamiento hace que el árbol irradie magia y puede ser detectado mediante un conjuro de Detectar magia, el conjuro expira si se acaba su duración, si el árbol se queda en 0 puntos de golpe o si se lanza sobre él un conjuro de Disipar magia. Únicamente se puede encantar un solo árbol a la vez, hasta que no expire el conjuro no se puede volver a realizar.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 día/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "2d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mLDZXNxJYJQ38aH0"
+}

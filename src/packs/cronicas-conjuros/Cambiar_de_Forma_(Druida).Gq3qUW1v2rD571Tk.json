@@ -1,0 +1,34 @@
+{
+ "_id": "Gq3qUW1v2rD571Tk",
+ "name": "Cambiar de Forma (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador cambiar su forma por la de cualquier cosa viva que conozca una vez por asalto, excepto por un dios o su avatar. Una vez transformado, el lanzador asume todas las características de la criatura en la que se transforma, excepto la resistencia a la magia y las habilidades mágicas innatas (la capacidad de petrificar de un basilisco por ejemplo). El lanzador retiene la inteligencia de su forma anterior, pudiendo lanzar sus conjuros de forma normal, siempre que la criatura tenga la capacidad de hablar y brazos para realizar los movimientos necesarios que desencadenan un conjuro. El lanzador puede cambiar tantas veces como desee de forma mientras dure el hechizo, aunque solo una vez en un mismo asalto. Cualquier criatura en la que se transforme el conjurador mantendrá los puntos de golpe que tuviera el lanzador en el momento del cambio. No es necesaria ningún tipo de tirada, de característica o de salvación, para realizar las transformaciones, pues se producen de manera automática. Este conjuro no se puede lanzar sobre ninguna criatura, únicamente tiene efecto sobre el propio lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Gq3qUW1v2rD571Tk"
+}

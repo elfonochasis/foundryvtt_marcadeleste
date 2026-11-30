@@ -1,0 +1,34 @@
+{
+ "_id": "Qydn6CxIZ2fVCshe",
+ "name": "Auxilio Divino",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias al poder de este hechizo divino, el lanzador es capaz de reconfortar a una criatura, elevando su moral y reforzando su ánimo. El blanco afectado gana 1d8 puntos de vida temporales, un modificador de +1 a sus tiradas de ataque, y un modificador de +1 a sus tiradas de salvación contra miedo (CAR).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Qydn6CxIZ2fVCshe"
+}

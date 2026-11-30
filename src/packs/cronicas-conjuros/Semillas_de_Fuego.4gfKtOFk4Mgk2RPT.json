@@ -1,0 +1,34 @@
+{
+ "_id": "4gfKtOFk4Mgk2RPT",
+ "name": "Semillas de Fuego",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador puede imbuir algunas semillas con poderes mágicos, convirtiéndolas en armas. Pueden usarse de diversa manera, por ejemplo, como un proyectil explosivo que puede lanzarse hasta 15 metros, y que explotará al golpear al blanco causando 4d8 puntos de daño. También pueden depositarse en el suelo, para que ardan emitiendo llamas ígneas mágicas cuando lo ordene el conjurador, que no puede encontrarse a más de 60 metros de distancia. Cualquier criatura afectada por estas llamas sufrirá 2d8 puntos de daño por fuego. En todos los casos, las criaturas afectadas pueden reducir el daño a la mitad mediante una tirada de salvación de DES exitosa.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 por semilla",
+  "range": "Ver texto",
+  "duration": "1 min/nivel",
+  "save": "DES mitad",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "4d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4gfKtOFk4Mgk2RPT"
+}

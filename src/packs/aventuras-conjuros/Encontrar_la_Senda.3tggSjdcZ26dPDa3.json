@@ -1,0 +1,34 @@
+{
+ "_id": "3tggSjdcZ26dPDa3",
+ "name": "Encontrar la Senda",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al receptor del mismo encontrar el camino más corto hacia un lugar concreto, no puede ser un lugar genérico como un bosque o un río, sino un lugar específico. El receptor intuye la dirección y sabe hacia dónde se tiene que dirigir. En el caso de no llegar al destino antes de que expire el conjuro, el receptor no sabrá llegar a partir del punto en el que deje de funcionar el conjuro.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "10 minutos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3tggSjdcZ26dPDa3"
+}

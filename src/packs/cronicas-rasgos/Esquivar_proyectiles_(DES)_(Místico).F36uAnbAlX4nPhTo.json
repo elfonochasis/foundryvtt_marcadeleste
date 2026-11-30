@@ -1,0 +1,25 @@
+{
+ "_id": "F36uAnbAlX4nPhTo",
+ "name": "Esquivar proyectiles (DES) (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Ya a nivel 2, nuestro místico podrá tratar de esquivar proyectiles no mágicos como flechas y similares, incluyendo lanzas y jabalinas, dardos, hachas arrojadizas, virotes, etcétera. Si uno de estos ataques impacta a nuestro místico, podrá realizar una tirada de destreza. Si la tirada tiene éxito habrá conseguido desviar el proyectil y no recibirá daño. Esto puede hacerse solo una vez por asalto mientras sea de nivel 2 al 5, dos veces por asalto entre los niveles 6 al 10, tres veces por asalto de nivel 11 a 15 y cuatro por asalto de nivel 16 al 19. Por supuesto,</p><p>el místico deberá ser consciente del ataque para poder desviar el proyectil. Un intento de desviar una flecha o similar niega el siguiente ataque principal del místico, que se pierde. Si este posee suficiente nivel para contar con un ataque secundario, podrá realizar este último de forma normal, salvo que se haya tratado de desviar tres o más proyectiles, momento en el que el ataque secundario también se perderá.</p>",
+  "source": "Clase: Místico",
+  "level": 2
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!F36uAnbAlX4nPhTo"
+}

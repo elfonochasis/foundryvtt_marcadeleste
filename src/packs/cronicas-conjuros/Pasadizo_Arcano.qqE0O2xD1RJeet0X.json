@@ -1,0 +1,34 @@
+{
+ "_id": "qqE0O2xD1RJeet0X",
+ "name": "Pasadizo Arcano",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea un portal o pasadizo que permitirá el paso a través de la madera, barro o muros de piedra, pero no a través del metal o un material más duro que este. Este pasadizo es de 3 metros de largo por 1 metro de ancho. Varios usos de este conjuro pueden concatenarse para crear un pasillo más largo. Las criaturas que se aventuren por el pasadizo son depositadas en el espacio libre más cercano si el conjuro termina con ellas dentro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 hora/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qqE0O2xD1RJeet0X"
+}

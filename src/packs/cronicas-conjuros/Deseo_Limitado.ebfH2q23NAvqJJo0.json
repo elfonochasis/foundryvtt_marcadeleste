@@ -1,0 +1,34 @@
+{
+ "_id": "ebfH2q23NAvqJJo0",
+ "name": "Deseo Limitado",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador crear casi cualquier efecto que se le antoje. Por ejemplo, este conjuro permitiría al lanzador obtener los mismos resultados que cualquier conjuro de mago de nivel 6 o inferior, de ilusionista a nivel 5 o inferior, o de clérigo y druida a nivel 4 o inferior. Podría conseguir también que un compañero tenga éxito automático en la siguiente tirada de ataque o tirada de salvación, disipar efectos nocivos de un hechizo ofensivo, eliminar un hechizo defensivo y otras acciones similares en relevancia a las anteriormente citadas. También sería posible que, mediante su uso, el lanzador pudiera averiguar el funcionamiento de un mecanismo, resolver un acertijo, etc. Es aconsejable que el Narrador no se extralimite y evite que el poder de este conjuro rebase lo razonable.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ebfH2q23NAvqJJo0"
+}

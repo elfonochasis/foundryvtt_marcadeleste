@@ -1,0 +1,100 @@
+{
+ "_id": "N01hQR4OJ0Zkbg1Y",
+ "name": "Gólem de piedra",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/golem-head.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 12,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 66,
+   "max": 66
+  },
+  "ac": {
+   "value": 26,
+   "alt": ""
+  },
+  "ba": 12,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "9",
+  "alignment": "Neutral (N)",
+  "xp": 2675,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Ninguna",
+  "kind": "constructo",
+  "special": "<p><b>Especial:</b> Inmunidad a la magia, ralentizar oponente</p><p>Constructo creado por poderosos conjuradores. Solo le afectan las armas mágicas; es inmune incluso a los conjuros más poderosos y a gases y venenos (el Narrador puede permitir efectos menores de conjuros que afecten a su material, p. ej. perder una acción). Una vez cada dos asaltos ralentiza a sus oponentes como el conjuro de nivel 3.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "HGBexLJpNm3gt8wF",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!N01hQR4OJ0Zkbg1Y.HGBexLJpNm3gt8wF"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gólem de piedra",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!N01hQR4OJ0Zkbg1Y"
+}

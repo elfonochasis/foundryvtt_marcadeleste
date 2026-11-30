@@ -1,0 +1,34 @@
+{
+ "_id": "BXvf39cYYPJi3H2c",
+ "name": "Viajar Mediante Sombras",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite viajar rápidamente a lo largo de un camino hecho de sombras. El lanzador debe estar en un área de sombras densas para que el hechizo funcione. Una vez lanzado, el conjurador y hasta 1 criatura adicional por nivel (que el lanzador debe tocar), son absorbidos por las sombras para aparecer ante un corredor brumoso en el plano de las sombras, donde todo es un reflejo sombrío y alterado del plano material. El viaje por el plano de las sombras es seguro porque la gran mayoría de él es solo una ilusión creada por el lanzador. El grupo se desplaza a través de la ilusión a una velocidad de 10 kilómetros por minuto aunque para ellos el desplazamiento ocurre a una velocidad normal. El lanzador es consciente de forma innata de la ubicación relativa al plano material y puede elegir el punto exacto donde emerger, si bien el lugar escogido debe contar también con sombras. Cualquier criatura que abandone el corredor quedará atrapada en el plano de las sombras o volverá a un lugar aleatorio del plano material (50%-50%). Viajar mediante sombras también se puede usar para visitar otros planos de existencia, aunque ello exige atravesar realmente el plano de las sombras y enfrentarse a sus peligros. Tal viaje tiene una duración aleatoria de 1d4 horas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 hora/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BXvf39cYYPJi3H2c"
+}

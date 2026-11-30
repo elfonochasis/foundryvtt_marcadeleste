@@ -1,0 +1,34 @@
+{
+ "_id": "nMaNYanTDT4AGCA2",
+ "name": "Hipnosis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador provoca que las criaturas cercanas se detengan y le miren fijamente. El conjurador puede entonces implantar ideas y sugerencias en las víctimas, aunque estas deben ser breves y razonables. De esta forma se pueden afectar hasta 2d4 DG de criaturas en un área de 8 x 8 metros. Primero se verán afectadas las criaturas con menos DG. Solo las criaturas que pueden ver u oír al lanzador son afectadas, aunque no es necesario que comprendan lo que dice el conjurador. En cualquier caso, todas las criaturas tienen derecho a una tirada de salvación de INT para evitar los efectos, y el conjuro nunca tendrá éxito en medio del combate u otras situaciones peligrosas. Las criaturas hipnotizadas no pueden moverse ni actuar mientras dure el conjuro, aunque pueden ser “despertadas” si se las ataca o perturba de alguna otra manera. Las criaturas hipnotizadas no recordarán haber estado en trance, al despertar creerán que la idea o sugerencia implantada parte de ellas mismas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "8 metros",
+  "duration": "2 saltos +",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nMaNYanTDT4AGCA2"
+}

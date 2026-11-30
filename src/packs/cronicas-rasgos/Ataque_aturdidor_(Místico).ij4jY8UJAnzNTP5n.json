@@ -1,0 +1,25 @@
+{
+ "_id": "ij4jY8UJAnzNTP5n",
+ "name": "Ataque aturdidor (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando nuestro místico tiene éxito con este tipo de ataque, además de ocasionar el daño normal, obliga a su objetivo a realizar una tirada de salvación de CON o quedará aturdido y por ende imposibilitado para actuar durante 1d4 asaltos. El místico podrá usar esta habilidad 1 vez al día por nivel. Además, su uso está limitado a 1 por asalto. El místico debe declarar su intención de efectuar un ataque aturdidor antes de proceder con la tirada de ataque.</p>",
+  "source": "Clase: Místico",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ij4jY8UJAnzNTP5n"
+}

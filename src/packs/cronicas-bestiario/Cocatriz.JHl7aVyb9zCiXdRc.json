@@ -1,0 +1,100 @@
+{
+ "_id": "JHl7aVyb9zCiXdRc",
+ "name": "Cocatriz",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/wyvern.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 5,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 28,
+   "max": 28
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros, 18 metros volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "5",
+  "alignment": "Neutral (N)",
+  "xp": 160,
+  "count": "1-6",
+  "size": "Pequeño",
+  "intelligence": "Animal",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> petrificar, infravisión</p><p>Las cocatrices son unas criaturas procedentes de otro plano de existencia. Tienen una apariencia muy similar a un ave de granja, por lo que suelen pasar desapercibidas, aunque su pico dentado y sus alas como de águila delatan su naturaleza mágica y peligrosa. La cocatriz puede petrificar a un enemigo si este recibe un picotazo del extraño ser. Tras recibir un ataque con éxito, la víctima debe superar una tirada de salvación de FUE para evitar la petrificación.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "3L8xb7rL46cDmvHV",
+   "name": "Picotazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Picotazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!JHl7aVyb9zCiXdRc.3L8xb7rL46cDmvHV"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cocatriz",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!JHl7aVyb9zCiXdRc"
+}

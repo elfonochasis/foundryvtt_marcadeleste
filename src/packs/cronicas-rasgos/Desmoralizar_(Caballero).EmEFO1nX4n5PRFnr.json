@@ -1,0 +1,25 @@
+{
+ "_id": "EmEFO1nX4n5PRFnr",
+ "name": "Desmoralizar (Caballero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A nivel 5, el caballero causa miedo y congoja en sus enemigos. Los enemigos próximos a enfrentarse al caballero sufrirán un penalizador de -4 a sus tiradas de carisma (CAR). Adicionalmente, los enemigos deberán realizar una tirada de salvación contra miedo con un penalizador de -4, si fallan serán penalizados con un -1 a todas sus tiradas de ataque. Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles del caballero. El número de criaturas afectadas también dependerá del nivel del caballero. Así pues, a nivel 5 podrá afectar a 25 individuos, a 100 a nivel 7, a 250 a nivel 9, a 1.000 a nivel 12 y a 5.000 a nivel 16. Esta habilidad no puede emplearse en conjunción con inspirar coraje o arrojo.</p>",
+  "source": "Clase: Caballero",
+  "level": 5
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EmEFO1nX4n5PRFnr"
+}

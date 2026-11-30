@@ -1,0 +1,34 @@
+{
+ "_id": "xjXp0hOrHxHkjfwu",
+ "name": "Oscuridad / Luz Diurna (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/eclipse.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez lanzado este sortilegio, un área de 6 metros de radio se verá envuelta en una oscuridad total, ni siquiera se podrá ver en el área con infravisión; además, ningún tipo de luz normal o mágica podrá penetrar esta tiniebla preternatural. Este conjuro se puede anular mediante disipar magia. El reverso de este conjuro, luz diurna, ilumina el área de efecto con la potente luz solar del mediodía. Las criaturas afectadas por la luz solar diurna sufrirán las penalizaciones correspondientes. teletransportación. De esta manera, puede evadirse al lugar designado a voluntad, independientemente de lo lejos que se encuentre. Sin embargo, no podrá cambiar de plano empleando este conjuro. Podrá transportar consigo objetos y personas hasta un máximo de 25 kilos de peso por nivel del lanzador. Las criaturas que no quieran ser transportadas no se verán afectadas por el conjuro (ni su equipo).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xjXp0hOrHxHkjfwu"
+}

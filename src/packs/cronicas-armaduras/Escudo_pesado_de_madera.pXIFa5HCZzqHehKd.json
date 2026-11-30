@@ -1,0 +1,34 @@
+{
+ "_id": "pXIFa5HCZzqHehKd",
+ "name": "Escudo pesado de madera",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/shield.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>+1 a la CA contra 3 atacante(s) distintos por asalto.</p>",
+  "quantity": 1,
+  "weight": 5.0,
+  "ve": 4,
+  "cost": 7.0,
+  "acBonus": 1,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Ilusionista, Mago, Místico",
+  "slot": "shield"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pXIFa5HCZzqHehKd"
+}

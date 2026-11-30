@@ -1,0 +1,25 @@
+{
+ "_id": "qH9cWZ1oJKbPNjc2",
+ "name": "Furia incontrolada (Semiorco)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Desde el nivel 5 tiene un 35 % de probabilidad de entrar en furia en combate: un ataque extra con +2 al ataque y al daño a cambio de perder 1 punto de CA (2 si el Narrador lo decide).</p>",
+  "source": "Clase: Semiorco",
+  "level": 5
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qH9cWZ1oJKbPNjc2"
+}

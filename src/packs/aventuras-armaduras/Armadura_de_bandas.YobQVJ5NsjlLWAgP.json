@@ -1,0 +1,34 @@
+{
+ "_id": "YobQVJ5NsjlLWAgP",
+ "name": "Armadura de bandas",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/scale-mail.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>CA 4 [15].</p>",
+  "quantity": 1,
+  "weight": 17.0,
+  "ve": 0,
+  "cost": 250.0,
+  "acBonus": 5,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Mago, Ladrón, Asesino, Druida, Bardo",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YobQVJ5NsjlLWAgP"
+}

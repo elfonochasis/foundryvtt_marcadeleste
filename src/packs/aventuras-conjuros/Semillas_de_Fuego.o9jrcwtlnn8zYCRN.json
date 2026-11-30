@@ -1,0 +1,34 @@
+{
+ "_id": "o9jrcwtlnn8zYCRN",
+ "name": "Semillas de Fuego",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador crear semillas de fuego de dos tipos diferentes, según desee el lanzador: Proyectiles: Permite crear hasta cuatro proyectiles con forma de bellota que pueden ser lanzados hasta una distancia máxima de cincuenta metros. Cuando son lanzados se ha de realizar una tirada de ataque a distancia, si se golpea el proyectil causa 2d8 puntos de daño al estallar, más 1d8 puntos de daño por fuego, además prende todo lo que sea susceptible de arder en un radio de dos metros Incendiarias: Permite crear hasta ocho bombas con forma de baya que no pueden ser lanzadas, pero se pueden depositar donde se quiera y, si el lanzador se encuentra a una distancia de cien metros y pronuncia una palabra de mando, la baya explota causando 2d8 puntos de golpe más 1d8 puntos de daño por fuego a todas las criaturas que se encuentren en un radio de cinco metros, además prende todo lo que sea susceptible de arder en el radio de acción de la baya. Las criaturas que se vean afectadas por la explosión tienen derecho a una tirada de salvación contra conjuros para sufrir sólo la mitad del daño.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "2d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!o9jrcwtlnn8zYCRN"
+}

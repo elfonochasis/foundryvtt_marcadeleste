@@ -1,0 +1,34 @@
+{
+ "_id": "rF8eYMgiJ4HfP2FR",
+ "name": "Muro de Niebla",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro, el druida crea un muro de niebla, cubriendo un área máxima de un cubo de seis metros de lado más tres metros por nivel. La niebla es muy espesa y oscurece toda la zona mitigando notablemente la luz disponible en el área. El muro puede ser disipado por un viento fuerte de al menos 30 km/h.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "50 metros",
+  "duration": "1 hora + 10 minutos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!rF8eYMgiJ4HfP2FR"
+}

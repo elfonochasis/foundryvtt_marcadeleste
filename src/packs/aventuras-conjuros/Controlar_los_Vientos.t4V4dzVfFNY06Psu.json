@@ -1,0 +1,34 @@
+{
+ "_id": "t4V4dzVfFNY06Psu",
+ "name": "Controlar los Vientos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro otorga al lanzador la capacidad de controlar los vientos en un área de quince metros de radio por nivel de lanzador. Por cada dos niveles de lanzador, el clérigo puede aumentar o disminuir la fuerza del viento en 20 km/hora, con los siguientes efectos: 40-80 km/h: Las criaturas voladoras pequeñas y los objetos de menos de un kilo se ven arrastrados. 80-120 km/h: Todas las criaturas voladoras, a excepción de las muy grandes, ven reducido su índice de movimiento a la mitad o no pueden volar. 120-200 km/h: No se puede volar en la zona, las criaturas terrestres de tamaño normal ven reducido su índice de movimiento a la mitad y cualquier objeto de menos de cuarenta kilos se mueve. +200 km/h: Cualquier criatura u objeto que se halle en la zona comienza a moverse como si se encontrara dentro de un tornado, sufriendo 2d10 puntos de golpe por turno mientras permanezca en la zona.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "10 minutos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "2d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!t4V4dzVfFNY06Psu"
+}

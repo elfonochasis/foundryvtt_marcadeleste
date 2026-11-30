@@ -1,0 +1,34 @@
+{
+ "_id": "JehtWuYSGeb5Bicu",
+ "name": "Crear Comida y Agua",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro hace aparecer de la nada comida y agua. Con cada uso de este hechizo, se consigue mantener durante todo un día a tres criaturas de tamaño humano, o a una grande, más una criatura adicional por nivel del conjurador (una grande por cada tres niveles). Cuando transcurren 24 horas, la comida comienza a pudrirse, no así el agua.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JehtWuYSGeb5Bicu"
+}

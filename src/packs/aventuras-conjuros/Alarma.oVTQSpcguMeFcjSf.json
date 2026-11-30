@@ -1,0 +1,34 @@
+{
+ "_id": "oVTQSpcguMeFcjSf",
+ "name": "Alarma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjurador deberá seleccionar el área sobre la que desea lanzar este sortilegio. Una vez realizado el conjuro, cualquier criatura que entre dentro del área de efecto provocará que suene un fuerte repiqueteo audible en un radio de veinte metros. Este radio se ve reducido en tres metros por cada puerta interpuesta y en seis metros por cada pared, durante un asalto. Las criaturas incorpóreas, invisibles y gaseosas activan la alarma igualmente, pero no una criatura que sea teletransportada al interior del área de efecto. El lanzador puede elegir otra versión del conjuro: en lugar de sonar una alarma en toda la zona, solamente se activa en su mente y es la única persona que se percata de la activación de la susodicha.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "4 horas + 1/2 hora/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oVTQSpcguMeFcjSf"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "8UxuB3H04fhFPBVb",
+ "name": "Sanar en Masa / Dañar en Masa",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro sanará todas las heridas de todas las criaturas en un radio de 6 metros del lanzador, restaurando sus puntos de golpe totales, eliminando cualquier enfermedad sufrida, así como la sordera y ceguera eventuales. También restaurará puntos de característica perdidos temporalmente. El conjuro también eliminará venenos del cuerpo de las víctimas, y efectos mentales provocados de manera natural o mágica, como la locura u otros desórdenes mentales. Sin embargo, el conjuro de sanar en masa no restaura niveles ni puntos de característica perdidos de manera permanente. Por otra parte, el conjuro tiene una versión inversa (dañar en masa), capaz de causar 10d12 puntos de daño a todos los muertos vivientes dentro del área.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "6 metros",
+  "duration": "Instantáneo",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "10d12",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8UxuB3H04fhFPBVb"
+}

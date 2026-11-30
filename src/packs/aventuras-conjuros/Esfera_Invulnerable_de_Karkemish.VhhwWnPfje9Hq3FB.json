@@ -1,0 +1,34 @@
+{
+ "_id": "VhhwWnPfje9Hq3FB",
+ "name": "Esfera Invulnerable de Karkemish",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el mago crea alrededor suyo una esfera mágica que apenas se distingue como un pequeño haz de luz. La esfera no se mueve del sitio en el que es creada, por lo que si el mago se mueve, dejará atrás la esfera. Una vez creada la esfera, ésta impide que el mago se vea afectado por cualquier conjuro de nivel 1 a 4, incluyendo los efectos de objetos mágicos o habilidades mágicas innatas de una criatura. La esfera puede ser eliminada mediante el conjuro de disipar magia.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VhhwWnPfje9Hq3FB"
+}

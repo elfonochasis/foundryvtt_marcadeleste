@@ -1,0 +1,34 @@
+{
+ "_id": "bLoYGry7gfRDx1pK",
+ "name": "Invisibilidad a los Animales",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/invisible.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La criatura tocada por el clérigo se tornará invisible para los animales.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bLoYGry7gfRDx1pK"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "sVv3SsNArrxdlai9",
+ "name": "Mano de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro invoca una mano del tamaño del lanzador que se interpone entre él y el oponente que el mago designe. La mano es incorpórea y se mueve de manera que siempre está entre los dos oponentes. No es posible engañar a la mano, aunque alguno de los dos oponentes se haga invisible. Mientras el conjuro esté activo, la mano perdurará interpuesta. La mano protege al lanzador de cualquier ataque que sufra por parte del enemigo designado, ya sea físico o mágico; de igual manera protege al oponente de cualquier ataque por parte del mago. La mano tiene un total de puntos de golpe igual a los del mago +10 PG adicionales, su CA es de 0 y sus tiradas de salvación son las mismas que las del mago. La mano desaparece al expirar el conjuro o si sus puntos de golpe son reducidos a cero.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sVv3SsNArrxdlai9"
+}

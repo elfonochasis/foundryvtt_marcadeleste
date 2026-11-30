@@ -1,0 +1,34 @@
+{
+ "_id": "HkN7I8oHc5IohuWK",
+ "name": "Armadura de placas y mallas",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Bonificador +7 a la CA. Incluye yelmo.</p>",
+  "quantity": 1,
+  "weight": 22.0,
+  "ve": 4,
+  "cost": 600.0,
+  "acBonus": 7,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Asesino, Bardo, Druida, Explorador, Ilusionista, Ladrón, Mago, Místico",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HkN7I8oHc5IohuWK"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "hG7pHtQnMEAA4mZx",
+ "name": "Encontrar Trampas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magnifying-glass.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador detectar todas las trampas (mecánicas o mágicas) que se encuentren dentro de la línea de visión del lanzador y el alcance del conjuro, que brillarán con una tenue luz azul sólo distinguible para él. El lanzador sabe que la trampa existe, pero no podrá discernir sus efectos ni como desactivarla.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hG7pHtQnMEAA4mZx"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "LeAtbfB5fvwx8zfJ",
+ "name": "Anillo de Tres Deseos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Forjado en platino con tres rubíes incrustados. Concede tres deseos con las limitaciones del conjuro. Cada deseo consume y hace desaparecer un rubí.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 97950,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LeAtbfB5fvwx8zfJ"
+}

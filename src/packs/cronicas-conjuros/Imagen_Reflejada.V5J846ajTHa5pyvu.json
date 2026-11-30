@@ -1,0 +1,34 @@
+{
+ "_id": "V5J846ajTHa5pyvu",
+ "name": "Imagen Reflejada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este conjuro, el lanzador podrá crear 1d4 reflejos de su propia imagen que imitarán todos sus movimientos, siendo indistinguibles. Estas imágenes aparecerán próximas al lanzador y se moverán a la par que él mismo. El lanzador no necesita mantener la concentración y sus imágenes reflejadas permanecerán junto a él hasta que se agote el conjuro. Las imágenes no son reales y no pueden, por tanto, realizar tareas, pues son una mera ilusión. Cualquier ataque sobre el lanzador golpeará primero contra una de estas imágenes, haciendo que desaparezca hasta que no quede ninguna.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "3 asaltos/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!V5J846ajTHa5pyvu"
+}

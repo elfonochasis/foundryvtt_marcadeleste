@@ -1,0 +1,25 @@
+{
+ "_id": "cwhh1e1GoUGsxxeh",
+ "name": "Fortaleza enana (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Su tabla de tiradas de salvación refleja su férrea voluntad, sobre todo frente a la magia.</p>",
+  "source": "Clase: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cwhh1e1GoUGsxxeh"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "MYliFC0jyNAhVFQL",
+ "name": "Extinguir Fuego",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro extingue cualquier fuego no mágico en un área de 15 x 15 metros desde el punto designado por el lanzador o el fuego mágico creado por un único objeto mágico (los artefactos mágicos de especial poder son inmunes a este conjuro). El conjuro también puede disipar los efectos de otros conjuros basados en un fuego presente en el área. En este último caso, el lanzador deberá realizar una tirada enfrentada de INT cuyo grado de dificultad será igual al nivel del lanzador del conjuro que deseamos disipar. Criaturas de fuego presentes en el área, como elementales de fuego, sufren 1d4 puntos de daño por cada nivel del lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "(@details.level)d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MYliFC0jyNAhVFQL"
+}

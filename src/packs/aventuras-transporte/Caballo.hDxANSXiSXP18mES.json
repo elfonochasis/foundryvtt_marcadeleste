@@ -1,0 +1,30 @@
+{
+ "_id": "hDxANSXiSXP18mES",
+ "name": "Caballo",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Hasta ~100 kg a unos 40 m de movimiento; con más carga, a la mitad.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 75.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hDxANSXiSXP18mES"
+}

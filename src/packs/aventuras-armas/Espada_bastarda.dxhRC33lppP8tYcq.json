@@ -1,0 +1,37 @@
+{
+ "_id": "dxhRC33lppP8tYcq",
+ "name": "Espada bastarda",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Arma de calidad; daño 2d4.</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 20.0,
+  "damage": "2d4",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dxhRC33lppP8tYcq"
+}

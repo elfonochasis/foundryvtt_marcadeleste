@@ -1,0 +1,34 @@
+{
+ "_id": "7TgxzOJsaQ1Al1mz",
+ "name": "Velas (10)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cada una ilumina 2 m de radio durante 1 hora.</p>",
+  "quantity": 1,
+  "weight": 0.0,
+  "ve": 0,
+  "cost": 0.1,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 10,
+   "max": 10
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7TgxzOJsaQ1Al1mz"
+}

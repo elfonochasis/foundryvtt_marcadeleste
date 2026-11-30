@@ -1,0 +1,34 @@
+{
+ "_id": "7gNCOnJaeqg1kdXn",
+ "name": "Salto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro puede ser lanzado sobre el propio mago o sobre cualquier persona que toque. Una vez realizado el conjuro, el objetivo del mismo podrá saltar diez metros hacia delante, tres hacia atrás o cinco hacia arriba una vez por turno. Este salto no impide al aventurero realizar la acción que desee durante su asalto, por ejemplo puede saltar y atacar en un mismo asalto.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1d4 asalto + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7gNCOnJaeqg1kdXn"
+}

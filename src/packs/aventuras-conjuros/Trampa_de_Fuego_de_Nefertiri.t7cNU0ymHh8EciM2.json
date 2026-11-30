@@ -1,0 +1,34 @@
+{
+ "_id": "t7cNU0ymHh8EciM2",
+ "name": "Trampa de Fuego de Nefertiri",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una trampa de fuego que se puede poner en cualquier objeto que sea susceptible de ser cerrado, como una puerta, cofre, botella, etc. Una vez lanzado el conjuro sobre el objeto, el mismo se desencadenará cuando sea abierto por cualquier criatura que no conozca la palabra clave que permite manipular el objeto sin detonar la trampa. Cuando esto ocurre, provoca una explosión de 1,5 metros de diámetro alrededor del objeto, todas las criaturas dentro de esta área sufrirán 1d10 puntos de golpe más 1 pg por nivel del lanzador, hasta un máximo de 10 pg, las criaturas afectadas tienen derecho a una tirada de salvación contra conjuros para mitad de daño. Nefertiri fue una poderosa hechicera oriunda de la misteriosa Cirinea, nacida muchos siglos atrás en la ciudad de Nefter, en Neferu. Se cree que, después de morir, fue enterrada en una mastaba fabricada de pura plata en el desierto, dentro de la cual ocultó todas sus riquezas, incluyendo docenas de objetos mágicos y artefactos de poder arcano. Desde entonces, muchos aventureros se han lanzado en busca de esta fabulosa tumba, pero nadie parece haberla encontrado, o ha vivido para regresar y contarlo.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente hasta descargada",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!t7cNU0ymHh8EciM2"
+}

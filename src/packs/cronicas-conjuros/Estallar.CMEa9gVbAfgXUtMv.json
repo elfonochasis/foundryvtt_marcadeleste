@@ -1,0 +1,34 @@
+{
+ "_id": "CMEa9gVbAfgXUtMv",
+ "name": "Estallar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea una onda sónica que rompe en docenas de pedazos cualquier cristal o sustancia quebradiza dentro de un área de 8 x 8 metros. Cosas como pociones, ventanas, espejos, etc., son vulnerables a este hechizo siempre que su peso no sea mayor a 0,5 kilos por nivel de lanzador. Si el conjuro se concentra en un único objeto, el elemento puede pesar hasta 5 kilos por nivel de lanzador y se verá afectado sin importar el material o su composición. Todos los objetos inanimados tienen derecho a una tirada de salvación de constitución para evitar los efectos de este conjuro. A discreción del Narrador, cualquier criatura de material frágil (como un gólem de cristal) recibirá 1d6 puntos de daño por nivel del lanzador, con derecho a una tirada de salvación de CON que puede reducir este daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Instantáneo",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CMEa9gVbAfgXUtMv"
+}

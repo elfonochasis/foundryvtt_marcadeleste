@@ -1,0 +1,34 @@
+{
+ "_id": "fDHVHUWZ6UK3s01A",
+ "name": "Aura Indetectable",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo permite al lanzador enmascarar el aura de un objeto mágico para que no pueda ser detectado. Sin embargo, un hechizo de identificar o similar revelará la verdadera naturaleza del objeto. El objeto blanco del conjuro no puede pesar más de 2,5 kilos por nivel del lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fDHVHUWZ6UK3s01A"
+}

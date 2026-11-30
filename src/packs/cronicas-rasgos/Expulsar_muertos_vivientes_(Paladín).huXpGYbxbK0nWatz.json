@@ -1,0 +1,25 @@
+{
+ "_id": "huXpGYbxbK0nWatz",
+ "name": "Expulsar muertos vivientes (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A partir de nivel 3, un paladín gana la habilidad de expulsar muertos vivientes como si fuese un clérigo de dos niveles menos que su nivel. Es decir, un paladín de nivel 3 puede expulsar muertos vivientes como un clérigo de nivel 1, un paladín de nivel 4 como un clérigo del 2, un paladín de nivel 5 como un clérigo del 3 y así en adelante.</p>",
+  "source": "Clase: Paladín",
+  "level": 3
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!huXpGYbxbK0nWatz"
+}

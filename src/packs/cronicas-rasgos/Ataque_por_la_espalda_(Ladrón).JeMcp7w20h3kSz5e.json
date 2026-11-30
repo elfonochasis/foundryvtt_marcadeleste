@@ -1,0 +1,25 @@
+{
+ "_id": "JeMcp7w20h3kSz5e",
+ "name": "Ataque por la espalda (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El ladrón evitará en lo posible enfrentarse a sus enemigos cara a cara, prefiriendo atacar arteramente por la espalda para asegurarse así toda ventaja posible. Para ello, primero debe tener éxito en una tirada de moverse en silencio o bien de esconderse, según lo que mejor aplique. Si tiene éxito, podrá realizar una tirada de ataque por la espalda con un bonificador de +4. Si tiene éxito, causará doble de daño a la víctima (por ejemplo, si emplea una daga, causará 1d4 x 2 más cualquier otro modificador aplicable). Para poder usar esta habilidad, la víctima escogida debe poseer unas características físicas determinadas y discernibles, pues es imposible hacer, por ejemplo, un ataque por la espalda contra un cubo gelatinoso, un cieno gris u otras criaturas similares.</p><p>Según el ladrón gana experiencia, el daño causado por este ataque se incrementa. A nivel 5 el ataque causa el triple de daño, y a partir del nivel 9, causa el cuádruple. No se puede combinar el ataque por la espalda con el ataque furtivo. Esta habilidad recibe penalizadores si el ladrón porta una armadura que no figura en su lista de armaduras permitidas.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JeMcp7w20h3kSz5e"
+}

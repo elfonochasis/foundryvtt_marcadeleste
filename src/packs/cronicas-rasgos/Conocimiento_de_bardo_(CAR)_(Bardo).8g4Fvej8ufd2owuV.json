@@ -1,0 +1,25 @@
+{
+ "_id": "8g4Fvej8ufd2owuV",
+ "name": "Conocimiento de bardo (CAR) (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los bardos son maestros en obtener información escuchando con atención las narraciones y relatos de otras gentes, deslizando las preguntas apropiadas en el momento apropiado. Eso les permite realizar una tirada de característica de carisma (CAR) para determinar si pueden obtener información relevante acerca de personas importantes, objetos, artefactos o lugares legendarios. Esta tirada no revelará los poderes exactos de un objeto o artefacto mágico, pero si puede aportar pistas sobre sus posibles usos, trasfondo e historia. El empleo de esta habilidad también permite al bardo comprender parcialmente algunos lenguajes o dialectos locales, así como el canto de los ladrones y el lenguaje druídico. El Narrador debería establecer el nivel de desafío (ND) para la tirada dependiendo de si la información es:</p><p>•\t Información pública: es un tema conocido por la mayoría de la población local. •\t Información poco común: es un asunto conocido por unas pocas, aunque accesibles, fuentes. •\t Información muy poco difundida: es un asunto conocido por unos pocos muy difíciles de contactar. •\t Información prácticamente desconocida: solo en poder de unos pocos sabios y estudiosos.</p>",
+  "source": "Clase: Bardo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8g4Fvej8ufd2owuV"
+}

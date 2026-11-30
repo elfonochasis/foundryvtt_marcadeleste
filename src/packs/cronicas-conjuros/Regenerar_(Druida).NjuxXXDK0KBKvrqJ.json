@@ -1,0 +1,34 @@
+{
+ "_id": "NjuxXXDK0KBKvrqJ",
+ "name": "Regenerar (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá, gracias a este conjuro, regenerar extremidades cercenadas, huesos rotos u otros órganos maltrechos por motivos muy diversos. El conjuro restaura adicionalmente 1d8 puntos de golpe + 1 PG por nivel del lanzador. Las extremidades regeneradas tardarán 1d12 asaltos en volver a ser totalmente funcionales.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "3 asaltos",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NjuxXXDK0KBKvrqJ"
+}

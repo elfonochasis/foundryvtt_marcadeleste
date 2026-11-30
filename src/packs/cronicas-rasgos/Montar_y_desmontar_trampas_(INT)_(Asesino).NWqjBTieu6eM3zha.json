@@ -1,0 +1,25 @@
+{
+ "_id": "NWqjBTieu6eM3zha",
+ "name": "Montar y desmontar trampas (INT) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un asesino puede usar esta habilidad para localizar, montar o desmontar trampas. Cada uso requerirá una tirada, y solo se podrá realizar una tirada según las circunstancias. Por ejemplo, nuestro asesino logra localizar una trampa empleando esta habilidad. Una vez localizada, intenta desmontarla, efectuando una nueva tirada. El resultado de la misma es un fallo, así que nuestro aventurero no logra comprender el mecanismo que la acciona y no puede inutilizarlo. El asesino no podrá volver a tirar para desmontar la misma trampa, y es posible que, a discreción del Narrador, su intento fallido provoque la activación de la trampa, sufriendo sus efectos. Localizar una trampa en un lugar preciso, como el pomo de una puerta o su cerradura, llevará al menos 1 asalto. Detectar una trampa en una habitación de unos cuatro por cuatro metros supondrá al menos 1 turno de tiempo. Un resultado positivo en la tirada revelará la trampa más simple en un objeto o en el área inspeccionada, pues es posible que existan más trampas en el sitio u objeto. En ese caso, se requerirá una tirada de buscar trampas para cada posible trampa presente. El asesino también podrá detectar trampas mágicas, pero será mucho más complicado que hacerlo con las más mundanas. En este caso, y también en el caso de trampas mecánicas complejas, el Narrador puede ajustar el nivel de desafío (ND) o establecer penalizadores a las tiradas basándose en el nivel o dado de golpe de aquel que montó la trampa. En cualquier caso, será necesario que el asesino disponga de herramientas de ladrón para localizar o montar trampas. Generalmente, dependiendo de su naturaleza,</p><p>un asesino tardará 1d4 asaltos en desmontar una trampa. Para montar una trampa nueva, o volver a montar una ya disparada, será necesaria una tirada de habilidad, además de los materiales y herramientas precisas. Si el asesino vuelve a montar una trampa que antes había desmontado con éxito, disfrutará de un bonificador de +5 a su tirada.</p><p>Localizar una trampa no se verá afectado por la armadura que se porte, al contrario que el proceso de montar y desmontarlas, que sí se ve penalizado.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NWqjBTieu6eM3zha"
+}

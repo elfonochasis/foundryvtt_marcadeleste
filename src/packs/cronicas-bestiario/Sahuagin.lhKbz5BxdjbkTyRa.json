@@ -1,0 +1,137 @@
+{
+ "_id": "lhKbz5BxdjbkTyRa",
+ "name": "Sahuagin",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 20 metros nadando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1",
+  "alignment": "Legal maligno (LM)",
+  "xp": 22,
+  "count": "4-20",
+  "size": "Mediano",
+  "intelligence": "Alta",
+  "kind": "humanoide",
+  "special": "<p><b>Especial:</b> infravisión, frenesí, comunicarse con los tiburones</p><p>Los sahuagin son habitantes de los mares, humanoides inteligentes que habitan en enormes ciudades submarinas. Son una especie belicosa y agresiva, siempre a la gresca, incluso con otras especies submarinas, como sus parientes, los locathah. Una vez al día, los sahuagin pueden entrar en un frenesí, que provoca un aumento de su agresividad, ganando un bonificador de +2 al ataque y +2 al daño, sufriendo un penalizador de -2 a su CA. Este frenesí se prolongará hasta que el sahuagin elimine a sus contrincantes o muera. Los sahuagin pueden comunicarse con los tiburones, y emplearlos como monturas.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "RD5vmnJZPmld4Ua8",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lhKbz5BxdjbkTyRa.RD5vmnJZPmld4Ua8"
+  },
+  {
+   "_id": "F5NJHCvbRLFgpsIm",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lhKbz5BxdjbkTyRa.F5NJHCvbRLFgpsIm"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Sahuagin",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lhKbz5BxdjbkTyRa"
+}

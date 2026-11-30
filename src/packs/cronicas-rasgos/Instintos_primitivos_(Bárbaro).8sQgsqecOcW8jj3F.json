@@ -1,0 +1,25 @@
+{
+ "_id": "8sQgsqecOcW8jj3F",
+ "name": "Instintos primitivos (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los bárbaros son capaces de recurrir a una fuerza que va más allá de lo físico, alimentada por instintos más cercanos a los de los animales que a los de los humanos. Esta habilidad solo se puede emplear si el bárbaro se lanza a la acción, ya sea al comienzo del asalto o como un último esfuerzo desesperado. Cualquier intento de huir, recular o si la acción se discute o medita, niega inmediatamente el uso de esta habilidad. El bárbaro gana un bonificador de +4 si la acción que quiere llevar a cabo implica una tirada de característica por fuerza (FUE), destreza (DES) o constitución (CON). El bárbaro no puede usar esta habilidad si lleva una armadura que pese más de 12 kilos. Hay que tener presente que nuestro bárbaro tampoco podrá utilizar la habilidad, incluso tratándose de un último esfuerzo, si huyó con antelación del desafío que ha terminado desencadenando la situación actual.</p><p>Los instintos primitivos del bárbaro también permiten que nuestro aventurero contenga la respiración durante un período de tiempo más largo de lo normal, corra largas distancias, y sobreviva más tiempo en temperaturas y condiciones climáticas extremas. Ninguna de estas capacidades requiere una tirada de característica. En cambio, tienen una duración limitada. Los bárbaros pueden contener la respiración durante un número de asaltos igual a su puntuación de constitución (CON). Y podrán sobrevivir en ambientes, temperaturas y condiciones climáticas extremas durante un día más de lo que podría hacerlo una persona normal. Por último, la gran resistencia de los bárbaros les permite correr largas distancias sin cansarse, pudiendo recorrer en un día el doble de la distancia habitual.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8sQgsqecOcW8jj3F"
+}

@@ -1,0 +1,100 @@
+{
+ "_id": "XVpqGIjU5RYqjeGA",
+ "name": "Hada",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 4,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 2,
+   "max": 2
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 metros volando",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 7,
+  "treasure": "1",
+  "alignment": "Neutral (N)",
+  "xp": 23,
+  "count": "1-10",
+  "size": "Pequeño",
+  "intelligence": "Superior",
+  "kind": "feérico",
+  "special": "<p><b>Especial:</b> visión en la oscuridad, resistencia a conjuros 6, invisibilidad mejorada, conjuros</p><p>Las hadas son seres diminutos de aspecto infantil con dos alas similares a las de una mariposa. A pesar de su naturaleza desconfiada, suelen ser muy curiosas por lo que siempre andan metidas en líos. Poseen un extraño sentido del humor y son capaces de realizar pequeños encantamientos mágicos para burlarse de los demás. Un grupo de cinco hadas pueden invocar un conjuro de maldición, aunque el resultado siempre será una broma pesada sin mala intención como, por ejemplo, que a una de sus víctimas le crezca una cola o que confunda una rama con su espada. El efecto de este conjuro queda a la imaginación del Narrador. Los resultados de la maldición de las hadas se pueden combatir con el hechizo quitar maldición. Adicionalmente, algunas hadas tienen la capacidad de tornarse invisibles y lanzar algunos conjuros arcanos, a discreción del Narrador.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "JCkg8BbrONNFdh3g",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XVpqGIjU5RYqjeGA.JCkg8BbrONNFdh3g"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Hada",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!XVpqGIjU5RYqjeGA"
+}

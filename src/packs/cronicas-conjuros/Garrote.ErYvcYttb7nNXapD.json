@@ -1,0 +1,34 @@
+{
+ "_id": "ErYvcYttb7nNXapD",
+ "name": "Garrote",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo permite dotar de poder mágico a un garrote, palo u objeto similar, que ganará un bonificador de +1 en la tirada de ataque, y pasando a causar 1d6+1 de daño. Además, el garrote será considerado arma mágica mientras dure el conjuro. intacto una vez acabe el conjuro. Las criaturas afectadas retendrán sus puntuaciones de INT, SAB y CAR, y obtendrán las de FUE, DES y CON de la forma animal adoptada.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d6+1",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ErYvcYttb7nNXapD"
+}

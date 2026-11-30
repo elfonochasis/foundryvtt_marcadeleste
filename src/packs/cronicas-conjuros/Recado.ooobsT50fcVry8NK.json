@@ -1,0 +1,34 @@
+{
+ "_id": "ooobsT50fcVry8NK",
+ "name": "Recado",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjuro de recado nos permitirá remitir un mensaje de no más de 25 palabras a un individuo conocido, incluyendo familiares animales, que serán capaces de comprender el mensaje, por muy lejos que se encuentren. No obstante, si el destinatario de nuestro mensaje se encuentra en otro plano de existencia, el lanzador deberá tener éxito en una tirada de CAR para lograr que el mensaje alcance a su objetivo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ooobsT50fcVry8NK"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "19umMar5V7B6gK4e",
+ "name": "Inmovilizar Persona",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite inmovilizar a una criatura, paralizándola en su posición. Los muertos vivientes y todos los monstruos mayores que un ogro o un troll, no se ven afectados por este hechizo. Al quedar inmovilizadas, las criaturas seguirán respirando normalmente, siendo conscientes de lo que ocurre a su alrededor, aunque no podrán hablar ni realizar acción alguna. Las víctimas de este conjuro tienen derecho a una tirada de salvación contra conjuros para evitar quedar paralizadas. Este hechizo puede llegar a afectar a un máximo de 1d4 criaturas, pero si se dirige en exclusiva contra un único individuo, el mismo deberá realizar su tirada de salvación con un penalizador de -2.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "1 turno por nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!19umMar5V7B6gK4e"
+}

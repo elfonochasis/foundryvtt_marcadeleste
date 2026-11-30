@@ -1,0 +1,34 @@
+{
+ "_id": "5TQqqeBBWGwPzDuj",
+ "name": "Atrapar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Antes de lanzar el conjuro, el mago debe dibujar un círculo en el suelo, tras lo cual convoca a una criatura. Se puede llamar a un monstruo en general, o a una criatura específica que conozca por su nombre. Una vez invocada, la criatura tiene derecho a una tirada de salvación contra conjuros, si la supera no será “atrapada” en el círculo y sabrá que el mago ha intentado realizar una acción hostil contra ella, se creará la imagen del mago en su mente y a partir de ese momento será su enemigo. Por el contrario, si no supera la tirada, la criatura será teletransportada al interior del círculo. Una vez en el interior del círculo, el hechicero ha de convencer a la criatura de que acepte la misión encomendada para así liberarlo de su atrapamiento. La criatura confinada tiene derecho cada día a una tirada porcentual para intentar salir del círculo, disponiendo de un 10% de probabilidades de salir del círculo más un 5% adicional por cada DG que tenga más que el mago. Por ejemplo, si un conjurador de nivel 7 atrapa a una criatura de 10 dados de golpe, la misma tendrá un 25% de probabilidades de escapar del círculo. Una vez fuera del círculo, es muy probable que intenté atacar al mago. Si la criatura falla y se queda atrapada, el mago tiene 24 horas para convencerla de que haga la misión. Para saber si lo consigue, se realiza una tirada de inteligencia enfrentada entre la criatura y el mago, el Narrador aplicará un penalizador de -1 a -6 a favor del mago dependiendo de lo persuasivo que se muestre con la criatura. Si no logra convencerla no podrá realizar un nuevo intento hasta el día siguiente, con el riesgo de que la criatura rompa la protección del círculo. Este ciclo se repetirá hasta que la criatura logre liberarse o el mago la persuada. Una vez lanzado el conjuro, no es posible echar marcha atrás, y si el conjurador abandona la zona del círculo de protección, éste se desvanece liberando a la criatura.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5TQqqeBBWGwPzDuj"
+}

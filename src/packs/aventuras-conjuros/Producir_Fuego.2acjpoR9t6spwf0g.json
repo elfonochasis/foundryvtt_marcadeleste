@@ -1,0 +1,34 @@
+{
+ "_id": "2acjpoR9t6spwf0g",
+ "name": "Producir Fuego",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro el druida puede crear fuego normal de un tamaño máximo de un cuadrado de cinco metros de lado. El fuego dura únicamente un turno e inflige a todas las criaturas que se hallen dentro del área 1d6 puntos de golpe + 1 punto por nivel de lanzador; además, todos los materiales inflamables comienzan a arder inmediatamente.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "50 metros",
+  "duration": "1 turno",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2acjpoR9t6spwf0g"
+}

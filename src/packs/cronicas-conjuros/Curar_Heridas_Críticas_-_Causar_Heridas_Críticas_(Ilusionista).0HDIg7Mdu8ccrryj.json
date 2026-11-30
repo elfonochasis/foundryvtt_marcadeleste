@@ -1,0 +1,34 @@
+{
+ "_id": "0HDIg7Mdu8ccrryj",
+ "name": "Curar Heridas Críticas / Causar Heridas Críticas (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/healing.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite restaurar hasta 5d8 puntos de daño en la criatura tocada. Mediante este sortilegio nunca subirán los puntos de golpe por encima del máximo actual del blanco. También puede emplearse su reverso, causar heridas graves, que ocasiona un daño de 5d8 a la criatura tocada (ataque sin armas). La víctima tiene derecho a una tirada de salvación de SAB para reducir el daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "5d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0HDIg7Mdu8ccrryj"
+}

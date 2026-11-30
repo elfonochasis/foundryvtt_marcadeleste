@@ -1,0 +1,25 @@
+{
+ "_id": "jZ16MJ8FnHQPTeAr",
+ "name": "Aguante (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando un bárbaro alcanza el nivel 6, y gracias a sus extraordinarias facultades físicas, reciedumbre natural, vigor y empuje, puede persistir en el combate más allá de lo razonable. Una vez al día, cuando sus puntos de golpe se vean reducidos a un número en concreto: 12 puntos de golpe o menos para los niveles 6-9; 18 puntos de golpe o menos en los niveles 10-14; y 24 puntos de golpe o menos para los niveles 15 y posteriores; podrá activar esta habilidad. En ese momento, el bárbaro gana inmediatamente 12 puntos de golpe adicionales. Cualquier daño infligido posteriormente se restará primero de esos puntos de golpe extra. Esta capacidad permanece activa mientras continúe el combate. Una</p><p>vez finalizan los efectos de la habilidad, el aventurero pierde los puntos de golpe extra que aún conservara, quedando como mínimo a 1 PG si al restar dichos puntos extra el resultado fuese menor o igual a 0.</p><p>Esta resiliencia salvaje otorga al bárbaro otra capacidad única. Si el aventurero sufre un daño tal que ve sus puntos de golpe reducidos a 0 o menos, y siempre que no haya utilizado ya esta habilidad previamente ese día, su férrea determinación entrará en juego proporcionándole 12 puntos de golpe adicionales de manera inmediata. Si los puntos de golpe adicionales permiten al bárbaro conservar un total de puntos de golpe superior a 0, se mantendrá en pie y podrá seguir luchando. Sin embargo, nada podrá salvar a nuestro bárbaro si un ataque reduce sus puntos de golpe por debajo de -9.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 6
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jZ16MJ8FnHQPTeAr"
+}

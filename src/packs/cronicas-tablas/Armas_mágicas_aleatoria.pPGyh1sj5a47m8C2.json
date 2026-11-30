@@ -1,0 +1,243 @@
+{
+ "_id": "pPGyh1sj5a47m8C2",
+ "name": "Armas mágicas (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Arma mágica al azar del compendio (una entrada por tipo; todas con la misma probabilidad).</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "g91TeXNMYc1V6eXe",
+   "type": "document",
+   "name": "Arma +1",
+   "text": "Arma +1",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.rSKf0d2H31nfRVlD",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.g91TeXNMYc1V6eXe"
+  },
+  {
+   "_id": "h2jrLXEZpSeEg0XX",
+   "type": "document",
+   "name": "Arma +2",
+   "text": "Arma +2",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.WCZ68lya5UL3EQXJ",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.h2jrLXEZpSeEg0XX"
+  },
+  {
+   "_id": "eB7Zrdk9LZAaVnSN",
+   "type": "document",
+   "name": "Arma +3",
+   "text": "Arma +3",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.FXCf38eidIMwO5WG",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.eB7Zrdk9LZAaVnSN"
+  },
+  {
+   "_id": "nj6AnEXygqi6iBI2",
+   "type": "document",
+   "name": "Arma +4",
+   "text": "Arma +4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.gT0LXCHKtPka9BOy",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.nj6AnEXygqi6iBI2"
+  },
+  {
+   "_id": "7rMfv8P0MWLOf1IF",
+   "type": "document",
+   "name": "Arma +5",
+   "text": "Arma +5",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.kFEWl6jWVJuC9MA4",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.7rMfv8P0MWLOf1IF"
+  },
+  {
+   "_id": "S3J3j6SIEQf7XDx3",
+   "type": "document",
+   "name": "Arma Afilada",
+   "text": "Arma Afilada",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.uVzJ22zjm6Txf4gx",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.S3J3j6SIEQf7XDx3"
+  },
+  {
+   "_id": "ze2kQgJvMJP4D6k2",
+   "type": "document",
+   "name": "Arma de Luz",
+   "text": "Arma de Luz",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.Xs0JQ3Mot3btqLAN",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.ze2kQgJvMJP4D6k2"
+  },
+  {
+   "_id": "jmOGF87XSKzlzTvC",
+   "type": "document",
+   "name": "Arma Detectora de Muertos Vivientes",
+   "text": "Arma Detectora de Muertos Vivientes",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.vuKo7EDCuVMR6eHE",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.jmOGF87XSKzlzTvC"
+  },
+  {
+   "_id": "jsB9bLvTt4EGXP66",
+   "type": "document",
+   "name": "Arma Defensiva",
+   "text": "Arma Defensiva",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.r7ESyUUj8qbxorX3",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.jsB9bLvTt4EGXP66"
+  },
+  {
+   "_id": "FwiwjZeM9RebTlUU",
+   "type": "document",
+   "name": "Arma Vorpalina",
+   "text": "Arma Vorpalina",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.zkmDSrGKXllQ5Z1j",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pPGyh1sj5a47m8C2.FwiwjZeM9RebTlUU"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!pPGyh1sj5a47m8C2"
+}

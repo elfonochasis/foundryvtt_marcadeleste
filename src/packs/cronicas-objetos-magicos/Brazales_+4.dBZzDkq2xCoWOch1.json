@@ -1,0 +1,30 @@
+{
+ "_id": "dBZzDkq2xCoWOch1",
+ "name": "Brazales +4",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Parecen brazaletes ornamentales. Conceden +4 a la CA, pero no se aplican si se lleva armadura; tampoco se combinan con otros bonificadores mágicos (solo cuenta el más alto).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 16000,
+  "equipped": false,
+  "acBonus": 4,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dBZzDkq2xCoWOch1"
+}

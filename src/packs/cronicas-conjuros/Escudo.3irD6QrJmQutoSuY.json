@@ -1,0 +1,34 @@
+{
+ "_id": "3irD6QrJmQutoSuY",
+ "name": "Escudo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-shield.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con este sortilegio se crea un muro invisible frente al lanzador del conjuro. La barrera se mueve con el aventurero imitando todos sus movimientos. Mientras permanezca en efecto, el escudo mágico proporciona la siguiente clase de armadura al lanzador: CA 16 contra ataques cuerpo a cuerpo; CA 17 contra proyectiles de arcos, ballestas u hondas; CA 18 contra proyectiles arrojados a mano, como lanzas, jabalinas o dagas. El lanzador puede añadir su bonificador por DES a la CA otorgada. Este conjuro también proporciona total inmunidad contra el conjuro proyectil mágico. Otros ataques realizados desde direcciones diferentes a la frontal no se ven afectados por el escudo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 turno/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3irD6QrJmQutoSuY"
+}

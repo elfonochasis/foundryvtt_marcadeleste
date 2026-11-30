@@ -1,0 +1,243 @@
+{
+ "_id": "breadAgdErzMInC1",
+ "name": "Anillos mágicos (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Anillo mágico al azar del compendio.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "rR2xtRe6ONloaSpI",
+   "type": "document",
+   "name": "Anillo de Protección +1",
+   "text": "Anillo de Protección +1",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.SWl5ouZqfKmEznFD",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.rR2xtRe6ONloaSpI"
+  },
+  {
+   "_id": "hA2YZbqE8Yef2PUc",
+   "type": "document",
+   "name": "Anillo de Protección +2",
+   "text": "Anillo de Protección +2",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.UoQlCJyOh55z6Xez",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.hA2YZbqE8Yef2PUc"
+  },
+  {
+   "_id": "ifF3uO7q0OnYpEo7",
+   "type": "document",
+   "name": "Anillo de Protección +3",
+   "text": "Anillo de Protección +3",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.1t5cVfgDddzoQRr2",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.ifF3uO7q0OnYpEo7"
+  },
+  {
+   "_id": "gbbUYJQzJJLgQw6v",
+   "type": "document",
+   "name": "Anillo de Caída de Pluma",
+   "text": "Anillo de Caída de Pluma",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.UR6ObJnlUdjlaWmY",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.gbbUYJQzJJLgQw6v"
+  },
+  {
+   "_id": "ZNPvF0dRPyJZ4VyI",
+   "type": "document",
+   "name": "Anillo de Nadar",
+   "text": "Anillo de Nadar",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.9BsEAGuEpr8qn4rg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.ZNPvF0dRPyJZ4VyI"
+  },
+  {
+   "_id": "LwpLXp90dvRQrsFk",
+   "type": "document",
+   "name": "Anillo de Invisibilidad",
+   "text": "Anillo de Invisibilidad",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.7gojj3aRF05nLWWf",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.LwpLXp90dvRQrsFk"
+  },
+  {
+   "_id": "fgj0nd8AIRwgmdki",
+   "type": "document",
+   "name": "Anillo de Resistencia a los Elementos",
+   "text": "Anillo de Resistencia a los Elementos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.PhcaD19lumHGPY1f",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.fgj0nd8AIRwgmdki"
+  },
+  {
+   "_id": "LdwXo2MhnbRFlXCH",
+   "type": "document",
+   "name": "Anillo de Almacenar Conjuros",
+   "text": "Anillo de Almacenar Conjuros",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.0G3BdXwCJpOPTEsj",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.LdwXo2MhnbRFlXCH"
+  },
+  {
+   "_id": "fFh0XupUfey7eY78",
+   "type": "document",
+   "name": "Anillo de Tres Deseos",
+   "text": "Anillo de Tres Deseos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.JFAFrlB2HBXSdRwp",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.fFh0XupUfey7eY78"
+  },
+  {
+   "_id": "Co3K78mUbfZCtfvG",
+   "type": "document",
+   "name": "Anillo de Comandar Elementales de Agua",
+   "text": "Anillo de Comandar Elementales de Agua",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.zeN6ac5K3PPqqGFw",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!breadAgdErzMInC1.Co3K78mUbfZCtfvG"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!breadAgdErzMInC1"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "4SWvN99DPA17TXyP",
+ "name": "Protección contra Proyectiles",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/bolt-spell-cast.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El receptor de este conjuro será inmune a pequeños proyectiles no mágicos, tales como virotes de ballesta, dardos o flechas.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Receptor",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4SWvN99DPA17TXyP"
+}

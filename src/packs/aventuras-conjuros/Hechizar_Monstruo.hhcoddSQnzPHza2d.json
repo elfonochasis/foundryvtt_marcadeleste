@@ -1,0 +1,34 @@
+{
+ "_id": "hhcoddSQnzPHza2d",
+ "name": "Hechizar Monstruo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro es similar al de Hechizar persona, aunque no está limitado a criaturas humanoides menores en tamaño o iguales a un ogro o troll. Sólo una criatura monstruoso se verá afectada si tiene 4 DG o menos. Un grupo de monstruos puede ser afectado siempre que tengan 3 DG o menos, lanzando 3d6 para determinar el total de criaturas afectadas.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hhcoddSQnzPHza2d"
+}

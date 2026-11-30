@@ -1,0 +1,34 @@
+{
+ "_id": "Wd54JjcckqBDO9bL",
+ "name": "Amistad Animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro, el druida consigue la amistad del animal designado dentro del alcance del conjuro, el único requisito es que dicho animal tenga una puntuación de inteligencia entre 1-4 y que las intenciones del druida sean buenas; si se quiere usar al animal con malas intenciones la criatura lo detecta y el conjuro no funciona. El animal tiene derecho a una tirada de salvación contra conjuros, si no la supera, seguirá al druida a partir de dicho momento. El druida puede enseñar un máximo de tres trucos al animal, similares a los que se pueden enseñar a un perro, como puede ser defenderlo, cazar para él, coger objetos, etc. El druida puede solicitar la amistad de un máximo de dos DG de animales por nivel. El conjuro es permanente, pero si el druida se separara de alguno de los animales durante más de una semana, los mismos se olvidarán de todo y retomarán su existencia normal.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Wd54JjcckqBDO9bL"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "wyGwNrTHckRQ8OIe",
+ "name": "Pirotecnia (Ilusionista, Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá elegir una fuente de fuego próxima, bien una antorcha o fanal, fuego, hoguera o similar, y emplear dicha llama para crear efectos pirotécnicos (fuegos artificiales), una deflagración de fuego o una densa nube de humo negro. Los fuegos artificiales serán brillantes y cegadores, de colores vivos e intensos. Dichos efectos cegarán momentáneamente a cualquier criatura dentro de un área de 30 metros durante 1d4 asaltos (una tirada de salvación de DES anula este efecto). La resistencia a la magia también evita los efectos de la ceguera. El humo producido se extenderá por un área de 12 metros, entorpeciendo la visión y causando asfixia y tos a todos los presentes dentro de la misma durante 1 asalto por nivel del lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "45 metros",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wyGwNrTHckRQ8OIe"
+}

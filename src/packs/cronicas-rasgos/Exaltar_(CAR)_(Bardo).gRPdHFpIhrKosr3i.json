@@ -1,0 +1,25 @@
+{
+ "_id": "gRPdHFpIhrKosr3i",
+ "name": "Exaltar (CAR) (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Nuestro bardo, gracias a su arte musical y oratoria, es capaz de insuflar ánimo en sus compañeros, ayudándoles a superar su nivel habitual de eficacia. Es decir, con una tirada de habilidad exitosa, el bardo ayudará a que sus compañeros realicen satisfactoriamente sus tareas. Así pues, si la tirada tiene éxito, los aliados del bardo recibirán un bonificador de +2 a cualquier</p><p>acción que requiera una tirada de característica, incluyendo habilidades de clase y tiradas de salvación. Esta habilidad no afecta a las tiradas de ataque. Los aventureros deben poder ver y escuchar al bardo, y no pueden encontrarse a más de 20 metros del mismo. El bardo podrá hacer uso de esta habilidad tantas veces al día como su nivel de bardo, manteniendo sus efectos por un número de asaltos también igual a su nivel. Según el bardo gana experiencia, incrementará el bonificador, así al alcanzar el nivel 6 el modificador será +3, +4 a nivel 12 y +5 a nivel 18.</p>",
+  "source": "Clase: Bardo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gRPdHFpIhrKosr3i"
+}

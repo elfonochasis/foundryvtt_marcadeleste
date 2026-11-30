@@ -1,0 +1,34 @@
+{
+ "_id": "vvUJfpdzNkTU6VPj",
+ "name": "Polimorfar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este potente conjuro, el lanzador es capaz de transformarse en otra criatura o cambiar la forma de un individuo de su elección. Si este conjuro se lanza sobre una criatura que no desea ser transformada, ésta tendrá derecho a una tirada de salvación contra conjuros. En caso contrario, el efecto del sortilegio será automático. La nueva forma adoptada retendrá los mismos puntos de golpe que los de la criatura de partida y debe poseer los mismos dados de golpe o menos que el nivel del lanzador. Sin embargo, todas las demás habilidades de la nueva criatura estarán presentes, incluyendo su nivel de inteligencia, instintos, preferencias, alineamiento, etcétera, con la excepción de las habilidades de carácter mágico, si las hubiere (en su nueva forma, el mago es incapaz de lanzar nuevos conjuros). Por ejemplo, si un mago decide transformarse en una gárgola, podrá volar pero no transformarse en piedra. Del mismo modo, si decidiera polimorfarse en una medusa, sería capaz de luchar con la fuerza y habilidad de esta criatura, así como su terrible aspecto, aunque no ganaría la habilidad arcana de petrificar a sus contrincantes. Las posibilidades de este conjuro son numerosas, así que la última palabra sobre los efectos finales del conjuro y las habilidades adquiridas en la transformación, la tendrá siempre el Narrador.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Receptor",
+  "duration": "Nivel del lanzador +6 turnos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vvUJfpdzNkTU6VPj"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "WE3aRrrJxvkDwzAg",
+ "name": "Sanar con las manos (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un paladín puede sanar 2 puntos de golpe por nivel una vez al día imponiendo sus manos. Puede hacerlo sobre sí mismo o sobre otra criatura, aunque no se le permite fraccionar esta curación entre varios objetivos.</p>",
+  "source": "Clase: Paladín",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WE3aRrrJxvkDwzAg"
+}

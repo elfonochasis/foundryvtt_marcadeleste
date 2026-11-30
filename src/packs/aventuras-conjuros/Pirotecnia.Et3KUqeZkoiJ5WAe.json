@@ -1,0 +1,34 @@
+{
+ "_id": "Et3KUqeZkoiJ5WAe",
+ "name": "Pirotecnia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Para lanzar este conjuro es necesario que exista una fuente de fuego dentro del alcance del conjuro (una antorcha, hoguera, vela, etcétera), una vez lanzado, la misma estallará en fuegos artificiales de múltiple colores. Cualquier criatura que se encuentre en un radio de veinticinco metros alrededor de la fuente de fuego quedará cegada durante 1d4+1 asaltos a menos que supere una tira de salvación contra conjuros que haría que quedará cegada únicamente durante un asalto.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "160 metros",
+  "duration": "Instantáneo.",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Et3KUqeZkoiJ5WAe"
+}

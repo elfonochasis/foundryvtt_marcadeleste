@@ -1,0 +1,34 @@
+{
+ "_id": "KlVCbjuGiBHUpefl",
+ "name": "Detectar Muertos Vivientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador detectar a todas las criaturas muertas vivientes a partir del alcance del conjuro. El área de efecto se extiende formando un sendero de 3 metros de ancho y 20 metros de largo (más 3 metros de largo por nivel del hechicero) en la dirección en que esté mirando. Escrutar una dirección requiere un asalto, y el lanzador debe permanecer inmóvil. Aunque el conjuro indica dirección, no da localización específica o distancia. Detecta muertos vivientes a través de paredes y obstáculos, pero se ve bloqueado por 30 centímetros de piedra sólida, un metro de madera, tierra o un delgado revestimiento de metal. El conjuro no indica el tipo de muerto viviente detectado, sólo su presencia.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KlVCbjuGiBHUpefl"
+}

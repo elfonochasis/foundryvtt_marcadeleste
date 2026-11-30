@@ -1,0 +1,34 @@
+{
+ "_id": "wYLBstgbbrSsJxTn",
+ "name": "Fundir en Piedra",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando es lanzado este conjuro el clérigo y todo el equipo que porte en ese momento se funden en un sólido bloque de piedra. Las dimensiones del bloque serán las suficientes para adaptar el cuerpo y el equipo del lanzador en un pedrusco del tamaño idóneo, el peso del mismo será aproximadamente igual al peso que tenía el clérigo con su equipo en su forma inicial. Una vez que el clérigo se ha convertido en piedra no puede ver ni oír lo que ocurre a su alrededor, únicamente es consciente del paso del tiempo. El clérigo no sufre ningún tipo de daño mientras se encuentre en este estado, excepto que la piedra se parta en trozos pequeños que no permitan que el clérigo esté dentro, en ese momento el efecto se disipa y el lanzador sufre 4d6 puntos de golpe.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "10 asaltos + 1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "4d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wYLBstgbbrSsJxTn"
+}

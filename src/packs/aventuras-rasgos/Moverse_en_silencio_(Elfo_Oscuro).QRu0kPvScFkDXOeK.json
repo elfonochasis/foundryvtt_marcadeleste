@@ -1,0 +1,25 @@
+{
+ "_id": "QRu0kPvScFkDXOeK",
+ "name": "Moverse en silencio (Elfo Oscuro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los elfos de la sombra se mueven con una capacidad sobrenatural para no producir ruido alguno, siendo especialmente hábiles en este cometido.</p>",
+  "source": "Clase: Elfo Oscuro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QRu0kPvScFkDXOeK"
+}

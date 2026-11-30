@@ -1,0 +1,34 @@
+{
+ "_id": "Pb9q1omvbVBCRgqv",
+ "name": "Milagro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al lanzar este conjuro, el clérigo entra en contacto con su deidad y le pide que le favorezca con parte de su poder. Entre los efectos de este encantamiento están el que duplique los efectos de cualquier otro conjuro (de clérigo o no) de nivel 7 o menor, o deshacer los efectos perjudiciales de la mayoría de los hechizos. No obstante, hay muchas más posibilidades, y al igual que el conjuro de Deseo, sus efectos quedan a expensas de la decisión del Narrador. Por ejemplo, un clérigo podría pedir a su deidad que le favoreciera para ganar una batalla, le desplazara a otro plano de existencia o protegiese una localización de un desastre natural. A los dioses no les gusta que los mortales les incordien de manera recurrente. Por ello, una deidad que considere que su clérigo abusa de este conjuro o le pide favores para beneficio propio, podría retirarle sus poderes de manera temporal hasta que expíe sus pecados. De igual modo, algunas peticiones pueden ser tan poderosas que la deidad reclame algún tipo de sacrificio, que puede ser desde donaciones en dinero hasta vidas de criaturas o la pérdida permanente de características del lanzador.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Ilimitado",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Pb9q1omvbVBCRgqv"
+}

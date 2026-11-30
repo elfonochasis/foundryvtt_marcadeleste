@@ -1,0 +1,25 @@
+{
+ "_id": "GA8EqcfTzp1KFlU8",
+ "name": "Moverse en silencio (DES) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El asesino es un individuo hábil, sigiloso, silente y metódico. Es capaz de moverse sin apenas producir ruido, tanto en el interior de edificios como al aire libre. De esta manera, nuestro aventurero podrá moverse a la mitad de su rango normal de movimiento de forma silenciosa. A mayor velocidad, el asesino sufrirá un penalizador de -5 a la tirada. Es prácticamente imposible moverse en silencio al correr o cargar, pues implica un penalizador de -20.</p><p>Moverse en silencio se verá afectado por la armadura que se porte, especialmente si se viste una armadura que no figure en la lista, algo que imposibilitará el uso de esta habilidad.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GA8EqcfTzp1KFlU8"
+}

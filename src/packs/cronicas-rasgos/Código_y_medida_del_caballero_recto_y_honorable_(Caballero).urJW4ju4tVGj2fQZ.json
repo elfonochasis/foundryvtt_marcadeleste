@@ -1,0 +1,25 @@
+{
+ "_id": "urJW4ju4tVGj2fQZ",
+ "name": "Código y medida del caballero recto y honorable (Caballero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Coraje: huir con miedo de una batalla o de un enfrentamiento que podría ganarse es deshonroso y grosero. Mientras quede alguna esperanza, el caballero está obligado a luchar hasta la victoria final o la muerte. Sin embargo, el valor debe estar guiado por la sabiduría y la verdad. Los intereses personales nunca deben anteponerse al servicio a la causa. Un caballero siempre busca honrar los ideales de la caballería y se enfrenta a la muerte con valor.</p><p>Defensa: un caballero debe defender al señor, la tierra, la familia y todos aquellos que dependen del caballero, o todos aquellos considerados dignos de su protección. Sacrificarse por cualquiera de ellos se considera una muerte noble y digna.</p><p>Discreción: un caballero es discreto en sus asuntos. La calumnia nunca está justificada, y lo que no se ve ni se escucha por uno mismo no debe repetirse. Un caballero no debe degradar a los demás, chismorrear, difundir mentiras maliciosas o calumniar. Incluso los enemigos deben ser tratados con respeto.</p><p>Excelencia: un caballero debe esforzarse por alcanzar la excelencia en todo, ya sea en el arte de la guerra o en las artes más sutiles de la corte. La excelencia está marcada por el compromiso, el celo, la actitud y la conducta.</p><p>Fe: los caballeros deben tener fe en sus creencias, porque solo la fe proporciona valor y lealtad. La fe de un caballero proporciona un escudo contra la insidia de la desesperación.</p><p>Honor: un caballero debe ser honesto al tratar con los demás y ser rápido en remediar o restituir la injusticia. Cumple su palabra y sus compromisos, y busca lograr hazañas para honrar a su señor y a la caballería. Un caballero no atacará a un enemigo desarmado ni a uno que pida clemencia.</p><p>Humildad: un caballero valora las contribuciones de los demás, así como sus actos de valía. Contar las hazañas de otros glorifica a la caballería. Es impropio que los caballeros se jacten de sus propias hazañas, porque la fama de un caballero, si es verdaderamente merecida, será contada por sus compañeros. Solamente los débiles e inseguros pregonan sus propios logros.</p><p>Justicia: un caballero debe buscar el camino de la ley, libre de prejuicios e intereses personales. Un caballero se esfuerza por castigar al culpable, mientras recuerda que la justicia sin misericordia puede ser injusta en sí misma. Un caballero trata a los demás con equidad y honestidad, y media en las disputas sin buscar el beneficio personal.</p><p>Generosidad: se espera que un caballero sea lo más desinteresado posible. Debe estar dispuesto a brindar ayuda a amigos y aliados, e incluso a otros caballeros, sin pensar en el pago, ya que las acciones generosas siempre acaban beneficiando al hacedor de alguna forma.</p><p>Lealtad: la palabra del caballero es una promesa inquebrantable, salvo si la otra parte lo rompe con anterioridad o es deshonesta. Un caballero debe ser inquebrantable en su compromiso con el señor y la tierra, la familia y la fe, el código y los ideales. Un caballero atesora como sagrada cualquier confianza que le sea otorgada.</p><p>Nobleza: un caballero busca la grandeza defendiendo las virtudes de la caballería, aunque sabe que la perfección es imposible. Sin embargo, solo intentando alcanzar la perfección, se puede lograr la excelencia de carácter y espíritu.</p>",
+  "source": "Clase: Caballero",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!urJW4ju4tVGj2fQZ"
+}

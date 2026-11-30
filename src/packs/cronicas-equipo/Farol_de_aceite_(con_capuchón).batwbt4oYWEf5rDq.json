@@ -1,0 +1,30 @@
+{
+ "_id": "batwbt4oYWEf5rDq",
+ "name": "Farol de aceite (con capuchón)",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Ilumina 10 m de radio, unas 4 horas por carga.</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 2,
+  "cost": 9.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!batwbt4oYWEf5rDq"
+}

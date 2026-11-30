@@ -1,0 +1,137 @@
+{
+ "_id": "OMM3jTtdiagtqS5R",
+ "name": "Gnoll",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/wolf-head.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 10,
+  "count": "2-8",
+  "size": "Grande",
+  "intelligence": "Baja",
+  "kind": "humanoide",
+  "special": "<p><b>Especial:</b> infravisión</p><p>Los gnolls son unos peligrosos y ladinos merodeadores a medio camino entre hienas y humanoides. Poseen una escasa inteligencia, pero son particularmente fuertes, lo que les permite manejar cualquier tipo de arma con un bonificador de +1 por su fuerza adicional para golpear y al daño. Generalmente, se reúnen en grandes manadas para saquear, robar y destruir todo a su paso. Por cada 20 gnolls, suele destacar un individuo con dotes para el liderazgo que poseerá 16 puntos de golpe o más y atacará como un monstruo de 3 dados de golpe.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ML9qzVy5QvOf5deu",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!OMM3jTtdiagtqS5R.ML9qzVy5QvOf5deu"
+  },
+  {
+   "_id": "Df7oJynrAz68fgAr",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>bonificador +1; daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "bonificador +1; daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!OMM3jTtdiagtqS5R.Df7oJynrAz68fgAr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gnoll",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!OMM3jTtdiagtqS5R"
+}

@@ -1,0 +1,73 @@
+{
+ "_id": "SVS6PdeBdjEe2adS",
+ "name": "Halfling",
+ "type": "species",
+ "img": "systems/marca-del-este/icons/gi/species/hobbit-dwelling.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p><b>Velocidad:</b> 6 m. <b>Tamaño:</b> Pequeña.</p><p><b>Idiomas iniciales:</b> Halfling, común, enano, gnomo, elfo, goblin.</p><p><b>Esperanza de vida:</b> Hasta 100 años (edad media a los 50, madura a los 75).</p><p><b>Clases predilectas:</b> Bardo, clérigo, druida, explorador, guerrero y ladrón.</p>",
+  "abilityMods": {
+   "fue": -1,
+   "des": 1,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "size": "Pequeña",
+  "movement": 6,
+  "languages": "Halfling, común, enano, gnomo, elfo, goblin",
+  "features": [
+   {
+    "name": "Osadía",
+    "description": "+2 a las tiradas de salvación contra miedo."
+   },
+   {
+    "name": "Esconderse (DES)",
+    "description": "Pasan inadvertidos; pueden moverse a la mitad de su movimiento con −5 (−10 a más velocidad). No pueden esconderse si los observan."
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "description": "Sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo."
+   },
+   {
+    "name": "Visión en la penumbra",
+    "description": "Ven en la noche iluminada por la luna o las estrellas como un humano al ocaso."
+   },
+   {
+    "name": "Vitalidad",
+    "description": "+1 a las tiradas de salvación de CON."
+   },
+   {
+    "name": "Modificadores de clase",
+    "description": "Como explorador: +2 camuflaje, +2 moverse en silencio. Como asesino o ladrón: +2 moverse en silencio, +2 esconderse."
+   }
+  ],
+  "acNoArmor": 0,
+  "situational": [
+   {
+    "label": "Osadía (miedo)",
+    "value": 2,
+    "applies": "save"
+   },
+   {
+    "label": "Vitalidad (salvación de CON)",
+    "value": 1,
+    "applies": "save"
+   }
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SVS6PdeBdjEe2adS"
+}

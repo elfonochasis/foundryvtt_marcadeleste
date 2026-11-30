@@ -1,0 +1,34 @@
+{
+ "_id": "hwMbMjYdCtDda6cx",
+ "name": "Rociada de Color",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un cono de múltiples luces brota de la mano del conjurador, afectando las mentes y sentidos de las criaturas dentro de un área de 2 metros de ancho por 8 metros de largo. Las criaturas más cercanas al lanzador se ven afectadas primero, siendo el número total de blancos igual a 1d4 más el nivel del lanzador. Los efectos y duración del conjuro depende de los DG/nivel de las víctimas. Las criaturas de 2 DG o menos caerán inconscientes durante 2d4 asaltos; las criaturas de 3 a 4 DG quedan cegadas durante 1d4 asaltos; y las criaturas de 5 DG o más quedan aturdidas durante 1 asalto (no pudiendo realizar ninguna acción). Las criaturas afectadas deben poder ver la rociada para resultar afectadas, y aquellas con 5 DG o más, pueden hacer una tirada de salvación de SAB para evitar los efectos.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "8 metros",
+  "duration": "Instantáneo",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hwMbMjYdCtDda6cx"
+}

@@ -1,0 +1,100 @@
+{
+ "_id": "45jiHDj1kQVnjsnk",
+ "name": "Dríada",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 6,
+  "treasure": "1",
+  "alignment": "Neutral (N)",
+  "xp": 40,
+  "count": "1",
+  "size": "Mediano",
+  "intelligence": "Alta",
+  "kind": "feérico",
+  "special": "<p><b>Especial:</b> conjuros innatos (hechizar persona y hechizar monstruo), resistencia a conjuros 10</p><p>Las dríadas son los espíritus de los árboles que pueblan los bosques. Su apariencia física es la de bellas mujeres vestidas con ramas y hojas que extraen de los árboles que habitan. En general, son seres de una timidez extrema que raramente se dejan ver y solo son discernibles cuando tienen que defender su árbol. Pueden utilizar el conjuro hechizar persona o hechizar monstruo tantas veces al día como necesiten y nunca portan armas. Las dríadas sienten una fuerte simbiosis con el árbol que habitan. Tanto es así que mueren si su árbol se seca.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "aZF6CJ2lzgexN6WZ",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!45jiHDj1kQVnjsnk.aZF6CJ2lzgexN6WZ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dríada",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!45jiHDj1kQVnjsnk"
+}

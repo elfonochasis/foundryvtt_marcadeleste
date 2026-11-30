@@ -1,0 +1,243 @@
+{
+ "_id": "vpsWQNfRgb0FfxnS",
+ "name": "Composición del tesoro",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Método rápido: se tira varias veces hasta completar el 100% del valor total del tesoro (1d10; 1d6 o 1d8 para limitar los objetos mágicos en tesoros modestos).</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "CluMeIO39wesM3XN",
+   "type": "text",
+   "name": "Hasta un 50% en monedas",
+   "text": "Hasta un 50% en monedas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.CluMeIO39wesM3XN"
+  },
+  {
+   "_id": "0lo1qUKzPU070huu",
+   "type": "text",
+   "name": "Hasta un 40% en monedas",
+   "text": "Hasta un 40% en monedas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.0lo1qUKzPU070huu"
+  },
+  {
+   "_id": "w4hCLbb5zBOlcwE8",
+   "type": "text",
+   "name": "Hasta un 30% en monedas",
+   "text": "Hasta un 30% en monedas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.w4hCLbb5zBOlcwE8"
+  },
+  {
+   "_id": "Te2hlf9kKCv1uDe6",
+   "type": "text",
+   "name": "Hasta un 20% en monedas",
+   "text": "Hasta un 20% en monedas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.Te2hlf9kKCv1uDe6"
+  },
+  {
+   "_id": "DhieTLIjsIVdgcT9",
+   "type": "text",
+   "name": "Hasta un 10% en monedas",
+   "text": "Hasta un 10% en monedas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.DhieTLIjsIVdgcT9"
+  },
+  {
+   "_id": "D6vgwGuLYhKIxjPE",
+   "type": "text",
+   "name": "Hasta un 20% en gemas, joyas y objetos de arte",
+   "text": "Hasta un 20% en gemas, joyas y objetos de arte",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.D6vgwGuLYhKIxjPE"
+  },
+  {
+   "_id": "KqZbXEX1bil071jz",
+   "type": "text",
+   "name": "Hasta un 30% en gemas, joyas y objetos de arte",
+   "text": "Hasta un 30% en gemas, joyas y objetos de arte",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.KqZbXEX1bil071jz"
+  },
+  {
+   "_id": "vTKenafwWOcsXLB3",
+   "type": "text",
+   "name": "Hasta un 10% en objetos de equipo especiales",
+   "text": "Hasta un 10% en objetos de equipo especiales",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.vTKenafwWOcsXLB3"
+  },
+  {
+   "_id": "PaQNeBEBIk61S3Ym",
+   "type": "text",
+   "name": "Hasta un 20% en objetos de equipo especiales",
+   "text": "Hasta un 20% en objetos de equipo especiales",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.PaQNeBEBIk61S3Ym"
+  },
+  {
+   "_id": "2ifSTfHOjSGeVNPd",
+   "type": "text",
+   "name": "Hasta un 20% de equipo en objetos mágicos",
+   "text": "Hasta un 20% de equipo en objetos mágicos",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!vpsWQNfRgb0FfxnS.2ifSTfHOjSGeVNPd"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!vpsWQNfRgb0FfxnS"
+}

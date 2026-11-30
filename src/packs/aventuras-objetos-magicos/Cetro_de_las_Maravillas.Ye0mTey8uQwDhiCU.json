@@ -1,0 +1,30 @@
+{
+ "_id": "Ye0mTey8uQwDhiCU",
+ "name": "Cetro de las Maravillas",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cetro de aspecto de trozo de metal mal forjado; impredecible. Cada uso (1 carga) desencadena al azar (d100): 01-20 inmoviliza 10 asaltos (TS); 21-40 rayo, 6d6 (TS mitad); 41-60 el portador se vuelve invisible; 61-80 bola de fuego, 6d6 a 3 m (TS mitad); 81-100 la criatura se vuelve azul y queda confusa 3 asaltos (-2 CA y ataque).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 12000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ye0mTey8uQwDhiCU"
+}

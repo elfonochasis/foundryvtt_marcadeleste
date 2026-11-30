@@ -1,0 +1,34 @@
+{
+ "_id": "FeUpVHwwuFGbrAc2",
+ "name": "Augurio",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este particular conjuro adivinatorio permite al lanzador –y solo a él– obtener alguna noción sobre el futuro próximo, pronosticando si una determinada acción traerá buenos o malos resultados. La probabilidad de obtener una respuesta provechosa es del 70% más 1% por cada nivel del lanzador. El Narrador debería realizar esta tirada de manera discreta. La respuesta generalmente se formulará con monosílabos: sí, no, si y no o nada (sin respuesta). De todos modos, este conjuro solo puede abarcar las dos horas próximas en el futuro, cualquier acontecimiento posterior a esta horquilla temporal queda fuera del escrutinio del conjuro. Las posibilidades que abarca este conjuro son muy amplias y quedan a discreción del Narrador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FeUpVHwwuFGbrAc2"
+}

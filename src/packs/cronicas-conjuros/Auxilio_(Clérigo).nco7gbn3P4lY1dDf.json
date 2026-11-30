@@ -1,0 +1,34 @@
+{
+ "_id": "nco7gbn3P4lY1dDf",
+ "name": "Auxilio (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Para usar este conjuro, el lanzador ha de elegir un objeto sobre el que invocar las fuerzas arcanas: un medallón, un anillo, un broche, etc. A partir del momento, el objeto irradia magia y tiene la capacidad de teleportar al poseedor hasta la morada del conjurador, siempre que pronuncie la palabra de mando. El lanzador debe entregar el objeto voluntariamente a una criatura en concreto y revelarle dicha palabra de</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nco7gbn3P4lY1dDf"
+}

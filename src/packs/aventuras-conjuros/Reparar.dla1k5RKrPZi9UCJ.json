@@ -1,0 +1,34 @@
+{
+ "_id": "dla1k5RKrPZi9UCJ",
+ "name": "Reparar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el lanzador puede reparar pequeñas roturas en objetos comunes. Por ejemplo, podría reparar el eslabón de una cadena rota, el pomo de una puerta, una daga mellada, etc. En ningún caso se puede reparar un objeto mágico por pequeña que sea la rotura que tenga; además, únicamente se puede reparar hasta un volumen máximo de 0,25 metros cúbicos por nivel del lanzador. La reparación producida por este conjuro no es mágica, el objeto queda realmente reparado y no podrá ser devuelto a su estado anterior disipando la magia que lo arregló.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dla1k5RKrPZi9UCJ"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "X5gWoEUEVmsaYRcv",
+ "name": "Flecha Ácida de Nefertiri",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca que una flecha mágica verdosa brote de la punta del dedo índice del lanzador y se dirija al objetivo elegido por el mago. Una vez alcanza a su víctima, inflige 2d4 puntos de daño por ácido, sin posibilidad de tirada de salvación para el objetivo, aunque si para los objetos que sean golpeados por la flecha, como pueden ser las armas o armaduras que porte el sujeto alcanzado. Por cada tres niveles del lanzador, la flecha permanecerá un asalto más en el cuerpo del objetivo causando 2d4 PG más.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "180 metros",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "2d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!X5gWoEUEVmsaYRcv"
+}

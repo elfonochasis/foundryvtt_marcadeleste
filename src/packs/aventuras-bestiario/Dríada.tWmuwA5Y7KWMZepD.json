@@ -1,0 +1,107 @@
+{
+ "_id": "tWmuwA5Y7KWMZepD",
+ "name": "Dríada",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 15,
+   "max": 15
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 11,
+   "aliento": 13,
+   "conjuros": 13
+  },
+  "saveText": "ELF4",
+  "saveCat": "F",
+  "morale": 6,
+  "treasure": "225 mo",
+  "alignment": "Neutral",
+  "xp": 25,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las dríadas son los espíritus de los árboles que pueblan los bosques. Su apariencia física es la de bellas mujeres vestidas con musgo y hojarasca. En general, son seres de una timidez extrema que raramente se dejan ver y sólo son discernibles cuando tienen que defender su árbol. Pueden utilizar el conjuro Hechizar persona o Hechizar monstruo tantas veces al día como necesiten y nunca portan armas. Las dríadas sienten una fuerte simbiosis con el árbol que habitan. Tal es así, que mueren cuando su árbol también perece.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 2 (15 pg), ATQ 1 x conjuro, BA +1, MV 36, TS ELF4, ML 6, VT 225, AL Neutral, PX 25.</p>"
+ },
+ "items": [
+  {
+   "_id": "vYGa94AxS7eE0oAk",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 x conjuro</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 x conjuro"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!tWmuwA5Y7KWMZepD.vYGa94AxS7eE0oAk"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dríada",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!tWmuwA5Y7KWMZepD"
+}

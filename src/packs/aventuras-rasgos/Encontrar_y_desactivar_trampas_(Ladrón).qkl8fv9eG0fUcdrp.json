@@ -1,0 +1,25 @@
+{
+ "_id": "qkl8fv9eG0fUcdrp",
+ "name": "Encontrar y desactivar trampas (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El ladrón sólo tiene una oportunidad de encontrar y desactivar una trampa en un área determinada. Es decir, primero deberá hallar la trampa, realizando su correspondiente tirada, y luego intentará desactivarla con otra nueva tirada.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qkl8fv9eG0fUcdrp"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "MakfgweMVrU3nvkz",
+ "name": "Bastón de Luz",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Madera chapada en platino con soles llameantes. Como un conjurador de nivel 8: Luz (1 carga), Luz permanente (1), Disipar magia (3). Como arma, doble daño a muertos vivientes y criaturas sensibles a la luz solar, y +1 al golpear.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 48250,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MakfgweMVrU3nvkz"
+}

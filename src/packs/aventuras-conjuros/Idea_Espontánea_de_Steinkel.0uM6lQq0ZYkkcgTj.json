@@ -1,0 +1,34 @@
+{
+ "_id": "0uM6lQq0ZYkkcgTj",
+ "name": "Idea Espontánea de Steinkel",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo estimulará la memoria del clérigo, permitiéndole recordar alguna cosa importante que se le hubiera pasado por alto en el curso de sus aventuras. A efectos de juego, el Narrador rememorará algún episodio o acontecimiento importante que ha sido olvidado, obviado o desechado, que será revelado al personaje como un destello de intuición. Así el Narrador podrá recordar al jugador un indicio importante que el clérigo descubrió pero que el jugador no consideró decisivo. De no haber hechos significativos, el Narrador podrá comunicar al jugador nueva información relevante. El Narrador habrá de tener cuidado en qué tipo de información revela, para no desequilibrar la situación. Una buena opción supondría comunicar el indicio rememorado de forma críptica.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0uM6lQq0ZYkkcgTj"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "ClXNhIgaX4HkqIpX",
+ "name": "Localizar Objeto (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el lanzador puede localizar un objeto conocido o familiar para el clérigo. Una vez lanzado el clérigo comenzara a girar lentamente percatándose de la dirección en la que se encuentra el objeto, siempre que el mismo esté dentro del alcance del conjuro. Una vez localizada la dirección, el clérigo ha de concentrarse durante dos asaltos adicionales para discernir con más concreción la ubicación del objeto. Personas, monstruos o criaturas no pueden localizarse con este conjuro.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ClXNhIgaX4HkqIpX"
+}

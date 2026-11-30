@@ -1,0 +1,45 @@
+{
+ "_id": "Thu6EufnmHfVN0zB",
+ "name": "Dinero inicial: Clérigo, Druida",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Dinero inicial de Clérigo, Druida (2d10 × 10 monedas de oro; rango 20-200 mo).</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "jt9DsNCPzL4ecfmG",
+   "type": "text",
+   "name": "Dinero inicial: el total de la tirada, en monedas de oro.",
+   "text": "Dinero inicial: el total de la tirada, en monedas de oro.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 181,
+   "range": [
+    20,
+    200
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Thu6EufnmHfVN0zB.jt9DsNCPzL4ecfmG"
+  }
+ ],
+ "formula": "2d10*10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Thu6EufnmHfVN0zB"
+}

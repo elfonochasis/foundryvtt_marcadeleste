@@ -1,0 +1,34 @@
+{
+ "_id": "cYbcgmcu7UvoBAZm",
+ "name": "Protección contra el Mal en Grupo (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro es similar a Protección contra el mal, salvo que el radio de efecto se amplía en tres metros alrededor del lanzador.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros de radio",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cYbcgmcu7UvoBAZm"
+}

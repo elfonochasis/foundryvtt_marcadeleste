@@ -1,0 +1,25 @@
+{
+ "_id": "di8xRlpb1C8yGqbV",
+ "name": "Moverse en silencio (DES) (Elfo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo.</p>",
+  "source": "Especie: Elfo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!di8xRlpb1C8yGqbV"
+}

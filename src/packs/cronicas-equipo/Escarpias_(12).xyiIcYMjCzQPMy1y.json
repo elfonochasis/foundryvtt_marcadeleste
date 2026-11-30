@@ -1,0 +1,34 @@
+{
+ "_id": "xyiIcYMjCzQPMy1y",
+ "name": "Escarpias (12)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Escarpias (12)</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 2,
+  "cost": 1.0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 12,
+   "max": 12
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xyiIcYMjCzQPMy1y"
+}

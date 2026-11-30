@@ -1,0 +1,34 @@
+{
+ "_id": "wUrslXUOMO4jwLX7",
+ "name": "Marabunta",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Por medio de este conjuro, el lanzador crea una marabunta conformada por 1.000 pequeñas arañas venenosas, escorpiones, escarabajos perforadores y escolopendras. Esta masa reptante avanza ocupando un área de 8 x 8 metros. A las órdenes del conjurador, la marabunta se mueve en una determinada dirección avanzando a una velocidad de 3 metros por asalto, hasta una distancia máxima de 50 metros. Cada sabandija de las mil presentes en la marabunta causará 1 punto de daño a las criaturas afectadas, muriendo después. Así pues, cualquier víctima atacada por la marabunta perderá tantos puntos de golpe como sean necesarios para que muera (los bichos no pican a una criatura muerta) o tantos bichos queden presentes. Las criaturas se ven afectadas por la marabunta por orden creciente de distancia al lanzador. Si la marabunta avanza más allá de los 50 metros, perderá 50 miembros por cada 3 metros recorridos de más. Cualquier cosa que destruya o impida el paso de insectos normales también afectará a los bichos de la marabunta.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "45 metros",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wUrslXUOMO4jwLX7"
+}

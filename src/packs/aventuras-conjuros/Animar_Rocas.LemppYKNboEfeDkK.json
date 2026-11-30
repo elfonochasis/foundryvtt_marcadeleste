@@ -1,0 +1,34 @@
+{
+ "_id": "LemppYKNboEfeDkK",
+ "name": "Animar Rocas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador animar un bloque de piedra independiente, de un tamaño máximo de 0,5 metros cúbicos por nivel. No se puede animar una parte de un bloque. Una vez animado, el bloque seguirá todas las órdenes del lanzador (moverse, atacar, etc). Sigue las instrucciones al pie de la letra, ya que carece de inteligencia para interpretar nada. Las características de la roca son las siguientes CA 2, y tres puntos de golpe por nivel de lanzador; siendo la tirada de ataque la misma que el clérigo, causando un daño cuando golpea de dos puntos de daño por nivel de lanzador.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LemppYKNboEfeDkK"
+}

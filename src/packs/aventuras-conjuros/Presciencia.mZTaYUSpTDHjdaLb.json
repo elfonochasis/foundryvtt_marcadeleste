@@ -1,0 +1,34 @@
+{
+ "_id": "mZTaYUSpTDHjdaLb",
+ "name": "Presciencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro otorga al objetivo del mismo, ya sea el propio mago u otra criatura elegida por él, un sexto sentido que le advierte de cualquier peligro inminente que le afecte, impidiendo que sea sorprendido. De esta manera, el hechicero conocerá la dirección desde la que le puede llegar un ataque, además le da una idea de cómo evitar el ataque del que va a ser objeto, por ejemplo, desplazarse hacia un lado, agacharse, etc. Este conocimiento le otorga un bonificador de +4 a la CA y las tiradas de salvación.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "2d6 asaltos + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mZTaYUSpTDHjdaLb"
+}

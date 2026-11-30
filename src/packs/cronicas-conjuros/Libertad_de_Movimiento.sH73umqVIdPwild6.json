@@ -1,0 +1,34 @@
+{
+ "_id": "sH73umqVIdPwild6",
+ "name": "Libertad de Movimiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La criatura afectada por este conjuro podrá desplazarse sin impedimento por medios que normalmente afectarían a su rango de movimiento, como, por ejemplo, por el agua hasta la cintura, el lodo u otro elemento líquido, o bien ignorando los efectos de un conjuro de inmovilizar persona, ralentizar, telaraña, etcétera.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sH73umqVIdPwild6"
+}

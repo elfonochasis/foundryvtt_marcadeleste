@@ -1,0 +1,34 @@
+{
+ "_id": "OxqKGwutAbAXWRhd",
+ "name": "Creación Menor",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro genera un elemento no mágico de materia vegetal muerta (madera, cáñamo, etc.). El volumen del objeto creado no puede exceder los 30 centímetros cúbicos por nivel de lanzador. Si el objeto tiene cierta complejidad y está formado por diversas piezas, el lanzador deberá tener éxito en una tirada de INT para crearlo con éxito.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "3 metros",
+  "duration": "1 hora/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!OxqKGwutAbAXWRhd"
+}

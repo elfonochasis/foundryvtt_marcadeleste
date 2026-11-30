@@ -1,0 +1,34 @@
+{
+ "_id": "P7opUXVexkQbNc8W",
+ "name": "Deformar Madera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá deformar objetos fabricados en madera como, por ejemplo, vigas o tablones, exceptuando armas mágicas con elementos de madera. El área máxima de madera que se puede afectar con este hechizo es de 1 metro cúbico.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!P7opUXVexkQbNc8W"
+}

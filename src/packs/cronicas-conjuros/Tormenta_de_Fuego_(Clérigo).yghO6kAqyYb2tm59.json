@@ -1,0 +1,34 @@
+{
+ "_id": "yghO6kAqyYb2tm59",
+ "name": "Tormenta de Fuego (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador podrá desencadenar una brutal tormenta de fuego en un área de 3 metros cuadrados por nivel del lanzador, causando 1d6 puntos de daño por nivel del lanzador. Una tirada de salvación exitosa de DES reduce el daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Instantáneo",
+  "save": "DES mitad",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "(@details.level)d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yghO6kAqyYb2tm59"
+}

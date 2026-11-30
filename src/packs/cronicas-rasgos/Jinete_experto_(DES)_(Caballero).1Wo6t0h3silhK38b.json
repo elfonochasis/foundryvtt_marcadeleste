@@ -1,0 +1,25 @@
+{
+ "_id": "1Wo6t0h3silhK38b",
+ "name": "Jinete experto (DES) (Caballero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Adicionalmente, y gracias a su entrenamiento en tácticas de caballería y su pericia a lomos de una montura, el caballero no precisará realizar tiradas de característica para evitar penalizadores por: combatir desde su corcel, saltar obstáculos, maniobrar, montar o desmontar en situaciones adversas, mantenerse a lomos del caballo cuando se encabrite o dirigir al mismo sin las riendas valiéndose solo de sus rodillas. Los caballeros pueden determinar las fortalezas y debilidades de una montura y, en general, pueden determinar el caballo más fuerte, más rápido o más completo</p><p>de un grupo. Al luchar desde una montura entrenada para la guerra (tanto un caballo de guerra ligero como pesado), un caballero puede hacer que su montura ataque y, además, efectuar su propio ataque normalmente.</p><p>Por último, con una tirada exitosa, y renunciando a cualquier ataque u otra acción, los caballeros pueden realizar una de las siguientes acciones por asalto:</p><p>• Cubrirse: un caballero puede pegarse al costado de su montura para usarla como protección (cobertura de 3/4), ganando una bonificación de +6 a su CA contra aquellos que le ataquen desde el lado opuesto del caballo. El caballero no puede atacar ni sostener nada mientras emplea esta maniobra. ofrezca la máxima cobertura al caballero sin negar a la montura su capacidad para esquivar golpes. Esta maniobra otorga una bonificación de +4 a la CA del caballero y de +2 a la CA de la montura. • Amortiguar la caída: un caballero puede evitar el daño al caer de su montura rodando hacia un lado o saltando, incluso si es la propia montura la que se cae. El caballero recibe 1d6 puntos de daño si falla la tirada de característica. • Saltar: el caballero puede hacer que su montura salte obstáculos interpuestos en su camino mientras avanza. Dichos obstáculos no pueden superar los 2/3 de la altura del caballo. • Cargar: los caballeros están bien entrenados en el uso de la lanza. Por ello, cuando luchan desde una montura y cargan, los caballeros infligen el triple de daño si lo-</p>",
+  "source": "Clase: Caballero",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1Wo6t0h3silhK38b"
+}

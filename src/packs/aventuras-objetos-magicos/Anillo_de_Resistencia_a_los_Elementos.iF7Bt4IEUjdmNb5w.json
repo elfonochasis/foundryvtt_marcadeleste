@@ -1,0 +1,30 @@
+{
+ "_id": "iF7Bt4IEUjdmNb5w",
+ "name": "Anillo de Resistencia a los Elementos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Existen cinco tipos: fuego, frío, electricidad, ácido o sonido. Resiste 20 puntos de daño del tipo correspondiente (con 28 de daño recibe 8; con 16 o menos no recibe ninguno).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 44000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iF7Bt4IEUjdmNb5w"
+}

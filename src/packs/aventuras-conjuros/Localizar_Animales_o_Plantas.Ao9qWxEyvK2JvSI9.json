@@ -1,0 +1,34 @@
+{
+ "_id": "Ao9qWxEyvK2JvSI9",
+ "name": "Localizar Animales o Plantas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro, el clérigo sabe a qué distancia y en qué dirección se halla cualquier tipo de planta o animal en la que se concentre, siempre y cuando se encuentre dentro del área afectada por el sortilegio. Además, tendrá una idea muy aproximada de la cantidad que hay. Durante cada asalto se podrá concentrar en un tipo de planta o animal distinto.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros + 50 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ao9qWxEyvK2JvSI9"
+}

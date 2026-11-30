@@ -1,0 +1,34 @@
+{
+ "_id": "ixUMXlBCFPzf25sg",
+ "name": "Nube Letal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una nube de vapores tóxicos de efectos letales en las criaturas vivas. Esta nube, de un tamaño de cubo de diez metros de lado, mata a cualquier criatura que se halle en su interior y tenga menos de cuatro dados de golpe. Las criaturas que tengan más de cuatro dados de golpe deben realizar una tirada de salvación contra conjuros por cada asalto que permanezcan dentro de la nube, si la fallan sufren 10d6 puntos de golpe. La nube se puede mover a una velocidad de tres metros por asalto a voluntad del lanzador.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "10d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ixUMXlBCFPzf25sg"
+}

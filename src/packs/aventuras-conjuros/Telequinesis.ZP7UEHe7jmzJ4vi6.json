@@ -1,0 +1,34 @@
+{
+ "_id": "ZP7UEHe7jmzJ4vi6",
+ "name": "Telequinesis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador podrá mover objetos o criaturas con la mente mientras mantenga la concentración, no pudiendo realizar ninguna otra acción. El peso que podrá desplazar será un total de diez kilos por nivel del lanzador a lo largo de cinco metros por asalto. Las criaturas vivas también podrán ser desplazadas, aunque tienen derecho a una tirada de salvación contra conjuros si este efecto es realizado contra su voluntad.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "6 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZP7UEHe7jmzJ4vi6"
+}

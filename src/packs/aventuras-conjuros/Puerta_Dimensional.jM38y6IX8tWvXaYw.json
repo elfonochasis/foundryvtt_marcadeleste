@@ -1,0 +1,34 @@
+{
+ "_id": "jM38y6IX8tWvXaYw",
+ "name": "Puerta Dimensional",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este conjuro, el lanzador u otra criatura de su elección, podrán ser enviados mágicamente a otra ubicación conocida en una radio de 120 metros. El sujeto transportado siempre se materializará en la misma ubicación</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jM38y6IX8tWvXaYw"
+}

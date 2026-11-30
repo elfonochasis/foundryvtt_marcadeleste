@@ -1,0 +1,34 @@
+{
+ "_id": "Ewbdhk3oGjmANKzK",
+ "name": "Hechizar Animales",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro sólo afecta a animales. La víctima de este conjuro tiene derecho a realizar una tirada de salvación contra conjuros. Si logra tener éxito, el hechizo no mostrará efecto alguno. En caso contrario, la víctima quedará hechizada, y creerá que la persona que lanzó el conjuro es el mejor de sus amigos, tratando, por tanto, de defenderla ante cualquier amenaza existente. El druida se podrá comunicar con el animal como si hablaran el mismo idioma. No se puede hechizar a más de un animal por nivel de experiencia del druida. Este encantamiento no tiene efecto alguno sobre humanoides, criaturas de naturaleza mágica, o monstruos humanoides mayores que un ogro. El encantamiento puede durar semanas, aunque la víctima tendrá derecho a una tirada de salvación contra conjuros semanal. El conjuro quedará roto de manera inmediata si el lanzador ataca deliberadamente a la criatura encantada, ya sea mediante otro conjuro o apelando a la fuerza física. La víctima se defenderá de igual modo si es atacada por los aliados del conjurador.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "10 minutos + 1 minuto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ewbdhk3oGjmANKzK"
+}

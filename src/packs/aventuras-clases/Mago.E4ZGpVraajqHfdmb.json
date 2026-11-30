@@ -1,0 +1,564 @@
+{
+ "_id": "E4ZGpVraajqHfdmb",
+ "name": "Mago",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/wizard-face.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Lanzador de conjuros arcanos.</p><p><b>Requisitos:</b> INT 12. <b>Dado de golpe:</b> 1d4. <b>Nivel máximo:</b> 20.</p><p><b>Armas y armaduras:</b> Sin armadura ni escudo; solo armas pequeñas.</p><p><b>PG a nivel alto:</b> desde el nivel 10 no se tira dado ni se suma CON: +1 PG fijos por nivel acumulativos según la tabla (+1, +2, +3, +4…).</p><p><em>El manual imprime «6+» en el BA del nivel 18: se interpreta como +6.</em></p>",
+  "hitDie": 4,
+  "primaryAbility": "int",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 12,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "arcane",
+  "armorText": "Sin armadura ni escudo; solo armas pequeñas.",
+  "weaponText": "Solo armas pequeñas (dagas, cuchillos, bastones, ballestas ligeras, arcos cortos)",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 1,
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 6,
+    "xp": 40000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 7,
+    "xp": 80000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [
+     3,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 8,
+    "xp": 160000,
+    "ba": 2,
+    "thac0": 17,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [
+     3,
+     3,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 9,
+    "xp": 300000,
+    "ba": 2,
+    "thac0": 17,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [
+     3,
+     3,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 10,
+    "xp": 450000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [
+     3,
+     3,
+     3,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 11,
+    "xp": 600000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [
+     4,
+     3,
+     3,
+     3,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 12,
+    "xp": 750000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 13,
+    "xp": 900000,
+    "ba": 4,
+    "thac0": 15,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [
+     4,
+     4,
+     4,
+     3,
+     3,
+     2,
+     1,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 14,
+    "xp": 1100000,
+    "ba": 4,
+    "thac0": 15,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     2,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 15,
+    "xp": 1200000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     2,
+     1,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 16,
+    "xp": 1350000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     2,
+     0
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 17,
+    "xp": 1500000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     1
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 18,
+    "xp": 1650000,
+    "ba": 6,
+    "thac0": 13,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     2
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 19,
+    "xp": 1800000,
+    "ba": 6,
+    "thac0": 13,
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ],
+    "slots": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     3
+    ],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 20,
+    "xp": 1950000,
+    "ba": 7,
+    "thac0": 12,
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ],
+    "slots": [
+     6,
+     6,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4
+    ],
+    "cantrips": 0,
+    "features": ""
+   }
+  ],
+  "secondary": false
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!E4ZGpVraajqHfdmb"
+}

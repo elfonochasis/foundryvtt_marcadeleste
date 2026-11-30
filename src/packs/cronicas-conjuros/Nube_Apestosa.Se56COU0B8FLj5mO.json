@@ -1,0 +1,34 @@
+{
+ "_id": "Se56COU0B8FLj5mO",
+ "name": "Nube Apestosa",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo invoca una nube de 6 x 6 x 6 metros de gas nauseabundo impenetrable a la vista, incluyendo la infravisión. Cualquiera que se vea dentro de ella debe hacer una tirada de salvación de CON exitosa cada asalto mientras esté dentro de la nube o sufrir náuseas y quedar impedido durante 1d4 + 1 asaltos. Las criaturas afectadas solo pueden salir de la nube tomando una dirección aleatoria. Una ráfaga de viento moderado dispersa la nube tras cuatro asaltos mientras que un viento fuerte lo hará en un único asalto.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "10 metros",
+  "duration": "1 asalto/nivel",
+  "save": "CON niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Se56COU0B8FLj5mO"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "oDcUK7vdhcha4Yyd",
+ "name": "Gólem de ámbar",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/golem-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 60,
+  "movementText": "60 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 1600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Constructo creado por poderosos conjuradores. Solo le afectan las armas mágicas y los conjuros; inmune a dormir, hechizar monstruo y a gases y venenos. Rastrea pistas y detecta criaturas invisibles a 20 m.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "nC2NQlkyEKQosuqw",
+   "name": "Garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!oDcUK7vdhcha4Yyd.nC2NQlkyEKQosuqw"
+  },
+  {
+   "_id": "rZXNqeO2QmpmHfZG",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!oDcUK7vdhcha4Yyd.rZXNqeO2QmpmHfZG"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gólem de ámbar",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!oDcUK7vdhcha4Yyd"
+}

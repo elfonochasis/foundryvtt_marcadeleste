@@ -1,0 +1,34 @@
+{
+ "_id": "6HKjigp3jleD2LuM",
+ "name": "Encontrar Familiar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro el lanzador llama a un familiar para que sea su compañero, normalmente un animal pequeño. Una vez que éste aparece, se crea un vínculo entre el animal y el lanzador que permite a este último dar breves órdenes al familiar. El conjuro, adicionalmente, vincula los poderes sensoriales del familiar con los de su amo. El familiar obtenido tendrá 3 puntos de inteligencia más de lo normal, amén de 4 puntos de golpe + 1 punto de golpe por nivel del lanzador y su CA será de 6. Además sus tiradas de salvación serán las de su amo (en caso de superarlas no sufrirá daño, de lo contrario sólo la mitad). Su longevidad estará unida a la de su amo y no envejecerá mientras continúen juntos. El familiar ha de permanecer en contacto con el amo, siempre que se halle a más de 1,5 km de distancia pierde 1 PG al día, cuando llegue a cero morirá. El fallecimiento del familiar por cualquier causa obliga al amo a realizar una tirada de salvación contra muerte, si falla, el lanzador morirá, pero si la pasa perderá un punto de constitución (CON) de forma permanente y no podrá llamar a otro familiar hasta transcurrido un año. Las órdenes que se pueden dar al familiar son muy básicas, así como las respuestas del mismo. El familiar no puede realizar acciones complejas y tendrá todas las dificultades propias de su especie; el amo no puede ver, ni oír a través de su familiar, este le podrá transmitir de manera básica lo que escuche u observe. Cuando es conjurado este poderoso arcano, el mago ha de lanzar 1d8 y mirar en la siguiente tabla para ver que familiar encuentra. Cada uno de ellos concederá al mago un poder especial, siempre y cuando el familiar esté con él, pero no puede elegir que familiar encuentra. Si no encuentra ninguno, no podrá volver a lanzar el conjuro hasta transcurrido un año:</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "1,5 km./nivel",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6HKjigp3jleD2LuM"
+}

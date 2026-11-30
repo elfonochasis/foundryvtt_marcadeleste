@@ -1,0 +1,34 @@
+{
+ "_id": "M8c3ACC0hbXRLx8v",
+ "name": "Levitar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Empleando este hechizo se crea un efecto mágico que produce que el receptor u objeto elegido levite sobre el suelo, arriba y abajo, a voluntad del conjurador. No obstante, no podrá desplazarse horizontalmente por sí mismo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "",
+  "duration": "10 min/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!M8c3ACC0hbXRLx8v"
+}

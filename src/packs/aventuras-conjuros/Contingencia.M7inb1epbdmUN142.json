@@ -1,0 +1,34 @@
+{
+ "_id": "M7inb1epbdmUN142",
+ "name": "Contingencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro ha de ser lanzado conjuntamente con otro a elección del lanzador. Éste dictará unas condiciones bajo las que el otro conjuro entrará en acción, por ejemplo un mago puede lanzar un conjuro de contingencia a la vez que un proyectil mágico y especificar que se desencadene si ve a un orco. Si el mago ve a un orco, mientras el conjuro de contingencia está activo, automáticamente lanza un conjuro de proyectil mágico contra el orco y además puede hacer otra acción durante su turno. El conjuro ha de ser al menos tres niveles inferior al máximo que pueda lanzar el mago, es decir, si puede lanzar conjuros de nivel 7, podrá lanzar junto al conjuro de contingencia uno de nivel 4. Únicamente se puede lanzar un conjuro de contingencia a la vez, si se vuelve a lanzar junto a otro conjuro diferente, el primer efecto desaparece.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "1 día/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!M7inb1epbdmUN142"
+}

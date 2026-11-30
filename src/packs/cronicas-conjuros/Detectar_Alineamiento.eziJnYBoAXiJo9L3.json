@@ -1,0 +1,34 @@
+{
+ "_id": "eziJnYBoAXiJo9L3",
+ "name": "Detectar Alineamiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este sortilegio, el conjurador podrá detectar el alineamiento de individuos, monstruos e incluso objetos y artefactos. Los objetos o individuos brillarán con una tenue aura solo discernible para el lanzador según su alineamiento (LB, LN, LM, etc.). En el caso particular de la componente malvada, el veneno o las trampas no son objetos malvados como tales, así que no pueden ser detectados por este método. El conjurador deberá concentrarse durante un asalto en una dirección elegida para obtener la información.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eziJnYBoAXiJo9L3"
+}

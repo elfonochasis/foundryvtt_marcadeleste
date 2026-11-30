@@ -1,0 +1,100 @@
+{
+ "_id": "btUphe3uxEsbFKaR",
+ "name": "Serpiente",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 4,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 2,
+   "max": 2
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "ninguno",
+  "alignment": "Neutral (N)",
+  "xp": 10,
+  "count": "1",
+  "size": "Pequeña",
+  "intelligence": "Animal",
+  "kind": "animal",
+  "special": "<p><b>Especial:</b> veneno</p><p>Las serpientes son criaturas peligrosas, debido al potente veneno que son capaces de inocular si logran morder a sus víctimas. Hay muchos tipos de veneno, pero en cualquier caso los afectados por el mordisco de una serpiente venenosa deberán realizar una tirada de salvación de CON para no recibir sus efectos. En el caso que nos ocupa, la serpiente posee un veneno que causa 1d8 puntos de daño el primer asalto y la muerte 1d6 asaltos después, siempre que la víctima no tenga éxito en una tirada de salvación de CON.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "1QMIKNhXYSd0nBCr",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "veneno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!btUphe3uxEsbFKaR.1QMIKNhXYSd0nBCr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Serpiente",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!btUphe3uxEsbFKaR"
+}

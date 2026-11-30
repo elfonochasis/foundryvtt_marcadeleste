@@ -1,0 +1,34 @@
+{
+ "_id": "rbewaY21DJoOBdta",
+ "name": "Luz Permanente (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/eclipse.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea un globo de luz que ilumina un área de 10 metros de radio. La luz que emite el orbe es más brillante que la de una antorcha, pero de menor intensidad que la luz diurna natural. El globo iluminará de forma ininterrumpida, a menos que se extinga por medios mágicos (por ejemplo, con un conjuro de disipar magia). usará los valores del lanzador. La mano bloquea por completo a cualquier criatura de hasta 1.000 kilos, reduciendo el rango de movimiento a la mitad para las que superen ese peso. También es posible aferrar cosas con esta mano mágica. Para ello la mano puede hacer un ataque de presa por asalto (consultar el apartado sobre combate sin armas), con un bonificador de FUE de +10. Por último, se puede utilizar la mano apresadora para desplazar cosas de hasta 2.000 kilos de peso hasta a 3 metros de distancia.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!rbewaY21DJoOBdta"
+}

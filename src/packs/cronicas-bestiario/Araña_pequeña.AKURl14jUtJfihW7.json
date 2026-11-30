@@ -1,0 +1,100 @@
+{
+ "_id": "AKURl14jUtJfihW7",
+ "name": "Araña pequeña",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 4,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 2,
+   "max": 2
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "1",
+  "alignment": "Neutral (N)",
+  "xp": 9,
+  "count": "2-5",
+  "size": "Pequeño",
+  "intelligence": "Animal",
+  "kind": "animal",
+  "special": "<p><b>Especial:</b> Veneno</p><p>Las arañas aguardan pacientes tejiendo redes con las que atrapar a sus víctimas. Suelen habitar lugares sombríos y oscuros y no les agrada el fuego ni la luz intensa. El veneno se inocula con cada ataque con éxito (TS de CON): 1d2 puntos de daño el primer asalto; el segundo, 1d2 puntos de daño y −1d2 de FUE durante 1d12 horas.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "nttQSKwYNa1dnRc2",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "veneno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!AKURl14jUtJfihW7.nttQSKwYNa1dnRc2"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Araña pequeña",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!AKURl14jUtJfihW7"
+}

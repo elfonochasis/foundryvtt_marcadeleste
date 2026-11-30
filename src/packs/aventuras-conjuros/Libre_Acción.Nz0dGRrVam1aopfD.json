@@ -1,0 +1,34 @@
+{
+ "_id": "Nz0dGRrVam1aopfD",
+ "name": "Libre Acción",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al receptor moverse libremente, aunque se vea afectado por otros conjuros que impiden la libertad de acción, como parálisis, retener personas, etc, o se encuentre en un medio natural que impida moverse libremente, como puede ser en una zona con mucha vegetación o debajo del agua, en estas condiciones la criatura tocada podrá moverse normalmente.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Nz0dGRrVam1aopfD"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "FYEjljFfcoiiYXyk",
+ "name": "Ataque letal (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Si el asesino estudia a su víctima durante 3 asaltos o más y lleva a cabo un ataque furtivo exitoso, podrá matar a su víctima de manera instantánea. El intento de asesinato deberá llevarse a cabo en los 3 asaltos posteriores a los 3 asaltos de observación. Mientras observa a su víctima, el asesino podrá realizar otras acciones, pero deberá mantener la atención sobre su objetivo. Si la posible víctima detecta al asesino antes de que este lleve a cabo el ataque, el ataque letal no podrá efectuarse. La víctima de un intento de asesinato tiene derecho a una tirada de salvación de constitución (CON), en caso de fallar dicha tirada, morirá de manera instantánea. Si el intento de ataque letal falla porque el objetivo supera la tirada de salvación, no podrá hacerse otro ataque letal sobre el sujeto. Por el contrario, si el ataque letal no tiene éxito, pero pasa inadvertido para la víctima; o si el asesino no ataca a su objetivo en los 3 asaltos posteriores a los asaltos de observación, se podrá repetir el ataque letal, si bien solo tras volver a estudiar a la víctima durante otros 3 asaltos.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FYEjljFfcoiiYXyk"
+}

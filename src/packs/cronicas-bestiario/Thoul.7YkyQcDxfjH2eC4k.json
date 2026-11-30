@@ -1,0 +1,137 @@
+{
+ "_id": "7YkyQcDxfjH2eC4k",
+ "name": "Thoul",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "3",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 150,
+  "count": "1-6",
+  "size": "Mediana",
+  "intelligence": "Baja",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> infravisión, parálisis, regeneración 1</p><p>Los thouls son unas criaturas de naturaleza mágica que, según cuentan las leyendas, fueron concebidas por una extraña combinación mágica fallida de varios monstruos. El resultado fue un ser cuya apariencia física es similar a la de un gran trasgo y que, sin embargo, tiene la capacidad de paralizar a sus víctimas con su ataque, al igual que haría un necrófago (tirada de salvación de FUE para evitarlo). Otra característica que poseen los thouls es que se regeneran automáticamente 1 punto de golpe por asalto, una extraña habilidad regenerativa parecida a la de un trol.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "IbMmV2f3bnrCsFkd",
+   "name": "Golpetazo 1d6",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo 1d6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7YkyQcDxfjH2eC4k.IbMmV2f3bnrCsFkd"
+  },
+  {
+   "_id": "se0pytPMGm82pbKq",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>+1 al daño; daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "+1 al daño; daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7YkyQcDxfjH2eC4k.se0pytPMGm82pbKq"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Thoul",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!7YkyQcDxfjH2eC4k"
+}

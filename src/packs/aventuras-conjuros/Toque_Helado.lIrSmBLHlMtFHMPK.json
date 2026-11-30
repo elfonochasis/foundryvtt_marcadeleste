@@ -1,0 +1,34 @@
+{
+ "_id": "lIrSmBLHlMtFHMPK",
+ "name": "Toque Helado",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta conjuro crea un aura de energía azul en la mano del mago durante el asalto en el que es lanzado. A partir del siguiente asalto y hasta que expire el conjuro, el lanzador puede intentar tocar a un oponente con su mano. Una vez tocado el objetivo, el mismo pierde 1d4 PG y ha de realizar una tirada de salvación contra conjuros o sufrirá la pérdida de un punto de fuerza. Si la fuerza (FUE) se ve reducida a cero, la criatura morirá. Los puntos de fuerza (FUE) sustraídos por este conjuro se recuperan al ritmo de un punto por hora. Si la criatura es un muerto viviente, en lugar de perder un punto de fuerza (FUE) si no supera la tirada de salvación huirá del combate en ese momento durante 1d4 asaltos, más un asalto por nivel de lanzador.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "3 asalto + 1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lIrSmBLHlMtFHMPK"
+}

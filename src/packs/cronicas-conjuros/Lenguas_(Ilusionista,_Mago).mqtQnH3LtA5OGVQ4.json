@@ -1,0 +1,34 @@
+{
+ "_id": "mqtQnH3LtA5OGVQ4",
+ "name": "Lenguas (Ilusionista, Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro otorga al lanzador, o a cualquier criatura elegida, la habilidad de comprender y hablar cualquier lenguaje durante el tiempo que dure este encantamiento.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 turno/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mqtQnH3LtA5OGVQ4"
+}

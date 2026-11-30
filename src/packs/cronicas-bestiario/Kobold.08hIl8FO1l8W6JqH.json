@@ -1,0 +1,100 @@
+{
+ "_id": "08hIl8FO1l8W6JqH",
+ "name": "Kobold",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 4,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 2,
+   "max": 2
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 6,
+  "treasure": "1",
+  "alignment": "Legal maligno (LM)",
+  "xp": 5,
+  "count": "4-24",
+  "size": "Pequeño",
+  "intelligence": "Media",
+  "kind": "humanoide",
+  "special": "<p><b>Especial:</b> infravisión, sensibilidad a la luz</p><p>Los kobolds son pequeños humanoides malvados de aspecto reptiliano y piel escamosa que habitan lugares subterráneos. Por ese motivo, han desarrollado una increíble capacidad de infravisión y pueden ver en la oscuridad hasta 30 metros de distancia. Al carecer de una fortaleza física significativa, prefieren atacar formando grandes manadas y emboscando a sus enemigos, llegando a preparar en muchas ocasiones trampas muy elaboradas. A menos que estén comandados por un líder poderoso, huirán al menor atisbo de derrota. Precisamente debido a esa debilidad física, los kobolds sufren un penalizador de -1 al daño que causen cuando utilicen armas de combate cuerpo a cuerpo. Odian especialmente a los gnomos, a los que consideran sus enemigos ancestrales por robarles sus valiosas gemas de las entrañas de la tierra.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "RqzfifIoo4uGIh1g",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!08hIl8FO1l8W6JqH.RqzfifIoo4uGIh1g"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Kobold",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!08hIl8FO1l8W6JqH"
+}

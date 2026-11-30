@@ -1,0 +1,34 @@
+{
+ "_id": "p2fVLlINhWjfvIcJ",
+ "name": "Fuego Imaginario",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo crea alrededor de una o varias criaturas u objetos de su elección unas luces que parecen pequeñas llamas. El objetivo o la victima afectada por el conjuro será visible en la oscuridad desde una distancia de cien metros a causa de las luces, haciendo que sus oponente tengan un +2 en las tiradas de ataque en la oscuridad. El objeto o criatura ha de ser tangibles. El clérigo podrá afectar a tantas criaturas u objetos como nivel tenga.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "5 asaltos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!p2fVLlINhWjfvIcJ"
+}

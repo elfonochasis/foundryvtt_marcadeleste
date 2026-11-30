@@ -1,0 +1,34 @@
+{
+ "_id": "lnFCYfl0iD2jdvDC",
+ "name": "Armadura laminada",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Bonificador +5 a la CA.</p>",
+  "quantity": 1,
+  "weight": 22.0,
+  "ve": 4,
+  "cost": 100.0,
+  "acBonus": 5,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Asesino, Druida, Explorador, Ilusionista, Ladrón, Mago, Místico",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lnFCYfl0iD2jdvDC"
+}

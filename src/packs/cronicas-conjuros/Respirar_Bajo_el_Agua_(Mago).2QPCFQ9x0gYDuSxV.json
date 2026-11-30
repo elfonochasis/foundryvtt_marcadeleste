@@ -1,0 +1,34 @@
+{
+ "_id": "2QPCFQ9x0gYDuSxV",
+ "name": "Respirar Bajo el Agua (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador, u otra criatura elegida por el lanzador, puede respirar normalmente bajo el agua como si se encontrara en la superficie. Cualquier número de individuos puede recibir los beneficios de este conjuro a la vez, pero la duración de los efectos mágicos del conjuro se obtendrá dividiendo la duración total del mismo entre cada uno de los afectados. Por ejemplo, si disponemos de 6 horas de duración del conjuro y deseamos que 3 individuos puedan beneficiarse de sus efectos, cada uno de ellos podrá respirar bajo el agua no más de 2 horas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "",
+  "save": "CON niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2QPCFQ9x0gYDuSxV"
+}

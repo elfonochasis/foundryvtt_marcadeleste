@@ -1,0 +1,34 @@
+{
+ "_id": "Gcwdf20OpsXqNeq1",
+ "name": "Cono de Frío",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un cono de frío extremo sale proyectado desde la mano del lanzador para ocupar un área total de 3 metros de ancho x 15 metros de largo. Cualquier criatura tocada por el cono recibe 1d6 puntos de daño por nivel del lanzador, a menos que supere una tirada de salvación de DES, que reduce dicho daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 asalto",
+  "save": "DES mitad",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Gcwdf20OpsXqNeq1"
+}

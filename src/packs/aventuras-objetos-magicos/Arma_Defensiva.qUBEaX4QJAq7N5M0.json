@@ -1,0 +1,30 @@
+{
+ "_id": "qUBEaX4QJAq7N5M0",
+ "name": "Arma Defensiva",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Concede un bonificador de -2 a la categoría de armadura del portador.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 40000,
+  "equipped": false,
+  "acBonus": 2,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qUBEaX4QJAq7N5M0"
+}

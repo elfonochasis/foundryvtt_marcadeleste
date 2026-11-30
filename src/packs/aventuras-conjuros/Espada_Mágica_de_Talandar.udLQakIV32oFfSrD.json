@@ -1,0 +1,34 @@
+{
+ "_id": "udLQakIV32oFfSrD",
+ "name": "Espada Mágica de Talandar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este conjuro, el lanzador es capaz de crear una espada de la nada que brillará con un tenue resplandor azulado y que podrá manejar mentalmente a su antojo infligiendo 6d4 de daño siempre que logre golpear. La espada flotará mágicamente delante del hechicero y éste podrá atacar con ella como si se tratase de un guerrero con la mitad de sus niveles (es decir, si el mago tiene nivel 10, podrá atacar con este arma con la pericia de un guerrero de nivel 5). Esta espada encantada golpeará a muertos vivientes normalmente y a otras criaturas inmunes a las armas convencionales.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 asalto por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "6d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!udLQakIV32oFfSrD"
+}

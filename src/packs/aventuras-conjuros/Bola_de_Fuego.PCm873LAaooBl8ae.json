@@ -1,0 +1,34 @@
+{
+ "_id": "PCm873LAaooBl8ae",
+ "name": "Bola de Fuego",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/fireball.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador señala con su mano al objetivo, al tiempo que se forma una bola incandescente de fuego del tamaño de una nuez en la punta de su dedo índice, que vuela velozmente hasta el objetivo a su orden (siempre que se encuentre dentro de su alcance) estallando al impactar en una gran bola de fuego que produce 1d6 puntos de golpe por nivel del lanzador a todos los objetos y criaturas en una radio de siete metros. Las víctimas del conjuro tienen derecho a una tirada de salvación contra conjuros que, si resulta exitosa, reducirá el daño producido a la mitad.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "Instantánea",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "(@details.level)d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PCm873LAaooBl8ae"
+}

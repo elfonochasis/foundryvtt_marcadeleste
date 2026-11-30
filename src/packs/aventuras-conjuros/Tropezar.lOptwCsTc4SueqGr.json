@@ -1,0 +1,34 @@
+{
+ "_id": "lOptwCsTc4SueqGr",
+ "name": "Tropezar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro afecta a un objeto de hasta cinco metros de largo, como una cuerda, enredadera, liana, etc. Una vez lanzado, provoca que el objeto se levante del suelo lo suficiente para hacer tropezar a las criaturas que pretendan cruzar por el lugar elegido. Cualquier criatura que intente pasar por encima del objeto encantado ha de realizar una tirada de salvación contra conjuro, si la supera cruzará sin problemas, en caso contrario tropieza y cae al suelo sufriendo un punto de golpe, y quedando aturdida 1d4 asaltos. Este conjuro sólo afecta a criaturas de tamaño normal o menores, si la criatura tiene un tamaño mayor que el de un humano no se ve afectada por el conjuro.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "10 minutos/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lOptwCsTc4SueqGr"
+}

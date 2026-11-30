@@ -1,0 +1,265 @@
+{
+ "_id": "lEHBHRJfopGfhlJF",
+ "name": "Pociones (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Poción al azar del compendio.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "0M1BW08nAb0N6eUM",
+   "type": "document",
+   "name": "Poción de Curar heridas leves",
+   "text": "Poción de Curar heridas leves",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.VV0tofolUPdVEsyM",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.0M1BW08nAb0N6eUM"
+  },
+  {
+   "_id": "eMFebj8rruw1h2l7",
+   "type": "document",
+   "name": "Poción de Quitar el miedo",
+   "text": "Poción de Quitar el miedo",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.vCZ3UbvdWpRDJgOl",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.eMFebj8rruw1h2l7"
+  },
+  {
+   "_id": "wQ7K83yYv3UpGCQz",
+   "type": "document",
+   "name": "Poción de Invisibilidad",
+   "text": "Poción de Invisibilidad",
+   "img": "systems/marca-del-este/icons/gi/magic/bubbling-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.SYNNWjnz4EFZxs1u",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.wQ7K83yYv3UpGCQz"
+  },
+  {
+   "_id": "46vXm3S6yPNL3roa",
+   "type": "document",
+   "name": "Poción de Lentificar veneno",
+   "text": "Poción de Lentificar veneno",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.fK4ivSU1Wt5damaq",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.46vXm3S6yPNL3roa"
+  },
+  {
+   "_id": "aFUnbznEwt6hfdFh",
+   "type": "document",
+   "name": "Poción de Levitar",
+   "text": "Poción de Levitar",
+   "img": "systems/marca-del-este/icons/gi/magic/fizzing-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.gtxZanHWKn0E0Dsr",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.aFUnbznEwt6hfdFh"
+  },
+  {
+   "_id": "pIvAJW3eAjXZJM27",
+   "type": "document",
+   "name": "Poción de Curar enfermedad",
+   "text": "Poción de Curar enfermedad",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.SbKNwo8aZ1SBC5Aa",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.pIvAJW3eAjXZJM27"
+  },
+  {
+   "_id": "y32Kg4oPaaXbeRav",
+   "type": "document",
+   "name": "Poción de Curar heridas graves",
+   "text": "Poción de Curar heridas graves",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.ISoq6svkSqOmbwgi",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.y32Kg4oPaaXbeRav"
+  },
+  {
+   "_id": "F76KNZkHJuGd1Mow",
+   "type": "document",
+   "name": "Poción de Respirar bajo el agua",
+   "text": "Poción de Respirar bajo el agua",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.IKGAKpoKtQAm5kmQ",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.F76KNZkHJuGd1Mow"
+  },
+  {
+   "_id": "6nsQfOXJX1nipqef",
+   "type": "document",
+   "name": "Poción de Volar",
+   "text": "Poción de Volar",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.s1D1KykBoqsxKEAJ",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.6nsQfOXJX1nipqef"
+  },
+  {
+   "_id": "tT8XfynbALGwqj5m",
+   "type": "document",
+   "name": "Poción de Sanar",
+   "text": "Poción de Sanar",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.E8WOedWxGRGDSvzg",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.tT8XfynbALGwqj5m"
+  },
+  {
+   "_id": "adSFTifLvnjHewpV",
+   "type": "document",
+   "name": "Poción de Resurrección",
+   "text": "Poción de Resurrección",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.HW34gTIeD18kY7v0",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!lEHBHRJfopGfhlJF.adSFTifLvnjHewpV"
+  }
+ ],
+ "formula": "1d11",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!lEHBHRJfopGfhlJF"
+}

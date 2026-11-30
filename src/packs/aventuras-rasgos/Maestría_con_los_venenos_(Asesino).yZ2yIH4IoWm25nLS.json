@@ -1,0 +1,25 @@
+{
+ "_id": "yZ2yIH4IoWm25nLS",
+ "name": "Maestría con los venenos (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los asesinos son muy hábiles usando venenos, dada su familiaridad con ellos, y por ende reciben un bonificador de +2</p><p>a todas las tiradas de salvación de venenos. Además, pueden manipular (inyectar, verter, untar, etcétera) los venenos sin peligro de envenenarse ellos mismos (aunque el veneno actúe de forma cutánea), cinco de cada seis veces (1-5 en 1d6), en lugar de dos de cada seis veces (1-2 en 1d6) como les pasa al resto de personas.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yZ2yIH4IoWm25nLS"
+}

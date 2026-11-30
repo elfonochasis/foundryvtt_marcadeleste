@@ -1,0 +1,34 @@
+{
+ "_id": "hs2K7kjErjvT8cEf",
+ "name": "Fuerza Extraordinaria de Kurgus",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El objetivo de este conjuro gana puntos de fuerza (FUE) según su categoría de aventurero, puntos que le permiten aumentar sus modificadores de ataque y daño, así como realizar proezas basadas en la fuerza (FUE) que previamente estaban fuera de su alcance. Toda prueba basada en la fuerza (FUE) que se realice bajo el efecto del conjuro usará la nueva puntuación de fuerza. Cuando la puntuación de fuerza supere 18, hay que añadir un +1 al ataque y al daño por cada tres puntos superiores a 18, es decir +1 con fuerza 19, +2 con fuerza 22, etc.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 hora/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hs2K7kjErjvT8cEf"
+}

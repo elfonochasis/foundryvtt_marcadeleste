@@ -1,0 +1,34 @@
+{
+ "_id": "eb9D9gUCasscDWcV",
+ "name": "Convocar Monstruos I",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>En el asalto siguiente al lanzamiento de este conjuro aparecen dentro del área uno o varios monstruos que actuarán en el momento de iniciativa del lanzador. La suma de los dados de golpe de los monstruos convocados será igual al nivel del lanzador, sin que ninguno de ellos pueda exceder los 3 DG. Es decir, si un conjurador de nivel 8 lanza este hechizo, por ejemplo, podrá convocar a 1 criatura de 3 DG, dos de 2 DG cada una, y una última de 1 DG. El lanzador no podrá elegir el monstruo convocado. Será el Narrador quien determine el monstruo, con arreglo a las circunstancias de juego. Los monstruos atacarán a los enemigos del lanzador hasta que sean abatidos o cese el conjuro. Si el lanzador puede comunicarse verbalmente con los monstruos, puede retenerlos o dirigir en cierta medida sus acciones. Los monstruos no se ven afectados por las tiradas de moral y luchan hasta la muerte, si mueren en combate desaparecen. Las estadísticas de los monstruos son las que se indican en su apartado correspondiente del bestiario.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eb9D9gUCasscDWcV"
+}

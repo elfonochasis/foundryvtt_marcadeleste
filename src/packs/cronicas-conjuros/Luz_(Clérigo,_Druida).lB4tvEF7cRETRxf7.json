@@ -1,0 +1,34 @@
+{
+ "_id": "lB4tvEF7cRETRxf7",
+ "name": "Luz (Clérigo, Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/eclipse.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con este conjuro se ilumina un área de 10 metros alrededor del lanzador, como si este estuviera equipado con una antorcha normal. El conjuro puede lanzarse sobre un objeto para que este despida luz, como la punta de un bastón, un cetro, o incluso una espada. El conjuro de luz no funcionará en un área donde esté surtiendo efecto un conjuro de oscuridad, y viceversa.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "45 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lB4tvEF7cRETRxf7"
+}

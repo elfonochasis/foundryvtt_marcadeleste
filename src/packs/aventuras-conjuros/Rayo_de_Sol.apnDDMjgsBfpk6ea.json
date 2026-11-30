@@ -1,0 +1,34 @@
+{
+ "_id": "apnDDMjgsBfpk6ea",
+ "name": "Rayo de Sol",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A través de este conjuro el lanzador convoca un gran rayo de luz solar en cada asalto que dure el conjuro, cualquier criatura que se halle en un radio de cinco metros del lugar en el que aparezca el rayo han de realizar una tirada de salvación contra conjuros o quedar cegada durante un 2d4 asaltos. Toda criatura que se vea afectada por el rayo de sol y sea especialmente sensible quedará cegada permanentemente si falla la tirada de salvación. Cualquier muerto viviente que se halle dentro del área de efecto sufre 8d8 puntos de golpe por cada rayo de sol que le afecte sin derecho a tirada de salvación.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "1 + 1d6 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "8d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!apnDDMjgsBfpk6ea"
+}

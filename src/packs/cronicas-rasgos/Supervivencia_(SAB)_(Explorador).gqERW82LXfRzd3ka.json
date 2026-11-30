@@ -1,0 +1,25 @@
+{
+ "_id": "gqERW82LXfRzd3ka",
+ "name": "Supervivencia (SAB) (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El explorador está acostumbrado a subsistir en la naturaleza, sobreviviendo por sí solo durante dilatados periodos de tiempo. Como resultado, podrá ubicar siempre el norte y desenvolverse con facilidad en la naturaleza. También será capaz de proveerse de comida y refugio sin dificultad y sin precisar una tirada de característica, tanto para él como para un grupo de 2d4 compañeros, aunque deberá invertir 8 horas en forrajear y cazar para lograrlo.</p><p>Si desea avituallar a un número mayor de aliados, necesitará invertir otras 8 horas y pasar con éxito una tirada de sabiduría (SAB). En ese caso logrará sustento para 2d4 compañeros adicionales. El explorador no puede invertir más de 16 horas en el uso de esta habilidad.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gqERW82LXfRzd3ka"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "QcRXjoBtUvtSIspl",
+ "name": "Deseo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Deseo es el conjuro más poderoso que puede aprender un mago, quizás el más potente de todos. Con un simple gesto y una escueta frase, el lanzador será capaz de alterar la realidad. De hecho, este conjuro puede proporcionar los efectos de cualquier conjuro de nivel 9 o inferior, más otros efectos como los descritos para deseo limitado (siempre a discreción del Narrador). Sin embargo, incluso este hechizo tiene límites. El lanzador puede desear cualquier cosa concebible, pero el deseo debe expresarse con precisión. Cuanto más largo y complicado es el deseo, más peligroso se vuelve el hechizo. Un deseo mal expresado puede pervertir la intención inicial del lanzador y producir un resultado literal pero indeseable. Un deseo nunca restaurará un nivel o la pérdida de constitución por haber sido resucitado. El pago por el uso de este poderoso conjuro es envejecer debido a los efectos debilitantes del hechizo. El lanzador debe hacer una tirada de salvación de CON (con un grado de dificultad de 9). El éxito significa que el lanzador solo envejece 1 año mientras que fallar significa envejecer 3.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QcRXjoBtUvtSIspl"
+}

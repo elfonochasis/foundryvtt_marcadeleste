@@ -1,0 +1,34 @@
+{
+ "_id": "uPZtemR7guDaUwFI",
+ "name": "Drenar Energía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al portador drenar la energía vital de cualquier criatura viva, así si el lanzador tiene éxito en un ataque cuerpo a cuerpo contra su oponente y lo toca, la criatura perderá dos dados de golpe si se trata de un monstruo o dos niveles de experiencia si se trata de un aventurero. La pérdida de niveles o dados de golpe es permanente y no puede ser restituida de ninguna manera, ni a través de un conjuro de Deseo o Milagro. El efecto del conjuro es automático, no teniendo la criatura tocada derecho a ninguna tirada de salvación.Si el conjuro es lanzado sobre un criatura del tipo muerto viviente, la misma verá aumentada sus dados de golpe en dos.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Instantáneo",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uPZtemR7guDaUwFI"
+}

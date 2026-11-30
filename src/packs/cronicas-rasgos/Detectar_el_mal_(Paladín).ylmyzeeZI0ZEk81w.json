@@ -1,0 +1,25 @@
+{
+ "_id": "ylmyzeeZI0ZEk81w",
+ "name": "Detectar el mal (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El paladín es capaz de detectar el mal ya desde el nivel 1, con los mismos efectos del conjuro detectar alineamiento, aunque solo podrá discernir si las criaturas u objetos son malvadas o no. Puede usar esta capacidad todas las veces al día que lo desee, concentrándose durante 1 asalto completo y encarándose hacia una zona o blanco a no más de 20 metros.</p>",
+  "source": "Clase: Paladín",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ylmyzeeZI0ZEk81w"
+}

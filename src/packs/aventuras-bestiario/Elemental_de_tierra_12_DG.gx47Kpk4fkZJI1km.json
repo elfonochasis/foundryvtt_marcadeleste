@@ -1,0 +1,107 @@
+{
+ "_id": "gx47Kpk4fkZJI1km",
+ "name": "Elemental de tierra (12 DG)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/fire-silhouette.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 54,
+   "max": 54
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 m",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 1900,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Criatura extraplanaria de tierra: solo las armas mágicas y los conjuros pueden dañarla. El oponente que luche en tierra recibe 1d8 de daño extra por cada ataque.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "mM21sYcmgqXnyhGE",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!gx47Kpk4fkZJI1km.mM21sYcmgqXnyhGE"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Elemental de tierra (12 DG)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!gx47Kpk4fkZJI1km"
+}

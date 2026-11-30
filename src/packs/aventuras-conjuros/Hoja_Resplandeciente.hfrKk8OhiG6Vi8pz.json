@@ -1,0 +1,34 @@
+{
+ "_id": "hfrKk8OhiG6Vi8pz",
+ "name": "Hoja Resplandeciente",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>En el asalto siguiente tras lanzar este conjuro, cualquier arma de filo obtendrá una bonificación para golpear +3 (pero no al daño). La hoja prende con un feroz resplandor azulado visible para todos, que se desvanece una vez el arma ha golpeado a un oponente o al final del siguiente asalto. Esta bonificación se suma a cualquier otro bono que ya posea el arma, incluyendo la fuerza del portador. Por ejemplo, una espada +1 golpeará como una espada +4, y al siguiente asalto volverá a ser una espada +1.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "1 arma",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hfrKk8OhiG6Vi8pz"
+}

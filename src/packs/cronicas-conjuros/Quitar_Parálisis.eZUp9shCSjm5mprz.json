@@ -1,0 +1,34 @@
+{
+ "_id": "eZUp9shCSjm5mprz",
+ "name": "Quitar Parálisis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este es un sortilegio muy útil, que permite eliminar los efectos de la parálisis inducida mágicamente, o por el toque de un necrófago; y también borra los efectos de conjuros de ralentizar o inmovilizar.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "CON niega",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eZUp9shCSjm5mprz"
+}

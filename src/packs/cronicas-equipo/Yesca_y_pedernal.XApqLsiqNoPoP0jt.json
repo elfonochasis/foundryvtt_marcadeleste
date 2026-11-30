@@ -1,0 +1,30 @@
+{
+ "_id": "XApqLsiqNoPoP0jt",
+ "name": "Yesca y pedernal",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Encender un fuego lleva 1 minuto.</p>",
+  "quantity": 1,
+  "weight": 0.25,
+  "ve": 0,
+  "cost": 1.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XApqLsiqNoPoP0jt"
+}

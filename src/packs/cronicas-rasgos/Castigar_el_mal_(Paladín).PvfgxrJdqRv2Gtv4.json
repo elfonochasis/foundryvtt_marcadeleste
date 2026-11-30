@@ -1,0 +1,25 @@
+{
+ "_id": "PvfgxrJdqRv2Gtv4",
+ "name": "Castigar el mal (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez al día, desde nivel 9, el paladín podrá reunir toda su fuerza de voluntad para castigar el mal. El paladín debe anunciar que usará esta habilidad antes de realizar un ataque, añadiendo su modificador de carisma a la tirada para golpear. Si consigue impactar, causará tantos puntos de daño extras como su nivel actual.</p>",
+  "source": "Clase: Paladín",
+  "level": 9
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PvfgxrJdqRv2Gtv4"
+}

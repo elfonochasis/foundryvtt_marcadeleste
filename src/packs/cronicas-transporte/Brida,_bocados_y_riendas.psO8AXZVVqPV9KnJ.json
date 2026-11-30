@@ -1,0 +1,30 @@
+{
+ "_id": "psO8AXZVVqPV9KnJ",
+ "name": "Brida, bocados y riendas",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Brida, bocados y riendas</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 2,
+  "cost": 1.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!psO8AXZVVqPV9KnJ"
+}

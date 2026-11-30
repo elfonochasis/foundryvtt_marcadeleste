@@ -1,0 +1,25 @@
+{
+ "_id": "Jm8Hxj0oW8dyCm0t",
+ "name": "Hechizar persona (Semielfo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Dada su singularidad, donaire y carisma, estas criaturas pueden encantar a una persona como si dispusieran del conjuro homónimo de mago de nivel 1. No obstante, al contrario que en el conjuro de mago, el semielfo debe tener éxito en una tirada porcentual para lograr hechizar efectivamente a su víctima. El Narrador podrá repercutir penalizadores o bonificadores a esta tirada a voluntad, según su criterio para cada situación. En primer nivel, el semielfo puede intentar encantar una persona al día, dos veces al día a nivel 5, 3 veces al día en nivel 10 y 4 al alcanzar nivel 15.</p>",
+  "source": "Clase: Semielfo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Jm8Hxj0oW8dyCm0t"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "cTcgmnvdtTeGkPJV",
+ "name": "Muro de Espinas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el druida lanza este conjuro, aparece un muro de espinas, de un máximo de cinco metros cúbicos por nivel de lanzador, dentro del alcance del conjuro. Cualquier criatura que intente atravesar el muro sufrirá 2d10 puntos de golpe; si al crear el muro hay alguna criatura en el lugar donde se va a crear el mismo la criatura queda atrapada en el muro sufriendo quince puntos de golpe por cada asalto que permanezca en él. Para salir del muro, una criatura de tamaño normal únicamente puede avanzar dos metros por turno. El muro no puede ser atravesado simplente, la única manera de abrir una brecha en él es atacándolo con armas cortantes. Por cada turno que se le ataque se abren 0,5 m de camino. El muro puede ser disipado mediante un conjuro de Disipar magia.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "10 minutos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "2d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cTcgmnvdtTeGkPJV"
+}

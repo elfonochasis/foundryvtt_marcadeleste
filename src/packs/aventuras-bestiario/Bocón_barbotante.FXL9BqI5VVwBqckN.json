@@ -1,0 +1,144 @@
+{
+ "_id": "FXL9BqI5VVwBqckN",
+ "name": "Bocón barbotante",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/slime.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 25,
+   "max": 25
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "1.000 mo",
+  "alignment": "Caótico",
+  "xp": 385,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El bocón barbotante es una masa informe de carne gelatinosa que se arrastra penosamente. Mientras se mueve, su cuerpo se va amasando en un sinsentido de ojos y fauces de aspecto terrible que constantemente están murmurando sonidos grotescos al tiempo que lanzan escupitajos ácidos a sus víctimas. En total, puede lanzar seis de estas flemas durante cada asalto. Además tiene la habilidad de atrapar con su carne pastosa a criaturas que se le acerquen demasiado mediante un mordisco. Quienes caigan presa de su cuerpo, serán engullidas en la masa de bocas recibiendo el daño correspondiente a 5 mordiscos durante cada asalto, hasta que consigan liberarse.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 5 (25 pg), ATQ 6 x escupitajo (1d6) o bocado (1d8), BA +3, MV 6, TS G5, ML 9, VT 1.000 mo, AL Caótico, PX 385.</p>"
+ },
+ "items": [
+  {
+   "_id": "s0IPLQPGSxNeVTqK",
+   "name": "Escupitajo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/acid-blob.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×6 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×6 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!FXL9BqI5VVwBqckN.s0IPLQPGSxNeVTqK"
+  },
+  {
+   "_id": "aMiaWb25IhtjWdgb",
+   "name": "Bocado",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Bocado</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!FXL9BqI5VVwBqckN.aMiaWb25IhtjWdgb"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bocón barbotante",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!FXL9BqI5VVwBqckN"
+}

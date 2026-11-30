@@ -1,0 +1,137 @@
+{
+ "_id": "puQAisyLETOOXtMq",
+ "name": "Doppelganger",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/two-shadows.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 8,
+  "treasure": "4",
+  "alignment": "Neutral maligno (NM)",
+  "xp": 150,
+  "count": "1",
+  "size": "Mediano",
+  "intelligence": "Alta",
+  "kind": "cambiaformas",
+  "special": "<p><b>Especial:</b> percepción extrasensorial, cambiaformas, inmune a conjuros de sueño y hechizar monstruo/persona.</p><p>Los doppelganger son una especie extraña de humanoides con la facultad innata de adoptar la apariencia de cualquier criatura de forma humana (de hasta 2 metros) que vea, lo que le convierte en un consumado maestro del disfraz. Su metamorfosis es tan perfecta que nadie, ni aun los más allegados al suplantado, son capaces de descubrir el engaño. El doppelganger es inmune a los conjuros de dormir y hechizar monstruo o persona. Una vez que un doppelganger muere, vuelve a adoptar su forma originaria. Los doppelganger son capaces de leer la mente de toda criatura inteligente en un radio de 20 metros a su alrededor, pudiendo averiguar sus intenciones y sentimientos, aunque esta habilidad no brinda al doppelganger acceso total a la mente de la víctima. A todos los efectos, esta habilidad funciona igual que el conjuro del mismo nombre.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "J8xkFFqtvohlLc6H",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!puQAisyLETOOXtMq.J8xkFFqtvohlLc6H"
+  },
+  {
+   "_id": "e3nSUgnGvBkNRYe7",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!puQAisyLETOOXtMq.e3nSUgnGvBkNRYe7"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Doppelganger",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!puQAisyLETOOXtMq"
+}

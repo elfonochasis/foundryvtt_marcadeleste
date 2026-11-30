@@ -1,0 +1,25 @@
+{
+ "_id": "FwUbiBQ9Xw6JruZo",
+ "name": "Conjuros arcanos (Ilusionista)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al igual que los magos, los ilusionistas requieren de un libro de conjuros para anotar todos los hechizos que conocen. Pueden transcribir una gran cantidad de conjuros en su libro, aunque solo pueden lanzar al día los que sean capaces de memorizar con arreglo a su nivel de aventurero, como se recoge en la tabla de progresión de conjuros de ilusionista. Adicionalmente, y gracias a su bonificador de inteligencia (INT), el ilusionista puede recibir conjuros extra. Así pues, si tienen inteligencia 13-15 recibirá un conjuro extra de nivel 1. Si la puntuación de inteligencia es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la inteligencia del ilusionista es de 18 o 19, además de lo anterior, obtendrá un conjuro adicional de nivel 3. Cada uno de estos conjuros se obtienen en el momento en el que el ilusionista gana acceso a conjuros de ese nivel.</p><p>Tal y como se indica en la sección de conjuros iniciales del capítulo 8, los ilusionistas comienzan con un libro de conjuros que contendrá todos los hechizos que pueden lanzar según su tabla de progresión de conjuros de ilusionista más dos conjuros adicionales de nivel 1 y un conjuro adicional de nivel 2. Así, un ilusionista de primer nivel sin bonificadores por inteligencia, empezaría con 4 conjuros de nivel 0, 4 conjuros de nivel 1 y 1 conjuro de nivel 2.</p>",
+  "source": "Clase: Ilusionista",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FwUbiBQ9Xw6JruZo"
+}

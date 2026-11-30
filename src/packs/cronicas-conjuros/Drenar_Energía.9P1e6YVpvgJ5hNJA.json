@@ -1,0 +1,34 @@
+{
+ "_id": "9P1e6YVpvgJ5hNJA",
+ "name": "Drenar Energía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Drenar energía es uno de los hechizos más odiados, ya que es capaz de drenar 2d4 niveles de experiencia del desafortunado blanco. Eso sí, la víctima tiene derecho a una tirada de salvación de CON para evitar los efectos. Si este hechizo se lanza sobre un muerto viviente, este gana 2d4x5 PG temporales durante 1 hora. Las órdenes que se pueden dar al familiar son muy básicas, así como las respuestas del mismo. El familiar no puede realizar acciones complejas y tendrá todas las dificultades propias de su especie. Para conocer lo que percibe su familiar, el amo debe permanecer concentrado y dentro de la distancia máxima de 1,5 kilómetros. La experiencia puede ser bastante alienante, pues las criaturas pueden sentir de formas muy diferentes a la de la especie del conjurador (por ejemplo el sentido de la “vista” en un murciélago). Este enlace sensorial permite al amo lanzar sobre su familiar cualquier conjuro como si estuviera dentro del alcance efectivo. El familiar ha de permanecer en contacto con el amo. Siempre que se halle a más de 1,5 km de distancia, pierde 1 PG al día; cuando llegue a cero morirá. Los familiares siempre rehuirán el combate, aunque pueden ayudar a sus amos ante una situación desesperada (a discreción del Narrador). En ese caso, utiliza el BA del lanzador o de la criatura base, el que resulte más ventajoso para el familiar. Si necesita realizar una tirada de salvación, usará la propia de su especie o la misma que realizaría el convocador, la que resulte más ventajosa. El fallecimiento del familiar por cualquier causa obliga al amo a perder un nivel de experiencia en la clase que le permitió la invocación, aunque no es posible descender por debajo del nivel 0 por esta causa. Si el amo logra resucitar a su familiar, restablecerá el nivel perdido. Ante la pérdida definitiva de un familiar, no es posible realizar una nueva invocación hasta transcurrido un año.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Ver texto",
+  "save": "CON niega",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "2d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9P1e6YVpvgJ5hNJA"
+}

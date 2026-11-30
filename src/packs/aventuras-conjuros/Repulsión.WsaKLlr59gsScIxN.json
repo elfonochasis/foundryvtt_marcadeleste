@@ -1,0 +1,34 @@
+{
+ "_id": "WsaKLlr59gsScIxN",
+ "name": "Repulsión",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro hace que todas las criaturas que estén en la dirección que decida el mago sean repelidas. Las criaturas dentro del área de efecto huirán a su máxima velocidad de movimiento durante un asalto. Cada asalto el mago podrá elegir una dirección distinta de la anterior, aunque este conjuro hace que el mago no pueda realizar ningún otro hechizo mientras mantenga la repulsión en uso. Este arcano no permite tirada de salvación para evitarlo excepto a las criaturas que tengan 3 o más dados de golpe que el lanzador.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "1 asalto/2 niveles",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WsaKLlr59gsScIxN"
+}

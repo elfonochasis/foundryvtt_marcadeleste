@@ -1,0 +1,25 @@
+{
+ "_id": "TFDHjmhYjlfvIQoA",
+ "name": "Familiar (Gnomo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al alcanzar el octavo nivel, el gnomo puede atraer un animal de compañía (ave rapaz, perro, lobo, felino, tejón, etcétera, siempre a discreción del Narrador). El gnomo tendrá una especial conexión con este animal y viceversa, pudiendo entrenarlo para que ataque, defienda o realice tareas sencillas. Si el animal de compañía muere, el gnomo no podrá volver a atraer otro hasta que no haya trascurrido al menos un mes.</p>",
+  "source": "Clase: Gnomo",
+  "level": 8
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TFDHjmhYjlfvIQoA"
+}

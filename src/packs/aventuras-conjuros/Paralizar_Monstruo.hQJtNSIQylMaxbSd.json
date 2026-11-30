@@ -1,0 +1,34 @@
+{
+ "_id": "hQJtNSIQylMaxbSd",
+ "name": "Paralizar Monstruo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro, 1d6 criaturas monstruosas quedan inmovilizadas durante el nivel del lanzador + 6 turnos. El conjuro sólo afecta a criaturas de tamaño mediano o inferior, pero no a criaturas grandes o superiores en tamaño a un ogro. Si dentro del alcance del conjuro hay más de seis criaturas, éste afectará primero a las que tienen menos dados de golpe. Para eludir los efectos del conjuro, las criaturas han de superar una tirada de salvación contra conjuros. Las criaturas retenidas mediante este sortilegio no pueden moverse ni hablar, pero son conscientes de lo que ocurre a su alrededor. El conjuro no afecta a muertos vivientes.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "Leer descripción del conjuro",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hQJtNSIQylMaxbSd"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "Lhy74LY3xlH2mU2q",
+ "name": "Festín de los Héroes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo puede preparar un gran festín para tantas personas como nivel tenga, creándose una gran mesa con sillas y criados que sirven un opíparo banquete. Los comensales han de pasar una hora comiendo, siendo las viandas exquisitas, así como las bebidas, de excelente calidad. Una vez terminado el festín, todos los participantes serán curados de cualquier enfermedad que tuvieran, recuperaran todos sus puntos de golpe y serán inmunes al veneno y al miedo durante 24 horas.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 hora",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Lhy74LY3xlH2mU2q"
+}

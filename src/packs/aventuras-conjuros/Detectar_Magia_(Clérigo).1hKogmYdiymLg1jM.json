@@ -1,0 +1,34 @@
+{
+ "_id": "1hKogmYdiymLg1jM",
+ "name": "Detectar Magia (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/third-eye.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro, el clérigo detecta las radiaciones mágicas en un radio de treinta metros, además permite saber la intensidad de la magia (débil, media, fuerte o abrumadora). Es necesario que la magia esté a la vista, pues si el objeto que irradia magia estuviera detrás de una pared, en un cofre, etcétera, el lanzador no detectará ninguna radiación.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "1 turno",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1hKogmYdiymLg1jM"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "dnlczJP92GXdXkww",
+ "name": "Pergamino de Conjuro de Nivel 9",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Pergamino con un conjuro de nivel 9 inscrito (valor orientativo). Si lleva varios conjuros se suman sus valores.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 9000,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dnlczJP92GXdXkww"
+}

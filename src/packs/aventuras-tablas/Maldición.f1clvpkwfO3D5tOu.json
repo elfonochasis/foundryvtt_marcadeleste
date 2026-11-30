@@ -1,0 +1,89 @@
+{
+ "_id": "f1clvpkwfO3D5tOu",
+ "name": "Maldición",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Efecto de una maldición lanzada con el conjuro. Dura una hora por nivel del conjurador.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "Es9EgaeRwggdMX7u",
+   "type": "text",
+   "name": "Reduce una característica al azar en −3 puntos.",
+   "text": "Reduce una característica al azar en −3 puntos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 50,
+   "range": [
+    1,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!f1clvpkwfO3D5tOu.Es9EgaeRwggdMX7u"
+  },
+  {
+   "_id": "fblnfSciSqaJaWqr",
+   "type": "text",
+   "name": "Las tiradas de salvación y de ataque de la víctima sufren un penalizador de −4.",
+   "text": "Las tiradas de salvación y de ataque de la víctima sufren un penalizador de −4.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 25,
+   "range": [
+    51,
+    75
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!f1clvpkwfO3D5tOu.fblnfSciSqaJaWqr"
+  },
+  {
+   "_id": "vGjURXjTSI7gQasV",
+   "type": "text",
+   "name": "La víctima suelta lo que tenga en las manos y huye.",
+   "text": "La víctima suelta lo que tenga en las manos y huye.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 25,
+   "range": [
+    76,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!f1clvpkwfO3D5tOu.vGjURXjTSI7gQasV"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!f1clvpkwfO3D5tOu"
+}

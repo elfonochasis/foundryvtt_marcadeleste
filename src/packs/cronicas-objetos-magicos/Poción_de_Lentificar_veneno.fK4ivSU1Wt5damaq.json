@@ -1,0 +1,34 @@
+{
+ "_id": "fK4ivSU1Wt5damaq",
+ "name": "Poción de Lentificar veneno",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Como el conjuro (nivel 2). Las pociones funcionan igual que el conjuro del mismo nombre una vez bebidas por completo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 300,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fK4ivSU1Wt5damaq"
+}

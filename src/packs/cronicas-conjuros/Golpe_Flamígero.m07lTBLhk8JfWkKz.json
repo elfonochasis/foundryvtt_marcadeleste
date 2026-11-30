@@ -1,0 +1,34 @@
+{
+ "_id": "m07lTBLhk8JfWkKz",
+ "name": "Golpe Flamígero",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este conjuro se crea una columna vertical de fuego, de 3 metros de radio, en el lugar que designe el lanzador dentro del alcance del conjuro. Esta columna causa a cualquier criatura que se halle dentro del área 1d6 puntos de daño por nivel del lanzador. Si la criatura supera una tirada de salvación de DES, solo recibe la mitad de daño.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Instantáneo",
+  "save": "DES mitad",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "(@details.level)d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!m07lTBLhk8JfWkKz"
+}

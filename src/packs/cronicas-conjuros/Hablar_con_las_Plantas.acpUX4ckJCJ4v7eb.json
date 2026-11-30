@@ -1,0 +1,34 @@
+{
+ "_id": "acpUX4ckJCJ4v7eb",
+ "name": "Hablar con las Plantas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador comunicarse con las plantas. Las plantas no poseen inteligencia como tal, así que la conversación se producirá a un nivel muy básico. Por ello, las preguntas o cuestiones formuladas deben ser muy sencillas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!acpUX4ckJCJ4v7eb"
+}

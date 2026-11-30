@@ -1,0 +1,34 @@
+{
+ "_id": "Fg9MA5I6qKeqEmX6",
+ "name": "Montura",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el druida lanza este conjuro invoca a una montura para que le sirva mientras se mantenga activo el hechizo. La montura invocada dependerá del nivel del lanzador. El druida elegirá la montura que quiere invocar de las que su nivel le permita, usando la siguiente lista: La montura aparece equipada con una rudimentaria silla de montar.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "2 horas + 1 hora/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Fg9MA5I6qKeqEmX6"
+}

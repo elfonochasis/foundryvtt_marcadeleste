@@ -1,0 +1,144 @@
+{
+ "_id": "T0dtrnhwQT2PjLLQ",
+ "name": "Medusa",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/medusa-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 25,
+   "max": 25
+  },
+  "ac": {
+   "value": 8,
+   "alt": "11"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1.100 mo",
+  "alignment": "Caótico",
+  "xp": 175,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Una medusa es una peligrosa criatura de aspecto femenino con la cabeza cubierta de serpientes vivas a modo de horrible cabello. Su mirada penetrante es su arma más terrible, pues con ella es capaz de transformar a sus víctimas en estatuas de piedra. Cualquiera que se halle en presencia de una medusa debe superar una tirada de salvación contra petrificación o terminará convertido en piedra para siempre. Cualquiera que ataque a una medusa evitando su mirada, debe restarse -4 a sus tiradas de ataque. De igual modo, las serpientes que cubren su cabellera obtienen un bonificador +2 en sus tiradas de ataque. La medusa también gana un bono +2 a sus tiradas de salvación contra conjuros debido a su naturaleza mágica. Cualquiera golpeado por el ataque venenoso de estas criaturas debe realizar una tirada de salvación contra venenos para no morir en un turno.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 8 [11], DG 4 (25 pg), ATQ 1 x mordedura (1d6 + veneno) o especial (petrificación), BA +3, MV 9, TS G4, ML 8, VT 1.100, AL Caótico, PX 175.</p>"
+ },
+ "items": [
+  {
+   "_id": "SIrjIdFUOhhVDT77",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d6 + veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d6 + veneno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!T0dtrnhwQT2PjLLQ.SIrjIdFUOhhVDT77"
+  },
+  {
+   "_id": "jgiro9gqJxELV9kk",
+   "name": "Especial",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>petrificación</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "petrificación"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!T0dtrnhwQT2PjLLQ.jgiro9gqJxELV9kk"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Medusa",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!T0dtrnhwQT2PjLLQ"
+}

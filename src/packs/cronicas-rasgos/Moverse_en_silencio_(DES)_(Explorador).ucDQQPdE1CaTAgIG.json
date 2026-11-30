@@ -1,0 +1,25 @@
+{
+ "_id": "ucDQQPdE1CaTAgIG",
+ "name": "Moverse en silencio (DES) (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El explorador es un individuo dotado y habilidoso. Es capaz de moverse sin apenas producir ruido al aire libre con una tirada exitosa de esta habilidad. Nuestro aventurero podrá moverse hasta la mitad de su rango de movimiento normal sin penalizadores. A mayor velocidad, el explorador sufrirá un penalizador -5 a la tirada. Es prácticamente imposible moverse en silencio al correr o cargar, ya que deberá tirar con un -20 de penalizador.</p><p>Si se viste una armadura que no figura en la lista de las habituales, no se podrá usar esta habilidad. Moverse en silencio también cuenta con restricciones adicionales si se trata de usar junto a camuflaje, tal y como se recoge en la explicación de esta última habilidad.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ucDQQPdE1CaTAgIG"
+}

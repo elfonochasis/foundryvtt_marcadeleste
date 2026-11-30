@@ -1,0 +1,34 @@
+{
+ "_id": "ya5nL3FV4I7VdiUM",
+ "name": "Curar Heridas Leves / Causar Heridas Leves (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/healing.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este útil conjuro permitirá al lanzador sanar una herida leve. Si usamos el conjuro para curar una herida, la misma sanará 1d8 puntos de daño. Este sortilegio nunca subirá los puntos de golpe por encima del máximo actual del aventurero. En el caso particular de los ilusionistas, el blanco debe realizar una tirada de salvación de INT. Si tiene éxito, se dará cuenta de que todo es una ilusión y el conjuro fallará. En todos los casos, si es aplicado contra un muerto viviente, le provocará a la criatura 1d8 puntos de daño. Este conjuro tiene un reverso, denominado causar heridas leves que provocará una herida de 1d8 puntos de daño en una criatura, siempre que el lanzador logre tocarla con una tirada de ataque sin armas. El blanco tendrá derecho a una tirada de salvación de SAB para reducir el daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "1d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ya5nL3FV4I7VdiUM"
+}

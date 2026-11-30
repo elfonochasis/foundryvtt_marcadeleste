@@ -1,0 +1,107 @@
+{
+ "_id": "xJ9ad9BhAAYcH6ac",
+ "name": "Lobo gigante",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 16,
+   "max": 16
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G2",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 6 [13], DG 4+1 (16 pg), ATQ 1 x mordedura (1d8), BA +4, MV 18, TS G2, ML 8, VT Ninguno, AL Neutral, PX 125.</p>"
+ },
+ "items": [
+  {
+   "_id": "7CzkHSZy712j8b2O",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!xJ9ad9BhAAYcH6ac.7CzkHSZy712j8b2O"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Lobo gigante",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!xJ9ad9BhAAYcH6ac"
+}

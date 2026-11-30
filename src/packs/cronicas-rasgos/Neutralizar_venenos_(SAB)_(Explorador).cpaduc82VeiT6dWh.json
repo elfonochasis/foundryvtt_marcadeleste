@@ -1,0 +1,25 @@
+{
+ "_id": "cpaduc82VeiT6dWh",
+ "name": "Neutralizar venenos (SAB) (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Dada su experiencia en la naturaleza, el explorador se ha visto expuesto a muchas sustancias venenosas, bien de plantas o de animales que comparten con él su medio natural. Es por ello que conocen cómo aplicar remedios naturales para anular sus efectos o bien enlentecer los mismos. Esta habilidad solo puede ser empleada con venenos de origen natural, propios del entorno donde se desenvuelve nuestro explorador, y no con sustancias alquímicas o venenos mágicos (salvo los utilizados por su enemigo usual).</p><p>Cuando el explorador consigue una tirada exitosa con esta habilidad, retrasa temporalmente los efectos de la sustancia en la víctima una hora por nivel del explorador. Esto no cura ningún daño que ya haya producido la toxina. Se requiere al menos un asalto para conseguir diferir los efectos del veneno y el explorador solo dispondrá de un intento. Si la tirada de neutralizar venenos superara el nivel de desafío (ND) requerido por 6 o más puntos, nuestro aventurero habrá conseguido neutralizar el veneno. Aunque todo el daño ya producido no se revierte, algunos efectos secundarios nocivos, o todo ellos, a discreción del Narrador, si pueden eliminarse.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cpaduc82VeiT6dWh"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "3VRynLMdBZG1fNgz",
+ "name": "Caminar por las Aguas / Aire",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La criatura tocada por el lanzador podrá caminar por las aguas o por el aire, a elección del conjurador en el momento del lanzamiento. Solo el individuo tocado podrá hacer tal cosa. Si la elección es sobre el agua, la criatura podrá caminar sobre cualquier líquido, típicamente agua, barro o lodo, o incluso lava. Si la elección es aire, la criatura podrá caminar por el aire y ascender o descender a mitad de su rango de movimiento y con una pendiente máxima de 45 grados.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3VRynLMdBZG1fNgz"
+}

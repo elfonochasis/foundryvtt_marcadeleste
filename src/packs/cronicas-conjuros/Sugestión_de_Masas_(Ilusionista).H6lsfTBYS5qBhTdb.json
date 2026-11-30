@@ -1,0 +1,34 @@
+{
+ "_id": "H6lsfTBYS5qBhTdb",
+ "name": "Sugestión de Masas (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo tiene los mismos efectos que sugestión, exceptuando que puede afectar a más criaturas. El lanzador influye en las acciones de las criaturas sugiriendo un curso de acción (limitado a un par de frases). La cantidad de criaturas afectadas será igual a una por nivel del lanzador y todas deben estar dentro de un área de 10 metros.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "30 metros",
+  "duration": "1 hora/nivel",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!H6lsfTBYS5qBhTdb"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "gZvfYdkUqQCS8180",
+ "name": "Curación divina (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al alcanzar el nivel 12, nuestro paladín podrá sanarse a sí mismo o a un sujeto de su elección. Esta habilidad restaura todos los puntos de golpe perdidos y elimina cualquier enfermedad, veneno, tara o amputación, alteración de los sentidos, efectos de conjuros que afecten a la mente, así como pérdidas temporales de puntos de característica. Sin embargo, no restaurará niveles ni puntos de característica perdidos de manera permanente. El paladín podrá usar esta habilidad solo una vez por semana.</p>",
+  "source": "Clase: Paladín",
+  "level": 12
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gZvfYdkUqQCS8180"
+}

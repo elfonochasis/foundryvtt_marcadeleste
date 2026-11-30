@@ -1,0 +1,199 @@
+{
+ "_id": "pycjUe0zBDFVvstN",
+ "name": "Posibles familiares",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Criatura que responde a la invocación del familiar.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "LEwi0a5QFfOeoaOq",
+   "type": "text",
+   "name": "Gato",
+   "text": "Gato",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    1,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.LEwi0a5QFfOeoaOq"
+  },
+  {
+   "_id": "gSiRf1eQS6q3GsAl",
+   "type": "text",
+   "name": "Halcón",
+   "text": "Halcón",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    4,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.gSiRf1eQS6q3GsAl"
+  },
+  {
+   "_id": "yeOzmwuErkoQolVk",
+   "type": "text",
+   "name": "Búho",
+   "text": "Búho",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    7,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.yeOzmwuErkoQolVk"
+  },
+  {
+   "_id": "VZ70lllpqiZVlgmG",
+   "type": "text",
+   "name": "Cuervo",
+   "text": "Cuervo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    10,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.VZ70lllpqiZVlgmG"
+  },
+  {
+   "_id": "St8BlMFJ6Mw44V49",
+   "type": "text",
+   "name": "Sapo",
+   "text": "Sapo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    13,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.St8BlMFJ6Mw44V49"
+  },
+  {
+   "_id": "OR8om48S2drWJJax",
+   "type": "text",
+   "name": "Comadreja",
+   "text": "Comadreja",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    16,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.OR8om48S2drWJJax"
+  },
+  {
+   "_id": "QtxSZxe4L3gUb5qT",
+   "type": "text",
+   "name": "A elección del jugador: una de las anteriores u otra parecida (murciélago, rata, serpiente, lince…).",
+   "text": "A elección del jugador: una de las anteriores u otra parecida (murciélago, rata, serpiente, lince…).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.QtxSZxe4L3gUb5qT"
+  },
+  {
+   "_id": "pf6XzzKRXc9hcDlT",
+   "type": "text",
+   "name": "Una criatura especial, probablemente mágica (p. ej., un pequeño demonio sirviente). El Narrador fija sus características.",
+   "text": "Una criatura especial, probablemente mágica (p. ej., un pequeño demonio sirviente). El Narrador fija sus características.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pycjUe0zBDFVvstN.pf6XzzKRXc9hcDlT"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!pycjUe0zBDFVvstN"
+}

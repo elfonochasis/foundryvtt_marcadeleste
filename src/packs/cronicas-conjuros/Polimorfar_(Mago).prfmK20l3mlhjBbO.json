@@ -1,0 +1,34 @@
+{
+ "_id": "prfmK20l3mlhjBbO",
+ "name": "Polimorfar (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Polimorfar es un único conjuro que puede funcionar de dos formas diferentes: Por un lado, el conjurador es capaz de transformarse en otra criatura lanzándolo sobre sí mismo. En este caso, la transformación dura 10 minutos por nivel del lanzador. Por otro lado, el lanzador puede cambiar de forma permanente la forma de un individuo de su elección a no más de 15 metros. Si el conjuro se lanza sobre una criatura que no desea ser transformada, tendrá derecho a una tirada de salvación de SAB para evitarlo. Si falla, deberá hacer una nueva tirada de salvación cada 12 horas o perder la consciencia sobre sí misma para adoptar la de su forma actual. La nueva forma adoptada retendrá los mismos puntos de golpe que los de la criatura de partida y debe poseer los mismos dados de golpe o menos que el nivel del lanzador. Sin embargo, todas las demás habilidades de la nueva criatura estarán presentes, incluyendo características primarias y secundarias, su nivel de inteligencia, instintos, preferencias, alineamiento, etcétera, con la excepción de las habilidades de carácter mágico, si las hubiere (en su nueva forma, la criatura será incapaz de lanzar nuevos conjuros). Por ejemplo, si el conjurador decide transformarse en una gárgola, podrá volar pero no transformarse en piedra. Del mismo modo, si decidiera polimorfarse en una medusa, sería capaz de luchar con la fuerza y habilidad de esta criatura, así como su terrible aspecto, aunque no ganaría la habilidad arcana de petrificar a sus contrincantes. Las posibilidades de este conjuro son numerosas, así que la última palabra sobre los efectos finales del conjuro y las habilidades adquiridas en la transformación, la tendrá siempre el Narrador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!prfmK20l3mlhjBbO"
+}

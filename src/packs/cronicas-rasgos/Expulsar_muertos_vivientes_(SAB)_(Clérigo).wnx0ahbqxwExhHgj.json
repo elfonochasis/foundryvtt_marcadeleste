@@ -1,0 +1,25 @@
+{
+ "_id": "wnx0ahbqxwExhHgj",
+ "name": "Expulsar muertos vivientes (SAB) (Clérigo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los clérigos de Crónicas de la Marca del Este tienen el poder de expulsar a los muertos vivientes. Para expulsar a los muertos, el clérigo debe declarar que usará esta habilidad, elegir un grupo del mismo tipo de criaturas y realizar una tirada de característica de sabiduría (SAB) contra un ND igual a 12 más los dados de golpe del tipo de criatura objetivo. El uso de esta habilidad es una acción especial que dura todo un asalto y reemplaza a la acción de ataque con arma del clérigo. Por tanto, el clérigo solo puede intentar expulsar a un grupo de criaturas por asalto. De esta forma, si se enfrenta a unos cuantos zombis de 2 dados de golpe y unos esqueletos de 4, en un mismo asalto puede elegir tratar de expulsar a los zombis con un ND de 14 o a los esqueletos con ND 16, pero no a ambos. En el siguiente asalto podrá elegir tratar de expulsar al otro grupo.</p><p>La habilidad tiene un alcance máximo de 20 metros y el número de criaturas afectadas dependerá de su carisma (CAR), pues es la fuerza de voluntad del clérigo la que le permite canalizar la energía divina. El número de muertos vivientes afectados será de 1d12 más el bonificador de carisma (CAR).</p><p>Si el nivel del clérigo supera en cinco niveles a los dados de golpe de los muertos vivientes, estos serán destruidos en lugar de simplemente repelidos. Si los supera en diez niveles, el número de criaturas destruidas es el máximo posible, esto es, 12 más el bonificador de carisma. Si la tirada es un fallo, el clérigo no podrá tratar de expulsar a esas criaturas en particular hasta transcurridas 24 horas, aunque sí podría expulsar a otro grupo del mismo tipo de criaturas en un encuentro posterior.</p><p>Los muertos vivientes afectados huyen durante 10 asaltos a su rango de movimiento máximo. Si no pueden huir, quedan acobardados, otorgando una bonificación de +2 a todos los ataques contra ellos. Si el clérigo se acerca a 3 metros o ataca a un muerto viviente expulsado, los efectos de esta habilidad se interrumpen y la criatura atacará. Sin embargo, otros aventureros sí pueden atacar a una criatura acobardada sin interrumpir los efectos de la expulsión.</p><p>Los clérigos malignos no pueden expulsar muertos vivientes, a cambio pueden tratar de controlarlos. También pueden intentar repeler a los paladines siguiendo las reglas antes descritas. Para controlar muertos vivientes, el clérigo debe ser superior en 5 niveles a los dados de golpe del tipo de criatura seleccionada. Si la tirada tiene éxito, 1d12 criaturas pasan a estar bajo su control permanente hasta que el clérigo las libere.</p><p>Dar una orden cuenta como una acción de asalto completo. El clérigo maligno solo puede mantener controladas tantas criaturas como su nivel por cinco en dados de golpe totales. Así, por ejemplo, un clérigo maligno de nivel 7 podría controlar hasta 17 zombis de 2 dados de golpe.</p>",
+  "source": "Clase: Clérigo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wnx0ahbqxwExhHgj"
+}

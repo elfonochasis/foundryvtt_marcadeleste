@@ -1,0 +1,144 @@
+{
+ "_id": "vICX4HaMJnALMRLH",
+ "name": "Ojo tirano",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 52,
+   "max": 52
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m levitando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "21.000 mo",
+  "alignment": "Caótico",
+  "xp": 5100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El ojo tirano es un monstruoso engendro del mal con la apariencia de una gran bola de carne (de hasta un metro de diámetro) que flota en el aire. Su piel es dura y escamosa de un fuerte tono parduzco. Posee un gran ojo central y unas fauces plagadas de afilados colmillos. Sobre la parte superior de esta masa se agitan inquietos diez pequeños tentáculos rematados cada uno con un ojo. El ojo tirano se desplaza suavemente flotando en el aire. Esta habilidad es innata, por lo que no puede ser contrarrestada por medio de un conjuro de Disipar magia ni otros artificios mágicos. Son criaturas de una inteligencia extraordinaria, siendo capaces de comunicarse en la mayoría de los idiomas conocidos. El ojo central de este ser proyecta un campo antimagia frente a la criatura, que la protege de todos los efectos mágicos en un rango de veinte metros. Las armas mágicas que se utilizan contra este monstruo son tratadas como si fueran armas convencionales. Los conjuros lanzados contra él carecen de utilidad pues quedan desarmados al instante cuando sus efectos penetran en el campo antimagia. Por lo general, un ojo tirano que mira directamente a un conjurador disipa cualquier hechizo que intente lanzar. Cada pequeño tentáculo de la criatura es un ser independiente, como parásitos que viven a expensas de su anfitrión. Así que su muerte, o el daño que se le inflija a uno u otro, no afecta al conjunto del monstruo. De hecho, poseen características únicas e independientes. El cuerpo del ojo tirano tiene una CA de 0 (unos cincuenta pg aproximadamente), mientras que los tentáculos que pueblan la parte superior de esta criatura, poseen una CA 7 (doce puntos de golpe cada uno más o menos). Si una tirada de daño va dirigida contra uno de los pequeños ojos que pueblan la parte superior del ojo tirano, el daño infligido no afecta al monstruo, sino únicamente al tentáculo. El Narrador debería hacer una tirada aleatoria para determinar cuál de ellos es el afectado. Si uno de estos tentáculos es eliminado, su muerte no afecta al conjunto del monstruo. De hecho, este miembro amputado se regenerará transcurridos 2d4 días. El daño parcial a uno de estos pequeños ojos sanará a razón de un punto de daño por día. Sólo cuatros ojos pueden mirar hacia un mismo objetivo al mismo tiempo. Cada uno de ellos puede lanzar un rayo con diferentes efectos mágicos, tal como están descritos más abajo. Queda a elección del Narrador determinar qué ojos atacan a uno u otro oponente. •\t Ojo 1: Hechizar persona (alcance 40 metros) •\t Ojo 2: Hechizar monstruo (alcance 40 metros) •\t Ojo 3: Dormir (alcance 80 metros) •\t Ojo 4: Telequinesis (alcance 40 metros) •\t Ojo 5: De la carne a la piedra (alcance 40 metros) •\t Ojo 6: Desintegrar (alcance 20 metros) •\t Ojo 7: Causar miedo (alcance 40 metros) •\t Ojo 8: Maldición (alcance 80 metros) •\t Ojo 9: Causar heridas graves (alcance 20 metros) •\t Ojo 10: Conjuro de muerte (alcance 80 metros)</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 0 [19], DG 11 (52 pg + tentáculos), ATQ 1 x mordisco (2d8), especial (conjuros oculares), BA +10, MV 9 levitando, TS G12, ML 12, VT 21.000, AL Caótico, PX 5.100.</p>"
+ },
+ "items": [
+  {
+   "_id": "FcFDyGwjLe7WSoHB",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!vICX4HaMJnALMRLH.FcFDyGwjLe7WSoHB"
+  },
+  {
+   "_id": "8zI2TfhXhRIholKH",
+   "name": "Conjuros oculares",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>diez tentáculos oculares</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "diez tentáculos oculares"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!vICX4HaMJnALMRLH.8zI2TfhXhRIholKH"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ojo tirano",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!vICX4HaMJnALMRLH"
+}

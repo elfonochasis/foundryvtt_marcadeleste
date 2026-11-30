@@ -1,0 +1,107 @@
+{
+ "_id": "zRCMZponegEQLsOK",
+ "name": "Gusano carroñero",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 19,
+   "max": 19
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G2",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "800 mo",
+  "alignment": "Neutral",
+  "xp": 75,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Este enorme gusano puede llegar a medir tres metros de longitud y un metro de alto. Se mueve arrastrándose sobre su cuerpo a considerable velocidad tanto por el suelo, como trepando por paredes o techos. Se alimenta de todo aquello que pueda atrapar con ocho largos tentáculos que le salen de la boca. Si un golpe de uno de sus tentáculos tiene éxito, la víctima queda paralizada y será devorada en tres asaltos a menos que el gusano sea atacado. La criatura atrapada tiene derecho a una tirada de salvación contra parálisis para poder liberarse de la presa. Si la parálisis no ha podido ser curada mediante la magia, ésta desaparecerá al cabo de 2d4 turnos, si es que para entonces aún vive la víctima. Es poco probable encontrarse a un gusano carroñero merodeando fuera de oscuras grutas o húmedas mazmorras.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 7 [12], DG 3+1 (19 pg), ATQ 8 x tentáculos (parálisis), BA +3, MV 12, TS G2, ML 9, VT 800 mo, AL Neutral, PX 75.</p>"
+ },
+ "items": [
+  {
+   "_id": "e0c4uzqABKG7zMIi",
+   "name": "Tentáculos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×8 por asalto; parálisis</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×8 por asalto; parálisis"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!zRCMZponegEQLsOK.e0c4uzqABKG7zMIi"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gusano carroñero",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!zRCMZponegEQLsOK"
+}

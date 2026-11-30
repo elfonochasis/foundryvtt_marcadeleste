@@ -1,0 +1,34 @@
+{
+ "_id": "YdVzE6WNjpet25xC",
+ "name": "Adivinación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá emplear este poderoso conjuro para extraer información sobre un acontecimiento que se prevea ocurra a una semana vista. La información se recibe en forma de consejo, proporcionado por los dioses a los que sirve el conjurador. Generalmente, este consejo llega contenido en una frase, muchas veces algo críptica o con doble sentido, oscura y enigmática, tal vez incluso un acertijo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YdVzE6WNjpet25xC"
+}

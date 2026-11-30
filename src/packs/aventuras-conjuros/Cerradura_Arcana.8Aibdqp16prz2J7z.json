@@ -1,0 +1,34 @@
+{
+ "_id": "8Aibdqp16prz2J7z",
+ "name": "Cerradura Arcana",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/padlock.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro es similar a Cerrar portal aunque funciona sobre cualquier cerradura, candado, cancela, puerta, ventana o similar, y sus efectos son permanentes hasta que sea disipada mágicamente (mediante el conjuro Disipar magia). No obstante, el conjuro Abrir puede ser empleado para neutralizar el efecto de Cerradura arcana. Una vez sellado el portal, sólo el conjurador puede pasar libremente por la puerta cerrada sin que el conjuro desaparezca. Cualquier conjurador con tres niveles o más que el lanzador del conjuro de Cerradura arcana puede disiparlo de manera automática.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8Aibdqp16prz2J7z"
+}

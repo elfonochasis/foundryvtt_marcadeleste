@@ -1,0 +1,25 @@
+{
+ "_id": "nnAbkey66hjvp93C",
+ "name": "Moverse en silencio (DES) (Elfo oscuro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>En entornos subterráneos: sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo.</p>",
+  "source": "Especie: Elfo oscuro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nnAbkey66hjvp93C"
+}

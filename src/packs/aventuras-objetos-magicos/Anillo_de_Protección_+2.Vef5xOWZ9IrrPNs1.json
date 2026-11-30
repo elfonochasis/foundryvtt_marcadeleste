@@ -1,0 +1,30 @@
+{
+ "_id": "Vef5xOWZ9IrrPNs1",
+ "name": "Anillo de Protección +2",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Simple anillo de oro. Bonificador de mejora de armadura de -2.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 8000,
+  "equipped": false,
+  "acBonus": 2,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Vef5xOWZ9IrrPNs1"
+}

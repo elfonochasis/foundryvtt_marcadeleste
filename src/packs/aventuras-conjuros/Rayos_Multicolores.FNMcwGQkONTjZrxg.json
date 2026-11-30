@@ -1,0 +1,34 @@
+{
+ "_id": "FNMcwGQkONTjZrxg",
+ "name": "Rayos Multicolores",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando un mago lanza este conjuro salen de sus manos siete rayos multicolores. Los rayos se proyectan en cualquier dirección y pueden afectar a toda criatura enemiga del mago dentro de un radio de treinta metros. Los rayos afectan a las criaturas enemigas al azar, lanzándose un dado para cada rayo en función del número de enemigos. Por ejemplo, si hay cuatro enemigos, se lanza un 1d4 por cada rayo, sin olvidar que a un mismo enemigo le puede afectar más de un rayo. Cualquier criatura de menos de cinco dados de golpe afectada por un rayo quedará cegada durante 2d4 asaltos, además de sufrir el efecto del rayo, cada vez que una criatura se vea afectada por un rayo lanzará 1d8 para determinar el color del rayo y su efecto según la siguiente tabla:</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FNMcwGQkONTjZrxg"
+}

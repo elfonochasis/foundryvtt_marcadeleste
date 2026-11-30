@@ -1,0 +1,34 @@
+{
+ "_id": "QFbBF7gCKyWg7O9c",
+ "name": "Muro de Piedra (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea un muro de roca que se fusionará con la piedra de la base y de cualquier pared lateral que toque. El lanzador puede darle cualquier forma que desee (se puede usar para crear un puente o una rampa). Es obligatorio que la base del muro sea también de piedra sólida o de otra forma el conjuro falla. El muro será de 3 centímetros de grosor por cada cuatro niveles del lanzador, y de 2 x 2 metros por nivel del lanzador de ancho y alto. El muro no puede invocarse en una ubicación ocupada por un objeto, estructura o criatura. Una vez creado, el muro es susceptible de colapsar si es atacado, o su construcción es, a discreción del Narrador, frágil (por ejemplo un puente extremadamente largo). Por cada 3 centímetros de ancho, el muro dispone de 15 PG, aunque debido a su extrema dureza, los primeros 8 PG de cualquier golpe se ignoran.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QFbBF7gCKyWg7O9c"
+}

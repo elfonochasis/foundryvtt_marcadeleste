@@ -1,0 +1,34 @@
+{
+ "_id": "qbgUzDjtKhrXDAjb",
+ "name": "Santuario",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro protege a la criatura tocada de cualquier ataque. Así pues, quien pretenda atacar a la criatura protegida deberá realizar una tirada de CAR. Si falla la tirada, deberá seleccionar otro objetivo. No obstante, la criatura bajo el hechizo de santuario no podrá conjurar ni atacar con armas convencionales, pues si lo hace el conjuro termina.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "",
+  "save": "CAR niega",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qbgUzDjtKhrXDAjb"
+}

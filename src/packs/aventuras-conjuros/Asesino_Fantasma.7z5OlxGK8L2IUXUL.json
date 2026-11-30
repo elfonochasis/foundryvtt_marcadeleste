@@ -1,0 +1,34 @@
+{
+ "_id": "7z5OlxGK8L2IUXUL",
+ "name": "Asesino Fantasma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez elegida la víctima del conjuro, el mago penetra en el subconsciente de la misma conociendo así sus peores temores. A partir de ese momento el mago es capaz de crear una ilusión que será lo más terrible que la víctima pueda imaginar, además será la única que verá la ilusión. Este asesino fantasmal conformado por las pesadillas de la víctima, se enfrentará a la misma, y si consigue asestarle un solo golpe, ésta realizará una tirada de salvación contra muerte, si la supera sufrirá 2d6 pg, de lo contrario morirá de miedo. La ilusión ataca como una monstruosidad de 4 dados de golpe y únicamente existe en la mente del receptor por lo que no puede sufrir ningún tipo de daño y es imposible huir de ella. Una vez lanzado el objetivo tiene derecho a una tirada de salvación contra conjuros y si la falla, ha de realizar una tirada de inteligencia para descreer en la criatura. Si se volviera a fallar, la única manera que tiene de librarse de su asesino es matar o dejar inconsciente al mago que lanzó el conjuro, que alguien lance sobre la víctima un conjuro de disipar magia o de quitar maldición, mientras no ocurra nada de esto, el asesino fantasma realiza un ataque contra la víctima en cada asalto hasta que logre golpearla y matarla.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "5 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "2d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7z5OlxGK8L2IUXUL"
+}

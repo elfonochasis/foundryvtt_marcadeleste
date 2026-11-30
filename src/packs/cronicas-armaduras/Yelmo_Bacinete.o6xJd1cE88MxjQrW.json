@@ -1,0 +1,34 @@
+{
+ "_id": "o6xJd1cE88MxjQrW",
+ "name": "Yelmo: Bacinete",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/helmet.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>+2 a la CA solo contra golpes dirigidos a la cabeza (no se suma a la CA general). El VE solo cuenta si se lleva sin puesto.</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 1,
+  "cost": 15.0,
+  "acBonus": 0,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Ilusionista, Mago, Místico",
+  "slot": "helmet"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!o6xJd1cE88MxjQrW"
+}

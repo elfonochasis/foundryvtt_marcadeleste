@@ -1,0 +1,34 @@
+{
+ "_id": "cI5DJH6hfZfNw8Iu",
+ "name": "Aliento de Dragón",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador adopta la apariencia de un dragón que lanza su terrible aliento sobre una víctima a no más de 50 metros. Si la víctima falla su salvación de INT, sufre 5d6 puntos de daño, no sufriendo daño en caso contrario. La ilusión desaparece inmediatamente tras el ataque.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Instantáneo",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "5d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cI5DJH6hfZfNw8Iu"
+}

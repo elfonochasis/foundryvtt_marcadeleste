@@ -1,0 +1,30 @@
+{
+ "_id": "zeBvATZ2qurTwFtX",
+ "name": "Anillo de Almacenar Conjuros",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Viejo anillo de cobre. Almacena un máximo de tres conjuros que el portador pueda lanzar, nunca dos del mismo nivel (a nivel 1 solo uno de nivel 1; a nivel 5 uno de nivel 1, otro de 2 y otro de 3).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 50000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zeBvATZ2qurTwFtX"
+}

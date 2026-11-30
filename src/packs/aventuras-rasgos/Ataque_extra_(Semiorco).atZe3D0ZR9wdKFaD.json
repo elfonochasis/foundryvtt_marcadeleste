@@ -1,0 +1,25 @@
+{
+ "_id": "atZe3D0ZR9wdKFaD",
+ "name": "Ataque extra (Semiorco)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al nivel 9 gana un ataque extra. Usa la tabla de ataque del guerrero.</p>",
+  "source": "Clase: Semiorco",
+  "level": 9
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!atZe3D0ZR9wdKFaD"
+}

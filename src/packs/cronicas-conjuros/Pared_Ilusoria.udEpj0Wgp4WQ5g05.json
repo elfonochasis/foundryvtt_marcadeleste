@@ -1,0 +1,34 @@
+{
+ "_id": "udEpj0Wgp4WQ5g05",
+ "name": "Pared Ilusoria",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea la ilusión de una pared, suelo, techo o superficie similar de hasta 9 metros cuadrados de largaria por 30 centímetros de grosor. Parece absolutamente real, aunque los objetos físicos lo atravesarán sin dificultad. Si se usa para ocultar pozos, trampas o puertas, todas las habilidades de detección que no se basen en la vista funcionan normalmente. Tocar o sondear la superficie revela su naturaleza ilusoria, aunque eso no hace que la ilusión desaparezca.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!udEpj0Wgp4WQ5g05"
+}

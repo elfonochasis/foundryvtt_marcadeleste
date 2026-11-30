@@ -1,0 +1,199 @@
+{
+ "_id": "UhuL9HbTRZBc3BvH",
+ "name": "Muertos vivientes convocados por un liche",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Tipo de muerto viviente (y cantidad) que se materializa tras 1d100 turnos de concentración del liche; solo se convoca un espécimen por uso.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "lrnOVTd9RwUrpVCa",
+   "type": "text",
+   "name": "Esqueleto (1d20)",
+   "text": "Esqueleto (1d20)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 5,
+   "range": [
+    1,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.lrnOVTd9RwUrpVCa"
+  },
+  {
+   "_id": "wbfTPhDSfAiKfW7x",
+   "type": "text",
+   "name": "Zombi (1d20)",
+   "text": "Zombi (1d20)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 4,
+   "range": [
+    6,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.wbfTPhDSfAiKfW7x"
+  },
+  {
+   "_id": "idTHkKpg2g7tlJdD",
+   "type": "text",
+   "name": "Necrófago (1d10)",
+   "text": "Necrófago (1d10)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    10,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.idTHkKpg2g7tlJdD"
+  },
+  {
+   "_id": "N94p7VshM6p6rqDy",
+   "type": "text",
+   "name": "Sombra (1d10)",
+   "text": "Sombra (1d10)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    13,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.N94p7VshM6p6rqDy"
+  },
+  {
+   "_id": "Rg8Eb5rKCuEMGHy0",
+   "type": "text",
+   "name": "Momia (1d4)",
+   "text": "Momia (1d4)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    16,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.Rg8Eb5rKCuEMGHy0"
+  },
+  {
+   "_id": "4S73GvXhBfb9gL29",
+   "type": "text",
+   "name": "Fantasma (1d4)",
+   "text": "Fantasma (1d4)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.4S73GvXhBfb9gL29"
+  },
+  {
+   "_id": "kSGtiS2kfrP7F8ha",
+   "type": "text",
+   "name": "Vampiro (1d6)",
+   "text": "Vampiro (1d6)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.kSGtiS2kfrP7F8ha"
+  },
+  {
+   "_id": "UEe7ag9Ie1IEapUK",
+   "type": "text",
+   "name": "Ojo tirano no muerto",
+   "text": "Ojo tirano no muerto",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UhuL9HbTRZBc3BvH.UEe7ag9Ie1IEapUK"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!UhuL9HbTRZBc3BvH"
+}

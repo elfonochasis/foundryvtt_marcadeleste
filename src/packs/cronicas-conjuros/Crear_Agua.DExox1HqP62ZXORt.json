@@ -1,0 +1,34 @@
+{
+ "_id": "DExox1HqP62ZXORt",
+ "name": "Crear Agua",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este conjuro el lanzador podrá crear agua, bien en el interior de un recipiente o en un área determinada. Concretamente, el conjurador podrá generar hasta 10 litros de agua por nivel.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DExox1HqP62ZXORt"
+}

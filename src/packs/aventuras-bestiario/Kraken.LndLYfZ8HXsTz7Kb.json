@@ -1,0 +1,107 @@
+{
+ "_id": "LndLYfZ8HXsTz7Kb",
+ "name": "Kraken",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant-squid.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 12,
+  "attackBonus": 0,
+  "movement": 60,
+  "movementText": "60 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G13",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Ninguno",
+  "alignment": "Caótico",
+  "xp": 900,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Cualquier hombre de mar ha escuchado leyendas de grandes monstruos marinos que arrastran embarcaciones completas al fondo del mar, aunque pocos han sido testigos de tales escenas y han sobrevivido para contarlo. Una de esas criaturas de las que hablan las historias marineras es el kraken, un fabuloso ser marino de aspecto similar a un calamar gigante que suele tener una envergadura que supera con facilidad los 80 metros y cuyos largos tentáculos son capaces de rodear el mascarón de un barco para tratar de arrastrarlo hacia el fondo marino. El kraken posee ocho de estos tentáculos, y con ellos puede aplastar a un enemigo. Si una criatura es víctima del ataque de uno de estos apéndices, además del daño, se considerará que queda atrapada por el monstruo y será engullida en 1d4 asaltos, a menos que supere una tirada de salvación contra arma de aliento para tratar de zafarse.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 4 [15], DG 8 (45 pg), ATQ 8 x tentáculos (2d6 + especial), BA +12, MV 60, TS G13, ML 8, VT Ninguno, AL Caótico, PX 900.</p>"
+ },
+ "items": [
+  {
+   "_id": "GcAYhLjmmdet2ESb",
+   "name": "Tentáculos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×8 por asalto; 2d6 + especial</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×8 por asalto; 2d6 + especial"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!LndLYfZ8HXsTz7Kb.GcAYhLjmmdet2ESb"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Kraken",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!LndLYfZ8HXsTz7Kb"
+}

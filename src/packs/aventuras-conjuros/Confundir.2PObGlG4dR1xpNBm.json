@@ -1,0 +1,34 @@
+{
+ "_id": "2PObGlG4dR1xpNBm",
+ "name": "Confundir",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea un doble ilusorio del lanzador, mientras que él se ve envuelto por un conjuro de invisibilidad mejorada, quedando libre para moverse a cualquier sitio que desee, mientras la ilusión parece moverse hacia otro lado. La ilusión puede hablar y gesticular pareciendo totalmente real. Cualquier conjuro de Detectar Invisibilidad o de Visión verdadera detectará el engaño.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2PObGlG4dR1xpNBm"
+}

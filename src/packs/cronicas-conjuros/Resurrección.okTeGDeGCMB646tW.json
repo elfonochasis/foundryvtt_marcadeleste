@@ -1,0 +1,34 @@
+{
+ "_id": "okTeGDeGCMB646tW",
+ "name": "Resurrección",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador devolver a la vida a humanos, elfos, enanos, gnomos y halflings, así como a otras criaturas humanoides. Para que el conjuro tenga efecto, la criatura revivida solo puede llevar muerta 1 día por nivel de experiencia del lanzador; y la criatura así revivida perderá 1 puntos de CON de manera permanente (si la criatura pierde todos sus puntos de CON, morirá automáticamente y no podrá ser revivida en modo alguno). El cuerpo ha de estar completo; si alguna parte hubiera sido amputada, esta no se regenera, al igual que si la criatura tuviera alguna enfermedad o veneno, este seguirá actuando una vez resucitada. La criatura devuelta a la vida lo hará con 1 punto de golpe y no podrá combatir o conjurar en una semana.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 min",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!okTeGDeGCMB646tW"
+}

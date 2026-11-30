@@ -1,0 +1,34 @@
+{
+ "_id": "zOH8Mg74rJqVuLLk",
+ "name": "Merodeador Invisible",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este conjuro, el mago puede convocar una criatura invisible que le servirá fielmente. Por tanto, el lanzador puede ordenar a este Merodeador Invisible que realice misiones de espionaje. El Merodeador intentará llevar a cabo la orden recibida hasta que lo desee el lanzador o sea destruido en el intento. Un conjuro de Disipar el Mal enviará al Merodeador de vuelta al Plano Astral.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Leer descripción del conjuro",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zOH8Mg74rJqVuLLk"
+}

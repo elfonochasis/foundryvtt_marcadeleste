@@ -1,0 +1,34 @@
+{
+ "_id": "ltla2hxSfubtdlGQ",
+ "name": "Detectar Alineamiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador estudiar el aura de una criatura u objeto, siempre que este último tenga alineamiento, y de esta manera averiguar su naturaleza. El conjurador necesita de tres asaltos para conocer el alineamiento de una criatura u objeto, para ello ha de permanecer concentrado mirando el objetivo. Al finalizar el tercer asalto, el objetivo realizará una tirada de salvación contra conjuros y, si no la supera, su alineamiento será detectado por el mago, aunque haya sido camuflado mágicamente. Así un conjurador de nivel tres podrá intentar detectar el alineamiento de una criatura con un solo hechizo, uno de nivel 6 de dos, etc. Este conjuro es reversible y hace que el alineamiento de una criatura u objeto sea indetectable durante 24 horas. Si es lanzado un conjuro de detectar alineamiento sobre un objetivo que tiene un conjuro de alineamiento indetectable, este será disipado pero el alineamiento no será revelado al lanzador.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ltla2hxSfubtdlGQ"
+}

@@ -1,0 +1,100 @@
+{
+ "_id": "dHowf5PnFPkyej2X",
+ "name": "Elemental de tierra (12 DG)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/fire-silhouette.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 54,
+   "max": 54
+  },
+  "ac": {
+   "value": 19,
+   "alt": ""
+  },
+  "ba": 12,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "7",
+  "alignment": "Neutral (N)",
+  "xp": 575,
+  "count": "1-4",
+  "size": "Especial",
+  "intelligence": "Básica",
+  "kind": "elemental",
+  "special": "<p><b>Especial:</b> Resbalar por la roca, regeneración 2, infravisión</p><p>Criatura extraplanar: solo las armas mágicas y los conjuros pueden dañarla. Elemental mediano (12 DG). Quien le combata en tierra recibe 1d8 de daño extra por cada ataque. Sobre suelo rocoso o arenoso se desliza hasta 10 m por asalto. Regenera 2 PG por asalto.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "G4m8kJpDfeMcpH8z",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!dHowf5PnFPkyej2X.G4m8kJpDfeMcpH8z"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Elemental de tierra (12 DG)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!dHowf5PnFPkyej2X"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "eagoIdfaHib6qgDN",
+ "name": "Encontrar el Camino / Perder el Camino (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite que la criatura tocada conozca el camino más corto y directo para entrar o salir de un lugar, tanto si es al aire libre como bajo tierra. La criatura siempre sabrá qué dirección debe tomar para hallar el lugar buscado. El conjuro termina cuando se llega al destino. Sin embargo, el conjuro solo funciona con localizaciones concretas, no sirve, por ejemplo, para hallar el camino hacia el lugar en el que se esconde un liche que se ha de destruir o para conocer la localización de un artefacto. Por último, el lugar buscado ha de estar en el mismo plano que el lanzador. Este conjuro es reversible (perder el camino) y hace que la criatura perdida no logre encontrar un lugar designado por el lanzador, aunque lo conociera anteriormente.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eagoIdfaHib6qgDN"
+}

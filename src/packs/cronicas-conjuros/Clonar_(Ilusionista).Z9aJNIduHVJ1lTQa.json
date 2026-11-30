@@ -1,0 +1,34 @@
+{
+ "_id": "Z9aJNIduHVJ1lTQa",
+ "name": "Clonar (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo crea un duplicado, un clon, de una criatura determinada. Para crear este clon, el lanzador deberá poseer un pedazo de carne de la criatura a clonar (no serán válidos trozos de uña, cabellos, escamas o similares). La muestra de carne deberá estar en un estado relativamente fresco. Una vez el conjuro sea lanzado, el duplicado se desarrollará lentamente por espacio de 2d4 meses en un lugar adecuado, tranquilo y fresco. Cuando el clon alcance la madurez y despierte, si la criatura duplicada está viva, el clon y la criatura original establecerán un lazo psíquico durante 1 mes. En este plazo de tiempo, ambas criaturas sentirán un irrefrenable impulso que empujará a ambos a matarse. Si de alguna manera resultara imposible, hay un 95 % de posibilidades de que, bien el clon o la criatura clonada, pierdan la cordura. Si esto ocurre finalmente, en un 25% de los casos enloquecerá la criatura original, en un 70% el clon y en un 5% ambos. Tras esta semana, si ninguno de los dos ha acabado con el otro, el lazo psíquico se extinguirá, así como la pulsión asesina. Además de duplicar el físico e intelecto de la criatura, el clon posee todos los conocimientos, experiencias, recuerdos y vivencias de la criatura origen. Este conjuro no clonará ninguna de las posesiones de la criatura base.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Z9aJNIduHVJ1lTQa"
+}

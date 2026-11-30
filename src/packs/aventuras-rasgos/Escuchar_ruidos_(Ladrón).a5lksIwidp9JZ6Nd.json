@@ -1,0 +1,25 @@
+{
+ "_id": "a5lksIwidp9JZ6Nd",
+ "name": "Escuchar ruidos (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Si las condiciones lo permiten, el ladrón puede intentar escuchar ruidos. Al contrario que el resto de habilidades, escuchar ruidos precisa de una tirada de 1d6.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!a5lksIwidp9JZ6Nd"
+}

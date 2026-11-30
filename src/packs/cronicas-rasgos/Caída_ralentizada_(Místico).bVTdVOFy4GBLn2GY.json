@@ -1,0 +1,25 @@
+{
+ "_id": "bVTdVOFy4GBLn2GY",
+ "name": "Caída ralentizada (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A nivel 4, si el místico sufre una caída y tiene una pared a menos de 3 metros, puede usar el control de su cuerpo y la superficie cercana para mitigar la caída, de forma que sufre daño como si hubiera caído desde una altura 5 metros menor. Es decir, gracias a esta habilidad, si nuestro místico se cae por un pozo de 9 metros de altura,  sufrirá daño como si la caída fuera de 4 metros en lugar de los 9 reales. La reducción en altura aumenta a la par que el nivel de nuestro místico, así a nivel 6 será de 7 metros, 9 metros a nivel 9, 11 metros a nivel 13 y 13 metros a nivel 18.</p>",
+  "source": "Clase: Místico",
+  "level": 4
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bVTdVOFy4GBLn2GY"
+}

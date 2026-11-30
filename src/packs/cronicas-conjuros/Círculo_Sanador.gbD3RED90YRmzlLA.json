@@ -1,0 +1,34 @@
+{
+ "_id": "gbD3RED90YRmzlLA",
+ "name": "Círculo Sanador",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>En un radio de 6 metros desde el lanzador, todo aquel dentro del área será sanado 2d8 puntos de golpe, sin importar si son aliados o enemigos. Cualquier muerto viviente que penetre en esta área recibirá 2d8 puntos de daño.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "2d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gbD3RED90YRmzlLA"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "OVD74WpRdI6tG5kg",
+ "name": "Moverse en silencio (Semielfo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Como sus parientes los elfos, los semielfos pueden moverse en silencio, si apenas producir ruido alguno, para sorprender así a sus enemigos o pasar desapercibidos.</p>",
+  "source": "Clase: Semielfo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!OVD74WpRdI6tG5kg"
+}

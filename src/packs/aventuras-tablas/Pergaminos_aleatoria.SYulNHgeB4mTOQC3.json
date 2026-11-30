@@ -1,0 +1,265 @@
+{
+ "_id": "SYulNHgeB4mTOQC3",
+ "name": "Pergaminos (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Pergamino al azar del compendio (tipo según el nivel del conjuro inscrito).</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "vB9kVpFKdgziydrJ",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 1",
+   "text": "Pergamino de Conjuro de Nivel 1",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.Z4dvAIV4SatNn3JZ",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.vB9kVpFKdgziydrJ"
+  },
+  {
+   "_id": "kd1FRZ4aXCnQvKOT",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 2",
+   "text": "Pergamino de Conjuro de Nivel 2",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.FHVGZa18ATfeDHhc",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.kd1FRZ4aXCnQvKOT"
+  },
+  {
+   "_id": "ygYEffx5cCbINpTn",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 3",
+   "text": "Pergamino de Conjuro de Nivel 3",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.W3ZRa1kUGZHz7Zcr",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.ygYEffx5cCbINpTn"
+  },
+  {
+   "_id": "g6MZaHWgj88RjWQN",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 4",
+   "text": "Pergamino de Conjuro de Nivel 4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.DJletVlFfauZTKBA",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.g6MZaHWgj88RjWQN"
+  },
+  {
+   "_id": "yCXS4AehabdGNcRU",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 5",
+   "text": "Pergamino de Conjuro de Nivel 5",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.A6lyQLZOhnv9uroe",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.yCXS4AehabdGNcRU"
+  },
+  {
+   "_id": "wRe1CfiGAaCRSX3C",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 6",
+   "text": "Pergamino de Conjuro de Nivel 6",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.slXunEiZp8JjrKyV",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.wRe1CfiGAaCRSX3C"
+  },
+  {
+   "_id": "UNvv5ivbe5UHzZpk",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 7",
+   "text": "Pergamino de Conjuro de Nivel 7",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.YgP8S7MgnJuNSDak",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.UNvv5ivbe5UHzZpk"
+  },
+  {
+   "_id": "g4uEGJ6qOoKrMNsp",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 8",
+   "text": "Pergamino de Conjuro de Nivel 8",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.1BxjRcgEDy3tli9M",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.g4uEGJ6qOoKrMNsp"
+  },
+  {
+   "_id": "z4aziaumk3WeKe9B",
+   "type": "document",
+   "name": "Pergamino de Conjuro de Nivel 9",
+   "text": "Pergamino de Conjuro de Nivel 9",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.dnlczJP92GXdXkww",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.z4aziaumk3WeKe9B"
+  },
+  {
+   "_id": "TMC38f6qpZ1hfPaq",
+   "type": "document",
+   "name": "Pergamino de Resurrección",
+   "text": "Pergamino de Resurrección",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.y7FClPJnvXys4IR0",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.TMC38f6qpZ1hfPaq"
+  },
+  {
+   "_id": "x989GRnVRBoLjlBC",
+   "type": "document",
+   "name": "Pergamino de Deseo",
+   "text": "Pergamino de Deseo",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.n1D3BppXr8NRFOi6",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SYulNHgeB4mTOQC3.x989GRnVRBoLjlBC"
+  }
+ ],
+ "formula": "1d11",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!SYulNHgeB4mTOQC3"
+}

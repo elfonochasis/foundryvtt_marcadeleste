@@ -1,0 +1,34 @@
+{
+ "_id": "gGao2TWIHSR0ca4B",
+ "name": "Fuerza Fantasmal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este sortilegio creará una ilusión que modifica la apariencia de un objeto, individuo o simplemente creándola de la nada. El lanzador sólo podrá crear ilusiones de cosas con las que haya interactuado anteriormente o haya visto en algún momento de su vida. Si el conjurador emplea la ilusión para atacar, ésta se desvanecerá una vez sea golpeada. Por otro lado, si se emplea la ilusión en una acción ofensiva, recreando, por ejemplo, una daga arrojadiza o una avalancha de rocas, la víctima tendrá la oportunidad de realizar una tirada de salvación contra conjuros para percatarse del engaño.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "Concentración",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gGao2TWIHSR0ca4B"
+}

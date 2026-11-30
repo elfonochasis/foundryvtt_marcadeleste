@@ -1,0 +1,34 @@
+{
+ "_id": "eimijSzx7oSzRtN4",
+ "name": "Leer Lenguas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permitirá al lanzador leer cualquier lengua o idioma, no así hablar el mismo. También podrá entender códigos secretos o simbólicos, incluso mapas.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "2 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eimijSzx7oSzRtN4"
+}

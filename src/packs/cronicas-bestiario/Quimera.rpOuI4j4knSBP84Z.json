@@ -1,0 +1,211 @@
+{
+ "_id": "rpOuI4j4knSBP84Z",
+ "name": "Quimera",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/hydra.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 9,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 19,
+   "alt": ""
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 15 metros volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "8",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 1000,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Animal",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> arma de aliento, infravisión</p><p>La quimera es una horrible combinación mágica de varias criaturas diferentes. Posee tres cabezas (león, cabra y dragón) y su cuerpo presenta rasgos también de esta abominable combinación. Durante su ataque, la cabeza de la cabra corneará, el león morderá y el dragón puede morder o lanzar su arma de aliento (un cono de 15 metros de largo por 3 metros de ancho en su parte final, 3d8 puntos de daño, tirada de salvación de DES para reducir el daño a la mitad). La quimera solo puede utilizar su arma de aliento 3 veces por día.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "1dSezBtSU92BGTmr",
+   "name": "Zarpazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rpOuI4j4knSBP84Z.1dSezBtSU92BGTmr"
+  },
+  {
+   "_id": "rREhUqgWqbgkPNTX",
+   "name": "Mordisco dragón",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco dragón</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rpOuI4j4knSBP84Z.rREhUqgWqbgkPNTX"
+  },
+  {
+   "_id": "z4oyqfpZO7C427ar",
+   "name": "Topeta-zo cabra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Topeta-zo cabra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rpOuI4j4knSBP84Z.z4oyqfpZO7C427ar"
+  },
+  {
+   "_id": "ThJXciSVt2DoZjg4",
+   "name": "Mordisco león",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco león</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rpOuI4j4knSBP84Z.ThJXciSVt2DoZjg4"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Quimera",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!rpOuI4j4knSBP84Z"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "7x4THUIbEdj55B7h",
+ "name": "Sirviente Aéreo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez se invoque este encantamiento, aparece ante el clérigo un sirviente aéreo con la forma de un elemental de aire. Este sirviente encontrará y traerá hasta el lanzador cualquier objeto que el clérigo le describa, pero no aceptará ninguna otra orden. El objeto ha de tener como mucho un peso de quinientos kilos, además el lanzador ha de conocer el objeto. Si ordena al sirviente traer un objeto que este no puede localizar o por su dificultad no logra obtenerlo, el sirviente se volverá loco y atacará al lanzador hasta matarlo, con las características de un elemental de aire de quince dados de golpe.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 día/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7x4THUIbEdj55B7h"
+}

@@ -1,0 +1,100 @@
+{
+ "_id": "JbhwxEPNS8i6VuDX",
+ "name": "Ankheg",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/centipede.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 5,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 28,
+   "max": 28
+  },
+  "ac": {
+   "value": 18,
+   "alt": ""
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 6 metros excavando bajo tierra",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "8",
+  "alignment": "Neutral (N)",
+  "xp": 180,
+  "count": "1-6",
+  "size": "Grande",
+  "intelligence": "Animal",
+  "kind": "bestia",
+  "special": "<p><b>Especial:</b> presa, visión en la penumbra, escupir ácido</p><p>Los ankhegs son monstruosas criaturas que se desplazan por el interior de la tierra y sorprenden a sus víctimas emergiendo del subsuelo. Su apariencia física recuerda a la de un enorme saurio, aunque en lugar de garras delanteras, posee dos grandes pinzas con las que horadan el subsuelo y pueden atenazar a sus enemigos. Su cabeza es ligeramente más alargada que la de un dragón y su hocico más duro y consistente. La táctica que emplean estos monstruos consiste en camuflarse bajo el suelo y sorprender a los incautos. Su presencia queda delatada cuando comienza a temblar el suelo y aparecen las dos enormes pinzas del monstruo. Mientras utilizan esta táctica, los ankhegs siempre sorprenden y ganan la iniciativa en un eventual ataque. Las tenazas de los ankhegs son de una dureza extraordinaria. Cuando un ankheg golpea a un enemigo con ellas, además del daño recibido, el aventurero queda atrapado en la pinza y será seccionado por la mitad a menos que consiga librarse de la presa en 2d8 asaltos. Mientras el aventurero permanezca atrapado en la pinza sufrirá daño automático cada asalto, sin necesidad de que la criatura realice tirada de ataque. Adicionalmente, algunos ankheg pueden escupir ácidos estomacales una vez por asalto cada seis horas, hasta una distancia de 3 metros. Este ataque causa 8d4 puntos de golpe, pero una tirada de salvación de DES con éxito puede reducir el daño a la mitad.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "kfFHAiaf54513AQG",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>3d6 + 1d4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "3d6 + 1d4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!JbhwxEPNS8i6VuDX.kfFHAiaf54513AQG"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ankheg",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!JbhwxEPNS8i6VuDX"
+}

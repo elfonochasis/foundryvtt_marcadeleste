@@ -1,0 +1,155 @@
+{
+ "_id": "An8Q8frrKXfZajFg",
+ "name": "Efectos del conjuro Confusión",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Comportamiento de las criaturas afectadas por el conjuro durante el asalto.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "7hZPVWEhbD6mi5Wo",
+   "type": "text",
+   "name": "Vaga errática durante 1 minuto (salvo que se le impida).",
+   "text": "Vaga errática durante 1 minuto (salvo que se le impida).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!An8Q8frrKXfZajFg.7hZPVWEhbD6mi5Wo"
+  },
+  {
+   "_id": "8Q2GEHdMdZqO3dLc",
+   "type": "text",
+   "name": "Intenta hacer cosas mundanas, como cocinar, durante 1 asalto.",
+   "text": "Intenta hacer cosas mundanas, como cocinar, durante 1 asalto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    2,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!An8Q8frrKXfZajFg.8Q2GEHdMdZqO3dLc"
+  },
+  {
+   "_id": "b7lLDTWnmnzUBkVH",
+   "type": "text",
+   "name": "No hace absolutamente nada durante 1 asalto.",
+   "text": "No hace absolutamente nada durante 1 asalto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    4,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!An8Q8frrKXfZajFg.b7lLDTWnmnzUBkVH"
+  },
+  {
+   "_id": "kp9dZBRKMLUJ2mjo",
+   "type": "text",
+   "name": "Se dedica a buscar objetos supuestamente perdidos durante 1 asalto.",
+   "text": "Se dedica a buscar objetos supuestamente perdidos durante 1 asalto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!An8Q8frrKXfZajFg.kp9dZBRKMLUJ2mjo"
+  },
+  {
+   "_id": "133rwJnoQgj8akLT",
+   "type": "text",
+   "name": "Ataca a la criatura más próxima durante 1 asalto.",
+   "text": "Ataca a la criatura más próxima durante 1 asalto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!An8Q8frrKXfZajFg.133rwJnoQgj8akLT"
+  },
+  {
+   "_id": "kOKu7BRGdybw3WeF",
+   "type": "text",
+   "name": "Actúa de forma normal durante 1 asalto.",
+   "text": "Actúa de forma normal durante 1 asalto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!An8Q8frrKXfZajFg.kOKu7BRGdybw3WeF"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!An8Q8frrKXfZajFg"
+}

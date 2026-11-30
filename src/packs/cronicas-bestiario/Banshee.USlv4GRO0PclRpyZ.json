@@ -1,0 +1,100 @@
+{
+ "_id": "USlv4GRO0PclRpyZ",
+ "name": "Banshee",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros levitando",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 10,
+  "treasure": "8",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 900,
+  "count": "1",
+  "size": "Mediano",
+  "intelligence": "Alta",
+  "kind": "muerto viviente",
+  "special": "<p><b>Especial:</b> lamento mortal, inmunidad al frío y la electrici-dad, incorpóreo, resistencia a conjuros 10</p><p>Las temidas banshees son criaturas extraordinarias y terribles, malditas en vida y condenadas a vagar por páramos desolados, tremedales baldíos y ruinas de otrora para purgar las penas e inquinas que provocaran en vida. Toman la forma de mujeres espectrales, ataviadas con vestimentas de estilo antiguo, ajadas y harapientas. Sus rostros retorcidos resultan pavorosos, pero más aún lo es su lamento, capaz de congelar la sangre de sus víctimas de puro terror y provocar su muerte repentina. Las banshees resultan muy difíciles de combatir debido a su naturaleza espectral, así que solo pueden ser golpeadas por armas mágicas +1 o mejores. Aunque lo más temible es su lamento, que pueden escuchar aquellos a menos de 10 metros de la criatura. Todo aquel afectado debe realizar una tirada de salvación de CAR. Las criaturas que fallen esta tirada fenecerán de inmediato.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "VTXZlBnbRaQNYHYO",
+   "name": "Toque gélido",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Toque gélido</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!USlv4GRO0PclRpyZ.VTXZlBnbRaQNYHYO"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Banshee",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!USlv4GRO0PclRpyZ"
+}

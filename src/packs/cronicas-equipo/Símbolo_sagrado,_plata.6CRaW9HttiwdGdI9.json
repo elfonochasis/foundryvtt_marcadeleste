@@ -1,0 +1,30 @@
+{
+ "_id": "6CRaW9HttiwdGdI9",
+ "name": "Símbolo sagrado, plata",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/holy-symbol.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Símbolo sagrado, plata</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 1,
+  "cost": 25.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6CRaW9HttiwdGdI9"
+}

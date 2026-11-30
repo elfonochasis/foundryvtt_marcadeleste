@@ -1,0 +1,34 @@
+{
+ "_id": "cyqVspzbfjNDqh0u",
+ "name": "Telaraña",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/spider-web.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este sortilegio crea una intrincada red de pegajosa tela de araña. La tela bloquea de manera efectiva un área de 3x 3x 3 metros. Criaturas enormes con gran fuerza, como los gigantes o dragones, pueden romper la red sin dificultad y no se ven afectados por su existencia. La telaraña es vulnerable al fuego, que la destruirá en dos asaltos, afectando a las criaturas que se encuentren en la maraña con 1d6 puntos de golpe por fuego.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "45 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cyqVspzbfjNDqh0u"
+}

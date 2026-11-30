@@ -1,0 +1,25 @@
+{
+ "_id": "FPYQ6fl8eYGjELf2",
+ "name": "Detectar punto débil (SAB) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Esta habilidad, ligada a la sabiduría del aventurero (SAB), permite a nuestro asesino detectar los puntos débiles de sus posibles víctimas. Gracias a su entrenamiento, experiencia y capacidades deductivas y de observación, el asesino, siempre que emplee 1d3 x 10 minutos espiando a su objetivo, logrará averiguar: los dados de golpe (DG) de la víctima, alineamiento, armas ocultas u objetos inusuales o mágicos presentes, así como sus gestos y maneras y otros detalles triviales que pudieran no ser relevantes en una observación normal menos concienzuda. El Narrador, según el nivel y las circunstancias de la criatura o personalidad observada de este modo, podrá imponer penalizaciones adicionales a la tirada. Esta habilidad no se ve mermada ni penalizada en el caso que nuestro asesino vista una armadura no adecuada para su clase.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FPYQ6fl8eYGjELf2"
+}

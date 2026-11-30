@@ -1,0 +1,34 @@
+{
+ "_id": "EPWQjTZUPjQgO1fX",
+ "name": "Protección contra el Mal / Bien (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo crea una esfera invisible en torno al cuerpo del lanzador, de manera que el conjurador ganará un +2 a su CA y a todas sus tiradas de salvación mientras dure el efecto del conjuro contra criaturas malignas o benignas, a elección del lanzador. Adicionalmente, todo individuo bajo los efectos de un conjuro de hechizar persona no podrá atacar al conjurador. Este conjuro no contrarresta los efectos dañinos de un proyectil mágico, pero bloquea efectivamente los efectos de los conjuros de encantamiento y control mental.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EPWQjTZUPjQgO1fX"
+}

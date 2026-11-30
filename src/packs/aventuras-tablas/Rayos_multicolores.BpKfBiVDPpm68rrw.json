@@ -1,0 +1,199 @@
+{
+ "_id": "BpKfBiVDPpm68rrw",
+ "name": "Rayos multicolores",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Color y efecto de cada rayo que alcanza a una criatura. Las criaturas de menos de 5 DG quedan además cegadas 2d4 asaltos.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "RBcAHwc0X0WbaidP",
+   "type": "text",
+   "name": "Rojo: 2d8 PG por frío",
+   "text": "Rojo: 2d8 PG por frío",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.RBcAHwc0X0WbaidP"
+  },
+  {
+   "_id": "FA2ibVr3YwyWIgcI",
+   "type": "text",
+   "name": "Azul: 2d8 PG por fuego",
+   "text": "Azul: 2d8 PG por fuego",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.FA2ibVr3YwyWIgcI"
+  },
+  {
+   "_id": "eWzl0aSRoxXx3bWx",
+   "type": "text",
+   "name": "Verde: 2d8 PG por ácido",
+   "text": "Verde: 2d8 PG por ácido",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.eWzl0aSRoxXx3bWx"
+  },
+  {
+   "_id": "q53cEYsbvr0iw4Bk",
+   "type": "text",
+   "name": "Amarillo: 2d8 PG por electricidad",
+   "text": "Amarillo: 2d8 PG por electricidad",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.q53cEYsbvr0iw4Bk"
+  },
+  {
+   "_id": "r8cgjHofJ3P0ShJn",
+   "type": "text",
+   "name": "Violeta: 1d6 turnos paralizado",
+   "text": "Violeta: 1d6 turnos paralizado",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.r8cgjHofJ3P0ShJn"
+  },
+  {
+   "_id": "PoAukUDpCJou0iM8",
+   "type": "text",
+   "name": "Naranja: 1d6 puntos de pérdida de Constitución",
+   "text": "Naranja: 1d6 puntos de pérdida de Constitución",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.PoAukUDpCJou0iM8"
+  },
+  {
+   "_id": "awYWmrGzbX9iXhVa",
+   "type": "text",
+   "name": "Púrpura: 1d6 puntos de pérdida de Destreza",
+   "text": "Púrpura: 1d6 puntos de pérdida de Destreza",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.awYWmrGzbX9iXhVa"
+  },
+  {
+   "_id": "gStLTvf14wZSOGrM",
+   "type": "text",
+   "name": "Negro: 1d6 puntos de pérdida de Fuerza",
+   "text": "Negro: 1d6 puntos de pérdida de Fuerza",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!BpKfBiVDPpm68rrw.gStLTvf14wZSOGrM"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!BpKfBiVDPpm68rrw"
+}

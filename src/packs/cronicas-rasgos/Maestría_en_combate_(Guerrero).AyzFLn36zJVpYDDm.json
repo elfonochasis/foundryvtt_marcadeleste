@@ -1,0 +1,25 @@
+{
+ "_id": "AyzFLn36zJVpYDDm",
+ "name": "Maestría en combate (Guerrero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez alcancemos el nivel 4 con nuestro guerrero, ganaremos un ataque extra con cualquier arma siempre que nos enfrentemos a enemigos de 1 dado de golpe o de nivel 1, y todos los ataques posibles los hagamos contra ellos. Además, el guerrero puede hacer un ataque extra adicional cada cuatro niveles a partir de ese momento, siempre que cumplamos el requisito anterior. Así pues, por ejemplo, al llegar a nivel 8 nuestro guerrero tendrá derecho a dos ataques de maestría en combate contra criaturas de 1 DG, y a nivel 12 ya tendrá derecho a realizar un total de tres ataques adicionales. Esta habilidad no puede combinarse con la habilidad de ataque extra.</p>",
+  "source": "Clase: Guerrero",
+  "level": 4
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AyzFLn36zJVpYDDm"
+}

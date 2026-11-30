@@ -1,0 +1,34 @@
+{
+ "_id": "Xw3mKSRGwxCpJcdz",
+ "name": "Convocar Animal o Planta",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Por medio de este conjuro, el lanzador podrá convocar y dar órdenes sencillas a uno o varios seres, ya sean animales, plantas animadas o criaturas tipo planta animada. No obstante, podrá convocar o bien plantas o bien animales, y no una combinación de ambos. La suma de los DG de las criaturas convocadas no puede exceder el nivel del lanzador, que puede repartir los DG como considere oportuno. Por ejemplo, un lanzador de nivel 10 podrá convocar dos animales de 5 dados de golpe, o bien un solo animal de 10 DG, o bien 10 plantas animadas de 1 DG cada una. El Narrador establecerá el tipo de seres que acudirán a la llamada dependiendo del entorno en el que se encuentra el lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Xw3mKSRGwxCpJcdz"
+}

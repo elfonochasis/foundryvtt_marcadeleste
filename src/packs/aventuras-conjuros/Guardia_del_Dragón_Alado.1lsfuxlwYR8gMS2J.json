@@ -1,0 +1,34 @@
+{
+ "_id": "1lsfuxlwYR8gMS2J",
+ "name": "Guardia del Dragón Alado",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro aparece una bruma prácticamente imperceptible con la forma de una esfera de cinco metros de radio centrada en el lugar que designe el conjurador, la forma de esta bruma recuerda la de un dragón alado. Cualquier criatura que atraviese la bruma ha de realizar una tirada de salvación contra conjuros, si la supera podrá atravesar la bruma sin ningún problema, si la falla será golpeado por el dragón alado y quedará paralizado durante tantos asaltos como nivel de experiencia tenga el lanzador. La criatura puede ser liberada de la parálisis mediante un conjuro de Disipar magia o Extirpar parálisis. Una vez que el dragón alado golpea a una criatura el conjuro se disipa. La bruma puede ser detectada por cualquier criatura que se acerque a la zona en función de la iluminación presente en la misma, teniendo un 80% de probabilidades de verla con luz normal, un 25% si la zona está en penumbra y un 0% si la zona está completamente a oscuras.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "8 horas",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1lsfuxlwYR8gMS2J"
+}

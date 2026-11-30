@@ -1,0 +1,100 @@
+{
+ "_id": "jtBhGzrjraz9Foz7",
+ "name": "Lodo verde",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 5,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 28,
+   "max": 28
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "5",
+  "alignment": "Neutral (N)",
+  "xp": 350,
+  "count": "1-4",
+  "size": "Mediano",
+  "intelligence": "Ninguna",
+  "kind": "mucílago",
+  "special": "<p><b>Especial:</b> ácido</p><p>El lodo verde es una informe sustancia pegajosa que actúa por contacto con la piel. Su táctica consiste en arrastrarse por paredes o techos y caer sobre su infortunada víctima, adhiriéndose a su piel al tiempo que disuelve sus ropajes y cuero de manera instantánea. También suele camuflarse en el suelo y ser confundido con un inofensivo charco. Una vez que se incrusta en la piel, comienza a transformar a su víctima en lodo verde. No se puede raspar ni atacar con armas, y solo el fuego puede hacerle daño (también el conjuro curar enfermedad). Si no se quema a tiempo, la víctima entera se transforma en lodo verde transcurridos 1d4 asaltos tras adherirse a su piel.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "vNdD8tfTAifOXqSR",
+   "name": "Golpetazo ácido",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo ácido</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!jtBhGzrjraz9Foz7.vNdD8tfTAifOXqSR"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Lodo verde",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!jtBhGzrjraz9Foz7"
+}

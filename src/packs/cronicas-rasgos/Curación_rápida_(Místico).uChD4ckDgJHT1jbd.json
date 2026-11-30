@@ -1,0 +1,25 @@
+{
+ "_id": "uChD4ckDgJHT1jbd",
+ "name": "Curación rápida (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez alcanzado el nivel 7, el cuerpo del místico puede sanar a una velocidad superior a la normal. De esta forma, cada día puede recuperar hasta 1d4+1 puntos de daño por nivel que atesore, siempre que descanse y se alimente adecuadamente, duerma no menos de 12 horas y medite en un lugar tranquilo sin presiones ni estrés mental.</p>",
+  "source": "Clase: Místico",
+  "level": 7
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uChD4ckDgJHT1jbd"
+}

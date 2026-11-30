@@ -1,0 +1,144 @@
+{
+ "_id": "NyCzj1BogwViXO1N",
+ "name": "Dragón dorado",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 49,
+   "max": 49
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m, 24 volando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G11",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "21.000 mo",
+  "alignment": "Legal",
+  "xp": 2700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los dragones son criaturas ancianas, inteligentes y suspicaces que atesoran riquezas. Su aliento (hasta tres veces al día) causa tanto daño como PG tenga el dragón en ese momento. Tras el aliento tira 1d6: 1-3 garras y mandíbulas; 4-6 vuelve a lanzar el aliento.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Hábitat:</b> Cualquier lugar. <b>Letargo:</b> 5% (dormido: +2 al primer ataque). <b>Comunicación:</b> 100%. <b>Aliento</b> (hasta 3 veces/día; daño = PG actuales del dragón; TS de aliento para la mitad): 30 × 10 m; cono; fuego. <b>Conjuros de mago por nivel (1/2/3):</b> 4 / 4 / 4. Los datos son de un dragón de tamaño medio: ±3 DG según edad (TS de G11 a G19–G20 según la edad).</p>"
+ },
+ "items": [
+  {
+   "_id": "rvEce6XMtKAtVcZc",
+   "name": "Garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!NyCzj1BogwViXO1N.rvEce6XMtKAtVcZc"
+  },
+  {
+   "_id": "tKjQ8n7mgGe6C5gY",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "6d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!NyCzj1BogwViXO1N.tKjQ8n7mgGe6C5gY"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón dorado",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!NyCzj1BogwViXO1N"
+}

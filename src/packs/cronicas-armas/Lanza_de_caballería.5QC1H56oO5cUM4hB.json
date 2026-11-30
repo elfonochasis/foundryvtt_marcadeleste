@@ -1,0 +1,37 @@
+{
+ "_id": "5QC1H56oO5cUM4hB",
+ "name": "Lanza de caballería",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/spears.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Caballería: doble daño a la carga montado</p>",
+  "quantity": 1,
+  "weight": 5.0,
+  "ve": 7,
+  "cost": 10.0,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Caballería: doble daño a la carga montado"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5QC1H56oO5cUM4hB"
+}

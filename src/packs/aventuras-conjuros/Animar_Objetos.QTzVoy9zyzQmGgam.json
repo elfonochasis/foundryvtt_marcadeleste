@@ -1,0 +1,34 @@
+{
+ "_id": "QTzVoy9zyzQmGgam",
+ "name": "Animar Objetos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro, los objetos inanimados cobran vida y obtienen la capacidad de moverse. Además atacan a la criatura que designe el lanzador. Si el objeto está en posesión de alguien, éste tiene derecho a una tirada de salvación para que el mismo no resulte animado. La capacidad de movimiento y ataque, así como la categoría de armadura y puntos de golpe de los objetos dependerán de su peso, forma y composición, el Narrador será quien decida las características.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QTzVoy9zyzQmGgam"
+}

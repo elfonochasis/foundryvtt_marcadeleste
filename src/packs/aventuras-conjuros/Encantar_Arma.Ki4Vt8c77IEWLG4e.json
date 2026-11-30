@@ -1,0 +1,34 @@
+{
+ "_id": "Ki4Vt8c77IEWLG4e",
+ "name": "Encantar Arma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro el mago convierte un arma normal en un arma mágica +1, el portador de esta arma tendrá un bonificador de +1 en sus tiradas de ataque y daño. Si se usa en conjunto con el conjuro de hechizar objeto y permanencia se creará un arma mágica +1 de forma permanente.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "5 turnos/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ki4Vt8c77IEWLG4e"
+}

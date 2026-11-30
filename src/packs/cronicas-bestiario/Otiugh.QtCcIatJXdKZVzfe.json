@@ -1,0 +1,137 @@
+{
+ "_id": "QtCcIatJXdKZVzfe",
+ "name": "Otiugh",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 27,
+   "max": 27
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "5",
+  "alignment": "Neutral (N)",
+  "xp": 300,
+  "count": "1",
+  "size": "Grande",
+  "intelligence": "Básica",
+  "kind": "aberración",
+  "special": "<p><b>Especial:</b> enfermedad, presa mejorada, infravisión</p><p>Los otiugh son enormes criaturas provistas de una enorme boca y sendos tentáculos que viven en vertederos y cloacas, alimentándose de los despojos, carroña y basura. Son criaturas apestosas, portadoras de enfermedades, muy temidas por ello. Cualquier criatura golpeada por un otiugh que falle una tirada de salvación de CON contraerá una enfermedad (con efectos a discreción del Narrador). Puede tratarse de una infección que haga perder puntos de característica o algo más grave, como el cólera o las fiebres tifoideas, incluso disentería o cualquier otra cosa ideada por el Narrador. Además, si el otiugh logra golpear a su víctima, puede quedar apresada si esta falla una tirada de salvación de FUE, recibiendo daño directo cada asalto posterior (1d8). La víctima deberá liberarse de la presa siguiendo las reglas descritas en la sección sobre combate sin armas.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "DptzDMelL4FlWiGw",
+   "name": "Tentáculos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!QtCcIatJXdKZVzfe.DptzDMelL4FlWiGw"
+  },
+  {
+   "_id": "Ynlye47e5TdTVrQI",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!QtCcIatJXdKZVzfe.Ynlye47e5TdTVrQI"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Otiugh",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!QtCcIatJXdKZVzfe"
+}

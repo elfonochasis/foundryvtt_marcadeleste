@@ -1,0 +1,30 @@
+{
+ "_id": "eOv5jpQCxERYnYfA",
+ "name": "Túnica de Colores Hipnóticos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Valor listado en el manual; el texto no detalla sus efectos (a definir por el Narrador).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 27000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eOv5jpQCxERYnYfA"
+}

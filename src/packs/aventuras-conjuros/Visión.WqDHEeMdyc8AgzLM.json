@@ -1,0 +1,34 @@
+{
+ "_id": "WqDHEeMdyc8AgzLM",
+ "name": "Visión",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el mago puede formular una pregunta en su mente que será contestada por una visión. Una vez formulada el Narrador lanza 1d10 procurando no revelar el resultado al jugador, si el resultado es de 1 a 5 el mago obtiene una visión que le responderá fielmente a su pregunta, con un resultado de 6-8 obtiene una visión que deja entrever la respuesta a su pregunta, si sale un 9 obtiene una visión totalmente falsa, y por último con un resultado de 10 no tiene ninguna visión. Nota: Para dar color a este conjuro, sería conveniente que el Narrador ideara visiones y ensoñaciones imaginativas y fantásticas, describiéndolas con donaire y habilidad. Este conjuro, si se juega y narra adecuadamente, puede resultar en momentos inolvidables.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WqDHEeMdyc8AgzLM"
+}

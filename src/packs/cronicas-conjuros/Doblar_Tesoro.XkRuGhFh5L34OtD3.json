@@ -1,0 +1,34 @@
+{
+ "_id": "XkRuGhFh5L34OtD3",
+ "name": "Doblar Tesoro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador toca una pila de tesoro y crea una ilusión que mostrará el doble de riquezas. Cualquier criatura que vea la imagen debe superar una tirada de salvación de INT para darse cuenta del engaño.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XkRuGhFh5L34OtD3"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "pIbEYD4I7kRVV5dz",
+ "name": "Armadura Natural (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca que la piel del objetivo se endurezca como la piedra haciéndolo inmune a los ataques físicos, aunque los ataques mágicos tendrán su efecto normal. El conjuro dura 1d4 ataques más un ataque por cada dos niveles del lanzador; si la criatura afectada por piel de piedra sufre un ataque mágico, se descontará de los ataques que</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pIbEYD4I7kRVV5dz"
+}

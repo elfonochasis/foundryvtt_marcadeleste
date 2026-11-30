@@ -1,0 +1,34 @@
+{
+ "_id": "5skbchOCKSRgYEeW",
+ "name": "Invisibilidad a los Muertos Vivientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/invisible.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La persona tocada por el lanzador se tornará invisible a los muertos vivientes. Los muertos vivientes sin inteligencia, como esqueletos y zombis, no podrán ver a la persona afectada por el conjuro. No obstante, muertos vivientes más inteligentes, como vampiros o liches, tendrán derecho a una tirada de salvación de INT.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "10 min/nivel",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5skbchOCKSRgYEeW"
+}

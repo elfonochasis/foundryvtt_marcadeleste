@@ -1,0 +1,34 @@
+{
+ "_id": "BLk3sVLUEAcZdRYG",
+ "name": "Ojo Arcano",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador crea un orbe invisible flotante que es capaz de observar el entorno trasmitiendo esta información vía telepática al mago. Este ojo arcano puede ver en la oscuridad como si estuviera dotado de infravisión, con un alcance de 30 metros. El ojo arcano puede flotar lentamente en cualquier dirección, aunque los obstáculos naturales bloquearán normalmente su paso.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BLk3sVLUEAcZdRYG"
+}

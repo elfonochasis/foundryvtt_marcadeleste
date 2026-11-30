@@ -1,0 +1,25 @@
+{
+ "_id": "lRgEqThaonp7rrA8",
+ "name": "Montura divina (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al alcanzar el nivel 4, el paladín obtiene la capacidad de invocar un caballo de guerra u otra montura parecida. La deidad del paladín confiere esta gracia como recompensa por su servicio fiel. La montura es inusualmente inteligente, fuerte, leal y está consagrada al servicio del paladín en su cruzada contra el mal. Esta montura suele ser un caballo de guerra pesado (para un paladín de tamaño mediano) o un poni de guerra (para un paladín de tamaño pequeño). El Narrador es en última instancia quien decide qué montura responde a la llamada y cuáles son sus características concretas. Si la montura del paladín muere, debe pasar un año y un día antes de que se pueda llamar a una nueva</p>",
+  "source": "Clase: Paladín",
+  "level": 4
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lRgEqThaonp7rrA8"
+}

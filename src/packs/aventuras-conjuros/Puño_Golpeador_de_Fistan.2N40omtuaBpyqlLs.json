@@ -1,0 +1,34 @@
+{
+ "_id": "2N40omtuaBpyqlLs",
+ "name": "Puño Golpeador de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo crea una gran y poderosa mano fantasmal que es capaz de golpear a una criatura, u objeto, a elección del lanzador, cada asalto. Este ataque siempre golpeará a la víctima elegida, aunque para calcular el daño ocasionado por el golpe se requerirá de una tirada de 1d20 para consultar la tabla abajo reseñada:</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros por nivel",
+  "duration": "1 asalto por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d20",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2N40omtuaBpyqlLs"
+}

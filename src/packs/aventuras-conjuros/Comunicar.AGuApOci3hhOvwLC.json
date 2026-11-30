@@ -1,0 +1,34 @@
+{
+ "_id": "AGuApOci3hhOvwLC",
+ "name": "Comunicar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro el clérigo se pone en contacto con su deidad y la misma le otorgará formular una pregunta por nivel de experiencia. La única respuesta que es posible obtener es “sí” o “no”. Las respuestas serán veraces en función del conocimiento de la deidad, este punto lo ha de decidir el Narrador (ya se sabe aquello de que las divinidades son omniscientes, pero en Aventuras en la Marca del Este, el Narrador es una deidad). En caso de no saberlo o que la deidad no quiera responder o no le interese, no se obtendrá respuesta. Si el fin que se busca con las preguntas no está acorde al alineamiento de la deidad, ésta no sólo no responderá, si no que quitará al clérigo la capacidad de lanzar conjuros durante una semana.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AGuApOci3hhOvwLC"
+}

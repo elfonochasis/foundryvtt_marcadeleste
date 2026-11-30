@@ -1,0 +1,25 @@
+{
+ "_id": "NtcaQGm1coveAGT6",
+ "name": "Escalar (DES) (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con esta habilidad, los exploradores pueden superar y escalar pendientes o paredes naturales típicas, como cuestas empinadas o laderas rocosas. No se necesita una tirada de característica para esto.</p><p>Además, esta extraordinaria habilidad permite a un explorador subir, bajar o superar una pendiente natural peligrosa o una pared que otros encontrarían imposible de escalar. Al hacerlo, nuestro explorador se mueve a la mitad de su rango de movimiento habitual. Una tirada de característica fallida significa que el aventurero no avanza en absoluto. Si el fallo es por 5 o más puntos, el aventurero se cae desde la altura actual y debe sufrir el daño habitual por caída.</p><p>En todos los usos de esta habilidad, no está permitido llevar nada en las manos mientras se escala. Además, la habilidad no se puede usar si se viste una armadura diferente a las listadas como habituales.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NtcaQGm1coveAGT6"
+}

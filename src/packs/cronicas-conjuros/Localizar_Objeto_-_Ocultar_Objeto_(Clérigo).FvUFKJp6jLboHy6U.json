@@ -1,0 +1,34 @@
+{
+ "_id": "FvUFKJp6jLboHy6U",
+ "name": "Localizar Objeto / Ocultar Objeto (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro nos permite localizar un objeto, siempre que el lanzador sepa de antemano cómo es dicho objeto. El hechizo ofrecerá al lanzador la dirección en la que se encuentra el objeto deseado, o la de aquel más parecido según la descripción que se tenga del mismo. El reverso de este conjuro permite ocultar un objeto de posibles usos del conjuro de localizar objeto o de otro tipo de magia adivinatoria.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "150 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FvUFKJp6jLboHy6U"
+}

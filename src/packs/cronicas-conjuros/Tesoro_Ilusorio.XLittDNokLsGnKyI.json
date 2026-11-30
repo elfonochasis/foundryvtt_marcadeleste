@@ -1,0 +1,34 @@
+{
+ "_id": "XLittDNokLsGnKyI",
+ "name": "Tesoro Ilusorio",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un gran tesoro aparece en el punto designado por el lanzador dentro del alcance del conjuro. Las criaturas designadas por el conjurador a no más de 70 metros de él, y que puedan ver el tesoro, quedan encandiladas por montones de gemas, armas mágicas, objetos mágicos de todo tipo y cofres a rebosar de oro. Los blancos que fallen una tirada de salvación de INT se apresurarán a tomar varios objetos de gran valor y a huir en dirección contraria hasta que termina el hechizo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "70 metros",
+  "duration": "",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XLittDNokLsGnKyI"
+}

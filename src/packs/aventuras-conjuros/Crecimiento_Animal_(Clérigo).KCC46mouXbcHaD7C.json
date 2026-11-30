@@ -1,0 +1,34 @@
+{
+ "_id": "KCC46mouXbcHaD7C",
+ "name": "Crecimiento Animal (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Un animal normal puede doblar su tamaño gracias a este conjuro, ganando 1d8 puntos de golpe adicionales.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KCC46mouXbcHaD7C"
+}

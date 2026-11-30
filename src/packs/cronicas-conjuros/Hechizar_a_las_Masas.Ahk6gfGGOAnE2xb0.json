@@ -1,0 +1,34 @@
+{
+ "_id": "Ahk6gfGGOAnE2xb0",
+ "name": "Hechizar a las Masas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este potente conjuro funciona como hechizar persona. Sin embargo, el total de DG/niveles que se verán afectados se eleva hasta el doble del nivel del lanzador. Todas las criaturas afectadas realizarán sus tiradas de salvación de CAR con un penalizador de -2. Si hay más criaturas dentro del alcance de las que pueden ser hechizadas, el lanzador elige una a una el orden en el que se ven afectadas, hasta llegar al límite de DG/niveles permitido.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 día/nivel",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ahk6gfGGOAnE2xb0"
+}

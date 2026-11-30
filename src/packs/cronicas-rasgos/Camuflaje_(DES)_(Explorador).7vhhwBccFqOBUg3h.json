@@ -1,0 +1,25 @@
+{
+ "_id": "7vhhwBccFqOBUg3h",
+ "name": "Camuflaje (DES) (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los exploradores pueden mimetizarse con el entorno, esconderse y ocultarse con gran pericia, aprovechando la naturaleza circundante. Con una tirada exitosa de destreza (DES) pueden hacerlo tan bien que pasarán inadvertidos para la mayoría de transeúntes. Sin embargo, un explorador no podrá poner en uso sus habilidades de camuflaje y moverse en silencio a la par hasta que no alcance el nivel 5. A partir de ese nivel podrá hacerlo, pero precisará una tirada de característica para ambas habilidades con un penalizador de -5, y reduciéndose su rango de movimiento a un cuarto. Los exploradores no pueden camuflarse con éxito mientras están siendo observados. Sin embargo, si el observador se despista por unos segundos, nuestro aventurero podrá intentar camuflarse y esconderse con un penalizador de -10 debido a la premura en la acción. El uso de cualquier armadura que no esté presente en la lista de armaduras permitidas imposibilita el empleo de esta habilidad.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7vhhwBccFqOBUg3h"
+}

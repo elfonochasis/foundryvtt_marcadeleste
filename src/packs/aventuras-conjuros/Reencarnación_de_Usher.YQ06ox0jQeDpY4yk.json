@@ -1,0 +1,34 @@
+{
+ "_id": "YQ06ox0jQeDpY4yk",
+ "name": "Reencarnación de Usher",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador devolver la vida a una criatura humanoide que lleve muerta como mucho un día por nivel del lanzador antes de que se realice el conjuro. El hechizo hace que la esencia de la criatura sea transferida a otro cuerpo diferente del suyo. Una vez lanzado el conjuro, la nueva criatura aparece en 1d10 turnos, reencarnado según la siguiente tabla: La nueva criatura recordará su vida anterior, aunque sus características físicas serán las del antiguo sujeto, empero mantendrá su sabiduría e inteligencia originales. Por lo demás, será exactamente igual, es decir, un mago humano de nivel tres se transformará, por ejemplo, en un kobold mago de nivel 3, manteniendo sus habilidades y subiendo los siguientes niveles como si se tratara de un aventurero de su clase anterior.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YQ06ox0jQeDpY4yk"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "iJA66hzqFCLcxXhX",
+ "name": "Aura Mágica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro un lanzador puede enmascarar el aura de un objeto de varias maneras diferentes, pudiendo hacer que un objeto normal parezca mágico y viceversa. También es posible alterar las emanaciones mágicas, haciendo que el objeto aparente más o menos poderoso. Así, si es lanzado un conjuro de Identificar, el lanzador del conjuro tendrá un 25% de probabilidades de darse cuenta de que este aura ha sido modificada y deberá lanzar un conjuro de Disipar magia para poder identificarlo correctamente, en caso contrario será identificado con el aura falsa. Este conjuro tiene limitaciones, ya que el objeto sólo puede pesar cinco kilos por nivel del lanzador; además no funciona en artefactos mágicos, la magia de estos es excesivamente poderosa para ser alterada.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 día/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iJA66hzqFCLcxXhX"
+}

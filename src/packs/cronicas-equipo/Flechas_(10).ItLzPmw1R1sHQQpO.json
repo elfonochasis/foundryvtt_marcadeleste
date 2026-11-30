@@ -1,0 +1,34 @@
+{
+ "_id": "ItLzPmw1R1sHQQpO",
+ "name": "Flechas (10)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/quiver.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Munición. Para todo tipo de arcos.</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 1,
+  "cost": 3.0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 10,
+   "max": 10
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ItLzPmw1R1sHQQpO"
+}

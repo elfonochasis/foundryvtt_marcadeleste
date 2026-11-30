@@ -1,0 +1,25 @@
+{
+ "_id": "FBMhkobO8RdNLcfG",
+ "name": "Conocimiento de bardo (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los bardos aprenden muchas cosas mientras van de un lugar a otro y escuchan con atención las narraciones y relatos de otras gentes. Pueden realizar una prueba especial de conocimiento de bardo para determinar si saben de alguna información relevante acerca de personas importantes, objetos, artefactos o lugares legendarios. Esta prueba consistirá en una tirada por debajo del CAR del bardo más el nivel del bardo con los siguientes penalizadores:</p><p>+0 Información pública. -2 Poco sabido. -5 Muy poco conocido. -10 Prácticamente ignorado. El Narrador decidirá cuál es la información exacta que conoce el bardo.</p>",
+  "source": "Clase: Bardo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FBMhkobO8RdNLcfG"
+}

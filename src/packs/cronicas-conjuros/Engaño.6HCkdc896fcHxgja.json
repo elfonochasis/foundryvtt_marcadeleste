@@ -1,0 +1,34 @@
+{
+ "_id": "6HCkdc896fcHxgja",
+ "name": "Engaño",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este conjuro, el lanzador elige una criatura y un objeto dentro del alcance para que sirvan como señuelos. Durante la duración del hechizo, los conjuros de detección y obtención de información lanzados sobre el conjurador o su equipo proporcionarán información basada en los señuelos, salvo que el conjurador enemigo tenga éxito en una tirada de salvación de SAB.</p><p><b>Componentes:</b> S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "SAB niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6HCkdc896fcHxgja"
+}

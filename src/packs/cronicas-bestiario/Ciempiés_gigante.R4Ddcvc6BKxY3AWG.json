@@ -1,0 +1,100 @@
+{
+ "_id": "R4Ddcvc6BKxY3AWG",
+ "name": "Ciempiés gigante",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/centipede.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "ninguno",
+  "alignment": "Neutral (N)",
+  "xp": 50,
+  "count": "1-4",
+  "size": "Mediano",
+  "intelligence": "Animal",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> veneno</p><p>Estas veloces criaturas pueden llegar a medir hasta un metro y medio de longitud. Suelen ser criaturas dóciles si no se las molesta, lo que suele ser una buena idea, ya que sus mordeduras son capaces de inocular un potente veneno. Siempre que un blanco reciba daño por la mordedura de un ciempiés, deberá superar una tirada de salvación de CON para evitar sufrir 1d4 puntos de daño adicionales. Además, si se falla la tirada, será necesario volver a tirar al asalto siguiente repitiendo el proceso hasta superar una de las tiradas o acumular un total de cuatro fallos seguidos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "23Tbbv0T6pWxyHaq",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!R4Ddcvc6BKxY3AWG.23Tbbv0T6pWxyHaq"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ciempiés gigante",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!R4Ddcvc6BKxY3AWG"
+}

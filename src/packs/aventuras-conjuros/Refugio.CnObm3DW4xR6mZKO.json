@@ -1,0 +1,34 @@
+{
+ "_id": "CnObm3DW4xR6mZKO",
+ "name": "Refugio",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro protege a la criatura tocada o al propio clérigo de cualquier ataque, la criatura que intente golpear a la criatura protegida tendrá que realizar una tirada de salvación contra conjuros para poder impactar, si la supera podrá golpear con normalidad, si la falla el adversario no tendrá éxito en su ataque e ignorará a la criatura protegida hasta que expire el conjuro sin intentar volver a atacarla. Este conjuro no protege contra conjuros, únicamente contra ataques físicos, además la criatura protegida no podrá realizar ningún ataque, pues en el momento que lo haga el efecto del conjuro se disipa, aunque si podrá realizar cualquier otra acción, incluyendo lanzar conjuros que no sean de ataque.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "2 asalto + 1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CnObm3DW4xR6mZKO"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "UJopjMHlc2OtZJRH",
+ "name": "Hacha de batalla",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/battle-axe.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuerpo a cuerpo</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 7.0,
+  "damage": "1d10",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UJopjMHlc2OtZJRH"
+}

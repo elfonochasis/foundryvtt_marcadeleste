@@ -1,0 +1,30 @@
+{
+ "_id": "uVzJ22zjm6Txf4gx",
+ "name": "Arma Afilada",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Arma amolada que conserva sus cualidades ofensivas. A discreción del Narrador, descuidar el equipo puede acarrear penalizadores.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uVzJ22zjm6Txf4gx"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "ZrKXbpiZeOBcc8sh",
+ "name": "Bosque Alucinatorio",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este arcano druídico permite al lanzador crear la ilusión de un bosque donde antes no existía. El bosque parece completamente natural y no es posible distinguirlo de uno real, incluso aquellos que creen en la ilusión lo podrán tocar y oler sin darse cuenta del engaño. Cualquier criatura que atraviese el bosque verá su índice de movimiento reducido a la mitad. La extensión del bosque será de un cuadrado de cinco metros de lado por nivel de lanzador. Cualquier criatura que vea el bosque tiene derecho a una tirada de salvación contra conjuros para no creer en la ilusión.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZrKXbpiZeOBcc8sh"
+}

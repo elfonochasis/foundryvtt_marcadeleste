@@ -1,0 +1,34 @@
+{
+ "_id": "tQSHlRxGB5645R9f",
+ "name": "Crear Agua",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este sortilegio sencillo, podemos crear hasta diez litros de agua pura por nivel del lanzador. El agua brotará del lugar designado por el lanzador dentro del alcance del conjuro. El agua así generada es potable. Este conjuro es reversible, y nos habilitará para corromper un máximo de diez litros de agua por nivel del lanzador.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tQSHlRxGB5645R9f"
+}

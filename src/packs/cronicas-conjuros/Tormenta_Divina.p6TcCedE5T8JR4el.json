@@ -1,0 +1,34 @@
+{
+ "_id": "p6TcCedE5T8JR4el",
+ "name": "Tormenta Divina",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este poderoso conjuro nos permitirá crear una tormenta mágica que afectará un área de 100 metros de radio, convocada a una distancia máxima de 200 metros desde el lanzador. Todas las criaturas dentro del área sufrirán los siguientes efectos: Durante el primer asalto lloverá ácido, causando 1d6 puntos de daño sin tirada de salvación. En el segundo asalto comenzará a tronar con fuerza, y las víctimas deberán realizar una tirada de salvación de CON para no quedar sordas durante 1d4 x 10 minutos. En el tercer asalto, el lanzador podrá dirigir seis rayos. Cada uno golpeará a una criatura u objeto de su elección, provocando 10d6 puntos de daño. Una tirada de DES reduce el daño a la mitad. En el cuarto asalto se descargará una tremenda granizada, causando 5d6 puntos de daño contundente, sin tirada de salvación. Del quinto al décimo asalto lloverá de manera torrencial con viento muy fuerte racheado, dificultando la visibilidad enormemente, reduciendo el movimiento de las criaturas afectadas a la mitad, así como la concentración de las mismas, que tendrán un 50% de posibilidades de perder sus conjuros durante el lanzamiento.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "10 asaltos",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!p6TcCedE5T8JR4el"
+}

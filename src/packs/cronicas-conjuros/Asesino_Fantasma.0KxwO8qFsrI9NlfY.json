@@ -1,0 +1,34 @@
+{
+ "_id": "0KxwO8qFsrI9NlfY",
+ "name": "Asesino Fantasma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador proyecta en la mente del blanco la imagen de la criatura más horrible que la víctima se pueda imaginar. Solo el lanzador y el blanco pueden ver a la criatura invocada, que simulará atacar a la víctima. Si el blanco falla una tirada de salvación de INT, morirá instantáneamente a causa del miedo y el daño psíquico sufridos. Una tirada de salvación exitosa resulta en 4d6 puntos de daño. Este conjuro no puede atravesar ciertas protecciones mágicas, como una esfera invulnerable o un área de antimagia.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto /nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "4d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0KxwO8qFsrI9NlfY"
+}

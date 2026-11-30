@@ -1,0 +1,30 @@
+{
+ "_id": "lpEAHWfHTj3oZbrh",
+ "name": "Túnica de Huesos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Túnica negra de aspecto normal con bordados de muertos vivientes. Cada asalto el portador despega un bordado y lo lanza: se convierte en el muerto viviente que representa (esqueleto, zombi, sombra, momia o necrófago) y le obedece. Sin bordados es una túnica normal. El Narrador decide cantidad y tipo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lpEAHWfHTj3oZbrh"
+}

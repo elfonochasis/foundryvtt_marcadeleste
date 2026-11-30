@@ -1,0 +1,25 @@
+{
+ "_id": "5O6JgwMtC5xFUqpw",
+ "name": "Escalar muros (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los ladrones son hábiles trepadores y pueden escalar casi cualquier tipo de superficie con el material adecuado y con las condiciones necesarias. Cada 30 metros de altura escalada, será necesaria una nueva tirada de habilidad. Si caen, recibirán 1d6 de daño por cada 3 metros de caída.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5O6JgwMtC5xFUqpw"
+}

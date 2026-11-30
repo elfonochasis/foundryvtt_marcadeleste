@@ -1,0 +1,30 @@
+{
+ "_id": "mR65EnEWWfhZjZdx",
+ "name": "Botas Élficas",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>De aspecto normal. Tres veces al día permiten moverse al triple del movimiento habitual.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 12000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mR65EnEWWfhZjZdx"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "ma0naukGqm6VVyzn",
+ "name": "Imbuir la Habilidad de Conjurar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A través de este hechizo el lanzador puede conferir la habilidad de lanzar alguno de los conjuros que tienen memorizados a otra persona, aunque dicho individuo no tenga ningún tipo de habilidad para lanzar conjuros. El único requisito para ser receptor de conjuros es tener una puntuación de inteligencia (INT) de al menos 9. El clérigo únicamente puede transferir un conjuro de cada nivel que tenga, y el aventurero al que lo transmita ha de tener en su clase el nivel necesario para lanzar el conjuro, es decir, si un clérigo quiere transferir un conjuro de nivel 1 y otro de 2 nivel a un aventurero, éste ha de tener al menos tres niveles en su clase.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ma0naukGqm6VVyzn"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "6xiZsLwgXsGzn8kW",
+ "name": "Hablar con los Muertos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro el clérigo puede hablar con los muertos, a los que podrá formular un máximo de tres preguntas, que serán contestadas de manera muy simple. El clérigo ha de poder comunicarse en el idioma que hablara la criatura en vida. Si la criatura es de alineamiento diferente al lanzador o en el momento de morir poseía un nivel en DG superior al lanzador, tiene derecho a una tirada de salvación. Si supera la tirada, la criatura puede negarse a responder.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "1 sujeto",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6xiZsLwgXsGzn8kW"
+}

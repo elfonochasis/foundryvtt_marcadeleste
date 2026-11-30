@@ -1,0 +1,463 @@
+{
+ "_id": "wUeeihMHK1xs9Yxx",
+ "name": "Objetos maravillosos (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Objeto maravilloso al azar del compendio.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "At41hR2bNOIfAIof",
+   "type": "document",
+   "name": "Carcaj de Esmeril",
+   "text": "Carcaj de Esmeril",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.mFk8cbGejwKTbJJM",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.At41hR2bNOIfAIof"
+  },
+  {
+   "_id": "dB9xHIUaAb9rWIVe",
+   "type": "document",
+   "name": "Saco de Fistan",
+   "text": "Saco de Fistan",
+   "img": "systems/marca-del-este/icons/gi/magic/knapsack.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.xg5rPrVZYFxHWtya",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.dB9xHIUaAb9rWIVe"
+  },
+  {
+   "_id": "RjUlvNM7921o7mFV",
+   "type": "document",
+   "name": "Diadema de Intelecto",
+   "text": "Diadema de Intelecto",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.jwpORYVzF73b5QvZ",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.RjUlvNM7921o7mFV"
+  },
+  {
+   "_id": "sPv8w1HNrBj9LntH",
+   "type": "document",
+   "name": "Guanteletes de Destreza",
+   "text": "Guanteletes de Destreza",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.niMOJfbKoFIRR8ya",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.sPv8w1HNrBj9LntH"
+  },
+  {
+   "_id": "b4ErKPtjjXeVaGg4",
+   "type": "document",
+   "name": "Guanteletes de Fuerza",
+   "text": "Guanteletes de Fuerza",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.SCTRkReeUjw5olVL",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.b4ErKPtjjXeVaGg4"
+  },
+  {
+   "_id": "BW2MfwpTNC1Ashcq",
+   "type": "document",
+   "name": "Presea de Sabiduría",
+   "text": "Presea de Sabiduría",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.TdHicet5h3lrWKCJ",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.BW2MfwpTNC1Ashcq"
+  },
+  {
+   "_id": "QygpDsbA67dUh4Dr",
+   "type": "document",
+   "name": "Bote Plegable",
+   "text": "Bote Plegable",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.CaToXL4r0eVr39eg",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.QygpDsbA67dUh4Dr"
+  },
+  {
+   "_id": "oBvIK6lrZrsWyVxp",
+   "type": "document",
+   "name": "Botas Élficas",
+   "text": "Botas Élficas",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.mR65EnEWWfhZjZdx",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.oBvIK6lrZrsWyVxp"
+  },
+  {
+   "_id": "I6wn0QZLX4rSL5cA",
+   "type": "document",
+   "name": "Gafas de Noche",
+   "text": "Gafas de Noche",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.sBpL5bghHVRzmElt",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.I6wn0QZLX4rSL5cA"
+  },
+  {
+   "_id": "Q5bdBPftKacdzcBC",
+   "type": "document",
+   "name": "Brazales +4",
+   "text": "Brazales +4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.rST5qJd5rIzBSgCJ",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.Q5bdBPftKacdzcBC"
+  },
+  {
+   "_id": "4KSOIKswbi3ahKRS",
+   "type": "document",
+   "name": "Figuritas de Maravilloso Poder",
+   "text": "Figuritas de Maravilloso Poder",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.EyOHc1gqGyvu9Z7l",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.4KSOIKswbi3ahKRS"
+  },
+  {
+   "_id": "8gqkFy18qvF9iaCk",
+   "type": "document",
+   "name": "Piedra de la Buena Suerte",
+   "text": "Piedra de la Buena Suerte",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.chPN2IMhMNEUGy2f",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.8gqkFy18qvF9iaCk"
+  },
+  {
+   "_id": "9keUTB1dufano1w4",
+   "type": "document",
+   "name": "Cuerda de Enmarañar",
+   "text": "Cuerda de Enmarañar",
+   "img": "systems/marca-del-este/icons/gi/magic/rope-coil.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.dWlRIfoAMPkXW1zz",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.9keUTB1dufano1w4"
+  },
+  {
+   "_id": "HvjmgZYMbOdtx4Qa",
+   "type": "document",
+   "name": "Túnica de Colores Hipnóticos",
+   "text": "Túnica de Colores Hipnóticos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.0pp3wxfN8V0ZcTzk",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.HvjmgZYMbOdtx4Qa"
+  },
+  {
+   "_id": "3x8OtqDb4G1cgLt7",
+   "type": "document",
+   "name": "Brazales +8",
+   "text": "Brazales +8",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.EQlFCLyr0NpRpTCx",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.3x8OtqDb4G1cgLt7"
+  },
+  {
+   "_id": "UsOin48zFAyGPgjw",
+   "type": "document",
+   "name": "Yelmo de Teletransporte",
+   "text": "Yelmo de Teletransporte",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.YF9bz1x50LExqr6S",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.UsOin48zFAyGPgjw"
+  },
+  {
+   "_id": "o2swIgZhEPSxMrww",
+   "type": "document",
+   "name": "Túnica de Archimago",
+   "text": "Túnica de Archimago",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.QlPfhCZbiKwR8CYk",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.o2swIgZhEPSxMrww"
+  },
+  {
+   "_id": "JiA8redzyDDbVjRQ",
+   "type": "document",
+   "name": "Toga de Resistencia a Conjuros",
+   "text": "Toga de Resistencia a Conjuros",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.Ags3tQnJcZJUCJRG",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.JiA8redzyDDbVjRQ"
+  },
+  {
+   "_id": "jWpapYqIdJyCEcpD",
+   "type": "document",
+   "name": "Brasero de Elementales de Fuego",
+   "text": "Brasero de Elementales de Fuego",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.JsNQSj4Ryhric09w",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.jWpapYqIdJyCEcpD"
+  },
+  {
+   "_id": "sFN7bLDxwolCnkMO",
+   "type": "document",
+   "name": "Túnica de Huesos",
+   "text": "Túnica de Huesos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.lpEAHWfHTj3oZbrh",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!wUeeihMHK1xs9Yxx.sFN7bLDxwolCnkMO"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!wUeeihMHK1xs9Yxx"
+}

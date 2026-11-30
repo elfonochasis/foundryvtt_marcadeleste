@@ -1,0 +1,144 @@
+{
+ "_id": "ANKtzKLaajNU1iii",
+ "name": "Troglodita",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "25 mo",
+  "alignment": "Caótico",
+  "xp": 38,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estas criaturas, tan antiguas como los hombres lagarto del Gran Pantano, son maliciosas, belicosas y peligrosas. De hecho, los trogloditas están emparentados remotamente con los hombres lagarto, de piel escamosa verde y la espalda erizada de espinas que sobresalen de su musculosa anatomía. Además, los trogloditas tienen la habilidad de mimetizarse con el entorno, cambiando la tonalidad de su piel a voluntad, de ahí que sea extremadamente complicado localizarlos en su medio, lo que les permite sorprender a sus víctimas con 1-4 en 1d6. Todo humano o humanoide que entre en contacto con un troglodita debe realizar una tirada da salvación contra veneno o sufrirá un penalizador de -2 a sus tiradas de ataque debido al mal olor que desprenden estas criaturas. Los trogloditas son enemigos mortales de gnomos, enanos y halflings.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 2 (9 pg), ATQ 2 x golpetazos (1d4/1d4) o mordisco (1d4), BA +1, MV 9, TS G6, ML 9, VT 25, AL Caótico, PX 38.</p>"
+ },
+ "items": [
+  {
+   "_id": "gwiggSXo6oRqorq8",
+   "name": "Golpetazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d4/1d4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d4/1d4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ANKtzKLaajNU1iii.gwiggSXo6oRqorq8"
+  },
+  {
+   "_id": "nEsOGnqn6CqGROcw",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ANKtzKLaajNU1iii.nEsOGnqn6CqGROcw"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Troglodita",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ANKtzKLaajNU1iii"
+}

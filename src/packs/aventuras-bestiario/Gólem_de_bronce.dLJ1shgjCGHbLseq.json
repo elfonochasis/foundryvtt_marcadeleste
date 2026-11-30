@@ -1,0 +1,107 @@
+{
+ "_id": "dLJ1shgjCGHbLseq",
+ "name": "Gólem de bronce",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/golem-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 90,
+   "max": 90
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 80,
+  "movementText": "80 m",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 4300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Constructo creado por poderosos conjuradores. Solo le afectan las armas mágicas y los conjuros; inmune a dormir, hechizar monstruo y a gases y venenos. Su sangre es fuego líquido: +1d10 de daño por el calor a quien reciba su ataque (salvo resistencia al fuego); quien lo hiera con arma cortante hace TS de aliento o sufre 2d6. Inmune al fuego.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "VbCSvIyTEfxX0pkI",
+   "name": "Puño",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ especial</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "+ especial"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!dLJ1shgjCGHbLseq.VbCSvIyTEfxX0pkI"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gólem de bronce",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!dLJ1shgjCGHbLseq"
+}

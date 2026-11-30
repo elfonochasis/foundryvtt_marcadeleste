@@ -1,0 +1,34 @@
+{
+ "_id": "RJ8YWvfI5SIX5M7L",
+ "name": "Enjambre",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a la magia de este conjuro, el lanzador puede convocar un enjambre de 2 x 2 metros que atacará a la persona o criatura designada por el lanzador. El Narrador lanzará 1d6 para determinar qué tipo de criatura formará el enjambre, según la siguiente tabla:</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RJ8YWvfI5SIX5M7L"
+}

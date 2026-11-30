@@ -1,0 +1,34 @@
+{
+ "_id": "jMqialJL8IiSwPEz",
+ "name": "Transmutar Roca en Lodo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando un druida lanza este conjuro puede convertir rocas naturales en lodo, hasta un máximo de cinco metros cúbicos por nivel de lanzador. Se creará el mismo volumen de lodo que había de roca, aunque el lodo tendrá una profundidad máxima de dos metros, cualquier criatura que intente atravesar este lodo o estuviera encima de la roca cuando es lanzado el conjuro, se hundirá a una velocidad de la mitad de su altura por turno y terminará asfixiándose pasados diez turnos. La única manera de salir de este lodo es siendo ayudado desde el exterior. Este conjuro es reversible y permite convertir el lodo en piedra con las mismas condiciones descritas anteriormente. Si en el momento de lanzar el conjuro hay alguna criatura atrapada en el lodo sufrirá 10d8 puntos de golpe por aplastamiento.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "10d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jMqialJL8IiSwPEz"
+}

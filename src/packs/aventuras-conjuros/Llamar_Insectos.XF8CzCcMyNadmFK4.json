@@ -1,0 +1,34 @@
+{
+ "_id": "XF8CzCcMyNadmFK4",
+ "name": "Llamar Insectos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando un druida lanza este conjuro atrae al lugar dentro de la zona de alcance a un enjambre de insectos que atacan a los enemigos que designe el lanzador. En el enjambre habrá todo tipo de insectos: avispas, abejas, abejorros, moscas, hormigas, escarabajos, etc. El enjambre puede atacar a un máximo de dos criaturas que se encuentren juntas a la vez, por cada asalto que ataquen infligen cuatro puntos de golpe. Si las criaturas intentan deshacerse del enjambre y huir, han de superar una tirada de salvación contra conjuros. Si la superan, consiguen liberarse, de lo contrario sufrirán el daño en el asalto siguiente hasta que logren liberarse. El índice de movimiento del enjambre es de diez metros por asalto y se mueve a voluntad del druida.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "25 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XF8CzCcMyNadmFK4"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "mjghUfL2UdGHs4Sd",
+ "name": "Confusión (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando es lanzado, este conjuro afecta a las criaturas que se encuentren dentro del área designada, un cuadrado de diez metros de lado dentro del alcance del conjuro en el lugar que desee el lanzador. Los sujetos afectados entran en un estado de confusión que provoca las siguientes reacciones: Las criaturas que se vean afectadas por el conjuro tienen derecho a una tirada de salvación contra conjuros, si la superan no se ven afectadas por el conjuro, pero si permanecen en el área de efecto en el asalto siguiente han de volver a realizar la tirada de salvación. Cuando pase la duración del conjuro, la criatura tiene derecho a una nueva tirada de salvación: si la falla, tira de nuevo en la tabla para ver el efecto que produce el hechizo sobre la criatura.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mjghUfL2UdGHs4Sd"
+}

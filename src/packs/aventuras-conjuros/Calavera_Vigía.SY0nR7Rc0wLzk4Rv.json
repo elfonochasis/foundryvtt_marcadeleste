@@ -1,0 +1,34 @@
+{
+ "_id": "SY0nR7Rc0wLzk4Rv",
+ "name": "Calavera Vigía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador imbuir a una calavera con la capacidad para ver. Es decir, el mago puede conjurar este arcano sobre un calavera humana o humanoide y podrá observar todo lo que ocurre en la dirección de orientación de sus cuencas oculares vacías, como si se tratara de una macabra cámara de seguridad. El conjuro es permanente, hasta que sea cancelado su efecto vía conjuro de Disipar magia o se destruya físicamente la calavera. Un conjuro de Detectar magia señalará a la calavera vigía como objeto mágico.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SY0nR7Rc0wLzk4Rv"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "8vMHlCvrGZbhTn7z",
+ "name": "Escudo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-shield.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este sortilegio se crea una barrera invisible alrededor del cuerpo del receptor del conjuro, muy próxima al mismo (unos pocos centímetros). La barrera se mueve con el aventurero imitando todos sus movimientos. Mientras surte efecto, este escudo mágico proporcionará al receptor un bonificador adicional de armadura -2 contra armas de proyectil, y -4 contra otros tipos de ataque. Si un proyectil mágico golpea el escudo, el receptor protegido por el mismo tendrá derecho a una tirada de salvación contra conjuros. Si tiene éxito en la tirada, el proyectil no causará daño alguno.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "2 turnos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8vMHlCvrGZbhTn7z"
+}

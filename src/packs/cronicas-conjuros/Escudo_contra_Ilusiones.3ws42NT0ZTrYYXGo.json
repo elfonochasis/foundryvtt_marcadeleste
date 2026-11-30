@@ -1,0 +1,34 @@
+{
+ "_id": "3ws42NT0ZTrYYXGo",
+ "name": "Escudo contra Ilusiones",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-shield.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea una esfera de energía invisible, móvil, de 6 metros de diámetro alrededor del lanzador que afecta a todas las ilusiones, ya sean creadas por un hechizo, una habilidad o un objeto. Toda ilusión dentro de la esfera o tocada por la esfera, resulta cancelada aunque no disipada. Mientras dure la cancelación, la ilusión no tiene efecto alguno y debe tratarse como si no existiera. Sin embargo, volverá a aparecer tan pronto como deje de estar en contacto con la esfera. El tiempo que haya permanecido cancelada sí cuenta para los límites de duración que pudiera tener dicha ilusión.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3ws42NT0ZTrYYXGo"
+}

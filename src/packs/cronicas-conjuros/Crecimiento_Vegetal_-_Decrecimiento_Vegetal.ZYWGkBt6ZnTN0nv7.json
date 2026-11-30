@@ -1,0 +1,34 @@
+{
+ "_id": "ZYWGkBt6ZnTN0nv7",
+ "name": "Crecimiento Vegetal / Decrecimiento Vegetal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este sortilegio, el lanzador puede hacer crecer mágicamente toda la vegetación comprendida en un área determinada. Todas las plantas en dicha zona crecerán y se entrelazarán de tal manera que atravesar la misma se tornará en una ardua tarea, reduciendo el rango de movimiento de las criaturas afectadas a la mitad. El área afectada, a elección del lanzador, puede ser o bien un círculo de 30 metros de radio, o un semicírculo de 45 metros de radio. La versión inversa de este conjuro permite reducir el tamaño de la vegetación hasta que no sea un problema para cruzar por el área objetivo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "3 asaltos",
+  "range": "150 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZYWGkBt6ZnTN0nv7"
+}

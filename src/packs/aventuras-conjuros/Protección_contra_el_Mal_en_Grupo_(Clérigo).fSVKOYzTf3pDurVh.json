@@ -1,0 +1,34 @@
+{
+ "_id": "fSVKOYzTf3pDurVh",
+ "name": "Protección contra el Mal en Grupo (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro concede al portador y todos los que se encuentren dentro del radio de acción las siguientes protecciones contra todas las criaturas malignas: • Un bonificador -1 a la CA y un +1 a las tiradas de salvación. • El conjuro impide el contacto corporal con las criaturas procedentes de otro plano o que hayan sido invocadas. Esto implica que el receptor del conjuro no puede ser atacado por criaturas extraplanares. Este conjuro es reversible y se puede transformar en un hechizo de protección contra el bien.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fSVKOYzTf3pDurVh"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "6JdNRFLetFAYksSc",
+ "name": "Rayo de Ectoplasma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea un poderoso rayo de ectoplasma puro que emana de la palma abierta del hechicero y se desplaza en línea recta a velocidad formidable hasta golpear al enemigo, provocando 1d6 por nivel de daño, hasta un máximo de 12d6. Este arcano dispone de tirada de salvación contra conjuros para mitad de daño en caso de superarse. No obstante, si este conjuro se lanza estando en el plano astral, la víctima no tendrá opción de tirada de salvación alguna.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Instantánea",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "(min(@details.level, 12))d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6JdNRFLetFAYksSc"
+}

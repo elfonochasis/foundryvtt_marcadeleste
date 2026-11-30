@@ -1,0 +1,25 @@
+{
+ "_id": "Jna95O89kmPxtbhw",
+ "name": "Abrir cerraduras (DES) (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un ladrón puede usar esta habilidad para abrir cualquier tipo de cerradura mecánica que normalmente requeriría de una llave. Necesita, eso sí, una tirada de destreza exitosa y disponer de un juego de ganzúas (las ganzúas están incluidas en las herramientas de ladrón). Un ladrón solo puede hacer un intento por cerradura. Si la tirada es un fallo, no podrá intentar abrir la misma cerradura hasta subir de nivel. Esta capacidad no se puede utilizar llevando guantes gruesos o de metal.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Jna95O89kmPxtbhw"
+}

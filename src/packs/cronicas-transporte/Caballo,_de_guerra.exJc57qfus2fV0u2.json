@@ -1,0 +1,30 @@
+{
+ "_id": "exJc57qfus2fV0u2",
+ "name": "Caballo, de guerra",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Puede transportar hasta 240 kilos (70 VE)</p>",
+  "quantity": 1,
+  "weight": 0.0,
+  "ve": 0,
+  "cost": 250.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!exJc57qfus2fV0u2"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "ydTtLvyY8B7Dheii",
+ "name": "Lamia",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 25,
+  "movementText": "25 m",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 9,
+   "aliento": 9,
+   "conjuros": 11
+  },
+  "saveText": "ELF9",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "2.500 mo",
+  "alignment": "Neutral",
+  "xp": 4500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las lamias son nefandas y astutas criaturas, de origen mágico, que resultan contrincantes peligrosos. Generalmente se muestran como una combinación de torsos femeninos, de inusual belleza y bien proporcionados, con cuerpo de león o pantera. Estas bestias habitan típicamente en dungeons, cavernas y complejos subterráneos. Las lamias pueden crear ilusiones para confundir a sus enemigos a voluntad, además pueden lanzar los siguientes hechizos cuantas veces quieran: Hechizar persona, Disipar magia y Dormir. Y ya por último, pero no por ello menos importante, si la lamia logra golpear a su víctima, le quitará un punto en su total de sabiduría (SAB). Y si su contrincante llegará a tres de SAB, se convertirá en esclavo de la lamia para siempre, hasta que uno de los dos muera, o se lance un conjuro de Quitar maldición sobre el desgraciado hechizado (momento en el que recuperará sus puntos perdidos de SAB). animal. Cuando un humano es atacado por una de estas criaturas, comenzará a mostrar síntomas de la licantropía transcurridos 1d12 días. Sólo los clérigos de mayor experiencia son capaces de curar la maldición. A los licántropos, en su forma salvaje, sólo se les puede combatir con armas mágicas, armas de plata o conjuros. Si un licántropo muere, vuelve a adoptar su forma humana original.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 3 [16], DG 9 (45 pg), ATQ 1 arma (1d8 espada), BA +6, MV 25, TS ELF9, ML 9, VT 2.500, AL Neutral, PX 4.500.</p>"
+ },
+ "items": [
+  {
+   "_id": "62lPLTkrQbiXcImw",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d8 espada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d8 espada"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ydTtLvyY8B7Dheii.62lPLTkrQbiXcImw"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Lamia",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ydTtLvyY8B7Dheii"
+}

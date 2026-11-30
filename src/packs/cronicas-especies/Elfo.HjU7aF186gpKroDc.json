@@ -1,0 +1,82 @@
+{
+ "_id": "HjU7aF186gpKroDc",
+ "name": "Elfo",
+ "type": "species",
+ "img": "systems/marca-del-este/icons/gi/species/elf-helmet.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p><b>Velocidad:</b> 10 m. <b>Tamaño:</b> Mediana.</p><p><b>Idiomas iniciales:</b> Elfo, común, enano, orco, goblin, mediano, dracónico.</p><p><b>Esperanza de vida:</b> Hasta 1.500 años (edad media a los 500, madura a los 1.000).</p><p><b>Clases predilectas:</b> Bardo, caballero, druida, explorador, guerrero, ladrón y mago.</p>",
+  "abilityMods": {
+   "fue": 0,
+   "des": 1,
+   "con": -1,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "size": "Mediana",
+  "movement": 10,
+  "languages": "Elfo, común, enano, orco, goblin, mediano, dracónico",
+  "features": [
+   {
+    "name": "Visión en la penumbra",
+    "description": "Ven en la noche iluminada solo por la luna o las estrellas; distinguen colores y detalles generales a algo más de 1,5 km. No mejora la visión en plena oscuridad."
+   },
+   {
+    "name": "Detectar puertas secretas (SAB)",
+    "description": "Pasando a 3 m o menos de una puerta o compartimiento secreto tienen derecho a una tirada de SAB; si buscan activamente, +2."
+   },
+   {
+    "name": "Entrenamiento marcial",
+    "description": "+1 al ataque con un arma a elegir: un tipo de arco, espada larga o espada corta."
+   },
+   {
+    "name": "Moverse en silencio (DES)",
+    "description": "Sin penalizador a la mitad del movimiento normal; −5 a más velocidad; −20 cargando o corriendo."
+   },
+   {
+    "name": "Resistencia a conjuros (SAB)",
+    "description": "+10 a las tiradas de salvación contra encantamiento o sueño, incluso contra dormir (que normalmente no permite tirada)."
+   },
+   {
+    "name": "Sentidos afinados",
+    "description": "Ven mucho mejor que un humano y reciben +2 a las tiradas de característica relacionadas con escuchar."
+   },
+   {
+    "name": "Modificadores de clase",
+    "description": "Como explorador: +2 moverse en silencio, +2 encontrar trampas. Como asesino o ladrón: +2 escuchar, +2 moverse en silencio, +2 encontrar trampas."
+   }
+  ],
+  "acNoArmor": 0,
+  "situational": [
+   {
+    "label": "Entrenamiento marcial (arma elegida)",
+    "value": 1,
+    "applies": "attack"
+   },
+   {
+    "label": "Resistencia a encantamiento o sueño",
+    "value": 10,
+    "applies": "save"
+   },
+   {
+    "label": "Sentidos afinados (escuchar)",
+    "value": 2,
+    "applies": "check"
+   }
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HjU7aF186gpKroDc"
+}

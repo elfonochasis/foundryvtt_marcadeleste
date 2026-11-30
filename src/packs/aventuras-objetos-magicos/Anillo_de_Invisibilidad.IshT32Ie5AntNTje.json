@@ -1,0 +1,30 @@
+{
+ "_id": "IshT32Ie5AntNTje",
+ "name": "Anillo de Invisibilidad",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Anillo de plata aparentemente convencional. Vuelve invisible al portador, como el conjuro, hasta tres veces al día.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 20000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IshT32Ie5AntNTje"
+}

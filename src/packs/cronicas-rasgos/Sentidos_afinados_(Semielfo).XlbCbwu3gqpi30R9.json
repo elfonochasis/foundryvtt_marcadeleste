@@ -1,0 +1,25 @@
+{
+ "_id": "XlbCbwu3gqpi30R9",
+ "name": "Sentidos afinados (Semielfo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Su vista es el doble de buena que la de un humano; +2 a las tiradas relacionadas con escuchar.</p>",
+  "source": "Especie: Semielfo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XlbCbwu3gqpi30R9"
+}

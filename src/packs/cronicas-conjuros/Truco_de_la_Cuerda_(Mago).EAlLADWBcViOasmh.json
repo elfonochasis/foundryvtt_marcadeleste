@@ -1,0 +1,34 @@
+{
+ "_id": "EAlLADWBcViOasmh",
+ "name": "Truco de la Cuerda (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro ha de ser lanzado sobre un trozo de cuerda y un extremo de la misma se alzará verticalmente como si estuviera colgada de un techo. Cualquier criatura que suba por la cuerda accederá a un espacio extradimensional del que realmente cuelga la cuerda. En este espacio caben hasta diez criaturas humanoides de tamaño normal. Una vez arriba, las criaturas pueden tirar de la cuerda y subirla al espacio extradimensional, con lo que su ubicación quedaría totalmente oculta. Las criaturas pueden ver perfectamente a través del espacio extradimensional y han de bajar del mismo antes de la expiración del conjuro, de lo contrario caerán desde la altura a la que subieron que será la de la cuerda, al menos 3 metros, y sufrirán el daño por caída correspondiente.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 hora/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EAlLADWBcViOasmh"
+}

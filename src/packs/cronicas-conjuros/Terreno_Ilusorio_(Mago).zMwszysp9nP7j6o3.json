@@ -1,0 +1,34 @@
+{
+ "_id": "zMwszysp9nP7j6o3",
+ "name": "Terreno Ilusorio (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá camuflar un terreno determinado bajo la apariencia de otro terreno diferente. Por ejemplo, podrá cubrir de hierba ilusoria una colina rocosa, o de nieve una duna desértica. La superficie total que puede enmascararse de este modo no puede sobrepasar los 3 x 3 metros por nivel del lanzador, y no afectará a las criaturas que se encuentren en dicha área (ni a su equipamiento). Los efectos del conjuro finalizan tras un disipar magia o si una criatura inteligente descubre el engaño mediante una tirada de salvación con éxito de INT.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "40 metros",
+  "duration": "Ver texto",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zMwszysp9nP7j6o3"
+}

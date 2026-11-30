@@ -1,0 +1,34 @@
+{
+ "_id": "gQh7EhFPZ6XfxTFi",
+ "name": "Resurrección Verdadera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro extremadamente poderoso puede retornar a la vida a cualquier criatura, incluso aquellos que murieron desintegrados, por un conjuro de muerte o han sido reanimados como muertos vivientes. El individuo volverá completamente sanado, con todos sus miembros restaurados, así como libre de enfermedades y venenos. Tampoco perderá niveles ni puntos de CON debidos a la resurrección. La única limitación para este conjuro son las criaturas muertas de forma natural por la edad y aquellas que pertenecen a otros planos o son constructos (como un gólem).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "3 horas",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gQh7EhFPZ6XfxTFi"
+}

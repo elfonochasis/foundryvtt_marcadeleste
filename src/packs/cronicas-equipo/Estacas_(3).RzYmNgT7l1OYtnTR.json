@@ -1,0 +1,34 @@
+{
+ "_id": "RzYmNgT7l1OYtnTR",
+ "name": "Estacas (3)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/stake-hammer.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Estacas (3)</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 1,
+  "cost": 0.05,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 3,
+   "max": 3
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RzYmNgT7l1OYtnTR"
+}

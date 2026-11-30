@@ -1,0 +1,25 @@
+{
+ "_id": "NmPbCvfNzgE3oebi",
+ "name": "Osadía (Halfling)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>+2 a las tiradas de salvación contra miedo.</p>",
+  "source": "Especie: Halfling",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NmPbCvfNzgE3oebi"
+}

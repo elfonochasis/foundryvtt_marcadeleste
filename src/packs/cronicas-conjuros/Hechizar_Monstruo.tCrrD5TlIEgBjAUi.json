@@ -1,0 +1,34 @@
+{
+ "_id": "tCrrD5TlIEgBjAUi",
+ "name": "Hechizar Monstruo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con este conjuro el lanzador podrá hechizar a un monstruo de su elección. Si la criatura falla su tirada de salvación de CAR, durante el tiempo efectivo de conjuro, tomará al lanzador como un aliado y amigo. El monstruo encantado no actuará como un autómata, pero tomará las acciones y palabras del lanzador con buena predisposición. Si el monstruo es amenazado, o su vida corre peligro, el hechizo quedará roto. El lanzador debe hablar la misma lengua que la criatura para comunicarse.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "1 día/nivel",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tCrrD5TlIEgBjAUi"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "ScFDxr95sVw18r7l",
+ "name": "Teleportar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro transporta al conjurador, equipo y criaturas que así lo deseen, a una ubicación designada que puede encontrarse a cualquier distancia (no está permitido el viaje entre planos). El conjurador podrá transportar un máximo de peso más allá del suyo propio igual a 25 kilos por nivel. Para que este hechizo surta efecto, el conjurador debe conocer bien el lugar elegido como destino, habiendo estado allí antes físicamente.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Instantáneo",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ScFDxr95sVw18r7l"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "u0IraadgvJctoAxV",
+ "name": "Escuchar (SAB) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El asesino puede escuchar ruidos apenas audibles para personas no entrenadas, incluso desde detrás de una puerta u otros obstáculos similares. De forma general, un éxito en esta tirada nos indicará que nuestro asesino ha detectado un ruido, por tenue que sea, en un radio de 10 metros. Si el asesino tratara de escuchar a través de una puerta, deberá estar adyacente a la misma. Escuchar a través de algo más grueso que una puerta normal, como un muro de piedra, implica un penalizador de -10 a la tirada. De todos modos, lo que escuche nuestro aventurero dependerá del criterio del Narrador. El asesino podrá intentar escuchar solo una vez por asalto. Esta habilidad se ve afectada por las penalizaciones por armadura inadecuada solo si la armadura incluye yelmo.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!u0IraadgvJctoAxV"
+}

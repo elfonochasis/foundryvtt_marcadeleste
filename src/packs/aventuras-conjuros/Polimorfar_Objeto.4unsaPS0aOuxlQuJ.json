@@ -1,0 +1,34 @@
+{
+ "_id": "4unsaPS0aOuxlQuJ",
+ "name": "Polimorfar Objeto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro puede alterar o transformar el aspecto de un objeto o criatura. La duración de dicho efecto dependerá de lo relevante que sea el mismo (a discreción del Narrador). La víctima elegida, cuando se trate de una criatura, tendrá derecho a una tirada de salvación contra conjuros.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros por nivel",
+  "duration": "Variable",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4unsaPS0aOuxlQuJ"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "onAuDditVyHPyRok",
+ "name": "Conjuro de Muerte",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este letal poder arcano matará instantáneamente a toda criatura de 8 DG o menos en un radio de veinte metros. El conjuro puede afectar a un total de 4d8 DG de monstruos que serán eliminados, a menos que superen una tirada de salvación contra conjuros para evitar sus mortales efectos.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "1 asalto",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!onAuDditVyHPyRok"
+}

@@ -1,0 +1,243 @@
+{
+ "_id": "FPRocdAdZh8B1YfS",
+ "name": "Reencarnación de Usher",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Nuevo cuerpo del reencarnado. Conserva su vida anterior, características físicas del antiguo sujeto, y su sabiduría e inteligencia originales. Aparece en 1d10 turnos.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "3mtHxG37DlZhaNGq",
+   "type": "text",
+   "name": "Enano",
+   "text": "Enano",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.3mtHxG37DlZhaNGq"
+  },
+  {
+   "_id": "DwY0zijfVuBa1TId",
+   "type": "text",
+   "name": "Elfo",
+   "text": "Elfo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.DwY0zijfVuBa1TId"
+  },
+  {
+   "_id": "0hfgVtlurU3aPVN0",
+   "type": "text",
+   "name": "Gnoll",
+   "text": "Gnoll",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.0hfgVtlurU3aPVN0"
+  },
+  {
+   "_id": "ijAycEpDy8RXqlb6",
+   "type": "text",
+   "name": "Goblin",
+   "text": "Goblin",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.ijAycEpDy8RXqlb6"
+  },
+  {
+   "_id": "l0RnDqrJHTAiUGdX",
+   "type": "text",
+   "name": "Halfling",
+   "text": "Halfling",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.l0RnDqrJHTAiUGdX"
+  },
+  {
+   "_id": "lU66z4e3VPxPcuUc",
+   "type": "text",
+   "name": "Humano",
+   "text": "Humano",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.lU66z4e3VPxPcuUc"
+  },
+  {
+   "_id": "XPCzJyoPghKS1WKv",
+   "type": "text",
+   "name": "Kobold",
+   "text": "Kobold",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.XPCzJyoPghKS1WKv"
+  },
+  {
+   "_id": "GZsSkxbhc1xaupxx",
+   "type": "text",
+   "name": "Orco",
+   "text": "Orco",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.GZsSkxbhc1xaupxx"
+  },
+  {
+   "_id": "0JjykhIrzZie3ysl",
+   "type": "text",
+   "name": "Ogro",
+   "text": "Ogro",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.0JjykhIrzZie3ysl"
+  },
+  {
+   "_id": "q7KX7vRKRohFG7iw",
+   "type": "text",
+   "name": "Troll",
+   "text": "Troll",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!FPRocdAdZh8B1YfS.q7KX7vRKRohFG7iw"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!FPRocdAdZh8B1YfS"
+}

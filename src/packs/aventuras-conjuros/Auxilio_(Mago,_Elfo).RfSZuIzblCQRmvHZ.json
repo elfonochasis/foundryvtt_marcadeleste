@@ -1,0 +1,34 @@
+{
+ "_id": "RfSZuIzblCQRmvHZ",
+ "name": "Auxilio (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Para usar este conjuro, previamente el mago ha de elegir un objeto sobre el que invocar las fuerzas arcanas, un medallón, un anillo, una figura, etc. A partir del momento en que se lance el conjuro sobre el objeto, el mismo irradia magia y tiene la capacidad de teleportar al poseedor hasta la morada del mago que lo lanzó pronunciando la palabra de mando. Para que ocurra esto el mago entrega el objeto voluntariamente a una criatura en concreto revelándole la palabra de mando. El conjuro sólo funcionará si la palabra es pronunciada por la criatura a la que el mago entregó el objeto. Cuando se use, sólo será transportada la criatura y el equipo que lleve encima en ese momento, no pudiendo transportar a ninguna criatura adicional.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RfSZuIzblCQRmvHZ"
+}

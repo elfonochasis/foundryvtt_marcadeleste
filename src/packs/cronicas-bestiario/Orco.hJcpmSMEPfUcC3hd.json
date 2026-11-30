@@ -1,0 +1,100 @@
+{
+ "_id": "hJcpmSMEPfUcC3hd",
+ "name": "Orco",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/orc-head.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 5,
+  "count": "2-12",
+  "size": "Mediana",
+  "intelligence": "Baja",
+  "kind": "humanoide",
+  "special": "<p><b>Especial:</b> infravisión, sensibilidad a la luz</p><p>Si existe una criatura que especialmente haya hostigado a los asentamientos de humanos, elfos y enanos a lo largo de su historia, esta es sin duda el orco. Odiados por todos, los orcos son criaturas malignas de aspecto humanoide y horrible piel curtida. Se suelen agrupar formando pequeñas huestes que se dedican a asediar poblados para después robar y saquear todo lo que puedan. A veces se les puede ver en compañía de ogros, a los que engañan con facilidad con la falsa promesa de joyas y oro. Suelen actuar amparados por la noche, ya que detestan la luz solar. Un orco que pelee a la luz del día sufrirá un penalizador de -1 en todas sus tiradas de ataque. Los orcos respetan ante todo la fuerza bruta. Por eso, en algunas ocasiones aparece un líder capaz de reunir varias milicias de orcos bajo las órdenes. Dicho comandante tendrá 8 puntos de golpe. Cuando el líder de uno de estos ejércitos cae durante la batalla, la moral de los orcos desciende desde los 8 puntos habituales hasta los 6.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "aFu8ZYINdekt4dXA",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hJcpmSMEPfUcC3hd.aFu8ZYINdekt4dXA"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Orco",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!hJcpmSMEPfUcC3hd"
+}

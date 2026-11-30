@@ -1,0 +1,34 @@
+{
+ "_id": "t5LWkAVsiKYYMZ68",
+ "name": "Orden de Retirada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador ha de elegir un refugio de manera anticipada; este lugar ha de conocerlo muy bien y ha de designar un punto concreto de llegada. Una vez elegido, se lanza el conjuro que permanecerá activo hasta que el clérigo pronuncie la orden de retirada, momento en el que será transportado al refugio que eligió previamente. El clérigo puede transportar quince kilos extra por nivel de lanzador, estos kilos extra pueden ser cualquier cosa, incluyendo otra persona. Si el lanzador no se encontrará en el mismo plano de existencia que el refugio hay un 40% de probabilidades de que falle el conjuro.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!t5LWkAVsiKYYMZ68"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "LcXTRInrqDCpAwTa",
+ "name": "Visión Verdadera (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al receptor ver todo lo que hay a su alrededor tal y como es realmente: verá las puertas y compartimentos secretos, las trampas ocultas, los objetos o criaturas invisibles o polimorfadas de alguna manera, las ilusiones, etc. Ante sus ojos todo lo que hay se muestra tal y como es, incluso puede atravesar la oscuridad mágica. El alcance de la visión es de 20 metros. Los elfos llaman a este poderoso y útil conjuro Los ojos de Valion.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "10 minutos/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LcXTRInrqDCpAwTa"
+}

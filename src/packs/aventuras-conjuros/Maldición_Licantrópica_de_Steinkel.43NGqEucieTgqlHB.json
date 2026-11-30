@@ -1,0 +1,34 @@
+{
+ "_id": "43NGqEucieTgqlHB",
+ "name": "Maldición Licantrópica de Steinkel",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/angel-wings.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este poderoso conjuro, que emana de la negra fuente arcana de la nigromancia, es capaz de maldecir a una criatura humana o humanoide con la terrible infamia de la licantropía. Se dice que el propio Steinkel pergeñó este sortilegio en su laboratorio secreto del Valle Sagrado, aunque nadie sabe a ciencia cierta si fue él y no otro el responsable de esta maldición. Sea como fuere, la persona afectada tiene derecho a una tirada de salvación contra conjuros para evitar los malhadados efectos. Si la tirada no fuera exitosa, el individuo en cuestión quedaría maldito con la licantropía. Cada mes, el día antes, durante y después de la luna llena, siempre a la noche, el sujeto se convertiría en hombre lobo, afectado por una terrible sed de sangre y locura, que le obligaría a atacar y devorar seres humanos o humanoides. Aunque generalmente atacará a aquellas personas con las que tiene lazos afectivos o de amistad fuertes en su vida normal. Durante la transformación, su fuerza se incrementa a 19, ganando 3d10 puntos de vida; además podrá ver en la oscuridad como si estuviera dotado de infravisión, y sus otros sentidos, como el olfato y el oído, se incrementarán exponencialmente. Además, podrá realizar dos ataques con sus garras (1d8+2 de daño) y fauces (1d12+2 de daño), como si se tratara de un guerrero de nivel 10. En su forma de lobo, la criatura sólo podrá ser dañada con armas de plata o mágicas +1. La víctima no recordará nada de lo que suceda siendo hombre lobo. Este conjuro sólo puede ser revertido con un hechizo de Quitar maldición. ¡Ah!, un clérigo bueno no debería usar este conjuro alegremente, pues es pura nigromancia.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d8+2",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!43NGqEucieTgqlHB"
+}

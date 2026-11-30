@@ -1,0 +1,243 @@
+{
+ "_id": "v5Xfbv1g54G5UvQ6",
+ "name": "Armaduras y escudos mágicos (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Armadura o escudo mágico al azar del compendio.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "eNHznXTenVgccfP4",
+   "type": "document",
+   "name": "Armadura +1",
+   "text": "Armadura +1",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.2vwPURyH5vOfqpSM",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.eNHznXTenVgccfP4"
+  },
+  {
+   "_id": "c9NWCxgRkeypZVsm",
+   "type": "document",
+   "name": "Armadura +2",
+   "text": "Armadura +2",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.lnSs0cl72vpVw4fW",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.c9NWCxgRkeypZVsm"
+  },
+  {
+   "_id": "CxCgr7egMDLrw2di",
+   "type": "document",
+   "name": "Armadura +3",
+   "text": "Armadura +3",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.2sWkTLZ80nKNRfj1",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.CxCgr7egMDLrw2di"
+  },
+  {
+   "_id": "J1UJlFtBnphhWSC2",
+   "type": "document",
+   "name": "Armadura +4",
+   "text": "Armadura +4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.uWy2pn3RMsaHz8g7",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.J1UJlFtBnphhWSC2"
+  },
+  {
+   "_id": "PynUTMCafuFjdkSS",
+   "type": "document",
+   "name": "Armadura +5",
+   "text": "Armadura +5",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.DFQU86Zs0SuMHgec",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.PynUTMCafuFjdkSS"
+  },
+  {
+   "_id": "AasmeX7KeXDer76e",
+   "type": "document",
+   "name": "Escudo +1",
+   "text": "Escudo +1",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.wsmcu0d23RB55hDq",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.AasmeX7KeXDer76e"
+  },
+  {
+   "_id": "mghGlQLOQU8LiZJe",
+   "type": "document",
+   "name": "Escudo +2",
+   "text": "Escudo +2",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.F71map45nYaUIP0i",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.mghGlQLOQU8LiZJe"
+  },
+  {
+   "_id": "B0j4NGvff1ZW2q5s",
+   "type": "document",
+   "name": "Escudo +3",
+   "text": "Escudo +3",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.TRjK9CyeUbyXOAqb",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.B0j4NGvff1ZW2q5s"
+  },
+  {
+   "_id": "soDr9OY2fv7c1IjB",
+   "type": "document",
+   "name": "Escudo +4",
+   "text": "Escudo +4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.TXILVTfcSAVA35Q1",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.soDr9OY2fv7c1IjB"
+  },
+  {
+   "_id": "LnWjjntEzum4FuH4",
+   "type": "document",
+   "name": "Escudo +5",
+   "text": "Escudo +5",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.jMIDaOb3D9Mb3THu",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!v5Xfbv1g54G5UvQ6.LnWjjntEzum4FuH4"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!v5Xfbv1g54G5UvQ6"
+}

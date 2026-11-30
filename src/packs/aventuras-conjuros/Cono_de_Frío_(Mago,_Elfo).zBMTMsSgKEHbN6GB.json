@@ -1,0 +1,34 @@
+{
+ "_id": "zBMTMsSgKEHbN6GB",
+ "name": "Cono de Frío (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez desencadenado el efecto del conjuro se crea un cono de frío que comienza en la mano del lanzador, de 1,5 metros de largo por nivel del lanzador y 0,5 metros de diámetro por nivel del lanzador. Todas las criaturas que entren en contacto con el cono de frío sufren 1d6+1 puntos de golpe por nivel de lanzador. El daño es por frío, así las criaturas protegidas contra el frío sufrirán menos daño, y las criaturas de fuego sufrirán el doble de daño.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "(@details.level)d6+1",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zBMTMsSgKEHbN6GB"
+}

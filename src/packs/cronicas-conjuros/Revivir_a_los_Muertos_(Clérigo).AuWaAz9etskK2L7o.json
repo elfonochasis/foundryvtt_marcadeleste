@@ -1,0 +1,34 @@
+{
+ "_id": "AuWaAz9etskK2L7o",
+ "name": "Revivir a los Muertos (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador animar como muertos vivientes los cuerpos dentro de un área de 20 metros cuadrados, aunque la suma de los DG de las criaturas animadas no superará los 2 DG por nivel del lanzador. Dichas criaturas, dependiendo del estado de descomposición, se animarán como zombis o como esqueletos (en el bestiario de este manual disponemos de las características de ambas criaturas). Las criaturas animadas pasarán a estar controladas por el lanzador, que puede darles órdenes verbales sencillas, como que se queden en un lugar para protegerlo, atacando a cualquier criatura o especie en particular que entre en él, o que sigan al lanzador. Mediante múltiples usos de este conjuro no es posible acumular una fuerza controlada que supere en DG a 2 DG por nivel del lanzador. Si esto sucede, el lanzador debe liberar a las criaturas necesarias hasta llegar al límite. Los esqueletos o zombis animados que sean destruidos no se pueden volver a animar mediante este conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AuWaAz9etskK2L7o"
+}

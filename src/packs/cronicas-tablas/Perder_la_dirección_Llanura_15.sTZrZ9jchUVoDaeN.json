@@ -1,0 +1,67 @@
+{
+ "_id": "sTZrZ9jchUVoDaeN",
+ "name": "Perder la dirección: Llanura (15%)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Al inicio de cada día de viaje campo a través (sin sendero ni camino) el Narrador tira 1d100. Resultado de 1 a 15: el grupo pierde la orientación. [Crónicas, cap. 8 (Perder la dirección)]</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "8KkzCfY6mzPqn5hx",
+   "type": "text",
+   "name": "El grupo PIERDE la dirección.",
+   "text": "El grupo PIERDE la dirección.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 15,
+   "range": [
+    1,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!sTZrZ9jchUVoDaeN.8KkzCfY6mzPqn5hx"
+  },
+  {
+   "_id": "vfddXkImudyy5jyR",
+   "type": "text",
+   "name": "El grupo mantiene el rumbo.",
+   "text": "El grupo mantiene el rumbo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 85,
+   "range": [
+    16,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!sTZrZ9jchUVoDaeN.vfddXkImudyy5jyR"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!sTZrZ9jchUVoDaeN"
+}

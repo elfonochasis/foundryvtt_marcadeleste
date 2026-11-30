@@ -1,0 +1,30 @@
+{
+ "_id": "SCTRkReeUjw5olVL",
+ "name": "Guanteletes de Fuerza",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuero duro con remaches de metal. +2 a la FUE.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 4000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SCTRkReeUjw5olVL"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "ktDH8Z6fY0YYhZqt",
+ "name": "Enemigos favoritos (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>+1 por nivel al ataque contra goblinoides y gigantes (osgos, orcos, kobolds, goblins, hobgoblins, ogros, ettins, gigantes y trolls).</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ktDH8Z6fY0YYhZqt"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "lQ4ULBrf7Ub7zs7G",
+ "name": "Neutralizar Veneno (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el clérigo lanza este conjuro sobre una criatura envenenada consigue que ésta se vuelva inmune al veneno de manera permanente y repara los efectos que el veneno pudiera haberle causado. Si un personaje ha muerto debido al efecto de un veneno, este conjuro puede traerlo a la vida si no han transcurrido más de diez asaltos desde su muerte.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lQ4ULBrf7Ub7zs7G"
+}

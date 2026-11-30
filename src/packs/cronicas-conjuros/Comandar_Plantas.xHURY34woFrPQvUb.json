@@ -1,0 +1,34 @@
+{
+ "_id": "xHURY34woFrPQvUb",
+ "name": "Comandar Plantas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este poderoso hechizo permitirá al lanzador controlar todas las plantas y seres animados de tipo planta en un área de 15 metros de diámetro desde el punto elegido. La fuerza de este conjuro es tal que las plantas inanimadas dentro del área de efecto podrán moverse, en la dirección indicada por el conjurador, y llevar a cabo acciones sencillas, como, por ejemplo, bloquear el paso totalmente en el área afectada a toda criatura ajena al conjurador. En cualquier caso, el grado de comunicación será muy básico.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xHURY34woFrPQvUb"
+}

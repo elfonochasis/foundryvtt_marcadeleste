@@ -1,0 +1,30 @@
+{
+ "_id": "Sss3dRiPVjPJzEHZ",
+ "name": "Herramientas de ladrón",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/lockpicks.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Ganzúas, punzones, agujas, llaves maestras y demás útiles.</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 30.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Sss3dRiPVjPJzEHZ"
+}

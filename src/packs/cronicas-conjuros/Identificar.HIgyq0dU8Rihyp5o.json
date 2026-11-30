@@ -1,0 +1,34 @@
+{
+ "_id": "HIgyq0dU8Rihyp5o",
+ "name": "Identificar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro es de gran utilidad para los usuarios de la magia, pues sirve para identificar las propiedades de los objetos mágicos. Cada asalto que el conjuro se mantenga activo, el conjurador podrá descubrir uno de los poderes del objeto o artefacto en cuestión (incluyendo cómo activarlo y cuántas cargas quedan). El orden en el que son descubiertos los poderes del objeto se deja a discreción del Narrador. Debido a las emanaciones mágicas que son necesarias trastocar para identificar objetos mágicos, el lanzador perderá 1d4 puntos de CON por el esfuerzo. Una vez acabado el conjuro, el mago deberá descansar durante una hora, viendo su CON restaurada al final de dicho periodo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "1 metro",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HIgyq0dU8Rihyp5o"
+}

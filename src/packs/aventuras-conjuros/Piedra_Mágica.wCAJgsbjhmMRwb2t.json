@@ -1,0 +1,34 @@
+{
+ "_id": "wCAJgsbjhmMRwb2t",
+ "name": "Piedra Mágica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo afecta a tres piedras pequeñas del tamaño máximo de un proyectil de honda. Una vez encantadas, dichas piedras pueden ser lanzadas con la mano hasta un máximo de cincuenta metros y en un solo asalto. El aventurero realizará su ataque a distancia normal y en su turno lanzará las tres piedras que serán consideradas como armas +1 y causarán 1d4 puntos de golpe cada una, y doble de daño si se usan contra muertos vivientes. El efecto del conjuro se disipa cuando se lancen las piedras o si transcurre una hora sin que estas hayan sido lanzadas.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "1 hora",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wCAJgsbjhmMRwb2t"
+}

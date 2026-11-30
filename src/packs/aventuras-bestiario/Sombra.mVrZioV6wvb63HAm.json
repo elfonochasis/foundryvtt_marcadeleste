@@ -1,0 +1,107 @@
+{
+ "_id": "mVrZioV6wvb63HAm",
+ "name": "Sombra",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/shadow-follower.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G2",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "500 mo",
+  "alignment": "Caótico",
+  "xp": 35,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las sombras son seres incorpóreos que se arrastran por paredes y suelo, siendo capaces de adoptar una gran variedad de formas. Es muy difícil detectarlas, así que sorprenden a sus víctimas con facilidad. Durante un combate, siempre actuarán en primer lugar la mayoría de las ocasiones (1-5 en un d6). Cada vez que una sombra acierta contra su enemigo, además del daño que le ocasione normalmente, le reducirá la FUE en un punto. Esta debilidad durará ocho asaltos y si una criatura queda con sus puntos de FUE reducidos a cero, pasa a convertirse en una sombra inmediatamente. A las sombras sólo se les puede dañar con armas mágicas y son inmunes a los conjuros de Dormir y Hechizar monstruo. A pesar de su naturaleza, las sombras no son muertos vivientes, así que los clérigos no pueden expulsarlas ni comandarlas.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 7 [12], DG 2+2 (14 pg), ATQ 1 x toque (1d4 + especial), BA +2, MV 9, TS G2, ML 12, VT 500, AL Caótico, PX 35.</p>"
+ },
+ "items": [
+  {
+   "_id": "w1zU6fhkws6duFfz",
+   "name": "Toque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d4 + especial</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d4 + especial"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!mVrZioV6wvb63HAm.w1zU6fhkws6duFfz"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Sombra",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!mVrZioV6wvb63HAm"
+}

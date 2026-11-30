@@ -1,0 +1,34 @@
+{
+ "_id": "iGkhvSK2bFDlNEgR",
+ "name": "Rayo de Luna",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Un rayo plateado de pálida y pura luz lunar es proyectado desde la mano del lanzador para golpear a la víctima elegida. El sujeto afectado se ve envuelto en llamas fantasmales argénteas que causan un dolor abrasador, y debe realizar una tirada de salvación contra conjuros para no recibir 2d10 puntos de golpe o la mitad en caso de que la tirada de salvación resulte exitosa. Cualquier criatura afectada por la maldición de la licantropía sufrirá el doble de daño si es alcanzado por este conjuro. Una criatura que sufra la maldición de la licantropía y sea alcanzada por un rayo de luna, se transformará inmediatamente, sufriendo a la par el daño anteriormente descrito.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros + 10 metros/nivel",
+  "duration": "Instantáneo",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "2d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iGkhvSK2bFDlNEgR"
+}

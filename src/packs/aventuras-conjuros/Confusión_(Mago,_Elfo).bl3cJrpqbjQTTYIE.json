@@ -1,0 +1,34 @@
+{
+ "_id": "bl3cJrpqbjQTTYIE",
+ "name": "Confusión (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca un estado de confusión en 3d6 criaturas impidiendo que realicen acción alguna. En ocasiones excepcionales, a elección del Narrador, la criatura confusa puede decidir atacar a alguno de sus compañeros o enemigos, nunca así al lanzador.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "12 asaltos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bl3cJrpqbjQTTYIE"
+}

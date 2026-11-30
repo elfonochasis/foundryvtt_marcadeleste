@@ -1,0 +1,100 @@
+{
+ "_id": "op5ufZqcNwLUsDas",
+ "name": "Monstruo corrosivo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/slime.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 18,
+   "alt": ""
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "5",
+  "alignment": "Neutral (N)",
+  "xp": 140,
+  "count": "1-2",
+  "size": "Mediano",
+  "intelligence": "Media",
+  "kind": "aberración",
+  "special": "<p><b>Especial:</b> toque corrosivo, infravisión</p><p>El monstruo corrosivo es una especie de armadillo gigante que siente una especial atracción por el metal. Posee dos enormes antenas frontales con las que es capaz de corroer y deshacer armas, escudos y armaduras fabricadas con metal. Su ataque normalmente va dirigido contra el equipo del aventurero y cada vez que el monstruo acierta en uno de sus ataques, el jugador verá cómo su armadura, escudo o arma se deshace en segundos. Al monstruo corrosivo se le puede atacar con cualquier arma y, siempre que se tenga éxito en una tirada de ataque contra el monstruo, el arma no sufrirá ningún daño. Si, por el contrario, el ataque fallara, el jugador tiene un 50% de posibilidades de perder su arma. Las armas y armaduras mágicas no se ven afectadas por el ataque del monstruo corrosivo, aunque sí sus bonos y características, que tienen un 10% de posibilidades de resistir su ataque o perder una de sus propiedades. Así por ejemplo, un escudo +1 que sea golpeado por el monstruo corrosivo tiene un 10% de posibilidades de conservar su bonificador +1, pero si fallara el dado porcentual quedaría convertido en un escudo normal. Al siguiente ataque exitoso del monstruo, el escudo se desharía.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "YNt96AOBbmbOEfrJ",
+   "name": "Toque corrosivo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Toque corrosivo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!op5ufZqcNwLUsDas.YNt96AOBbmbOEfrJ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Monstruo corrosivo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!op5ufZqcNwLUsDas"
+}

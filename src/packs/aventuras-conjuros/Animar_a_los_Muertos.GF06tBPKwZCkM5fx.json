@@ -1,0 +1,34 @@
+{
+ "_id": "GF06tBPKwZCkM5fx",
+ "name": "Animar a los Muertos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro convierte los huesos o cadáveres de criaturas ya fallecidas en esqueletos y zombis no-muertos que obedecen las órdenes del clérigo. Los no-muertos seguirán al conjurador allá donde vaya, o pueden ser emplazados en una localización con la orden de atacar a todo aquel que entre en ella. Los esqueletos y zombis permanecen es este estado de no-muerte hasta que son destruidos mediante las armas o a través de la magia. El conjurador puede animar a un número de muertos vivientes igual a su nivel del lanzador. Por ejemplo, un clérigo de nivel 7 puede animar a 7 esqueletos (1 DG cada uno), pero sólo podrá hacerlo con 3 zombis (2 DG cada uno). Estas criaturas carecen de inteligencia y no conservan ninguna de las habilidades que tuvieran en vida. Es importante señalar, que la utilización de este conjuro por un clérigo de alineamiento legal podría enfurecer a su deidad, pues traer de nuevo a la vida a criaturas ya fallecidas se considera un acto impuro y del todo reprochable por la mayoría de credos religiosos.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GF06tBPKwZCkM5fx"
+}

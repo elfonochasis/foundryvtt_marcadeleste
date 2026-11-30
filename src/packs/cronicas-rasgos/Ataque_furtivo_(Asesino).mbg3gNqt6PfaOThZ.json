@@ -1,0 +1,25 @@
+{
+ "_id": "mbg3gNqt6PfaOThZ",
+ "name": "Ataque furtivo (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los asesinos son capaces de asestar rápidos y certeros ataques sobre objetivos desprevenidos. Un posible objetivo puede ser consciente de la presencia del asesino, pero si no espera ser atacado, nuestro aventurero podrá realizar un ataque furtivo sobre el mismo. La víctima no tendrá derecho a una tirada de iniciativa hasta el siguiente asalto. El asesino que lleve a cabo un ataque furtivo gozará de un bonificador +2 para atacar y de un +4 al daño que produzca si el ataque tiene éxito. Es posible efectuar ataques furtivos con armas a distancia siempre que la víctima se encuentre a menos de diez metros del asesino. Tal y como se indica en la descripción de la clase, esta habilidad se ve afectada negativamente si el asesino viste una armadura que no figure en su lista de armaduras permitidas.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mbg3gNqt6PfaOThZ"
+}

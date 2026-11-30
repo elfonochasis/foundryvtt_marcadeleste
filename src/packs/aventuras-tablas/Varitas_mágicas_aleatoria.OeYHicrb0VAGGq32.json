@@ -1,0 +1,111 @@
+{
+ "_id": "OeYHicrb0VAGGq32",
+ "name": "Varitas mágicas (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Varita mágica al azar del compendio.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "HgMGPzj93wcRaBwZ",
+   "type": "document",
+   "name": "Varita de Inmovilizar Persona",
+   "text": "Varita de Inmovilizar Persona",
+   "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.dn331lzAave9eIEJ",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!OeYHicrb0VAGGq32.HgMGPzj93wcRaBwZ"
+  },
+  {
+   "_id": "BPexzBn0CKudZ4B9",
+   "type": "document",
+   "name": "Varita de Proyectiles Mágicos",
+   "text": "Varita de Proyectiles Mágicos",
+   "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.TFDaoAoWiud6LwB6",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!OeYHicrb0VAGGq32.BPexzBn0CKudZ4B9"
+  },
+  {
+   "_id": "S58Nv7WUrsad0VGk",
+   "type": "document",
+   "name": "Varita de Rayo Relampagueante",
+   "text": "Varita de Rayo Relampagueante",
+   "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.8XkPWwoTdwOOtK5t",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!OeYHicrb0VAGGq32.S58Nv7WUrsad0VGk"
+  },
+  {
+   "_id": "AbGcn8QA4ffXrI2i",
+   "type": "document",
+   "name": "Varita de Curación",
+   "text": "Varita de Curación",
+   "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.TjddUeBlGSLtAtYa",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!OeYHicrb0VAGGq32.AbGcn8QA4ffXrI2i"
+  }
+ ],
+ "formula": "1d4",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!OeYHicrb0VAGGq32"
+}

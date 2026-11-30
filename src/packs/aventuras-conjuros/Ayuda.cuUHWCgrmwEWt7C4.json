@@ -1,0 +1,34 @@
+{
+ "_id": "cuUHWCgrmwEWt7C4",
+ "name": "Ayuda",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro otorga al receptor un +1 en las tiradas de ataque y daño y 1d8 puntos de golpe adicionales durante la duración del conjuro, si estos puntos de golpe no han sido perdidos en un combate o similar, se disipan al finalizar el conjuro.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 asalto + 1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cuUHWCgrmwEWt7C4"
+}

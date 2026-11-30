@@ -1,0 +1,30 @@
+{
+ "_id": "xPzBRCeTs9JDaBEN",
+ "name": "Perro guardián",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Puede cargar hasta con 15 kilos (VE 5)</p>",
+  "quantity": 1,
+  "weight": 0.0,
+  "ve": 0,
+  "cost": 25.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xPzBRCeTs9JDaBEN"
+}

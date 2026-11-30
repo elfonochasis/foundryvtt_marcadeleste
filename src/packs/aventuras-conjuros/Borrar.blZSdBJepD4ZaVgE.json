@@ -1,0 +1,34 @@
+{
+ "_id": "blZSdBJepD4ZaVgE",
+ "name": "Borrar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador, gracias a este conjuro, puede borrar todo tipo de escritura normal y mágica, ya sea en un libro, pergamino, runas, etc. La escritura no mágica será borrada siempre. En lo tocante a la escritura mágica, ésta tiene un 30% de probabilidades más un 5% por nivel de lanzador de ser borrada, hasta un máximo de 90% de posibilidades.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!blZSdBJepD4ZaVgE"
+}

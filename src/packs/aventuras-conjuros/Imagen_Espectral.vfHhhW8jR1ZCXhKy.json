@@ -1,0 +1,34 @@
+{
+ "_id": "vfHhhW8jR1ZCXhKy",
+ "name": "Imagen Espectral",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea en la mente del objetivo la imagen fantasmal de su enemigo más temido, haciendo que se enfrente en combate al mismo. Este combate se produce en un solo asalto, aunque en la mente de la criatura tendrá la duración de un combate normal. Las criatura afectada por el conjuro, deben de estar en el campo de visión del lanzador y tiene que ser capaz de oír su voz, una vez lanzado el conjuro la criatura tiene derecho a una tirada de salvación contra conjuros, si la supera quedará paralizada por el miedo durante 1d4 asaltos. Pero si la falla, creerá en la ilusión y se verá inmersa en un combate a muerte contra su némesis, la criatura que más teme. Si gana el combate en el asalto siguiente podrá actuar de manera normal, si por el contrario pierde el combate, morirá. Si el combate dura más de diez asaltos, la criatura tiene derecho a una nueva tirada de salvación para darse cuenta de la ilusión, si la supera su némesis desaparecerá y quedará paralizado por el miedo 1d4 asaltos, si la falla continuará el combate hasta la muerte de uno de los oponentes.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Concentración",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vfHhhW8jR1ZCXhKy"
+}

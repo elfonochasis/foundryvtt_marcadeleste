@@ -1,0 +1,25 @@
+{
+ "_id": "b9L1B8Yz7GEQTBG3",
+ "name": "Rastreador nato (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los bárbaros disfrutan de una capacidad natural para sobrevivir en entornos que otros humanos más civilizados no soportarían. Mediante esta habilidad pueden:</p><p>•\t Proveerse de alimento, agua y refugio, siempre que haya en las cercanías recursos disponibles. El bárbaro obtiene estos beneficios sin la necesidad de una tirada de característica, aunque tendrá que invertir 1d6 + 2 horas dedicadas a la caza, el forrajeo o la construcción de un refugio. Lo obtenido solamente sirve para proveer al bárbaro, a nadie más. naturales, siempre que los materiales necesarios estén disponibles. ro debe encontrarse a cielo abierto para poder hacerlo. natural sin la necesidad de realizar tiradas de característica, como por ejemplo un acantilado rocoso.</p><p>Tanto al trepar como al nadar, el bárbaro se desplaza a la mitad de su movimiento normal. Un bárbaro no puede escalar o nadar si viste una armadura que pese más de 12 kilos, y debe dejar de lado cualquier otro objeto que pese más de 10 kilos o que sea especialmente voluminoso.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!b9L1B8Yz7GEQTBG3"
+}

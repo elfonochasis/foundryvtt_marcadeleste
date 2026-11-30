@@ -1,0 +1,34 @@
+{
+ "_id": "JydgB0OXVtLxUDKk",
+ "name": "Proyección Astral (Clérigo, Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este poderoso conjuro, el lanzador puede crear una proyección astral de su yo, incluyendo todo su equipo, que le permitirá viajar al plano astral y a otros planos conectados por tiempo indefinido. Adicionalmente, el conjurador podrá viajar junto a las proyecciones astrales de otros compañeros, sumando una criatura adicional por cada dos niveles que posea. Los cuerpos del lanzador y sus posibles acompañantes quedarán en un estado de estasis temporal o animación suspendida. Mientras viajen por el plano astral o cualquier otro plano, permanecerán conectados a su cuerpo físico por un cordón plateado. Si el cordón se corta, el viajero morirá tanto en su versión astral como física, si bien hay muy pocas cosas capaces de romper dicho cordón...</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "30 min",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JydgB0OXVtLxUDKk"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "B4XSlD7tLiOrtBUL",
+ "name": "Espantar (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo hace que las criaturas con menos de 6 dados de golpe/niveles hagan una tirada de salvación de CAR o se vean abrumadas por una ola de terror. El éxito permite al objetivo controlar su miedo y reaccionar normalmente, mientras que el fracaso hace que huya presa del pánico. Si está acorralado y se ve obligado a hacerlo, el blanco luchará, pero con una penalización de -1 a los ataques y al daño. Los monstruos con más de 6 dados de golpe/niveles son inmunes a este conjuro. Los clérigos, elfos, muertos vivientes y las criaturas extraplanares también son inmunes.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!B4XSlD7tLiOrtBUL"
+}

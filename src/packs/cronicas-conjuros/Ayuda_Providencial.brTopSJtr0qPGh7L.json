@@ -1,0 +1,34 @@
+{
+ "_id": "brTopSJtr0qPGh7L",
+ "name": "Ayuda Providencial",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador invoca la imagen de una criatura humanoide que sostiene en sus manos exactamente lo que necesita el conjurador. Si el lanzador está en un pozo, la ilusión aparece con una escala de cuerda. Si el lanzador está herido, la ilusión aparece con ungüentos que curan hasta dos PG. Si el lanzador lucha por su vida, la ilusión aparece con un escudo y actúa como otro objetivo contra el que combatir. Aunque en situaciones como esta última, los enemigos tienen derecho a una tirada de salvación de INT para darse cuenta del engaño. Este conjuro no puede crear objetos mágicos.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "60 metros",
+  "duration": "1 min/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!brTopSJtr0qPGh7L"
+}

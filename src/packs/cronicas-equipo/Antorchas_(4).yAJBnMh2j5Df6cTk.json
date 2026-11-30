@@ -1,0 +1,34 @@
+{
+ "_id": "yAJBnMh2j5Df6cTk",
+ "name": "Antorchas (4)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/torch.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Ilumina 10 m de radio durante 1 hora. Como arma causa 1d4.</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 1,
+  "cost": 0.2,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 4,
+   "max": 4
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yAJBnMh2j5Df6cTk"
+}

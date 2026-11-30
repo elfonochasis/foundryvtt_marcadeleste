@@ -1,0 +1,34 @@
+{
+ "_id": "iLcNvzhNZHkhmWMe",
+ "name": "Locura de Takhsi",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el lanzador invoca este poder y toca al individuo seleccionado, éste entrará en un estado de frenesí y atacará como un loco sin atender a su propia seguridad. Esta “locura” concede un bonificador de +2 al ataque y al daño, además otorga 10 puntos de golpe + 1 adicional por nivel de lanzador. Estos puntos de golpe adicionales se disipan una vez expirado el conjuro aunque la criatura no haya sufrido daño durante el combate. La criatura, en su afán por atacar, no tendrá en cuenta su defensa y sufrirá un penalizador de 2 a la CA y perderá también su bonificador por destreza a la armadura, si lo tuviera.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Criatura tocada",
+  "duration": "1 asalto + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iLcNvzhNZHkhmWMe"
+}

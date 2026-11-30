@@ -1,0 +1,25 @@
+{
+ "_id": "wyCy8h4yOdCKciAr",
+ "name": "Instinto de supervivencia (Semiorco)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>+1 a la CA siempre que no vistan una armadura (se combina con escudos, anillos mágicos, túnicas y objetos que no sean armadura convencional).</p>",
+  "source": "Especie: Semiorco",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wyCy8h4yOdCKciAr"
+}

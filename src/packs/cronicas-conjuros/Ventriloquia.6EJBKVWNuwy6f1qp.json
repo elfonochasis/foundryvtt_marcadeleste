@@ -1,0 +1,34 @@
+{
+ "_id": "6EJBKVWNuwy6f1qp",
+ "name": "Ventriloquia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador puede hacer que su voz (o cualquier sonido que el lanzador pueda emitir vocalmente) parezca provenir desde algún otro lugar. El lanzador puede hablar en cualquier idioma que conozca. Cualquiera que escuche la voz y tenga éxito en una tirada de salvación de INT sabrá que el sonido es una ilusión, aunque lo seguirá escuchando.</p><p><b>Componentes:</b> V, S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "3 asaltos",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6EJBKVWNuwy6f1qp"
+}

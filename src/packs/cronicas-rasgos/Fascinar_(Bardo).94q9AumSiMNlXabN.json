@@ -1,0 +1,25 @@
+{
+ "_id": "94q9AumSiMNlXabN",
+ "name": "Fascinar (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a su gran carisma y talento artístico, a partir de nivel 4 los bardos pueden fascinar a una persona o monstruo. Para caer fascinada, la criatura tiene que ver y escuchar al bardo, y viceversa. Cualquier distracción, como un combate, penalizará el éxito de la habilidad. Los bardos podrán emplear esta habilidad hasta tres veces al día, manteniendo sus efectos un número de asaltos igual a su nivel de bardo. La víctima tendrá derecho a una tirada de salvación de carisma (CAR) para evitar los efectos de esta habilidad. Si la tirada falla, la criatura tomará asiento y escuchará, arrobada y en calma, la canción o relato del bardo. Mientras utilice esta habilidad, el bardo debe mantener la concentración, como si estuviera lanzado un hechizo. Mientras la víctima se mantenga en estado de fascinación, sufrirá un penalizador de -4 a sus tiradas de salvación y de -5 a su armadura. Aunque cualquier amenaza evidente que se le presente, como alguien desenvainando su espada o lanzando un conjuro, romperá el encantamiento. Si la criatura tiene éxito en su tirada de salvación, el bardo no podrá intentar fascinarla de nuevo hasta transcurridas 24 horas.</p><p>Según el poder del bardo se acrecienta, la potencia del encantamiento se fortalece, permitiendo a nuestro aventurero sugestionar a su víctima. A nivel 5 el bardo podrá hechizar a una persona previamente fascinada, con efectos similares al hechizo del mismo nombre de magia arcana, gracias a un uso exitoso de la habilidad. A nivel 8 el bardo podrá sugestionar a una persona ya fascinada como si le hubiera lanzado el hechizo de sugestión. A nivel 12, el bardo podrá causar el efecto de un conjuro de antipatía/simpatía en un sujeto fascinado. Y a nivel 18, el bardo podrá aplicar los efectos de un conjuro de sugestión de masas en varias criaturas fascinadas previamente. En cada caso, las criaturas tendrán derecho a una tirada de salvación. De igual modo, según avanzamos de nivel con nuestro bardo, el número de criaturas que se verán afectadas por esta habilidad se incrementa. Un bardo podrá fascinar a un número de individuos iguales a su nivel -2, así, por ejemplo, un bardo de nivel 6 podrá fascinar a 4 criaturas.</p>",
+  "source": "Clase: Bardo",
+  "level": 4
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!94q9AumSiMNlXabN"
+}

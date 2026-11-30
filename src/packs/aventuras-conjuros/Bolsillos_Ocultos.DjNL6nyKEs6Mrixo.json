@@ -1,0 +1,34 @@
+{
+ "_id": "DjNL6nyKEs6Mrixo",
+ "name": "Bolsillos Ocultos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador ha de elegir una prenda en la que, una vez lanzado el conjuro, podrá guardar en ella muchas más cosas de las que normalmente entrarían, quedando ocultas de esta manera. El conjuro crea unos bolsillos extradimensionales en la prenda que sólo el lanzador puede ver. En total podrá crear cinco bolsillos, en los que se pueden guardar hasta diez kilos de peso en cada uno. Además el lanzador puede decidir el tamaño de cada uno de estos bolsillos, siendo el volumen total de cinco metros cúbicos, pudiendo también decidir crear menos bolsillos. Si este conjuro se acaba o es disipado mágicamente, todos los objetos que haya en el interior de los bolsillos en ese momento caerán automáticamente alrededor del portador de la prenda.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "12 horas + 1 hora/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DjNL6nyKEs6Mrixo"
+}

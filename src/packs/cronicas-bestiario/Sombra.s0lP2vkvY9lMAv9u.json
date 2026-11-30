@@ -1,0 +1,100 @@
+{
+ "_id": "s0lP2vkvY9lMAv9u",
+ "name": "Sombra",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/shadow-follower.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 3,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 20,
+   "max": 20
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 12 metros volando",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 12,
+  "treasure": "3",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 75,
+  "count": "1-4",
+  "size": "Media",
+  "intelligence": "Baja",
+  "kind": "muerto viviente",
+  "special": "<p><b>Especial:</b> drenar fuerza, infravisión, ocultarse en las som-bras, incorpóreo, crear sombra</p><p>Las sombras son seres incorpóreos que se arrastran por paredes y suelos, siendo capaces de adoptar una gran variedad de formas, pudiendo atravesar muros y paredes a voluntad. Es muy difícil detectarlas, pues se ocultan con gran facilidad en la penumbra (en las sombras resultan virtualmente indetectables, como si se tratase de seres invisibles), así que siempre sorprenden a sus víctimas, tal y como se explica en el capítulo sobre el combate. Cada vez que una sombra acierta contra su enemigo, además del daño que ocasiona por el toque, reduce la FUE de la víctima en 1 punto. Cada punto absorbido de esta manera se recupera tras 8 asaltos. Si una criatura ve sus puntos de FUE reducidos a cero, pasa a convertirse en una sombra inmediatamente. A las sombras solo se las puede dañar con armas mágicas y son inmunes a los conjuros de dormir y hechizar monstruo.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "iI2Y9paU2JpSKBnh",
+   "name": "Toque helado",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Toque helado</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!s0lP2vkvY9lMAv9u.iI2Y9paU2JpSKBnh"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Sombra",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!s0lP2vkvY9lMAv9u"
+}

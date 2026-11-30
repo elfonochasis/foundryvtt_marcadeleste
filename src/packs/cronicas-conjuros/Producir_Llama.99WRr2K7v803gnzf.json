@@ -1,0 +1,34 @@
+{
+ "_id": "99WRr2K7v803gnzf",
+ "name": "Producir Llama",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al lanzar este hechizo, una llama brillante, del tamaño de una antorcha, aparece en la mano del lanzador. La llama no dañará al lanzador, pero es real y puede prender en materiales combustibles que entren en contacto con ella. La llama se puede utilizar para atacar, en cuyo caso el lanzador debe tocar al blanco para causarle 1d4 puntos de daño más 1 punto adicional por cada dos niveles del lanzador. La llama también se puede lanzar hasta 15 metros, pudiendo prender sobre cualquier material combustible en el punto de impacto y causando el mismo daño que un ataque de toque si el blanco es una criatura. Cualquier acción de ataque con éxito hace que el conjuro termine de inmediato.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!99WRr2K7v803gnzf"
+}

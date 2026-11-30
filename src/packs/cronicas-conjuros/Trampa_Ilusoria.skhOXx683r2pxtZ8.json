@@ -1,0 +1,34 @@
+{
+ "_id": "skhOXx683r2pxtZ8",
+ "name": "Trampa Ilusoria",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador cubre un objeto con un velo mágico, haciendo que parezca contener una trampa. Cualquier criatura que busque trampas mediante medios mundanos, la percibirá como tal. Si dicha criatura es de nivel igual o superior al del lanzador, tendrá derecho a una tirada de salvación de INT para darse cuenta del engaño. Cualquier intento de desactivar o disparar la trampa termina con la ilusión. Los conjuros de detectar trampas no indicarán la existencia de ninguna trampa. El objeto afectado no puede superar los 8 metros cúbicos de tamaño.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 min/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!skhOXx683r2pxtZ8"
+}

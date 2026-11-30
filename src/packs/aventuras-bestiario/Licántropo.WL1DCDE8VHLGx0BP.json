@@ -1,0 +1,144 @@
+{
+ "_id": "WL1DCDE8VHLGx0BP",
+ "name": "Licántropo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/wolf-howl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 26,
+   "max": 26
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1.100 mo",
+  "alignment": "Caótico",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los licántropos son humanos que han sido maldecidos por una terrible enfermedad que los convierte en bestias salvajes, normalmente lobos, aunque se conocen casos de hombres-rata, hombres-oso, etc. Cuando este mal les afecta, adoptan las aptitudes propias de estos animales y se convierten en monstruosos seres en una atroz mezcla mitad humana, mitad 1-5 Esqueleto (1d20) 6-9 Zombi (1d20) 10-12 Necrófago (1d10) 13-15 Sombra (1d10) 16-17 Momia (1d4) 18 Fantasma (1d4) 19 Vampiro (1d6) 20 Ojo tirano no muerto Los liches han perfeccionado la manera definitiva de no ser destruidos. En secreto descargan toda su fuerza vital en un artefacto mágico, llamado filacteria, que puede ser desde un medallón, hasta una piedra preciosa o cualquier objeto que almacene el espíritu del liche. En caso de que éste muera, su alma regresa a la filacteria y el liche vuelve a materializarse transcurridos 1d100 días. La única manera de acabar definitivamente con un liche es encontrando y destruyendo su filacteria. Por ese motivo, los liches nunca guardan su filacteria en el mismo lugar donde habitan, sino que la ocultan lejos, en lugares secretos y bien protegidos. En la siguiente tabla se muestran unos ejemplos de liches en base a su nivel de experiencia: 21 9d6 + 12 10.500 22 9d6 + 13 11.750 23 9d6 + 14 13.000 24 9d6 + 15 14.250 25 9d6 + 16 15.500 26 9d6 + 17 16.750 27 9d6 + 18 18.000 28 9d6 + 19 19.250 29 9d6 + 20 20.500 30 9d6 + 21 21.750 31 9d6 + 22 23.000 32 9d6 + 23 24.250 33 9d6 + 24 25.500 34 9d6 + 25 26.750 35 9d6 + 26 28.000</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 4 (26 pg), ATQ 1 x mordedura (1d10) o zarpazo (1d8), BA +3, MV 18, TS G4, ML 8, VT 1.100 mo, AL Caótico, PX 125.</p>"
+ },
+ "items": [
+  {
+   "_id": "ud8f9ssBrwc5oVkR",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!WL1DCDE8VHLGx0BP.ud8f9ssBrwc5oVkR"
+  },
+  {
+   "_id": "ssW0TtbFwquHPe3a",
+   "name": "Zarpazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Zarpazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!WL1DCDE8VHLGx0BP.ssW0TtbFwquHPe3a"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Licántropo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!WL1DCDE8VHLGx0BP"
+}

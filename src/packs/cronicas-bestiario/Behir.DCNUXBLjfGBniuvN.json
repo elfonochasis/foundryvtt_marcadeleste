@@ -1,0 +1,174 @@
+{
+ "_id": "DCNUXBLjfGBniuvN",
+ "name": "Behir",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/sea-serpent.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 9,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros (5 metros escalando)",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "9",
+  "alignment": "Neutral maligno (NM)",
+  "xp": 2600,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Baja",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> arma de aliento, constricción, presa mejorada, engullir entero, infravisión, inmunidad a la electricidad</p><p>El behir es una monstruosidad legendaria por su voracidad, disponiendo de seis pares de patas repartidas en un cuerpo serpentino y musculoso, cubierto de escamas duras como el acero de color azul brillante. Son muy raros, pero terriblemente peligrosos, en parte debido a su capacidad para proyectar un rayo de energía eléctrica desde sus fauces abiertas, capaz de achicharrar a sus presas. Adicionalmente, los behires son excelentes escaladores y dado el número y fortaleza de sus extremidades, no perderán nunca el equilibrio. Los behires cuentan con un amplio repertorio de habilidades especiales: Arma de aliento: el behir puede lanzar un haz eléctrico puro desde su boca, hasta unos seis metros de distancia, capaz de causar 9d6 puntos de daño. Puede emplear este ataque tres veces al día, con un intervalo de 10 asaltos entre cada uso. Cualquier criatura en la línea del rayo puede realizar una tirada de salvación de DES para reducir el daño a la mitad. Presa mejorada: una vez que el behir tiene éxito en una tirada de golpetazo o coletazo, puede decidir apresar a su víctima. Esta deberá realizar una tirada de salvación de FUE para evitar quedar inmovilizada y sufrir un ataque de constricción. El behir solo puede mantener a una criatura apresada. Constricción: cuando el behir consigue golpear con éxito a una adversario con su cola logrando apresar a su víctima, puede intentar aplastarla al asalto siguiente con su ataque de constricción, sufriendo 2d12 puntos de daño por aplastamiento por cada asalto que la víctima permanezca apresada. Engullir entero: si el behir, en su ataque de dentellada consigue un 20 natural en el dado, puede engullir entera a su víctima, siempre que esta sea de tamaño mediano o pequeño. En tal caso, los ácidos estomacales del behir comenzarán de inmediato a digerir a la pobre víctima provocando 4d6 puntos de daño cada asalto posterior. Una víctima que disponga de un arma de filo, puede intentar abrirse paso hacia el exterior desde el estómago de la criatura, realizando ataques con un penalizador a su BA de -3. Los puntos de golpe del behir deben verse reducidos a 0 o menos para que la víctima consiga escapar.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "gEyn3Bz7lVsVHRPu",
+   "name": "Dentellada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Dentellada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!DCNUXBLjfGBniuvN.gEyn3Bz7lVsVHRPu"
+  },
+  {
+   "_id": "asgsUdNPifrlmfec",
+   "name": "Coletazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Coletazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!DCNUXBLjfGBniuvN.asgsUdNPifrlmfec"
+  },
+  {
+   "_id": "OyQp4e0uOEXC8gtR",
+   "name": "Golpetazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×6 por asalto; 1d6 cada uno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×6 por asalto; 1d6 cada uno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!DCNUXBLjfGBniuvN.OyQp4e0uOEXC8gtR"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Behir",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!DCNUXBLjfGBniuvN"
+}

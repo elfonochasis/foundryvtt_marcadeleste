@@ -1,0 +1,34 @@
+{
+ "_id": "uerCbPo2IFGls7E6",
+ "name": "Símbolo Divino",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo puede inscribir un símbolo resplandeciente sobre una superficie, objeto e incluso el aire. Cualquier criatura que contemple el símbolo a una distancia inferior a los diez metros debe realizar una tirada de salvación contra conjuros para no sufrir los efectos del símbolo. Existen diferentes tipos de símbolos. El lanzador decide en el momento de lanzar el conjuro que tipo de símbolo quiere inscribir de entre los siguientes: Dolor: Aquellas criaturas que no superen la tirada de salvación sufren un tremendo dolor que les causa una pérdida de dos puntos en su DES y un penalizador de -4 en sus tiradas de ataque durante 2d10 asaltos. Impotencia: Aquellos que no superan la tirada se sienten derrotados y se rinden o huyen del lugar sin luchar durante 3d4 asaltos. Persuasión: Las criaturas que no superan la tirada de salvación se vuelven amigables con el lanzador durante 1d20 asaltos.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 turno/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uerCbPo2IFGls7E6"
+}

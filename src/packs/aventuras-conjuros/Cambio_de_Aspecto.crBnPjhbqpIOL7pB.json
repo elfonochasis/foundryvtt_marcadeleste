@@ -1,0 +1,34 @@
+{
+ "_id": "crBnPjhbqpIOL7pB",
+ "name": "Cambio de Aspecto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro, el mago puede alterar su aspecto, en forma y apariencia, los cambios incluyen toda la ropa y el equipo que el lanzador lleve puesto en ese momento. El cambio está limitado al 50% del tamaño del lanzador, y se puede transformar en cualquier criatura bípeda que conozca, pero nunca podrá transformarse en una criatura que no haya visto. Esta transformación no concede las características de la nueva forma adoptada y se mantienen la CA y las tiradas de ataque y salvación. Además, si la criatura no tiene manos, el mago no podrá lanzar hechizos debido a que no podrá ejecutar con las manos los movimientos necesarios para desencadenar la magia. Las únicas cualidades físicas de la criatura elegida de las que el mago se puede beneficiar, además de su aspecto, son las alas, que le permitirían volar a ½ del índice de movimiento de la criatura; y las branquias, que le permitirían respirar bajo el agua. El lanzador puede elegir terminar con el conjuro, antes de que este expire, y volver a su aspecto normal en cualquier momento.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "1d4 horas + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!crBnPjhbqpIOL7pB"
+}

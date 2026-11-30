@@ -1,0 +1,34 @@
+{
+ "_id": "E7Mm7n0r4ipU3Fgb",
+ "name": "Poción de Invisibilidad",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/bubbling-flask.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Como el conjuro Invisibilidad. Las pociones funcionan igual que el conjuro del mismo nombre una vez bebidas por completo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 300,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!E7Mm7n0r4ipU3Fgb"
+}

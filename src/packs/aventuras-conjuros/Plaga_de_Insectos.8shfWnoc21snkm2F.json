@@ -1,0 +1,34 @@
+{
+ "_id": "8shfWnoc21snkm2F",
+ "name": "Plaga de Insectos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro logra que una multitud de insectos se reúnan en una densa nube, en el punto que designe el lanzador. Para que el conjuro funcione es necesario que en el entorno haya presencia de insectos. Los bichos hacen que la visión quede limitada a tres metros en el área de efecto del sortilegio, que es igual a cincuenta metros de diámetro por veinte metros de alto. Las criaturas dentro de la nube con dos DG o menos huirán despavoridas. El lanzador debe concentrarse para no perder el control de la plaga. Si el lanzador es atacado o la plaga traspasa el límite de alcance del conjuro, la misma se disipará.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "150 metros",
+  "duration": "1 día",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8shfWnoc21snkm2F"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "VT3kq0rRMWxnUIof",
+ "name": "Convocar Monstruos IV",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjuro funciona igual que Convocar monstruos I, con la diferencia que llama 1d6 monstruos de 4 dados de golpe.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "60 metros",
+  "duration": "5 asaltos + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VT3kq0rRMWxnUIof"
+}

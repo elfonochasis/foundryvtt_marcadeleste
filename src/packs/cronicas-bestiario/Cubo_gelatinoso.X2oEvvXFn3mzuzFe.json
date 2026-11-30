@@ -1,0 +1,100 @@
+{
+ "_id": "X2oEvvXFn3mzuzFe",
+ "name": "Cubo gelatinoso",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/slime.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 4,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 3,
+   "alt": ""
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "5",
+  "alignment": "Neutral (N)",
+  "xp": 180,
+  "count": "1",
+  "size": "Grande",
+  "intelligence": "Ninguna",
+  "kind": "mucílago",
+  "special": "<p><b>Especial:</b> ácido, ataque paralizador, inmunidad al frío y a la electricidad.</p><p>Los cubos gelatinosos son masas enormes compuestas de un extraño líquido pegajoso, normalmente en forma de cubo, que se arrastran por los oscuros pasadizos de las cavernas sorprendiendo a sus posibles víctimas, a las cuales atrapa encerrándolas en su estructura gelatinosa donde las disuelve y devora. Atacará a cualquier criatura viva con la que tropiece, golpeando a sus adversarios y provocando 1d6 de daño adicional por ácido. Simplemente rozándola o acertando en su ataque, la infortunada víctima quedará inmovilizada si no logra superar con éxito una tirada de salvación de CON. La parálisis suele durar 2d4 asaltos y solo puede revertirse antes de tiempo mediante la magia. Una criatura paralizada será engullida automáticamente por la masa gelatinosa en el siguiente asalto, sin necesidad de tirada de ataque, y comenzará a sufrir 1d6 puntos de daño por ácido cada asalto posterior. El cubo gelatinoso es inmune a las armas y hechizos que causen frío o lancen rayos. El ácido del cubo gelatinoso no es suficientemente potente para corroer ni metales ni gemas. La tela, el papel, la madera y otros materiales a discreción del Narrador sí pueden verse afectados.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ur94Ex3zKrQQKryV",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>1d4) más ácido (1d6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d4) más ácido (1d6"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!X2oEvvXFn3mzuzFe.ur94Ex3zKrQQKryV"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cubo gelatinoso",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!X2oEvvXFn3mzuzFe"
+}

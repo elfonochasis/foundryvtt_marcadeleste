@@ -1,0 +1,34 @@
+{
+ "_id": "RbnQ2QceTa5u6Eov",
+ "name": "Invisibilidad Mejorada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El blanco de este conjuro y todo su equipo se vuelven invisibles ante todas las formas de visión natural, incluidas la infravisión y la visión en la oscuridad. A diferencia de otras formas de invisibilidad, la invisibilidad mejorada permite al blanco atacar, lanzar hechizos o usar objetos mágicos sin hacerse visible. Los objetos abandonados por el blanco se volverán visibles, mientras que cualquier objeto recogido se volverá invisible. La luz emitida nunca se vuelve invisible, aunque su fuente si lo sea (como un farol sostenido por el blanco). Los objetos especialmente largos, que se extiendan más allá de 3 metros del cuerpo del blanco, se vuelven visibles. En cualquier caso, el blanco sigue haciendo ruido y dejando rastros, como por ejemplo unas pisadas en el barro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 min",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RbnQ2QceTa5u6Eov"
+}

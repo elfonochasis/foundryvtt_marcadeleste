@@ -1,0 +1,34 @@
+{
+ "_id": "1QlTVEZlo80zmmvu",
+ "name": "Púas/abrojos (12 piezas)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/spikes.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Púas/abrojos (12 piezas)</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 1.0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 12,
+   "max": 12
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1QlTVEZlo80zmmvu"
+}

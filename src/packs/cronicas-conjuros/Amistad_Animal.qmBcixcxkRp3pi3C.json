@@ -1,0 +1,34 @@
+{
+ "_id": "qmBcixcxkRp3pi3C",
+ "name": "Amistad Animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este conjuro, el lanzador puede ganarse la amistad de un animal. La amistad del animal será natural y no de naturaleza mágica, y perdurará en el tiempo. Sin embargo, el animal tiene derecho a una tirada de salvación de CAR para evitar los efectos del hechizo. El conjurador podrá enseñar de 3 a 6 trucos al animal, a discreción del Narrador. Con todo, el animal seguirá siendo un animal, y no ganará en inteligencia tras ser afectado por este sortilegio. No obstante, defenderá al lanzador ante el ataque de otros animales.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 min",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "CAR niega",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qmBcixcxkRp3pi3C"
+}

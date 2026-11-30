@@ -1,0 +1,37 @@
+{
+ "_id": "Of0kD3xZkZYAicVo",
+ "name": "Espada a dos manos",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/two-handed-sword.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Dos manos</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 5,
+  "cost": 15.0,
+  "damage": "2d6",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Dos manos"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Of0kD3xZkZYAicVo"
+}

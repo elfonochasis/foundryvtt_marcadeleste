@@ -1,0 +1,34 @@
+{
+ "_id": "wg9dRtZinNTdEmNN",
+ "name": "Sordera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador selecciona un objetivo dentro del alcance del conjuro, la víctima ha de realizar una tirada de salvación contra conjuros o quedará sorda hasta que el lanzador lo decida o lancen sobre el objetivo un conjuro de Curar enfermedad o Disipar magia. Una criatura sorda tiene un penalizador de -1 en su categoría de armadura y sus tiradas de sorpresa. Además cualquier lanzador de conjuros tendrá un 25% de probabilidades de fallar cualquier conjuro que intente usar.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "60 metros",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wg9dRtZinNTdEmNN"
+}

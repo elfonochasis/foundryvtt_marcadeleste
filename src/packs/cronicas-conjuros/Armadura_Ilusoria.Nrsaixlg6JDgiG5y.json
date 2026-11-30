@@ -1,0 +1,34 @@
+{
+ "_id": "Nrsaixlg6JDgiG5y",
+ "name": "Armadura Ilusoria",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea la ilusión de una armadura de placas que otorga un +1 de CA al blanco tocado por el lanzador. Los atacantes que superen una tirada de salvación de INT ignoran esa bonificación. En cualquier caso, el bonificador adicional de CA no se puede acumular a otros bonificadores mágicos (por objetos mágicos, otros conjuros, etc.).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 min/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Nrsaixlg6JDgiG5y"
+}

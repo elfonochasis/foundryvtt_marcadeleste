@@ -1,0 +1,25 @@
+{
+ "_id": "zfensOzamkWWdbg1",
+ "name": "Disfraz (CAR) (Ilusionista)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Usando magia y accesorios varios, un ilusionista puede disfrazarse y hacerse pasar por otros. Prepararse requiere 1d3 x 10 minutos de trabajo. El disfraz puede disimular una diferencia en peso o altura con respecto al sujeto a</p><p>suplantar de no más de una décima parte. El Narrador debe hacer la tirada de característica en secreto, de modo que el jugador no sepa con seguridad si el disfraz tuvo éxito. El Narrador puede aplicar los siguientes penalizadores según corresponda: -2 si difieren en sexo; -2 si difieren de especie y -2 por cada 10 años de diferencia en la edad. Un ilusionista puede potenciar su disfraz con conjuros, como polimorfar, aumentando así sus probabilidades de éxito al eliminar o mitigar algunos de los penalizadores anteriores.</p><p>Un éxito en la tirada de característica indica un disfraz lo suficientemente bueno como para engañar a un observador tica por inteligencia (INT) para comprobar si un observador suspicaz se da cuenta del engaño. Si el observador está familiarizado con la persona que está siendo suplantada, puede aplicar una bonificación de +4 a su tirada de inteligencia (INT), aumentando a +8 si la persona suplantada es un estrecho colaborador, amigo cercano o familiar. Por último, el ilusionista debería cambiar de disfraz cada cierto tiempo, no abusando de una misma personificación durante largos periodos, pues de otra forma terminará por levantar sospechas (a discreción del Narrador).</p>",
+  "source": "Clase: Ilusionista",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zfensOzamkWWdbg1"
+}

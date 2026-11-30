@@ -1,0 +1,30 @@
+{
+ "_id": "mujsrDXmczJWMDs6",
+ "name": "Símbolo sagrado, madera",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/holy-symbol.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Símbolo sagrado, madera</p>",
+  "quantity": 1,
+  "weight": 0.25,
+  "ve": 1,
+  "cost": 1.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mujsrDXmczJWMDs6"
+}

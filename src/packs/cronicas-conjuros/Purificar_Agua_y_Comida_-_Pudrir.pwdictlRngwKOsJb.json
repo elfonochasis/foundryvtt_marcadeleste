@@ -1,0 +1,34 @@
+{
+ "_id": "pwdictlRngwKOsJb",
+ "name": "Purificar Agua y Comida / Pudrir",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/water-drop.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro provoca que cualquier tipo de comida y agua contaminada, en mal estado o envenenada, se torne pura y en perfecto estado para ser ingerida. Se pueden purificar hasta 10 metros cúbicos de agua por nivel. Este conjuro es reversible y se puede transformar en un pudrir comida y agua. Este conjuro es capaz de estropear incluso el agua sagrada.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "3 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pwdictlRngwKOsJb"
+}

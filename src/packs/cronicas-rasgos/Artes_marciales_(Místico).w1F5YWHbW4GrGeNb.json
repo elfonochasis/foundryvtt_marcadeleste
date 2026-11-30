@@ -1,0 +1,25 @@
+{
+ "_id": "w1F5YWHbW4GrGeNb",
+ "name": "Artes marciales (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El entrenamiento marcial y pericia de los místicos les permiten emplear sus puños y piernas como si de armas se tratasen, siendo capaces de golpear a sus enemigos con una destreza, agilidad y potencia inusitadas. Por esta razón, sus golpes, según el nivel del místico, pueden considerarse a la altura de aquellos producidos por armas de combate, progresando según gane experiencia y ocasionando el daño que se recoge en la tabla de progresión de las habilidades del</p><p>místico. Además, una vez llegue a nivel 6, nuestro místico utiliza ambos brazos y piernas con igual pericia, ganando un ataque secundario. Un místico siempre podrá decidir si sus puñetazos o patadas infligen daño normal o atenuado. Por último, los místicos obtienen un bonificador de +2 a las tiradas para agarrar, maniobra que se explica en la sección de combate sin armas.</p><p>De igual modo, el constante entrenamiento de los místicos les permite mejorar sus condiciones físicas hasta el nivel de poder desviar y esquivar los golpes, mejorando así su categoría de armadura como se recoge también en la tabla de progresión de habilidades.</p>",
+  "source": "Clase: Místico",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!w1F5YWHbW4GrGeNb"
+}

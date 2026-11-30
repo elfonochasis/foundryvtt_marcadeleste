@@ -1,0 +1,37 @@
+{
+ "_id": "bnSvPogYB6UApYHP",
+ "name": "Ballesta de mano",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/crossbow.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Arma</p>",
+  "quantity": 1,
+  "weight": 1.5,
+  "ve": 2,
+  "cost": 100.0,
+  "damage": "1d4",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "10 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bnSvPogYB6UApYHP"
+}

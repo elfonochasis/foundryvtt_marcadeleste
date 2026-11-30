@@ -1,0 +1,25 @@
+{
+ "_id": "b8yfV2Ec5IbQEKdt",
+ "name": "Enemistad ancestral (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>+1 a las tiradas de ataque contra goblins y orcos. −4 a las tiradas de CAR con goblins, orcos o semiorcos.</p>",
+  "source": "Especie: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!b8yfV2Ec5IbQEKdt"
+}

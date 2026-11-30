@@ -1,0 +1,34 @@
+{
+ "_id": "cUcVsy03YkgSTCrX",
+ "name": "Piel de Corteza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro hace que la piel del clérigo o de la criatura tocada se vuelva dura como la corteza de un recio roble centenario, lo que otorga una categoría de armadura base de 6, más uno por cada cuatro niveles de clérigo es decir, CA 5 en nivel 4, CA 6 en nivel, 8, etc. Una criatura normal tiene una CA base de 9. Además el conjuro concede un +1 a todas las tiradas de salvación.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "5 asalto + 1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cUcVsy03YkgSTCrX"
+}

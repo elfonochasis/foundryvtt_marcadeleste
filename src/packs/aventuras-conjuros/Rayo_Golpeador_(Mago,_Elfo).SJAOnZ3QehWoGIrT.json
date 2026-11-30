@@ -1,0 +1,34 @@
+{
+ "_id": "SJAOnZ3QehWoGIrT",
+ "name": "Rayo Golpeador (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado, el conjuro desencadenan un rayo que parte de los dedos del mago para golpear a los oponentes designados. El rayo causa 1d6 puntos de golpe por nivel del lanzador, hasta un máximo de 15d6, al primer objetivo del conjuro. Una vez golpeado éste, el rayo continúa hasta alcanzar al siguiente objetivo más cercano, designado por el mago, al que causa 1d6 puntos de golpe menos que al objetivo anterior, así hasta llegar a un solo dado de 6. El rayo puede golpear tantas veces a la misma criatura como quiera el lanzador. Cada golpe del rayo se produce en un asalto diferente, y la criatura tiene derecho a una tirada de salvación contra conjuros cada vez que un rayo le vaya a golpear para mitad de daño.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros + 5 metros por nivel",
+  "duration": "Instantáneo",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "(min(@details.level, 15))d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SJAOnZ3QehWoGIrT"
+}

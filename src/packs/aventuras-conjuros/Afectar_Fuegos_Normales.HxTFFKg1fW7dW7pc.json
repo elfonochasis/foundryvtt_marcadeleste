@@ -1,0 +1,34 @@
+{
+ "_id": "HxTFFKg1fW7dW7pc",
+ "name": "Afectar Fuegos Normales",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este conjuro, el druida puede cambiar el tamaño de cualquier fuego no mágico en un radio de tres metros desde el punto que designe. Puede hacer que se conviertan en brasas o incrementar la potencia del fuego hasta que llegue a desprender tanta luz como si se estuviera a pleno sol. Aunque en ningún caso puede aumentar o disminuir el daño que produzca el fuego, únicamente su intensidad.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "5 metros/nivel",
+  "duration": "2 asaltos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HxTFFKg1fW7dW7pc"
+}

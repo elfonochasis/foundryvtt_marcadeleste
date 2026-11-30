@@ -1,0 +1,137 @@
+{
+ "_id": "pg8BF6ze1cJxgpge",
+ "name": "Arpía",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/harpy.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros volando, 6 metros en tierra",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "2",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 40,
+  "count": "2-12",
+  "size": "Mediano",
+  "intelligence": "Baja",
+  "kind": "humanoide monstruoso",
+  "special": "<p><b>Especial:</b> melodía cautivadora</p><p>Las arpías son inteligentes criaturas capaces de atraer a los incautos con dulces melodías para después desgarrarlos con sus poderosas garras. Sus extremidades se asemejan a las de un murciélago con dos enormes alas en lugar de brazos. Su torso y cabeza suelen representar a los de una bella mujer de aspecto siniestro. Toda criatura que escuche el canto de una arpía debe superar una tirada de salvación de CAR o caerá presa de un encantamiento de efectos parecidos al conjuro hechizar persona. Si una criatura supera con éxito la tirada de salvación, no podrá volver a ser hechizado por la arpía durante el resto del encuentro.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "lCrkgysyZBZeAer6",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pg8BF6ze1cJxgpge.lCrkgysyZBZeAer6"
+  },
+  {
+   "_id": "0657ysgew56CDNK6",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pg8BF6ze1cJxgpge.0657ysgew56CDNK6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Arpía",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!pg8BF6ze1cJxgpge"
+}

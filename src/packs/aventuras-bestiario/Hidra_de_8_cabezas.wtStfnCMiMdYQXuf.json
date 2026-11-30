@@ -1,0 +1,107 @@
+{
+ "_id": "wtStfnCMiMdYQXuf",
+ "name": "Hidra de 8 cabezas",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 64,
+   "max": 64
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36 m",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "1.500 a 9.000 mo",
+  "alignment": "Caótico",
+  "xp": 650,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>100/1.100. La hidra es una gigantesca criatura muy similar a los dragones, aunque con la particularidad de poseer de cinco a doce cabezas. Cada una tiene un dado de golpe y realiza tiradas de salvación como el equivalente al nivel por cabezas de un guerrero. La hidra ataca con todas sus cabezas durante un combate. Por cada ocho puntos de golpe que reciba la hidra, ésta pierde una cabeza. Por ejemplo, una hidra que reciba dieciocho puntos de golpe durante un ataque, perderá dos cabezas. El resto de la puntuación no se acumula para el resto de ataques, aunque sigue contando para el daño total infligido a la criatura. Eres libre de crear diferentes hidras, con poderes especiales o variar el número de cabezas que posea. Pudiera ser que alguna envenenara con sus mordiscos o lanzara ataques de aliento como los dragones. El Narrador es quien debe decidir las características de sus creaciones.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><em>El manual da un rango (5 a 12 cabezas, 8 PG por cabeza, BA de +4 a +9, TS de G5 a G12, VT 1.500 a 9.000 mo, PX 175/275/450/650/900/900/1.100/1.100): esta ficha es la variante de 8 cabezas; el BA se ha interpolado (nº de cabezas − 1, máx. +9). Pierde una cabeza por cada 8 PG recibidos.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 5 a 12 (8 pg por cabeza), ATQ 5 a 12 x mordiscos (1d10), BA Según DG de +4 a +9, MV 36 metros, TS Según DG de G5 a G12, ML 11, VT 1.500 a 9.000 mo, AL Caótico, PX Según número de cabezas 175/275/450/65 0/900/900/1.</p>"
+ },
+ "items": [
+  {
+   "_id": "QSiN1pnPQ9qnGM13",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×8 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×8 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!wtStfnCMiMdYQXuf.QSiN1pnPQ9qnGM13"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Hidra de 8 cabezas",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!wtStfnCMiMdYQXuf"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "zzf3aZ6ar56dQjy5",
+ "name": "Sentido subterráneo (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Sienten de forma natural a qué profundidad se encuentran y se orientan bajo tierra.</p>",
+  "source": "Especie: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zzf3aZ6ar56dQjy5"
+}

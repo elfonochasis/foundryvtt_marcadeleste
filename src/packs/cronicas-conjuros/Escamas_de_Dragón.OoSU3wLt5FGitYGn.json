@@ -1,0 +1,34 @@
+{
+ "_id": "OoSU3wLt5FGitYGn",
+ "name": "Escamas de Dragón",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro invoca la imagen de un dragón que rodea al ilusionista y cualquier aliado dentro de un radio de 8 metros. El cuerpo del dragón fluye y rodea a las criaturas afectadas, otorgándoles un bonificador máximo de +4 a la CA hasta que finalice el hechizo. Esta bonificación no es acumulable a otras protecciones por equipo, ya sean mágicas o mundanas. Esto quiere decir que un aventurero con una armadura de +3 a su CA, solo obtendría un +1 por las escamas de dragón.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!OoSU3wLt5FGitYGn"
+}

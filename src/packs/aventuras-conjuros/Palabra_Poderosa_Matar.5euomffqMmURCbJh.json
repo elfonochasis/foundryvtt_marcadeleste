@@ -1,0 +1,34 @@
+{
+ "_id": "5euomffqMmURCbJh",
+ "name": "Palabra Poderosa Matar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con una sólo palabra, el conjurador es capaz de acabar con la vida de un oponente en un radio de diez metros, sin importa si la víctima es capaz de escuchar la palabra pronunciada. El conjuro también puede utilizarse para aniquilar a múltiples criaturas, siempre que tengan menos de once puntos de golpe (hasta un máximo de ciento veinte puntos de golpe) o una sola con un máximo de sesenta puntos de golpe. El lanzador deberá elegir entre una u otra opción cuando lance el hechizo. No hay tirada de salvación posible para este conjuro.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "1 metro por nivel",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5euomffqMmURCbJh"
+}

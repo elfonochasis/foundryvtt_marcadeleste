@@ -1,0 +1,34 @@
+{
+ "_id": "wJt5IoQYt6JXi0c9",
+ "name": "Armadura de cuero",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/leather-armor.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>CA 7 [12].</p>",
+  "quantity": 1,
+  "weight": 8.0,
+  "ve": 0,
+  "cost": 20.0,
+  "acBonus": 2,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Mago",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wJt5IoQYt6JXi0c9"
+}

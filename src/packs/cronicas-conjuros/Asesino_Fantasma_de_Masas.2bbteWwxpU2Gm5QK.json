@@ -1,0 +1,34 @@
+{
+ "_id": "2bbteWwxpU2Gm5QK",
+ "name": "Asesino Fantasma de Masas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro afecta a todas las criaturas designadas por el conjurador en un área de 8 por 8 metros. El lanzador proyecta en la mente de los blancos la imagen de la criatura más horrible que la víctima se pueda imaginar. Solo el lanzador y cada uno de los blancos pueden ver a la criatura invocada, que simulará atacar a la víctima. Si el blanco falla una tirada de salvación de INT, morirá instantáneamente a causa del miedo y el daño psíquico sufridos. Una tirada de salvación exitosa resulta en 8d6 puntos de daño y quedar aturdido durante un asalto (el blanco no podrá llevar a cabo ninguna acción). Este conjuro no puede atravesar ciertas protecciones mágicas, como una esfera invulnerable o un área de antimagia.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "8d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2bbteWwxpU2Gm5QK"
+}

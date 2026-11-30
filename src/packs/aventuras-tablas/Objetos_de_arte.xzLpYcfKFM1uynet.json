@@ -1,0 +1,243 @@
+{
+ "_id": "xzLpYcfKFM1uynet",
+ "name": "Objetos de arte",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Objeto de arte aleatorio (de menor a mayor valor).</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "y3Y5oVLdyFAac4o1",
+   "type": "text",
+   "name": "Estatua de plata (50 mo)",
+   "text": "Estatua de plata (50 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.y3Y5oVLdyFAac4o1"
+  },
+  {
+   "_id": "6fhI28WS2guQTPyn",
+   "type": "text",
+   "name": "Capa con hilos de oro (100 mo)",
+   "text": "Capa con hilos de oro (100 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.6fhI28WS2guQTPyn"
+  },
+  {
+   "_id": "RGbDcFlqtDaBabYi",
+   "type": "text",
+   "name": "Tela con hilos de platino (200 mo)",
+   "text": "Tela con hilos de platino (200 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.RGbDcFlqtDaBabYi"
+  },
+  {
+   "_id": "pi4OdqskOueHXvHe",
+   "type": "text",
+   "name": "Daga enjoyada (500 mo)",
+   "text": "Daga enjoyada (500 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.pi4OdqskOueHXvHe"
+  },
+  {
+   "_id": "2m6EPbaGCbd2voVn",
+   "type": "text",
+   "name": "Vajilla de oro (1.000 mo)",
+   "text": "Vajilla de oro (1.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.2m6EPbaGCbd2voVn"
+  },
+  {
+   "_id": "5dldYxumPxdk7VP7",
+   "type": "text",
+   "name": "Tapiz con hilo de oro (2.000 mo)",
+   "text": "Tapiz con hilo de oro (2.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.5dldYxumPxdk7VP7"
+  },
+  {
+   "_id": "GbgDxPdbu5ty99OU",
+   "type": "text",
+   "name": "Talla de dragón de marfil (4.000 mo)",
+   "text": "Talla de dragón de marfil (4.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.GbgDxPdbu5ty99OU"
+  },
+  {
+   "_id": "HPYcdmmDtJjS6IPx",
+   "type": "text",
+   "name": "Manto de seda y platino (5.000 mo)",
+   "text": "Manto de seda y platino (5.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.HPYcdmmDtJjS6IPx"
+  },
+  {
+   "_id": "P4Wu55qTGcR0D12G",
+   "type": "text",
+   "name": "Ajedrez de oro y platino (7.500 mo)",
+   "text": "Ajedrez de oro y platino (7.500 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.P4Wu55qTGcR0D12G"
+  },
+  {
+   "_id": "apIF7KtlMIl5NixO",
+   "type": "text",
+   "name": "Copa ceremonial con rubíes (10.000 mo)",
+   "text": "Copa ceremonial con rubíes (10.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xzLpYcfKFM1uynet.apIF7KtlMIl5NixO"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!xzLpYcfKFM1uynet"
+}

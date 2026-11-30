@@ -1,0 +1,34 @@
+{
+ "_id": "EFdpQjPpSqqz2xAv",
+ "name": "Hablar con los Monstruos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador hablar con cualquier monstruo que tenga capacidad de comunicación, ya sea mediante sonidos, gestos, etc. El monstruo comprende al clérigo y viceversa, aunque usen lenguajes distintos, empero las repuestas del monstruo serán dirigidas por el Narrador, teniendo siempre en cuenta su inteligencia y alineamiento.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "2 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EFdpQjPpSqqz2xAv"
+}

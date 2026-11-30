@@ -1,0 +1,100 @@
+{
+ "_id": "9zxofTXGW2ivccTR",
+ "name": "Tiranosaurio rex",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 18,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 81,
+   "max": 81
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 18,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "10",
+  "alignment": "Neutral (N)",
+  "xp": 7900,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Animal",
+  "kind": "animal",
+  "special": "<p><b>Especial:</b> engullir, rastrear</p><p>El tiranosaurio rex camina sobre sus dos patas traseras apoyándose en su enorme cola para mantener el equilibrio. Sus dos patas delanteras son demasiado pequeñas para utilizarlas como armas, así que compensa esa minusvalía haciendo uso de sus poderosos colmillos, los cuales son del tamaño de un hombre de mediana estatura. Puede engullir a una criatura de tamaño medio si obtiene un 20 natural en una tirada de ataque. La víctima tiene una leve oportunidad de salvarse, superando una tirada de salvación de DES. Si la supera, solo sufrirá 2d4 puntos de daño adicionales al daño normal ocasionado por el mordisco. Estos dinosaurios pueden oler la sangre y seguir su rastro a varios kilómetros de distancia.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "LhRc7gVdC1h7hgM9",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "5d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!9zxofTXGW2ivccTR.LhRc7gVdC1h7hgM9"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Tiranosaurio rex",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!9zxofTXGW2ivccTR"
+}

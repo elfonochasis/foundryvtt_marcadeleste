@@ -1,0 +1,34 @@
+{
+ "_id": "Z2aiJfvynkGUHtGj",
+ "name": "Trance Onírico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este conjuro, el lanzador puede infundir un trance similar al coma en la criatura tocada. La víctima no puede realizar ninguna tirada de salvación. Si el ataque de toque tiene éxito, el cuerpo de la víctima cae en un estado de coma mientras su mente comienza a soñar, aunque la criatura creerá en todo momento que sigue despierta y en el mundo real. Si el lanzador deja de tocar a la víctima, esta permanece en coma hasta que termine el hechizo o hasta que sea despertada con éxito. La víctima solo puede despertar si se le causa daño, en cuyo caso tiene derecho a hacer una tirada de salvación de INT para salir de su ensoñación. Si el lanzador continúa tocando a la víctima, esta no puede despertar. Además, el conjurador puede asaltar la mente de la víctima introduciéndose en sus sueños. El conjurador podrá interactuar con la víctima para obtener información o atacarla lanzándole hechizos como lo haría en el mundo real. Los ataques de la víctima sobre el lanzador no tendrán efecto, aunque a discreción del Narrador, podría ser posible expulsar al lanzador del sueño. Si los puntos de golpe de la víctima se reducen a 0, morirá. Dentro del sueño, la víctima tiene derecho a realizar cualquier tirada de salvación que los conjuros lanzados contra ella permitirían en el mundo real. Aunque, para resistirse a aquellos conjuros que se utilicen para obtener información, debe aplicar una penalización de -6.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Z2aiJfvynkGUHtGj"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "IBvUdLMtDTgIvU2H",
+ "name": "Zancada de la floresta (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez alcanzado el nivel 3, nuestro druida es capaz de caminar entre la más densa floresta, incluyendo el tupido ramaje de arbustos y zarzales, así como boscaje enramado, sin apenas dificultad, a su rango de movimiento máximo y sin sufrir daño. De igual manera, el druida, cuando marcha por el bosque o en el entorno natural, no deja huella, y es casi imposible seguir su rastro.</p>",
+  "source": "Clase: Druida",
+  "level": 3
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IBvUdLMtDTgIvU2H"
+}

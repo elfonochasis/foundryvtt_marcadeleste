@@ -1,0 +1,34 @@
+{
+ "_id": "Y2JFQKWYmMq1KY0a",
+ "name": "Buenas Bayas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El druida puede encantar un puñado de bayas o frutos de cualquier tipo, que podrán alimentar a un individuo como si hubiera ingerido una comida completa. Además, cada baya permite recuperar 1 punto de golpe. Solo se pueden comer 8 bayas cada 8 horas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 día/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Y2JFQKWYmMq1KY0a"
+}

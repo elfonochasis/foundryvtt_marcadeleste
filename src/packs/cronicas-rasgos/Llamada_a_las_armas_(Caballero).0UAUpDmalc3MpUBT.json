@@ -1,0 +1,25 @@
+{
+ "_id": "0UAUpDmalc3MpUBT",
+ "name": "Llamada a las armas (Caballero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez alcanzado el nivel 10, el caballero habrá alcanzado tal fama que comenzará a atraer seguidores. Siempre que consiga establecerse en un castillo o fortaleza, el caballero atraerá 2d10 seguidores de nivel 0 cada mes. Por cada 40 seguidores atraídos, aparecerá un caballero de nivel 1. Cuando se hayan sumado a la hueste de nuestro héroe más de 80 seguidores, aparecerá un caballero de nivel 5 dispuesto a unirse a la tropa, y así sucesivamente mientras el caballero pueda mantener a sus huestes (otro caballero de nivel 1 al alcanzar los 120 seguidores, otro caballero de nivel 5 al alcanzar los 160 seguidores, etc.). Los seguidores de nivel 0 requieren 2 monedas de oro al mes; mientras que los caballeros de primer nivel precisarán 100 monedas de oro y los de quinto nivel 500 (100 monedas de oro adicionales por cada nivel)</p>",
+  "source": "Clase: Caballero",
+  "level": 10
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0UAUpDmalc3MpUBT"
+}

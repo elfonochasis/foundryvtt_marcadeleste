@@ -1,0 +1,34 @@
+{
+ "_id": "T6hpqwaWOeWv8ZY2",
+ "name": "Ocultar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca que el objeto o criatura receptora del conjuro sea indetectable a los conjuros de detección y localización lanzados sobre él, además lo torna invisible a cualquier forma de visión, excepto la que otorga un conjuro de Visión verdadera. Si el conjuro es lanzado sobre una criatura viva o un muerto viviente, deja a la criatura en un estado de coma profundo mientras dure el conjuro, del que sólo podrá despertar si es lanzado sobre él un conjuro de Disipar magia. Si el conjuro es lanzado sobre una criatura que no desea sus efectos, tiene derecho a una tirada de salvación contra conjuros para no verse afectada.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 semana + 1 día/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!T6hpqwaWOeWv8ZY2"
+}

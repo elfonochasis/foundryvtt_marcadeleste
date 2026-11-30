@@ -1,0 +1,30 @@
+{
+ "_id": "uWy2pn3RMsaHz8g7",
+ "name": "Armadura +4",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Armadura convencional mágica: bonificador +4 a la CA sobre el de la armadura base. Se puede aplicar a cualquier armadura.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 24000,
+  "equipped": false,
+  "acBonus": 4,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uWy2pn3RMsaHz8g7"
+}

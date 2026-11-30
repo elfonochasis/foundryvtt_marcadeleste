@@ -1,0 +1,34 @@
+{
+ "_id": "zLZcu825T5Uhi2aD",
+ "name": "Convocar Monstruos II (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjuro funciona igual que Convocar monstruos I, con la diferencia de que convoca 2d4 monstruos de 2 dados de golpe.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "3 asaltos + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zLZcu825T5Uhi2aD"
+}

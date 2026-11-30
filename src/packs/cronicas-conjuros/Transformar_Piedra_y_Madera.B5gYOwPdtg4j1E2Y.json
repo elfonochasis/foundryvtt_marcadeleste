@@ -1,0 +1,34 @@
+{
+ "_id": "B5gYOwPdtg4j1E2Y",
+ "name": "Transformar Piedra y Madera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador es capaz de moldear un trozo de piedra o madera para que adquiera la forma de su elección. Puede transformar incluso armas fabricadas en madera o piedra, y piezas de mobiliario de estos materiales. Incluso se puede alterar una puerta, abriendo un hueco en su superficie para que el lanzador la franquee. El conjuro afecta a 3 metros cúbicos de material más 0,5 metros adicionales por nivel del lanzador. La transformación no ocurre de forma instantánea, el lanzador precisará de 1 asalto completamente concentrado por cada metro cúbico de material afectado.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!B5gYOwPdtg4j1E2Y"
+}

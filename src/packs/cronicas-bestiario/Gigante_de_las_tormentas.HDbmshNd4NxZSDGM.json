@@ -1,0 +1,211 @@
+{
+ "_id": "HDbmshNd4NxZSDGM",
+ "name": "Gigante de las tormentas",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 17,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 76,
+   "max": 76
+  },
+  "ac": {
+   "value": 27,
+   "alt": ""
+  },
+  "ba": 17,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "10",
+  "alignment": "Caótico bueno (CB)",
+  "xp": 11900,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Alta",
+  "kind": "gigante",
+  "special": "<p><b>Especial:</b> Visión en la oscuridad, conjuros, inmunidad a la electricidad, predecir el tiempo, respiración acuática</p><p>Todos los gigantes pueden lanzar enormes rocas (3d6 de daño; alcance base igual a sus DG en metros). Más de 9 m. Con tormenta cerca lanza un rayo cada cinco asaltos (daño = PG que le queden; TS de DES para la mitad). Inmune a conjuros que entorpezcan el movimiento.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "cnBSaBr6KIZiycvh",
+   "name": "Puñetazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto, o</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto, o"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HDbmshNd4NxZSDGM.cnBSaBr6KIZiycvh"
+  },
+  {
+   "_id": "sHRVL6KXr0pfdHFc",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>o</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "7d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "o"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HDbmshNd4NxZSDGM.sHRVL6KXr0pfdHFc"
+  },
+  {
+   "_id": "JogZw2WHoYgxceU6",
+   "name": "Lanza larga",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spears.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>o</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "5d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "o"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HDbmshNd4NxZSDGM.JogZw2WHoYgxceU6"
+  },
+  {
+   "_id": "fkJjRfe41CaF9d1O",
+   "name": "Lanzar roca",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spears.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>alcance base = DG en metros</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "alcance base = DG en metros"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HDbmshNd4NxZSDGM.fkJjRfe41CaF9d1O"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gigante de las tormentas",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!HDbmshNd4NxZSDGM"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "k3ncBaml6jLdVu2G",
+ "name": "Esfera Prismática",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al lanzar este conjuro, se forma un enorme globo opaco de resplandeciente luz multicolor que rodea al lanzador protegiéndolo ante cualquier tipo de ataque, aunque el lanzador podrá salir y entrar de él a voluntad. Sin embargo, dentro de la esfera no podrá lanzar conjuros cuyo efecto precise de atravesar el orbe. Cualquier criatura que intente traspasar la esfera sufrirá los efectos de cada color en orden tal como puedes ver en la tabla que se encuetra en esta página.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "1 turno por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!k3ncBaml6jLdVu2G"
+}

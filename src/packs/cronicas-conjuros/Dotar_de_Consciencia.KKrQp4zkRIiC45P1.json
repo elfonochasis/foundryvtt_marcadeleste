@@ -1,0 +1,34 @@
+{
+ "_id": "KKrQp4zkRIiC45P1",
+ "name": "Dotar de Consciencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Por medio de este poderoso encantamiento, el lanzador puede imbuir a una criatura, ya sea planta o animal, con una conciencia propia semejante a la natural presente en los seres humanos inteligentes. Para lograrlo no bastará con lanzar el hechizo, pues debe tener éxito también en una tirada enfrentada de SAB, cuyo grado de dificultad estará representado por el total de dados de golpe de la criatura que queramos dotar de conciencia. Una criatura animal afectada por este conjuro ganará 3d6 puntos de INT, un bonificador de +1 en CAR y 2 dados de golpe adicionales. Un árbol u otro tipo de planta dotada de conciencia, podrá moverse y adquirir los sentidos propios de un humano (olfato, oído, vista, tacto), además de ganar la suficiente inteligencia para comunicarse a un nivel básico. El lanzador no tendrá un control especial sobre la criatura y deberá ganarse su confianza.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 día",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "SAB niega",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KKrQp4zkRIiC45P1"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "5xbwDzsFVrXIwu87",
+ "name": "Bonificador de experiencia especial del asesino (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando un personaje asesino logra eliminar a un objetivo por encargo, obtendrá puntos de experiencia adicionales equivalente al 90% de la tarifa estipulada para dicho encargo de asesinato (ver la tabla). Para monstruos u otras criaturas, sus dados de golpe equivaldrían al nivel efectivo.</p><p>La tarifa típica que un asesino puede cobrar por llevar a cabo un encargo dependerá de su propio nivel y del nivel efectivo de su víctima (ver tabla).</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5xbwDzsFVrXIwu87"
+}

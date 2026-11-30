@@ -1,0 +1,89 @@
+{
+ "_id": "rvWeLC2pLEIiOeqO",
+ "name": "Disponibilidad de un objeto mágico",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Norma para que los aventureros no compren objetos mágicos sin esfuerzo: el Narrador puede ignorarla.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "McJEjzelKl3a2ti1",
+   "type": "text",
+   "name": "El objeto está disponible.",
+   "text": "El objeto está disponible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!rvWeLC2pLEIiOeqO.McJEjzelKl3a2ti1"
+  },
+  {
+   "_id": "a0A6FdeV7DERbcXV",
+   "type": "text",
+   "name": "Se necesitan cuatro semanas para que esté disponible.",
+   "text": "Se necesitan cuatro semanas para que esté disponible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!rvWeLC2pLEIiOeqO.a0A6FdeV7DERbcXV"
+  },
+  {
+   "_id": "fe1dsbckmWg6oFWM",
+   "type": "text",
+   "name": "El objeto no está disponible.",
+   "text": "El objeto no está disponible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!rvWeLC2pLEIiOeqO.fe1dsbckmWg6oFWM"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!rvWeLC2pLEIiOeqO"
+}

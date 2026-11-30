@@ -1,0 +1,34 @@
+{
+ "_id": "QB9Q3fDewlcXkqao",
+ "name": "Nube Aniquiladora",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador creará una nube de color verdoso y aspecto amenazante que se extenderá cubriendo un área de 10 metros de diámetro, envenenando el aire. Esta nube se crea justo delante del conjurador y se aleja de él rodando a un ritmo de 3 metros por asalto hasta un máximo de 50 metros. La nube venenosa es más pesada que el aire y se desplazará por el suelo, introduciéndose en agujeros y descendiendo por ellos. La nube aniquilará automáticamente a cualquier criatura con 3 DG o menos, y forzará a cualquier criatura de 4 a 6 DG a pasar una tirada de salvación de CON o morir también. Una criatura de más de 6 DG, o aquellas de menos, pero que hayan pasado su tirada de salvación, sufrirá 1d10 puntos de daño por cada asalto que permanezca dentro de la nube. Aguantar la respiración no evita los efectos de la nube aniquiladora, aunque las criaturas inmunes al veneno y los muertos vivientes no se verán afectados por este conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 turno/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "1d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QB9Q3fDewlcXkqao"
+}

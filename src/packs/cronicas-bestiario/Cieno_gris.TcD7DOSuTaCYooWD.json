@@ -1,0 +1,100 @@
+{
+ "_id": "TcD7DOSuTaCYooWD",
+ "name": "Cieno gris",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/slime.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 3,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 16,
+   "max": 16
+  },
+  "ac": {
+   "value": 5,
+   "alt": ""
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "ninguno",
+  "alignment": "Neutral (N)",
+  "xp": 50,
+  "count": "1-3",
+  "size": "Mediano",
+  "intelligence": "Ninguna",
+  "kind": "mucílago",
+  "special": "<p><b>Especial:</b> ataque ácido, inmune al fuego o al frío, inmune a armas comunes</p><p>Esta extraña criatura gelatinosa es muy difícil de detectar a simple vista, pues su aspecto es el de una masa amorfa que rezuma ácido. Su contacto con la piel desnuda produce 2d8 puntos de daño por ácido, aparte del golpetazo. Además, el ácido corroerá todas las armas y armaduras del infortunado aventurero de manera fulminante. Incluso las armas u objetos mágicos quedarán destruidos si no superan una tirada de salvación de objeto mágico contra un grado de dificultad de 3. Durante cada asalto que el cieno gris permanezca en contacto con su víctima, seguirá causando 1d8 puntos de daño. De hecho, su táctica consiste en abalanzarse sobre sus enemigos y pegarse a ellos mientras los va devorando lentamente. El cieno gris es inmune a los ataques por fuego o frío, y solo pueden ser heridos por armas mágicas o conjuros de rayos. Habitualmente pueden ser encontrados en húmedas guaridas formando grupos de entre 1 a 4 individuos (a elección del Narrador).</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "94fnPnpVuFJv4l2H",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>1d4) más ácido (1d8</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d4) más ácido (1d8"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!TcD7DOSuTaCYooWD.94fnPnpVuFJv4l2H"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cieno gris",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!TcD7DOSuTaCYooWD"
+}

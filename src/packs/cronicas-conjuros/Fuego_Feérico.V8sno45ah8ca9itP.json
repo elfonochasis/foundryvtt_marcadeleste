@@ -1,0 +1,34 @@
+{
+ "_id": "V8sno45ah8ca9itP",
+ "name": "Fuego Feérico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un fuego de naturaleza mágica rodea a las criaturas en un área de 3 x 3 metros. Este fuego no quema, pero tiene la intensidad lumínica de una vela, así que los individuos afectados serán visibles con nitidez en la oscuridad. Los atacantes ganarán un bonificador de +1 a la tirada de ataque cuando traben combate con criaturas afectadas por el fuego feérico.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!V8sno45ah8ca9itP"
+}

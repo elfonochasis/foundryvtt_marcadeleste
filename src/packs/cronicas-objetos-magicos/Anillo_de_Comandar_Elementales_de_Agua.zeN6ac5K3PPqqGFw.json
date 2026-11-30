@@ -1,0 +1,30 @@
+{
+ "_id": "zeN6ac5K3PPqqGFw",
+ "name": "Anillo de Comandar Elementales de Agua",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Anillo de extraño metal azul. Con la palabra de mando convoca una vez al día un elemental de agua, que obedece hasta que llega a 0 PG o el portador lo devuelve a su plano con la palabra de mando.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 200000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zeN6ac5K3PPqqGFw"
+}

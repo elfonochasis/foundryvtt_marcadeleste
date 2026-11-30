@@ -1,0 +1,181 @@
+{
+ "_id": "JoqKDQ3F0mOnPg7Q",
+ "name": "Minotauro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/minotaur.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 35,
+   "max": 35
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "2.000 mo",
+  "alignment": "Caótico",
+  "xp": 275,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los minotauros son salvajes bestias de aspecto humano, pero con cabeza de toro. Se les considera feroces guerreros y algunos de ellos pueden utilizar armas. Cuando blanden un arma ganan un +2 en sus tiradas de daño debido a su increíble fuerza física. Son obstinados durante los combates y perseguirán a sus adversarios aunque huyan. A los minotauros les encantan los laberintos y suelen utilizarlos como sus guaridas, aunque también pueden ser encontrados en grutas y lugares subterráneos. Los minotauros son inmunes al conjuro de Laberinto.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 6 [13], DG 6 (35 pg), ATQ 1 x cornada (1d6), mordedura (1d6) o arma (arma +2), BA +5, MV 15, TS G6, ML 12, VT 2.000, AL Caótico, PX 275.</p>"
+ },
+ "items": [
+  {
+   "_id": "CKjvhJoYGnIpLt8n",
+   "name": "Cornada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/horn-internal.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cornada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!JoqKDQ3F0mOnPg7Q.CKjvhJoYGnIpLt8n"
+  },
+  {
+   "_id": "Xj9ysUEwAch6xaOc",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!JoqKDQ3F0mOnPg7Q.Xj9ysUEwAch6xaOc"
+  },
+  {
+   "_id": "50dsJNmvPvrZeT9m",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>arma +2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "arma +2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!JoqKDQ3F0mOnPg7Q.50dsJNmvPvrZeT9m"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Minotauro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!JoqKDQ3F0mOnPg7Q"
+}

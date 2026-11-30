@@ -1,0 +1,25 @@
+{
+ "_id": "8eC7seCud5zWxZT7",
+ "name": "Leer lenguajes antiguos y/o arcanos (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Debido a su afán lector, sus viajes y diversos conocimientos, los bardos son capaces de reconocer y leer muchos lenguajes, algunos de ellos antiguos y olvidados o de naturaleza arcana.</p>",
+  "source": "Clase: Bardo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8eC7seCud5zWxZT7"
+}

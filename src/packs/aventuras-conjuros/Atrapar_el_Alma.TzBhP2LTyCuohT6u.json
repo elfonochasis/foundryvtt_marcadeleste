@@ -1,0 +1,34 @@
+{
+ "_id": "TzBhP2LTyCuohT6u",
+ "name": "Atrapar el Alma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provocará que la esencia vital, el alma de una criatura determinada, incluyendo su cuerpo material, quede atrapada en el interior de una gema. Esta piedra preciosa contenedora retendrá el alma indefinidamente a no ser que la gema se rompa, en cuyo caso, el alma quedará libre y el cuerpo físico volverá a su estado natural. Para lanzar este conjuro es preciso disponer de una gema valorada en, al menos, mil monedas de oro por cada dado de golpe que posea la criatura cuya alma se quiera atrapar. La criatura tendrá derecho a una tirada de salvación para evitar el efecto de este conjuro, en cuyo caso, la gema se resquebrajará para romperse en muchos trozos pequeños. La criatura atrapada no podrá ser devuelta a la vida de ninguna manera, ni siquiera mediante un conjuro de Deseo.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TzBhP2LTyCuohT6u"
+}

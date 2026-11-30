@@ -1,0 +1,34 @@
+{
+ "_id": "QRI6qeaELrckdZrI",
+ "name": "Transmigración",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este conjuro, el lanzador traslada su alma al interior de una gema o urna, de un valor mínimo de 1.000 mo debido a los materiales y restricciones en su fabricación. El cuerpo del lanzador queda desde ese momento en coma. Desde el interior de su contenedor, el lanzador puede sentir cualquier fuerza vital en el mismo plano de existencia y dentro de un área de 3 metros por nivel de lanzador, aunque no puede determinar el tipo exacto de criatura o su posición. Si hay varias criaturas en el área, sí podrá percibir una diferencia de cuatro o más DG entre ellas o si pertenecen al plano material positivo (normalmente criaturas vivas) o plano negativo (normalmente muertos vivientes). Si hay posibles víctimas en el área y así lo desea el lanzador, este puede intentar tomar el control de uno de los cuerpos, intercambiando su alma con la de la víctima. Esta acción se considera un ataque y, por tanto, puede bloquearse mediante una protección contra el mal u otro conjuro similar. La víctima debe superar una tirada de salvación de CAR para evitar la posesión. Cualquier intento de posesión posterior sobre ese mismo sujeto fallará automáticamente si se resiste con éxito al primer intento. Si el intento tiene éxito, el alma del lanzador se transfiere al cuerpo del anfitrión y el alma del anfitrión queda aprisionada en el contenedor. El lanzador mantiene su INT, SAB, CAR, nivel, clase, bonificación de ataque, selección de características principales y secundarias, alineamiento y cualquier otra habilidad mental. Mientras que del anfitrión se conservarán su FUE, DES, CON, puntos de golpe, habilidades naturales y habilidades extraordinarias dependientes de la especie. Sin embargo, se perderá cualquier característica o habilidad mágica, incluidos los conjuros memorizados y preparados por la víctima. El lanzador puede regresar al contenedor a voluntad, devolviendo cualquier alma atrapada a su cuerpo original. El hechizo termina inmediatamente si el lanzador decide regresar a su propio cuerpo, dejando el contenedor vacío. Si se alcanza la duración máxima del conjuro, el alma del lanzador regresa forzosamente a su cuerpo, sin importar si está en el contenedor o en el cuerpo de alguna víctima. Sin embargo, cualquier alma demasiado lejos de su cuerpo (lanzador o víctima) morirá. Destruir el contenedor por cualquier forma también termina el conjuro de forma inmediata.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 min/nivel",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QRI6qeaELrckdZrI"
+}

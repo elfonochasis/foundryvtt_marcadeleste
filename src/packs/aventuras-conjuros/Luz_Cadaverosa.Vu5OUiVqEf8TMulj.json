@@ -1,0 +1,34 @@
+{
+ "_id": "Vu5OUiVqEf8TMulj",
+ "name": "Luz Cadaverosa",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/eclipse.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este sortilegio provoca que un cuerpo muerto o muerto viviente brille con una radiación pálida mortecina. El resplandor puede ser blanco, amarillo, verde o púrpura, según el deseo del lanzador. EL clérigo podrá alterar el brillo a voluntad, siempre que se halle dentro del alcance del hechizo. La luz puede variar desde marcar tenuemente el cuerpo hasta destacarlo con el resplandor de una luminaria, suficiente para leer o para efectuar un trabajo minucioso. Este rielar arcano es constante, y no penaliza al interfecto muerto viviente en combate. El lanzador puede afectar dos cuerpos pequeños por nivel, o un cuerpo de tamaño mediano por nivel, o bien un sujeto grande por cada dos niveles que posea, o finalmente podrá iluminar una criatura enorme, como un dracoliche (un dragón muerto viviente), por cada cuatro niveles que tenga nuestro clérigo. Nada mayor de tamaño enorme resultará afectado por este conjuro. El resplandor no daña a la criatura, y puede ser lanzado incluso sobre muertos vivientes en estado gaseoso, como un vampiro, excluyendo a los fantasmas, ya que los mismos se manifiestan desde otro plano de existencia.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros por nivel",
+  "duration": "12 minutos por nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Vu5OUiVqEf8TMulj"
+}

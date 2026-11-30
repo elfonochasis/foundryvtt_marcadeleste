@@ -1,0 +1,34 @@
+{
+ "_id": "vtfc7UMpAp0lb9EQ",
+ "name": "Sombras",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro convoca la ilusión de una sombra por nivel de lanzador. Las criaturas que puedan ver estas ilusiones tienen derecho a un tirada de salvación contra conjuros para no resultar embaucadas, si se supera, la víctima se percatará del engaño. Empero si fracasan, pensarán que son sombras de verdad y serán atacadas por ellas. Las ilusiones tienen las mismas características que una sombra estándar pero con la mitad de los puntos de golpe normales. Las sombras atacarán a las criaturas que crean en ellas causándoles daño real, también recibirán el daño preceptivo de las criaturas que se defiendan. Cada vez que una de las ilusiones se vea reducida a cero puntos de golpe, desaparecerá.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vtfc7UMpAp0lb9EQ"
+}

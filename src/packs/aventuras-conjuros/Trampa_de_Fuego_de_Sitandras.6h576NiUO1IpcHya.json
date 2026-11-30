@@ -1,0 +1,34 @@
+{
+ "_id": "6h576NiUO1IpcHya",
+ "name": "Trampa de Fuego de Sitandras",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro funciona como una trampa mágica que se puede colocar en cualquier objeto susceptible de ser cerrado, como una caja, barril, cofre, etc. Una vez lanzado el conjuro sobre el cachivache de marras, funcionará como un objeto con una trampa mágica, que sólo podrá ser detectada y desactivada por un ladrón o por un conjuro de Disipar magia lanzado sobre el objeto. Si la trampa se dispara causa 1d6 más 1 punto de golpe por nivel del lanzador en un radio de cinco metros alrededor del objeto. Las criaturas dentro del alcance del conjuro deberán realizar una tira de salvación, si la superan sufrirán únicamente la mitad del daño; si la fallan recibirán el daño completo. El mítico Sitandras pasa por ser uno de los clérigos más poderosos que jamás hayan existido sobre la faz de Valion. Viajero infatigable, anduvo errante toda su vida, de aquí para allá, desde la lejana Nirmala, donde nació muchos años ha, hasta las costas de Poniente, más allá de la Sombra del Wendigo. Desapareció sin dejar rastro mucho tiempo atrás en las Tierras Nómadas. Algunos viajeros y exploradores de estos yermos dicen haberse encontrado con él en momentos de necesidad, cual enviado divino del mismo Valion, al que sirvió toda su vida.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente hasta descargada",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6h576NiUO1IpcHya"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "XYaRraEqfqEbupKd",
+ "name": "Estatua",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro transforma al mago u otra criatura de su elección, junto a todo el equipo e impedimenta que porte en ese momento, en una estatua de sólida roca. La criatura transformada será capaz de ver, escuchar y hablar normalmente, aunque no precisará respirar ni comer. Si la estatua se rompe violentamente o una de sus partes es arrancada, como un brazo, se producirá un serio daño a la criatura transformada una vez recupere su forma de carne y hueso. La cantidad de daño y las consecuencias para el individuo quedan a discreción del Narrador. Durante los seis turnos de duración del conjuro, la persona transformada puede decidir libremente adoptar su forma humana así como volver a transformase en estatua, siempre que no haya agotado el límite de tiempo, tras el cual volverá a su estado natural.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "6 turnos por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XYaRraEqfqEbupKd"
+}

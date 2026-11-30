@@ -1,0 +1,34 @@
+{
+ "_id": "KpQo3SOscuqf9T6K",
+ "name": "Moldear Sombras Verdadero",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador moldea ilusiones casi perfectas de un grupo de monstruos que atacarán a sus enemigos a no más de 50 metros del lanzador. Mediante este conjuro se pueden moldear criaturas por un valor total en dados de golpe igual al nivel del lanzador. El conjurador elige la forma que adopta cada una de las ilusiones, si es un goblin, un enano, etc., pero el tamaño de las criaturas (largo o ancho) no pueden sobrepasar los 30 centímetros por nivel del lanzador. Las ilusiones tienen solo un 60% de los puntos de golpe normales de la criatura que copian. Las criaturas atacadas por las ilusiones creerán que son enemigos reales a menos que tengan éxito en una tirada de salvación de INT. Si la tirada de salvación es un fallo, las ilusiones infligen daño normal y tienen todas las habilidades y debilidades habituales del monstruo que copian. Si la tirada de salvación tiene éxito, las habilidades especiales, la CA, el daño que causan, etc., de las ilusiones a las que se enfrenten se reduce a un 60% de los valores habituales. Para que el conjuro funcione, en el área debe haber sombras, siendo válida la del propio lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 asalto/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KpQo3SOscuqf9T6K"
+}

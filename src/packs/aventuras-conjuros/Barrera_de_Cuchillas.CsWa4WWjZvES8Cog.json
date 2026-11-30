@@ -1,0 +1,34 @@
+{
+ "_id": "CsWa4WWjZvES8Cog",
+ "name": "Barrera de Cuchillas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>En el momento en que este conjuro es lanzado aparece un muro de cuchillas afiladas formando un círculo en torno a un punto designado por el lanzador. Cualquier criatura que intente atravesar la barrera de cuchillas sufrirá 8d8 de daño. El plano de rotación de las cuchillas será horizontal o vertical a elección del lanzador. Cualquier criatura que esté dentro de la barrera cuando la misma sea conjurada, puede realizar una tirada de salvación contra conjuros para no quedar atrapada. El tamaño de la barrera, a elección del conjurador, varía desde un metro cuadrado hasta seis metros cuadrados.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "3 asaltos/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "8d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CsWa4WWjZvES8Cog"
+}

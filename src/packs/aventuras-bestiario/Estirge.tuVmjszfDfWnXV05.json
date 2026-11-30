@@ -1,0 +1,107 @@
+{
+ "_id": "tuVmjszfDfWnXV05",
+ "name": "Estirge",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/bat-wing.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 m, 18 volando",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "250 mo",
+  "alignment": "Neutral",
+  "xp": 13,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las estirges son criaturas similares a murciélagos que se alimentan de la sangre de otros seres vivos. Se reúnen en grandes enjambres, aguardando en el interior de oscuras cuevas y pasadizos, a la espera de poder atravesar con sus afilados picos la carne de sus víctimas y extraerles la sangre. La picadura de una estirge causa 1d4 puntos de golpe e indica que se ha adherido a su víctima. Durante los sucesivos asaltos, la estirge seguirá causando 1d4 puntos de golpe hasta que su víctima consiga liberarse o termine por morir desangrada. Si está en vuelo, gana un bonificador +2 en su primer ataque por la rapidez de sus movimientos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 7 [12], DG 1 (4 pg), ATQ 1 x picotazo (1d4 + chupar sangre), BA 0, MV 3, 18 volando, TS G1, ML 9, VT 250, AL Neutral, PX 13.</p>"
+ },
+ "items": [
+  {
+   "_id": "KdaOOaCkaCUaF9cN",
+   "name": "Picotazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d4 + chupar sangre</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d4 + chupar sangre"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!tuVmjszfDfWnXV05.KdaOOaCkaCUaF9cN"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Estirge",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!tuVmjszfDfWnXV05"
+}

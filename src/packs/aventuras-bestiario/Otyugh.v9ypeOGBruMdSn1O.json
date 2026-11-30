@@ -1,0 +1,144 @@
+{
+ "_id": "v9ypeOGBruMdSn1O",
+ "name": "Otyugh",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 42,
+   "max": 42
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 m",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "6.000 mo",
+  "alignment": "Caótico",
+  "xp": 1570,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los otyugh son criaturas horribles que suelen vivir entre la basura, de la cual se alimentan. Su anatomía es la de una gran esfera carnosa de piel bulbosa y rugosa, dotada de una gran boca dentada y lengua enorme pustulosa. De su cuerpo surgen dos tentáculos dotados de ganchos y ventosas con los que atrapan a sus víctimas para arrastrarlas a su boca y devorarlas. Además, con el primer ataque con éxito, y siempre que sus presas fallen una tirada de salvación de veneno, trasmiten una enfermedad mortal llamada fiebre de la mugre, que quita 1d4 puntos de vida cada día hasta la muerte. Sólo puede ser contrarrestada con un conjuro de Curar enfermedad.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 3 [16], DG 8 (42 pg), ATQ 2 x tentáculos (1d8/1d8) o mordisco (2d4), BA +8, MV 18, TS G8, ML 9, VT 6.000, AL Caótico, PX 1.570.</p>"
+ },
+ "items": [
+  {
+   "_id": "AOqiIDy0xP9JsXWq",
+   "name": "Tentáculos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d8/1d8</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d8/1d8"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!v9ypeOGBruMdSn1O.AOqiIDy0xP9JsXWq"
+  },
+  {
+   "_id": "9WoWCFFucEBtGLYy",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!v9ypeOGBruMdSn1O.9WoWCFFucEBtGLYy"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Otyugh",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!v9ypeOGBruMdSn1O"
+}

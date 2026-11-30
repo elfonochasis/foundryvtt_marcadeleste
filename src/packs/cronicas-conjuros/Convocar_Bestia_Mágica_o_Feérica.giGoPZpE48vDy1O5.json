@@ -1,0 +1,34 @@
+{
+ "_id": "giGoPZpE48vDy1O5",
+ "name": "Convocar Bestia Mágica o Feérica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite convocar criaturas con una suma total de dados de golpe igual al nivel del lanzador. Las criaturas deben ser de naturaleza feérica o bestias mágicas. El lanzador puede repartir los dados de golpe en una o varias criaturas, según su criterio, aunque el lanzador no puede elegir a la criatura específica, ya que será el Narrador quien decidirá que criatura determinada aparece, según la región donde se encuentre el conjurador. El lanzador podrá convocar o bien bestias mágicas o bien criaturas feéricas, pero no una combinación de ambas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!giGoPZpE48vDy1O5"
+}

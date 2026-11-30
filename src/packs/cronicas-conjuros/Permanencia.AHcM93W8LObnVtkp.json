@@ -1,0 +1,34 @@
+{
+ "_id": "AHcM93W8LObnVtkp",
+ "name": "Permanencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este poderoso conjuro es capaz de alterar la energía arcana de otro hechizo invocado por el lanzador, permitiendo que los efectos del mismo sean permanentes al conjurarlo. Los conjuros del lanzador que pueden ser potenciados de esta forma son los siguientes: detectar lo invisible, detectar magia, detectar veneno, lenguas, leer magia, leer y comprender lenguas, protección contra flechas, resistir a los elementos y respirar bajo el agua. De manera adicional, el lanzador podrá transformar en permanentes los efectos de otros conjuros lanzados por terceros, ya sea sobre su persona, sobre otra criatura, sobre un objeto o sobre un área. Dichos conjuros serían: agrandar, alarma, boca mágica, círculo de teleportación, confusión, esfera prismática, golpe de viento, invisibilidad, luces danzantes, miedo, muro de fuego, muro de fuerza, nube apestosa, puerta de fase, símbolo, sonido fantasma y telaraña. Aunque a discreción del Narrador, es posible ampliar la lista anterior a otros conjuros. En el primer caso, un conjuro convertido en permanente solo puede ser disipado por un conjurador de un nivel superior al que poseía el lanzador en el momento en el que invocó la permanencia. En el segundo, disipar magia funciona de la forma habitual. En cualquier caso, en el proceso de lanzamiento del conjuro de permanencia, el mago perderá 1 punto de CON, que le será restaurado en el plazo de 1 mes si tiene éxito en una tirada de salvación de CON, pues de lo contrario la pérdida de CON será permanente.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "-",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AHcM93W8LObnVtkp"
+}

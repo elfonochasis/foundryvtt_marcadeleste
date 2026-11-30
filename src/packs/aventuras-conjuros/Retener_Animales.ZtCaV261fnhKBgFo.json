@@ -1,0 +1,34 @@
+{
+ "_id": "ZtCaV261fnhKBgFo",
+ "name": "Retener Animales",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro, el druida puede retener a un máximo de cuatro animales que se hallen dentro del alcance del conjuro durante dos asaltos por nivel de lanzador, aunque únicamente puede retener animales normales, ni monstruos ni animales mágicos. Los animales tienen derecho a una tirada de salvación contra conjuros para evitar ser retenidos. Cualquier animal retenido no podrá moverse, pero si es atacado mientras se encuentra retenido podrá moverse libremente una vez sufra daño.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "2 asaltos/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZtCaV261fnhKBgFo"
+}

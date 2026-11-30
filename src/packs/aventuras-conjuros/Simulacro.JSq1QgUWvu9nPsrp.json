@@ -1,0 +1,34 @@
+{
+ "_id": "JSq1QgUWvu9nPsrp",
+ "name": "Simulacro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Por medio de este conjuro, el lanzador podrá duplicar de tamaño a una criatura humanoide determinada (nunca mayor que un troll o un ogro). Este duplicado será en apariencia idéntico al original, aunque sólo con la mitad de sus puntos de golpe totales. El lanzador debe poseer alguna pequeña porción física de la anatomía de la criatura a duplicar para que el conjuro surta efecto, como pelo, trozos de uña, piel, saliva o incluso sangre. El duplicado sólo retendrá un 30% de la memoria y vivencias de la criatura duplicada, a discreción del Narrador. Este duplicado es de naturaleza mágica, estado que será revelado por un conjuro de Detectar magia o Visión verdadera. Cuando el duplicado pierda sus puntos de golpe morirá normalmente. Un conjuro de Disipar magia acabará con esta criatura de forma súbita.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JSq1QgUWvu9nPsrp"
+}

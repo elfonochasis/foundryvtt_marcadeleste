@@ -1,0 +1,34 @@
+{
+ "_id": "HSgpAe5Nrgu7j1bo",
+ "name": "Trampa de Lazo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite crear una trampa de lazo mágica indetectable, salvo por métodos mágicos. El lanzador necesita una cuerda real con un lazo, que una vez encantada, se funde con el entorno. El lazo puede cubrir un área de seis metros de diámetro como máximo. La trampa precisará que exista un objeto estable y sólido cerca para asirse al mismo, algo como un árbol, un pilar, una piedra, etcétera. Al activarse, la trampa podrá apresar a una criatura pequeña o mediana dentro del área cubierta, causando 1d6 puntos de daño según la víctima es elevada en el aire y queda suspendida. Una criatura atrapada sufre un penalizador -2 en sus tiradas de característica, excepto para DES, cuyo penalizador es de -4. Para liberarse será necesario una prueba de FUE contra un grado de dificultad de 5. La soga tiene 5 puntos de golpe estructurales y una CA de 13.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "3 asaltos",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HSgpAe5Nrgu7j1bo"
+}

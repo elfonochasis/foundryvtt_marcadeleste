@@ -1,0 +1,25 @@
+{
+ "_id": "Y6hO9aHG1ogqYoUF",
+ "name": "Enemigo usual (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez alcanzado el nivel 6, nuestro explorador podrá escoger un enemigo con el que esté muy familiarizado, para así obtener bonificadores cuando pelee contra el mismo. El Narrador debería velar para que el jugador seleccione una criatura consistente con el trasfondo y pasado del explorador. No tiene mucho sentido que el aventurero pudiera escoger una criatura con la que apenas haya combatido, bien por no ser habitual en el entorno donde el explorador ha desarrollado la mayor parte su actividad o por cualquier otro motivo.</p><p>Cuando el explorador combate contra su enemigo usual, dada su dilatada experiencia en refriegas y escaramuzas contra dicha criatura, obtiene un +2 a la tirada de ataque. También recibe un +2 a su CA. De igual modo, nuestro explorador obtiene un bonificador de +2 a las tiradas para rastrear a su enemigo usual. El explorador también será capaz de neutralizar venenos habituales usados por su enemigo seleccionado, ya sean estos manufacturados o de origen natural, a través de su habilidad de neutralizar venenos.</p><p>El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras de esta clase de aventurero imposibilita el uso de la habilidad.</p>",
+  "source": "Clase: Explorador",
+  "level": 6
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Y6hO9aHG1ogqYoUF"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "2JfDajEbw9bzAeeO",
+ "name": "Detectar Ilusiones",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con este hechizo, la criatura objetivo se percatará de manera inmediata de las ilusiones existentes en la dirección en la que esté mirando, dentro de un área de 15 metros de largo por 3 metros de ancho. La criatura debe concentrarse en la dirección elegida durante un asalto completo para obtener la información.</p><p><b>Componentes:</b> V, S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2JfDajEbw9bzAeeO"
+}

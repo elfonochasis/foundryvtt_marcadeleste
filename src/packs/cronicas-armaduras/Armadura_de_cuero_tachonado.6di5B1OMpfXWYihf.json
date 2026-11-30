@@ -1,0 +1,34 @@
+{
+ "_id": "6di5B1OMpfXWYihf",
+ "name": "Armadura de cuero tachonado",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/leather-vest.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Bonificador +3 a la CA.</p>",
+  "quantity": 1,
+  "weight": 10.0,
+  "ve": 3,
+  "cost": 30.0,
+  "acBonus": 3,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Ilusionista, Mago, Místico",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6di5B1OMpfXWYihf"
+}

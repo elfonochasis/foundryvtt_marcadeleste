@@ -1,0 +1,34 @@
+{
+ "_id": "vPOsj9ZeMvZ485nV",
+ "name": "Muro de Espinas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador será capaz de crear un muro de arbustos densos, duros y dotados de espinas aguzadas que impedirán el paso a otras criaturas. El área afectada será de 3 metros cúbicos por nivel del lanzador. Cualquier criatura que intente atravesar la maraña de arbustos espinosos, sufrirá 25 puntos de daño menos la cantidad representada por su CA cada asalto en contacto con el muro. Por ejemplo, un aventurero con CA 15 recibiría 10 puntos de daño. Para lograr un avance significativo, la criatura que lo intente debe tener éxito en una tirada de FUE contra un grado de dificultad de 10. Si falla, no conseguirá un avance significativo, pero igualmente recibirá el daño.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vPOsj9ZeMvZ485nV"
+}

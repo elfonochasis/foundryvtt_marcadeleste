@@ -1,0 +1,34 @@
+{
+ "_id": "PSz3IR0HSYt2pNvm",
+ "name": "Abrir / Cerrar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/padlock-open.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador podrá abrir una puerta o recipiente cerrado normalmente. La versión inversa permite cerrar un elemento por medios mundanos, por ejemplo, echando la llave de una puerta con cerradura.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "8 metros",
+  "duration": "-",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PSz3IR0HSYt2pNvm"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "eWRVOZQKufpLe9U0",
+ "name": "Detectar Hechizo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador detectar si una criatura está bajo los efectos de algún conjuro de Hechizar persona o similar que haga que pueda estar controlada o no sea libre para actuar. La criatura realiza una tirada de salvación contra conjuros y, si la supera, el clérigo no detecta nada, por el contrario, si la falla, el lanzador sabrá si se encuentra bajo los efectos de algún tipo de control mental y en concreto del conjuro en cuestión que la mantiene subyugada. El lanzador puede detectar hechizos en una criatura cada asalto mientras esté activa la duración del conjuro. Este conjuro es reversible y si se lanza sobre una criatura bajo los efectos de algún conjuro de control mental, hace que el mismo sea indetectable.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "1 turno",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eWRVOZQKufpLe9U0"
+}

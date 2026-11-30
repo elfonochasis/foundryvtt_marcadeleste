@@ -1,0 +1,34 @@
+{
+ "_id": "XSBRjg5493FWDGm4",
+ "name": "Glifo de Protección",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro traza una runa mágica que impide el paso a cualquier criatura no deseada que intente cruzar la zona protegida. El clérigo establece las condiciones para la protección, que pueden ser por tipo de criatura, alineamiento (bueno, malo), tamaño, etc. Por ejemplo, el lanzador puede establecer que la protección se dispare si pasa por la zona cualquier muerto viviente. Este glifo afecta a un área de 0,25 metros de radio por nivel de lanzador y cualquier criatura que lo desate sufre 1d4 puntos de golpe de daño eléctrico por nivel de lanzador. Si se supera una tirada de salvación contra conjuros, sólo recibirá mitad de daño; en cambio, si no se supera la tirada de salvación, sufriría el daño completo y quedaría ciego y sordo durante 1d6 asaltos.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente hasta descargado",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XSBRjg5493FWDGm4"
+}

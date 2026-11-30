@@ -1,0 +1,34 @@
+{
+ "_id": "fYiJ8og3ZQzDPWS8",
+ "name": "Aceite (frasco)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Recarga un farol; arrojado y prendido causa 1d6 de daño por fuego.</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 1,
+  "cost": 1.0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fYiJ8og3ZQzDPWS8"
+}

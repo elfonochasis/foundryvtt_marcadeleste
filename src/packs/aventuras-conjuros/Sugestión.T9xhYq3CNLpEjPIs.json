@@ -1,0 +1,34 @@
+{
+ "_id": "T9xhYq3CNLpEjPIs",
+ "name": "Sugestión",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador influenciar las acciones de la criatura receptora del conjuro, el mago podrá dar unas breves instrucciones a la criatura y ésta las obedecerá. El mago ha de pronunciar en la mente de la criatura las instrucciones en un lenguaje que la misma pueda comprender, de lo contrario la sugestión no surtirá efecto. Además, las instrucciones han de ser razonables, sugerir que ataque a sus compañeros, se suicide o cosas por el estilo, no tendrá efecto sobre la criatura. Sin embargo, sugerir que huya, que se alíe con ellos para alcanzar una meta conjunta y demás, sí surtirá efecto sobre la criatura (quedan a discreción del Narrador las acciones que pueden ser o no razonables para el individuo afectado). La víctima tiene derecho a una tirada de salvación para evitar esta sugestión.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "1 hora + 1 hora/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!T9xhYq3CNLpEjPIs"
+}

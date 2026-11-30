@@ -1,0 +1,34 @@
+{
+ "_id": "KsWzertD8Rb8PgYo",
+ "name": "Tormenta de Venganza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro, se crea una enorme nube de cien metros de radio como máximo, de la que comienza a descargarse una terrible tormenta con rayos y truenos. Cualquier criatura que se encuentre debajo de la nube tendrá que realizar una tirada de salvación contra conjuros o quedará cegada durante 1d12 minutos. A partir de ese momento y en cada asalto la tormenta tendrá un efecto diferente, para ello es necesario que el druida se mantenga concentrado y no realice ninguna otra acción. En el segundo asalto caerá una lluvia ácida que causará 4d6 puntos de golpe a todas las criaturas que se hallen debajo de la nube; en el tercer asalto caerán seis rayos en los lugares que indique el druida, causando cada rayo 10d6 puntos de golpe, las criaturas afectadas por el rayo tienen derecho a una tirada de salvación para sufrir sólo mitad de daño, y así sucesivamente lluvia ácida y rayos hasta que expire el conjuro.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "10 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "4d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KsWzertD8Rb8PgYo"
+}

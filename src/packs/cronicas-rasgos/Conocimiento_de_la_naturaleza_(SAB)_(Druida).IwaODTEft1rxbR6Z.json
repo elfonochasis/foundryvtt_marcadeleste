@@ -1,0 +1,25 @@
+{
+ "_id": "IwaODTEft1rxbR6Z",
+ "name": "Conocimiento de la naturaleza (SAB) (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los druidas poseen un exhaustivo y profundo conocimiento del medio natural, por ello pueden identificar sin mayor dificultad cualquier especie de flora y fauna presente en el entorno natural donde desarrolle su actividad: especie, cualidades especiales, etc. En otros entornos con los que esté menos familiarizado, el druida deberá realizar una tirada de sabiduría (SAB). Gracias a esta habilidad, el druida puede determinar si una planta o una fuente de agua es buena para comer o beber. Y también puede encontrar alimento en el entorno sin dificultad, amén de refugio. Si el druida desea encontrar sustento para otros además de para él, necesita invertir al menos 6 horas forrajeando y cazando. Este uso le permitirá mantener a 2d4 compañeros durante un día. El druida puede repetir el proceso hasta tres veces al día, si bien en el último intento solo podrá lograr sustento para 1d4 compañeros como máximo.</p>",
+  "source": "Clase: Druida",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IwaODTEft1rxbR6Z"
+}

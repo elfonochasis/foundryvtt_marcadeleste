@@ -1,0 +1,34 @@
+{
+ "_id": "6f3S5p0K1nYu2dyU",
+ "name": "Convocar Animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Por medio del conjuro de convocar animales podremos recibir la asistencia de criaturas de la naturaleza presentes en el área. El hechizo convoca animales según el nivel del lanzador, así un conjurador de nivel 6 podrá convocar a un animal de 6 dados de golpe, o uno de 4 DG y otro de 2 DG, o a media docena de animales de 1 DG, etc. Aunque el entorno en el que se encuentre el lanzador limita que animales responderán a la llamada. El conjurador podrá comunicarse a un nivel muy básico y pedir que peleen o realicen otras tareas sencillas. Los animales aparecerán en el punto designado dentro del alcance del conjuro y actuarán en el momento de iniciativa del lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6f3S5p0K1nYu2dyU"
+}

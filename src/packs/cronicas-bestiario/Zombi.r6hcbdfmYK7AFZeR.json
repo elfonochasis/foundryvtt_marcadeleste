@@ -1,0 +1,100 @@
+{
+ "_id": "r6hcbdfmYK7AFZeR",
+ "name": "Zombi",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "1",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 10,
+  "count": "1-10",
+  "size": "Mediano",
+  "intelligence": "Ninguna",
+  "kind": "muerto viviente",
+  "special": "<p>Un zombi es un muerto viviente que se tambalea en una vaga imitación de lo que fue en vida. Generalmente, son animados por conjuradores poderosos para que sirvan a sus oscuros propósitos. Los zombis carecen de voluntad propia, así que no se ven afectados por los conjuros de dormir o hechizar monstruo. Los clérigos pueden invocar a sus dioses para expulsarlos e, incluso, dominarlos a su voluntad. A los zombis les afectan las armas convencionales y, como son criaturas torpes y descoordinadas, no tiran por iniciativa y siempre atacan los últimos en cualquier enfrentamiento.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p><p><em>El manual omite el número de DG del zombi (“DG: (d8)”): se han usado 2, que es lo que corresponde a sus 10 PX.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "WdoIDQvwqcYj0qhs",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!r6hcbdfmYK7AFZeR.WdoIDQvwqcYj0qhs"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Zombi",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!r6hcbdfmYK7AFZeR"
+}

@@ -1,0 +1,137 @@
+{
+ "_id": "un7rh80wHRTozpBk",
+ "name": "Treant",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/tree-face.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "6",
+  "alignment": "Caótico bueno (CB)",
+  "xp": 495,
+  "count": "1-20",
+  "size": "Grande",
+  "intelligence": "Media",
+  "kind": "Planta",
+  "special": "<p><b>Especial:</b> camuflaje, animar a otros árboles, vulnerabilidad al fuego, pisotón</p><p>Los treants son árboles animados que presentan rasgos humanos en sus arrugados troncos. Si se quedan inmóviles, pasan fácilmente desapercibidos como un árbol común. Pueden caminar y comunicarse con el resto de criaturas que habitan los bosques, incluso pueden animar a otros árboles una vez al día (1d12 árboles). Los árboles así animados se moverán para atacar a los enemigos del treant, golpeando a sus víctimas una vez por asalto como criaturas de 5 DG y causando 1d8 puntos de daño. A los treants se les considera los guardianes del bosque. Deambulan por sus fronteras cuidando que nada perturbe sus dominios. En general toleran bien la presencia de extraños en el bosque (a menos que éstos porten de forma ostensible objetos amenazantes para los árboles, como hachas o antorchas encendidas). Sin embargo, no toleran la presencia de criaturas malignas, como orcos y ogros. Su dura constitución les convierte en enemigos formidables. Atacan utilizando sus ramas rugosas como si fueran dos brazos y con sus raíces pueden aplastar propinando un formidable pisotón de 4d6 puntos de daño, aunque si impacta, la víctima puede reducir el daño a la mitad con una tirada de salvación de DES. Los treant son especialmente débiles ante el fuego y reciben el doble de daño cuando son atacados por medio de este elemento.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "LFf6dQdyI7fLXYIO",
+   "name": "Golpetazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!un7rh80wHRTozpBk.LFf6dQdyI7fLXYIO"
+  },
+  {
+   "_id": "HJbfTjRvGmzsZvjG",
+   "name": "Pisotón",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Pisotón</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!un7rh80wHRTozpBk.HJbfTjRvGmzsZvjG"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Treant",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!un7rh80wHRTozpBk"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "A2cfiVskMpgtjZXq",
+ "name": "Armadura completa",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/breastplate.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Bonificador +8 a la CA. Incluye yelmo completo.</p>",
+  "quantity": 1,
+  "weight": 25.0,
+  "ve": 4,
+  "cost": 1000.0,
+  "acBonus": 8,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Asesino, Bardo, Druida, Explorador, Ilusionista, Ladrón, Mago, Místico",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!A2cfiVskMpgtjZXq"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "h55Thof2nKxJGbhW",
+ "name": "Tiza (1 pieza grande)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Tiza (1 pieza grande)</p>",
+  "quantity": 1,
+  "weight": 0.25,
+  "ve": 1,
+  "cost": 0.01,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!h55Thof2nKxJGbhW"
+}

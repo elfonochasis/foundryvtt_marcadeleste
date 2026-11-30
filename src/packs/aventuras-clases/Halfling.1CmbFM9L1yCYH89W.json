@@ -1,0 +1,292 @@
+{
+ "_id": "1CmbFM9L1yCYH89W",
+ "name": "Halfling",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/hobbit-dwelling.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediano: ladrón/guerrero (clase y raza).</p><p><b>Requisitos:</b> DES 9, CON 9. <b>Dado de golpe:</b> 1d6. <b>Nivel máximo:</b> 8.</p><p><b>Armas y armaduras:</b> Sin armas grandes de dos manos; las medianas (espada larga) a dos manos. Armadura adecuada a su tamaño.</p><p><b>PG:</b> un dado de golpe por nivel hasta el nivel máximo.</p>",
+  "hitDie": 6,
+  "primaryAbility": "des",
+  "requirements": {
+   "fue": 0,
+   "des": 9,
+   "con": 9,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "Sin armas grandes de dos manos; las medianas (espada larga) a dos manos. Armadura adecuada a su tamaño.",
+  "weaponText": "Sin armas grandes de dos manos; las de tamaño medio (espada larga) a dos manos",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 8,
+  "hpFixedFrom": 0,
+  "hpFixed": 0,
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 3,
+    "xp": 4000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 4,
+    "xp": 8000,
+    "ba": 2,
+    "thac0": 17,
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 5,
+    "xp": 16000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 6,
+    "xp": 32500,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 7,
+    "xp": 65000,
+    "ba": 4,
+    "thac0": 15,
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 8,
+    "xp": 130000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 9,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 10,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 11,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 12,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 13,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 14,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 15,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 16,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 17,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 18,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 19,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 20,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   }
+  ],
+  "secondary": false
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1CmbFM9L1yCYH89W"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "veJCT0PN5xOLf5j1",
+ "name": "Detectar Trampas y Pozos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magnifying-glass.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro, el lanzador es capaz de detectar trampas, pozos, caídas de pesos y riesgos similares a lo largo de un sendero de tres metros de ancho por doce de largo. Tales riesgos incluyen simples pozos, pesos que caen sobre la cabeza del personaje, trampas con criaturas mortales (por ejemplo arañas, droseras gigantes, hormigas león, etcétera) y trampas primitivas construidas con materiales naturales (trampas de lazo, de proyectiles, de cazador, etcétera). El conjuro es direccional: el lanzador tiene que mirar en la dirección deseada para determinar si existe un pozo o ha sido tendida una trampa en esa dirección. El conjurador así experimenta una sensación de peligro procedente de la dirección del riesgo detectado, que se incrementa a medida que se acerca al peligro. El lanzador averigua la naturaleza general del peligro (pozo, trampa, peso), pero no su operativa exacta ni cómo desarmarlo. Un examen más atento, sin embargo, le permite captar las maniobras que pueden desencadenar la trampa en cuestión. El conjuro detecta ciertos riesgos naturales: arenas movedizas (trampa), sumideros (pozos) o paredes inseguras de roca natural (caída de pesos). Otros riesgos, como una caverna que se inunda cuando llueve, una construcción insegura, o una planta de naturaleza venenosa, no son revelados. El conjuro no detecta trampas mágicas (salvo aquellas que operan mediante pozo, caída de peso o trampa de lazo) ni aquellas que son mecánicamente complejas.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "4 asaltos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!veJCT0PN5xOLf5j1"
+}

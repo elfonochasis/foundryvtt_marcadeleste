@@ -1,0 +1,34 @@
+{
+ "_id": "gQB5BTxVpZEbTWmA",
+ "name": "Deseo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Deseo es el conjuro más poderoso que puede aprender un mago, quizás el más potente de todos. Con un simple gesto y una escueta frase, el lanzador será capaz de alterar la realidad. De hecho, este conjuro puede duplicar cualquier conjuro de nivel 9 o inferior o crear efectos similares a Deseo limitado. Sin embargo, su poder va más allá, pues es tan ilimitado que es imposible que podamos reseñarlo aquí de manera efectiva. Por ello, recomendamos que sea el propio Narrador quien aplique los límites al mismo para adecuarlo al tono y ambiente de su campaña. Es decir, el Narrador tiene la última palabra para decidir si un deseo es adecuado o excede los límites de lo razonable.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "Ilimitado",
+  "duration": "Leer descripción del conjuro",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gQB5BTxVpZEbTWmA"
+}

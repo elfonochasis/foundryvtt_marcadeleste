@@ -1,0 +1,34 @@
+{
+ "_id": "bTs9mbY1bXOesPQQ",
+ "name": "Encantar Serpientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez es lanzado este conjuro, provoca que las serpientes que estén dentro del alcance cesen toda actividad y queden hipnotizadas con un leve movimiento oscilante de sus cabezas mientras dure el conjuro. Un clérigo puede encantar tantos DG de serpiente según el nivel que posea. Es decir, un clérigo de nivel 8 puede hechizar 8 DG de serpientes.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "Leer descripción del conjuro",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bTs9mbY1bXOesPQQ"
+}

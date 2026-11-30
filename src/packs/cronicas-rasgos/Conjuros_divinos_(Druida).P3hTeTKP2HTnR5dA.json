@@ -1,0 +1,25 @@
+{
+ "_id": "P3hTeTKP2HTnR5dA",
+ "name": "Conjuros divinos (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El druida puede canalizar la energía divina y transformarla en conjuros, capaces de provocar muchos y muy diversos efectos. Los conjuros a los que el druida puede acceder están descritos más adelante en este manual. El druida puede lanzar un número determinado de conjuros según su nivel, para lo que siguen la misma tabla que los clérigos.</p><p>Además, dependiendo del bonificador de sabiduría (SAB) que posea el druida, recibirá conjuros adicionales. Así pues, con una sabiduría de 13-15 recibirá un conjuro de nivel 1 extra. Si la puntuación de sabiduría es de 16 o 17, también recibe un hechizo extra de nivel 2. Y si la sabiduría del druida es de 18 o 19, además de lo anterior, obtendrá un sortilegio adicional de nivel 3. Como los clérigos, los conjuros extra se ganan cuando el druida obtiene la capacidad, según la tabla de progresión, para lanzar conjuros de ese nivel en particular.</p>",
+  "source": "Clase: Druida",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!P3hTeTKP2HTnR5dA"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "zFVozDYOJl1n3Sur",
+ "name": "Rayo Debilitador de Karkemish",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un rayo de color marrón sale despedido desde la palma de la mano del conjurador para trastocar la esencia vital del objetivo, transformando los posibles atributos primarios de FUE, DES y CON en secundarios mientras dure el efecto del conjuro. Además, la víctima sufrirá un penalizador -1 a su tirada de ataque y a su tirada de daño por cada cuatro niveles del lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "CON niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zFVozDYOJl1n3Sur"
+}

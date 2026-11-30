@@ -1,0 +1,25 @@
+{
+ "_id": "kzOPlaBiOhtQuIBG",
+ "name": "Montar y desmontar trampas (INT) (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un ladrón puede usar esta habilidad para localizar, montar o desmontar trampas. Cada uso requerirá su propia tirada. Por ejemplo, nuestro ladrón logra localizar una trampa haciendo uso de esta habilidad. Una vez localizada, intenta desmontarla, realizando una nueva tirada. El resultado de la misma es negativo, así que nuestro aventurero no logra comprender el mecanismo que activa la misma para desmontarlo, y es posible que, a discreción del Narrador, su fallido intento de desmontar la trampa provoque la activación de la misma.</p><p>Localizar una trampa en un lugar preciso, como el pomo de una puerta o su cerradura, llevará al menos 1 asalto. Detectar una trampa en una habitación de unos cuatro por cuatro metros supondrá al menos 1 turno de tiempo (1 minuto). Un resultado positivo en la tirada revelará la trampa más simple en un objeto o en el área inspeccionada, pues es posible que existan más trampas en el lugar u objeto. En este caso, se requerirá una tirada de buscar trampas para cada posible trampa presente. El ladrón también podrá detectar trampas mágicas, pero será mucho más complicado que hacerlo con las más mundanas. En este caso, y también en el caso de trampas mecánicas complejas, el Narrador puede incrementar el nivel de desafío basándose en el nivel o dados de golpe de aquel que montó la trampa.</p><p>En cualquier caso, será necesario que el ladrón disponga de herramientas propias de su oficio para tratar de desmontar o montar trampas. Generalmente, dependiendo de su naturaleza, un ladrón tarda 1d4 asaltos en desmontar una trampa. Para montar una trampa nueva, o volver a montar una ya descargada, será necesaria una tirada de habilidad, además de los materiales y herramientas precisas. Si el ladrón vuelve a montar una trampa que antes había desmontado con éxito, disfrutará de un bonificador +5 a su tirada.</p><p>Localizar una trampa no se verá afectado por la armadura que se porte, al contrario que el proceso de montar y desmontarlas, que sí resultará penalizado.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kzOPlaBiOhtQuIBG"
+}

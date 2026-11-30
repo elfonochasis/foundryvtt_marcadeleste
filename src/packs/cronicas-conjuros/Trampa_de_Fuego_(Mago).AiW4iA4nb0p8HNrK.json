@@ -1,0 +1,34 @@
+{
+ "_id": "AiW4iA4nb0p8HNrK",
+ "name": "Trampa de Fuego (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea una trampa de fuego que se puede poner en cualquier objeto que sea susceptible de ser cerrado, como una puerta, un cofre, una botella, etc. Una vez lanzado el conjuro sobre el objeto, este se desencadenará cuando el objeto sea abierto por cualquier criatura que no conozca la palabra clave que permite la apertura sin detonar la trampa. La explosión cubre un área de 1,5 metros de radio alrededor del objeto, todas las criaturas dentro de esta área sufrirán 1d10 puntos de daño más 1 PG por nivel del lanzador. Las criaturas afectadas tienen derecho a una tirada de salvación de DES para reducir el daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 turno",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "DES mitad",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "1d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AiW4iA4nb0p8HNrK"
+}

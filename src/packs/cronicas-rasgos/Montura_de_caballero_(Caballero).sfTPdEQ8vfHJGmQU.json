@@ -1,0 +1,25 @@
+{
+ "_id": "sfTPdEQ8vfHJGmQU",
+ "name": "Montura de caballero (Caballero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Poseer una montura digna es crucial para la posición y el estatus de un caballero. Además de su dinero inicial, los caballeros comienzan a jugar con un caballo de monta completamente equipado (silla, manta, alforjas, bocado y brida, arnés, herraduras y comida). Estas monturas son más resistentes que la mayoría, por lo que poseen 2d8+2 puntos de golpe. Un caballo de monta no está entrenado para el combate, por lo que nuestro caballero tendrá algunas dificultades para luchar desde esta montura (ver combate montado).</p><p>Caballo de monta: DG 2d8+2, CA 13, MV 20m, Salvación: F, Ataques: coz 1d4+1.</p>",
+  "source": "Clase: Caballero",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sfTPdEQ8vfHJGmQU"
+}

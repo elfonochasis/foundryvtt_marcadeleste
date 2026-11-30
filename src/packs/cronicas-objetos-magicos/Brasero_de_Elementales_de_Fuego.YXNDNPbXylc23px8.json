@@ -1,0 +1,30 @@
+{
+ "_id": "YXNDNPbXylc23px8",
+ "name": "Brasero de Elementales de Fuego",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Brasero de aspecto normal: encendido y con un poco de azufre, aparece un elemental de fuego que obedece al portador hasta que llega a 0 PG o se extinguen las brasas. Un elemental al día.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 100000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YXNDNPbXylc23px8"
+}

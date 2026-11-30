@@ -1,0 +1,34 @@
+{
+ "_id": "Q36cP23Rf7lTzW8C",
+ "name": "Invocar Elemental (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este hechizo, el lanzador podrá invocar un poderoso elemental de cualquiera de los cuatro planos elementales existente (fuego, tierra, agua y aire). Cada vez que sea lanzado este conjuro podrá ser invocado un elemental, hasta un máximo de cuatro en un día. El conjurador debe mantener la concentración para conservar el control de la criatura, no pudiendo realizar otra acción en dicho intervalo de tiempo, durante el cual podrá comandar al elemental e incluso ordenar su regreso a su plano de origen. No obstante, un conjuro de disipar el mal devolverá a la criatura a su plano. De igual modo, si el lanzador es perturbado en su concentración, atacado directamente o decide realizar otra acción, perderá el control del elemental, que se volverá contra él, atacándole furiosamente.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Q36cP23Rf7lTzW8C"
+}

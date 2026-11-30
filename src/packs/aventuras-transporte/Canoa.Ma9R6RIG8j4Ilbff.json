@@ -1,0 +1,30 @@
+{
+ "_id": "Ma9R6RIG8j4Ilbff",
+ "name": "Canoa",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>300 kg; tripulación 1. CA 9, 5-10 PGE.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 55.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ma9R6RIG8j4Ilbff"
+}

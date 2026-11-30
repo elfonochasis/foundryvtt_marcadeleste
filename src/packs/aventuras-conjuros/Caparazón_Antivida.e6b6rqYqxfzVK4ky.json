@@ -1,0 +1,34 @@
+{
+ "_id": "e6b6rqYqxfzVK4ky",
+ "name": "Caparazón Antivida",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro, se crea alrededor del druida un caparazón de diez metros de radio que impide el paso de cualquier criatura viva que sea enemiga del druida. El caparazón no impide el paso de elementales, golems, ni muertos vivientes. Si alguna criatura intenta atravesar el caparazón, será rechazada. Si el druida o algún de sus aliados emprenden alguna acción de ataque contra una criatura enemiga, ésta podrá atravesar el caparazón a partir de ese momento.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "10 minutos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!e6b6rqYqxfzVK4ky"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "9d1wcQzVDFIa60qG",
+ "name": "Impacto letal (Místico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando nuestro místico alcanza el nivel 10, y gracias a la experiencia acumulada, habrá desarrollado la capacidad de infligir un golpe mortal a sus enemigos. Solo podremos emplear esta técnica una vez a la semana. Para ello, el místico debe superar en nivel a su posible víctima y anunciar que usará la habilidad antes de tirar. Si tiene éxito y causa daño, su contrincante deberá realizar una tirada de salvación de CON. Si falla, la víctima muere. Al alcanzar el nivel 12, nuestro místico podrá controlar el momento exacto de la muerte, declarando tras el golpe en qué asalto posterior ocurre el fatal desenlace, y siendo su nivel actual el máximo número de asaltos que pueden transcurrir de esta forma. En este último caso, el místico puede incluso cancelar la muerte antes del asalto designado si tiene éxito en un ataque de toque.</p><p>El impacto letal no tiene efecto contra muertos vivientes o criaturas que solo pueden ser dañadas por armas mágicas o especiales, como armas de plata.</p>",
+  "source": "Clase: Místico",
+  "level": 10
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9d1wcQzVDFIa60qG"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "Mrp9rLf6vTGSkrti",
+ "name": "Gigante de fuego",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 51,
+   "max": 51
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40 m",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G11",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "14.000 mo",
+  "alignment": "Caótico",
+  "xp": 1900,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los gigantes son humanoides colosales, bárbaros que desprecian a otras razas. Lanzan enormes rocas (3d6 PG). Hasta 7 m; piel rojiza y barbas negras que crepitan; fortalezas junto a volcanes, guardias de hidras o gárgolas. Inmune al fuego.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "WFdx5XdzPBEbvoIr",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "5d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Mrp9rLf6vTGSkrti.WFdx5XdzPBEbvoIr"
+  },
+  {
+   "_id": "aYktszy8QotSd5tN",
+   "name": "Roca arrojada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/bone-mace.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Roca arrojada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Mrp9rLf6vTGSkrti.aYktszy8QotSd5tN"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gigante de fuego",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Mrp9rLf6vTGSkrti"
+}

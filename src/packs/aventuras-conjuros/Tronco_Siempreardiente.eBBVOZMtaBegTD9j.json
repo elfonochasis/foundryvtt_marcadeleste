@@ -1,0 +1,34 @@
+{
+ "_id": "eBBVOZMtaBegTD9j",
+ "name": "Tronco Siempreardiente",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo incrementa considerablemente la cantidad de tiempo que un objeto de madera (típicamente un tronco o similar) arderá produciendo llama y calor. Este conjuro no prenderá la madera, pues deber ser encendida previamente. Mientras dure el conjuro, la madera arderá produciendo el doble de calor que en condiciones normales. El conjuro es efectivo también en antorchas, doblando la duración típica de las mismas.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "1 hora por nivel",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eBBVOZMtaBegTD9j"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "mDKO0iiLCtJPDezB",
+ "name": "Formas de Animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador puede transformar a una criatura por nivel en un área de 7 x 7 metros en un animal de su elección. Las criaturas así afectadas continuarán en esta forma hasta que expire el conjuro o el lanzador decida darlo por terminado. Cuando un sujeto se convierta en animal mediante este conjuro, recuperará todos sus puntos de vida. Además, las criaturas transformadas adquirirán todas las habilidades del animal elegido, conservando a la par su conciencia y recuerdos. Todo el equipo transportado por cada individuo transformado se funde en su nueva forma, y será recuperado</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 hora/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mDKO0iiLCtJPDezB"
+}

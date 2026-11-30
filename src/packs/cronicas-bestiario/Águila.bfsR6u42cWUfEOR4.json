@@ -1,0 +1,100 @@
+{
+ "_id": "bfsR6u42cWUfEOR4",
+ "name": "Águila",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 6,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 35,
+  "movementText": "35 metros volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "ninguno",
+  "alignment": "Neutral (N)",
+  "xp": 0,
+  "count": "1-2",
+  "size": "Pequeño",
+  "intelligence": "Animal",
+  "kind": "animal",
+  "special": "<p><b>Especial:</b> Visión aguda, visión a grandes distancias</p><p>Animal común que los aventureros podrían adoptar como mascota o familiar (el manual sugiere usar estos datos como guía para otros animales comunes).</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "o2oyN6nrYUKaRKxl",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Garras</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!bfsR6u42cWUfEOR4.o2oyN6nrYUKaRKxl"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Águila",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!bfsR6u42cWUfEOR4"
+}

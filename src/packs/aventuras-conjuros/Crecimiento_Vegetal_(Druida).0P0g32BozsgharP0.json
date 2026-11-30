@@ -1,0 +1,34 @@
+{
+ "_id": "0P0g32BozsgharP0",
+ "name": "Crecimiento Vegetal (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro tiene dos usos diferentes a elección del lanzador: Puede hacer crecer la vegetación existente dentro del alcance del conjuro. Esta vegetación se enmaraña y entrelaza hasta formar una densa jungla, esto hace que las criaturas que quieran atravesar la zona vean limitados sus movimientos a la mitad de su velocidad normal. Para que se produzca este efecto es necesario que en la zona haya una vegetación con árboles y arbustos. El área de efecto es un cuadrado de seis metros de lado por nivel de lanzador. Permite al portador hacer que las cosechas, en un área cuadrada de 2,5 km, aumenten en 1d4 +1 x 10%. Este conjuro es muy apreciado en las comunidades agrícolas y en especial en lo que toca a la explotación de recursos naturales vegetales.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "160 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0P0g32BozsgharP0"
+}

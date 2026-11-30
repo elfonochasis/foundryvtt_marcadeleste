@@ -1,0 +1,34 @@
+{
+ "_id": "R1QZxKoruB9vfXUm",
+ "name": "Lentitud",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca a las criaturas afectadas la pérdida de la mitad de su movimiento y ataques; también causa una penalización de 4 a la categoría de armadura y al ataque, además de perder todas las bonificaciones por destreza. El lanzador puede afectar a tantas criaturas como niveles posea, es decir cinco criaturas para un nivel cinco, seis para un nivel seis, etc. El lanzador elige a la primera criatura que quiere ralentizar, y de seguido el conjuro afectará a los sujetos más cercanos a la criatura seleccionada dentro del alcance del conjuro. Las criaturas afectadas tienen derecho a una tirada de salvación contra conjuros con penalizador de -4, si la superan no se verán afectadas por el sortilegio.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "90 metros + 10 metros/nivel",
+  "duration": "3 asaltos + 1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!R1QZxKoruB9vfXUm"
+}

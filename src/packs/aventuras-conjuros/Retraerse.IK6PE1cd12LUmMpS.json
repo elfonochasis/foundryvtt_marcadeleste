@@ -1,0 +1,34 @@
+{
+ "_id": "IK6PE1cd12LUmMpS",
+ "name": "Retraerse",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al clérigo retraerse en el tiempo, así cada asalto real de juego será como dos asaltos, más un asalto por nivel de lanzador. Durante esos asaltos extra el clérigo podrá meditar sobre qué acción es mejor realizar, y podrá lanzar conjuros de curación sobre sí mismo y de adivinación como Augurio. El conjuro finaliza al expirar los asaltos o cuando el lanzador realice cualquier acción que no sean los conjuros mencionados anteriormente. El clérigo se queda en un estado de contemplación, por lo que no podrá moverse, únicamente le está permitido leer y realizar los movimientos necesarios para lanzar un conjuro.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IK6PE1cd12LUmMpS"
+}

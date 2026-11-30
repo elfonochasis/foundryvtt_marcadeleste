@@ -1,0 +1,34 @@
+{
+ "_id": "wezRNWEIfDtWoHbO",
+ "name": "Clarividencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este sortilegio permite al lanzador concentrarse en algún lugar y escuchar o ver (a elección del conjurador) casi como si el aventurero estuviera allí mismo. La distancia no es un factor, pero el lanzador debe tener cierta familiaridad con el sitio designado. Si el lugar está protegido por magia, como puede ser un hechizo de oscuridad (o silencio), el lanzador no podrá ver nada (u oír) mediante este conjuro. Si la oscuridad fuera natural, el conjurador podrá ver en un radio de 3 metros desde el punto exacto designado para el lanzamiento del hechizo. El plomo o las protecciones mágicas bloquean este hechizo, aunque el lanzador sabrá que su conjuro ha sido bloqueado. Clarividencia se puede dispersar mediante el hechizo disipar magia, y solo se puede utilizar sobre una localización que exista en el mismo plano de existencia que ocupe el lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wezRNWEIfDtWoHbO"
+}

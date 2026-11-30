@@ -1,0 +1,34 @@
+{
+ "_id": "EjH49gYzLOgqyJXF",
+ "name": "Protección contra el Mal (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo crea una esfera invisible en torno al cuerpo del lanzador, de manera que todo ataque perpetrado por criaturas malignas será penalizado en las tiradas de ataque con -1, mientras que el conjurador ganará un +1 a todas sus tiradas de salvación mientras dure el conjuro. Adicionalmente, todo individuo bajo los efectos de un conjuro de Hechizar persona no podrá atacar al conjurador. Este conjuro no contrarresta los efectos dañinos de un Proyectil mágico.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EjH49gYzLOgqyJXF"
+}

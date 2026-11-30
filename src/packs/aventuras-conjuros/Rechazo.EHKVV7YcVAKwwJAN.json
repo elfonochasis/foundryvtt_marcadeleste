@@ -1,0 +1,34 @@
+{
+ "_id": "EHKVV7YcVAKwwJAN",
+ "name": "Rechazo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este arcano únicamente se puede lanzar sobre un objeto inerte, y provoca que ninguna criatura u objeto, excepto el lanzador, se pueda acercar a menos de 0,5 metros del objeto. La criatura u objeto que intente acercarse es rechazado y empujado hacia atrás. Este conjuro es reversible, y hace que cualquier criatura u objeto que pase a menos de 0,5 metros del objeto sea empujada hacia el mismo. Si la criatura tuviera un tamaño grande o superior, el objeto se lanzaría hacia ella, quedando pegado a su cuerpo. La única forma de acabar con este conjuro es lanzando sobre el objeto Disipar magia.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EHKVV7YcVAKwwJAN"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "8Qt0akWXE1Sw8WOU",
+ "name": "Arco largo",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/bow-arrow.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Arma de proyectil</p>",
+  "quantity": 1,
+  "weight": 1.5,
+  "ve": 0,
+  "cost": 25.0,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "25 / 45 / 70",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma de proyectil"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8Qt0akWXE1Sw8WOU"
+}

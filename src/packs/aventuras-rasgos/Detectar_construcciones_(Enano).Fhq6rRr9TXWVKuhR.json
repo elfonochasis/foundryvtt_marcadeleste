@@ -1,0 +1,25 @@
+{
+ "_id": "Fhq6rRr9TXWVKuhR",
+ "name": "Detectar construcciones (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Detecta trampas, muros falsos, pendientes y construcciones ocultas con 1-2 en 1d6.</p>",
+  "source": "Clase: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Fhq6rRr9TXWVKuhR"
+}

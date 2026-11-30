@@ -1,0 +1,244 @@
+{
+ "_id": "ehUbE83bhnDMXeAZ",
+ "name": "Paladín",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/templar-shield.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p><b>Característica primaria:</b> CAR. <b>Dado de golpe:</b> 1d10. <b>Alineamiento:</b> Legal bueno.</p><p><b>Armas:</b> Cualquiera.</p><p><b>Armaduras:</b> Cualquiera.</p><p><b>PG:</b> 1d10 por nivel hasta el nivel 10; niveles 11-12: +4 PG fijos; a partir del 13 no aumentan dados ni PG ni BA. <b>PX:</b> +300.000 por nivel desde el nivel 13.</p><p><em>Sin tabla de conjuros: sus poderes son facultades de clase (aura divina de protección, imposición de manos, castigar el mal y expulsión de muertos vivientes).</em></p>",
+  "hitDie": 10,
+  "primaryAbility": "car",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "Cualquiera",
+  "weaponText": "Cualquiera",
+  "alignmentText": "Legal bueno",
+  "xpIncrement": 300000,
+  "maxLevel": 0,
+  "hpFixedFrom": 11,
+  "hpFixed": 4,
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 2,
+    "xp": 2701,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 3,
+    "xp": 5501,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 4,
+    "xp": 12001,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 5,
+    "xp": 24001,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 6,
+    "xp": 48001,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 7,
+    "xp": 95001,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 8,
+    "xp": 180001,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 9,
+    "xp": 360001,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 10,
+    "xp": 700001,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 11,
+    "xp": 1000001,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 12,
+    "xp": 1300001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 13,
+    "xp": 1600001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 14,
+    "xp": 1900001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 15,
+    "xp": 2200001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 16,
+    "xp": 2500001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 17,
+    "xp": 2800001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 18,
+    "xp": 3100001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 19,
+    "xp": 3400001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 20,
+    "xp": 3700001,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   }
+  ],
+  "secondary": false
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ehUbE83bhnDMXeAZ"
+}

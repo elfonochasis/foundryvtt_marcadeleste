@@ -1,0 +1,25 @@
+{
+ "_id": "YfXoTlVz14qJQa76",
+ "name": "Curar enfermedad (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A primer nivel, nuestro paladín puede curar cualquier enfermedad 1 vez por semana. Esta habilidad mejora según progresa en experiencia, pues a nivel 6 podrá hacerlo dos veces por semana y a partir de nivel 12, tres veces por semana.</p>",
+  "source": "Clase: Paladín",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YfXoTlVz14qJQa76"
+}

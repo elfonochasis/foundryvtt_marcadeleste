@@ -1,0 +1,25 @@
+{
+ "_id": "HXh9agrTi5AtuA0L",
+ "name": "Maestría en combate (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a su entrenamiento y las rudas condiciones en las que desarrollan su actividad, mayoritariamente al aire libre y en entornos salvajes hostiles, los exploradores poseen facultades marciales muy notables. Cuando lucha contra criaturas humanoides (como hobgoblins, goblins, orcos, gnolls, kobolds y demás) o gigantes (gigantes, ogros, cíclopes), los exploradores causan daño extra a razón de un +1 por nivel. Por ejemplo, un explorador de nivel 7 causará 7 puntos de daño adicionales. El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras para esta clase de aventurero negará el uso de esta habilidad.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HXh9agrTi5AtuA0L"
+}

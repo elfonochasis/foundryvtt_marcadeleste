@@ -1,0 +1,25 @@
+{
+ "_id": "duIHiRbK7P4tfcNy",
+ "name": "Escalar muros (DES) (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los ladrones son hábiles trepadores y pueden escalar superficies que otros aventureros encontrarían imposibles de superar, aunque necesitan contar con el equipo y las condiciones adecuadas. Así pues, podrán escalar con soltura a la mitad de su rango de movimiento normal. Un fallo en la tirada supondrá que el ladrón no avanza, solo un fallo por una diferencia de 5 puntos o más significará que el ladrón se cae.</p><p>El uso de esta habilidad dependerá de la armadura que se porte, cualquier armadura que no esté presente en la lista de armaduras de esta clase de aventurero imposibilita el uso de la habilidad.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!duIHiRbK7P4tfcNy"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "GHWnA4j5fAtk7c98",
+ "name": "Curar Heridas Graves",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/healing.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro nos permitirá sanar una herida grave o eliminar la parálisis. Si usamos el conjuro para curar una herida, la misma sanará 2d8+2 puntos de golpe. Por el contrario, no curará punto alguno si el conjuro es empleado para eliminar los efectos de la parálisis. Este sortilegio nunca subirá los puntos de golpe por encima del máximo actual del aventurero. Obviamente, un clérigo puede curarse a sí mismo. También puede emplearse su reverso, Causar heridas graves, lo cual ocasiona un daño de 2d8+2 a la criatura tocada. Es necesario una tirada de ataque para lograr tocar a la víctima y que el conjuro tenga éxito. Si el receptor está incapacitado para defenderse, no será necesaria esta tirada.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "2d8+2",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GHWnA4j5fAtk7c98"
+}

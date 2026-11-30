@@ -1,0 +1,34 @@
+{
+ "_id": "cX1gaHL550fju3yn",
+ "name": "Muro de Fuerza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una barrera de fuerza en el sitio que designe el lanzador dentro del alcance del conjuro. Dicha barrera será invisible y no permitirá que nada la traspase, deteniendo todos los ataques físicos y mágicos que intenten penetrarla, así como a cualquier criatura. El muro de fuerza no será destruido por un conjuro de Disipar magia, únicamente se ve afectado por el conjuro de Desintegrar, que lo destruye totalmente. La única forma de atravesar el muro es mediante un conjuro de Teleportar. El muro puede tener unas dimensiones de 30 metros, y se le puede dar la forma que se quiera: esférica, semiesférica, quebrada, etc. El conjurador puede extinguir el conjuro cuando lo desee.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "10 minutos + 1 minuto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cX1gaHL550fju3yn"
+}

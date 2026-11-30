@@ -1,0 +1,144 @@
+{
+ "_id": "ziHW48Gke5AOmXc1",
+ "name": "Liche",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 6,
+   "bonus": 12
+  },
+  "hp": {
+   "value": 44,
+   "max": 44
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 30,
+  "movementText": "30 m",
+  "saves": {
+   "veneno": 7,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 8,
+   "conjuros": 6
+  },
+  "saveText": "M18",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "80.000 mo (+15.000 por nivel superior al 20)",
+  "alignment": "Caótico",
+  "xp": 10500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Un liche es un poderoso mago que ha conseguido burlar la muerte por medio de artificios mágicos, lo cual le ha otorgado una antinatural prolongación de la vida. A pesar de todo, su cuerpo sigue envejeciendo y su aspecto suele ser el de un decrépito cadáver anciano que viste con lujosas túnicas y se pasea tambaleante entre pilas de libros polvorientos. Para conseguir llegar a esta prolongación antinatural de la vida, el conjurador ha tenido que pactar con fuerzas oscuras a cambio de favores o sumisión. En compensación recibe una especie de no muerte que le permite continuar con sus estudios arcanos. Todos los liches deben ser al menos de nivel veinte o superior para conseguir llegar a semejante grado de conocimiento. Esto les permite progresar, como se muestra en la tabla inferior, hasta alcanzar niveles de saber muy elevados. La sola presencia de un liche provoca miedo a todos aquellos cuyo nivel sea cinco o inferior (sin posibilidad de tirada de salvación). El resto debe superar una tirada de salvación contra parálisis o quedarán petrificados por el terror de enfrentarse a una criatura de estas características. Un solo toque con su dedo cadavérico causa el mismo efecto. Además de infligir 1d10 puntos de golpe, la víctima que sufra el contacto de un liche debe superar una tirada de salvación contra parálisis o quedará inmovilizada durante 1d100 días. Como el resto de muertos vivientes, los liches pueden ser expulsados (pero no destruidos), por los clérigos. Son inmunes a todos los conjuros de cuarto nivel o inferior, además de a los conjuros de Hechizar monstruo, Dormir, Poliformar, Rayo eléctrico, Rayo golpeador y Palabra poderosa matar. A su vez, sólo se les puede causar daño físico por medio de armas mágicas. En sus muchos años de estudios, la mayoría de los liches son capaces de poseer, e incluso fabricar, objetos mágicos con los que protegerse. Siempre llevan en su poder al menos 1d4+1 de estos artefactos. El Narrador tiene libertad en la selección de los mismos. Además debe seleccionar con cuidado las trampas y otros artilugios con los que los liches salvaguardan sus guaridas y tesoros. Los liches pueden comandar a todo un séquito de criaturas no muertas. Por medio de la concentración, el liche invoca a las fuerzas oscuras y transcurridos 1d100 turnos se materializa el tipo de criatura deseada. Esta habilidad sólo está limitada a un espécimen de criatura convocada cada vez. Para determinar aleatoriamente el tipo de muerto viviente que convoca el liche, lanza un 1d20 y selecciona lo aparecido de la tabla que hay en la siguiente página.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><em>Ficha de un liche de nivel 21 (9d6+12 PG, 10.500 PX) según la tabla del manual: nivel 22 = 9d6+13 / 11.750 PX, y así hasta el nivel 34 = 9d6+25 / 26.750 PX (+1 PG y +1.250 PX por nivel).</em></p><p><b>Ficha del manual:</b> CA 0 [19], DG Ver descripción, ATQ 1 x toque o conjuro, BA +10, MV 30, TS M18, ML 10, VT 80.000 mo (+15.000 mo por nivel superior al 20) , AL Caótico, PX Ver descripción.</p>"
+ },
+ "items": [
+  {
+   "_id": "fKfRRDDmW75raRYm",
+   "name": "Toque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>TS contra parálisis o inmovilizado 1d100 días</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "TS contra parálisis o inmovilizado 1d100 días"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ziHW48Gke5AOmXc1.fKfRRDDmW75raRYm"
+  },
+  {
+   "_id": "gg27NWEJxqjjKjIA",
+   "name": "Conjuro",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>como mago de nivel 21+</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "como mago de nivel 21+"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ziHW48Gke5AOmXc1.gg27NWEJxqjjKjIA"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Liche",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ziHW48Gke5AOmXc1"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "4CMFjXujDXEIl5cT",
+ "name": "Ankheg",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/centipede.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 25,
+   "max": 25
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "1.100 mo",
+  "alignment": "Neutral",
+  "xp": 200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los ankhegs son monstruosas criaturas que se desplazan por el interior de la tierra y sorprenden a sus víctimas emergiendo del subsuelo. Su apariencia física recuerda a la de un enorme insecto acorazado, poseyendo dos grandes pinzas con las que horadan el subsuelo y pueden atenazar a sus enemigos. Su cabeza es alargada, provista de recias mandíbulas articuladas. La táctica que emplean estos monstruos consiste en camuflarse bajo el suelo y sorprender a los incautos. Su presencia queda delatada cuando comienza a temblar el suelo y aparecen las dos enormes pinzas del monstruo. Mientras utilizan esta táctica, los ankhegs siempre sorprenden y ganan la iniciativa en un eventual ataque. Las tenazas de los ankhegs son de una dureza extraordinaria. Cuando un ankheg golpea a un enemigo con ellas, además del daño recibido, el aventurero queda atrapado en la pinza y será seccionado por la mitad a menos que consiga librarse de la presa en 2d8 asaltos. Mientras el aventurero permanezca atrapado en la pinza sufrirá daño automático cada asalto, sin necesidad de que la criatura realice tirada de ataque.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 4 + 2 (25 pg), ATQ 2 x pinzas (1d10/1d10) + mordedura (1d8), BA +4, MV 12, TS G3, ML 7, VT 1.100 mo, AL Neutral, PX 200.</p>"
+ },
+ "items": [
+  {
+   "_id": "RQtwDhRlB0et3Uqk",
+   "name": "Pinzas",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d10/1d10</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d10/1d10"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!4CMFjXujDXEIl5cT.RQtwDhRlB0et3Uqk"
+  },
+  {
+   "_id": "gm1krmMX5UM12eo3",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!4CMFjXujDXEIl5cT.gm1krmMX5UM12eo3"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ankheg",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!4CMFjXujDXEIl5cT"
+}

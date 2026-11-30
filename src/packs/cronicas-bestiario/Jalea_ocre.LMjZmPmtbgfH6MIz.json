@@ -1,0 +1,100 @@
+{
+ "_id": "LMjZmPmtbgfH6MIz",
+ "name": "Jalea ocre",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/slime.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 6,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 33,
+   "max": 33
+  },
+  "ac": {
+   "value": 4,
+   "alt": ""
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "5",
+  "alignment": "Neutral (N)",
+  "xp": 300,
+  "count": "1-2",
+  "size": "Grande",
+  "intelligence": "Ninguna",
+  "kind": "mucílago",
+  "special": "<p><b>Especial:</b> ácido</p><p>La jalea ocre es una especie de ameba gigante que solamente se ve afectada por el fuego o el frío. Posee la capacidad de filtrarse a través de pequeñas grietas y puede destruir la madera, el cuero y las telas debido a su naturaleza ácida. Su ataque se produce por contacto con la piel desnuda y causa 2d6 puntos de daño cuando roza la piel descubierta. Si un conjurador ataca a una jalea con rayos, lo único que conseguirá será dividir al ser en 2d4 jaleas ocres más pequeñas que atacarán como si se trataran de monstruos con 2 DG y causarán la mitad del daño que una jalea ocre normal.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "mF9GMe1fCWHMmtXC",
+   "name": "Ácido",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/acid-blob.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Ácido</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!LMjZmPmtbgfH6MIz.mF9GMe1fCWHMmtXC"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Jalea ocre",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!LMjZmPmtbgfH6MIz"
+}

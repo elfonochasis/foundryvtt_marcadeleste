@@ -1,0 +1,37 @@
+{
+ "_id": "aeJSnf8yecf7CXJH",
+ "name": "Arco largo",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/bow-arrow.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Dos manos</p>",
+  "quantity": 1,
+  "weight": 1.5,
+  "ve": 4,
+  "cost": 25.0,
+  "damage": "1d6",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "30 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Dos manos"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aeJSnf8yecf7CXJH"
+}

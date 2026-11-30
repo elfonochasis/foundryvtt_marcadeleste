@@ -1,0 +1,144 @@
+{
+ "_id": "I67Nq52F3T9YF3id",
+ "name": "Dragón azul",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m, 24 volando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "13.500 mo",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los dragones son criaturas ancianas, inteligentes y suspicaces que atesoran riquezas. Su aliento (hasta tres veces al día) causa tanto daño como PG tenga el dragón en ese momento. Tras el aliento tira 1d6: 1-3 garras y mandíbulas; 4-6 vuelve a lanzar el aliento.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Hábitat:</b> Desiertos, llanuras. <b>Letargo:</b> 20% (dormido: +2 al primer ataque). <b>Comunicación:</b> 40%. <b>Aliento</b> (hasta 3 veces/día; daño = PG actuales del dragón; TS de aliento para la mitad): 30 × 2 m; línea; rayos. <b>Conjuros de mago por nivel (1/2/3):</b> 4 / 4. Los datos son de un dragón de tamaño medio: ±3 DG según edad (TS de G9 a G19–G20 según la edad).</p>"
+ },
+ "items": [
+  {
+   "_id": "nyOdJrpFzHCRhI99",
+   "name": "Garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!I67Nq52F3T9YF3id.nyOdJrpFzHCRhI99"
+  },
+  {
+   "_id": "qXP3HxuafDRRGnMs",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!I67Nq52F3T9YF3id.qXP3HxuafDRRGnMs"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón azul",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!I67Nq52F3T9YF3id"
+}

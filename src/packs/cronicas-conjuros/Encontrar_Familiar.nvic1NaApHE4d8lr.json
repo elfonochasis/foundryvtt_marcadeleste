@@ -1,0 +1,34 @@
+{
+ "_id": "nvic1NaApHE4d8lr",
+ "name": "Encontrar Familiar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con este conjuro el lanzador llama a un familiar para que sea su compañero, normalmente un animal pequeño. La invocación requiere consumir materiales por valor de 100 mo. Una vez que el familiar aparece, se crea un vínculo entre el animal y el lanzador que permite a este último dar breves órdenes al familiar. El conjuro, adicionalmente, vincula los poderes sensoriales del familiar con los de su amo, aunque solo mientras el familiar permanezca a una distancia máxima de 1,5 kilómetros.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 día",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nvic1NaApHE4d8lr"
+}

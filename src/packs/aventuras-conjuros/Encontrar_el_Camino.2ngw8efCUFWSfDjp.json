@@ -1,0 +1,34 @@
+{
+ "_id": "2ngw8efCUFWSfDjp",
+ "name": "Encontrar el Camino",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al clérigo hallar el camino más corto y directo para entrar o salir de un lugar, tanto si es al aire libre o bajo tierra. Este conjuro sólo funciona con localizaciones concretas, no sirve, por ejemplo, para localizar el camino hacia el lugar en el que se encuentra un liche que ha de destruir o para conocer la localización de un artefacto. El lugar buscado ha de estar en el mismo plano que el lanzador. Una vez lanzado, el clérigo siempre sabe qué dirección debe tomar para hallar el lugar buscado. El conjuro termina cuando se llega al destino. Este conjuro es reversible (Perder el camino) y hace que la criatura perdida no logre encontrar un lugar designado por el clérigo aunque lo conociera anteriormente. El sujeto tiene derecho a una tirada de salvación contra conjuros para evitar el efecto.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 turno por nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2ngw8efCUFWSfDjp"
+}

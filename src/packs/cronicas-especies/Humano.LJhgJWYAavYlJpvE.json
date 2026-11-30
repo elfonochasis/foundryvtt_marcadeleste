@@ -1,0 +1,42 @@
+{
+ "_id": "LJhgJWYAavYlJpvE",
+ "name": "Humano",
+ "type": "species",
+ "img": "systems/marca-del-este/icons/gi/species/swordman.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p><b>Velocidad:</b> 10 m. <b>Tamaño:</b> Mediana.</p><p><b>Idiomas iniciales:</b> Común y un lenguaje regional (a criterio del Narrador).</p><p><b>Esperanza de vida:</b> Hasta 70 años (edad media a los 35, madura a los 53).</p><p><b>Clases predilectas:</b> Todas.</p>",
+  "abilityMods": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "size": "Mediana",
+  "movement": 10,
+  "languages": "Común y un lenguaje regional (a criterio del Narrador)",
+  "features": [
+   {
+    "name": "Versatilidad",
+    "description": "Características primarias: una según la clase y dos de libre elección (el resto de especies solo una)."
+   }
+  ],
+  "acNoArmor": 0,
+  "situational": []
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LJhgJWYAavYlJpvE"
+}

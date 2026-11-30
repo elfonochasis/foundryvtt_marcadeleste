@@ -1,0 +1,34 @@
+{
+ "_id": "0sxtbGqV3oAAbfWh",
+ "name": "Retener Persona",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro, las criaturas humanoides quedan paralizadas. El conjuro sólo afecta a 1d4 individuos de tamaño mediano o inferior, pero no a criaturas grandes o superiores en tamaño a un ogro. Para eludir los efectos del conjuro, las criaturas han de superar una tirada de salvación contra conjuros. Quien quede retenido no podrá moverse ni hablar, pero es consciente de lo que ocurre a su alrededor. Si el conjuro es dirigido a un solo individuo, éste realizará su tirada de salvación con un penalizador de -2. El conjuro no afecta a muertos vivientes.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "120 metros",
+  "duration": "9 turnos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0sxtbGqV3oAAbfWh"
+}

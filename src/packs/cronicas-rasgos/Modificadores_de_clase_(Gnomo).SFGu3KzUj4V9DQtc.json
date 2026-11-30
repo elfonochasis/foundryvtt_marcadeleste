@@ -1,0 +1,25 @@
+{
+ "_id": "SFGu3KzUj4V9DQtc",
+ "name": "Modificadores de clase (Gnomo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Como asesino o ladrón: +3 a escuchar.</p>",
+  "source": "Especie: Gnomo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SFGu3KzUj4V9DQtc"
+}

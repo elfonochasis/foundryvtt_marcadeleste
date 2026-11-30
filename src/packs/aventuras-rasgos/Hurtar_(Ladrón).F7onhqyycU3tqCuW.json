@@ -1,0 +1,25 @@
+{
+ "_id": "F7onhqyycU3tqCuW",
+ "name": "Hurtar (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El ladrón, usando esta habilidad, puede intentar robar algo a una víctima determinada, ya sea su bolsa de monedas, objetos en una mochila, etc. Una tirada en la tabla de habilidades que sobrepase el doble, o más del doble, de la cifra necesaria, vendrá a significar que la víctima del hurto se ha percatado del mismo con las consecuencias que establezca el Narrador.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!F7onhqyycU3tqCuW"
+}

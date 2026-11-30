@@ -1,0 +1,34 @@
+{
+ "_id": "6OEeCZwjPJOtcDcG",
+ "name": "Convocar Elemental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador puede abrir un portal con el plano elemental de su elección (agua, tierra, fuego o aire), invocando a un elemental de 12 DG para que se ponga a sus órdenes. El elemental convocado tendrá al menos 4 puntos de golpe por cada dado de golpe. La criatura se pondrá a las órdenes del lanzador mientras dure el conjuro, y nunca le atacará, incluso si alguien ajeno gana el control del elemental. El lanzador puede dar por terminado el conjuro en cualquier momento.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "50 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6OEeCZwjPJOtcDcG"
+}

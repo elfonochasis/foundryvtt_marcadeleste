@@ -1,0 +1,25 @@
+{
+ "_id": "KcK8jY4rnq3XhSM1",
+ "name": "Resistencia a los elementos (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al alcanzar el nivel 2, el druida gana un bonificador de +2 a sus tiradas de salvación contra ataques basados en los elementos, como fuego, agua, tierra, aire, frío e incluso el rayo.</p>",
+  "source": "Clase: Druida",
+  "level": 2
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KcK8jY4rnq3XhSM1"
+}

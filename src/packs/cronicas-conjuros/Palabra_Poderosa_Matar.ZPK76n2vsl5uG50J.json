@@ -1,0 +1,34 @@
+{
+ "_id": "ZPK76n2vsl5uG50J",
+ "name": "Palabra Poderosa Matar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con una sola palabra, el conjurador es capaz de acabar con la vida de un solo oponente o de un grupo de criaturas a no más de 30 metros, sin importar si las víctimas son capaces de escuchar la palabra pronunciada. El lanzador debe decidir si seleccionar como objetivo a una criatura individual o a un grupo antes de lanzar el hechizo. Si apunta a una sola criatura, esta muere si tiene 70 puntos de golpe o menos. Si se lanza contra un grupo, matará a todas las criaturas en un radio de 10 metros del punto designado por el lanzador, siempre que tengan 15 puntos de golpe o menos, y hasta sumar un total acumulado de 140 puntos de golpe como máximo. El hechizo afecta a las criaturas en orden ascendente de puntos de golpe.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "30 metros",
+  "duration": "Instantáneo",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZPK76n2vsl5uG50J"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "dVqlrlW4gcbsLjaQ",
+ "name": "Cocatriz",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/wyvern.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 m, 40 volando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "1.300 mo",
+  "alignment": "Neutral",
+  "xp": 425,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>La cocatriz es una monstruosa criatura muy similar a un ave de granja, por lo cual suele pasar desapercibida, aunque su pico dentado y sus alas como de águila delatan su naturaleza mágica y peligrosa. De hecho, la cocatriz es una criatura procedente de otro plano que puede petrificar a un enemigo si éste recibe un picotazo del extraño ser. La víctima debe superar una tirada de salvación contra parálisis al recibir un ataque o terminará petrificada.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 6 [13], DG 5 (22 pg), ATQ 1 x picotazo (1d6) + petrificación, BA +4, MV 20, 40 volando, TS G5, ML 7, VT 1.300, AL Neutral, PX 425.</p>"
+ },
+ "items": [
+  {
+   "_id": "YHVKcCaejZ4mfV0p",
+   "name": "Picotazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Picotazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!dVqlrlW4gcbsLjaQ.YHVKcCaejZ4mfV0p"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cocatriz",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!dVqlrlW4gcbsLjaQ"
+}

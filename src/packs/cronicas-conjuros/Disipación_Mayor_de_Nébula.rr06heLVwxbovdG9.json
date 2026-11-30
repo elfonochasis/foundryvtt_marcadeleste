@@ -1,0 +1,34 @@
+{
+ "_id": "rr06heLVwxbovdG9",
+ "name": "Disipación Mayor de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez lanzado este conjuro, todos los sortilegios, efectos y objetos mágicos en un radio de 20 metros, excepto los del lanzador y las criaturas elegidas por él, son disipados automáticamente. Es decir, cualquier hechizo activo en ese momento termina y los objetos mágicos pierden sus propiedades (que se recuperan si salen del rango de alcance o cuanto termina el hechizo). Únicamente se libran de los efectos de este conjuro los artefactos mágicos más poderosos, aunque a discreción del Narrador, podrían tener que superar una tirada de salvación, tal y como se describe en el epígrafe sobre tiradas de salvación de objetos del capítulo 6.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "10 min/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!rr06heLVwxbovdG9"
+}

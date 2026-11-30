@@ -1,0 +1,34 @@
+{
+ "_id": "3eVBAbjcQNIXORLu",
+ "name": "Discernir Ubicación / Ocultar Ubicación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este potente hechizo nos permitirá averiguar la ubicación exacta de una criatura u objeto, por lejos que esté, incluso si anduviera en otro plano. Por regla general, el conjuro de discernir ubicación puede ignorar conjuros que bloqueen el escudriñamiento o similares (a discreción del Narrador). Sin embargo, el reverso de este conjuro, ocultar ubicación, además de ofrecer protección contra escudriñamientos, objetos de visión como bolas mágicas, etc., también proporciona protección contra este mismo conjuro en su versión estándar.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Ver texto",
+  "duration": "Instantáneo",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3eVBAbjcQNIXORLu"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "SKCo4J4mguXzHinY",
+ "name": "Mano Espectral",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una mano fantasmal conformada por la propia esencia del mago. Dentro del radio de acción del conjuro, esta mano se moverá libremente, aunque no podrá atravesar cuerpos sólidos, ni moverlos. La mano sirve exclusivamente para realizar conjuros de toque, es decir a través de la mano el lanzador podrá ejecutar a distancia conjuros en los que es necesario tocar al objetivo. La mano puede ser disipada mágicamente y solo recibe daño mágico (posee 1d4 puntos de golpe). El daño que sufra la mano también lo soportará el mago. La mano permanecerá activa durante toda la duración del conjuro pudiendo realizar una acción cada asalto.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros + 5 metros/nivel",
+  "duration": "2 asaltos/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SKCo4J4mguXzHinY"
+}

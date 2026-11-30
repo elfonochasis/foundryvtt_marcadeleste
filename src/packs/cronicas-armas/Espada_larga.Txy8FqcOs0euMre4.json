@@ -1,0 +1,37 @@
+{
+ "_id": "Txy8FqcOs0euMre4",
+ "name": "Espada larga",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Versátil (a dos manos 2d4)</p>",
+  "quantity": 1,
+  "weight": 1.5,
+  "ve": 3,
+  "cost": 10.0,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Versátil (a dos manos 2d4)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Txy8FqcOs0euMre4"
+}

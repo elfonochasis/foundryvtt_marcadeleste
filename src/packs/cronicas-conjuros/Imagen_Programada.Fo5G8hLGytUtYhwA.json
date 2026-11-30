@@ -1,0 +1,34 @@
+{
+ "_id": "Fo5G8hLGytUtYhwA",
+ "name": "Imagen Programada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro produce los mismos efectos que imagen verdadera; sin embargo, el lanzador puede establecer una condición para que la ilusión se active (esta condición debe estar basada en algo que se pueda percibir). El conjuro permanecerá activo mientras no se active la ilusión.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 asalto/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Fo5G8hLGytUtYhwA"
+}

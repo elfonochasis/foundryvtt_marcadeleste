@@ -1,0 +1,34 @@
+{
+ "_id": "ilyxnJ8vHOU5htvy",
+ "name": "Runas Explosivas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez desencadenado el conjuro, el lanzador traza unas runas mágicas de aspecto inocuo en un libro, pergamino, mapa u objeto similar, estas runas solo podrán ser leídas por las personas que designe el lanzador. Si alguien intenta leer las runas y no está autorizado, explotan causando 6d6 puntos de daño en un área de 6 metros de diámetro. Los blancos afectados por la explosión tienen derecho a una tirada de salvación de DES para reducir el daño recibido a la mitad. El objeto protegido por las runas también sufre daño por la explosión, y muy probablemente quedará inservible salvo que se le proteja mágicamente contra el fuego.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "DES mitad",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "6d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ilyxnJ8vHOU5htvy"
+}

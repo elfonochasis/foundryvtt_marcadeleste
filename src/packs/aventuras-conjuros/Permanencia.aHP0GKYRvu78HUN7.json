@@ -1,0 +1,34 @@
+{
+ "_id": "aHP0GKYRvu78HUN7",
+ "name": "Permanencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este arcano el mago hace que la duración de algunos conjuros de alcance personal sean permanentes, para ello el conjurador debe lanzar primero el conjuro deseado y luego el conjuro de Permanencia, a partir de ese momento los efectos del conjuro serán permanentes en el mago, aunque cada conjuro de Permanencia consume un punto de constitución (CON) de manera permanente e irrecuperable para el lanzador. Los conjuros sobre los que se puede lanzar permanencia son: • Comprender lenguajes • Detectar el mal • Detectar invisibilidad • Detectar magia • Infravisión • Protección contra el mal • Leer magia • Lenguas</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "Especial",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aHP0GKYRvu78HUN7"
+}

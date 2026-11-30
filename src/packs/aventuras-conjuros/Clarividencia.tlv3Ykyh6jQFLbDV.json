@@ -1,0 +1,34 @@
+{
+ "_id": "tlv3Ykyh6jQFLbDV",
+ "name": "Clarividencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea un vínculo mágico entre el lanzador y otra criatura dentro del alcance del hechizo. Este vínculo preternatural permitirá al conjurador ver todo lo que observe dicha criatura aunque ésta se aleje. El proceso para establecer el vínculo clarividente dura un turno. Esta unión mágica quedará interrumpida si es obstruida por roca o plomo de más de medio metro de grosor.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tlv3Ykyh6jQFLbDV"
+}

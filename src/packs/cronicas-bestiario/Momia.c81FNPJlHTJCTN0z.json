@@ -1,0 +1,100 @@
+{
+ "_id": "c81FNPJlHTJCTN0z",
+ "name": "Momia",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/mummy-head.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 46,
+   "max": 46
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "7",
+  "alignment": "Legal maligno (LM)",
+  "xp": 800,
+  "count": "1-4",
+  "size": "Mediano",
+  "intelligence": "Baja",
+  "kind": "muerto viviente",
+  "special": "<p><b>Especial:</b> infravisión, visión aterradora, putridez de momia, vulnerabilidad al fuego</p><p>Las momias son muertos vivientes que deambulan entre mausoleos y catacumbas en ruinas. Toda criatura que se encuentre con uno de estos seres deberá superar una tirada de salvación de CAR o quedará tan aterrada por su presencia que no se podrá mover hasta que la momia desaparezca de su campo de visión o muera. Las momias no suelen transportar armas, pero un simple roce de su dedo putrefacto causa, además del daño indicado, una horrible enfermedad en su víctima sin tirada de salvación posible. Mientras la víctima esté bajo los efectos de esta maldición, no podrá sanarse por medio de conjuros mágicos ni de otros intentos de curación. Solo el conjuro quitar maldición puede eliminar la enfermedad. Como otras criaturas no muertas, las momias solo pueden ser dañadas mediante armas mágicas, conjuros y fuego. De hecho los ataques basados en el fuego les causan el doble de daño. A cambio, son inmunes a los conjuros de dormir y hechizar monstruo.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "3PXNQq6EgjovDwLR",
+   "name": "Golpetazo 1d12 + maldición",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo 1d12 + maldición</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!c81FNPJlHTJCTN0z.3PXNQq6EgjovDwLR"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Momia",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!c81FNPJlHTJCTN0z"
+}

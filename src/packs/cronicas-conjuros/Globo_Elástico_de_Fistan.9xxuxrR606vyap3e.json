@@ -1,0 +1,34 @@
+{
+ "_id": "9xxuxrR606vyap3e",
+ "name": "Globo Elástico de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro genera una esfera de 3 metros de diámetro que envuelve a la criatura blanco del conjuro, siempre que su tamaño no rebase el de la esfera. La criatura tiene derecho a una tirada de salvación de DES para evitar quedar atrapada, salvo que desee penetrar en la esfera voluntariamente. Esta esfera protege contra cualquier tipo de daño físico o mágico que se quiera infligir exceptuando los conjuros de disipar magia o desintegrar, que destruirán la esfera sin causar daño a quien se encuentre en su interior. Nadie puede entrar ni salir del globo hasta que no expire el conjuro. La esfera se puede mover si se empuja desde el exterior o por los movimientos de la criatura que se encuentre en su interior.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "1 min/nivel",
+  "save": "DES niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9xxuxrR606vyap3e"
+}

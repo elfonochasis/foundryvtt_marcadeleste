@@ -1,0 +1,34 @@
+{
+ "_id": "X3w0ElpXN6veXISE",
+ "name": "Mente en Blanco (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador, o la criatura elegida, será inmune a cualquier efecto que detecte, lea, influya o altere los pensamientos y emociones. También estará protegido frente a conjuros de adivinación o detección de alineamiento, incluyendo conjuros tan potentes como deseo limitado o deseo. La criatura bajo los efectos del conjuro será de igual modo indetectable para los hechizos de escudriñamiento y otros conjuros del estilo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "10 metros",
+  "duration": "2 asaltos/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!X3w0ElpXN6veXISE"
+}

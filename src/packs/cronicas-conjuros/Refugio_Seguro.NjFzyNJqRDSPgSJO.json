@@ -1,0 +1,34 @@
+{
+ "_id": "NjFzyNJqRDSPgSJO",
+ "name": "Refugio Seguro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador crea una cabaña o refugio de 8 x 8 metros a partir de materiales disponibles en el área. A todos los efectos, el refugio parecerá una cabaña normal, con una puerta robusta, dos ventanas con contraventanas, una pequeña chimenea y muebles sencillos, incluyendo hasta ocho literas, una pequeña mesa, ocho taburetes, un escritorio y utensilios de cocina simples. El refugio es tan seguro como una cabaña normal, pero la puerta y las contraventanas están protegidas por un hechizo de cerradura (ver apertura/cerradura) y la chimenea por una rejilla de hierro y un tiro estrecho. Además, las tres áreas están afectadas por un conjuro de alarma. Por último, el refugio cuenta con un sirviente invisible a las órdenes del lanzador y a los demás ocupantes del refugio, que podrá asistirles aunque no combatirá ni se enfrentará a criatura alguna.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "15 metros",
+  "duration": "",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NjFzyNJqRDSPgSJO"
+}

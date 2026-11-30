@@ -1,0 +1,34 @@
+{
+ "_id": "EqwmA4ivRA39alth",
+ "name": "Detectar Mentiras / Ocultar Mentiras",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando un conjurador lanza este conjuro, pasa a ser capaz de discernir si una criatura que se encuentra dentro del alcance del conjuro está mintiendo (si bien la criatura tiene derecho a una tirada de salvación de CAR para negar este efecto). Detectar mentiras es reversible, versión que impide la detección mágica de las mentiras durante 24 horas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "CAR niega",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EqwmA4ivRA39alth"
+}

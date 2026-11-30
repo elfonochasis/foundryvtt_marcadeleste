@@ -1,0 +1,30 @@
+{
+ "_id": "LxwzWzTye1QMtem9",
+ "name": "Cuerda de Enmarañar",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rope-coil.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Parece una cuerda de cáñamo de 12 m. A una orden se lanza y enmaraña a la víctima como el conjuro Telaraña de un mago de nivel 12.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 21000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LxwzWzTye1QMtem9"
+}

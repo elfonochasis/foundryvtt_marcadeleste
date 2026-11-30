@@ -1,0 +1,34 @@
+{
+ "_id": "DhhXQZ6XK4CeRdFW",
+ "name": "Invocar Elemental (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando es lanzado este conjuro el clérigo convoca a un elemental. Existe una probabilidad del 75% de que aparezca un elemental de 14 dados de golpe y un 25% de que sea de 18 dados de golpe. El elemental obedece las órdenes del lanzador, sin que exista posibilidad de que se vuelva contra él. El elemental permanecerá durante toda la duración del conjuro o hasta que se vea reducido a cero puntos golpe.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DhhXQZ6XK4CeRdFW"
+}

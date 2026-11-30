@@ -1,0 +1,34 @@
+{
+ "_id": "icX2bgEeZkEbYgeq",
+ "name": "Cristal Frágil",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro transforma cualquier metal, incluyendo el mitral, en cristal. El mago puede transformar en cristal 0,1 metros cúbicos por nivel de lanzador, la transformación será permanente y la única forma de devolver al objeto su composición original es mediante un conjuro de Deseo o Milagro, pues un Disipar magia es ineficaz contra este conjuro. El conjuro afecta a todo tipo de armas y armaduras de metal incluyendo las mágicas, aunque las mismas tienen un 5% de probabilidades de salvarse por cada bonificador, es decir, una daga +2 tiene un 10% de probabilidades de no verse afectada y un escudo +4 un 20%. El conjuro también afecta a criaturas de metal como un golem de hierro, las criaturas de metal realizaran una tirada de salvación contra conjuros para evitar el efecto. Los objetos mágicos de metal, que no sean armas y armaduras, tienen derecho a una tirada de salvación contra conjuros para evitar el efecto. Los artefactos mágicos no se ven afectados por el conjuro. Cualquier objeto o criatura transformada será destruido si es golpeado, pasando su CA a 8. Para que el conjuro resulte, el mago ha de tocar el objeto o criatura que quiere transformar.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!icX2bgEeZkEbYgeq"
+}

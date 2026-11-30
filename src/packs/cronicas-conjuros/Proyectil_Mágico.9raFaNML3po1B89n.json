@@ -1,0 +1,34 @@
+{
+ "_id": "9raFaNML3po1B89n",
+ "name": "Proyectil Mágico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/bolt-spell-cast.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al conjurar este sortilegio, un proyectil luminoso parecido a una flecha surgirá de los dedos del lanzador y golpeará a la víctima elegida de manera infalible, siempre que esta se encuentre en la línea de visión del lanzador y dentro del alcance efectivo. El proyectil causa un daño de 1d4+1 y no se permite tirada de salvación para eludir sus efectos. Por cada dos niveles de experiencia, el conjurador suma 1 proyectil adicional a su invocación. Así, por ejemplo, a nivel 3 el lanzador conjurará 2 proyectiles, 3 a nivel 5, 4 a nivel 7 y así, sucesivamente. Cada uno de estos proyectiles puede golpear objetivos diferentes.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Instantáneo",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "1d4+1",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9raFaNML3po1B89n"
+}

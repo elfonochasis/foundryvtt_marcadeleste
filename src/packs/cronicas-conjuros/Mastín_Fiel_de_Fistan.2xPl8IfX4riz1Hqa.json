@@ -1,0 +1,34 @@
+{
+ "_id": "2xPl8IfX4riz1Hqa",
+ "name": "Mastín Fiel de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La energía arcana liberada por este conjuro toma la forma de un sabueso fantasmal, dedicado a proteger un área o al taumaturgo. El lanzador puede ordenar en cualquier momento que el sabueso se dedique a cualquiera de esas dos tareas. El mastín considerará a los compañeros del lanzador como aliados, a menos que se le ordene lo contrario. Si un intruso de tamaño superior al sabueso se acerca a menos de 15 metros, el mastín dejará escapar un aullido espantoso y espeluznante. Todos aquellos que escuchen el aullido deben hacer una tirada de salvación contra miedo (CAR) o sufrir un penalizador de -2 a los ataques y la moral. Esto también afecta a los aliados del lanzador. Si un intruso se acerca a menos de 3 metros del mastín o del lanzador, el sabueso dejará de ladrar y atacará. La mordedura del mastín se considera un arma mágica que puede usar una vez por asalto con un bonificador igual al nivel del lanzador en el momento en el que fue creado, causando 2d6 + 3 puntos de daño si logra impactar. El mastín continuará atacando mientras el intruso se mantenga a menos de 8 metros. El mastín tiene un total de PG igual a los del lanzador en el momento en el que fue creado y una CA de 18. Y, aunque se le puede dañar mediante las armas y la magia, la forma más eficaz de acabar con él es dispersarlo con un disipar magia. Si el lanzador se aleja a más de 50 metros del sabueso, el hechizo termina inmediatamente. De otra forma, el conjuro dura 1 hora por nivel de lanzador, aunque si el mastín comienza a ladrar, solo durará 1 asalto por nivel a partir de ese momento.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "2d6+3",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2xPl8IfX4riz1Hqa"
+}

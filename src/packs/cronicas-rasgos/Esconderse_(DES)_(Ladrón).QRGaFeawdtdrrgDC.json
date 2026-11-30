@@ -1,0 +1,25 @@
+{
+ "_id": "QRGaFeawdtdrrgDC",
+ "name": "Esconderse (DES) (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando el ladrón emplea con éxito esta habilidad, logrará esconderse de tal manera que pasará inadvertido. Es más, podrá incluso moverse a la mitad de su rango de movimiento normal sin dejarse ver. No obstante, puede tratar de avanzar a más de la mitad de su rango normal, pero sufrirá un penalizador de -5 a la tirada. Es imposible esconderse mientras se está corriendo. El ladrón tampoco podrá esconderse si está siendo observado. Si el sujeto que lo está vigilando dejara de observarlo momentáneamente, el ladrón podría tratar de esconderse, siempre que hubiera un lugar donde hacerlo, según las circunstancias, con un penalizador de -10, ya que el ladrón debe actuar con mucha premura. Obviamente, nuestro aventurero no podrá esconderse si no hay un lugar físicamente viable donde hacerlo. Un ladrón puede esconderse perfectamente en la penumbra o en la oscuridad.</p><p>Un ladrón no puede emplear las habilidades de moverse en silencio y esconderse a la par hasta que no alcance el nivel 3. A partir de ese momento, podrá moverse en silencio y permanecer escondido a la vez, aunque deberá realizar una tirada de habilidad para cada una con un penalizador de -5, y siempre que no se desplace a más velocidad de un cuarto de su rango de movimiento normal. Huelga decir que la habilidad de esconderse se ve afectada negativamente si el ladrón porta una armadura que no figure en su lista de armaduras permitidas.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QRGaFeawdtdrrgDC"
+}

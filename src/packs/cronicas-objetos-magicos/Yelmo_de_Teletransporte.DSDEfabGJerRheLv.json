@@ -1,0 +1,30 @@
+{
+ "_id": "DSDEfabGJerRheLv",
+ "name": "Yelmo de Teletransporte",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Yelmo viejo, abollado y oxidado. Permite teletransportarse dos veces al día como el conjuro.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 73500,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DSDEfabGJerRheLv"
+}

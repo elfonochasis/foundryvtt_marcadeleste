@@ -1,0 +1,34 @@
+{
+ "_id": "hal85CsAiy0Xwy3v",
+ "name": "Imbecilidad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca en la víctima un estado de imbecilidad que rebaja su INT y SAB a 5. Sólo puede liberarse si se lanza sobre la víctima un conjuro de Sanar o de Deseo, devolviendo a la criatura a su estado original. Este conjuro únicamente se puede utilizar contra otros usuarios de magia, como magos, clérigos y druidas, también contra criaturas que sean capaces de lanzar cualquier tipo de hechizo. La víctima tiene derecho a una tirada de salvación contra conjuros para evitar los efectos, esta tirada sufre un penalizador de -2 si se trata de un humano o elfo, sin embargo, si se lanza contra otro tipo de criatura, esta tendrá un bonificador de +2 a la tirada.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hal85CsAiy0Xwy3v"
+}

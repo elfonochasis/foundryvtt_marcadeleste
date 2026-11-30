@@ -1,0 +1,25 @@
+{
+ "_id": "WRae6OEwhbALNaSj",
+ "name": "Identificar naturaleza (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Desde el nivel 3 identifica cualquier animal o planta y sabe si el agua o la comida están envenenadas.</p>",
+  "source": "Clase: Druida",
+  "level": 3
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WRae6OEwhbALNaSj"
+}

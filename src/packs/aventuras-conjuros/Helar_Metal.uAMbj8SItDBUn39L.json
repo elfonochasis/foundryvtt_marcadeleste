@@ -1,0 +1,34 @@
+{
+ "_id": "uAMbj8SItDBUn39L",
+ "name": "Helar Metal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca que el equipo metálico del objetivo se congele hasta temperaturas extremas, sufriendo el portador de dicho objeto 1d4 puntos de daño por cada asalto que esté en contacto con los objetos metálicos congelados. El druida puede afectar a un objeto por cada tres niveles que posea.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "50 metros",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uAMbj8SItDBUn39L"
+}

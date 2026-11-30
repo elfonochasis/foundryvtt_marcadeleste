@@ -1,0 +1,155 @@
+{
+ "_id": "2uD5g4k2bYsbtUnu",
+ "name": "Criaturas del enjambre",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Tipo de criatura que forma el enjambre convocado.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "YTUwVHx7AcCNbfm7",
+   "type": "text",
+   "name": "Ratas",
+   "text": "Ratas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2uD5g4k2bYsbtUnu.YTUwVHx7AcCNbfm7"
+  },
+  {
+   "_id": "0whhzisump4XZmLj",
+   "type": "text",
+   "name": "Murciélagos",
+   "text": "Murciélagos",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2uD5g4k2bYsbtUnu.0whhzisump4XZmLj"
+  },
+  {
+   "_id": "TeFGV8kAY5B2Z2AN",
+   "type": "text",
+   "name": "Arañas",
+   "text": "Arañas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2uD5g4k2bYsbtUnu.TeFGV8kAY5B2Z2AN"
+  },
+  {
+   "_id": "fE95MKdaGS2LGmnx",
+   "type": "text",
+   "name": "Ciempiés",
+   "text": "Ciempiés",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2uD5g4k2bYsbtUnu.fE95MKdaGS2LGmnx"
+  },
+  {
+   "_id": "1i3oSkaHJghIn8tt",
+   "type": "text",
+   "name": "Langostas",
+   "text": "Langostas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2uD5g4k2bYsbtUnu.1i3oSkaHJghIn8tt"
+  },
+  {
+   "_id": "nAahGrqZ8eBzqdZk",
+   "type": "text",
+   "name": "Escarabajos voladores",
+   "text": "Escarabajos voladores",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2uD5g4k2bYsbtUnu.nAahGrqZ8eBzqdZk"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!2uD5g4k2bYsbtUnu"
+}

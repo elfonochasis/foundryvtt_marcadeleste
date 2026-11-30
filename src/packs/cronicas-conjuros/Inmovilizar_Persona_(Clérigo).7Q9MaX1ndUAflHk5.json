@@ -1,0 +1,34 @@
+{
+ "_id": "7Q9MaX1ndUAflHk5",
+ "name": "Inmovilizar Persona (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite inmovilizar a una criatura, paralizándola en su posición. Los muertos vivientes y todos los monstruos mayores que un ogro o un trol no se ven afectados por este hechizo. Al quedar inmovilizada, la criatura seguirá respirando normalmente, siendo consciente de lo que ocurre a su alrededor, aunque no podrá hablar ni realizar acción alguna. La víctima de este conjuro tiene derecho a una tirada de salvación de SAB para evitar quedar paralizada.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "40 metros",
+  "duration": "1 asalto/nivel",
+  "save": "SAB niega",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7Q9MaX1ndUAflHk5"
+}

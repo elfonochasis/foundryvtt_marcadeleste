@@ -1,0 +1,243 @@
+{
+ "_id": "VVCagtcjYMG1JWwx",
+ "name": "Joyas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Joya aleatoria (de menor a mayor valor).</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "doauKcNyqsxaG4gX",
+   "type": "text",
+   "name": "Anillo de oro (50 mo)",
+   "text": "Anillo de oro (50 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.doauKcNyqsxaG4gX"
+  },
+  {
+   "_id": "WyrBLcFyPcLNPg3K",
+   "type": "text",
+   "name": "Brazalete de plata (100 mo)",
+   "text": "Brazalete de plata (100 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.WyrBLcFyPcLNPg3K"
+  },
+  {
+   "_id": "KVOvFoUUdjPG1dgA",
+   "type": "text",
+   "name": "Gargantilla de oro (200 mo)",
+   "text": "Gargantilla de oro (200 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.KVOvFoUUdjPG1dgA"
+  },
+  {
+   "_id": "Tjek36Qsxc0EE4VI",
+   "type": "text",
+   "name": "Diadema de plata con jade (500 mo)",
+   "text": "Diadema de plata con jade (500 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.Tjek36Qsxc0EE4VI"
+  },
+  {
+   "_id": "vkTuYeqyYJaVhxBY",
+   "type": "text",
+   "name": "Estatuilla de marfil (1.000 mo)",
+   "text": "Estatuilla de marfil (1.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.vkTuYeqyYJaVhxBY"
+  },
+  {
+   "_id": "dj15R2Tzu5EsrQLu",
+   "type": "text",
+   "name": "Brazalete de platino (2.000 mo)",
+   "text": "Brazalete de platino (2.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.dj15R2Tzu5EsrQLu"
+  },
+  {
+   "_id": "uydhFyoLK1z3YoDE",
+   "type": "text",
+   "name": "Collar de perlas (4.000 mo)",
+   "text": "Collar de perlas (4.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.uydhFyoLK1z3YoDE"
+  },
+  {
+   "_id": "95SP0ONQ14YtD33h",
+   "type": "text",
+   "name": "Colgante de platino con una perla negra (5.000 mo)",
+   "text": "Colgante de platino con una perla negra (5.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.95SP0ONQ14YtD33h"
+  },
+  {
+   "_id": "KFGE9E8cT5mWfN7k",
+   "type": "text",
+   "name": "Gargantilla de esmeraldas (7.500 mo)",
+   "text": "Gargantilla de esmeraldas (7.500 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.KFGE9E8cT5mWfN7k"
+  },
+  {
+   "_id": "KkdTyySHyegoR0aW",
+   "type": "text",
+   "name": "Anillo de diamantes (10.000 mo)",
+   "text": "Anillo de diamantes (10.000 mo)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VVCagtcjYMG1JWwx.KkdTyySHyegoR0aW"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!VVCagtcjYMG1JWwx"
+}

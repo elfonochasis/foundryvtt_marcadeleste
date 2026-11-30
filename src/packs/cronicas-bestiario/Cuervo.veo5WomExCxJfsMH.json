@@ -1,0 +1,100 @@
+{
+ "_id": "veo5WomExCxJfsMH",
+ "name": "Cuervo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 2,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 2,
+   "max": 2
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 metros volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 5,
+  "treasure": "ninguno",
+  "alignment": "Neutral (N)",
+  "xp": 0,
+  "count": "1-8",
+  "size": "Pequeño",
+  "intelligence": "Animal",
+  "kind": "animal",
+  "special": "<p><b>Especial:</b> Visión aguda, capacidad de hablar</p><p>Animal común que los aventureros podrían adoptar como mascota o familiar (el manual sugiere usar estos datos como guía para otros animales comunes).</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ChPdFY8Ia2Bv5rSH",
+   "name": "Ninguno relevante",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Ninguno relevante</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!veo5WomExCxJfsMH.ChPdFY8Ia2Bv5rSH"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cuervo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!veo5WomExCxJfsMH"
+}

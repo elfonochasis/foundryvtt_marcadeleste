@@ -1,0 +1,34 @@
+{
+ "_id": "bqrAdxDxpfUMHFKS",
+ "name": "Rayo Debilitador de Karkemish",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este arcano absorbe la esencia vital del objetivo, reduciendo su puntuación de fuerza y, como consecuencia, sus bonificadores de ataque y daño. Así, cualquier criatura humanoide de tamaño normal o cualquier criatura de tamaño similar ve reducida su puntuación de fuerza a 5, sufriendo un penalizador de -2 al ataque y al daño. Si la criatura es de menor tamaño el penalizador es de -3 y si es da mayor tamaño el penalizador se reduce a -1. Si el objetivo supera la tirada de salvación contra conjuros, no sufre ninguna penalización.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros + 5 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bqrAdxDxpfUMHFKS"
+}

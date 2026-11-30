@@ -1,0 +1,155 @@
+{
+ "_id": "o2R0sp9Iwm4nM7XR",
+ "name": "Cetros y bastones (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Cetro o bastón mágico al azar del compendio.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "49FfjE7tzumq0Sfg",
+   "type": "document",
+   "name": "Cetro de las Maravillas",
+   "text": "Cetro de las Maravillas",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.WKnuayN3eaXoblvp",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!o2R0sp9Iwm4nM7XR.49FfjE7tzumq0Sfg"
+  },
+  {
+   "_id": "N2WiNe4RJ3FhgEvY",
+   "type": "document",
+   "name": "Cetro de Truenos y Relámpagos",
+   "text": "Cetro de Truenos y Relámpagos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.34TkdvH7ej9ZcDE9",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!o2R0sp9Iwm4nM7XR.N2WiNe4RJ3FhgEvY"
+  },
+  {
+   "_id": "ZeGE2gjmFcFejDb4",
+   "type": "document",
+   "name": "Cetro de Gobierno",
+   "text": "Cetro de Gobierno",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.G7kKpHUAG1ZfOyin",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!o2R0sp9Iwm4nM7XR.ZeGE2gjmFcFejDb4"
+  },
+  {
+   "_id": "OUtae7PKhugAonEa",
+   "type": "document",
+   "name": "Bastón de Luz",
+   "text": "Bastón de Luz",
+   "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.9ugfeEXkrPZPR81d",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!o2R0sp9Iwm4nM7XR.OUtae7PKhugAonEa"
+  },
+  {
+   "_id": "KZGPydgOGXSb8Prr",
+   "type": "document",
+   "name": "Bastón de Defensa",
+   "text": "Bastón de Defensa",
+   "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.oXBTPRaMgQRJwyyg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!o2R0sp9Iwm4nM7XR.KZGPydgOGXSb8Prr"
+  },
+  {
+   "_id": "gLjgOke01Vk4aPQb",
+   "type": "document",
+   "name": "Bastón de Poder",
+   "text": "Bastón de Poder",
+   "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.w9B0ZaflCuS1z39Z",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!o2R0sp9Iwm4nM7XR.gLjgOke01Vk4aPQb"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!o2R0sp9Iwm4nM7XR"
+}

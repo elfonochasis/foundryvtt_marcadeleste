@@ -1,0 +1,34 @@
+{
+ "_id": "aiZHY6uuznq0SdWC",
+ "name": "Disipar Magia (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Disipar magia quizás sea uno de los hechizos más útiles para un conjurador, pues permite anular los efectos arcanos de hechizos activos en objetos o criaturas. Este potente conjuro contrarresta, limita o finaliza hechizos en un área cúbica de diez metros de diámetro lanzados por magos del mismo nivel o inferior al conjurador. Si el nivel del conjuro a disipar es mayor que el nivel del lanzador, hay una posibilidad acumulativa de un 5% por nivel de diferencia de que el intento de disipación fracase. Es importante tener en cuenta que un conjuro de efecto o duración instantánea, como por ejemplo un conjuro de Bola de fuego, no puede ser disipado, pues el efecto mágico (la bola de fuego, en este caso) ya ha sido efectiva y ha concluido antes de que el conjuro de Disipar magia surta efecto.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aiZHY6uuznq0SdWC"
+}

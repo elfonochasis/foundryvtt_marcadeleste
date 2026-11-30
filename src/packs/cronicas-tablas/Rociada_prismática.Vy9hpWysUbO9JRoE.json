@@ -1,0 +1,199 @@
+{
+ "_id": "Vy9hpWysUbO9JRoE",
+ "name": "Rociada prismática",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Rayo que alcanza a cada criatura del área. Las de 8 DG o menos quedan además cegadas 2d4 asaltos.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "zAQmaMOxM2rjG30L",
+   "type": "text",
+   "name": "Rojo: 10 puntos de daño.",
+   "text": "Rojo: 10 puntos de daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.zAQmaMOxM2rjG30L"
+  },
+  {
+   "_id": "h7RylI0udXpcZFwP",
+   "type": "text",
+   "name": "Naranja: 20 puntos de daño.",
+   "text": "Naranja: 20 puntos de daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.h7RylI0udXpcZFwP"
+  },
+  {
+   "_id": "QHn6U1eQzShK3K4W",
+   "type": "text",
+   "name": "Amarillo: 40 puntos de daño.",
+   "text": "Amarillo: 40 puntos de daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.QHn6U1eQzShK3K4W"
+  },
+  {
+   "_id": "kfLPgORQReGHsETh",
+   "type": "text",
+   "name": "Verde: TS de CON (veneno) o muerte automática.",
+   "text": "Verde: TS de CON (veneno) o muerte automática.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.kfLPgORQReGHsETh"
+  },
+  {
+   "_id": "OHLwSGAx8mAR70p2",
+   "type": "text",
+   "name": "Azul: TS de CAR o petrificación.",
+   "text": "Azul: TS de CAR o petrificación.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.OHLwSGAx8mAR70p2"
+  },
+  {
+   "_id": "qhaJaNri99Yca2KO",
+   "type": "text",
+   "name": "Índigo: TS de SAB o locura permanente.",
+   "text": "Índigo: TS de SAB o locura permanente.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.qhaJaNri99Yca2KO"
+  },
+  {
+   "_id": "ZKe7JQK74nZauf5b",
+   "type": "text",
+   "name": "Violeta: TS de INT o es transportado a otro plano.",
+   "text": "Violeta: TS de INT o es transportado a otro plano.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.ZKe7JQK74nZauf5b"
+  },
+  {
+   "_id": "dddFs77bTsDRJiQH",
+   "type": "text",
+   "name": "Golpeado por dos rayos: tira dos veces ignorando un nuevo 8.",
+   "text": "Golpeado por dos rayos: tira dos veces ignorando un nuevo 8.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vy9hpWysUbO9JRoE.dddFs77bTsDRJiQH"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Vy9hpWysUbO9JRoE"
+}

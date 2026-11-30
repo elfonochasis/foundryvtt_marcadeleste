@@ -1,0 +1,100 @@
+{
+ "_id": "zXsRKMOz0Sbb0nZP",
+ "name": "Estirge",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/bat-wing.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 6,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros, 18 metros volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "1",
+  "alignment": "Neutral (N)",
+  "xp": 10,
+  "count": "3-30",
+  "size": "Pequeña",
+  "intelligence": "Animal",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> drenaje de sangre, infravisión</p><p>Las estirges son criaturas similares a murciélagos que se alimentan de la sangre de otros seres vivos. Se reúnen en grandes enjambres, aguardando en el interior de oscuras cuevas y pasadizos, a la espera de poder atravesar con sus afilados picos la carne de sus víctimas y extraerles la sangre. La picadura de una estirge causa 1d4 puntos de daño e indica que se ha adherido a su víctima. Durante los asaltos posteriores, la estirge seguirá causando 1d4 puntos de daño (chupando la sangre) hasta que su víctima consiga liberarse o termine por morir desangrada. Si está en vuelo, la estirge gana un bonificador +2 en su primer ataque por la rapidez de sus movimientos. Para separar a una estirge es necesario poder alcanzar la zona donde está enganchada y tener éxito en una tirada de FUE con un grado de dificultad de 1.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Zg1ShbGH5M1zZt88",
+   "name": "Picotazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Picotazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!zXsRKMOz0Sbb0nZP.Zg1ShbGH5M1zZt88"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Estirge",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!zXsRKMOz0Sbb0nZP"
+}

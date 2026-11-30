@@ -1,0 +1,34 @@
+{
+ "_id": "4Qfk8EEt2jNiSSPE",
+ "name": "Marabunta",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el druida lanza este conjuro atrae a una plaga de insectos (de los más comunes de la zona) por cada nivel de druida que posea dentro del radio de acción del conjuro. Cada plaga permanece estática atacando a lo que haya a su alcance, ocupando una circunferencia de 0,25 metros de radio por nivel, y causando a cualquier criatura que se halle en ella 10d6 puntos de golpe por asalto. Las plagas no se mueven, se quedan en el lugar en el que son convocadas, el druida decide en qué lugar aparece cada una de las plagas. La única forma de acabar con estas plagas es quemándolas.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 minuto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "10d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4Qfk8EEt2jNiSSPE"
+}

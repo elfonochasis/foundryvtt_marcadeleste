@@ -1,0 +1,34 @@
+{
+ "_id": "a6OrfVZNT1Siqu3h",
+ "name": "Bajar las Aguas (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este potente hechizo permitirá al conjurador bajar el nivel de las aguas a la mitad de su caudal en una superficie igual o menor a 3.000 metros cuadrados como si de una marea se tratara.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "10 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!a6OrfVZNT1Siqu3h"
+}

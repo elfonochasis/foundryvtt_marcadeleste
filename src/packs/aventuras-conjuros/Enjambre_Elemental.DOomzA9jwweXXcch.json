@@ -1,0 +1,34 @@
+{
+ "_id": "DOomzA9jwweXXcch",
+ "name": "Enjambre Elemental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro atrae a elementales del tipo que elija el druida ya sea de tierra, agua, aire o fuego. Una vez lanzado, aparecen junto al druida 2d4 elementales de ocho dados de golpe cada uno del tipo que escoja el druida. Pasados diez minutos aparecen 1d4 elementales del mismo tipo, de doce dados de golpe cada uno y 10 minutos después aparece un elemental de dieciseis dados de golpe del mismo tipo que los anteriores. Estos elementales obedecerán las órdenes del druida y atacarán a sus enemigos.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "10 minutos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DOomzA9jwweXXcch"
+}

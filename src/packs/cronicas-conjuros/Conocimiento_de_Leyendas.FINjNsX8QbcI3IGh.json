@@ -1,0 +1,34 @@
+{
+ "_id": "FINjNsX8QbcI3IGh",
+ "name": "Conocimiento de Leyendas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador obtener en su mente toda la información legendaria de cualquier persona, objeto o lugar determinado. Cuanto más conozca el conjurador de la persona, lugar u objeto del que quiere obtener información, más probabilidades tendrá de obtener un buen resultado; por ejemplo, tener delante el objeto, estar en el lugar o conocer o haber visto a la persona facilita la obtención de información. Por el contrario, si solo se conoce el nombre, o se tienen pistas vagas, dificultará las probabilidades de obtener información detallada. La información exacta que se obtiene queda a discreción del Narrador. En general, hay un 70% de probabilidades de conseguir información si se conoce bien el objeto, lugar o criatura, y de un 30% si no es así. Además, el Narrador puede aplicar bonificadores o penalizadores de hasta un 30% adicional dependiendo de lo poderoso que sea el objeto, lo conocido que sea un lugar, lo antiguo de la leyenda, etc.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FINjNsX8QbcI3IGh"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "7fhfM6y43f76Yz4j",
+ "name": "Usar pergaminos de mago o elfo (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Por medio de su conocimiento de leyendas, ritos y usos arcanos, los bardos puede usar pergaminos conteniendo conjuros de mago o elfo. El éxito en esta tarea queda definido por el resultado de la tirada en la tabla porcentual. Un fallo significará que el conjuro no surte efecto o que, al contrario, desencadena un efecto imprevisto con consecuencias catastróficas. El Narrador decidirá la naturaleza de dicha circunstancia.</p>",
+  "source": "Clase: Bardo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7fhfM6y43f76Yz4j"
+}

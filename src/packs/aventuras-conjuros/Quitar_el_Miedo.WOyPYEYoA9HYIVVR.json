@@ -1,0 +1,34 @@
+{
+ "_id": "WOyPYEYoA9HYIVVR",
+ "name": "Quitar el Miedo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/terror.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El clérigo inspira valor al receptor de este conjuro, elevando sus tiradas de salvación contra los ataques por miedo en un +1 por nivel del lanzador. El reverso del conjuro, Causar miedo, hace que una criatura huya presa del pánico, alejándose del lanzador a su velocidad máxima de movimiento durante 1d4 asaltos. Superar una tirada de salvación contra conjuros anula este efecto. Ambos conjuros, Quitar el miedo y Causar miedo, se contrarrestan entre sí. Ninguno de los dos conjuros tiene efecto sobre muertos vivientes.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "2 turnos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WOyPYEYoA9HYIVVR"
+}

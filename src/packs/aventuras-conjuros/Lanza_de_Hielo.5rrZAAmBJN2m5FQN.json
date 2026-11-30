@@ -1,0 +1,34 @@
+{
+ "_id": "5rrZAAmBJN2m5FQN",
+ "name": "Lanza de Hielo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro funcionará si hay suficiente hielo presente, y no menos de cinco kilos. El conjuro provoca que los trozos de hielo a voluntad del lanzador conformen una lanza larga de hielo mágica, que luego parte en la dirección dictada por el conjurador contra un blanco en particular previamente seleccionado. La lanza golpea con una tirada normal de combate por parte del lanzador con un bonificador +4 y causa 5d6 puntos de golpe. Además el blanco debe hacer una tirada de salvación contra conjuros o quedará aturdido por 1d4 asaltos. La lanza de hielo viaja en línea recta y se descompondrá en trocitos de hielo si falla su blanco. El conjuro sólo crea una lanza de hielo.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros por nivel",
+  "duration": "Instantáneo",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "5d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5rrZAAmBJN2m5FQN"
+}

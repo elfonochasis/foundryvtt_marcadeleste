@@ -1,0 +1,100 @@
+{
+ "_id": "SolU38SxdCrp310i",
+ "name": "Moho amarillo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 0,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 1,
+   "max": 1
+  },
+  "ac": {
+   "value": 10,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 0,
+  "movementText": "ninguno",
+  "saveText": "Ninguna",
+  "saveCat": "N",
+  "morale": 0,
+  "treasure": "ninguno",
+  "alignment": "Neutral (N)",
+  "xp": 10,
+  "count": "1-4",
+  "size": "Mediano",
+  "intelligence": "Ninguna",
+  "kind": "planta",
+  "special": "<p><b>Especial:</b> esporas</p><p>Esta especie de hongo de gran tamaño es capaz de devorar la madera y el cuero con solo tocarlo. Aunque es incapaz de realizar ningún movimiento, tiene la facultad de lanzar al aire una nube de esporas venenosas de 3 x 3 x 3 metros de tamaño si se le perturba de alguna forma. Cualquiera alcanzado por esta nube tóxica sufrirá 1d6 puntos de daño y deberá superar una tirada de salvación de CON o morirá en 6 asaltos. Al moho amarillo solo se le puede causar daño con fuego y suele habitar en lugares subterráneos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p><p><em>DG: 1 PG según el manual.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Wg5ZRq0lW0Si2AB9",
+   "name": "Nube venenosa de esporas",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Nube venenosa de esporas</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SolU38SxdCrp310i.Wg5ZRq0lW0Si2AB9"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Moho amarillo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!SolU38SxdCrp310i"
+}

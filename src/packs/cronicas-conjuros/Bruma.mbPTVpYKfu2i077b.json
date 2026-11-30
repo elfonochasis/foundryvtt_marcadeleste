@@ -1,0 +1,34 @@
+{
+ "_id": "mbPTVpYKfu2i077b",
+ "name": "Bruma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador es capaz de crear una bruma mágica para cubrir un área de unos 15x6x6 metros aproximadamente, dificultando así la visión en la zona (incluyendo visión en la oscuridad e infravisión). Un viento moderado bastará para disipar la bruma.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "40 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mbPTVpYKfu2i077b"
+}

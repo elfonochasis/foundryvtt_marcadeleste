@@ -1,0 +1,34 @@
+{
+ "_id": "X9goVOxSMlg9b9kI",
+ "name": "Círculo de Teleportación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este hechizo, el conjurador podrá crear un círculo de unos tres metros de diámetro sobre una superficie sólida que teleportará a cualquiera que penetre en el mismo a una ubicación previamente designada. Una vez elegida la misma, no será posible cambiarla. El círculo mágico es prácticamente indistinguible de la superficie sobre la que descansa.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Ver texto",
+  "duration": "1 turno/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!X9goVOxSMlg9b9kI"
+}

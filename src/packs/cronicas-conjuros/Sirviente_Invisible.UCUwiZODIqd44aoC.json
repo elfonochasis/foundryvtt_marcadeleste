@@ -1,0 +1,34 @@
+{
+ "_id": "UCUwiZODIqd44aoC",
+ "name": "Sirviente Invisible",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea una fuerza invisible, sin mente ni forma, que sigue las órdenes del lanzador: puede coger cosas, abrir puertas (no atrancadas), etc. No puede luchar, ni ser atacado. Únicamente puede cargar 10 kg o arrastrar 20 kg. No puede atravesar muros, pero sí pasar por debajo de una puerta, aunque si el lanzador no conoce lo que hay detrás no podrá dar órdenes al sirviente. Éste no ve, ni sabe nada que no vea o sepa el lanzador, de esa forma, aunque pueda pasar por debajo de una puerta, no podrá abrirla desde el otro lado si el lanzador no ha visto esa puerta anteriormente de alguna manera. El sirviente puede moverse hasta un radio de 15 metros del lanzador, desvaneciéndose si se supera esa distancia. El sirviente puede ser disipado mágicamente o si sufre 1 PG por efecto de un conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 hora/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UCUwiZODIqd44aoC"
+}

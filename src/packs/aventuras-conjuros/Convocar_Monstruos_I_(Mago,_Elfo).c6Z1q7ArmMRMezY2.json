@@ -1,0 +1,34 @@
+{
+ "_id": "c6Z1q7ArmMRMezY2",
+ "name": "Convocar Monstruos I (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>En el turno siguiente al lanzamiento de este conjuro aparecen dentro del área del hechizo 2d4 monstruos de 1 dado de golpe. Estos serán seleccionados por el Narrador de su tabla de encuentros aleatorios o bien de entre las criaturas que pueden encontrarse en el entorno. Los monstruos atacaran a los enemigos del mago hasta que sean abatidos o cese el conjuro, los monstruos no se ven afectados por las tiradas de moral y luchan hasta la muerte, si mueren en combate desaparecen. Las estadísticas de los monstruos son las que se indican en su ficha del bestiario.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "2 asaltos + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!c6Z1q7ArmMRMezY2"
+}

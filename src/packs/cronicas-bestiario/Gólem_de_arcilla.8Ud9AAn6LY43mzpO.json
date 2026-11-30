@@ -1,0 +1,100 @@
+{
+ "_id": "8Ud9AAn6LY43mzpO",
+ "name": "Gólem de arcilla",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/golem-head.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 9,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 22,
+   "alt": ""
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "8",
+  "alignment": "Neutral (N)",
+  "xp": 1000,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Ninguna",
+  "kind": "constructo",
+  "special": "<p><b>Especial:</b> Inmunidad a la magia</p><p>Constructo creado por poderosos conjuradores. Solo le afectan las armas mágicas; es inmune incluso a los conjuros más poderosos y a gases y venenos (el Narrador puede permitir efectos menores de conjuros que afecten a su material, p. ej. perder una acción). De apariencia humana, modelado en arcilla de alfarero.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "WcFdTlJYGiQbe36Y",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8Ud9AAn6LY43mzpO.WcFdTlJYGiQbe36Y"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gólem de arcilla",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!8Ud9AAn6LY43mzpO"
+}

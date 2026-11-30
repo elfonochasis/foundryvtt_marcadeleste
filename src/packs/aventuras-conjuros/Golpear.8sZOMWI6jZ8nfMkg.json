@@ -1,0 +1,34 @@
+{
+ "_id": "8sZOMWI6jZ8nfMkg",
+ "name": "Golpear",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro, el clérigo puede encantar un arma convencional que causará 1d6 puntos de golpe adicionales. Durante la duración de este hechizo, el arma será considerada a todos los efectos como un arma mágica.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "1 turno",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8sZOMWI6jZ8nfMkg"
+}

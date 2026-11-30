@@ -1,0 +1,34 @@
+{
+ "_id": "zW3eI864FQn5ZD9h",
+ "name": "Protección contra el Rayo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro protege a la criatura tocada o al lanzador contra el efecto de cualquier tipo de rayo, ya sea de origen arcano o natural, concediéndole un bonificador de +4 en la tirada de salvación. Además, si no supera esta tirada ignorará los primeros diez puntos de daño causados por el rayo.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zW3eI864FQn5ZD9h"
+}

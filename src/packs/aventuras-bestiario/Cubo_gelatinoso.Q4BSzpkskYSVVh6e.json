@@ -1,0 +1,107 @@
+{
+ "_id": "Q4BSzpkskYSVVh6e",
+ "name": "Cubo gelatinoso",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/slime.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 8,
+   "alt": "11"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "1.100 mo",
+  "alignment": "Neutral",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los cubos gelatinosos son masas enormes compuestas de un extraño líquido pegajoso, normalmente en forma de cubo, que se arrastran por los oscuros pasadizos de las cavernas sorprendiendo a sus posibles víctimas, a las cuales atrapa encerrándolas en su estructura gelatinosa donde las disuelve y devora. Atacará a cualquier criatura viva con la que tropiece. Simplemente rozándola o acertando en su ataque, la infortunada víctima quedará inmovilizada si no logra superar con éxito una tirada de salvación contra parálisis. El efecto de paralización suele durar 2d4 asaltos y sólo puede ser curada mediante la magia. De lo contrario, durante el siguiente asalto la criatura será engullida automáticamente por la masa gelatinosa, sin necesidad de tirada de ataque, y comenzará a sufrir el daño correspondiente. El cubo gelatinoso es especialmente sensible a los ataques con fuego y las armas convencionales, pero resulta inmune a las armas y hechizos que causen frío o lancen rayos. Suelen agruparse en torno a 2-4 criaturas y actúan en grupo.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 8 [11], DG 4 (18 pg), ATQ 1 x golpetazo (2d4) + especial, BA +3, MV 6, TS G3, ML 12, VT 1.100, AL Neutral, PX 125.</p>"
+ },
+ "items": [
+  {
+   "_id": "V77U0juW8f62DRY6",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Q4BSzpkskYSVVh6e.V77U0juW8f62DRY6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cubo gelatinoso",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Q4BSzpkskYSVVh6e"
+}

@@ -1,0 +1,243 @@
+{
+ "_id": "Vtma9w0AIpSrsxfb",
+ "name": "Armaduras y escudos mágicos (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Armadura o escudo mágico al azar del compendio.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "Bu6y0g5Y0ZKvNvZd",
+   "type": "document",
+   "name": "Armadura +1",
+   "text": "Armadura +1",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.xPimRanCuXzmgkTr",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.Bu6y0g5Y0ZKvNvZd"
+  },
+  {
+   "_id": "dXYrWfRbcs9tgrcB",
+   "type": "document",
+   "name": "Armadura +2",
+   "text": "Armadura +2",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.eg3Tc1tWf8uZRcS0",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.dXYrWfRbcs9tgrcB"
+  },
+  {
+   "_id": "75anycVnHS30YIe4",
+   "type": "document",
+   "name": "Armadura +3",
+   "text": "Armadura +3",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.ntRPOE28GsqTuAAS",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.75anycVnHS30YIe4"
+  },
+  {
+   "_id": "xsnLbArVrRqg1gg2",
+   "type": "document",
+   "name": "Armadura +4",
+   "text": "Armadura +4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.d9lJTNHsa6Vc3qW7",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.xsnLbArVrRqg1gg2"
+  },
+  {
+   "_id": "87KCspyb4xsgvL8U",
+   "type": "document",
+   "name": "Armadura +5",
+   "text": "Armadura +5",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.HvmJdQAzxXFqB2hL",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.87KCspyb4xsgvL8U"
+  },
+  {
+   "_id": "8zrm9hagSbtyvzw2",
+   "type": "document",
+   "name": "Escudo +1",
+   "text": "Escudo +1",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.gPZ3Chj56QYim4Dm",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.8zrm9hagSbtyvzw2"
+  },
+  {
+   "_id": "SaCSwzjSoKui9khr",
+   "type": "document",
+   "name": "Escudo +2",
+   "text": "Escudo +2",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.o4BpTHjCVi2h7AiH",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.SaCSwzjSoKui9khr"
+  },
+  {
+   "_id": "aMZSS6k1O7jeeeZA",
+   "type": "document",
+   "name": "Escudo +3",
+   "text": "Escudo +3",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.ZEuOPCY2ckTmeBH1",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.aMZSS6k1O7jeeeZA"
+  },
+  {
+   "_id": "Iwswi9sDoe5uYk0t",
+   "type": "document",
+   "name": "Escudo +4",
+   "text": "Escudo +4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.Tcng5BKr4XIQiJCJ",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.Iwswi9sDoe5uYk0t"
+  },
+  {
+   "_id": "5Zb9AKBpyHn41Dfb",
+   "type": "document",
+   "name": "Escudo +5",
+   "text": "Escudo +5",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.xhsbJgLcXVZ4FTA7",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Vtma9w0AIpSrsxfb.5Zb9AKBpyHn41Dfb"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Vtma9w0AIpSrsxfb"
+}

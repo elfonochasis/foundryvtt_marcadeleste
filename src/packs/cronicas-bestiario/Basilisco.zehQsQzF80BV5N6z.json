@@ -1,0 +1,137 @@
+{
+ "_id": "zehQsQzF80BV5N6z",
+ "name": "Basilisco",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/wyvern.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 6,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 33,
+   "max": 33
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "8",
+  "alignment": "Neutral (N)",
+  "xp": 240,
+  "count": "1-4",
+  "size": "Mediano",
+  "intelligence": "Animal",
+  "kind": "bestia mágica",
+  "special": "<p>El basilisco es una poderosa criatura de origen mágico cuya apariencia se asemeja a la de un gran reptil de piel escamosa y colmillos afilados. Su tamaño es de 3 metros y suele habitar en frías y oscuras mazmorras, donde el sol no pueda afectarle. Todo aventurero que tenga la desdicha de ser sorprendido por la presencia de un basilisco, deberá superar una tirada de salvación de CON o quedará petrificado, incluyendo todo su equipo. Durante un enfrentamiento contra un basilisco, los aventureros deberán rehuir en todo momento su mirada o tendrán que superar la tirada de salvación al principio de cada asalto. Combatir de esta manera implica que el aventurero sufrirá un penalizador de -4 a todas sus tiradas de ataque contra el monstruo, mientras que el basilisco obtendrá un +2 a su propio ataque.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "TcUdfSvOV0Y3kbEn",
+   "name": "Mordisco (1d10) | mirada petrificadora",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco (1d10) | mirada petrificadora</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!zehQsQzF80BV5N6z.TcUdfSvOV0Y3kbEn"
+  },
+  {
+   "_id": "LFVMAYELBHXcPtvv",
+   "name": "Infravisión",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Infravisión</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!zehQsQzF80BV5N6z.LFVMAYELBHXcPtvv"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Basilisco",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!zehQsQzF80BV5N6z"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "IKMyTTGzBjQfjdcP",
+ "name": "Devolver Conjuro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro provoca que cualquier conjuro que sea lanzado contra el mago se vuelva de inmediato contra el lanzador del conjuro y le afecte directamente. Es necesario que el conjuro sea lanzado contra el mago, por ejemplo, si es un conjuro de área no será devuelto y el mago sufrirá sus efectos. Devolver conjuros afecta a cualquier conjuro lanzado por otro usuario de la magia, pero no devuelve los conjuros de los objetos mágicos, tales como varitas, cetros, etc. Este conjuro permite al mago devolver hasta 1d10 conjuros que sean lanzados contra su persona.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "3 asaltos/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IKMyTTGzBjQfjdcP"
+}

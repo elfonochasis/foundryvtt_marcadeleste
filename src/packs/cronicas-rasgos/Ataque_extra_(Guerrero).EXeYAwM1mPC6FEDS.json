@@ -1,0 +1,25 @@
+{
+ "_id": "EXeYAwM1mPC6FEDS",
+ "name": "Ataque extra (Guerrero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando alcanzan el nivel 10, los guerreros tienen derecho a realizar un ataque adicional cada asalto. Esta habilidad no se apila con los ataques extra ganados gracias a la habilidad maestría en combate. Si durante un combate pueden usarse</p><p>ambas habilidades, el jugador debe elegir cuál desea emplear en cada asalto. Este ataque extra puede efectuarse con armas cuerpo a cuerpo o a distancia.</p>",
+  "source": "Clase: Guerrero",
+  "level": 10
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EXeYAwM1mPC6FEDS"
+}

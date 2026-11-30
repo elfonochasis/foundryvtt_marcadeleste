@@ -1,0 +1,34 @@
+{
+ "_id": "NTwFAbaR9u32t8XJ",
+ "name": "Muro de Fuego (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador, al invocar este poder arcano, creará un muro inmóvil de fuego de 30 cm de espesor y 6 metros de altura, que permanecerá activo mientras el lanzador se mantenga concentrado y no realice ninguna otra acción. Este muro, o cortina de fuego, puede variar en dimensiones y formas a voluntad del lanzador (por ejemplo, un círculo que rodee al conjurador), nunca excediendo los 40 metros cuadrados. El muro de fuego resultará mortal y, por tanto, impenetrable, para toda criatura con menos de 4 DG. Monstruos con 4 DG o más recibirán 1d6 puntos de daño por fuego durante cada asalto que permanezcan dentro de las llamas o al intentar penetrar. Este fuego mágico causa doble de daño a muertos vivientes y seres de naturaleza basada en el frío.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "40 metros",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NTwFAbaR9u32t8XJ"
+}

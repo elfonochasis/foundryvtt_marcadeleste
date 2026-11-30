@@ -1,0 +1,34 @@
+{
+ "_id": "vE4ETrnz8eLdbx7q",
+ "name": "Pequeño Refugio de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea alrededor del lanzador un refugio hecho de los materiales que hay en el entorno: piedra, barro, madera, etc. Este pequeño refugio puede albergar al lanzador más una criatura de tamaño normal por nivel del lanzador. La cabaña será perfectamente visible desde fuera y se podrá derribar por medios normales y mediante un conjuro de Disipar magia. En el refugio no habrá nada, se trata sólo de cuatro paredes y un techo, con una pequeña ventana en cada uno de los lados y una puerta. La cabaña tendrá un tamaño de dos metros cuadrados por nivel de lanzador y ha de existir el espacio suficiente alrededor del mago para que sea creada. Dentro de la cabaña la temperatura será de 20 grados sin importar la que impere en el exterior. La cabaña estará iluminada mágicamente.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "4 horas + 1 hora/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vE4ETrnz8eLdbx7q"
+}

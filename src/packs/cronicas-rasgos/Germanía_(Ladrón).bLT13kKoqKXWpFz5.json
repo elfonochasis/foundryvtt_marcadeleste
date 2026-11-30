@@ -1,0 +1,25 @@
+{
+ "_id": "bLT13kKoqKXWpFz5",
+ "name": "Germanía (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los ladrones de todas las cofradías diseminadas por el ancho mundo emplean un ancestral lenguaje exclusivo de estos rufianes, conocido como germanía. Esta lengua consta de símbolos e incluso gestos, además de palabras adaptadas de diversos idiomas, algunos incluso hoy desaparecidos.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bLT13kKoqKXWpFz5"
+}

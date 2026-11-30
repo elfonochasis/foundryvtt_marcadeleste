@@ -1,0 +1,37 @@
+{
+ "_id": "paPzYKGPNlbqiEHZ",
+ "name": "Ballesta de repetición",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/crossbow.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Artefacto ingenioso; se carga con virotes.</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 200.0,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "25 / 50 / 80",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma de proyectil"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!paPzYKGPNlbqiEHZ"
+}

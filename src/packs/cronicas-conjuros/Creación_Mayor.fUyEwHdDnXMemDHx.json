@@ -1,0 +1,34 @@
+{
+ "_id": "fUyEwHdDnXMemDHx",
+ "name": "Creación Mayor",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea un elemento no mágico de materia vegetal, piedra, cristal o metal. El volumen del objeto creado no puede exceder los 30 centímetros cúbicos por nivel de lanzador. Si el objeto tiene cierta complejidad y está formado por diversas piezas, el lanzador deberá tener éxito en una tirada de INT para crearlo con éxito. La duración del conjuro depende de los materiales usados, su relativa dureza y rareza: la materia vegetal desaparece a las 2 horas/ nivel; piedra, cristal y metales básicos tras 1 hora/nivel; los metales preciosos a los 20 minutos/nivel; otros metales especialmente valiosos y limitados tras 2 asaltos/nivel.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "3 metros",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fUyEwHdDnXMemDHx"
+}

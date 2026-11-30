@@ -1,0 +1,34 @@
+{
+ "_id": "FJwYLxa3InflvCTH",
+ "name": "Torbellino",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá crear un torbellino de viento huracanado de 3 metros de ancho en su base, 10 metros de ancho en la parte superior y 10 metros de altura. Este torbellino podrá moverse a voluntad del lanzador a una velocidad de 20 metros por asalto. Cualquier criatura que no supere los 12 metros de altura y entre en contacto con dicho torbellino deberá realizar una tirada de salvación de DES para no sufrir 3d6 puntos de daño. Criaturas de tamaño medio o pequeño tendrán que realizar una segunda tirada de salvación de DES para no ser arrastrados y elevados en el aire por la fuerza del torbellino, sufriendo 1d8 puntos de daño cada asalto posterior sin derecho a tirada de salvación.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "120 metros",
+  "duration": "1 asalto/nivel",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "3d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FJwYLxa3InflvCTH"
+}

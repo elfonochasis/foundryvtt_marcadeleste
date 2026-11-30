@@ -1,0 +1,34 @@
+{
+ "_id": "wqbM0ObLgiQWaYvB",
+ "name": "Muro de Fuerza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro genera una barrera de fuerza, esfera o hemisferio en el sitio que designe el lanzador dentro del alcance del conjuro. Dicha barrera será invisible y no permitirá que nada la traspase, deteniendo todos los ataques físicos y mágicos que intenten penetrarla, así como a cualquier criatura, incluyendo las del plano etéreo. El muro puede tener unas dimensiones de 20 metros de alto por 3 metros por nivel del lanzador de ancho y de 3 centímetros de espesor, o 30 centímetros por nivel del lanzador de diámetro en el caso de la esfera, o 60 centímetros por nivel del lanzador de diámetro en el caso de la forma hemisférica. El muro de fuerza no será destruido por un conjuro de disipar magia, únicamente se ve afectado por el conjuro de desintegrar, que lo destruye totalmente. La única forma de atravesar el muro es mediante un conjuro de teleportación. El conjurador puede concluir el conjuro cuando lo desee.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "2 asaltos/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wqbM0ObLgiQWaYvB"
+}

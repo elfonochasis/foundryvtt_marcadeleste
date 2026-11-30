@@ -1,0 +1,34 @@
+{
+ "_id": "mHdOk52ClXndWU2c",
+ "name": "Crear Muertos Vivientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al mago crear muertos vivientes, para ello es necesario que disponga de restos humanoides o huesos, una vez lanzado el conjuro estos restos se reaniman y obedecen las órdenes del mago, hasta que sean destruidos. Los monstruos creados serán zombis o esqueletos en función del estado de los restos reanimados. En total el mago puede crear tantos esqueletos de 1 dado de golpe como nivel de lanzador tenga, así como zombis de 2 dados de golpe por cada dos niveles. Por ejemplo, un mago de nivel cuatro que empleara este conjuro podría decidir levantar cuatro esqueletos, dos zombis o dos esqueletos y un zombi.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mHdOk52ClXndWU2c"
+}

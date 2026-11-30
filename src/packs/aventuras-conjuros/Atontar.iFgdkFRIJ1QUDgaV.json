@@ -1,0 +1,34 @@
+{
+ "_id": "iFgdkFRIJ1QUDgaV",
+ "name": "Atontar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>La víctima de este conjuro quedará atontada y, por tanto incapacitada, si falla la tirada de salvación contra conjuros, con un penalizador -4 en ataque, +4 a la CA y -4 en tiradas de salvación. La criatura afectada se mostrará torpe, siendo incapaz de articular palabra, lanzar conjuros, entender frases sencillas o comunicarse con coherencia. Los efectos de este conjuro permanecerán indefinidamente activos hasta que sean finalizados con un conjuro de Disipar magia.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "80 metros",
+  "duration": "Indefinido",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iFgdkFRIJ1QUDgaV"
+}

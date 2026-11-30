@@ -1,0 +1,34 @@
+{
+ "_id": "YPIqWW30ZLacvp3c",
+ "name": "Invisibilidad Extendida de Dejavú",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo solo funciona sobre objetos inmóviles y sin vida que no midan más de 3 metros de alto x 3 metros de ancho. Los efectos del conjuro hacen que el objeto se vuelva temporalmente invisible. La invisibilidad termina inmediatamente si el objeto se mueve o una criatura que busque activamente dicho objeto tiene éxito en una tirada de salvación de INT.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "4 asaltos",
+  "range": "Toque",
+  "duration": "1 día/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YPIqWW30ZLacvp3c"
+}

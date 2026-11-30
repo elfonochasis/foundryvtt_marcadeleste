@@ -1,0 +1,34 @@
+{
+ "_id": "qNjdxoZCv59qbi7P",
+ "name": "Caminar por el Aire (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro otorga al receptor la capacidad de caminar por el aire como si estuviera pisando terreno sólido, permite andar en cualquier dirección con la velocidad de movimiento normal de la criatura. No hay límite en cuanto al tamaño de la criatura, la misma podrá caminar por el aire independientemente de su tamaño.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 hora + 10 minutos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qNjdxoZCv59qbi7P"
+}

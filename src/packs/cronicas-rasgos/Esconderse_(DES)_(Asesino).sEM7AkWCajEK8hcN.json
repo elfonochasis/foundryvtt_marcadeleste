@@ -1,0 +1,25 @@
+{
+ "_id": "sEM7AkWCajEK8hcN",
+ "name": "Esconderse (DES) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando el asesino emplee con éxito esta habilidad, logrará esconderse de tal manera que pasará inadvertido. Es más, podrá incluso moverse a la mitad de su rango normal de movimiento sin dejarse ver. No obstante, si supera la mitad de su rango normal de movimiento e intenta esconderse, sufrirá un penalizador -2 a la tirada. Es imposible esconderse</p><p>mientras se está corriendo. De todos modos, el asesino no podrá esconderse si está siendo observado. Si el sujeto que lo está vigilando dejara de observarlo momentáneamente, el asesino podría tratar de esconderse, siempre que hubiera un lugar donde hacerlo, según las circunstancias, con un penalizador de -10 ya que el asesino debe actuar con mucha premura. Obviamente, nuestro aventurero no podrá esconderse si no hay un sitio físicamente viable donde hacerlo. Un asesino puede esconderse perfectamente en las zonas en penumbra como si estuvieran en completa oscuridad.</p><p>Un asesino no puede emplear simultáneamente las habilidades de moverse en silencio y esconderse hasta que no alcance el nivel 3. A partir de ese nivel, sí podrá utilizar ambas habilidades, aunque deberá realizar una tirada de habilidad para cada una con un penalizador de -5, y siempre que no se mueva a más velocidad de un cuarto de su rango normal de movimiento. Huelga decir que la habilidad de esconderse se ve afectada negativamente si el asesino viste una armadura que no figure en su lista de armaduras permitidas.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sEM7AkWCajEK8hcN"
+}

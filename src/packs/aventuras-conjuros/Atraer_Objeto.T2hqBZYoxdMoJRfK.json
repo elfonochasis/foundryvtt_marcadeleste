@@ -1,0 +1,34 @@
+{
+ "_id": "T2hqBZYoxdMoJRfK",
+ "name": "Atraer Objeto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al mago teleportar un objeto, previamente designado, que se encuentre en otro lugar hasta su mano. El objeto ha de ser de como mucho cinco kilos de peso y del tamaño máximo de una espada. Este conjuro se lanza previamente primero sobre el objeto cuando el mago está en posesión de él, más tarde, si el mago precisara del mismo, vuelve a lanzar el conjuro y el objeto se materializará en su mano. Si en ese intervalo de tiempo el objeto ha sido cogido por otra criatura, y en el momento de la llamada está en posesión de la misma, el objeto no se teleportará a la mano del mago, aunque nuestro hechicero sabrá quién lo tiene y el lugar exacto en el que se encuentra.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Infinito",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!T2hqBZYoxdMoJRfK"
+}

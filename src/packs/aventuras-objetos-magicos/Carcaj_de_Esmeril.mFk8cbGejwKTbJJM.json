@@ -1,0 +1,30 @@
+{
+ "_id": "mFk8cbGejwKTbJJM",
+ "name": "Carcaj de Esmeril",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Parece un carcaj normal. Metida una sola flecha se pueden sacar infinitas; si la flecha era mágica, solo sale mágica la primera vez.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 1800,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mFk8cbGejwKTbJJM"
+}

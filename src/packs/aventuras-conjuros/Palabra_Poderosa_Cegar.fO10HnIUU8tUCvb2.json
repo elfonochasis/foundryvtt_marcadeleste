@@ -1,0 +1,34 @@
+{
+ "_id": "fO10HnIUU8tUCvb2",
+ "name": "Palabra Poderosa Cegar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador del conjuro ha de elegir una criatura sobre la que lanzar este conjuro, todas las criaturas en un radio de cinco metros de la criatura seleccionada quedaran cegadas sin derecho a realizar una tirada de salvación, el conjuro no afecta a las criaturas con más de cien puntos de golpe. La duración de la ceguera depende de los puntos de golpe de la criatura afectada, si tiene entre 1 y 50 puntos de golpe la ceguera será permanente hasta que sea curada y si la criatura afectada tiene entre 50 y 99 puntos de golpe queda cegada durante 2d6 + 2 turnos.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "5 metros/nivel",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fO10HnIUU8tUCvb2"
+}

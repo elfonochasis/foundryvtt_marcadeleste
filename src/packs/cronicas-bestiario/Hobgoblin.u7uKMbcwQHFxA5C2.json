@@ -1,0 +1,100 @@
+{
+ "_id": "u7uKMbcwQHFxA5C2",
+ "name": "Hobgoblin",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1",
+  "alignment": "Legal maligno (LM)",
+  "xp": 5,
+  "count": "4-12",
+  "size": "Mediano",
+  "intelligence": "Media",
+  "kind": "humanoide",
+  "special": "<p><b>Especial:</b> infravisión</p><p>También conocidos como grandes trasgos, los hobgoblin son de un aspecto similar a los goblins, pero de mayor tamaño. Aunque también gustan de habitar lugares subterráneos, no dudan en salir a la superficie para asaltar caravanas o poblados. Como están más adaptados a la luz solar, no sufren el penalizador de -1 a sus tiradas de ataque por combatir bajo luz diurna.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "HGRpa1NZQJQZvufr",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!u7uKMbcwQHFxA5C2.HGRpa1NZQJQZvufr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Hobgoblin",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!u7uKMbcwQHFxA5C2"
+}

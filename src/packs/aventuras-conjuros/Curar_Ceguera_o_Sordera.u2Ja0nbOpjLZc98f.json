@@ -1,0 +1,34 @@
+{
+ "_id": "u2Ja0nbOpjLZc98f",
+ "name": "Curar Ceguera o Sordera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo puede sanar cualquier tipo de ceguera o sordera. Este conjuro es reversible y puede causar a la víctima tocada ceguera o sordera, a elección del lanzador. La criatura tiene derecho a una tirada de salvación contra conjuros para evitar el efecto, si la supera no sufre ningún daño. Cualquier criatura sorda sufre un penalizador de -1 en sus tiradas de iniciativa y tiene un 25% de probabilidad de fallo si intenta lanzar un conjuro. Una criatura ciega sufre una penalización de cuatro en su categoría de armadura y en sus tiradas de ataque. El efecto del conjuro es permanente y sólo se puede extirpar mediante un conjuro de Curar enfermedad o Disipar magia lanzado sobre la criatura.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!u2Ja0nbOpjLZc98f"
+}

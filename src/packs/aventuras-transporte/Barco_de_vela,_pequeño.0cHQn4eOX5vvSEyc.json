@@ -1,0 +1,30 @@
+{
+ "_id": "0cHQn4eOX5vvSEyc",
+ "name": "Barco de vela, pequeño",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>5.000 kg; tripulación 12. CA 8, 65-90 PGE.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 7000.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0cHQn4eOX5vvSEyc"
+}

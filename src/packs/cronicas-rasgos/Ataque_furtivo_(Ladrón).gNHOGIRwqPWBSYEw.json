@@ -1,0 +1,25 @@
+{
+ "_id": "gNHOGIRwqPWBSYEw",
+ "name": "Ataque furtivo (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los ladrones son capaces de asestar rápidos y certeros ataques sobre objetivos desprevenidos a partir del nivel 4. Un posible objetivo puede ser consciente de la presencia del ladrón, pero si no espera ser atacado, nuestro aventurero podrá realizar un ataque furtivo sobre el mismo. La víctima no tendrá derecho a una tirada de iniciativa hasta el siguiente salto. El ladrón que lleve a cabo un ataque furtivo con éxito, gozará de un bonificador de +2 al ataque, y si logra acertar, de un +4 al daño que produzca. Es posible efectuar ataques furtivos con armas a distancia siempre que la víctima se encuentre a menos de diez metros de nuestro aventurero. Esta habilidad se ve afectada negativamente si el ladrón porta una armadura que no figure en su lista de armaduras permitidas. No se puede usar el ataque furtivo junto al ataque por la espalda.</p>",
+  "source": "Clase: Ladrón",
+  "level": 4
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gNHOGIRwqPWBSYEw"
+}

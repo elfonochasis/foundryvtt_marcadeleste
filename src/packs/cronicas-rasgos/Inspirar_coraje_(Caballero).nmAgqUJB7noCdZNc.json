@@ -1,0 +1,25 @@
+{
+ "_id": "nmAgqUJB7noCdZNc",
+ "name": "Inspirar coraje (Caballero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La mera presencia del caballero en el campo de batalla es capaz de infundir coraje en sus compañeros de armas. Tanto es así que todos sus compañeros ganan un bonificador a la tirada de ataque equivalente al modificador de carisma (CAR) del caballero. Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles tenga el caballero. El número de blancos que se verán afectados por esta habilidad se incrementa según el caballero sube de nivel. A primer nivel podrá afectar hasta a 12 individuos, incrementándose a 25 a tercer nivel, a 50 a nivel 5, 250 a nivel 7, 1.000 a nivel 9, 5.000 a nivel 12 y 20.000 a nivel 16. Esta habilidad no puede emplearse en conjunción con arrojo o desmoralizar.</p>",
+  "source": "Clase: Caballero",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nmAgqUJB7noCdZNc"
+}

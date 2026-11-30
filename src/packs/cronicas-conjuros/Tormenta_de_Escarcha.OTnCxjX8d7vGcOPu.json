@@ -1,0 +1,34 @@
+{
+ "_id": "OTnCxjX8d7vGcOPu",
+ "name": "Tormenta de Escarcha",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro invocará una terrible tormenta de hielo en el punto designado por el lanzador. Dicha tormenta cubrirá un área de 15 metros x 15 metros x 6 metros, reduciendo el movimiento y la visibilidad a la mitad, y tornando el suelo resbaladizo, pudiendo así desequilibrar a las criaturas presentes en el área, que deberán tener éxito en una tirada de DES cada asalto para no resbalar y caer.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "140 metros",
+  "duration": "1 asalto/nivel",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!OTnCxjX8d7vGcOPu"
+}

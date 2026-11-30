@@ -1,0 +1,137 @@
+{
+ "_id": "yEacZfYo4YxxKBg2",
+ "name": "Bulette",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/fanged-skull.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 9,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 22,
+   "alt": ""
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros, 3 metros excavando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "8",
+  "alignment": "Neutral (N)",
+  "xp": 900,
+  "count": "1",
+  "size": "Grande",
+  "intelligence": "Animal",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> infravisión</p><p>Los bulettes son terribles criaturas que habitan bajo las praderas y llanuras, en las quebradas y cañones del mundo de la Marca, esperando a que sus incautas víctimas caminen sobre sus redes de túneles para sorprenderlas y acabar con ellas. Pueden captar la vibración producida por los pasos de posibles presas en un radio de 30 metros. Los bulettes gustan de sorprender a sus víctimas, emergiendo por sorpresa desde sus guaridas subterráneas para atacar con extrema violencia. Debido a su costumbre de horadar la tierra para crear sus redes de galerías de caza, los bulettes son enemigos naturales de los ankhegs, y también de enanos, halflings y gnomos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "E4Je5dr2ecUHKeer",
+   "name": "Zarpazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!yEacZfYo4YxxKBg2.E4Je5dr2ecUHKeer"
+  },
+  {
+   "_id": "ZGE7QEvlGhTOGXSI",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!yEacZfYo4YxxKBg2.ZGE7QEvlGhTOGXSI"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bulette",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!yEacZfYo4YxxKBg2"
+}

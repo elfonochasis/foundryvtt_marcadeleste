@@ -1,0 +1,30 @@
+{
+ "_id": "LrDbsfoIHEXEFldP",
+ "name": "Pala",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Pala</p>",
+  "quantity": 1,
+  "weight": 4.0,
+  "ve": 3,
+  "cost": 2.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LrDbsfoIHEXEFldP"
+}

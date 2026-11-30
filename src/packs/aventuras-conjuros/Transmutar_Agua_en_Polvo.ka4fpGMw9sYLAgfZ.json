@@ -1,0 +1,34 @@
+{
+ "_id": "ka4fpGMw9sYLAgfZ",
+ "name": "Transmutar Agua en Polvo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando es lanzado este conjuro en el área designada por el clérigo, de un máximo de 1 metro cúbico por nivel de lanzador, toda el agua que haya en la zona se convierte en polvo, además si hay algún elemental de agua en la zona, deberá realizar una tirada de salvación contra conjuros para no ser destruido, aún superando la tirada, sufriría 3d8 puntos de golpe. Este conjuro es reversible y transforma toda la tierra y el polvo de una zona en agua, afectando a los elementales de tierra de la misma manera que afectaba su reverso a los elementales de agua.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "60 metros",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "3d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ka4fpGMw9sYLAgfZ"
+}

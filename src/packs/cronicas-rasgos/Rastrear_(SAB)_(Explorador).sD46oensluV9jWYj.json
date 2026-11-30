@@ -1,0 +1,25 @@
+{
+ "_id": "sD46oensluV9jWYj",
+ "name": "Rastrear (SAB) (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un explorador puede seguir con éxito cualquier rastro discernible en campo abierto. Con una tirada de sabiduría (SAB) exitosa, nuestro explorador podrá encontrar y seguir el rastro de una criatura o grupo durante 5 horas. También podrá determinar las características básicas del blanco, como su número aproximado o el tipo de criatura (humanoide, animal, gigante, planta o distinto a los anteriores). Por último, un explorador puede ocultar rastros con el mismo nivel de habilidad.</p><p>Hay que recordar que el explotador obtiene un bonificador de +2 para rastrear a su enemigo usual. El Narrador puede establecer penalizadores o bonificadores adicionales según las circunstancias. Por ejemplo, es más fácil seguir el rastro de un gigante que el de un kobold, y es más complicado seguir un rastro con algunos días de antigüedad que uno más reciente.</p><p>Una vez alcanzado el nivel 3, el explorador, al encontrarse con un rastro, podrá determinar información adicional, como si el blanco se encuentra herido, sobrecargado, cansado, o incluso que</p><p>tipo de armadura lleva o si hay algún lanzador de conjuros en el grupo. Al alcanzar el nivel 5 podrá identificar con bastante certeza a qué criatura exacta pertenece el rastro, sobre todo si se trata de animales o monstruos habituales en su entorno más familiar, aunque la información exacta obtenida queda a discreción del Narrador.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sD46oensluV9jWYj"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "jA9FVdMudCwlZegs",
+ "name": "Forma salvaje (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A partir de nivel 6, el druida adquiere la facultad de transformarse en un animal pequeño o mediano (desde un ratón, a un lince, o un águila, tal vez un tejón o un lobo, quizás un puma, etcétera) una vez al día. Esta habilidad funciona de forma semejante al conjuro de polimorfar. Cuando el druida usa esta habilidad recupera 1d4 puntos de golpe. El druida debe elegir en qué animal se transformará, y solo podrá transformarse en dicho animal. Al alcanzar el nivel 7 y el 8, el druida podrá escoger otro animal adicional en el que poder transformarse. Una vez alcance el nivel 12, podrá escoger convertirse en una versión más grande de cualquiera de sus formas anteriores. Cuando lleva a cabo esta acción, recupera 5d8 puntos de golpe. Sin embargo, sigue pudiendo convertirse en animal (cualquiera de las formas disponibles) una sola vez al día. Al llegar a nivel 15, podrá transformarse dos veces al día. Y al alcanzar el nivel 18, podrá transformarse hasta tres veces.</p>",
+  "source": "Clase: Druida",
+  "level": 6
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jA9FVdMudCwlZegs"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "SvbDin1qNRwahcS7",
+ "name": "Invisibilidad Mejorada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro funciona igual que el de invisibilidad pero concede al portador la facultad de atacar sin que se disipe la invisibilidad. Aún así, si la criatura invisible ataca, el objetivo puede darse cuenta de que está siendo atacado por una criatura invisible y decidir atacarla. En ese caso sufrirá un penalizador de -4 al ataque y la criatura invisible un bonificador de +4 a las tiradas de salvación.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "4 turnos + 1 turno/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SvbDin1qNRwahcS7"
+}

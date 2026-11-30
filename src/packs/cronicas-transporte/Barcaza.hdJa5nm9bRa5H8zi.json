@@ -1,0 +1,30 @@
+{
+ "_id": "hdJa5nm9bRa5H8zi",
+ "name": "Barcaza",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>75 tripulantes, hasta 2.000 kilos (200 VE) de carga</p>",
+  "quantity": 1,
+  "weight": 0.0,
+  "ve": 0,
+  "cost": 17000.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hdJa5nm9bRa5H8zi"
+}

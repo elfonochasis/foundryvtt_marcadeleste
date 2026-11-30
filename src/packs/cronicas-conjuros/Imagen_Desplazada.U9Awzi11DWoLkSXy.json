@@ -1,0 +1,34 @@
+{
+ "_id": "U9Awzi11DWoLkSXy",
+ "name": "Imagen Desplazada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador se fija en una criatura y crea una copia de ese ser. La ilusión se muestra agresiva y peligrosa para todos los enemigos que puedan verla, tratando de atraer ataques. No importa si la ilusión sufre daño, parecerá que ha encajado el golpe y continuará combatiendo. Por sí misma, la ilusión no puede hacer ningún daño.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!U9Awzi11DWoLkSXy"
+}

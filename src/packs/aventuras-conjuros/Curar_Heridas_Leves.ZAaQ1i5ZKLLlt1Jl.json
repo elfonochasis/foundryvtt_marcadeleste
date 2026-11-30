@@ -1,0 +1,34 @@
+{
+ "_id": "ZAaQ1i5ZKLLlt1Jl",
+ "name": "Curar Heridas Leves",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/healing.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este útil conjuro permitirá al clérigo sanar una herida leve o eliminar la parálisis de un aventurero o criatura. Si usamos el conjuro para curar una herida, la misma sanará 1d8 puntos de golpe. Por el contrario, no curará punto alguno si el conjuro es empleado para eliminar los efectos de la parálisis (si el clérigo está paralizado, no podrán conjurar este hechizo). Este sortilegio nunca subirá los puntos de golpe por encima del máximo actual del aventurero. Este conjuro tiene un reverso, denominado Causar heridas leves, que provocará una herida de 1d8 puntos de golpe en una criatura, siempre que el clérigo logre tocarla con una tirada normal de ataque, a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "1d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZAaQ1i5ZKLLlt1Jl"
+}

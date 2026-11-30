@@ -1,0 +1,34 @@
+{
+ "_id": "NHcPVq4eEWXU6pbU",
+ "name": "Vínculo Telepático (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador forja un vínculo telepático entre criaturas inteligentes. Solo una criatura por cada tres niveles del lanzador puede verse afectada, todas deben estar a 10 metros del lanzador y deben tener una puntuación de INT de 6 o más. El vínculo solo puede establecerse entre sujetos dispuestos. Todos los blancos podrán comunicarse telepáticamente entre ellos independientemente del idioma. Una vez creado el vínculo, se mantiene aunque los integrantes se separen, si bien no se mantendrá entre planos de existencia.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 hora",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NHcPVq4eEWXU6pbU"
+}

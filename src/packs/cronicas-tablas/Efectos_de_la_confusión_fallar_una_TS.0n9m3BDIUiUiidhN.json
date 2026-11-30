@@ -1,0 +1,111 @@
+{
+ "_id": "0n9m3BDIUiUiidhN",
+ "name": "Efectos de la confusión (fallar una TS)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Acciones de un aventurero confundido cuando no las define el conjuro o la habilidad.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "9mlAQ26AEKaA5dxY",
+   "type": "text",
+   "name": "Abandona el campo de batalla, deambulando erráticamente durante 1 minuto.",
+   "text": "Abandona el campo de batalla, deambulando erráticamente durante 1 minuto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0n9m3BDIUiUiidhN.9mlAQ26AEKaA5dxY"
+  },
+  {
+   "_id": "FDk62M1wgdk6O4NL",
+   "type": "text",
+   "name": "Es incapaz de realizar ninguna acción en su asalto.",
+   "text": "Es incapaz de realizar ninguna acción en su asalto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 5,
+   "range": [
+    2,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0n9m3BDIUiUiidhN.FDk62M1wgdk6O4NL"
+  },
+  {
+   "_id": "LCnmtuUP4qEPDnUV",
+   "type": "text",
+   "name": "Atacará a la criatura más cercana, sea amigo o enemigo.",
+   "text": "Atacará a la criatura más cercana, sea amigo o enemigo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    7,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0n9m3BDIUiUiidhN.LCnmtuUP4qEPDnUV"
+  },
+  {
+   "_id": "KTssqDJTSBeGcg18",
+   "type": "text",
+   "name": "Efectos muy leves: actúa normalmente.",
+   "text": "Efectos muy leves: actúa normalmente.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0n9m3BDIUiUiidhN.KTssqDJTSBeGcg18"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!0n9m3BDIUiUiidhN"
+}

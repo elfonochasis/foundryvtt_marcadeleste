@@ -1,0 +1,34 @@
+{
+ "_id": "qTFSfYFr5BYN60MK",
+ "name": "Encubrir",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador cubre un área de 8 x 8 metros con un velo mágico, protegiendo el interior de cualquier intento de observación mágica. Además, si el lanzador se da cuenta de un intento de espionaje mágico, podrá crear una ilusión con imagen y sonido, que será lo que verá y oirá el espía.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qTFSfYFr5BYN60MK"
+}

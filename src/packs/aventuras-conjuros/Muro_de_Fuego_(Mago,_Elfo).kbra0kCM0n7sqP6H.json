@@ -1,0 +1,34 @@
+{
+ "_id": "kbra0kCM0n7sqP6H",
+ "name": "Muro de Fuego (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El hechicero, al invocar este poder arcano, creará un muro inmóvil de fuego que permanecerá activo mientras el conjurador se mantenga concentrado y no realice ninguna otra acción. Este muro, o cortina de fuego, puede variar en dimensiones y formas a voluntad del lanzador (por ejemplo, un círculo que rodee al mago), nunca excediendo los 400 metros cuadrados. El muro de fuego resultará mortal, y por tanto impenetrable, para toda criatura con menos de 4 DG. Monstruos con 4 DG o más, recibirán 1d6 puntos de golpe por fuego durante cada asalto que permanezcan dentro de las llamas o al atravesarlo. Este fuego mágico causa doble de daño a muertos vivientes y seres de naturaleza basada en el frío.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "Leer descripción del conjuro",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kbra0kCM0n7sqP6H"
+}

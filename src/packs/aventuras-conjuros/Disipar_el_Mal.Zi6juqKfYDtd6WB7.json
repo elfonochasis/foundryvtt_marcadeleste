@@ -1,0 +1,34 @@
+{
+ "_id": "Zi6juqKfYDtd6WB7",
+ "name": "Disipar el Mal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Todas las criaturas malvadas o muertos vivientes que se acerquen a menos de diez metros de distancia del receptor del conjuro deben tener éxito en una tirada de salvación contra conjuros o serán destruidos. No obstante, si la criatura supera la tirada, en lugar de seguir avanzando, huirá. El lanzador puede dirigir su conjuro hacía una criatura concreta, en cuyo caso la misma recibirá un penalizador -2 a su tirada de salvación. De manera adicional, el conjuro Disipar el mal puede emplearse para desembarazar a un compañero de un objeto maldito. Este conjuro es reversible y funciona contra criaturas de alineamiento legal con el mismo efecto.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 turno",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Zi6juqKfYDtd6WB7"
+}

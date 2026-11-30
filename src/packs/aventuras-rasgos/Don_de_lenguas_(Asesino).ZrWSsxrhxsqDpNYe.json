@@ -1,0 +1,25 @@
+{
+ "_id": "ZrWSsxrhxsqDpNYe",
+ "name": "Don de lenguas (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Si el asesino tiene inteligencia (INT) 16 o superior, el aventurero adquiere este don, que le permite comunicarse a un nivel básico en cinco idiomas a su elección, aparte del común.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZrWSsxrhxsqDpNYe"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "zRrEPQaijWRckfgU",
+ "name": "Escalar (DES) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Esta extraordinaria habilidad permite que un asesino suba, baje o se mueva a través de una pendiente, pared o incluso un techo con agarraderas, ya sea de origen natural o artificial, que para otros aventureros sería imposible superar. El asesino puede desplazarse por estas superficies a la mitad de su movimiento normal. Una prueba de escalada fallida significa que el aventurero no avanza. Si se falla por 5 o más puntos, significa que el asesino resbala y cae desde su posición actual, sufriendo el daño estipulado para esa altura. Los asesinos no pueden llevar nada en sus manos mientras escalan. Un asesino no necesita hacer tiradas de característica para escalar o moverse a través de superficies que otros aventureros podrían superar con una tirada de característica. Los asesinos no pueden usar esta habilidad si visten una armadura inadecuada.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zRrEPQaijWRckfgU"
+}

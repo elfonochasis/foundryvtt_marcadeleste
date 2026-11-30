@@ -1,0 +1,37 @@
+{
+ "_id": "ELLrzGyQHOVdDyDn",
+ "name": "Espada bastarda",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Versátil (a dos manos 1d12)</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 4,
+  "cost": 20.0,
+  "damage": "1d10",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Versátil (a dos manos 1d12)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ELLrzGyQHOVdDyDn"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "mdDUfbv7iSK2GvZI",
+ "name": "Rastrear (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Identifica y sigue rastros: 1-5 en 1d6 al aire libre y 1-4 en 1d6 en grutas y cavernas.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mdDUfbv7iSK2GvZI"
+}

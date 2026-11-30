@@ -1,0 +1,34 @@
+{
+ "_id": "84mZ2NRp6fU1gfd3",
+ "name": "Contactar con Otro Plano",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador contactar mentalmente con otro plano de existencia y recibir ayuda o consejo de las criaturas y poderes allí existentes. El conjurador podrá formular preguntas concretas que serán respondidas de manera sencilla (“sí”, “no”, “tal vez”, “irrelevante”, “poco importante” u otras contestaciones similares, según el criterio del Narrador). El lanzador podrá formular un total de tres preguntas, existiendo la posibilidad de que la respuesta ofrecida sea intencionadamente falsa (el Narrador debe lanzar secretamente 1d6, si obtiene un 1 en el dado, la respuesta ofrecida será falsa).</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!84mZ2NRp6fU1gfd3"
+}

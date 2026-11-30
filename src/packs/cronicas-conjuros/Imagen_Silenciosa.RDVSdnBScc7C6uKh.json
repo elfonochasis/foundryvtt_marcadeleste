@@ -1,0 +1,34 @@
+{
+ "_id": "RDVSdnBScc7C6uKh",
+ "name": "Imagen Silenciosa",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/silence.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo proyecta la imagen de un objeto, criatura, sustancia o campo de energía, que cubrirá un área máxima de 12 metros cúbicos + 3 metros cúbicos por nivel. La ilusión carece de aspectos sonoros, olfativos o táctiles. Las criaturas que vean la ilusión creerán que lo que ven es real, aunque tienen derecho a una tirada de salvación de INT para darse cuenta de que es una ilusión. Si al menos una criatura supera su tirada de salvación, la ilusión desaparece de inmediato. De otro modo, las criaturas afectadas están tan convencidas de la existencia de lo que ven, que pueden llegar a sufrir daño de las ilusiones. La ilusión se mantiene activa mientras el lanzador mantenga la concentración (sin poder hacer nada más). El lanzador también puede desplazar la ilusión dentro del alcance del conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "140 metros",
+  "duration": "Ver texto",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RDVSdnBScc7C6uKh"
+}

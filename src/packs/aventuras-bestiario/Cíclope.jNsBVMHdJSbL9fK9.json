@@ -1,0 +1,144 @@
+{
+ "_id": "jNsBVMHdJSbL9fK9",
+ "name": "Cíclope",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/cyclops.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 13,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 58,
+   "max": 58
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G13",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "5.000 mo",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los cíclopes son criaturas enormes, midiendo entre cinco y seis metros, emparentados con los gigantes, habitan en bosques profundos, cuevas y páramos montañosos, donde crían ovejas y cultivan viñedos que emplean para crear su propio vino, que goza de una excelente fama. De normal no son criaturas agresivas, pero son muy territoriales y celosas de sus cuitas y propiedades. Destacan por poseer un único ojo, algo que penaliza su visión, obteniendo un -2 a sus tiradas de ataque por este motivo. Pueden lanzar rocas hasta una distancia de sesenta metros, y no son muy avispados, así que cualquier personaje de mente despierta puede engañarlos con cierta facilidad. Un cíclope tiene la habilidad innata de lanzar una maldición, a elección del Narrador, sobre un personaje una vez a la semana. El personaje tiene derecho a una tirada de salvación contra conjuros. Esta maldición sólo puede ser eliminada con un conjuro de Quitar maldición.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 13 (58 pg), ATQ 1 x maza (3d10) o piedra (3d6), BA +9, MV 20, TS G13, ML 9, VT 5.000 mo, AL Neutral, PX 2.300.</p>"
+ },
+ "items": [
+  {
+   "_id": "hTe9arFYXncekajv",
+   "name": "Maza",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/flanged-mace.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Maza</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!jNsBVMHdJSbL9fK9.hTe9arFYXncekajv"
+  },
+  {
+   "_id": "DmuxHb0hcH6rczGF",
+   "name": "Piedra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Piedra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!jNsBVMHdJSbL9fK9.DmuxHb0hcH6rczGF"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cíclope",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!jNsBVMHdJSbL9fK9"
+}

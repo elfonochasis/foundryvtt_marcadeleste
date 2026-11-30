@@ -1,0 +1,34 @@
+{
+ "_id": "SUjBY4irDRDAJZF4",
+ "name": "Controlar la Temperatura",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro la temperatura alrededor del lanzador, en un radio de cinco metros, puede ser alterada en cinco grados centígrados por nivel de lanzador. El mismo decidirá si quiere aumentar o disminuir la temperatura. Este conjuro permite cruzar zonas muy calientes o frías, además si la temperatura se ve alterada en más de veinte grados permite a las criaturas que se hallen dentro del efecto del conjuro ignorar cinco puntos de daño de frío o de fuego. Por ejemplo, si el lanzador disminuye la temperatura en veinte grados y se ven afectados por el aliento de fuego de un dragón, evitarán los cinco primeros puntos de daño.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "1 hora + 1 turno/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SUjBY4irDRDAJZF4"
+}

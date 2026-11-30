@@ -1,0 +1,30 @@
+{
+ "_id": "vGZrQ0ChhDFlwL8t",
+ "name": "Jarra de cerveza",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Jarra de cerveza</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 1,
+  "cost": 0.02,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vGZrQ0ChhDFlwL8t"
+}

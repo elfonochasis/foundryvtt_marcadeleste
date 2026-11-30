@@ -1,0 +1,34 @@
+{
+ "_id": "gZUR6QdFAj1NaSPR",
+ "name": "Disipación de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado este conjuro, todos los conjuros, efectos y objetos mágicos, excepto los del lanzador y las criaturas tocadas por él, en un radio de diez metros, son disipados automáticamente, es decir cualquier conjuro que tenga efecto en ese momento queda disipado, los objetos mágicos pierden sus propiedades mientras dure el conjuro y se mantengan dentro del alcance del mismo. Únicamente se libran de los efectos de este hechizo los artefactos mágicos.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gZUR6QdFAj1NaSPR"
+}

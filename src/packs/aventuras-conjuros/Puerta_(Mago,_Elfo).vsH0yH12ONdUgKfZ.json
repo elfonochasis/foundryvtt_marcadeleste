@@ -1,0 +1,34 @@
+{
+ "_id": "vsH0yH12ONdUgKfZ",
+ "name": "Puerta (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una puerta interdimensional entre el plano de existencia en el que se encuentre el mago y el plano de existencia de una criatura específica de gran poder, como un dios, demonio, etc, que permite a ésta última cruzar la puerta para llegar al plano del lanzador. Cuando el mago lanza el conjuro debe mencionar el nombre de la criatura que quiere que le ayude y que pueda cruzar la puerta. Una vez que la criatura aparece, el mago solicita ayuda a la criatura, la cual, en función de su alineamiento y del cometido que se le solicita, puede acceder a conceder la ayuda al mago y pedir un pago a cambio, o decidir que el asunto no tiene la importancia como para que lo hayan molestado y marcharse, o bien colegir que lo que le piden va contra sus convicciones y atacar al propio mago, en cualquier caso será el Narrador quien decida la actitud de la criatura llamada. Lanzar este conjuro produce un envejecimiento del mago de cinco años.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vsH0yH12ONdUgKfZ"
+}

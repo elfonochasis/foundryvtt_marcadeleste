@@ -1,0 +1,34 @@
+{
+ "_id": "FSHAe1H3WYGGK5qt",
+ "name": "Imagen Bendita",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador hace aparecer la imagen de un ser bendito en cualquier punto a la vista. Cualquier muerto viviente que falle una tirada de salvación de CAR se sentirá irremediablemente impelido a atacar a la imagen. Sin embargo, tras realizar un ataque, se dará cuenta del engaño y no volverá a atacar a la ilusión.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 asalto/nivel",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FSHAe1H3WYGGK5qt"
+}

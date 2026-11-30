@@ -1,0 +1,100 @@
+{
+ "_id": "n1bq98fzbwfAGGUe",
+ "name": "Aboleth",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant-squid.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 metros nadando",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 7,
+  "treasure": "8",
+  "alignment": "Legal maligno (LM)",
+  "xp": 1600,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Alta",
+  "kind": "aberración",
+  "special": "<p><b>Especial:</b> esclavizar, habilidades mágicas, causar enfermedad.</p><p>El aboleth es una monstruosa criatura malvada que reina en el submundo de la oscuridad marina. Se trata de un ser inteligente que odia a toda criatura no acuática. Su cuerpo se asemeja a un enorme pez prehistórico y algunos ejemplares pueden llegar a medir hasta 10 metros de largo y sobrepasar los 3.000 kilos de peso. Los aboleth son capaces de esclavizar a sus enemigos induciéndoles un estado similar al conjuro hechizar persona. Este ataque especial lo pueden realizar hasta tres veces al día contra una criatura a no más de 10 metros de distancia.  La víctima tiene derecho a una tirada de salvación de CAR para evitar quedar hechizada. Por si fuera poco, no es su única habilidad mágica. Un aboleth puede utilizar una vez al día los siguientes conjuros como si fuera un ilusionista de nivel 16: espejismo arcano, imagen programada, imagen verdadera, pared ilusoria, patrón hipnótico, proyectar imagen y velo. Por último, los aboleth están dotados de cuatro largos tentáculos con los que pueden golpear a sus enemigos y, además del daño causado, la presa debe superar una tirada de salvación de CON o sufrirá una agónica transformación en una especie de ameba acuática llamada espumario. Durante los siguientes 1d4 días, la víctima del ataque del aboleth comenzará a rezumar moho amarillo y se transformará en una criatura viscosa y translúcida si no es sanada antes mediante un conjuro de curar enfermedad. Una vez completada la transformación, no podrá respirar aire y necesitará vivir sumergida. En este último estado, dispone de las siguientes características: Espumario; DG 2d8; Mediano; AL N; Mov 10 m nadando; CA 13; Salvación F; Moral 7; Tesoro ninguno; 36 PX; Ataques mordisco (1d6); Especial nada.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "B8VVkeWNSTX4GUl2",
+   "name": "Tentáculos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×4 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×4 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!n1bq98fzbwfAGGUe.B8VVkeWNSTX4GUl2"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Aboleth",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!n1bq98fzbwfAGGUe"
+}

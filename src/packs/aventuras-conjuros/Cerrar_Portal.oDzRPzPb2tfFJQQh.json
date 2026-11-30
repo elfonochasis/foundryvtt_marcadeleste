@@ -1,0 +1,34 @@
+{
+ "_id": "oDzRPzPb2tfFJQQh",
+ "name": "Cerrar Portal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro bloqueará mágicamente una puerta o similar, como si poseyera una cerradura u otro tipo de cerrojo. Un conjuro de Apertura o Disipar Magia cancelará los efectos de Cerrar portal.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "2d6 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oDzRPzPb2tfFJQQh"
+}

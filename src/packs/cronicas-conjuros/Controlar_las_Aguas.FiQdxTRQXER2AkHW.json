@@ -1,0 +1,34 @@
+{
+ "_id": "FiQdxTRQXER2AkHW",
+ "name": "Controlar las Aguas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias al conjuro de controlar aguas el lanzador puede bajar o subir el nivel de las mismas medio metro por nivel del lanzador en un área cuadrada de 1 metro por nivel. En masas de agua muy grandes y profundas, un conjurador muy poderoso podría emplear este conjuro para crear un vigoroso remolino capaz de hacer zozobrar embarcaciones. Por último, si este conjuro se lanza sobre un elemental de agua, será capaz de ralentizarlo considerablemente, reduciendo a la mitad su rango de movimiento.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "120 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FiQdxTRQXER2AkHW"
+}

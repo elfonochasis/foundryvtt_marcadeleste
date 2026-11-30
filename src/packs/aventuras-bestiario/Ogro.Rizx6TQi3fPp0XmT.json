@@ -1,0 +1,107 @@
+{
+ "_id": "Rizx6TQi3fPp0XmT",
+ "name": "Ogro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 19,
+   "max": 19
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "1.100 mo",
+  "alignment": "Caótico",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los ogros son grandes y estúpidas criaturas de tipo humanoide con aspecto bárbaro que habitan en cavernas. Algunos ejemplares pueden llegar a medir hasta tres metros y suelen ser fieros guerreros durante el combate, aunque de movimientos torpes y poco ágiles. Sin embargo, compensan su escasa inteligencia con una fuerza brutal que les hace especialmente peligrosos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 4+ 1 (19 pg), ATQ 1 x garrote (1d10), BA +2, MV 9, TS G4, ML 10, VT 1.100, AL Caótico, PX 125.</p>"
+ },
+ "items": [
+  {
+   "_id": "wQ1moCsbCLjV4pDy",
+   "name": "Garrote",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/wood-club.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Garrote</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Rizx6TQi3fPp0XmT.wQ1moCsbCLjV4pDy"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ogro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Rizx6TQi3fPp0XmT"
+}

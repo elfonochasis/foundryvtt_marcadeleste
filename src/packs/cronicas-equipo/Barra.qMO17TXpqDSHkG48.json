@@ -1,0 +1,30 @@
+{
+ "_id": "qMO17TXpqDSHkG48",
+ "name": "Barra",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Palanqueta para forzar puertas o cofres cerrados.</p>",
+  "quantity": 1,
+  "weight": 2.5,
+  "ve": 2,
+  "cost": 2.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qMO17TXpqDSHkG48"
+}

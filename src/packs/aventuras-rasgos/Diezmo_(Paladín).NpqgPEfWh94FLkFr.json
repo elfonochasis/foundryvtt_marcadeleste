@@ -1,0 +1,25 @@
+{
+ "_id": "NpqgPEfWh94FLkFr",
+ "name": "Diezmo (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Debe donar a la caridad el 20 % de todo el tesoro que obtenga.</p>",
+  "source": "Clase: Paladín",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NpqgPEfWh94FLkFr"
+}

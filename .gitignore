@@ -1,5 +1,5 @@
 node_modules/
-packs/
+/packs/
 *.zip
 system.tmp
 __pycache__/

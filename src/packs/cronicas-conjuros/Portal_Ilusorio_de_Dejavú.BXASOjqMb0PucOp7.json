@@ -1,0 +1,34 @@
+{
+ "_id": "BXASOjqMb0PucOp7",
+ "name": "Portal Ilusorio de Dejavú",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo abre un pequeño agujero dimensional de 25 centímetros de radio conectado con el dormitorio del lanzador en su último lugar de residencia. El conjurador puede depositar hasta siete objetos en dicho portal, que serán transportados y colocados sin daño en el suelo del dormitorio.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "2 asaltos",
+  "range": "15 metros",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BXASOjqMb0PucOp7"
+}

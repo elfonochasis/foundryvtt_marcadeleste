@@ -1,0 +1,34 @@
+{
+ "_id": "nCW3HHeexXRPCevB",
+ "name": "Moldear Energía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador crea una ilusión prácticamente real de uno de los siguientes conjuros: bola de fuego, muro de fuego, muro de hielo, nube apestosa, proyectil mágico, rayo centelleante, telaraña o tormenta de hielo. El hechizo imitado tiene su efecto normal completo, así como el resto de sus parámetros: alcance, duración, tiradas de salvación, etc. Sin embargo, una tirada de salvación exitosa de INT reduce los efectos del conjuro imitado al 20% (un 20% del daño, de la duración, de su fuerza, etc.).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nCW3HHeexXRPCevB"
+}

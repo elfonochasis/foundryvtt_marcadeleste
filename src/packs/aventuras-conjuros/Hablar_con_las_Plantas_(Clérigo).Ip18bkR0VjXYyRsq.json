@@ -1,0 +1,34 @@
+{
+ "_id": "Ip18bkR0VjXYyRsq",
+ "name": "Hablar con las Plantas (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al clérigo comunicarse y controlar a las plantas no mágicas de manera simple. Por ejemplo, les puede pedir que se aparten para despejar el camino o preguntar si ha pasado por allí una criatura en concreto.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ip18bkR0VjXYyRsq"
+}

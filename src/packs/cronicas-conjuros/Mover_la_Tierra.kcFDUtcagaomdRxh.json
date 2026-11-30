@@ -1,0 +1,34 @@
+{
+ "_id": "kcFDUtcagaomdRxh",
+ "name": "Mover la Tierra",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo afecta a un área de tierra logrando efectos como derrumbar un terraplén, desplazar o cambiar la forma de una colina, generar dunas, etc. Mediante este conjuro no se puede afectar a una formación rocosa. El área objetivo determina el tiempo de lanzamiento. Por cada 9 metros cuadrados, el conjuro consume 3 minutos de lanzamiento. De esta forma, afectar al área máxima permitida, que es de 240 metros cuadrados, consume 4 horas de lanzamiento. La región de tierra afectada no puede tener una profundidad superior a los 9 metros. En cualquier caso, mover la tierra no produce efectos violentos. En cambio, genera crestas y ondulaciones, convirtiendo la tierra afectada en una especie de fluido viscoso. La mayoría (a discreción del Narrador) de árboles, estructuras, formaciones rocosas y demás elementos sobre la tierra no se ven afectados, excepto por los cambios en la elevación y la topografía relativa. Este hechizo no se puede usar para excavar túneles, y generalmente es demasiado lento para atrapar o enterrar criaturas. Su uso principal es para cavar o rellenar zanjas, fosos de castillos o para ajustar la orografía antes de una batalla.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "ver texto",
+  "range": "150 metros",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kcFDUtcagaomdRxh"
+}

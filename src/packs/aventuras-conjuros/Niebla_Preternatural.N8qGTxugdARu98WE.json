@@ -1,0 +1,34 @@
+{
+ "_id": "N8qGTxugdARu98WE",
+ "name": "Niebla Preternatural",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro produce la formación de una espesa y gélida niebla grisácea que impide la visión más allá de dos metros, incluyendo la infravisión. Un viento fuerte dispersará esta niebla.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros por nivel del lanzador",
+  "duration": "4 asaltos por nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!N8qGTxugdARu98WE"
+}

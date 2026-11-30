@@ -1,0 +1,285 @@
+{
+ "_id": "2sGVW0rb3AiHCctJ",
+ "name": "Bodak",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 9,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 58,
+   "max": 58
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "8",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 1700,
+  "count": "1-4",
+  "size": "Mediano",
+  "intelligence": "Baja",
+  "kind": "muerto viviente",
+  "special": "<p>Los bodaks son criaturas que en vida resultaban mezquinas y ambiciosas, empeñadas en conseguir poder rápidamente, desentrañando saberes arcanos y prohibidos. Hombres las más de las veces, corrompidos por sus malas artes, malditos por los dioses y demonios, condenados a purgar sus males, vagando por diversos planos de existencia, sometidos a las órdenes de poderosos nigromantes o incautos practicantes de las artes arcanas, lo suficientemente estúpidos para convocar a estos horrores de tiempos pretéritos. Los bodaks son criaturas terribles en apariencia, que pueden adoptar varias formas, aunque la más usual es la propia de una criatura humanoide sin rasgos ni sexo, de piel gris gomosa, lisa, tersa y aceitosa, supurando ectoplasma. Cualquier criatura que cruce la mirada con un bodak verá reflejado, en su faz sin rasgos, su propio rostro, deformado y horrible, lo que resulta ser una experiencia terrorífica. La víctima deberá tener éxito en una tirada de salvación de CON o morirá en 1d4 asaltos. Si tiene éxito en la tirada, el contrincante será inmune a la mirada de ese bodak en particular, no así a la mirada letal de otros bodaks con los que pueda enfrentarse en el futuro.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "uEv42y2PqNVhVBoa",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!2sGVW0rb3AiHCctJ.uEv42y2PqNVhVBoa"
+  },
+  {
+   "_id": "17hNqxeGmtvjg8QM",
+   "name": "Arma | mirada letal",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Arma | mirada letal</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!2sGVW0rb3AiHCctJ.17hNqxeGmtvjg8QM"
+  },
+  {
+   "_id": "IJRyvgXjccVRm73X",
+   "name": "Infravisión",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Infravisión</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!2sGVW0rb3AiHCctJ.IJRyvgXjccVRm73X"
+  },
+  {
+   "_id": "Y4X3vEtzrFWJu7Ro",
+   "name": "Inmunidad a la electrici-dad",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Inmunidad a la electrici-dad</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!2sGVW0rb3AiHCctJ.Y4X3vEtzrFWJu7Ro"
+  },
+  {
+   "_id": "IJz5i48IK0wvEkUS",
+   "name": "Inmunidad al ácido",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/acid-blob.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>50%</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "50%"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!2sGVW0rb3AiHCctJ.IJz5i48IK0wvEkUS"
+  },
+  {
+   "_id": "Ut1Jz92SShy1aMwB",
+   "name": "Inmunidad al fuego",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>50%</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "50%"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!2sGVW0rb3AiHCctJ.Ut1Jz92SShy1aMwB"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bodak",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!2sGVW0rb3AiHCctJ"
+}

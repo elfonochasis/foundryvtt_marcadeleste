@@ -1,0 +1,25 @@
+{
+ "_id": "gHB8WySFofURT9Vt",
+ "name": "Disfraz (CAR) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con una tirada exitosa de esta habilidad, el asesino habrá conseguido disfrazarse y hacerse pasar por otro individuo. Según el sujeto al que se quiera suplantar, será preciso cumplir determinados requisitos. Por ejemplo, si queremos pasar por un mendigo, necesitaremos algo de maquillaje y vestimentas adecuadas, así como 1d3 x 10 minutos para preparar el atuendo. Cuando pretendamos acometer la tarea de asemejarnos a un individuo en particular, precisaremos al menos 1 mes de preparación para intentar llevar a cabo la tarea, tiempo que ocuparemos en estudiar los gestos y maneras del individuo, su tono de voz, etcétera, así como la preparación de los ropajes y atrezo pertinentes. El Narrador deberá llevar a cabo la tirada de esta habilidad en secreto, para que el jugador desconozca si su intento ha tenido éxito o si, por el contrario, ha sido desenmascarado. El Narrador aplicará los siguientes penalizadores a la tirada: -2 si el asesino trata de emular a una persona del sexo opuesto, -2 si nuestro aventurero trata de hacerse pasar por un miembro de otra especie, y un -2 si la diferencia de edad con el sujeto a emular es de más de 10 años.</p><p>De todos modos, debemos hacer notar que un intento con éxito en el uso de esta habilidad no confundirá a un observador atento, dependiendo mucho de las circunstancias. Es decir, una tirada con éxito nos dirá que el asesino ha conseguido disfrazarse adecuadamente, lo suficiente para engañar a personas desprevenidas o inadvertidas. Si el observador al que tratamos de engañar es un conocido de la persona que se está intentando</p><p>emular, la tirada de la habilidad de disfraz tendrá un penalizador de -4. Si el observador es un estrecho amigo de la persona imitada, el penalizador será de -8. Y si el observador es la pareja o amante, la madre, padre o hermano de la persona que pretendemos imitar, la tirada se verá penalizada con un -12. De todos modos, como los casos en los que se puede aplicar esta tirada son tan variados, el Narrador podrá permitir al observador, según las circunstancias, una tirada de inteligencia (INT) para ver si logra desenmascarar a nuestro héroe.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gHB8WySFofURT9Vt"
+}

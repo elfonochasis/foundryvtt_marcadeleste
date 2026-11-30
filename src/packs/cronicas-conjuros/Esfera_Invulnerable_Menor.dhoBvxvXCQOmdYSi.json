@@ -1,0 +1,34 @@
+{
+ "_id": "dhoBvxvXCQOmdYSi",
+ "name": "Esfera Invulnerable Menor",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea alrededor del lanzador una esfera mágica e inmóvil que impide que el lanzador se vea afectado por cualquier conjuro de nivel 1, 2 y 3. El conjurador sí podrá lanzar conjuros desde dentro de la esfera al exterior. La esfera solo puede ser eliminada si el lanzador decide salir de ella, si se lanza un disipar magia contra la esfera o si expira el conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dhoBvxvXCQOmdYSi"
+}

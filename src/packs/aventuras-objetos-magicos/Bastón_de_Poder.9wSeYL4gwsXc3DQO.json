@@ -1,0 +1,30 @@
+{
+ "_id": "9wSeYL4gwsXc3DQO",
+ "name": "Bastón de Poder",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mithril con oro, plata y un diamante. Como un conjurador de nivel 15: Levitar (1 carga), Proyectil mágico (1), Rayo eléctrico (1), Bola de fuego (2), Resistencia al frío (3). Concede +2 a todas las salvaciones y +3 al ataque si se usa como arma.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 211000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 2
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9wSeYL4gwsXc3DQO"
+}

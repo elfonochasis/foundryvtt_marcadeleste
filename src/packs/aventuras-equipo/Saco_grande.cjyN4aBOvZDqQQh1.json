@@ -1,0 +1,30 @@
+{
+ "_id": "cjyN4aBOvZDqQQh1",
+ "name": "Saco grande",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/knapsack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Hasta 30 kg.</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 0,
+  "cost": 0.2,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cjyN4aBOvZDqQQh1"
+}

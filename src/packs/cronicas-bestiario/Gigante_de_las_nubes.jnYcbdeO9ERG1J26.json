@@ -1,0 +1,174 @@
+{
+ "_id": "jnYcbdeO9ERG1J26",
+ "name": "Gigante de las nubes",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 14,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 63,
+   "max": 63
+  },
+  "ac": {
+   "value": 25,
+   "alt": ""
+  },
+  "ba": 14,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "9",
+  "alignment": "Cualquiera",
+  "xp": 5200,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Media",
+  "kind": "gigante",
+  "special": "<p><b>Especial:</b> Levitar, visión en la oscuridad</p><p>Todos los gigantes pueden lanzar enormes rocas (3d6 de daño; alcance base igual a sus DG en metros). 8 m; piel azulada; irascible; construye sobre las cimas con halcones gigantes y lobos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "n42qaFOyIdlTXDfD",
+   "name": "Puñetazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto, o</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto, o"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!jnYcbdeO9ERG1J26.n42qaFOyIdlTXDfD"
+  },
+  {
+   "_id": "ocqw7RAdgoqapvHZ",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>o</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "6d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "o"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!jnYcbdeO9ERG1J26.ocqw7RAdgoqapvHZ"
+  },
+  {
+   "_id": "aNBqFr5kquYYG1vd",
+   "name": "Lanzar roca",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spears.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>alcance base = DG en metros</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "alcance base = DG en metros"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!jnYcbdeO9ERG1J26.aNBqFr5kquYYG1vd"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gigante de las nubes",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!jnYcbdeO9ERG1J26"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "IOko2gzDmH9BIdVC",
+ "name": "Detectar Magia (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/third-eye.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Con este hechizo, el conjurador se percatará de manera inmediata de todos los objetos y criaturas mágicas existentes dentro de un área de 15 metros a su alrededor. Todos los objetos e individuos de naturaleza mágica brillarán con una tenue aura solo discernible para el lanzador. Este brillo no traspasa barreras físicas normales, como muros, puertas o baúles. Así, un anillo mágico escondido dentro de un cajón secreto brillará si está dentro del alcance del conjuro, pero el hechicero no se percatará de su presencia a menos que descubra y abra el cajón.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IOko2gzDmH9BIdVC"
+}

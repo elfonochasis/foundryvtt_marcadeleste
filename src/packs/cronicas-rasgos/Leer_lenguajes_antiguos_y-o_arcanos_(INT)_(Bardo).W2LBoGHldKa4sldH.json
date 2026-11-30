@@ -1,0 +1,25 @@
+{
+ "_id": "W2LBoGHldKa4sldH",
+ "name": "Leer lenguajes antiguos y/o arcanos (INT) (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Debido a su afán lector, sus viajes y diversos conocimientos, los bardos son capaces de reconocer y leer muchos lenguajes, algunos de ellos antiguos y olvidados o de naturaleza arcana. Nuestro bardo tardará al menos 10 turnos (10 minutos) en estudiar cada página del documento que está tratando de leer. Solo podrá realizarse una tirada de esta habilidad por texto. Gracias al uso de esta habilidad, el bardo es capaz también de leer, y usar después, pergaminos como podría un mago o un ilusionista, pero con un penalizador de -10 en la tirada. En ningún caso se puede utilizar esta habilidad para descifrar pergaminos de magia divina.</p>",
+  "source": "Clase: Bardo",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!W2LBoGHldKa4sldH"
+}

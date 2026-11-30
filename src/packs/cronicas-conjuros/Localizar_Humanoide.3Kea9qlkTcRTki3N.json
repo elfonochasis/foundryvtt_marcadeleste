@@ -1,0 +1,34 @@
+{
+ "_id": "3Kea9qlkTcRTki3N",
+ "name": "Localizar Humanoide",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador ver una imagen mental de un humanoide concreto (que debe identificarse en el momento del lanzamiento de forma inequívoca) como si lo observara desde una altura de 15 a 100 metros por encima de su posición actual. La visión no se ve bloqueada por paredes ni por cualquier otro obstáculo que no sean protecciones contra la observación mágica. El lanzador también averigua la dirección y distancia aproximada a la que se encuentra el humanoide observado.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "3 asaltos",
+  "range": "1.500 km",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3Kea9qlkTcRTki3N"
+}

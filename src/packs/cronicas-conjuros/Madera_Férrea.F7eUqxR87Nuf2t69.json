@@ -1,0 +1,34 @@
+{
+ "_id": "F7eUqxR87Nuf2t69",
+ "name": "Madera Férrea",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro convierte a la madera común en madera mágica, dotándola de una resistencia al fuego como la del acero. Sin embargo, los conjuros que afectan al metal o al hierro no afectarán a la madera férrea. El lanzador puede fabricar armas y armaduras de este material, aunque los elementos de las mismas deben ser esculpidos para que tengan la forma adecuada antes del encantamiento. El conjuro afecta a 2 kilos de madera por nivel del lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "15 min",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!F7eUqxR87Nuf2t69"
+}

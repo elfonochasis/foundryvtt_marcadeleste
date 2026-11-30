@@ -1,0 +1,34 @@
+{
+ "_id": "PSOlaKnUfYLN6LPz",
+ "name": "Virotes (20)",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/consumable/barbed-arrow.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Munición. Ballesta ligera, pesada y de repetición.</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 5.0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 20,
+   "max": 20
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PSOlaKnUfYLN6LPz"
+}

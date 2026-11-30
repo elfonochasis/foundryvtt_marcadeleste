@@ -1,0 +1,34 @@
+{
+ "_id": "cZjBdAABdSRARgN7",
+ "name": "Visión Verdadera (Ilusionista)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al receptor ver todas las cosas a su alrededor, a una distancia máxima de 40 metros, tal y como son realmente. Puede ver las puertas secretas, trampas, ilusiones, los objetos o criaturas invisibles, polimorfadas o transmutadas, incluso el aura de las criaturas. Además, permite ver el plano etéreo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 min",
+  "range": "Personal",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cZjBdAABdSRARgN7"
+}

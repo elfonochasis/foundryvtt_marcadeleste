@@ -1,0 +1,34 @@
+{
+ "_id": "C99w5a2RL1dezuP3",
+ "name": "Silencio",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/silence.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador puede crear un área de silencio mágico hasta 120 metros de distancia desde su posición. El área será de 4 x 4 metros, y en su interior no pueden desarrollarse conversaciones, ni formularse conjuros verbales. Ningún sonido será audible dentro del área. Cuando esta área se conjura centrada en una criatura, el área se mueve con esta. Sin embargo, si la criatura está al corriente del intento, tiene derecho a una tirada de salvación de DES para evitar los efectos, que pasan a quedar centrados en el espacio que ocupaba la criatura en el momento del lanzamiento.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "120 metros",
+  "duration": "1 min/nivel",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!C99w5a2RL1dezuP3"
+}

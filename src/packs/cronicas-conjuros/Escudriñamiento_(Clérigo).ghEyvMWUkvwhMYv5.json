@@ -1,0 +1,34 @@
+{
+ "_id": "ghEyvMWUkvwhMYv5",
+ "name": "Escudriñamiento (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro otorga al lanzador la facultad de espiar a una criatura a distancia, siendo capaz de captar en su mente sus actos e incluso lo que está diciendo mientras dure el conjuro. Si el individuo afectado es especialmente inteligente (INT 13+), puede que sienta que está siendo observado si tiene éxito en una tirada de INT. En cualquier caso, para que el conjuro surta efecto en primera instancia, el lanzador debe superar una tirada de INT modificada como verás en la siguiente tabla.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Ver texto",
+  "duration": "1 asalto/nivel",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ghEyvMWUkvwhMYv5"
+}

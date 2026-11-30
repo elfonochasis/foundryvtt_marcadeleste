@@ -1,0 +1,100 @@
+{
+ "_id": "v8cAoLXNqdYZLtGe",
+ "name": "Elemental de agua (8 DG)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/fire-silhouette.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros / 30 volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "1",
+  "alignment": "Neutral (N)",
+  "xp": 40,
+  "count": "1-4",
+  "size": "Especial",
+  "intelligence": "Básica",
+  "kind": "elemental",
+  "special": "<p><b>Especial:</b> Extinguir fuegos, remolino, zozobrar embarcación</p><p>Criatura extraplanar: solo las armas mágicas y los conjuros pueden dañarla. Elemental pequeño (8 DG). Incapaz de desplazarse fuera de su elemento. Quien pelee contra él en el agua recibe 1d8 de daño adicional. Puede crear un remolino cada 10 minutos (1 asalto por 2 DG): daño 2d4/2d6/2d8 según tamaño (TS de DES) y TS de FUE para no ser engullido. Puede extinguir cualquier fuego a 3 m (incluso mágico, como disipar magia) y hacer zozobrar embarcaciones.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "TqdUnnRrnmIfFAJ8",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!v8cAoLXNqdYZLtGe.TqdUnnRrnmIfFAJ8"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Elemental de agua (8 DG)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!v8cAoLXNqdYZLtGe"
+}

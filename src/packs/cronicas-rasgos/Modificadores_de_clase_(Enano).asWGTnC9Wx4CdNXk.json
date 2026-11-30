@@ -1,0 +1,25 @@
+{
+ "_id": "asWGTnC9Wx4CdNXk",
+ "name": "Modificadores de clase (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Como asesino o ladrón: +2 a encontrar trampas en el interior de construcciones.</p>",
+  "source": "Especie: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!asWGTnC9Wx4CdNXk"
+}

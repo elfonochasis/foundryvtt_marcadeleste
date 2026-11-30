@@ -1,0 +1,30 @@
+{
+ "_id": "WyLI1xfBrecQQf9J",
+ "name": "Cetro de Gobierno",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Magnífico (sus materiales valen 5.000 mo). Obtiene la obediencia y lealtad de las criaturas en 100 m salvo TS (conjuros); no seguirán órdenes contrarias a su alineamiento. Se descarga tras 10 horas de uso.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 60000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WyLI1xfBrecQQf9J"
+}

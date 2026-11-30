@@ -1,0 +1,181 @@
+{
+ "_id": "i89BIkRggg8jAev7",
+ "name": "Gárgola",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/gargoyle.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 20,
+   "max": 20
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 m, 40 volando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "1.100 mo",
+  "alignment": "Caótico",
+  "xp": 175,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las gárgolas son peligrosas criaturas aladas semejantes a estatuas de piedra que a menudo pasan desapercibidas, ocultas en las azoteas de castillos y edificaciones de piedra. Son de naturaleza mágica y solamente con el concurso de las artes arcanas se les puede combatir. Son inmunes a cualquier tipo de arma no mágica, además de a los conjuros de Dormir y Hechizar monstruo. Las gárgolas son extremadamente inteligentes y unas maestras del sigilo.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 4 (20 pg), ATQ 2 x garras (1d4), mordedura (1d6), cornada (1d4), BA +4, MV 10, 40 volando, TS G7, ML 11, VT 1.100, AL Caótico, PX 175.</p>"
+ },
+ "items": [
+  {
+   "_id": "3GJzf5vtnPh0sIhB",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!i89BIkRggg8jAev7.3GJzf5vtnPh0sIhB"
+  },
+  {
+   "_id": "7ZvBgot681uPowBu",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordedura</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!i89BIkRggg8jAev7.7ZvBgot681uPowBu"
+  },
+  {
+   "_id": "qkfO9s9npNqSB8k1",
+   "name": "Cornada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/horn-internal.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cornada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!i89BIkRggg8jAev7.qkfO9s9npNqSB8k1"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gárgola",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!i89BIkRggg8jAev7"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "xhsbJgLcXVZ4FTA7",
+ "name": "Escudo +5",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Escudo mágico: bonificador +5 a la CA sobre el del escudo base. Se puede aplicar a cualquier escudo. No se acumula con anillos de protección: solo cuenta el mayor.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 48000,
+  "equipped": false,
+  "acBonus": 5,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xhsbJgLcXVZ4FTA7"
+}

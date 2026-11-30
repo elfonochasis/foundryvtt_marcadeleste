@@ -1,0 +1,34 @@
+{
+ "_id": "lnAPzaw48GcxhxIA",
+ "name": "Cooperación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite mediante la unión de dos a cinco clérigos la realización de pruebas conjuntas de “expulsión de muertos vivientes”, de esta forma se realizará una sola prueba de expulsión, como si se tratase de un solo clérigo con un nivel mayor. Este nivel será el equivalente al mayor nivel de los clérigos que cooperan para el conjuro, más un nivel por cada clérigo adicional que haya, es decir, si dos clérigos, uno de nivel cinco y otro de nivel dos, cooperan para realizar la prueba de expulsión, se realizará una sola prueba como si se tratase de un clérigo de nivel seis.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1asalto",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lnAPzaw48GcxhxIA"
+}

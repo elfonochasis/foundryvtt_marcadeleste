@@ -1,0 +1,34 @@
+{
+ "_id": "AlMea8wlSUZAYLLj",
+ "name": "Armadura de escamas",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/scale-mail.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>CA 5 [14].</p>",
+  "quantity": 1,
+  "weight": 20.0,
+  "ve": 0,
+  "cost": 65.0,
+  "acBonus": 4,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Mago, Ladrón, Asesino, Druida",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AlMea8wlSUZAYLLj"
+}

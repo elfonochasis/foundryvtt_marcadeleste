@@ -1,0 +1,25 @@
+{
+ "_id": "KXZAy4tqZaMc1vRu",
+ "name": "Arrojo (Caballero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A nivel 3, la valentía y denuedo del caballero ante el peligro infunden valor a sus compañeros y seguidores. Cualquier camarada de armas a menos de 10 metros del caballero gana un bonificador de +1 a las tiradas de salvación de fuerza (FUE), constitución (CON), destreza (DES) e inteligencia (INT), y un bonificador +2 a las tiradas de salvación de sabiduría (SAB) y carisma (CAR). Esta habilidad puede usarse una vez al día y dura tantos asaltos como niveles tenga el caballero. Sin embargo, no puede utilizarse en conjunción con inspirar coraje o desmoralizar.</p>",
+  "source": "Clase: Caballero",
+  "level": 3
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KXZAy4tqZaMc1vRu"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "DGd6MGBNwg2wJcfL",
+ "name": "Invisibilidad en Grupo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro tiene el mismo efecto que el conjuro Invisibilidad, pero afectará a toda criatura dentro de un radio de tres metros alrededor del lanzador. Toda persona o criatura que se aleje más allá de tres metros del lanzador se volverá visible de inmediato. Si el conjurador decide atacar o lanzar un nuevo conjuro, el efecto de la invisibilidad se disipará de inmediato.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DGd6MGBNwg2wJcfL"
+}

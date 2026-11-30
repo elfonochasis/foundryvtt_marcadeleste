@@ -1,0 +1,34 @@
+{
+ "_id": "huqexU6PPzf0hx2u",
+ "name": "Bendecir Agua / Maldecir Agua",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/prayer.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro convierte el agua presente en un odre o recipiente similar en agua bendita. El conjuro es reversible, pudiendo convertir el agua de un recipiente en agua impía.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 turno",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!huqexU6PPzf0hx2u"
+}

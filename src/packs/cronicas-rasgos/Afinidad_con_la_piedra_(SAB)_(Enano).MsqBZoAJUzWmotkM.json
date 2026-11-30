@@ -1,0 +1,25 @@
+{
+ "_id": "MsqBZoAJUzWmotkM",
+ "name": "Afinidad con la piedra (SAB) (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>A menos de 3 m de construcciones, alteraciones, paredes corredizas, techos inestables, puertas secretas o trampas en piedra, tirada de SAB con +2 (+4 si buscan activamente).</p>",
+  "source": "Especie: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MsqBZoAJUzWmotkM"
+}

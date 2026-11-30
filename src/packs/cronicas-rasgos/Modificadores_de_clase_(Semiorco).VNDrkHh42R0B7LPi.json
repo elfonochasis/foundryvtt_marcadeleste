@@ -1,0 +1,25 @@
+{
+ "_id": "VNDrkHh42R0B7LPi",
+ "name": "Modificadores de clase (Semiorco)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Como explorador: +2 a rastrear.</p>",
+  "source": "Especie: Semiorco",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VNDrkHh42R0B7LPi"
+}

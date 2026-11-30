@@ -1,0 +1,34 @@
+{
+ "_id": "2EKyV11dcCn8crZl",
+ "name": "Modelar Piedra (Clérigo, Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador modelar piedra del tamaño de un cubo de un metro de lado más 0,25 metros por nivel. El lanzador podrá dar la forma que desee a la piedra, por ejemplo puede realizar una figura, modelar un portal que le deje el paso franco, etc.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2EKyV11dcCn8crZl"
+}

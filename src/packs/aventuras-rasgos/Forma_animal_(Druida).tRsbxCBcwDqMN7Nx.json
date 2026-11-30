@@ -1,0 +1,25 @@
+{
+ "_id": "tRsbxCBcwDqMN7Nx",
+ "name": "Forma animal (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Desde el nivel 7, tres veces al día adopta la forma de un animal normal (de tamaño de rata a oso), conserva su mente pero no puede lanzar conjuros; el cambio le cura 1d8 PG.</p>",
+  "source": "Clase: Druida",
+  "level": 7
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tRsbxCBcwDqMN7Nx"
+}

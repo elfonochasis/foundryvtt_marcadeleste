@@ -1,0 +1,25 @@
+{
+ "_id": "iFOvHwOUUq1rxXGc",
+ "name": "Alerta (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Acostumbrados a permanecer largos periodos de tiempo en territorio salvaje y hostil, los bárbaros han desarrollado sus sentidos de tal modo que se mantienen en un constante estado de alerta. Gracias a ello, los bárbaros ganan un bonificador de +2 a sus tiradas de sorpresa cuando intentan sorprenderlos. Además, si son atacados por el flanco, el atacante no disfrutará de bonificadores. Y si el bárbaro es atacado por la espalda, el bonificador del atacante se reducirá a la mitad, incluso para ataques especiales como el ataque furtivo del asesino. Así, un asesino que use la habilidad de ataque furtivo contra nuestro bárbaro solo obtendrá un bonificador +2 en lugar del +4 habitual.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iFOvHwOUUq1rxXGc"
+}

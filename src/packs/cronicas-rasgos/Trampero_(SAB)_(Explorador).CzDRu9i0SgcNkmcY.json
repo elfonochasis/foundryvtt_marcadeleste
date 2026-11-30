@@ -1,0 +1,25 @@
+{
+ "_id": "CzDRu9i0SgcNkmcY",
+ "name": "Trampero (SAB) (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los exploradores son duchos en el montaje, detección y uso de trampas en la naturaleza. Al pasar a menos de diez metros de una trampa mundana, el explorador tiene derecho a realizar una tirada de sabiduría para descubrirla. Si está buscando trampas activamente a campo abierto, cuenta con un bonificador de +2 a la tirada. Cuesta al menos un asalto detectar una trampa en un área de 2 x 2 metros, y todo un turno (1 minuto) para hacer lo propio en un área de unos 10 x 10 metros. No es posible detectar trampas mágicas mediante esta habilidad.</p><p>Nuestro explorador también podrá montar trampas; trampas sencillas, empero, nada de complejas trampas mecánicas. Así pues, con una tirada satisfactoria, el explorador podrá montar una trampa de hoyo o de lazo para emboscar a una posible presa que no exceda de tamaño medio. Una trampa de pozo puede causar 1d4 puntos de daño, más aún si colocan estacas en ella, que pueden emponzoñarse incluso. El explorador también puede desactivar este mismo tipo de trampas sencillas sin necesidad de tirada alguna.</p>",
+  "source": "Clase: Explorador",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CzDRu9i0SgcNkmcY"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "SlPU83kFLm1Pr8Gt",
+ "name": "Destierro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador expulsar de este plano a criaturas extraplanares que se encuentren dentro de un área de 6 metros de diámetro desde el punto elegido por el conjurador, provocando que dichas criaturas se desvanezcan de vuelta a su plano o dimensión de origen. El lanzador podrá desterrar un total de 2 dados de golpe de criaturas por nivel. Las criaturas son desterradas en orden ascendente de DG. Cada criatura que se intente desterrar tendrá derecho a una tirada de salvación de CAR para resistirse a los efectos de este conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "CAR niega",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SlPU83kFLm1Pr8Gt"
+}

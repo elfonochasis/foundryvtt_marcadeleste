@@ -1,0 +1,34 @@
+{
+ "_id": "oZmZ7QJoxpDdTe0W",
+ "name": "Implantar Emoción",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo induce una poderosa emoción en las mentes de las criaturas dentro de un área de 8 x 8 metros. El lanzador puede elegir qué emoción infligir, y las víctimas pueden evitar los efectos mediante una tirada de salvación de CAR: Desesperanza: -2 a todas las tiradas de salvación, característica, ataque y daño. Cancela un sentimiento de odio. Miedo: las víctimas huyen como si estuvieran bajo los efectos del conjuro miedo. Cancela un sentimiento de rabia. Odio: las criaturas se vuelven violentas y hostiles. +2 a todas las tiradas de salvación, característica, ataque y daño. Cancela un sentimiento de desesperanza. Rabia: las víctimas se ven sujetas a una intensa rabia que las empuja a combatir. Bonificador de +2 a las puntuaciones de FUE y CON. +1 a las tiradas de salvación contra miedo. -1 a la CA. Cancela un sentimiento de miedo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Concentración",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oZmZ7QJoxpDdTe0W"
+}

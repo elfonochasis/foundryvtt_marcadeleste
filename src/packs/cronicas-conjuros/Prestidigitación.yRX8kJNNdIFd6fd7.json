@@ -1,0 +1,34 @@
+{
+ "_id": "yRX8kJNNdIFd6fd7",
+ "name": "Prestidigitación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este truco arcano puede originar diversos efectos a voluntad del lanzador. Por ejemplo, puede limpiar, ensuciar o alterar el color de un objeto pequeño (no más de 30 centímetros cúbicos). También es posible calentar o enfriar un objeto pequeño o sustancia (no más de un litro). Podremos igualmente empujar un objeto pequeño, o crear una voluta de humo y/o efectos de sonido no muy complejos. En fin, pequeños trucos de magia propios de un prestidigitador que se nos pudieran ocurrir.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "3 metros",
+  "duration": "1 turno/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yRX8kJNNdIFd6fd7"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "UdeTRD51qIZ7iiVs",
+ "name": "Bastón Cambiante",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este conjuro, el lanzador puede transformar un bastón en una criatura animada tipo planta similar a un treant (árbol viviente), con sus mismas características, salvo que no podrá convocar a otras criaturas del bosque o animar a otros árboles, como hacen los verdaderos treants. Esta criatura combatirá como un treant, y obedecerá todas las órdenes del druida hasta que sea destruido o se llegue a la duración máxima del conjuro. mando. El objeto solo funcionará con esa criatura, que será la única transportada junto al equipo que lleve encima en ese momento, no pudiendo transportar a ninguna otra criatura.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 hora/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UdeTRD51qIZ7iiVs"
+}

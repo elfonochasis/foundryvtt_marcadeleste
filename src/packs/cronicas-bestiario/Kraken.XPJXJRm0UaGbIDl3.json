@@ -1,0 +1,137 @@
+{
+ "_id": "XPJXJRm0UaGbIDl3",
+ "name": "Kraken",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant-squid.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 17,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 76,
+   "max": 76
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 17,
+  "attackBonus": 0,
+  "movement": 30,
+  "movementText": "30 metros nadando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "11",
+  "alignment": "Neutral maligno (NM)",
+  "xp": 8900,
+  "count": "1",
+  "size": "Grande",
+  "intelligence": "Alta",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> visión en la oscuridad, zozobrar embarcación, nube de tinta, presa mejorada</p><p>Cualquier hombre de mar ha escuchado leyendas de grandes monstruos marinos que arrastran embarcaciones completas al fondo del mar, aunque pocos han sido testigos de tales escenas y han sobrevivido para contarlo. Una de esas criaturas es el kraken, un fabuloso ser marino de aspecto similar a un calamar gigante con una envergadura que supera con facilidad los 80 metros y cuyos largos tentáculos son capaces de rodear el mascarón de un barco para tratar de arrastrarlo hacia el fondo marino. El kraken posee ocho de estos tentáculos, y con ellos puede aplastar a un enemigo. Si una criatura es víctima del ataque de uno de estos apéndices, además del daño, se considerará que queda atrapada por el monstruo y será engullida en 1d4 asaltos, a menos que la víctima consiga zafarse de la presa del kraken para lo que cuenta con una penalización adicional de -2. El kraken, cuando se ve en peligro, puede expulsar una nube de tinta venenosa que ocupa un área de 10 x 10 x 10 metros. Cualquiera que se encuentre dentro de la misma deberá realizar una tirada de salvación de CON para no perder 1d8 puntos de daño. Esta nube tardará 1d10 asaltos en disiparse, y durante cada asalto será preciso repetir la tirada de salvación. Esta nube es efectiva tanto dentro del mar como fuera de él.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "dvcCYwlaVhumD8s9",
+   "name": "Tentáculos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×8 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×8 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XPJXJRm0UaGbIDl3.dvcCYwlaVhumD8s9"
+  },
+  {
+   "_id": "KOShGRU0gbNg0s97",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "5d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XPJXJRm0UaGbIDl3.KOShGRU0gbNg0s97"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Kraken",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!XPJXJRm0UaGbIDl3"
+}

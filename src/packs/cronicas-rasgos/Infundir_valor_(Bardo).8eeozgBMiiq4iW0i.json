@@ -1,0 +1,25 @@
+{
+ "_id": "8eeozgBMiiq4iW0i",
+ "name": "Infundir valor (Bardo)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Llegados a nivel 9, los bardos son capaces de infundir grandeza en el espíritu de otros individuos. Por cada dos niveles por encima del noveno, el bardo podrá usar esta habilidad en una criatura adicional. Mediante su canto y música, siempre que el bardo y el objetivo anden próximos, el uno a la vista del otro y a no más de 10 metros, el blanco afectado ganará puntos de vida adicionales y bonificadores al ataque mientras el bardo mantenga su canto. Este efecto tiene una duración de un turno (1 minuto), incrementándose la duración en 1 asalto (10 segundos) por cada nivel por encima del noveno que posea nuestro bardo. La criatura afectada ganará un bonificador de +2 a todas sus tiradas de ataque, y puntos de golpe adicionales equivalentes a 2 de sus dados de golpe. Por ejemplo, un bárbaro con su dado de golpe de d12, ganaría 2d12 puntos de golpe adicionales, incluyendo el bonificador de constitución (CON) si lo hubiera.</p>",
+  "source": "Clase: Bardo",
+  "level": 9
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8eeozgBMiiq4iW0i"
+}

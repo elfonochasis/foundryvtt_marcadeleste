@@ -1,0 +1,34 @@
+{
+ "_id": "fas0YmYsSX3p0yG7",
+ "name": "Luz (Clérigo, Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/eclipse.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro se ilumina un área de veinte metros alrededor del lanzador, como si éste estuviera equipado con una antorcha normal. El hechizo puede lanzarse sobre un objeto para que el mismo despida luz, como la punta de un bastón, un cetro, o incluso una espada. El sortilegio también puede utilizarse para cegar a una criatura, lanzándolo sobre sus ojos. La víctima deberá tener éxito en una tirada de salvación contra conjuros o quedará cegada durante doce asaltos. El conjuro de Luz no funcionará en un área donde esté surtiendo efecto un hechizo de Oscuridad, y viceversa. El reverso de un conjuro de Luz es conocido como Oscuridad, y causa que un área de veinte metros de radio alrededor del lanzador o un objeto quede sumido en una oscuridad impenetrable. Ambos sortilegios contrarrestan su efectos y disipan el contrario.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Radio de 20 metros",
+  "duration": "6 turnos + 1 turno por nivel del lanzador.",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fas0YmYsSX3p0yG7"
+}

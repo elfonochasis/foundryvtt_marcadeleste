@@ -1,0 +1,174 @@
+{
+ "_id": "Mi4FHWxdyGyarMw9",
+ "name": "Minotauro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/minotaur.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "5",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 450,
+  "count": "1-8",
+  "size": "Grande",
+  "intelligence": "Baja",
+  "kind": "gigante",
+  "special": "<p><b>Especial:</b> carga poderosa, infravisión, astucia natural, rastrear</p><p>Los minotauros son salvajes bestias de cuerpo humano y cabeza de toro. Se les considera feroces guerreros y muchos de ellos gustan de utilizar pesadas armas a dos manos. Debido a su increíble fuerza física, todos los ataques de un minotauro con un arma deben aplicar un +4 a la tirada de daño. Son obstinados durante los combates y perseguirán a sus adversarios aunque éstos huyan. A los minotauros les encantan los laberintos y suelen elegirlos como sus guaridas, pese a que también se les puede encontrar en grutas y otros lugares subterráneos. Al iniciar un combate, el minotauro puede elegir realizar una carga poderosa, aplicando un bonificador de +9 para golpear y causando 4d6+6 puntos de daño. Debido a su familiaridad con los laberintos, nunca se pierden, y tienen una habilidad innata para seguir rastros.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "8vCUIoHnuLmcOYwQ",
+   "name": "Embestida",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/horn-internal.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Embestida</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Mi4FHWxdyGyarMw9.8vCUIoHnuLmcOYwQ"
+  },
+  {
+   "_id": "V4AfsSReiy16wvqK",
+   "name": "Bocado",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Bocado</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Mi4FHWxdyGyarMw9.V4AfsSReiy16wvqK"
+  },
+  {
+   "_id": "n1qG2pqWy8L2HSHt",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>+4 al daño habitual; daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "+4 al daño habitual; daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Mi4FHWxdyGyarMw9.n1qG2pqWy8L2HSHt"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Minotauro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Mi4FHWxdyGyarMw9"
+}

@@ -1,0 +1,174 @@
+{
+ "_id": "S15aohFEk5JC5F0N",
+ "name": "Gárgola",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/gargoyle.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros, 25 metros volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "5",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 120,
+  "count": "1-8",
+  "size": "Mediano",
+  "intelligence": "Baja",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> infravisión, inmunidad a las armas comunes y al encantamiento</p><p>Las gárgolas son peligrosas criaturas aladas semejantes a estatuas de piedra que a menudo pasan desapercibidas, ocultas en las azoteas de castillos y edificaciones de piedra. Su naturaleza es mágica y solamente con la ayuda de la magia se las puede combatir, ya que son inmunes a las armas comunes y a los conjuros de dormir y hechizar monstruo. Las gárgolas son inteligentes y unas maestras del sigilo.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "F3CaDdSmPxJ559px",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d3",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!S15aohFEk5JC5F0N.F3CaDdSmPxJ559px"
+  },
+  {
+   "_id": "Gb7jjqASn2bb8EKZ",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!S15aohFEk5JC5F0N.Gb7jjqASn2bb8EKZ"
+  },
+  {
+   "_id": "2xWRdgPoFDyBcTZF",
+   "name": "Cornada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/horn-internal.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Cornada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!S15aohFEk5JC5F0N.2xWRdgPoFDyBcTZF"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gárgola",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!S15aohFEk5JC5F0N"
+}

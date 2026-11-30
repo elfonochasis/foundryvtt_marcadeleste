@@ -1,0 +1,34 @@
+{
+ "_id": "Iq906qpkB3Pt73qN",
+ "name": "Repeler Sabandijas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea una esfera de 6 metros de diámetro alrededor del lanzador que le protegerá de toda clase de sabandijas, tales como arácnidos, insectos, serpientes, roedores y similares. Si las sabandijas tienen menos de un tercio en dados de golpe del nivel del lanzador, no podrán atravesar el escudo de ninguna forma. Las sabandijas con al menos un tercio en DG, tienen derecho a una tirada de salvación de SAB. Si la superan, podrán atravesar el escudo, aunque recibirán 1d6 puntos de daño al hacerlo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Iq906qpkB3Pt73qN"
+}

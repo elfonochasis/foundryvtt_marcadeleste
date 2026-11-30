@@ -1,0 +1,100 @@
+{
+ "_id": "MdozV2X3Arkc8ayb",
+ "name": "Fantasma",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ghost.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros levitando",
+  "saveText": "Mentales",
+  "saveCat": "M",
+  "morale": 10,
+  "treasure": "8",
+  "alignment": "Legal maligno (LM)",
+  "xp": 2400,
+  "count": "1",
+  "size": "Mediano",
+  "intelligence": "Media",
+  "kind": "muerto viviente",
+  "special": "<p><b>Especial:</b> drenaje de CON, lamento pavoroso, telequinesis, incorpóreo</p><p>Un fantasma es el alma errante de un muerto que vaga sin encontrar el descanso eterno. Los motivos de estar atrapado entre el mundo de los vivos y el de los muertos pueden ser diversos: una maldición, una muerte violenta o que el difunto dejó asuntos pendientes en esta vida. Normalmente, suelen encontrarse en las proximidades de los lugares donde yacen sus cadáveres. Los fantasmas odian la luz. Suelen preferir la noche o los sitios oscuros y solitarios para hacer sus apariciones. Si un aventurero se encuentra con uno de estos seres, deberá superar una tirada de salvación de CAR o sentirá el irrefrenable deseo de huir de su presencia. Además, los fantasmas pueden emitir un pavoroso lamento, que causa los mismos efectos que un conjuro de miedo. También pueden mover objetos a voluntad, mediante su habilidad telequinética. Los fantasmas son inmunes a los conjuros de sueño o hechizar monstruo. Asimismo, solo pueden ser heridos por armas mágicas +2 o superiores. El daño que infligen los fantasmas no es físico. En lugar de ello, si tocan a su víctima, drenan su fuerza vital a razón de 1d6 puntos de CON por ataque. Estos puntos se recuperan a razón de 1 punto por hora de descanso.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "vbDPo36VR00Ciekr",
+   "name": "Toque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>sin daño físico</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "sin daño físico"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!MdozV2X3Arkc8ayb.vbDPo36VR00Ciekr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Fantasma",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!MdozV2X3Arkc8ayb"
+}

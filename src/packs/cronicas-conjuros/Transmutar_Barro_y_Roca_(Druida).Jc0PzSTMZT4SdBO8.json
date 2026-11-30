@@ -1,0 +1,34 @@
+{
+ "_id": "Jc0PzSTMZT4SdBO8",
+ "name": "Transmutar Barro y Roca (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjuro permitirá al lanzador transformar una cantidad determinada de barro en roca, y viceversa. En concreto se puede alterar un área de dos cubos de 6 metros cúbicos por nivel, aunque si el material a transmutar está imbuido por la magia, el conjuro falla. La profundidad del barro/roca resultante no excederá los 3 metros. Cualquier criatura dentro de la zona transmutada, deberá tener éxito en una tirada de salvación de DES para salir y no hundirse en el barro y terminar asfixiándose, o para saltar y evitar quedar atrapada en la roca. Si el hechizo es lanzado sobre el techo de una sección de galería, el barro se precipitará al suelo creando un charco de al menos 1,5 metros según las características del pasaje. Cualquier criatura bajo la caída de este barro recibirá 8d6 puntos de daño que puede reducirse a la mitad con una tirada de salvación de DES con éxito.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "Permanente",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Jc0PzSTMZT4SdBO8"
+}

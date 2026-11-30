@@ -1,0 +1,34 @@
+{
+ "_id": "MJ7yor1NsARmJV8K",
+ "name": "Comunicar con la Naturaleza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el druida lanza este hechizo se convierte en parte de la naturaleza del área y conoce todo los alrededores (sabe que plantas, animales y minerales hay en la zona, así como la morfología de la misma). El área que conoce el druida es de doscientos metros de radio a su alrededor si se encuentra al aire libre y de veinte metros en un subterráneo. Si el lugar ha sido obrado artificialmente, como una vivienda, ciudad o dungeon, el conjuro no funciona.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MJ7yor1NsARmJV8K"
+}

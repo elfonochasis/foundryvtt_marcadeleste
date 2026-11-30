@@ -1,0 +1,34 @@
+{
+ "_id": "nSjkE1M3e6ZSms50",
+ "name": "Esfera Telequinética de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro es exactamente igual que el de nivel 4 Esfera elástica de Fistan, pero cualquier criatura u objeto que se encuentre dentro del globo carecerá prácticamente de peso, viéndose éste reducido en 1/20 de su peso normal. El alcance de control sobre el globo es de diez metros por nivel.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "2 asaltos/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nSjkE1M3e6ZSms50"
+}

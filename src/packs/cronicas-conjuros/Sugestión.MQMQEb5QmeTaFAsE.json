@@ -1,0 +1,34 @@
+{
+ "_id": "MQMQEb5QmeTaFAsE",
+ "name": "Sugestión",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro permite al lanzador influenciar las acciones de la criatura blanco del conjuro, el conjurador podrá dar unas breves instrucciones a la criatura y esta las obedecerá. El lanzador ha de pronunciar en la mente de la criatura las instrucciones en un lenguaje que la misma pueda comprender, de lo contrario la sugestión no surtirá efecto. Además, las instrucciones han de ser razonables, sugerir que ataque a sus compañeros, se suicide o cosas por el estilo, no tendrá efecto sobre la criatura. Sin embargo, sugerir que huya, o que se alíe con el conjurador para alcanzar una meta conjunta sí surtirá efecto sobre la criatura (quedan a discreción del Narrador las acciones que pueden ser o no razonables para el individuo afectado). La víctima tiene derecho a una tirada de salvación de CAR para evitar la sugestión.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "1 hora/nivel",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MQMQEb5QmeTaFAsE"
+}

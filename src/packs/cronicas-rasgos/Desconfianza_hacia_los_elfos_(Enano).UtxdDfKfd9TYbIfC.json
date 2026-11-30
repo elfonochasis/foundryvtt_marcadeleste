@@ -1,0 +1,25 @@
+{
+ "_id": "UtxdDfKfd9TYbIfC",
+ "name": "Desconfianza hacia los elfos (Enano)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>−2 a las tiradas de CAR al tratar con elfos con los que no tengan relación estrecha.</p>",
+  "source": "Especie: Enano",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UtxdDfKfd9TYbIfC"
+}

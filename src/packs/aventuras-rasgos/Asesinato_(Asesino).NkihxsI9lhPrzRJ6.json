@@ -1,0 +1,25 @@
+{
+ "_id": "NkihxsI9lhPrzRJ6",
+ "name": "Asesinato (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los personajes de esta clase pueden asesinar a un enemigo, matarlo de un solo y certero golpe, para ello deben intentar apuñalar por la espalda sorprendiendo a su víctima. La probabilidad de tener éxito en este ataque será de un 50% en una criatura del mismo nivel en DG que el asesino. Esta probabilidad se extiende o contrae en un 5% según la víctima tenga más o menos DG que el asesino, sumando o restando un 5% por diferencia de nivel. Por ejemplo, un asesino de nivel 10 intenta eliminar a un contrincante ladrón de nivel 12, su posibilidad será por tanto de un 40% (resta un 5% por cada nivel de diferencia entre ambos personajes, 2 concretamente, al 50% inicial), siempre que logre golpearlo con éxito por la espalda y por sorpresa.</p><p>Nota: El Narrador tendrá la última palabra en lo que toca a esta habilidad específica de clase. En ocasiones, según la</p><p>criatura y muchas circunstancias especiales que puedan concurrir, es posible que el Narrador decida que dicha habilidad no surta efecto. Esta decisión, como cualquier otra que tome el Narrador, es inapelable.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NkihxsI9lhPrzRJ6"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "UlIdIV6ZsaatldQa",
+ "name": "Llamada ancestral (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Al alcanzar el nivel 10, la reputación y el prestigio de un bárbaro le permiten reunir a otros en torno a su persona, e inspirarles para que luchen al máximo de su capacidad. Esta habilidad afecta a un número de blancos igual al doble del nivel del bárbaro, que deben ser a su vez de un nivel menor al de nuestro aventurero. Aquellos bajo los efectos de la habilidad incrementan sus puntos de golpe en tantos puntos como el máximo de su dado de golpe. Por ejemplo, un guerrero afectado por la llamada del bárbaro verá sus puntos de golpe aumentados en 10 puntos adicionales.</p><p>Los efectos de esta habilidad duran un día como máximo, o hasta que se completa una tarea específica, o mientras el Narrador lo estime oportuno. El bárbaro solo puede usar esta habilidad una vez por semana, y no pueden combinarse sus efectos con el uso de la misma habilidad por parte de otro bárbaro.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 10
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UlIdIV6ZsaatldQa"
+}

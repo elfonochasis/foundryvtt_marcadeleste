@@ -1,0 +1,34 @@
+{
+ "_id": "tbDyOFOG7mFHeUFp",
+ "name": "Tos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este simple sortilegio provoca en la criatura afectada un repentino ataque de tos. Debido a esta circunstancia sobrevenida, el sujeto víctima de este arcano será penalizado con un -2 a su tirada de ataque, perdiendo igualmente cualquier bonificador de DES que tuviera a efectos de calcular su CA. La tos llegará súbitamente y provocará el desconcierto del afectado. El conjuro afectará a un sujeto por nivel . Criaturas enormes no se verán afectadas por el conjuro (gigantes, dragones o titanes, por ejemplo). Tampoco los muertos vivientes sufrirán los efectos de este sortilegio.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros por nivel",
+  "duration": "2 asaltos por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tbDyOFOG7mFHeUFp"
+}

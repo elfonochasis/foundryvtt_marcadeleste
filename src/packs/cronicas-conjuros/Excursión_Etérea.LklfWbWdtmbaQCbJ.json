@@ -1,0 +1,34 @@
+{
+ "_id": "LklfWbWdtmbaQCbJ",
+ "name": "Excursión Etérea",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Las energías de este hechizo permiten al lanzador entrar en el plano etéreo, un lugar que se superpone al mundo material. El lanzador puede atravesar todos los objetos sólidos del plano material sin impedimentos, y no puede ser visto ni bloqueado por ningún medio mundano, aunque las criaturas y seres del plano etéreo podrán ver y atacar al lanzador mientras dure el hechizo. Para el conjurador, el mundo parece un lugar brumoso e insustancial. Si el hechizo termina, y el lanzador está dentro de un objeto sólido como una pared, resulta expulsado al espacio abierto más cercano, sufriendo 1d6 puntos de daño por cada 2 metros sólidos atravesados.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LklfWbWdtmbaQCbJ"
+}

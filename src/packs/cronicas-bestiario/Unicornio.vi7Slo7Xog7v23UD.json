@@ -1,0 +1,137 @@
+{
+ "_id": "vi7Slo7Xog7v23UD",
+ "name": "Unicornio",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/unicorn.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 4,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 18,
+   "alt": ""
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "5",
+  "alignment": "Legal bueno (LB)",
+  "xp": 180,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Media",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> infravisión, círculo mágico, teletransportación, in-mune a veneno, encantamientos, empatía con la naturaleza</p><p>Los unicornios son esbeltos corceles que poseen un característico cuerno en la frente. Son criaturas tímidas muy difíciles de avistar. Solo consienten la presencia, y se dignan a comunicarse, con aventureros de alineamiento bueno. En contadas ocasiones se sabe que han sido utilizados como fabulosas monturas, pero solo por virtuosos paladines a los que los unicornios han creído merecedores de este don. Los unicornios poseen la facultad de teleportarse hasta una distancia de 120 metros una vez por día, incluso transportando un jinete. El cuerno de los unicornios es considerado como un arma mágica +2. Los unicornios no pueden ser sorprendidos y, gracias a su habilidad de círculo mágico, pueden realizar todas sus tiradas de salvación contra efectos mágicos como si fueran criaturas de 11 dados de golpe.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "3ntoqcbc8aLEbEgE",
+   "name": "Coz",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Coz</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!vi7Slo7Xog7v23UD.3ntoqcbc8aLEbEgE"
+  },
+  {
+   "_id": "r81jj3BouVzjLurr",
+   "name": "Cuerno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/horn-internal.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Cuerno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!vi7Slo7Xog7v23UD.r81jj3BouVzjLurr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Unicornio",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!vi7Slo7Xog7v23UD"
+}

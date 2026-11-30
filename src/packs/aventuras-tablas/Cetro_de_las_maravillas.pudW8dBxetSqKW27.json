@@ -1,0 +1,133 @@
+{
+ "_id": "pudW8dBxetSqKW27",
+ "name": "Cetro de las maravillas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Efecto aleatorio del cetro cada vez que se usa.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "WxsonuKFKMlFf6Ad",
+   "type": "text",
+   "name": "Inmoviliza a la criatura señalada 10 asaltos (TS contra conjuros para evitarlo).",
+   "text": "Inmoviliza a la criatura señalada 10 asaltos (TS contra conjuros para evitarlo).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    1,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pudW8dBxetSqKW27.WxsonuKFKMlFf6Ad"
+  },
+  {
+   "_id": "JWcw4aXlzWguJSIZ",
+   "type": "text",
+   "name": "Rayo eléctrico contra la criatura señalada: 6d6 PG (TS contra conjuros para la mitad).",
+   "text": "Rayo eléctrico contra la criatura señalada: 6d6 PG (TS contra conjuros para la mitad).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    21,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pudW8dBxetSqKW27.JWcw4aXlzWguJSIZ"
+  },
+  {
+   "_id": "fhwUDHxByKiR568K",
+   "type": "text",
+   "name": "El portador del cetro se vuelve invisible.",
+   "text": "El portador del cetro se vuelve invisible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    41,
+    60
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pudW8dBxetSqKW27.fhwUDHxByKiR568K"
+  },
+  {
+   "_id": "ARbVrEShC7yo2Tgb",
+   "type": "text",
+   "name": "Bola de fuego sobre la criatura señalada: 6d6 al objetivo y a todos en 3 m (TS contra conjuros para la mitad).",
+   "text": "Bola de fuego sobre la criatura señalada: 6d6 al objetivo y a todos en 3 m (TS contra conjuros para la mitad).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    61,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pudW8dBxetSqKW27.ARbVrEShC7yo2Tgb"
+  },
+  {
+   "_id": "XvlL2Qzq0was70oY",
+   "type": "text",
+   "name": "La criatura señalada se vuelve azul y queda confusa 3 asaltos (−2 a la armadura y al ataque).",
+   "text": "La criatura señalada se vuelve azul y queda confusa 3 asaltos (−2 a la armadura y al ataque).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    81,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pudW8dBxetSqKW27.XvlL2Qzq0was70oY"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!pudW8dBxetSqKW27"
+}

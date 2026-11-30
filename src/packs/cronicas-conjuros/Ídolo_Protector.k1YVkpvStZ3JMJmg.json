@@ -1,0 +1,34 @@
+{
+ "_id": "k1YVkpvStZ3JMJmg",
+ "name": "Ídolo Protector",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador invoca una imagen de sí mismo en arcilla del tamaño de un puño. Mientras dure el conjuro, dicha figura absorberá los tres primeros puntos de daño sufridos por el lanzador en cada impacto directo. Sin embargo, los ataques de área causarán el doble de daño, ya que afectan tanto al lanzador como a la imagen. El hechizo termina inmediatamente si la estatuilla se aleja a más de 3 metros del lanzador. Mientras este conjuro esté en funcionamiento, ningún otro conjuro del estilo (a discreción del Narrador) tendrá efecto sobre el conjurador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "2 asaltos",
+  "range": "Personal",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!k1YVkpvStZ3JMJmg"
+}

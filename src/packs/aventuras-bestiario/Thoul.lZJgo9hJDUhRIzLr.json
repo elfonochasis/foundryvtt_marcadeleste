@@ -1,0 +1,144 @@
+{
+ "_id": "lZJgo9hJDUhRIzLr",
+ "name": "Thoul",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 16,
+   "max": 16
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "800 mo",
+  "alignment": "Caótico",
+  "xp": 65,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los thouls son criaturas de naturaleza mágica que, según cuentan las leyendas, fueron concebidas por un experimento mágico fallido que trataba de combinar varios monstruos. El resultado fue un ser cuya apariencia física es similar a la de un hobgoblin y que, sin embargo, tiene la capacidad de paralizar a sus víctimas con su ataque, al igual que haría un necrófago. Otra característica que poseen los thouls es que regeneran automáticamente un punto de daño por asalto durante los combates, una extraña habilidad que comparten con los trolls.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 6 [13], DG 3 (16 pg), ATQ 2 x garras (1d4/1d4) o 1 arma (1d8 o tipo de arma), BA +2, MV 12, TS G3, ML 10, VT 800, AL Caótico, PX 65.</p>"
+ },
+ "items": [
+  {
+   "_id": "UhgDUMPpRtdRapKC",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d4/1d4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d4/1d4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lZJgo9hJDUhRIzLr.UhgDUMPpRtdRapKC"
+  },
+  {
+   "_id": "SFbUh9grOGwsumOi",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d8 o tipo de arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d8 o tipo de arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lZJgo9hJDUhRIzLr.SFbUh9grOGwsumOi"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Thoul",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lZJgo9hJDUhRIzLr"
+}

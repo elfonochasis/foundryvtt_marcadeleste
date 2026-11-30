@@ -1,0 +1,25 @@
+{
+ "_id": "20g8hakEmlV6nLzy",
+ "name": "Furia desatada (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez alcanzado el nivel 4, el bárbaro es capaz de entrar en un estado de furia desatada en el que su capacidad de ataque se ve reforzada y le permite atacar a múltiples enemigos a la vez. El bárbaro debe anunciar que empleará esta habilidad antes de atacar, y no puede retirarse antes de utilizarla. Únicamente se puede entrar en este estado una vez por encuentro y reemplaza a la acción de ataque normal. Una vez en uso, el bárbaro puede atacar a dos oponentes diferentes, siempre que ambos estén a un máximo de  metro y medio del bárbaro, y este les supere en nivel por el doble o más. Por ejemplo, dos guerreros de segundo nivel intentan saltar sobre nuestro bárbaro en un callejón; el bárbaro declara que usará su furia desatada, ganando un ataque contra cada uno de sus enemigos, siempre que él mismo sea al menos de nivel 4. El número de enemigos a los que se puede atacar aumenta a medida que el bárbaro sube de nivel. Así, al alcanzar el nivel 6 se podrá atacar a 3 oponentes, y al obtener el décimo nivel se podrá atacar a 4 oponentes, siendo este el número máximo posible.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 4
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!20g8hakEmlV6nLzy"
+}

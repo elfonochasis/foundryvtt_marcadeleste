@@ -1,0 +1,34 @@
+{
+ "_id": "8dohT4KMBGnGgtTd",
+ "name": "Prohibición",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador proteger un área de hasta un cubo de veinte metros de lado por nivel, impidiendo el paso de las criaturas (ni siquiera podrán teleportarse, cambiar de plano o ser convocadas). El lanzador ha de determinar al lanzar el conjuro cómo quiere que se permita el acceso al área: o bien elige una contraseña y aquel que la pronuncie puede pasar, o elige el tipo de criatura, alineamiento, etc, que desee para permitir el paso. Cualquier criatura que intente pasar por la zona y lo tenga prohibido ha de realizar una tirada de salvación contra conjuros o sufrir 10d6 puntos de golpe, además si se falla la tirada de salvación no se puede volver a intentar pasar por la zona hasta transcurridas 24 horas o una vez expire el conjuro. Este conjuro sólo puede ser finalizado por deseo del lanzador o mediante un conjuro de Disipar magia lanzado por un conjurador de nivel superior al clérigo.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "10d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8dohT4KMBGnGgtTd"
+}

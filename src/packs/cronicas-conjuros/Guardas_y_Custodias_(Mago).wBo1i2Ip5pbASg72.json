@@ -1,0 +1,34 @@
+{
+ "_id": "wBo1i2Ip5pbASg72",
+ "name": "Guardas y Custodias (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este poderoso hechizo es una herramienta muy útil en la defensa de torres, fortalezas y otras guaridas parecidas. El lanzador debe estar en algún punto dentro del área a proteger para lanzar el hechizo. El conjuro se propaga desde la posición del lanzador generando una esfera de 5 metros por nivel del lanzador de diámetro. Toda la zona protegida irradia magia con gran intensidad. Dentro de la esfera, se producen los efectos que se detallan a continuación. Un conjuro de disipar magia debe elegir uno de los efectos; si tiene éxito, eliminará solo ese efecto. 1. Ante una bifurcación hay un 50% de probabilidades de verse afectados por una especie de confusión para terminar avanzando exactamente en la dirección contraria a la que se quería tomar (RC: sí). 2. Los pasajes de la zona protegida se llenan de una densa niebla que no permite ver más allá de 2 metros (RC: no). 3. Todas las puertas están bajo los efectos del conjuro cerradura (inverso de apertura, RC: no). 4. Una puerta por nivel del lanzador queda cubierta por una ilusión que la hace aparecer como parte de la pared (RC: no). 5. Los tramos de escalera quedan cubiertos por telarañas, con los efectos del conjuro del mismo nombre, salvo porque se regeneran tras 10 minutos tras haber sido destruidas (RC: no. 6. El lanzador puede elegir dos localizaciones para emplazar dos conjuros de boca mágica (RC: no).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "30 min",
+  "range": "Ver texto",
+  "duration": "1 hora/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wBo1i2Ip5pbASg72"
+}

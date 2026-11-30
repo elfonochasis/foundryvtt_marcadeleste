@@ -1,0 +1,34 @@
+{
+ "_id": "V1RMi15nBMiDFPk5",
+ "name": "Escudo Protector contra la Magia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-shield.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Un escudo contra la magia se crea instantáneamente al lanzar este conjuro, protegiendo al conjurador de cualquier hechizo que se lance contra él. Sin embargo, el lanzador no puede hacer uso de la magia mientras permanezca dentro del escudo, excepto aquellos que sólo tenga efecto sobre él mismo. El mago puede finalizar este conjuro antes de agotar sus 12 turnos.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!V1RMi15nBMiDFPk5"
+}

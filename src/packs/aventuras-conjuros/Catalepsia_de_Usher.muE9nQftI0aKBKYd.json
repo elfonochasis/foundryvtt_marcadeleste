@@ -1,0 +1,34 @@
+{
+ "_id": "muE9nQftI0aKBKYd",
+ "name": "Catalepsia de Usher",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro puede ser lanzado sobre el propio lanzador o sobre cualquier criatura que escoja. Si la criatura acepta el conjuro voluntariamente no es necesario que realice la tirada de salvación contra conjuros, de lo contrario el objetivo no es afectado por el conjuro si posee más dados de golpe que el lanzador o si supera la tirada de salvación preceptiva. Cuando el conjuro hace efecto el objetivo entra en un estado de catalepsia imposible de distinguir de la muerte. La criatura puede escuchar, oler y es consciente de lo que ocurre a su alrededor pero no puede moverse, ni hablar. No se ve afectado por el veneno, la parálisis, cualquier enfermedad o drenaje de energía, además cualquier ataque físico sólo causa mitad de daño. El lanzador puede decidir extinguir el conjuro en cualquier momento, la criatura recupera su movilidad el turno siguiente a la expiración del mismo. Este conjuro fue creado por un poderoso mago salmanarita conocido como Usher el Magnífico.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 hora + 10 min/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!muE9nQftI0aKBKYd"
+}

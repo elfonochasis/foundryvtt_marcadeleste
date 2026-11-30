@@ -1,0 +1,34 @@
+{
+ "_id": "CxDLPCsMkcAFZLHJ",
+ "name": "Demonio del Polvo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo convoca a un demonio del polvo, esta criatura es como un elemental de aire con dos dados de golpe, CA 4, y un índice de movimiento de cincuenta, que puede ser golpeado con armas normales. Su apariencia es la de un torbellino de aire de 0,5 metros de diámetro en su base, un metro en su parte más alta y dos metros de alto. El conjurador guía a este elemental, aunque no se puede alejar más de treinta metros del lanzador, pudiendo extinguir antorchas a su paso, fuegos pequeños, e incluso disipar una pequeña nube de gas o alejar a una criatura gaseosa. El demonio de polvo va recogiendo en su camino todas las partículas de polvo y arena que encuentre, estas se van acumulando y cuando finaliza el conjuro o a una orden del lanzador, el torbellino se deshace creando una nube de polvo de cinco metros de diámetro que impide la visión y el lanzamiento de conjuros en la zona durante 1d4 asaltos.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "2 asaltos/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CxDLPCsMkcAFZLHJ"
+}

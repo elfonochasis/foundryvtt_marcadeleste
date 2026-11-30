@@ -1,0 +1,34 @@
+{
+ "_id": "wJr5J1nSV2LIiEDT",
+ "name": "Proyectar Pesadillas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador envía una visión espantosa a una única criatura específica que se debe nombrar o designar sin posibilidad de error en el momento del lanzamiento. Las pesadillas sufridas a raíz de la visión evitan que el blanco goce de un sueño reparador, le causan 1d10 puntos de daño y lo dejan cansado e incapaz de memorizar hechizos arcanos durante 24 horas. Disipar el mal sobre la víctima cuando esta comienza a sufrir las pesadillas evita estos efectos y aturde al lanzador (no podrá llevar a cabo ninguna acción) durante 10 minutos por nivel del conjurador que utilizó la disipación. Si el blanco de las pesadillas está despierto en el momento del lanzamiento del conjuro, el lanzador puede optar por abandonar el intento (finalizando el hechizo inmediatamente) o entrar en trance hasta que la víctima se duerma. Si se molesta al conjurador mientras está en trance, el hechizo se pierde. Mientras siga en trance, el lanzador no es consciente de lo que ocurre a su alrededor. Las criaturas que no duermen o sueñan son inmunes a este hechizo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "1d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wJr5J1nSV2LIiEDT"
+}

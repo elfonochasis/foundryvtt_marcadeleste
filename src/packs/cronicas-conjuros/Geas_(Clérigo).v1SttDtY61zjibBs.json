@@ -1,0 +1,34 @@
+{
+ "_id": "v1SttDtY61zjibBs",
+ "name": "Geas (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante el lanzamiento de este conjuro, el lanzador puede ordenar a la criatura afectada que realice una misión, cuyo enunciado debe elegirse con sumo cuidado. Como, por ejemplo, encontrar un objeto o una persona, matar a alguien, robar un objeto, etc. Por cada día en que la criatura no se dedique únicamente a realizar la misión encomendada, perderá 1 punto de fuerza y obtendrá un penalizador acumulativo de -1 a sus tiradas de salvación. Estos efectos desaparecen al día siguiente de que la criatura decida dedicarse de nuevo a la misión encomendada. En cualquier caso, si la criatura no acepta la búsqueda de forma voluntaria, tiene derecho a una tirada de salvación de CAR para evitar los efectos del conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "3 metros",
+  "duration": "Ver texto",
+  "save": "CAR niega",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!v1SttDtY61zjibBs"
+}

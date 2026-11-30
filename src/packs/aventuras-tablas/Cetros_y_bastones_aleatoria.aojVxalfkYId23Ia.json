@@ -1,0 +1,155 @@
+{
+ "_id": "aojVxalfkYId23Ia",
+ "name": "Cetros y bastones (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Cetro o bastón mágico al azar del compendio.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "IiZkZBFb2vhBGMVk",
+   "type": "document",
+   "name": "Cetro de las Maravillas",
+   "text": "Cetro de las Maravillas",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.Ye0mTey8uQwDhiCU",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!aojVxalfkYId23Ia.IiZkZBFb2vhBGMVk"
+  },
+  {
+   "_id": "wmmg3TMrdNdff6Bh",
+   "type": "document",
+   "name": "Cetro de Truenos y Relámpagos",
+   "text": "Cetro de Truenos y Relámpagos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.Cj5dqX1FvrLyRhb6",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!aojVxalfkYId23Ia.wmmg3TMrdNdff6Bh"
+  },
+  {
+   "_id": "34xUMY3wy4oGmK9Z",
+   "type": "document",
+   "name": "Cetro de Gobierno",
+   "text": "Cetro de Gobierno",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.WyLI1xfBrecQQf9J",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!aojVxalfkYId23Ia.34xUMY3wy4oGmK9Z"
+  },
+  {
+   "_id": "5n03B5lBDc3BLj7S",
+   "type": "document",
+   "name": "Bastón de Luz",
+   "text": "Bastón de Luz",
+   "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.MakfgweMVrU3nvkz",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!aojVxalfkYId23Ia.5n03B5lBDc3BLj7S"
+  },
+  {
+   "_id": "CYejjnnGFT9uiFsj",
+   "type": "document",
+   "name": "Bastón de Defensa",
+   "text": "Bastón de Defensa",
+   "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.Bx4bGiIq5J1P4Z1R",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!aojVxalfkYId23Ia.CYejjnnGFT9uiFsj"
+  },
+  {
+   "_id": "fbwqzl6q3dYobrzu",
+   "type": "document",
+   "name": "Bastón de Poder",
+   "text": "Bastón de Poder",
+   "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.9wSeYL4gwsXc3DQO",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!aojVxalfkYId23Ia.fbwqzl6q3dYobrzu"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!aojVxalfkYId23Ia"
+}

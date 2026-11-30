@@ -1,0 +1,34 @@
+{
+ "_id": "Wcen6sS8P0VwtWVt",
+ "name": "Portal Interdimensional (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea una puerta interdimensional entre el plano de existencia en el que se encuentre el lanzador y el plano de existencia de una criatura específica de gran poder, como un dios, demonio, etc., que permite a esta última cruzar la puerta para llegar al plano del lanzador. Cuando el mago lanza el conjuro debe mencionar el nombre de la criatura que quiere que le ayude y que puede cruzar la puerta. Una vez que la criatura aparece, el mago solicita ayuda a la criatura, la cual, en función de su alineamiento y del cometido que se le solicita, puede acceder a conceder la ayuda al conjurador y pedir un pago a cambio, o decidir que el asunto no tiene la importancia como para que lo hayan molestado y marcharse, o bien colegir que lo que le piden va contra sus convicciones y atacar al propio lanzador, en cualquier caso será el Narrador quien decida la actitud de la criatura llamada. También es posible usar este conjuro para viajar entre planos.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "2 asaltos",
+  "range": "15 metros",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Wcen6sS8P0VwtWVt"
+}

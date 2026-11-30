@@ -1,0 +1,248 @@
+{
+ "_id": "fP1y1A2KvO6hcY6a",
+ "name": "Medusa",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/medusa-head.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 27,
+   "max": 27
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas y mentales",
+  "saveCat": "FM",
+  "morale": 8,
+  "treasure": "3",
+  "alignment": "Legal maligno (LM)",
+  "xp": 480,
+  "count": "1",
+  "size": "Media",
+  "intelligence": "Alta",
+  "kind": "humanoide monstruoso",
+  "special": "<p>Una medusa es una peligrosa criatura de aspecto femenino con la cabeza cubierta de serpientes vivas a modo de horrible cabello. Su mirada penetrante es su arma más terrible, pues con ella es capaz de transformar a sus víctimas (incluido el equipo que porten) en estatuas de piedra. Cualquiera que se halle en presencia de una medusa debe superar una tirada de salvación de FUE o terminará convertido en piedra para siempre. Cualquiera que ataque a una medusa evitando su mirada debe restar 4 a sus tiradas de ataque. En tal situación, la medusa obtiene un bonificador de +2 en sus propias tiradas de ataque. Las medusas prefieren combatir a distancia, usando su mirada y disparando con armas de proyectiles. Si se ven obligadas a combatir cuerpo a cuerpo, pueden dirigir sus serpientes contra una víctima por asalto y, además, atacar con su daga. El veneno que estas serpientes pueden inocular es muy potente. Cualquier criatura impactada que no tenga éxito en una tirada de salvación de CON morirá sin remedio en 1d4 minutos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Lr2k9QhkrTEvxsZP",
+   "name": "Arco corto",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/pocket-bow.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Arco corto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!fP1y1A2KvO6hcY6a.Lr2k9QhkrTEvxsZP"
+  },
+  {
+   "_id": "uI9phX2E2Nzr6Q0x",
+   "name": "Daga",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/plain-dagger.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Daga</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!fP1y1A2KvO6hcY6a.uI9phX2E2Nzr6Q0x"
+  },
+  {
+   "_id": "4GRaG5jbahnYBJQh",
+   "name": "Serpientes en la cabeza (veneno) | mirada petrificadora",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Serpientes en la cabeza (veneno) | mirada petrificadora</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!fP1y1A2KvO6hcY6a.4GRaG5jbahnYBJQh"
+  },
+  {
+   "_id": "S8v7nf2sKvGhYsig",
+   "name": "Infravisión",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Infravisión</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!fP1y1A2KvO6hcY6a.S8v7nf2sKvGhYsig"
+  },
+  {
+   "_id": "eVdaEbddMnBIdfWD",
+   "name": "Veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!fP1y1A2KvO6hcY6a.eVdaEbddMnBIdfWD"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Medusa",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!fP1y1A2KvO6hcY6a"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "UdqbJkz9W6CD142y",
+ "name": "Tumulario",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "2.000 mo",
+  "alignment": "Caótico",
+  "xp": 2000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los tumularios son poderosos muerto vivientes, peligrosos, implacables y letales de necesidad, dado su tremendo poder y malevolencia. Generalmente aparecen como cadáveres andantes de guerreros, embutidos en viejas armaduras y armados con espadas de diseño antiguo y otras armas de aspecto y estilo arcaico. Los tumularios son celosos guardianes de tumbas legendarias, ruinas olvidadas y criptas hipogeas de tiempos remotos. No se conoce bien cuál es el origen de estas odiosas criaturas, si bien se cree que fueron guerreros condenados por sus actos a vagar eternamente en la tierra sin descanso; o bien el resultado de los malévolos experimentos de clérigos oscuros. Sea como fuere, todo aquel que se encuentre con uno de estos monstruos hará bien en huir si quiere vivir para ver otro día. La víctima alcanzada por el ataque de un tumulario deberá tener éxito en una tirada de salvación contra muerte o sufrirá la perdida de un nivel de experiencia. Si la víctima perdiera todos sus niveles, moriría inmediatamente y se convertiría en un tumulario en 1d4 días. Además, todo aquel que vea por primera vez a este muerto viviente debe realizar una tirada de salvación contra miedo o huirá despavorido por 1d8 asaltos. Los tumularios sólo pueden ser golpeados por armas mágicas o de plata. Además, son inmunes a los conjuros con base de frío y nos les afectan los golpes críticos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 4 [15], DG 10 (45 pg), ATQ 1 x golpetazo (1d10) o arma (1d8 espada ), BA +8, MV 9, TS G10, ML 12, VT 2.000, AL Caótico, PX 2.000.</p>"
+ },
+ "items": [
+  {
+   "_id": "vw3kRST6s2i2pZA1",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!UdqbJkz9W6CD142y.vw3kRST6s2i2pZA1"
+  },
+  {
+   "_id": "lr1hfq82yO5tKcG7",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d8 espada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d8 espada"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!UdqbJkz9W6CD142y.lr1hfq82yO5tKcG7"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Tumulario",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!UdqbJkz9W6CD142y"
+}

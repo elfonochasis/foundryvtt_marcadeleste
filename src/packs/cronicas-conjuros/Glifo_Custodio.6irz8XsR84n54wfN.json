@@ -1,0 +1,34 @@
+{
+ "_id": "6irz8XsR84n54wfN",
+ "name": "Glifo Custodio",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá emplear este conjuro para proteger con una runa protectora invisible un lugar (área de 6 x 6 metros) o un objeto. Cualquier criatura que atraviese el área, toque o mueva el objeto, o cumpla con la condición enunciada por el conjurador, sufrirá los efectos del hechizo. Este hechizo es activado incluso por criaturas invisibles. Aunque algunos conjuros pueden burlar estos glifos, al igual que algunas condiciones físicas del intruso, como un vampiro en forma gaseosa (siempre a discreción del Narrador). Hay muchos tipos de glifos custodios; generalmente se crean para descargar los efectos de un conjuro determinado (de nivel 3 máximo), como un proyectil mágico, un conjuro de retener persona o una bola de fuego.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6irz8XsR84n54wfN"
+}

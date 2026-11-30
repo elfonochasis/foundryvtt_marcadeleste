@@ -1,0 +1,34 @@
+{
+ "_id": "ABAfqs9CIsLgKDrp",
+ "name": "Crecimiento Animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Hasta ocho animales seleccionados por el lanzador en un área de 8 x 8 metros crecerán mágicamente hasta casi doblar su tamaño, doblando igualmente sus dados de golpe. Este aumento en DG implica también un aumento en la bonificación de ataque (BA), en el bonificador para tiradas de salvación y en daño (que aumenta un tercio). Sin embargo, este conjuro no incluye el control sobre los animales alterados.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ABAfqs9CIsLgKDrp"
+}

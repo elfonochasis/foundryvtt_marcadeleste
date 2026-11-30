@@ -1,0 +1,30 @@
+{
+ "_id": "QwWO98dv1g6edOm2",
+ "name": "Odre (2 litros)",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/waterskin.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Odre (2 litros)</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 3,
+  "cost": 1.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QwWO98dv1g6edOm2"
+}

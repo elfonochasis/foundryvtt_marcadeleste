@@ -1,0 +1,30 @@
+{
+ "_id": "Tca0f9LDF74bgvwV",
+ "name": "Polea",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Permite izar cuatro veces el peso que levantaría una persona.</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 2,
+  "cost": 5.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Tca0f9LDF74bgvwV"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "zSFI8sduT2vnq8lr",
+ "name": "Pasar sin Dejar Huella",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El receptor del conjuro podrá moverse por cualquier superficie sin dejar ningún tipo de huella ni olor, aunque dejará un rastro de magia durante los cinco asaltos siguientes por donde haya pasado, este rastro puede ser detectado por un conjuro de Detectar magia o similar. Por lo demás será imposible seguir el rastro de una criatura bajo los efectos de este conjuro.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zSFI8sduT2vnq8lr"
+}

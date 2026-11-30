@@ -1,0 +1,34 @@
+{
+ "_id": "FQTONSe5djB1aWFd",
+ "name": "Convocar Animales I",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El druida puede llamar mediante este conjuro hasta un máximo de ocho animales de hasta cuatro dados de golpe de los más comunes presentes en el entorno, dentro de una distancia máxima de 1,5 kilómetros. El Narrador es quien decide cuantos animales aparecen y lo que tardan en llegar. Una vez que hacen acto de presencia, los animales se quedan con el druida hasta acabar la misión específica que les encomiende, ya sea un combate o una misión. Sólo pueden ser llamados animales normales, no se pueden convocar ni monstruos ni animales mágicos.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Radio de 1,5 km.",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FQTONSe5djB1aWFd"
+}

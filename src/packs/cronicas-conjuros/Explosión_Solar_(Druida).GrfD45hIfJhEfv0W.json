@@ -1,0 +1,34 @@
+{
+ "_id": "GrfD45hIfJhEfv0W",
+ "name": "Explosión Solar (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro produce una explosión de luz solar de 6 metros de radio dentro del alcance del conjuro, en el punto elegido por el lanzador. Cualquier criatura en dicho punto, quedará cegada y recibirá 3d6 puntos de daño. Aquellos que tengan éxito en una tirada de salvación de DES evitarán la ceguera y recibirán solo la mitad de daño. Las criaturas sensibles a la luz solar reciben el doble de daño. Los muertos vivientes que fallen la tirada de salvación recibirán 1d6 puntos de daño adicionales por nivel del lanzador, y aquellos que son destruidos por la luz solar, como los vampiros, serán destruidos sin derecho a tirada de salvación.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Instantáneo",
+  "save": "Ver texto",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "3d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GrfD45hIfJhEfv0W"
+}

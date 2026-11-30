@@ -1,0 +1,111 @@
+{
+ "_id": "L61bmyoCLZNbLTzc",
+ "name": "Puño golpeador de Fistan",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Daño del golpe de la mano fantasmal cada asalto (siempre impacta).</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "E7W8EHcEmYlFuyEr",
+   "type": "text",
+   "name": "1d6",
+   "text": "1d6",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 9,
+   "range": [
+    1,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L61bmyoCLZNbLTzc.E7W8EHcEmYlFuyEr"
+  },
+  {
+   "_id": "y0eQu0MG6tKcr8F9",
+   "type": "text",
+   "name": "2d6",
+   "text": "2d6",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 6,
+   "range": [
+    10,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L61bmyoCLZNbLTzc.y0eQu0MG6tKcr8F9"
+  },
+  {
+   "_id": "gjOorMayQ9CqSQTP",
+   "type": "text",
+   "name": "3d6 + aturdimiento durante 1 asalto",
+   "text": "3d6 + aturdimiento durante 1 asalto",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 4,
+   "range": [
+    16,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L61bmyoCLZNbLTzc.gjOorMayQ9CqSQTP"
+  },
+  {
+   "_id": "nj7yyfEHRbbhtfDz",
+   "type": "text",
+   "name": "4d6 + aturdimiento durante 3 asaltos",
+   "text": "4d6 + aturdimiento durante 3 asaltos",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L61bmyoCLZNbLTzc.nj7yyfEHRbbhtfDz"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!L61bmyoCLZNbLTzc"
+}

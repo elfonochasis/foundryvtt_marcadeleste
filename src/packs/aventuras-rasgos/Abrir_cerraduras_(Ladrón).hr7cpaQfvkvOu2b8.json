@@ -1,0 +1,25 @@
+{
+ "_id": "hr7cpaQfvkvOu2b8",
+ "name": "Abrir cerraduras (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El ladrón es diestro en el arte de forzar cerraduras, aunque precisará de un juego de ganzúas para realizar esta acción (las ganzúas están incluidas en las herramientas de ladrón). Si falla una primera vez, sólo podrá volver a intentarlo una vez más. Si fallara en esta segunda ocasión, no podrá  intentarlo de nuevo hasta volver a subir de nivel.%</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hr7cpaQfvkvOu2b8"
+}

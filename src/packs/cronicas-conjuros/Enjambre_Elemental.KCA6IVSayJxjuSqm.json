@@ -1,0 +1,34 @@
+{
+ "_id": "KCA6IVSayJxjuSqm",
+ "name": "Enjambre Elemental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador puede convocar a un pequeño ejército de elementales de un tipo determinado (fuego, aire, agua, tierra) que acudirá en su ayuda. Una vez realizado el conjuro, habrán sido convocados 2d4 elementales grandes (8 DG). 10 minutos después aparecerán 1d4 elementales enormes (12 DG), y 10 minutos después 1 elemental mayor (16 DG). Cada elemental tiene al menos 5 puntos de golpe por cada DG. Los elementales obedecerán al lanzador y jamás le atacarán, incluso si otra criatura toma el control de los mismos.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "50 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KCA6IVSayJxjuSqm"
+}

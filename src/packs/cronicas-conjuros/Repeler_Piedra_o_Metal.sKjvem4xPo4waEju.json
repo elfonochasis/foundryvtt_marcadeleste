@@ -1,0 +1,34 @@
+{
+ "_id": "sKjvem4xPo4waEju",
+ "name": "Repeler Piedra o Metal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador puede emplear este conjuro para invocar una ola de potente energía mágica frente a él en un corredor de 50 metros de largo por 35 de ancho y 3 metros de alto, que apartará todo objeto de roca o metal del camino del lanzador. Objetos de piedra o metal de más de 10 centímetros de ancho que estén firmemente fijados en el suelo o que pesen más de 250 kilogramos no se moverán, pero sí lo harán otros objetos que estén fabricados en roca o metal y anden sueltos, como armas (incluyendo máquinas de asedio), armaduras, escudos, barriles e incluso objetos mágicos con partes fabricadas en piedra o metal. Los objetos serán expulsados en dirección contraria al lanzador a una velocidad de 12 metros por asalto. Las criaturas que porten dichos objetos y no puedan soltarlos serán apartadas junto con ellos.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sKjvem4xPo4waEju"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "ODWkIY9XCmIo1Ej5",
+ "name": "Restablecimiento (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro restablece la energía vital de una única criatura, pudiendo recuperar las mermas temporales en características causadas por efectos mágicos. El hechizo también recupera 1 nivel perdido. Aunque no podrán recuperarse puntos de característica perdidos de manera permanente. El sortilegio no recupera puntos de CON o niveles perdidos por causa de una resurrección.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 hora",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ODWkIY9XCmIo1Ej5"
+}

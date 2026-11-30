@@ -1,0 +1,34 @@
+{
+ "_id": "WyJpkenKXYEEMavm",
+ "name": "Llamar al Relámpago",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjuro de llamar al relámpago podrá ser empleado cuando el lanzador se encuentre en una zona tormentosa, pudiendo convocar rayos y centellas mientras dure el conjuro. Cada rayo causa 1d10 puntos por nivel del lanzador, golpeando desde las nubes en vertical al objetivo designado. El lanzador tardará todo un asalto en concentrarse y convocar cada rayo, cuyos efectos tendrán lugar en el asalto siguiente. Una tirada de salvación de DES reducirá el daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "10 min",
+  "save": "DES mitad",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WyJpkenKXYEEMavm"
+}

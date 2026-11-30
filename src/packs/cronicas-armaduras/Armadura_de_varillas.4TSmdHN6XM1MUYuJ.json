@@ -1,0 +1,34 @@
+{
+ "_id": "4TSmdHN6XM1MUYuJ",
+ "name": "Armadura de varillas",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Bonificador +4 a la CA.</p>",
+  "quantity": 1,
+  "weight": 10.0,
+  "ve": 3,
+  "cost": 200.0,
+  "acBonus": 4,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Asesino, Bardo, Druida, Ilusionista, Ladrón, Mago, Místico",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4TSmdHN6XM1MUYuJ"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "y0C0cEu6tDATOMI3",
+ "name": "Martillo de guerra",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/warhammer.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Arma</p>",
+  "quantity": 1,
+  "weight": 4.0,
+  "ve": 4,
+  "cost": 7.0,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!y0C0cEu6tDATOMI3"
+}

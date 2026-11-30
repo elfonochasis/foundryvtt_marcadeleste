@@ -1,0 +1,73 @@
+{
+ "_id": "2I0exYnergJXlBEa",
+ "name": "Gnomo",
+ "type": "species",
+ "img": "systems/marca-del-este/icons/gi/species/bad-gnome.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p><b>Velocidad:</b> 6 m. <b>Tamaño:</b> Pequeña.</p><p><b>Idiomas iniciales:</b> Gnomo, común, enano, elfo, halfling, kobold, goblin.</p><p><b>Esperanza de vida:</b> Hasta 350 años (edad media a los 175, madura a los 260).</p><p><b>Clases predilectas:</b> Bardo, druida, ilusionista y ladrón.</p>",
+  "abilityMods": {
+   "fue": -1,
+   "des": 0,
+   "con": 0,
+   "int": 1,
+   "sab": 0,
+   "car": 0
+  },
+  "size": "Pequeña",
+  "movement": 6,
+  "languages": "Gnomo, común, enano, elfo, halfling, kobold, goblin",
+  "features": [
+   {
+    "name": "Afinidad animal",
+    "description": "Comunicación telepática básica con tejones, hurones, topos y otros pequeños mamíferos de madriguera."
+   },
+   {
+    "name": "Afinidad mágica",
+    "description": "Una vez al día, como ilusionista de nivel 1: prestidigitación, luces danzantes y sonido fantasma."
+   },
+   {
+    "name": "Enemistad ancestral",
+    "description": "+1 a las tiradas de ataque contra goblins y kobolds."
+   },
+   {
+    "name": "Infravisión",
+    "description": "Ven en la oscuridad hasta 18 metros."
+   },
+   {
+    "name": "Oído excepcional",
+    "description": "+3 a las tiradas para escuchar."
+   },
+   {
+    "name": "Modificadores de clase",
+    "description": "Como asesino o ladrón: +3 a escuchar."
+   }
+  ],
+  "acNoArmor": 0,
+  "situational": [
+   {
+    "label": "Enemistad ancestral (goblins y kobolds)",
+    "value": 1,
+    "applies": "attack"
+   },
+   {
+    "label": "Oído excepcional (escuchar)",
+    "value": 3,
+    "applies": "check"
+   }
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2I0exYnergJXlBEa"
+}

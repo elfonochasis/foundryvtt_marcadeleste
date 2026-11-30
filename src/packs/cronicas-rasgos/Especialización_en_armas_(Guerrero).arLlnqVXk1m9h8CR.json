@@ -1,0 +1,25 @@
+{
+ "_id": "arLlnqVXk1m9h8CR",
+ "name": "Especialización en armas (Guerrero)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Ya en primer nivel, el guerrero puede escoger de entre todas las existentes un arma en la que especializarse, incluyendo armas a distancia. Una vez seleccionada la misma, no podrá cambiarse. En niveles de 1 a 6, y siempre que se emplee el arma elegida, se obtendrá un bonificador de +1 a la tirada de ataque y al daño. A partir de nivel 7, este bonificador, tanto para atacar como al daño se incrementa a +2.</p>",
+  "source": "Clase: Guerrero",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!arLlnqVXk1m9h8CR"
+}

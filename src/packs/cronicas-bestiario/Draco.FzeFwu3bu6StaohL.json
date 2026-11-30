@@ -1,0 +1,174 @@
+{
+ "_id": "FzeFwu3bu6StaohL",
+ "name": "Draco",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 46,
+   "max": 46
+  },
+  "ac": {
+   "value": 18,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros, 20 metros volando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "6",
+  "alignment": "Neutral maligno (NM)",
+  "xp": 450,
+  "count": "1-6",
+  "size": "Grande",
+  "intelligence": "Baja",
+  "kind": "dragón",
+  "special": "<p><b>Especial:</b> veneno, infravisión, inmunidad al sueño mágico y a la parálisis</p><p>Los dracos (a veces llamados también guivernos) son enormes criaturas primitivas similares a grandes lagartos. Existen diferentes versiones de estas criaturas emparentadas con los dragones, algunos se desplazan sobre sus dos patas traseras y otros presentan dos enormes alas, por lo que a veces se les ha confundido con sus más poderosos primos, los dragones. A diferencia de éstos, los dracos no pueden lanzar bocanadas de fuego por sus fauces, pero sí realizar pequeños vuelos, a modo de planeo, por el aire. Los dracos son carnívoros y precisan grandes cantidades de alimento para saciar su voraz apetito. No dudan en atacar cuando detectan una posible presa cercana. Poseen un poderoso veneno que pueden inocular al golpear con su cola. Cualquier criatura afectada por este veneno deberá superar una tirada de salvación de CON o fallecer en 1d6 asaltos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "RtD0jsKFLy8FVCCc",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!FzeFwu3bu6StaohL.RtD0jsKFLy8FVCCc"
+  },
+  {
+   "_id": "vI0j3VdDzFgIB9uu",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!FzeFwu3bu6StaohL.vI0j3VdDzFgIB9uu"
+  },
+  {
+   "_id": "Li6o92BYmIe0mme7",
+   "name": "Aguijonazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>1d6 + veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d6 + veneno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!FzeFwu3bu6StaohL.Li6o92BYmIe0mme7"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Draco",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!FzeFwu3bu6StaohL"
+}

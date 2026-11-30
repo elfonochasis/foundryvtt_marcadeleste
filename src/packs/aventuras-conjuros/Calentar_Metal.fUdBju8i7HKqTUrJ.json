@@ -1,0 +1,34 @@
+{
+ "_id": "fUdBju8i7HKqTUrJ",
+ "name": "Calentar Metal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El sortilegio permite calentar cualquier tipo de aleación metálica que contenga algo de hierro. Durante el primer asalto, el metal se pone muy caliente al tacto, y si el objeto afectado es portado por una criatura y la misma no lo suelta al momento, a partir del segundo asalto el metal se calentará tanto que causará 1d8 puntos de golpe por casa asalto subsiguiente. Además, a partir del tercer asalto, cualquier material inflamable que esté en contacto con el objeto calentado comenzará a arder, produciendo daño por fuego (por ejemplo, la funda o vaina de una espada, o el carcaj donde guardemos nuestras flechas). Este conjuro es reversible, y se puede emplear como Enfriar el metal, contrarrestando los efectos de un conjuro de Calentar metal, o produciendo daño equivalente por frío.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "10 asaltos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "1d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fUdBju8i7HKqTUrJ"
+}

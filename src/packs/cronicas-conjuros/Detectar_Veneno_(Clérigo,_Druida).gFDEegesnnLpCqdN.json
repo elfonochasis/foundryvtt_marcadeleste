@@ -1,0 +1,34 @@
+{
+ "_id": "gFDEegesnnLpCqdN",
+ "name": "Detectar Veneno (Clérigo, Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez lanzado el conjuro, el mago puede detectar si algún objeto o ser vivo es venenoso o ha sido envenenado. Para ello el objeto ha de encontrarse dentro del alcance del conjuro. El conjurador detectará automáticamente la existencia del veneno, además hay un 5% de probabilidades por nivel del lanzador de que detecte el tipo de veneno.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gFDEegesnnLpCqdN"
+}

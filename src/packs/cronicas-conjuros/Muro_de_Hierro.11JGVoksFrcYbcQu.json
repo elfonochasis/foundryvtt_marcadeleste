@@ -1,0 +1,34 @@
+{
+ "_id": "11JGVoksFrcYbcQu",
+ "name": "Muro de Hierro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro crea un muro plano de hierro que debe colocarse sobre una superficie sólida que permita al muro falcarse en los laterales o el suelo para permanecer erguido. De otra forma caerá con un 50% de probabilidades hacia delante o hacia atrás. Las criaturas amenazadas por la caída pueden abandonar el área con una tirada de salvación de DES exitosa, de otra forma recibirán 10d6 puntos de daño. El muro será de 3 centímetros de grosor por cada cuatro niveles del lanzador, y de 2 x 2 metros por nivel del lanzador de ancho y alto. Este muro no puede invocarse en una ubicación ocupada por un objeto, estructura o criatura. Una vez creado, el muro es susceptible de ser atacado por los elementos (corrosión, óxido, etc.) o cualquier otro modo mundano o mágico. Por cada 3 centímetros de ancho, el muro dispone de 30 PG.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "10d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!11JGVoksFrcYbcQu"
+}

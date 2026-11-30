@@ -1,0 +1,34 @@
+{
+ "_id": "gmEbB2FbvFJIjYQT",
+ "name": "Niebla Sólida",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo invoca una esfera de niebla densa de 8 metros de diámetro centrada en el lanzador. La esfera entorpece la visión, incluyendo la visión en la oscuridad y la infravisión. Cualquier criatura que intente atravesarla, solo podrá moverse a una décima parte de su rango de movimiento. Además, todos los ataques dentro de la niebla sufren una penalización de -2 a golpear y al daño. Cualquier ataque de área basado en el fuego que cause más de 12 puntos de daño en un mismo asalto, destruirá inmediatamente la esfera. Un viento muy fuerte también puede dispersarla.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gmEbB2FbvFJIjYQT"
+}

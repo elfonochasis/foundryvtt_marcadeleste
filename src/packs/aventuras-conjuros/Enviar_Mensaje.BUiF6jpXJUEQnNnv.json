@@ -1,0 +1,34 @@
+{
+ "_id": "BUiF6jpXJUEQnNnv",
+ "name": "Enviar Mensaje",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago puede intentar mediante este conjuro contactar con otra criatura a la que conozca y que se halle en otro plano, existiendo un 5% de probabilidades de que el mensaje enviado no llegue al destino. Además, dependiendo del plano en el que se halle la criatura o el mago, pueden existir más dificultades para enviar el mensaje. El mensaje que se puede enviar será corto, de unas veinte palabras aproximadamente. Una vez el mensaje llegue a su destino, puede ser contestado por la criatura, debiendo realizar de nuevo las tiradas para ver si el mensaje contestado alcanza al mago. Si el mensaje no es atendido, o no llega al conjurador, este no tendría forma de saber si su mensaje llegó con éxito.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Especial",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BUiF6jpXJUEQnNnv"
+}

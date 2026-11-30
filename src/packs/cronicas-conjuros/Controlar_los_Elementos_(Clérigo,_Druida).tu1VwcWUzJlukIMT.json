@@ -1,0 +1,34 @@
+{
+ "_id": "tu1VwcWUzJlukIMT",
+ "name": "Controlar los Elementos (Clérigo, Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador cambia las condiciones climatológicas en un área de 3 x 3 kilómetros centrada en su persona. El conjurador puede efectuar el cambio de clima tal y como desee: puede producir lluvia, nieve, despejar las nubes, etcétera. Los cambios han de ser moderados (no puede hacer nevar en un desierto), y ser consecuentes con la estación y la climatología habitual de la zona. Sin embargo, siempre podrá altarear la dirección e intensidad del viento (en el rango de calma a fuerte). Una vez establecido el clima deseado, este tomará forma gradualmente durante los siguientes 10 minutos. Las condiciones invocadas se mantendrán activas hasta que se alcance la duración máxima del conjuro o hasta que el lanzador designe unas nuevas (que tardarán nuevamente 10 minutos en manifestarse).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tu1VwcWUzJlukIMT"
+}

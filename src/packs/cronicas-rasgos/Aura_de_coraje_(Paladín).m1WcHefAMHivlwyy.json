@@ -1,0 +1,25 @@
+{
+ "_id": "m1WcHefAMHivlwyy",
+ "name": "Aura de coraje (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuando nuestro paladín alcance el nivel 6, creará en torno a su persona un aura de coraje (3 metros de radio) que imbuirá excepcionales facultades a sus compañeros y a él mismo. El paladín será inmune al miedo, incluso aquel de origen arcano, mientras sus aliados ganarán un bonificador de +4 a las tiradas de salvación contra miedo.</p>",
+  "source": "Clase: Paladín",
+  "level": 6
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!m1WcHefAMHivlwyy"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "QofIUizCfYxJ9aMC",
+ "name": "Jaula de Fuerza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador crea mediante este conjuro una jaula del tamaño de un cubo de cinco metros de lado, los barrotes de la jaula están separados 15 cm los unos de los otros y son invisibles. Cualquier criatura que se halle dentro del área seleccionada por el mago para crear el cubo quedará atrapada dentro de él, a menos que su tamaño le permita atravesar los barrotes. Las criaturas atrapadas podrán lanzar conjuros y armas de aliento a través de la jaula. La única forma de escapar de la jaula es esperar a que expire el conjuro o lanzar un Disipar magia sobre el cubo.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros cada 2 niveles",
+  "duration": "6 asaltos + 1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QofIUizCfYxJ9aMC"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "DiFhu7t0n7Bhzxte",
+ "name": "Mensaje Onírico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador, o una criatura tocada por el lanzador, envía un mensaje en forma de sueño. El lanzador debe identificar a los destinatarios del sueño de forma inequívoca al lanzar este hechizo. Tras eso, la criatura tocada entra en trance y se aparece en sueños a los destinatarios para entregarles el mensaje. El mensaje puede ser de cualquier longitud y los destinatarios lo recordarán perfectamente al despertar. La comunicación es unidireccional: los destinatarios no pueden hacer preguntas, responder o proporcionar información. El mensajero tampoco puede obtener información de la observación de los sueños de los destinatarios. El mensajero despierta del trance en cuanto se ha entregado el mensaje. Por tanto, la duración del conjuro es igual al tiempo necesario para que el mensajero entre en el sueño del destinatario y lleve a cabo su cometido. Si se molesta al mensajero durante el trance, este despertará y el hechizo termina. Durante el trance, el mensajero no es consciente de su propio entorno ni de lo que ocurre a su alrededor. Si el destinatario no está dormido cuando se lanza el conjuro, el mensajero puede elegir permanecer en trance o despertar (finalizando el hechizo). Las criaturas que no duermen o sueñan no pueden ser afectadas por este conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 min",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DiFhu7t0n7Bhzxte"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "IJiKZy5DpHwPVY3X",
+ "name": "Animal Mensajero",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador podrá hechizar a un pequeño animal de la zona para que transporte un pequeño objeto o un mensaje escrito. El animal solo puede llevarlo a un lugar bien conocido por el lanzador y que no se encuentre muy lejos (a discreción del Narrador según el tipo de animal). El animal viajará hasta la localización y esperará allí hasta que expire el conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 día/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IJiKZy5DpHwPVY3X"
+}

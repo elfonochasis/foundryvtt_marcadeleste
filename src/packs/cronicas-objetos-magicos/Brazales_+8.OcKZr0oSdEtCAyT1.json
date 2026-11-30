@@ -1,0 +1,30 @@
+{
+ "_id": "OcKZr0oSdEtCAyT1",
+ "name": "Brazales +8",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Igual que los brazales +4 pero con bonificador de +8 a la CA (no se aplican con armadura).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 64000,
+  "equipped": false,
+  "acBonus": 8,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!OcKZr0oSdEtCAyT1"
+}

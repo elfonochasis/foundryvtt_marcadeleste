@@ -1,0 +1,30 @@
+{
+ "_id": "gdp5QhLa4TfWWZ5h",
+ "name": "Cuerda – seda (15 metros)",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/rope-coil.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuerda – seda (15 metros)</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 2,
+  "cost": 10.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gdp5QhLa4TfWWZ5h"
+}

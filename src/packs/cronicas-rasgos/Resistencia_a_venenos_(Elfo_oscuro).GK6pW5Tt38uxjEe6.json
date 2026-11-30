@@ -1,0 +1,25 @@
+{
+ "_id": "GK6pW5Tt38uxjEe6",
+ "name": "Resistencia a venenos (Elfo oscuro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Inmunes a los venenos naturales, no a los creados con magia o de otros planos.</p>",
+  "source": "Especie: Elfo oscuro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GK6pW5Tt38uxjEe6"
+}

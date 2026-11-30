@@ -1,0 +1,34 @@
+{
+ "_id": "oBeYE13TlW2PgRqw",
+ "name": "Agrandar / Empequeñecer",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador puede lanzar este hechizo contra una criatura u objeto. Si el blanco no supera la tirada de salvación de CON, su tamaño y su peso se verán incrementados o disminuidos inmediatamente hasta un 10% por nivel del lanzador, a elección de este. Por el contrario, si se supera la tirada de salvación, el conjuro no tiene efecto. El objetivo crece o decrece de manera proporcional a su altura, anchura y peso; además, todo el equipo que porte en ese momento se incrementa en la misma proporción. Sin embargo, no se puede superar un tamaño mayor al 50% del original. Para lanzar este conjuro el objetivo ha de estar dentro del alcance visual del mago. Si en el lugar donde se encuentra el objetivo no existiera espacio suficiente para alcanzar el tamaño deseado por el conjurador, el objetivo crecerá lo máximo posible. Todas las características físicas del objetivo se ven afectadas al agrandarse, pero no las mágicas, la clase de armadura (CA), ni las tiradas de ataque, que serán las de la criatura base. Este conjuro es reversible, y puede reducir con las mismas características que agrandar. Además, cualquiera de ellos sirve para negar al otro, es decir, un objetivo reducido que se vea afectado por un conjuro de agrandar volverá a su tamaño normal. El límite existente para reducir es hasta el 90% del tamaño original; como mucho, el objetivo tendrá un 10% de su tamaño original.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "",
+  "duration": "1 turno/nivel",
+  "save": "CON niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oBeYE13TlW2PgRqw"
+}

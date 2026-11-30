@@ -1,0 +1,107 @@
+{
+ "_id": "28izH3nOalY67xr9",
+ "name": "Chillón",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 13,
+   "max": 13
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 1,
+  "movementText": "1 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 0,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 35,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los chillones son criaturas similares a hongos repugnantes que habitan en oscuras mazmorras. Su escaso tamaño, así como su debilidad estructural, no les hace especialmente peligrosos, si bien son temidas criaturas para todo amante del sigilo, pues los chillones son alarmas naturales que pueden alertar a enemigos más poderosos que se encuentren en las inmediaciones. Los chillones reaccionan ante la luz (a 20 metros) y al movimiento (a 10 metros) emitiendo un agudo sonido similar al grito de un niño que puede alertar a monstruos errantes o patrullas. Determina el resultado arrojando 1d6 durante cada asalto que los aventureros permanezcan próximos a una de estas criaturas. Una puntuación de entre 4-6 revelará la presencia de los invasores a oídos no deseados y un monstruo errante se presentará en 2d6 asaltos.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 7 [12], DG 3 (13 pg), ATQ Especial, BA 0, MV 1, TS G1, ML -, VT Ninguno, AL Neutral, PX 35.</p>"
+ },
+ "items": [
+  {
+   "_id": "1VLjTZtiTcRK5ZSA",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Especial</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Especial"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!28izH3nOalY67xr9.1VLjTZtiTcRK5ZSA"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Chillón",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!28izH3nOalY67xr9"
+}

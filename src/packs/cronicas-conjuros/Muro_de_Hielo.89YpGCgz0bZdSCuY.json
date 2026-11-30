@@ -1,0 +1,34 @@
+{
+ "_id": "89YpGCgz0bZdSCuY",
+ "name": "Muro de Hielo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador, al invocar este poder arcano, creará un muro inmóvil de hielo translúcido de 30 cm de espesor y 6 metros de altura que permanecerá activo mientras el conjurador se mantenga concentrado y no realice ninguna otra acción. Este muro puede variar en dimensiones y forma a voluntad del lanzador (por ejemplo, un círculo que rodee al conjurador), nunca excediendo los 40 metros cuadrados. El muro de hielo resulta impenetrable para toda criatura con menos de 4 DG. Monstruos con 4 DG o más recibirán 1d6 puntos de daño al romper el hielo para atravesarlo. Este hielo mágico causa doble de daño a seres de naturaleza afín al calor. El muro de hielo debe ser conjurado sobre una superficie sólida y no puede invocarse en una ubicación ocupada por un objeto o estructura.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "40 metros",
+  "duration": "1 turno/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!89YpGCgz0bZdSCuY"
+}

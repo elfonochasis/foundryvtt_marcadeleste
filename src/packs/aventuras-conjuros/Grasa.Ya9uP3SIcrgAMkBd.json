@@ -1,0 +1,34 @@
+{
+ "_id": "Ya9uP3SIcrgAMkBd",
+ "name": "Grasa",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro el lanzador puede cubrir una superficie de su elección con una capa grasienta que hará la zona muy resbaladiza. Cualquiera que intente atravesar este área una vez lanzado el conjuro ha de realizar una tirada de salvación contra conjuros o resbalará y caerá al suelo automáticamente. En el siguiente asalto volverá a realizar una tirada de salvación para salir de la zona, y así hasta que pase la tirada o expire el conjuro. La superficie máxima que se puede “engrasar” ocupa un radio de 5 metros. Otro uso muy común de este conjuro es engrasar un objeto con el fin de dificultar su uso, por ejemplo, la espada de un enemigo. Este uso funciona exactamente igual, la criatura que pretenda usar el objeto “engrasado” deberá pasar la correspondiente tirada de salvación.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "3 asaltos + 1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ya9uP3SIcrgAMkBd"
+}

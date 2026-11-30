@@ -1,0 +1,34 @@
+{
+ "_id": "BMQp7M1w1ynI4JS9",
+ "name": "Invisibilidad Ante los Muertos Vivientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/invisible.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro hace que el clérigo o la criatura tocada por él sea invisible para los muertos vivientes. Si la criatura invisible ataca a algún muerto viviente, será visible para ellos a partir de ese momento. Los muertos vivientes de cinco o más dados de golpe tienen derecho a una tirada de salvación contra conjuros para ver a la criatura. Los muertos vivientes con menos de cinco dados de golpe no verán a la criatura objeto del conjuro automáticamente.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "10 turnos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BMQp7M1w1ynI4JS9"
+}

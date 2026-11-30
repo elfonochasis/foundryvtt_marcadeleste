@@ -1,0 +1,463 @@
+{
+ "_id": "Es0rWxZExVGqrKl2",
+ "name": "Objetos maravillosos (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Objeto maravilloso al azar del compendio.</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "DCxwCfh2fNb8ShYL",
+   "type": "document",
+   "name": "Carcaj de Weit",
+   "text": "Carcaj de Weit",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.HKbdbaRGPqDccTUJ",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.DCxwCfh2fNb8ShYL"
+  },
+  {
+   "_id": "6sIhhRQtmdbVpNRu",
+   "type": "document",
+   "name": "Saco de Fistan",
+   "text": "Saco de Fistan",
+   "img": "systems/marca-del-este/icons/gi/magic/knapsack.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.PkL8QGZeAhx6NXYf",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.6sIhhRQtmdbVpNRu"
+  },
+  {
+   "_id": "VejBp1lARcbcnO89",
+   "type": "document",
+   "name": "Diadema de Intelecto",
+   "text": "Diadema de Intelecto",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.L4jj9DvXZDxJJzqF",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.VejBp1lARcbcnO89"
+  },
+  {
+   "_id": "TnkiOCT64oKeJh9e",
+   "type": "document",
+   "name": "Guanteletes de Destreza",
+   "text": "Guanteletes de Destreza",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.sCCvGZBYVqJlBXpc",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.TnkiOCT64oKeJh9e"
+  },
+  {
+   "_id": "hgSXz5bX8zbspRyo",
+   "type": "document",
+   "name": "Guanteletes de Fuerza",
+   "text": "Guanteletes de Fuerza",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.p3oESPfEwWyDo0EJ",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.hgSXz5bX8zbspRyo"
+  },
+  {
+   "_id": "mvGnPygBsxKXOx6z",
+   "type": "document",
+   "name": "Presea de Sabiduría",
+   "text": "Presea de Sabiduría",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.JO2youLWmgO7sNfr",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.mvGnPygBsxKXOx6z"
+  },
+  {
+   "_id": "otxrCIGV9QjZqyzn",
+   "type": "document",
+   "name": "Bote Plegable",
+   "text": "Bote Plegable",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.ZtouqHQ0RL5FuTu7",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.otxrCIGV9QjZqyzn"
+  },
+  {
+   "_id": "IdIptTGo6MNqz17k",
+   "type": "document",
+   "name": "Botas Élficas",
+   "text": "Botas Élficas",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.LLzbtvKtA6GWwFwA",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.IdIptTGo6MNqz17k"
+  },
+  {
+   "_id": "V647FszDF4IiOfUb",
+   "type": "document",
+   "name": "Gafas Nocturnas",
+   "text": "Gafas Nocturnas",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.KYgWFzd6fQYhO5o0",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.V647FszDF4IiOfUb"
+  },
+  {
+   "_id": "XK0tmws7hvbIIqXZ",
+   "type": "document",
+   "name": "Brazales +4",
+   "text": "Brazales +4",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.dBZzDkq2xCoWOch1",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.XK0tmws7hvbIIqXZ"
+  },
+  {
+   "_id": "GO6HqqsmcJWRY1kg",
+   "type": "document",
+   "name": "Figuritas de Maravilloso Poder",
+   "text": "Figuritas de Maravilloso Poder",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.TY5j6elVRovHB1jh",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.GO6HqqsmcJWRY1kg"
+  },
+  {
+   "_id": "vzTTF09I4aQsKGVY",
+   "type": "document",
+   "name": "Piedra de la Buena Suerte",
+   "text": "Piedra de la Buena Suerte",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.L63XG7VVWWufdmgz",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.vzTTF09I4aQsKGVY"
+  },
+  {
+   "_id": "HBvYTpInwZ1UVKRQ",
+   "type": "document",
+   "name": "Cuerda de Enmarañar",
+   "text": "Cuerda de Enmarañar",
+   "img": "systems/marca-del-este/icons/gi/magic/rope-coil.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.LxwzWzTye1QMtem9",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.HBvYTpInwZ1UVKRQ"
+  },
+  {
+   "_id": "wpRwcJ43ZMKherLA",
+   "type": "document",
+   "name": "Túnica de Colores Hipnóticos",
+   "text": "Túnica de Colores Hipnóticos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.eOv5jpQCxERYnYfA",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.wpRwcJ43ZMKherLA"
+  },
+  {
+   "_id": "OiS6ygPXeS52UlgI",
+   "type": "document",
+   "name": "Brazales +8",
+   "text": "Brazales +8",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.OcKZr0oSdEtCAyT1",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.OiS6ygPXeS52UlgI"
+  },
+  {
+   "_id": "C9gShjAfIwMhCELq",
+   "type": "document",
+   "name": "Yelmo de Teletransporte",
+   "text": "Yelmo de Teletransporte",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.DSDEfabGJerRheLv",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.C9gShjAfIwMhCELq"
+  },
+  {
+   "_id": "q7TuOjCoSfrDHrXX",
+   "type": "document",
+   "name": "Túnica de Archimago",
+   "text": "Túnica de Archimago",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.2T0zhd8cU7vlTkuE",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.q7TuOjCoSfrDHrXX"
+  },
+  {
+   "_id": "KVlKG5KQuqb58uan",
+   "type": "document",
+   "name": "Toga de Resistencia a Conjuros",
+   "text": "Toga de Resistencia a Conjuros",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.kVm1IKF2YMsOWle5",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.KVlKG5KQuqb58uan"
+  },
+  {
+   "_id": "7jEnXPN80Mmjaadm",
+   "type": "document",
+   "name": "Brasero de Elementales de Fuego",
+   "text": "Brasero de Elementales de Fuego",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.YXNDNPbXylc23px8",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.7jEnXPN80Mmjaadm"
+  },
+  {
+   "_id": "jFpFZos68YoKCLaL",
+   "type": "document",
+   "name": "Túnica de Huesos",
+   "text": "Túnica de Huesos",
+   "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.cronicas-objetos-magicos.Item.AV0mA3aZOF2ET2JL",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Es0rWxZExVGqrKl2.jFpFZos68YoKCLaL"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Es0rWxZExVGqrKl2"
+}

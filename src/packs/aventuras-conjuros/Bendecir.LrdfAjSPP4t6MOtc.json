@@ -1,0 +1,34 @@
+{
+ "_id": "LrdfAjSPP4t6MOtc",
+ "name": "Bendecir",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/prayer.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El receptor del conjuro, y todos los compañeros elegidos dentro de un área de 6 x 6 metros, ganan un bonificador +1 en las tiradas de ataque y daño y un +1 a la tirada de moral durante seis turnos</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LrdfAjSPP4t6MOtc"
+}

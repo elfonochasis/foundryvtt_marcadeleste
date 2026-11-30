@@ -1,0 +1,25 @@
+{
+ "_id": "H8NO21ATbv12byTZ",
+ "name": "Hurtar (DES) (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El ladrón, usando esta habilidad, puede intentar robar algo a una víctima determinada, ya sea su bolsa de monedas, un objeto de la mochila, etc. El Narrador puede ajustar el nivel de desafío (ND) o imponer una penalización a la tirada según el nivel o dados de golpe de la víctima elegida.</p><p>Esta habilidad también permite al ladrón realizar trucos de manos. Una prueba de destreza exitosa indica que nuestro aventurero ha podido esconder o mover un pequeño objeto de tal manera que los observadores no saben exactamente qué ha pasado. Algunas de estas maniobras típicas son esconder una moneda, deslizar una carta por la manga y cosas por el estilo. Se puede aplicar una penalización (o incrementar el nivel de desafío) a la tirada si hay un observador especialmente atento a los movimientos del ladrón. Esta penalización es igual a la bonificación del atributo de sabiduría para el observador.</p><p>Esta habilidad se ve afectada por vestir armaduras no incluidas en la lista de armaduras habituales para esta clase.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!H8NO21ATbv12byTZ"
+}

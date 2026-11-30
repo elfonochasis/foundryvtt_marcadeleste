@@ -1,0 +1,100 @@
+{
+ "_id": "e7XG5JhRVQaqiYPF",
+ "name": "Hidra de 10 cabezas",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros, 3 metros nadando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "8",
+  "alignment": "Neutral (N)",
+  "xp": 1050,
+  "count": "1",
+  "size": "Grande",
+  "intelligence": "Baja",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> infravisión</p><p>La hidra es una gigantesca criatura muy similar a los dragones, aunque con la particularidad de poseer de cinco a doce cabezas. Cada una tiene 1 dado de golpe. La hidra ataca con todas sus cabezas durante un combate. Por cada 8 puntos de daño que reciba la hidra, esta pierde una cabeza. Por ejemplo, una hidra que reciba 18 puntos de daño durante un ataque, perderá dos cabezas. El resto de la puntuación no se acumula para el resto de ataques, aunque sigue contando para el daño total infligido a la criatura. El Narrador es libre de crear diferentes hidras, con poderes especiales o variar el número de cabezas que posea. Pudiera ser que alguna envenenara con sus mordiscos o lanzara ataques de aliento como los dragones.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p><p><em>Una cabeza por cada DG; pierde una cabeza por cada 8 puntos de daño recibidos. CA = 10 + 1 por cabeza.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "lJ0eyxrTf0SywbWh",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×10 por asalto (una por cabeza)</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×10 por asalto (una por cabeza)"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!e7XG5JhRVQaqiYPF.lJ0eyxrTf0SywbWh"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Hidra de 10 cabezas",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!e7XG5JhRVQaqiYPF"
+}

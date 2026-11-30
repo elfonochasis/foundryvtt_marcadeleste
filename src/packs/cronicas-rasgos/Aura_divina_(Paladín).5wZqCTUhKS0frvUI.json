@@ -1,0 +1,25 @@
+{
+ "_id": "5wZqCTUhKS0frvUI",
+ "name": "Aura divina (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La energía divina que desprende el paladín es capaz de crear un aura beatífica a su alrededor que le protege contra criaturas malignas, ofreciendo ante sus ataques un bonificador de +2 a la armadura y a las tiradas de salvación. El aura también impide el contacto con criaturas invocadas de alineamiento maligno. En este último caso cualquier ataque por parte de estas criaturas que implique toque fallará automáticamente. Además, dichas criaturas se verán repelidas y recularán ante el paladín.</p>",
+  "source": "Clase: Paladín",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5wZqCTUhKS0frvUI"
+}

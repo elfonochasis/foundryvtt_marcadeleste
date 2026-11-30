@@ -1,0 +1,34 @@
+{
+ "_id": "LphlplKC4pCjTmso",
+ "name": "Sudario de Heridas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este arcano clerical provoca que las criaturas afectadas se vean envueltas en una emanación mágica que desprende una tenue luz verdosa, tal cual un sudario que envolviese la figura de los sujetos afectados. Dicho sudario impide que las víctimas puedan ser sanadas, por medios convencionales o mágicos (pociones de curación, hechizos de curación, etcétera). Si la tirada de salvación contra conjuros falla, el sujeto se verá afectado por un turno por nivel del lanzador. Adicionalmente, cualquier herida sangrante o daño que se produzca sobre la criatura afectada provocará 1d6 de daño adicional. Además, si la criatura estuviera padeciendo por enfermedad o veneno, los efectos se verán incrementados y acelerados, a discreción del Narrador.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros de radio",
+  "duration": "1 turno por nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LphlplKC4pCjTmso"
+}

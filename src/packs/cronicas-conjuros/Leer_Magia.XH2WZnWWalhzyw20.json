@@ -1,0 +1,34 @@
+{
+ "_id": "XH2WZnWWalhzyw20",
+ "name": "Leer Magia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/spell-book.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo permitirá al lanzador leer cualquier escritura de índole arcana, así como runas y escritos mágicos en pergaminos y similares. No obstante, una vez que el lanzador lea un pergamino o escritura arcana, el contenido podrá releerse sin tener que lanzar de nuevo el conjuro. Todos los libros de conjuros están protegidos usando escritura arcana y solo sus propietarios pueden estudiarlos sin tener que recurrir a este sortilegio. Por tanto, los libros de conjuros pertenecientes a otros conjuradores desconocidos que los aventureros encuentren en el curso de sus exploraciones requerirán del uso de este conjuro para su lectura.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "-",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XH2WZnWWalhzyw20"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "u75gdypB8Bt1pvHv",
+ "name": "Sanar / Dañar (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro sanará todas las heridas de una criatura, restaurando sus puntos de golpe al máximo permitido, eliminando igualmente cualquier enfermedad sufrida, así como una sordera o ceguera eventuales. También restaurará puntos de característica temporalmente perdidos. El conjuro también eliminará venenos del cuerpo de la víctima, y efectos mentales provocados de manera natural o mágica, como la locura u otros desórdenes parecidos. Sin embargo, el conjuro de sanar no restaura niveles ni puntos de característica perdidos de manera permanente. Sanar es un conjuro reversible (dañar). Si el lanzador tiene éxito en un ataque sin armas contra un enemigo muerto viviente, le causará 10d10 puntos de daño.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "10d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!u75gdypB8Bt1pvHv"
+}

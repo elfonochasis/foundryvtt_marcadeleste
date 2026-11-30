@@ -1,0 +1,34 @@
+{
+ "_id": "ch5oqxHtJ2gGYk6N",
+ "name": "Repudiar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A través de este conjuro el clérigo puede intentar enviar a una criatura extraplanar a su plano original, existe un 50% de probabilidades de que el conjuro surta efecto, en el caso de que funcione la criatura tendrá derecho a una tirada de salvación contra conjuros para evitar ser expulsada siempre que tenga más dados de golpe que el lanzador. Además obtendrá un bonificador de +1 por cada dos dados de golpe de más que tenga, es decir si un lanzador de nivel 7 intenta repudiar a una criatura de 11 dados de golpe, la misma obtendrá un bonificador de +2 a la tirada de salvación.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ch5oqxHtJ2gGYk6N"
+}

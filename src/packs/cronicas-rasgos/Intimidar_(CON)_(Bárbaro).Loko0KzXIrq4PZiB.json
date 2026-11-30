@@ -1,0 +1,25 @@
+{
+ "_id": "Loko0KzXIrq4PZiB",
+ "name": "Intimidar (CON) (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los bárbaros pueden proyectar una imagen bestial y aterradora. Ya sea por pura fuerza de voluntad o por sus maneras salvajes, son capaces de infundir miedo en sus oponentes mediante su sola presencia. Estando en combate, y tras una tirada de constitución (CON) exitosa por parte del bárbaro, cualquier criatura que no supere en nivel a nuestro aventurero sufrirá un -2 a todas sus tiradas, incluidas entre otras, las pruebas de iniciativa, ataque, daño y características. Esta penalización se aplica tan pronto como el bárbaro indique que usa la habilidad, lo que debe anunciarse antes de tirar por iniciativa. Intimidar tiene un área de efecto de 5 metros, y únicamente puede activarse una vez por combate. A nivel 1 un bárbaro puede intimidar a una criatura como máximo. El número total de criaturas afectadas aumenta con el nivel del bárbaro de la siguiente manera: hasta 2 criaturas a nivel 3, hasta 4 criaturas a nivel 6, hasta 8 criaturas a nivel 10 y hasta 16 criaturas a nivel 15. Una criatura intimidada se librará de los efectos de esta habilidad si es atacada por el bárbaro y este no logra acertar.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Loko0KzXIrq4PZiB"
+}

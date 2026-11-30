@@ -1,0 +1,30 @@
+{
+ "_id": "3xtPup9jraMi23Hm",
+ "name": "Saco pequeño",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/knapsack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Saco pequeño</p>",
+  "quantity": 1,
+  "weight": 0.25,
+  "ve": 1,
+  "cost": 0.1,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3xtPup9jraMi23Hm"
+}

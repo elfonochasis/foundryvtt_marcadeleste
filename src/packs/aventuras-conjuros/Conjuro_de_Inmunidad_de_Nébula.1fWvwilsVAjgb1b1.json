@@ -1,0 +1,34 @@
+{
+ "_id": "1fWvwilsVAjgb1b1",
+ "name": "Conjuro de Inmunidad de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador dotar de inmunidad a conjuros a aquellas personas a las que toque. El mago puede “inmunizar” a una criatura por cada cuatro niveles de experiencia, aunque la duración del conjuro quedará dividida por el número de criaturas tocadas. La inmunidad consiste en un bonificador a las tiradas de salvación en función del nivel de conjuro que sea lanzado sobre la criatura, siendo +9 para conjuros de niveles 1 a 3, de +7 para conjuros de niveles 4 a 6, y de +5 para conjuros de niveles 7 a 9.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "10 minutos/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1fWvwilsVAjgb1b1"
+}

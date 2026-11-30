@@ -1,0 +1,34 @@
+{
+ "_id": "tKtotZkfrnaqMdgR",
+ "name": "Rayo Zigzagueante",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez lanzado, el conjuro desencadena un rayo que parte de los dedos del conjurador en dirección a los oponentes designados. El rayo causa 1d6 puntos de daño por nivel del lanzador al primer blanco del conjuro. Una vez impactado este, el rayo salta hacia tantos blancos secundarios como el nivel del lanzador, que deben encontrarse como máximo a 15 metros del blanco inicial. El lanzador puede decidir impactar a menos blancos secundarios del máximo permitido, si así lo desea. El daño causado en este caso será la mitad de dados de 6 (redondeando hacia abajo) de los usados contra el blanco principal. Todas las criaturas impactadas tienen derecho a una tirada de salvación de DES para reducir el daño a la mitad.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "150 metros",
+  "duration": "Instantáneo",
+  "save": "DES mitad",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "(@details.level)d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tKtotZkfrnaqMdgR"
+}

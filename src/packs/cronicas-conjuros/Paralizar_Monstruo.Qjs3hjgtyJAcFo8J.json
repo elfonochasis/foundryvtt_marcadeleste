@@ -1,0 +1,34 @@
+{
+ "_id": "Qjs3hjgtyJAcFo8J",
+ "name": "Paralizar Monstruo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez lanzado el conjuro, el conjurador podrá paralizar a un monstruo de cualquier tipo. Para eludir los efectos del conjuro, las criaturas han de superar una tirada de salvación de INT. Las criaturas retenidas mediante este sortilegio no pueden moverse ni hablar, pero son conscientes de lo que ocurre a su alrededor.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 asalto/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Qjs3hjgtyJAcFo8J"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "jRHOrMBV9jihd7l7",
+ "name": "Miedo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/terror.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el mago invoca este conjuro sale de su mano un cono de aura invisible de terror que provoca que las criaturas afectadas huyan presas del pánico. El cono afecta un área de 15 metros delante del conjurador. Las criaturas tienen derecho a una tirada de salvación contra conjuros para no verse afectadas por el conjuro, si fallan la tirada huyen durante 1d6 asaltos. Además existe la posibilidad de que dejen caer cualquier objeto que sujeten con las manos en ese momento, hay un 70% de que esto ocurra para las criaturas con 1 dado de golpe. Esta probabilidad disminuye un 5% por cada dado de golpe de más que tenga la criatura, así, con 2DG existe un 65%, con 3DG un 60%, etc. Este conjuro no afecta a muertos vivientes.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jRHOrMBV9jihd7l7"
+}

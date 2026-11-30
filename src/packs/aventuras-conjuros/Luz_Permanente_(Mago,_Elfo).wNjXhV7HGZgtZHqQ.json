@@ -1,0 +1,34 @@
+{
+ "_id": "wNjXhV7HGZgtZHqQ",
+ "name": "Luz Permanente (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/eclipse.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea un globo de luz que ilumina un área de veinte metros de radio. La luz que emite el orbe es más brillante que la de una antorcha, pero de menor intensidad que la luz diurna natural. El globo iluminará de forma ininterrumpida, a menos que se extinga por medios mágicos (por ejemplo, con un conjuro de Disipar magia). Este hechizo también puede emplearse para cegar a un contrincante, lanzándolo a los ojos, en cuyo caso, el receptor deberá superar una tirada de salvación contra conjuros para evitar quedar cegado.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wNjXhV7HGZgtZHqQ"
+}

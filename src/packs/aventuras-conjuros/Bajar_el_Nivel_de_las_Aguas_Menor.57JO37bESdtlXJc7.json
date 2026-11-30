@@ -1,0 +1,34 @@
+{
+ "_id": "57JO37bESdtlXJc7",
+ "name": "Bajar el Nivel de las Aguas Menor",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este conjuro el druida puede hacer bajar el nivel de agua hasta un máximo de 0,5 metros por nivel de lanzador, en un área de un cuadrado de tres metros de lado por nivel de druida. Si existe más extensión de agua de la que el druida es capaz de bajar, se crean unos remolinos que sujetan las paredes del área en la que se ha bajado el nivel del agua. Este conjuro es reversible y permite al druida alzar el nivel de agua en las condiciones descritas anteriormente.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!57JO37bESdtlXJc7"
+}

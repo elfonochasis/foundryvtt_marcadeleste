@@ -1,0 +1,34 @@
+{
+ "_id": "oyy8qFIwAKGbVPSi",
+ "name": "Nube Incendiaria (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador podrá crear una nebulosa de la que brotarán llamaradas. Este denso humo negruzco bloqueará la visión parcialmente en un área de 10 x 10 x 5 metros. Toda criatura dentro de la nube recibirá un daño equivalente a 1d6 por nivel del lanzador durante cada asalto que permanezca en el área de efecto del conjuro. Las víctimas de este conjuro tienen derecho a una tirada de salvación contra arma de aliento para mitad de daño.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "4 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "(@details.level)d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oyy8qFIwAKGbVPSi"
+}

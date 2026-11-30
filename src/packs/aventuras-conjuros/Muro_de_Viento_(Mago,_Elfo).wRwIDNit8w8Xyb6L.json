@@ -1,0 +1,34 @@
+{
+ "_id": "wRwIDNit8w8Xyb6L",
+ "name": "Muro de Viento (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una ráfaga de viento de un metro de ancho. La fuerza de esta ventolera empujará aves pequeñas, insectos y objetos que pesen menos de un kilo, además desviará las flechas y los proyectiles lanzados con un peso de menos de 0,5 kilos. También desviará los ataques en forma de aliento y las criaturas gaseosas no podrán atravesar el muro. El muro permanecerá estático en el lugar en el que sea convocado, aunque se puede lanzar sobre un objeto, como un escudo, pudiendo moverse el susodicho, lo que hará que se traslade el muro.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wRwIDNit8w8Xyb6L"
+}

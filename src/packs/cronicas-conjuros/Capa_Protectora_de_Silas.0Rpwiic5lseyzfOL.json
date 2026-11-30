@@ -1,0 +1,34 @@
+{
+ "_id": "0Rpwiic5lseyzfOL",
+ "name": "Capa Protectora de Silas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un manto de sombras rojas envuelve al conjurador y se mueve con él. Las criaturas que toquen de forma directa la capa, ya sea con su cuerpo o a través de armas y utensilios sujetados por ellas, y que fallen una tirada de salvación de INT, recibirán 15 puntos de daño. Cada nuevo toque implica una nueva tirada de salvación. La capa protectora no impone ninguna restricción ni impedimento al lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "5 asaltos",
+  "range": "Personal",
+  "duration": "5 asaltos",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0Rpwiic5lseyzfOL"
+}

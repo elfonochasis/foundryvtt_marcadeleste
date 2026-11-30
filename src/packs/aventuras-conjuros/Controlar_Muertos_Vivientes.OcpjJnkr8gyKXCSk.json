@@ -1,0 +1,34 @@
+{
+ "_id": "OcpjJnkr8gyKXCSk",
+ "name": "Controlar Muertos Vivientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al mago controlar 1d6 muertos vivientes con los mismos o menos dados de golpe que el lanzador. Los muerto vivientes con más dados de golpe que el hechicero no pueden ser controlados. Todos los muertos vivientes con menos de cuatro dados de golpe son controlados automáticamente, aquellos con más de cuatro dados de golpe tienen derecho a una tirada de salvación contra conjuros para evitar ser controlados. Cuando el mago va a lanzar el conjuro elige un punto dentro del alcance del conjuro, a partir de ese punto el conjuro afectará a los primeros muertos vivientes que encuentre dentro de un radio de 30 metros, hasta el máximo de criaturas que se puedan controlar, comenzando primero por los muertos vivientes con menos dados de golpe. Una vez expira el conjuro, el mago ya no ejercerá ningún tipo de control sobre los muertos vivientes.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "3d4 asaltos + 1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!OcpjJnkr8gyKXCSk"
+}

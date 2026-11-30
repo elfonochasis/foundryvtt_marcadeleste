@@ -1,0 +1,34 @@
+{
+ "_id": "7K6s8elN0XaIFCdB",
+ "name": "Esfera Llameante",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una bola de fuego dentro de su radio de alcance de 10 metros del lanzador. Una vez creada, el mago puede hacer rodar la bola de marras en la dirección que desee dentro del radio de alcance. Las criaturas que entren en contacto con la esfera sufren la pérdida de 2d6 puntos de golpe debido al fuego, aunque tienen derecho a una tirada de salvación contra conjuros para mitad de daño. Además, cualquier criatura que se encuentre a 1,5 metros de distancia de la esfera también sufre la pérdida de 1d6 PG (tirada de salvación de conjuros para mitad de daño). La esfera puede pasar por encima de obstáculos de hasta un metro de alto; cualquier objeto por el que pase la esfera sufrirá daño por fuego. La esfera permanecerá inmóvil a no ser que el mago esté concentrado en moverla, de ser así no podrá lanzar ningún otro conjuro mientras aguante la concentración.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "2d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7K6s8elN0XaIFCdB"
+}

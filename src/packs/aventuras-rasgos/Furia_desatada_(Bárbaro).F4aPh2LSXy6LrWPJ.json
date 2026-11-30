@@ -1,0 +1,25 @@
+{
+ "_id": "F4aPh2LSXy6LrWPJ",
+ "name": "Furia desatada (Bárbaro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez al día, hasta 10 asaltos: +2 al ataque y al daño cuerpo a cuerpo, +5 PG y +2 a las salvaciones contra conjuros y miedo; pero empeora su CA en 2 puntos.</p>",
+  "source": "Clase: Bárbaro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!F4aPh2LSXy6LrWPJ"
+}

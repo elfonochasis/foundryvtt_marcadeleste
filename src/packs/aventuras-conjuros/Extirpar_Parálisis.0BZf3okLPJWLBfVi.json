@@ -1,0 +1,34 @@
+{
+ "_id": "0BZf3okLPJWLBfVi",
+ "name": "Extirpar Parálisis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A través de este conjuro el clérigo puede eliminar los efectos de cualquier parálisis a una o más criaturas, si se lanza sobre una sola criatura el efecto es inmediato y ésta se libera de la parálisis. Si se lanza sobre más criaturas, las mismas deberán realizar una tirada de salvación contra conjuros con un bonificador de +5 para que el conjuro surta efecto. El máximo de criaturas sobre el que se puede lanzar es igual al nivel del clérigo.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0BZf3okLPJWLBfVi"
+}

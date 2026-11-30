@@ -1,0 +1,34 @@
+{
+ "_id": "RQWGA3y4wwF1O0e7",
+ "name": "Escudo",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/shield.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Reduce la CA en 1 [+1].</p>",
+  "quantity": 1,
+  "weight": 5.0,
+  "ve": 0,
+  "cost": 10.0,
+  "acBonus": 1,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Mago, Ladrón, Bardo, Explorador",
+  "slot": "shield"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RQWGA3y4wwF1O0e7"
+}

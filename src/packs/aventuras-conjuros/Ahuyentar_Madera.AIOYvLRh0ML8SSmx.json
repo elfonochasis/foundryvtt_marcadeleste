@@ -1,0 +1,34 @@
+{
+ "_id": "AIOYvLRh0ML8SSmx",
+ "name": "Ahuyentar Madera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al druida mover en el sentido opuesto al que él se encuentra toda la madera que se halle frente a él, en un sendero de cincuenta metros de ancho por 5 metros de largo por nivel de lanzador. Todos los objetos de madera que se encuentran sueltos se moverán a una velocidad de 10 metros por turno y aquellos que se encuentren fijos al suelo o paredes se desprenderán rompiéndose por la parte en la que estén anclados y comenzarán a moverse en el turno siguiente, aquellos objetos que estén sujetos por alguna criatura harán que esta se desplace a no ser que suelte el objeto.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AIOYvLRh0ML8SSmx"
+}

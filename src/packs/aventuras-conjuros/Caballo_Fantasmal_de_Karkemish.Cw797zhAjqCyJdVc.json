@@ -1,0 +1,34 @@
+{
+ "_id": "Cw797zhAjqCyJdVc",
+ "name": "Caballo Fantasmal de Karkemish",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo crea un caballo fantasmal, que sólo puede ser montado por el lanzador del conjuro o por la persona que designe. El aspecto de la criatura es de color negro en todo su cuerpo excepto los cascos que son de una sustancia etérea parecida al humo y que evitan que la montura haga ruido cuando se desplaza. La montura tiene CA 2 y 10 PG, más 1 PG por nivel de lanzador. Si pierde todos sus puntos de golpe la criatura desaparece, y si está siendo montada en ese momento el jinete caerá al suelo y sufrirá 1d6 PG por cada diez metros de índice de movimiento. El corcel tendrá un índice de movimiento de cinco metros por nivel de lanzador y puede transportar al jinete más diez kilos por nivel de lanzador hasta un máximo de cien. Además las monturas tendrán los siguientes poderes según el nivel de lanzador: • Nivel 10: Podrá caminar por el agua como si fuera tierra firme. • Nivel 15: Podrá caminar por el aire como si fuera tierra firme en el caso de que tuviera que cruzar un precipicio o un abismo de un máximo de 150 metros. • Nivel 20: Podrá volar y su índice de movimiento será como el propio de un pegaso.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 hora/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Cw797zhAjqCyJdVc"
+}

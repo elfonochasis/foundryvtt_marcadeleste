@@ -1,0 +1,107 @@
+{
+ "_id": "AcQPEXuhwKlt3TYG",
+ "name": "Elemental de aire (16 DG)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/fire-silhouette.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 16,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 72,
+   "max": 72
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40 m, 120 volando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Criatura extraplanaria de aire: solo las armas mágicas y los conjuros pueden dañarla. Quien tenga 2 DG o menos debe superar una TS contra muerte o es desintegrado; +1d8 de daño contra un oponente que vuele.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "NKHj07AVbreDFXMX",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!AcQPEXuhwKlt3TYG.NKHj07AVbreDFXMX"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Elemental de aire (16 DG)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!AcQPEXuhwKlt3TYG"
+}

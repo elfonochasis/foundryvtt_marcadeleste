@@ -1,0 +1,34 @@
+{
+ "_id": "C2GrcgPgtz8NDy22",
+ "name": "Ramas en Serpientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador transformar 2d8 ramas, bastones o similares que se encuentren dentro del alcance del conjuro en serpientes, con un 50% de posibilidades de que sean venenosas. Las características de estas serpientes son: 1 DG, CA 6, Mov 10, ataque: constricción +2, Daño 1d4+1 por asalto y salvación como Gue1, con una moral de 7.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "1d4+1",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!C2GrcgPgtz8NDy22"
+}

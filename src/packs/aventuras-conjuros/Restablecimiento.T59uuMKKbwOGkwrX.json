@@ -1,0 +1,34 @@
+{
+ "_id": "T59uuMKKbwOGkwrX",
+ "name": "Restablecimiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro hace que el receptor recupere su energía vital y restablece los niveles que hubiera perdido durante un combate con una criatura capaz de drenar la energía a sus víctimas. Este restablecimiento ha de producirse en las 24 horas posteriores al drenaje de energía para que sea efectivo. Además de lo reseñado, este conjuro también restaura los puntos de característica perdidos de manera no permanente. El reverso de este conjuro (Drenar energía) es capaz de drenar la energía a la criatura tocada en un nivel si ésta fallara una tirada de salvación contra conjuros.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!T59uuMKKbwOGkwrX"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "kdXZcoPSBYnA0VUC",
+ "name": "Atemorizar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este conjuro, el lanzador parece emitir energía contra aquellos que le desean algún mal. Toda criatura que pueda ver al conjurador y que desee hacerle daño comienza a sufrir náuseas, dolor corporal y una pérdida temporal de 1 un punto en todas sus características. Además, también pasará a considerar todas sus características como secundarias en cualquier tirada o salvación que involucre al lanzador. El conjuro, y cualquier pérdida asociada, duran mientras la criatura afectada siga deseando hacer daño al lanzador, o solo durante tres asaltos si la criatura tiene éxito en una tirada de salvación de INT.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "2 asaltos",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kdXZcoPSBYnA0VUC"
+}

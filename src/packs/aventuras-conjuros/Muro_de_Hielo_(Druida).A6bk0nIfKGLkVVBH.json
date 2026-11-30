@@ -1,0 +1,34 @@
+{
+ "_id": "A6bk0nIfKGLkVVBH",
+ "name": "Muro de Hielo (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Nuestro druida, al desencadenar este poder arcano, creará un muro inmóvil de hielo translúcido que perdurará activo mientras el conjurador se mantenga concentrado y no realice otra acción. Este muro puede variar en dimensiones y forma a voluntad del lanzador (por ejemplo, un círculo que rodee al druida), nunca excediendo los cuatrocientos metros cuadrados. El muro de hielo resulta impenetrable para toda criatura con menos de cuatro dados de golpe. Monstruos con cuatro DG o más recibirán 1d6 puntos de golpe al romper el hielo para atravesarlo. Este hielo mágico causa doble de daño a seres de naturaleza afín al calor. El muro de hielo debe siempre conjurarse sobre una superficie sólida y no puede invocarse en una ubicación ocupada por un objeto o estructura.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!A6bk0nIfKGLkVVBH"
+}

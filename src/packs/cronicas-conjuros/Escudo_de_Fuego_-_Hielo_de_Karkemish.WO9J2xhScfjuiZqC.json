@@ -1,0 +1,34 @@
+{
+ "_id": "WO9J2xhScfjuiZqC",
+ "name": "Escudo de Fuego / Hielo de Karkemish",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-shield.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez lanzado este potente sortilegio, aparece un contorno de llamas azules y verdes alrededor del conjurador o de la criatura que este designe. El contorno proporciona la misma iluminación que una antorcha y, además, protege al portador de los ataques basados en frío. Las llamas son cálidas al contacto, pero no causan ningún tipo de daño. Todas las tiradas para resistir daño basado en frío se realizan con un bonificador de +2. Si se pasa la tirada, no se sufre ningún daño y, si se falla, únicamente se sufre mitad de daño. Si el portador del conjuro recibe daño por fuego y no supera la tirada, sufrirá el doble de daño. Este conjuro es reversible y se puede lanzar escudo de hielo, que protege contra los ataques de fuego. Para este caso, un ataque de frío provocará doble de daño al receptor del conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "2 asaltos",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WO9J2xhScfjuiZqC"
+}

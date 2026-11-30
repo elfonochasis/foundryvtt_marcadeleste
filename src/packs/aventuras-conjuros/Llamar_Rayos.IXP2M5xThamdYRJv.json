@@ -1,0 +1,34 @@
+{
+ "_id": "IXP2M5xThamdYRJv",
+ "name": "Llamar Rayos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado este arcano, se produce una tormenta con lluvia intensa y fuertes vientos en un área de ciento veinte metros de radio desde el punto que designe el lanzador. A partir de ese momento el clérigo puede atraer un rayo por asalto. Si convoca un rayo, no podrá realizar ninguna otra acción durante ese asalto, aunque si en algún asalto decide realizar otra acción la tormenta seguirá activa. Cada rayo causa 2d8 pg + 1d8 pg por nivel de lanzador (hasta un máximo de diez) de daño eléctrico, el rayo golpea en el punto que designe el clérigo y cualquier criatura que se encuentre en un radio de tres metros del punto designado por el lanzador sufrirá el daño. La víctima tiene derecho a una tirada de salvación contra conjuros para mitad de daño. Este conjuro sólo puede ser realizado al aire libre.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "100 metros",
+  "duration": "10 asaltos/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "(@details.level)d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IXP2M5xThamdYRJv"
+}

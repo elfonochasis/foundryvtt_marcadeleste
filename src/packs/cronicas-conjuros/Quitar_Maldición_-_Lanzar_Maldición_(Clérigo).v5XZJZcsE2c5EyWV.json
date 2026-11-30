@@ -1,0 +1,34 @@
+{
+ "_id": "v5XZJZcsE2c5EyWV",
+ "name": "Quitar Maldición / Lanzar Maldición (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/angel-wings.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este conjuro el lanzador es capaz de eliminar una maldición de una criatura u objeto. Este conjuro es capaz de quitar todas las maldiciones excepto aquellas de carácter especial, categoría que queda a discreción del Narrador y que pueden requerir un cierto nivel por parte del lanzador, o que directamente no pueden eliminarse. El reverso de este hechizo permite al lanzador implantar una maldición sobre una criatura. El lanzador puede elegir uno de los siguientes efectos: -6 a al valor de una característica (que no puede quedar reducida por debajo de 1) o una penalización de -4 a las tiradas de ataque, tiradas de salvación y tiradas de característica. El lanzador puede inventar una nueva maldición si así lo desea, pero no debe ser más poderosa que las maldiciones estándar y siempre debe ser aprobada por el Narrador. Una maldición no se puede eliminar con disipar magia, pero se puede anular con un deseo limitado, quitar maldición o un conjuro de deseo.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!v5XZJZcsE2c5EyWV"
+}

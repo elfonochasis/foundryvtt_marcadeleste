@@ -1,0 +1,34 @@
+{
+ "_id": "WQkYbOHTpDCfKx7Q",
+ "name": "Controlar los Vientos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El conjurador puede alterar la fuerza y dirección del viento en una esfera de 30 metros de diámetro centrada en su persona. Por cada tres niveles del lanzador, es posible aumentar o disminuir la fuerza del viento en un nivel (calma, ventolina, brisa, moderado, fuerte, muy fuerte, temporal, borrasca y huracán). También puede hacer cambiar la dirección desde la que el viento sopla. Hay muchos usos que se le pueden dar a este conjuro, por ejemplo, el lanzador podría enfocar una fuerte ráfaga de viento huracanado sobre sus enemigos, provocando que estos puedan ser derribados por la fuerza del viento siempre que fallen una tirada de salvación de FUE. O también podría afectar embarcaciones de pequeño o mediano tamaño, haciéndolas zozobrar, incluso podría alterar el rumbo de embarcaciones grandes al variar la dirección del viento.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Personal",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WQkYbOHTpDCfKx7Q"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "VdUOif2Fx3vdSkYa",
+ "name": "Meteoros Ígneos de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el mago invoca este conjuro brotan de su mano pequeños meteoros de fuego, uno por cada nivel de mago hasta un máximo de quince, que estallan cuando golpean al oponente causando 1d4 puntos de golpe por cada meteoro. En total el mago puede lanzar cinco meteoros en un asalto, para ello ha de hacer una tirada de ataque a distancia contra su enemigo, si tiene éxito golpea con todos los meteoros, si falla, únicamente causa un punto de golpe por cada meteoro. En el siguiente asalto el mago puede decidir cambiar de criatura, así hasta que lance el máximo de meteoros permitido. Los meteoros causan daño por fuego, por tanto los objetos que se vean afectados por el impacto de un meteoro sufrirán también daño por fuego adicional, 1d6.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "70 metros + 10 metros/nivel",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VdUOif2Fx3vdSkYa"
+}

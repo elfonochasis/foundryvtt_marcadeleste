@@ -1,0 +1,34 @@
+{
+ "_id": "AfGbe3eaIugdC214",
+ "name": "Salto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro puede ser lanzado sobre el propio lanzador o sobre cualquier criatura que toque. Una vez realizado el conjuro, el objetivo del mismo podrá saltar 10 metros hacia delante, 3 hacia atrás o 5 hacia arriba hasta agotar su duración. Este salto no impide al aventurero efectuar la acción que desee durante su asalto; por ejemplo, permitiéndole saltar y atacar durante un mismo asalto. Siete rayos de luz multicolor salen proyectados desde la mano del lanzador para cubrir un área cónica de 8 metros de ancho por 15 de largo. Las criaturas dentro del área que tengan 8 DG o menos, quedan cegadas durante 2d4 asaltos de forma automática. Además, todas las criaturas en el área (sin importar sus DG) reciben el impacto aleatorio de uno o más rayos, lo que se determina tirando un 1d8 por cada criatura.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "1 turno/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AfGbe3eaIugdC214"
+}

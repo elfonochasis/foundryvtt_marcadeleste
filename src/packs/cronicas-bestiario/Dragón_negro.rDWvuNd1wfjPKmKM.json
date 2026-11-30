@@ -1,0 +1,211 @@
+{
+ "_id": "rDWvuNd1wfjPKmKM",
+ "name": "Dragón negro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 16,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 104,
+   "max": 104
+  },
+  "ac": {
+   "value": 21,
+   "alt": ""
+  },
+  "ba": 16,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 50 metros volando, 20 metros nadando",
+  "saveText": "Físicas y mentales",
+  "saveCat": "FM",
+  "morale": 8,
+  "treasure": "16",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 8100,
+  "count": "1",
+  "size": "Grande",
+  "intelligence": "Superior",
+  "kind": "dragón",
+  "special": "<p><b>Especial:</b> Arma de aliento, conjuros, inmunidad al ácido, respirar bajo el agua, crear y corromper agua</p><p>Los dragones adultos tienen 14 DG de base (más si son ancianos). Solo suman la mitad de sus DG al ataque (no el total); sí suman todos los DG en el resto de tiradas. Cada asalto pueden usar su aliento (hasta 3 veces/día) en lugar del resto de ataques; TS de DES para la mitad. Son inmunes a conjuros de nivel 1 y 2 y a encantamientos, ilusiones y efectos de sueño o dominación. En letargo reciben +2 al ataque el primer asalto.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p><p><b>Hábitat:</b> Lagunas y pantanos. <b>Probabilidad de comunicación</b> (en una lengua distinta del dracónico): 20%. <b>Arma de aliento:</b> Escupitajo ácido de 20 × 1 m; 16d6 de daño. BA del dragón: la mitad de sus DG (8).</p>"
+ },
+ "items": [
+  {
+   "_id": "DtkL57Q6kpggonGH",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rDWvuNd1wfjPKmKM.DtkL57Q6kpggonGH"
+  },
+  {
+   "_id": "drN3J3IgzaFUpVIC",
+   "name": "Cola",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Cola</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rDWvuNd1wfjPKmKM.drN3J3IgzaFUpVIC"
+  },
+  {
+   "_id": "Cz0Bmh5Be2qrG3jy",
+   "name": "Ala",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/wingfoot.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Ala</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rDWvuNd1wfjPKmKM.Cz0Bmh5Be2qrG3jy"
+  },
+  {
+   "_id": "4Fu2zESI0u0Ru5RD",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rDWvuNd1wfjPKmKM.4Fu2zESI0u0Ru5RD"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón negro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!rDWvuNd1wfjPKmKM"
+}

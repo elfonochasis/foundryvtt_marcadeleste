@@ -1,0 +1,34 @@
+{
+ "_id": "jbbCj17DdAcMe7B6",
+ "name": "Retener Muertos Vivientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al mago retener e inmovilizar a 1d4 muertos vivientes. En total el mago puede retener tantos dados de golpe de criaturas como nivel tenga. Por ejemplo, en nivel 6 podrá retener un máximo de 6 dados de golpe de criaturas muertas vivientes. El conjuro afecta primero a las criaturas con menos dados de golpe. Las criaturas han de encontrarse dentro del campo de visión del lanzador y del alcance del conjuro para verse afectadas por el mismo. Si los muertos vivientes no tienen capacidad mental, como zombis, esqueletos y demás, el conjuro les afecta automáticamente; el resto de criaturas tienen derecho a una tirada de salvación contra conjuros para no verse afectadas por los efectos del hechizo.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "1d4 asaltos + 4 asaltos/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jbbCj17DdAcMe7B6"
+}

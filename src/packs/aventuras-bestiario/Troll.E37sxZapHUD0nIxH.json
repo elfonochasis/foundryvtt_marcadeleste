@@ -1,0 +1,144 @@
+{
+ "_id": "E37sxZapHUD0nIxH",
+ "name": "Troll",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/troll.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 3
+  },
+  "hp": {
+   "value": 30,
+   "max": 30
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "2.000 mo",
+  "alignment": "Caótico",
+  "xp": 650,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los trolls son seres de aspecto humanoide dotados de cierta inteligencia. Pueden llegar a medir hasta 3 metros de altura y, aunque su aspecto es el de criaturas muy escuálidas, en realidad poseen una extraordinaria fuerza física. Su piel es de un verde ceniciento, áspera y moteada. Son criaturas malignas y siempre están tramando algo. Se alimentan preferentemente de carne humana, aunque no desprecian a otras criaturas. Durante un combate, atacan utilizando sus afiladas garras y pueden morder con unos colmillos especialmente diseñados para desgarrar. Poseen la habilidad innata de regenerarse cuando son dañados. Transcurridos tres asaltos a partir de recibir la herida, el troll comienza a sanar tres puntos de golpe por asalto. Esta habilidad incluye además la capacidad de regenerar miembros amputados o heridas muy profundas. Sólo el fuego y el ácido pueden causarles heridas que no volverán a sanar. En esos casos, la moral del troll baja a ocho en lugar de su puntuación de diez habitual. Hasta que el troll no esté completamente destruido con fuego o ácido, seguirá manteniendo su capacidad de regeneración.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><em>Moral según el manual: 10 (8).</em></p><p><b>Ficha del manual:</b> CA 4 [15], DG 6+3 (30 pg), ATQ 2 x golpetazo (1d6/1d6) o mordisco (1d10), BA +6, MV 36, TS G6, ML 10 (8), VT 2.000, AL Caótico, PX 650.</p>"
+ },
+ "items": [
+  {
+   "_id": "Cvftp0Jn6zSz4fHf",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×2 por asalto; 1d6/1d6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto; 1d6/1d6"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!E37sxZapHUD0nIxH.Cvftp0Jn6zSz4fHf"
+  },
+  {
+   "_id": "tReLc7YFP5GigtkQ",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!E37sxZapHUD0nIxH.tReLc7YFP5GigtkQ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Troll",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!E37sxZapHUD0nIxH"
+}

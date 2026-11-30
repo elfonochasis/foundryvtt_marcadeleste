@@ -1,0 +1,34 @@
+{
+ "_id": "gjd1Ifm4yDABnEI7",
+ "name": "Velo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador altera la apariencia de una o varias criaturas. El conjurador puede afectar a una criatura por cada dos niveles de experiencia y estas no pueden estar separadas entre ellas por más de 10 metros. La nueva apariencia puede ser cualquiera que desee el conjurador, siempre que se ajuste más o menos al tamaño actual de los blancos. Si desea proporcionar la apariencia de un individuo específico, deberá tener éxito en una tirada de INT con un bonificador de +6 (grado de dificultad de 1). Si las criaturas objetivo no quieren recibir los efectos del conjuro, tienen derecho a una tirada de salvación de INT para evitarlo. Los seres que interactúen con los blancos también tienen derecho a una tirada de salvación de INT para detectar el engaño.</p><p><b>Componentes:</b> V, S. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 hora/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gjd1Ifm4yDABnEI7"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "Y8oCLV1PBYbmeMUD",
+ "name": "Oscuridad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado este sortilegio, toda el área de efecto se verá envuelta en una oscuridad total, ni siquiera se podrá ver en el área con infravisión, además ningún tipo de luz normal o mágica puede penetrar esta tiniebla preternatural. Este conjuro se puede anular mediante Disipar magia o con un conjuro de Luz.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "10 minutos + 1 min/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Y8oCLV1PBYbmeMUD"
+}

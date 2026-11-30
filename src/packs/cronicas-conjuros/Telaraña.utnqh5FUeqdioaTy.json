@@ -1,0 +1,34 @@
+{
+ "_id": "utnqh5FUeqdioaTy",
+ "name": "Telaraña",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/spider-web.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este sortilegio crea una intrincada red de pegajosa tela de araña. La tela bloquea de manera efectiva un área de 6 x 6 x 3 metros. La telaraña necesita de dos puntos sólidos contrapuestos a los que anclar las hebras, como las dos paredes de un pasillo. Criaturas enormes con gran fuerza, como los gigantes o dragones, pueden romper la red sin dificultad y no se ven afectados por su existencia. Las criaturas que toquen la telaraña o estén en el área objetivo durante su lanzamiento quedan atrapadas, aunque estas últimas tienen derecho a una tirada de salvación por DES para escapar de la zona antes de que el conjuro se haga efectivo. Una criatura atrapada sufre un -2 a sus tiradas de ataque y daño, y su modificador por DES pasa a ser de -4. Tampoco será capaz de moverse o de lanzar conjuros que requieran el componente somático. Una criatura atrapada podrá liberarse de la telaraña con una tirada de salvación por FUE exitosa. La telaraña es vulnerable al fuego, que la destruirá en dos asaltos, afectando a las criaturas que se encuentren en la maraña con 1d6 puntos de daño por fuego.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "",
+  "duration": "Permanente",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!utnqh5FUeqdioaTy"
+}

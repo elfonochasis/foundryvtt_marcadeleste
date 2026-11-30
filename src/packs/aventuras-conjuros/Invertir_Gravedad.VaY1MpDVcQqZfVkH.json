@@ -1,0 +1,34 @@
+{
+ "_id": "VaY1MpDVcQqZfVkH",
+ "name": "Invertir Gravedad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el mago invierte la gravedad en un cuadrado de diez metros de lado, esto provocará que todas las criaturas y objetos que se hallen dentro del cuadrado caigan hasta que alcancen algo sólido sufriendo el daño pertinente por caída. En caso de encontrarse a cielo abierto, las criaturas y objetos caerán hacia arriba hasta que expire el conjuro para volver a caer hacia abajo y sufrir igualmente el preceptivo daño por caída. Las criaturas tienen derecho a una tirada de salvación contra conjuros para lograr salir del cuadrado antes de comenzar a caer.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "5 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VaY1MpDVcQqZfVkH"
+}

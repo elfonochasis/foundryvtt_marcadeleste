@@ -1,0 +1,30 @@
+{
+ "_id": "Clj8un5lQ03eMoFu",
+ "name": "Barda, metal",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>+5 a la CA del animal; reduce 5 m su movimiento</p>",
+  "quantity": 1,
+  "weight": 60.0,
+  "ve": 6,
+  "cost": 500.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Clj8un5lQ03eMoFu"
+}

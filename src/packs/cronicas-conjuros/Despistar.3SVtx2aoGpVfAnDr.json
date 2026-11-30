@@ -1,0 +1,34 @@
+{
+ "_id": "3SVtx2aoGpVfAnDr",
+ "name": "Despistar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este conjuro, el lanzador hace aparecer un doble ilusorio mientras su yo verdadero desaparece afectado por un hechizo de invisibilidad. El doble aparece dentro del alcance del hechizo, pero a partir de entonces se mueve según los deseos del lanzador, que puede separarse cuanto desee de su copia. El doble se mueve según el rango de movimiento del lanzador, puede hablar y gesticular, e incluso huele y se siente real. El doble no puede atacar ni lanzar hechizos, pero puede fingir que lo hace. El conjurador puede hacer que su copia aparezca superpuesta sobre su posición, evitando que los posibles observadores se den cuenta de que se desvanece.</p><p><b>Componentes:</b> S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "8 metros",
+  "duration": "1 asalto/nivel",
+  "save": "INT niega",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3SVtx2aoGpVfAnDr"
+}

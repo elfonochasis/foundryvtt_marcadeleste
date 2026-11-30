@@ -1,0 +1,243 @@
+{
+ "_id": "L8IRIu5K2x1rdG4C",
+ "name": "Pociones (aleatoria)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Poción al azar del compendio.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "zlaqee5YHwjnvNeB",
+   "type": "document",
+   "name": "Poción de Curación",
+   "text": "Poción de Curación",
+   "img": "systems/marca-del-este/icons/gi/magic/health-potion.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.VSInX1GiVbzFQLJ7",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.zlaqee5YHwjnvNeB"
+  },
+  {
+   "_id": "6NzJZhOOI4s01V1G",
+   "type": "document",
+   "name": "Poción de Curar enfermedad",
+   "text": "Poción de Curar enfermedad",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.25AB8Wlr0SQ5sGKY",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.6NzJZhOOI4s01V1G"
+  },
+  {
+   "_id": "BmfcJmQeOD3jMPLJ",
+   "type": "document",
+   "name": "Poción de Invisibilidad",
+   "text": "Poción de Invisibilidad",
+   "img": "systems/marca-del-este/icons/gi/magic/bubbling-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.E7Mm7n0r4ipU3Fgb",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.BmfcJmQeOD3jMPLJ"
+  },
+  {
+   "_id": "tamhSLycSkVKpy6d",
+   "type": "document",
+   "name": "Poción de Lentificar veneno",
+   "text": "Poción de Lentificar veneno",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.93CkyVHMljFcQ7x0",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.tamhSLycSkVKpy6d"
+  },
+  {
+   "_id": "d20hv2zMKXBe1Hs6",
+   "type": "document",
+   "name": "Poción de Levitar",
+   "text": "Poción de Levitar",
+   "img": "systems/marca-del-este/icons/gi/magic/fizzing-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.ybUYMJq5lmgsyXqe",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.d20hv2zMKXBe1Hs6"
+  },
+  {
+   "_id": "pSUvodxpSnJBcfVp",
+   "type": "document",
+   "name": "Poción de Quitar el miedo",
+   "text": "Poción de Quitar el miedo",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.c16MbCJvhKsu6lz1",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.pSUvodxpSnJBcfVp"
+  },
+  {
+   "_id": "2DtAc9IHdfq1zfuT",
+   "type": "document",
+   "name": "Poción de Respirar bajo el agua",
+   "text": "Poción de Respirar bajo el agua",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.9LdhTcwIb7gtD0pI",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.2DtAc9IHdfq1zfuT"
+  },
+  {
+   "_id": "PAu7RABfafVVLf9S",
+   "type": "document",
+   "name": "Poción de Resurrección",
+   "text": "Poción de Resurrección",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.Fs8aXjXGSpqsTwOw",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.PAu7RABfafVVLf9S"
+  },
+  {
+   "_id": "LaL5pPYMUiL5Zyr2",
+   "type": "document",
+   "name": "Poción de Sanar",
+   "text": "Poción de Sanar",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.OcVNi9zfwsjFxtgX",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.LaL5pPYMUiL5Zyr2"
+  },
+  {
+   "_id": "q6fzhdc2hNDIt9LK",
+   "type": "document",
+   "name": "Poción de Volar",
+   "text": "Poción de Volar",
+   "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.aventuras-objetos-magicos.Item.psffU2OOtGGzQ22Y",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L8IRIu5K2x1rdG4C.q6fzhdc2hNDIt9LK"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!L8IRIu5K2x1rdG4C"
+}

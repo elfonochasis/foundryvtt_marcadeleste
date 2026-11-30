@@ -1,0 +1,25 @@
+{
+ "_id": "pVpm0nl8VCX8gaPf",
+ "name": "Descifrar escritura (INT) (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El ladrón es hábil descifrando lenguajes poco conocidos o arcaicos, incluso mensajes en código o incompletos. Si tiene</p><p>éxito en la tirada de característica, el ladrón conseguirá entender el mensaje de manera general, que no detallada. Este método lleva tiempo, no menos de 2d8 turnos para descifrar cada hoja del posible mensaje. Incluso es posible emplear esta habilidad para descifrar mensajes arcanos, como pergaminos mágicos (nunca pergaminos de magia divina), pero con un penalizador de -10 y aún descifrándolos no podrá utilizarlos.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pVpm0nl8VCX8gaPf"
+}

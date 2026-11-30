@@ -1,0 +1,34 @@
+{
+ "_id": "8uK8IojCZUMlqAxt",
+ "name": "Identificar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro es de gran utilidad para los usuarios de la magia, pues sirve para identificar las características de otros objetos mágicos. Este proceso requiere de mucha concentración por parte del mago, por lo tanto es necesario que emplee al menos 2 horas ininterrumpidas estudiando las auras mágicas de cada objeto antes de poder lanzar el conjuro. Si dicho estudio se ve interrumpido tendrá que comenzarse de nuevo. El lanzador podrá identificar un objeto mágico por nivel de lanzador. Una vez seleccionados los objetos, el Narrador realizará una tirada secreta para ver el resultado de la identificación. El lanzador tiene una probabilidad del 10% por nivel de lanzador, hasta un máximo del 90%, de identificar el objeto. Con un resultado de 91-95% no identifica nada, y un resultado de 96-100% da una identificación incorrecta. El resultado de la misma es a elección del Narrador. Por ejemplo, una espada +1 puede ser identificada como una espada maldita -1, el lanzador creerá que está en lo cierto y sólo podrá caer en la cuenta de su error con el uso del objeto en cuestión y si resulta evidente. Se realizarán tiradas independientes por cada objeto a identificar. Si un objeto mágico tiene más de una característica, en el momento de la identificación sólo es revelada una de ellas. Por ejemplo, una varita de curación será revelada como tal pero no se sabrá cuántas cargas le quedan. El orden en el que son descubiertas las habilidades del objeto se deja a discreción del Narrador. Para volver a lanzar este conjuro sobre un objeto, el lanzador ha de esperar hasta subir un nivel de experiencia, tanto si no ha adivinado nada, como si es para descubrir una segunda característica del objeto Debido a las emanaciones mágicas que son necesarias trastocar para identificar objetos mágicos, el lanzador perderá un punto de constitución por cada objeto que examine. Una vez acabado el conjuro, el mago deberá descansar y recuperará un punto de constitución por hora.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "1 turno/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8uK8IojCZUMlqAxt"
+}

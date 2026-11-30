@@ -1,0 +1,34 @@
+{
+ "_id": "7GLZ8idi9MMhNfS4",
+ "name": "Consagrar Mayor",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro santifica y purifica un área de 50 x 50 metros centrada en el lanzador. Toda el área reacciona como un conjuro de protección contra el mal/bien en grupo, recibiendo todas las criaturas en su interior un bonificador de +2 a su CA y a sus tiradas de salvación. Todo intento de expulsar criaturas muertas vivientes se bonifica con un +3 y toda criatura enterrada en la zona consagrada no podrá ser animada como muerto viviente. Por último, el lanzador podrá decidir proteger el área o complementarla con un conjuro de su elección, cuyos efectos serán permanentes (como disipar magia, silencio, etcétera).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> ver texto.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 año",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7GLZ8idi9MMhNfS4"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "bRhEYp6peDZMsCNx",
+ "name": "Escudo pavés",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/checked-shield.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>+6 a la CA contra todos atacante(s) distintos por asalto.</p>",
+  "quantity": 1,
+  "weight": 22.0,
+  "ve": 12,
+  "cost": 55.0,
+  "acBonus": 6,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Ilusionista, Mago, Místico",
+  "slot": "shield"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bRhEYp6peDZMsCNx"
+}

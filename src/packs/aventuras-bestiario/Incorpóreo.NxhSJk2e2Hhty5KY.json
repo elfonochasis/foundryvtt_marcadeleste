@@ -1,0 +1,107 @@
+{
+ "_id": "NxhSJk2e2Hhty5KY",
+ "name": "Incorpóreo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/shadow-follower.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "800 mo",
+  "alignment": "Caótico",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Un incorpóreo es un espíritu muerto viviente con la capacidad de habitar en el cadáver de algún humanoide fallecido. Los incorpóreos son seres peligrosos, ya que su ataque puede producir la pérdida de energía vital de su víctima. Con cada golpe, se pierde un nivel de experiencia o dado de golpe. Una persona que haya perdido toda su energía se convertirá, a su vez, en un incorpóreo transcurridos 1d4 días y pasará a servir como esclavo de su asesino. A los incorpóreos sólo se les puede atacar con armas mágicas o armas fabricadas con plata.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 3 (22 pg), ATQ 1 x toque (pérdida de energía), BA +3, MV 9, TS G4, ML 12, VT 800 mo, AL Caótico, PX 50.</p>"
+ },
+ "items": [
+  {
+   "_id": "ZpS7zY8W9xjuw5p7",
+   "name": "Toque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>pérdida de energía</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "pérdida de energía"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!NxhSJk2e2Hhty5KY.ZpS7zY8W9xjuw5p7"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Incorpóreo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!NxhSJk2e2Hhty5KY"
+}

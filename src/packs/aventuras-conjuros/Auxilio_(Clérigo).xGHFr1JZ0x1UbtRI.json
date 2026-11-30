@@ -1,0 +1,34 @@
+{
+ "_id": "xGHFr1JZ0x1UbtRI",
+ "name": "Auxilio (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Para lanzar este conjuro el clérigo elige un objeto relacionado con su deidad, como un símbolo, una talla, etc. Una vez lanzado, el objeto irradia una poderosa magia que permite al portador teleportarse a la guarida del lanzador al mencionar la palabra de mando que designe. Este conjuro es inverso y puede lanzarse para transportar al clérigo a las inmediaciones del portador cuando se dice la palabra de mando.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xGHFr1JZ0x1UbtRI"
+}

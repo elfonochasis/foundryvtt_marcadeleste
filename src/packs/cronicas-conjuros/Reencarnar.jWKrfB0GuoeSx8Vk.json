@@ -1,0 +1,34 @@
+{
+ "_id": "jWKrfB0GuoeSx8Vk",
+ "name": "Reencarnar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este potente conjuro permitirá al lanzador traer de nuevo a la vida al espíritu de una criatura muerta (siempre que no haya transcurrido más de una semana desde su fallecimiento), reencarnando su alma en el cuerpo de un animal de la elección del conjurador: gatos, perros, felinos, úrsidos, aves rapaces, mapaches, etcétera. La criatura reencarnada retendrá sus recuerdos, conservando sus puntuaciones de característica de INT, SAB y CAR. Las restantes características serán establecidas según el criterio del Narrador y teniendo en consideración el tipo de animal escogido. La criatura también retendrá su clase de aventurero, pero según el tipo de animal, lo más probable es que no pueda ganar más niveles o emplear sus habilidades especiales de clase. Un conjuro de reencarnar, sumado a un conjuro de deseo, podría devolver a la criatura a su forma original, siempre a criterio del Narrador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jWKrfB0GuoeSx8Vk"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "4f78yPh7iWdqyO71",
+ "name": "Envenenar (INT) (Asesino)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Un buen asesino puede identificar, fabricar y usar potentes venenos con una tirada exitosa de esta habilidad. No obstante, para fabricar venenos precisará de materiales alquímicos, ingredientes y un laboratorio. Debido a su familiaridad en el uso y mezcla de ingredientes venenosos, el asesino gozará de un bonificador de +1 a sus tiradas de salvación contra venenos a partir del nivel 3. En esta misma página ofrecemos una breve lista de venenos comunes empleados por los asesinos.</p>",
+  "source": "Clase: Asesino",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4f78yPh7iWdqyO71"
+}

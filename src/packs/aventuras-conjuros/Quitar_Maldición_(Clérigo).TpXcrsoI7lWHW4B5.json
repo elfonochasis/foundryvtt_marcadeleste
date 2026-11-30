@@ -1,0 +1,34 @@
+{
+ "_id": "TpXcrsoI7lWHW4B5",
+ "name": "Quitar Maldición (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/angel-wings.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este conjuro el clérigo es capaz de extirpar una maldición de una criatura u objeto. Este conjuro es capaz de quitar todas las maldiciones excepto aquellas de carácter especial, tarea que dejamos a discreción del Narrador. Este conjuro es reversible, Maldición, y puede emplearse para lanzar maldiciones sobre criaturas u objetos. El efecto de la maldición se determina tirando un dado porcentual y comparando el resultado con la siguiente tabla: Aparte de la tabla, las maldiciones pueden ser muy diversas y, con el permiso del Narrador, el aventurero puede ser creativo en este campo e idear nuevas y maléficas maldiciones para torturar a sus enemigos.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TpXcrsoI7lWHW4B5"
+}

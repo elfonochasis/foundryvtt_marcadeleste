@@ -1,0 +1,30 @@
+{
+ "_id": "zkmDSrGKXllQ5Z1j",
+ "name": "Arma Vorpalina",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Dobla el rango de crítico: con 19 o 20 en el ataque el golpe es crítico automático; se vuelve a tirar 1d20 y si sale 19 o 20 decapita a la criatura, que muere en el acto. Máximo +4: una espada vorpalina +4 vale 80.000 + 40.000 = 120.000 mo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 80000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zkmDSrGKXllQ5Z1j"
+}

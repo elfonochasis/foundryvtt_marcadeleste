@@ -1,0 +1,25 @@
+{
+ "_id": "F9VywO1Y9qIGy57J",
+ "name": "Detectar el mal (Paladín)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Detecta el mal en 20 metros (como el conjuro) y emite un aura permanente de Protección contra el mal en 3 metros.</p>",
+  "source": "Clase: Paladín",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!F9VywO1Y9qIGy57J"
+}

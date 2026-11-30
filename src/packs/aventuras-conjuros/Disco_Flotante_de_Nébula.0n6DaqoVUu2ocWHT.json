@@ -1,0 +1,34 @@
+{
+ "_id": "0n6DaqoVUu2ocWHT",
+ "name": "Disco Flotante de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea un disco mágico que flota cerca del lanzador de manera invisible. El disco tiene las mismas dimensiones y forma que un escudo mediano. Sobre él se puede acomodar una carga de hasta un máximo de mil kilogramos. El escudo flotante no puede crearse en el mismo espacio que ocupe otra estructura o criatura; y flotará a la altura de la cintura del lanzador, manteniendo esa posición y siguiendo al conjurador allá donde vaya a una distancia máxima de dos metros. El disco flotante no podrá usarse como arma, debido a su entidad nebulosa. Cuando la duración del conjuro llegue a su fin, el disco desaparecerá, dejando caer todo equipo o pertrecho que sostuviera.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0n6DaqoVUu2ocWHT"
+}

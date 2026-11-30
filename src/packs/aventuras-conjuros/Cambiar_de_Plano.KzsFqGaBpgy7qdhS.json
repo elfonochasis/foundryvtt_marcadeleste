@@ -1,0 +1,34 @@
+{
+ "_id": "KzsFqGaBpgy7qdhS",
+ "name": "Cambiar de Plano",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A través de este conjuro el clérigo y/o las criaturas tocadas, hasta un máximo de ocho, cambian de plano. Adicionalmente, este cambio es permanente, los receptores del conjuro permanecerán en el plano al que han sido enviados hasta que puedan salir de él por sus propios medios. Si la criatura tocada no es voluntaria para cambiar de plano tiene derecho a una tirada de salvación contra conjuros. El lanzador elige el plano al que quiere enviar a los receptores del conjuro, y, siempre que lo conozca, puede seleccionar un punto en concreto de llegada.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KzsFqGaBpgy7qdhS"
+}

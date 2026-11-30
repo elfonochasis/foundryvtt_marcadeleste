@@ -1,0 +1,34 @@
+{
+ "_id": "jcg1XqLh41OAQG6c",
+ "name": "Crear Muerto Viviente",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro nigromántico habilita al lanzador para crear poderosos muertos vivientes siempre que disponga del nivel adecuado: necrófagos (nivel 9), sombras (nivel 10), necrarios (nivel 12), tumularios (nivel 14) o incorpóreos (nivel 16). El conjurador podrá crear muertos vivientes de poder inferior a los listados anteriormente. Solo podrá crear una criatura de su elección, de la lista referida antes. La criatura así creada no estará bajo el control del lanzador, que deberá realizar una tirada por su habilidad de expulsión/control para dominar a la misma o utilizar otro recurso parecido. Este conjuro solo se puede llevar a cabo durante la noche.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "1 hora",
+  "range": "15 metros",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jcg1XqLh41OAQG6c"
+}

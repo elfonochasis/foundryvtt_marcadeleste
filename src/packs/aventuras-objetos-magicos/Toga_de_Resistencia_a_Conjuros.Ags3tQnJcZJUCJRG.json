@@ -1,0 +1,30 @@
+{
+ "_id": "Ags3tQnJcZJUCJRG",
+ "name": "Toga de Resistencia a Conjuros",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Tejido grueso y rojo, se lleva sobre la armadura. +4 a las salvaciones contra conjuros.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 90000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ags3tQnJcZJUCJRG"
+}

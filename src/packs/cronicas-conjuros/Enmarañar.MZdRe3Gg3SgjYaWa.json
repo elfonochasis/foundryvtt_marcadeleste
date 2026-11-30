@@ -1,0 +1,34 @@
+{
+ "_id": "MZdRe3Gg3SgjYaWa",
+ "name": "Enmarañar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El druida podrá alterar el crecimiento vegetal de las plantas en un área de 15 metros de diámetro. Las enramadas aumentarán y se animarán mágicamente para tratar de atrapar y entorpecer a las criaturas dentro del área, que tendrán derecho a una tirada de salvación de DES para evitar quedar bloqueadas por el ramaje. Dicha tirada de salvación debe superarse cada asalto que permanezcan en la zona. Las criaturas atrapadas no pueden moverse, sufren un -2 a sus tiradas de ataque y un penalizador de -4 a su modificador por DES.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "140 metros",
+  "duration": "1 min/nivel",
+  "save": "DES niega",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MZdRe3Gg3SgjYaWa"
+}

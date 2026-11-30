@@ -1,0 +1,34 @@
+{
+ "_id": "4gz9fbgtXGgdF7o6",
+ "name": "Indetectabilidad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A través de este conjuro el mago hace que una criatura u objeto se vuelva indetectable a todos los conjuros que pudieran localizarlo de alguna forma, como Clarividencia, Localizar objeto, etc. Además impide la detección por medios mágicos como bolas de cristal, medallones, etc. El conjuro funciona de la siguiente manera, si es lanzado un conjuro de Localizar objeto o similar sobra una criatura afectada por un conjuro de Indetectabilidad, ésta realiza una tirada de salvación con un bonificador de +5, si supera la tirada la criatura de marras no es detectada.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 hora/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4gz9fbgtXGgdF7o6"
+}

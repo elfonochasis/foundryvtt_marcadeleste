@@ -1,0 +1,34 @@
+{
+ "_id": "IoWsJGPDtqliwzjl",
+ "name": "Danza Irresistible de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>La víctima de este peculiar conjuro sentirá un irrefrenable deseo de bailar alocadamente, no pudiendo llevar a cabo ninguna otra acción mientras duren los efectos. Mientras la criatura esté hechizada sufrirá un penalizador de -4 a su CA (tampoco será efectivo un escudo), no podrá atacar y fallará automáticamente todas las tiradas de salvación ligadas a las características físicas (FUE, DES y CON).</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "30 metros",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IoWsJGPDtqliwzjl"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "Bx4bGiIq5J1P4Z1R",
+ "name": "Bastón de Defensa",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Roble muy resistente. Como un conjurador de nivel 12: Escudo (1 carga), Muro de piedra (1), Escudo antimagia (3). Mientras se empuña concede -2 a la CA.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 58250,
+  "equipped": false,
+  "acBonus": 2,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Bx4bGiIq5J1P4Z1R"
+}

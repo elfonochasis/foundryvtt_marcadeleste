@@ -1,0 +1,25 @@
+{
+ "_id": "2oku3VPw04kbqJNm",
+ "name": "Escuchar (SAB) (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los ladrones pueden escuchar ruidos apenas audibles para personas no entrenadas, incluso desde detrás de una puerta u otros obstáculos similares. De forma general, un éxito en esta tirada nos indicará que nuestro ladrón ha detectado un ruido, por tenue que sea, en un radio de 10 metros. Si el ladrón tratara de escuchar a través de una puerta, deberá estar adyacente a la misma. Escuchar a través de algo más grueso que una puerta normal, como un muro de piedra, añadirá un penalizador de -10 a la tirada. De todos modos, lo que escuche nuestro aventurero dependerá del criterio del Narrador en todos los casos. El ladrón puede intentar escuchar solo una vez por asalto. Si el ladrón está usando un yelmo metálico o especialmente grueso, recibe penalizaciones adicionales tal y como se explica en la descripción de la clase.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2oku3VPw04kbqJNm"
+}

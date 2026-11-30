@@ -1,0 +1,30 @@
+{
+ "_id": "bx5KqPLSwajWz5qv",
+ "name": "Anillo de Caída de Pluma",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Parece un anillo de oro normal con tres plumas grabadas en el interior. En una caída de más de 2 m y pronunciando la palabra de mando, el portador cae como una pluma y evita todo el daño.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2200,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bx5KqPLSwajWz5qv"
+}

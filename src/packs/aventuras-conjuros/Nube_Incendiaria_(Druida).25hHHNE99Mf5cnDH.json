@@ -1,0 +1,34 @@
+{
+ "_id": "25hHHNE99Mf5cnDH",
+ "name": "Nube Incendiaria (Druida)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador podrá crear una nebulosa de la que brotarán llamaradas. Este denso humo negruzco bloqueará la visión parcialmente en un área de 10 x 10 x 5 metros. Toda criatura dentro de la nube recibirá un daño equivalente al total de puntos de golpe del nivel del lanzador durante cada asalto que permanezca en el área de efecto del conjuro.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "4 asaltos",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!25hHHNE99Mf5cnDH"
+}

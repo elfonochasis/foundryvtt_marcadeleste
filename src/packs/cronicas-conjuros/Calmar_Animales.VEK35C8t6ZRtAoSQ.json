@@ -1,0 +1,34 @@
+{
+ "_id": "VEK35C8t6ZRtAoSQ",
+ "name": "Calmar Animales",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este sortilegio apaciguará a todos los animales en un área de 10 x 10 metros si no superan una tirada de salvación de CAR. El lanzador podrá afectar a una cantidad de animales que no sumen más de 2d4 dados de golpe +1 DG por nivel del lanzador. Los animales se ven afectados en orden ascendente de dados de golpe.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "15 metros",
+  "duration": "1 min/nivel",
+  "save": "CAR niega",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VEK35C8t6ZRtAoSQ"
+}

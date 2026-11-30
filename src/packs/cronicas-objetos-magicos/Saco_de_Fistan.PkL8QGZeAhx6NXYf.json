@@ -1,0 +1,30 @@
+{
+ "_id": "PkL8QGZeAhx6NXYf",
+ "name": "Saco de Fistan",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/knapsack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Bolsa de cuero encerado con un espacio dimensional enorme: aloja hasta 500 kg y nunca supera los 30 kg de peso (VE 3).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PkL8QGZeAhx6NXYf"
+}

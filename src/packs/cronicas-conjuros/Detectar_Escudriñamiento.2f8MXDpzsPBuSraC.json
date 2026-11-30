@@ -1,0 +1,34 @@
+{
+ "_id": "2f8MXDpzsPBuSraC",
+ "name": "Detectar Escudriñamiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Una vez lanzado el conjuro, el conjurador será consciente de cualquier intento de observarle a través de la magia, ya sea por un conjuro u objeto mágico. Una vez detectado el intento de observación, si la fuente de la misma se encuentra a no más de 50 metros del lanzador, este obtendrá una idea clara de su posición.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 día",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2f8MXDpzsPBuSraC"
+}

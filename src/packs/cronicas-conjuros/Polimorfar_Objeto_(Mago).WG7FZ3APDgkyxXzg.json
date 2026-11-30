@@ -1,0 +1,34 @@
+{
+ "_id": "WG7FZ3APDgkyxXzg",
+ "name": "Polimorfar Objeto (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro es una versión mejorada de polimorfar, ya que no solo afecta a criaturas, también puede alterar o transformar el aspecto de un objeto, o incluso convertir una criatura en un objeto. Si la criatura elegida se resiste a la transformación, tendrá derecho a una tirada de salvación de SAB para evitar el cambio. El conjuro es permanente cuando se transforma un objeto en otro objeto. En otro caso, la transformación se revierte pasadas 12 horas.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "SAB niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WG7FZ3APDgkyxXzg"
+}

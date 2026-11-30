@@ -1,0 +1,34 @@
+{
+ "_id": "BC0iW7mf24QgMhi9",
+ "name": "Puerta de Fase",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este útil conjuro crea un portal etéreo que permitirá al lanzador atravesar muros de piedra, yeso, ladrillo o madera. Esta puerta o pasaje podrá tener una longitud de 3 metros y una anchura de 2 metros. La puerta de fase solo será visible para el lanzador y solo él podrá activarla. El lanzador desaparecerá cuando utilice la puerta para aparecer de nuevo al salir del pasaje. El conjuro es permanente hasta que el lanzador haya hecho uso de la puerta un número de veces igual a 1 por cada dos niveles del conjurador. Si el lanzador lo desea, podrá atravesar la puerta en compañía de otra criatura de su elección (de tamaño humano), pero esta acción contará como dos usos. No se puede ver a través de la puerta, ni trasmite la luz o el sonido. La puerta de fase puede anularse con un conjuro de disipar magia. Si se lanza un conjuro de disipar magia cuando alguien está usándola, esta criatura será despedida violentamente por donde entró.</p><p><b>Componentes:</b> V. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Toque",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BC0iW7mf24QgMhi9"
+}

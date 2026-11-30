@@ -1,0 +1,34 @@
+{
+ "_id": "fqRIQe0IWinLwDTn",
+ "name": "Fulgor de Estrellas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro causa que un área de tres metros cuadrados por nivel de lanzador quede iluminada como si estuviera a cielo abierto y hubiera una noche clara con el cielo cuajado de estrellas, permitiendo la visión en un alcance máximo de treinta metros. Cualquier criatura que entre en el área de efecto tiene derecho a una tirada de salvación, si la supera se dará cuenta de la ilusión y se beneficiará de la iluminación concedida por el conjuro, si la falla, la criatura creerá que realmente se encuentra a cielo abierto bajo un cielo ahíto de estrellas.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo, Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fqRIQe0IWinLwDTn"
+}

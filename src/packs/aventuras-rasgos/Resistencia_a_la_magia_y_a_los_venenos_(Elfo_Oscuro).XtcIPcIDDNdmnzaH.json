@@ -1,0 +1,25 @@
+{
+ "_id": "XtcIPcIDDNdmnzaH",
+ "name": "Resistencia a la magia y a los venenos (Elfo Oscuro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando se lance un hechizo contra un elfo oscuro, tendrá derecho a realizar una tirada d100 de resistencia a la magia, si el resultado es igual o menor a la cifra listada en la tabla no será afectado por el conjuro. Obviamente, el elfo oscuro puede decidir recibir los efectos de un conjuro, para el caso de que sea lanzado por una criatura amistosa o para sí mismo. Adicionalmente, los elfos de la sombra son inmunes al veneno.</p><p>Los elfos oscuros pueden lanzar conjuros de mago/elfo con arreglo a la siguiente tabla.</p>",
+  "source": "Clase: Elfo Oscuro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XtcIPcIDDNdmnzaH"
+}

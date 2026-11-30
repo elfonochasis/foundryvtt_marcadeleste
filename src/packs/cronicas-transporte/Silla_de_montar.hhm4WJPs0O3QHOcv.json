@@ -1,0 +1,30 @@
+{
+ "_id": "hhm4WJPs0O3QHOcv",
+ "name": "Silla de montar",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cuesta y pesa la mitad para animales pequeños</p>",
+  "quantity": 1,
+  "weight": 15.0,
+  "ve": 6,
+  "cost": 25.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hhm4WJPs0O3QHOcv"
+}

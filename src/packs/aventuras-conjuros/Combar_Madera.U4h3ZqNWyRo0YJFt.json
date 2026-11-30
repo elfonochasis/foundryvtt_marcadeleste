@@ -1,0 +1,34 @@
+{
+ "_id": "U4h3ZqNWyRo0YJFt",
+ "name": "Combar Madera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El druida es capaz de combar la madera, cambiando su forma y debilitando su resistencia. Podrá afectar así un superficie de 25 cm2 por nivel de druida. De este modo, un druida de nivel 1 podría inutilizar el mango de un hacha o varias flechas, afectando a objetos más grandes según adquiera nivel, como puertas, portones e incluso embarcaciones. Si el druida intenta afectar un objeto en madera de naturaleza mágica, tendrá que comparar su nivel con el hechicero que encantara el arma u artefacto. Si el nivel del druida es igual o menor, el conjuro no surtirá efecto. Por cada nivel que el druida posea por encima del encantador del objeto, tendrá un 20% de posibilidades de alterar la madera del mismo.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "1 metro por nivel",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!U4h3ZqNWyRo0YJFt"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "MgIjLn2rDnAgm4wg",
+ "name": "Percepción Extrasensorial",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro confiere al lanzador la capacidad de percibir los pensamientos de otras criaturas. El mago deberá concentrarse en una dirección para captar los pensamientos de una criatura dentro del rango de alcance. Cualquier pensamiento de una criatura será claramente comprendido, con independencia de la lengua que emplee. Los pensamientos de un muerto viviente no pueden escucharse, tal y como sucede con otras muchas criaturas especiales (a discreción del Narrador). Este conjuro puede atravesar la madera, incluso la piedra, hasta un máximo de medio metro. No obstante, el plomo bloquea los efectos del conjuro de manera completa. El lanzador podrá usar este conjuro de manera defensiva para ocultar sus pensamientos al escrutinio de la percepción extrasensorial de otra criatura, incluyendo el uso de este mismo conjuro, u otras formas de magia adivinatoria.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MgIjLn2rDnAgm4wg"
+}

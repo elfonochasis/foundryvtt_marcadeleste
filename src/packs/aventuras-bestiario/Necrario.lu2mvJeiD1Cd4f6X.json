@@ -1,0 +1,144 @@
+{
+ "_id": "lu2mvJeiD1Cd4f6X",
+ "name": "Necrario",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 24,
+   "max": 24
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "250 mo",
+  "alignment": "Caótico",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estos muertos vivientes son tan parecidos a los necrófagos que es imposible distinguirlos a simple vista. Se hará evidente la presencia de un necrario dentro de un grupo de ataque cuando la pestilencia que emana de ellos alcance a sus víctimas. Se trata de un hedor a carne podrida en un radio de tres metros que provoca náuseas a menos que se supere una tirada de salvación contra veneno. Los que la fallen atacarán con un penalizador de -2 en sus tiradas de ataque. Al igual que los necrófagos, sus garras y mordisco paralizan durante 2d4 asaltos, y pueden afectar incluso a los elfos. Es factible realizar una tirada de salvación contra parálisis para evitar este efecto. Entre sus inmunidades de muerto viviente se encuentra el no ser afectado por los conjuros de Dormir y ni Hechizar monstruo, ni tampoco sufren golpes críticos. Se les puede dañar con cualquier tipo de arma y la plata les causa el doble de daño.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 4 [15], DG 4 (24 pg), ATQ 2 garras (1d4/1d4 más parálisis), 1 mordisco (1d8 + parálisis), BA +2, MV 9, TS G4, ML 10, VT 250, AL Caótico, PX 125.</p>"
+ },
+ "items": [
+  {
+   "_id": "YLcIzjcCE4d81hHj",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d4/1d4 más parálisis</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d4/1d4 más parálisis"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lu2mvJeiD1Cd4f6X.YLcIzjcCE4d81hHj"
+  },
+  {
+   "_id": "go0KcblK1LYKYKvo",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1d8 + parálisis</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1d8 + parálisis"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lu2mvJeiD1Cd4f6X.go0KcblK1LYKYKvo"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Necrario",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lu2mvJeiD1Cd4f6X"
+}

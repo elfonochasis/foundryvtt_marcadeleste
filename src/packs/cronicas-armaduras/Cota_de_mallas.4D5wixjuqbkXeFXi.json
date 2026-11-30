@@ -1,0 +1,34 @@
+{
+ "_id": "4D5wixjuqbkXeFXi",
+ "name": "Cota de mallas",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chain-mail.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Bonificador +5 a la CA. Incluye cofia de mallas.</p>",
+  "quantity": 1,
+  "weight": 18.0,
+  "ve": 4,
+  "cost": 150.0,
+  "acBonus": 5,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Asesino, Bardo, Druida, Ilusionista, Ladrón, Mago, Místico",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4D5wixjuqbkXeFXi"
+}

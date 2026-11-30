@@ -1,0 +1,34 @@
+{
+ "_id": "XqJWWOy4ibX6EFIl",
+ "name": "Detectar Lo Invisible (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este efecto arcano, el lanzador será capaz de descubrir aquellos objetos o individuos que se mantienen invisibles dentro del alcance del conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "30 metros",
+  "duration": "10 min/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XqJWWOy4ibX6EFIl"
+}

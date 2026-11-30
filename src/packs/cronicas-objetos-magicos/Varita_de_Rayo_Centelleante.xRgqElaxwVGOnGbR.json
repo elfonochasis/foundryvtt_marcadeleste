@@ -1,0 +1,34 @@
+{
+ "_id": "xRgqElaxwVGOnGbR",
+ "name": "Varita de Rayo Centelleante",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Cada uso proyecta un conjuro de rayo centelleante contra la criatura designada, como un mago de nivel 15. Cada uso gasta una carga (se crean con 50; lo habitual al encontrarlas es 5d10).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 13500,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": true,
+   "value": 50,
+   "max": 50
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xRgqElaxwVGOnGbR"
+}

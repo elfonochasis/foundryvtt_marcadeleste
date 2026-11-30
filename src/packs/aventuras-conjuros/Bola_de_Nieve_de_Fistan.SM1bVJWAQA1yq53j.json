@@ -1,0 +1,34 @@
+{
+ "_id": "SM1bVJWAQA1yq53j",
+ "name": "Bola de Nieve de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro crea una bola de nieve mágica en la mano del lanzador, que puede ser arrojada de inmediato. La bola de nieve golpea automáticamente para causar 1d4 puntos de golpe, 1d6 de daño para criaturas basadas en fuego, como los elementales de fuego o mefits de fuego. La bola de nieve golpea tal y como lo hace el conjuro de Proyectil mágico. La bola de nieve de Fistan es considerada por muchos magos como una forma menor de Proyectil mágico, aunque tiene ventaja en el radio de acción a niveles superiores y puede ser dirigida contra un objeto además de contra una criatura.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros/nivel",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SM1bVJWAQA1yq53j"
+}

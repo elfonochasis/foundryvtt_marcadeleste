@@ -1,0 +1,34 @@
+{
+ "_id": "oVDkG7pzSsCKbant",
+ "name": "Conocer Alineamiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al clérigo detectar el alineamiento de una criatura u objeto. El clérigo ha de permanecer concentrado durante un asalto mirando fijamente a la criatura u objeto.</p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oVDkG7pzSsCKbant"
+}

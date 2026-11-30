@@ -1,0 +1,100 @@
+{
+ "_id": "gW3SaEfReehSeq6t",
+ "name": "Esqueleto",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 1,
+   "faces": 12,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "1",
+  "alignment": "Neutral (N)",
+  "xp": 5,
+  "count": "1-10",
+  "size": "Mediano",
+  "intelligence": "Ninguna",
+  "kind": "muerto viviente",
+  "special": "<p>Los esqueletos son muertos vivientes compuestos por huesos roídos y restos de sus antiguas posesiones herrumbrosas. Normalmente, son animados por conjuradores de nivel elevado con el fin de que les sirvan como esclavos, o como guardianes de criptas y tesoros. Un esqueleto hace siempre lo que se le ordena. Reacciona ante órdenes sencillas y no puede razonar ni tomar la iniciativa. Al carecer de vida, no se ven afectados por conjuros de dormir o hechizar monstruo, ni por conjuros o habilidades de sondeo mental.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "p4o6e5v7u2DgvtVf",
+   "name": "Arma | muerto viviente",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Arma | muerto viviente</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!gW3SaEfReehSeq6t.p4o6e5v7u2DgvtVf"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Esqueleto",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!gW3SaEfReehSeq6t"
+}

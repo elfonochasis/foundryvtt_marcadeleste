@@ -1,0 +1,34 @@
+{
+ "_id": "KC28CFDmeZl46gi9",
+ "name": "Elucubración de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al lanzador recordar cualquier conjuro de nivel 1 a 5 que haya usado durante las 24 horas anteriores, el conjuro ha debido ser memorizado y usado durante las 24 horas anteriores para que pueda ser recordado. Únicamente permite recordar un conjuro sin importar el nivel.</p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "0",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KC28CFDmeZl46gi9"
+}

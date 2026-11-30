@@ -1,0 +1,107 @@
+{
+ "_id": "w5jlYlkQg8sj2LNT",
+ "name": "Kobold",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 0,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 3,
+   "max": 3
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "50 mo",
+  "alignment": "Caótico",
+  "xp": 5,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los kobolds son pequeños humanoides malvados de aspecto reptiliano y piel escamosa que habitan lugares subterráneos. Por ese motivo han desarrollado una increíble capacidad de infravisión y pueden ver en la oscuridad hasta 30 metros de distancia. Al carecer de una fortaleza física significativa, prefieren atacar formando grandes manadas y, a menos que estén comandados por un líder poderoso, huirán al menor atisbo de derrota. Por esa debilidad física, los kobols sufren un penalizador de -1 al daño que causen cuando utilicen armas de combate. Siempre que peleen junto a un jefe de grupo, los kobolds tendrán una moral de 8, en lugar del 6 habitual. Odian especialmente a los gnomos, a los que consideran sus enemigos predilectos por robarles sus valiosas gemas de las entrañas de la tierra.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><em>DG ½ en el manual: se usa el PG medio impreso.</em></p><p><b>Ficha del manual:</b> CA 7 [12], DG 1/2 (3 pg), ATQ 1 x arma (1d4), BA 0, MV 9, TS G1, ML 8, VT 50 mo, AL Caótico, PX 5.</p>"
+ },
+ "items": [
+  {
+   "_id": "uRbStx2dmyVuOfzB",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!w5jlYlkQg8sj2LNT.uRbStx2dmyVuOfzB"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Kobold",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!w5jlYlkQg8sj2LNT"
+}

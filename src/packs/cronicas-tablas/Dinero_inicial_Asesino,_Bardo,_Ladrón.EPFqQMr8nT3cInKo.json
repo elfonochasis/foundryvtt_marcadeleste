@@ -1,0 +1,45 @@
+{
+ "_id": "EPFqQMr8nT3cInKo",
+ "name": "Dinero inicial: Asesino, Bardo, Ladrón",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Dinero inicial de Asesino, Bardo, Ladrón (3d4 × 10 monedas de oro; rango 30-120 mo).</p><p><em>Fuente: Crónicas de la Marca.</em></p>",
+ "results": [
+  {
+   "_id": "Slufne8Llr47hchK",
+   "type": "text",
+   "name": "Dinero inicial: el total de la tirada, en monedas de oro.",
+   "text": "Dinero inicial: el total de la tirada, en monedas de oro.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 91,
+   "range": [
+    30,
+    120
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!EPFqQMr8nT3cInKo.Slufne8Llr47hchK"
+  }
+ ],
+ "formula": "3d4*10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!EPFqQMr8nT3cInKo"
+}

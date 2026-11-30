@@ -1,0 +1,34 @@
+{
+ "_id": "BK5XunEps5IjgcNy",
+ "name": "Borrar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador, gracias a este conjuro, puede borrar todo tipo de escritura normal y mágica incluyendo la propia del conjuro de marca arcana, ya sea en un libro, pergamino, runas, etc. La escritura no mágica será borrada siempre. En lo tocante a la escritura mágica de naturaleza peligrosa, como las runas explosivas, el conjurador deberá tocar las mismas y realizar una tirada de característica de INT. Un fallo indica que el borrado tiene éxito pero el efecto pernicioso se activa.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BK5XunEps5IjgcNy"
+}

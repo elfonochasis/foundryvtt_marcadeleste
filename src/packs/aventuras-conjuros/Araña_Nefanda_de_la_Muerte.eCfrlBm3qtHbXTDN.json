@@ -1,0 +1,34 @@
+{
+ "_id": "eCfrlBm3qtHbXTDN",
+ "name": "Araña Nefanda de la Muerte",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este horrible conjuro, creado por nigromantes elfos oscuros de Xorandor, provoca la espontánea transformación de una de las extremidades de la víctima en un terrible engendro arácnido que comienza a devorar al huésped. Todo objeto que se porte en la extremidad elegida caerá al suelo o se desprenderá. La víctima tendrá derecho a una tirada de salvación contra conjuros para evitar los efectos del sortilegio. Si el sujeto falla la tirada, sólo un conjuro de Deseo limitado y un conjuro de Quitar maldición podrán detener los efectos. La extremidad afectada puede ser seccionada o quemada para destruir así a la criatura, siempre que se haga en el primer o segundo asalto, en cuyo caso sólo el pie o la mano, según la extremidad afectada, habrá sido digerida. De no ser así, la araña continuará devorando a la víctima hasta consumirla por completo. Tras esto, el engendro arácnido se habrá convertido en una araña gigante con propiedades venenosas (podrá inocular veneno letal con su ataque y tejer redes).</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eCfrlBm3qtHbXTDN"
+}

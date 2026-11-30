@@ -1,0 +1,34 @@
+{
+ "_id": "8eQgZ86GAh7F1mJG",
+ "name": "Rostro Cadavérico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro nigromántico permite al lanzador transformar su rostro, o el de aquel que toque, en el horrible semblante de un muerto, de un cadáver en descomposición. El efecto de esta ilusión es tan poderoso e impactante, que el lanzador o la persona afectada ganará un bonificador +1 a su tirada de sorpresa. Adicionalmente, toda criatura de 1 DG o menos, deberá realizar una tirada de salvación contra miedo para no caer presa del pánico y huir por 1d4 asaltos. Si el hechizo es lanzado sobre una criatura no amistosa, ésta tendrá derecho a una tirada de salvación contra conjuros para evitar sus efectos.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque, 1 sujeto",
+  "duration": "1 turno por nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8eQgZ86GAh7F1mJG"
+}

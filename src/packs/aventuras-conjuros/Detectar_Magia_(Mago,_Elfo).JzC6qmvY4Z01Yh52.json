@@ -1,0 +1,34 @@
+{
+ "_id": "JzC6qmvY4Z01Yh52",
+ "name": "Detectar Magia (Mago, Elfo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/third-eye.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este hechizo, el conjurador se percatará de manera inmediata de todos los objetos y criaturas mágicas existentes dentro de un área de veinte metros a su alrededor. Todos los objetos e individuos de naturaleza mágica brillarán con una tenue aura sólo discernible para el lanzador. Este brillo no traspasa barreras físicas normales, como muros, puertas o baúles. Así, un anillo mágico escondido dentro de un cajón secreto brillará si está dentro del alcance del conjuro, pero el hechicero no se percatará de su presencia a menos que descubra y abra el cajón.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Radio de 20 metros",
+  "duration": "2 turnos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JzC6qmvY4Z01Yh52"
+}

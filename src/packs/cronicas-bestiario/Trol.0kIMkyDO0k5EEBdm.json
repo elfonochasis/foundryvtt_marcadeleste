@@ -1,0 +1,174 @@
+{
+ "_id": "0kIMkyDO0k5EEBdm",
+ "name": "Trol",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/troll.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "7",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 800,
+  "count": "1-8",
+  "size": "Grande",
+  "intelligence": "Baja",
+  "kind": "gigante",
+  "special": "<p><b>Especial:</b> infravisión, regeneración 2</p><p>Los troles son seres de aspecto humanoide dotados de poca inteligencia. Pueden llegar a medir hasta 3 metros de altura y, aunque su aspecto es el de criaturas muy escuálidas, en realidad poseen una extraordinaria fuerza física. Su piel es de un verde ceniciento, áspera y moteada. Son criaturas malignas y siempre están tramando algo. Gustan de alimentarse preferentemente de carne humana, aunque no desprecian la de otras criaturas inteligentes. Durante un combate, atacan utilizando sus afiladas garras y pueden morder con unos colmillos especialmente diseñados para desgarrar. Poseen la habilidad innata de regenerarse cuando son dañados. Transcurridos 2 asaltos a partir de recibir la herida, el trol comienza a sanar 2 puntos de golpe por asalto. Esta habilidad incluye además la capacidad de regenerar miembros amputados o heridas muy profundas. Solo el fuego y el ácido pueden causarles heridas que no volverán a sanar. Hasta que el trol no esté completamente destruido con fuego o ácido, seguirá manteniendo su capacidad de regeneración. Las leyendas dicen que son incluso capaces de regenerar una cabeza cercenada.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "A5epQWrfkscsZMnc",
+   "name": "Zarpazos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0kIMkyDO0k5EEBdm.A5epQWrfkscsZMnc"
+  },
+  {
+   "_id": "Uy9In3GrbvKNzT24",
+   "name": "Bocado",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Bocado</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0kIMkyDO0k5EEBdm.Uy9In3GrbvKNzT24"
+  },
+  {
+   "_id": "OYAhjbiDjZJTXBDf",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>+3 al daño; daño según el arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "0",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "+3 al daño; daño según el arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0kIMkyDO0k5EEBdm.OYAhjbiDjZJTXBDf"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Trol",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!0kIMkyDO0k5EEBdm"
+}

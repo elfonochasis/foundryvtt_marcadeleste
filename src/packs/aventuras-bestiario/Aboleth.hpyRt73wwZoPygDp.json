@@ -1,0 +1,107 @@
+{
+ "_id": "hpyRt73wwZoPygDp",
+ "name": "Aboleth",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant-squid.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 39,
+   "max": 39
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40 m nadando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "4.000 mo",
+  "alignment": "Caótico",
+  "xp": 600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El aboleth es una monstruosa criatura malvada que reina en el submundo de la oscuridad marina. Su cuerpo se asemeja a un enorme pez prehistórico y algunos ejemplares pueden llegar a medir hasta diez metros de largo y sobrepasar las tres toneladas de peso. Estos insidiosos monstruos son anfibios, y pueden salir del agua impulsándose con sus tentáculos y restar en la orilla durante varios minutos, incluso horas. Se trata de un ser inteligente que odia a toda criatura no acuática. De hecho, es capaz de inducir a un enemigo a un estado similar al conjuro Hechizar persona si la víctima no supera una tirada de salvación contra conjuros. Este ataque especial lo puede realizar tres veces al día. Su cuerpo posee cuatro largos tentáculos con los que puede golpear a sus enemigos y, además del daño causado, la presa debe superar una tirada de salvación contra veneno, o sufrirá una agónica transformación en una especie de moho purulento (espumario). Durante los siguientes 1d4 días, la víctima del ataque del aboleth comenzará a rezumar moho amarillo y se transformará en una masa viscosa si no es sanada mediante un conjuro de Curar enfermedad.</p>",
+  "notes": "<p><em>Fuente: bestiario de Aventuras en la Marca del Este (Caja Roja). La CA se muestra descendente; la CA ascendente equivalente es 19 − CA.</em></p><p><b>Ficha del manual:</b> CA 5 [14], DG 6 (39 pg), ATQ 4 x tentáculos (1d6 cada uno) + especial, BA +10, MV 40 nadando, TS G8, ML 7, VT 4.000 mo, AL Caótico, PX 600.</p>"
+ },
+ "items": [
+  {
+   "_id": "lm7G9PMyFLubWgPH",
+   "name": "Tentáculos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>×4 por asalto; 1d6 cada uno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×4 por asalto; 1d6 cada uno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hpyRt73wwZoPygDp.lm7G9PMyFLubWgPH"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Aboleth",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!hpyRt73wwZoPygDp"
+}

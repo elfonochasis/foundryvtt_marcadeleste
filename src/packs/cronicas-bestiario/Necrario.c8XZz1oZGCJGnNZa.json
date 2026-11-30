@@ -1,0 +1,137 @@
+{
+ "_id": "c8XZz1oZGCJGnNZa",
+ "name": "Necrario",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "5",
+  "alignment": "Caótico maligno (CM)",
+  "xp": 110,
+  "count": "1-6",
+  "size": "Mediano",
+  "intelligence": "Alta",
+  "kind": "muerto viviente",
+  "special": "<p><b>Especial:</b> infravisión, parálisis, hedor, fiebre de la sepultura</p><p>Similares a los necrófagos, pero harto más peligrosos, estas criaturas habitan los camposantos, criptas, ruinas y campos de batalla, en busca siempre de carroña y cadáveres que consumir para saciar su apetito insano de carne pútrida. Los necrarios siempre están rodeados de un olor característico y casi insoportable de materia en descomposición; así pues, todo aquel a menos de 6 metros de la criatura deberá realizar una tirada de salvación de FUE para no recibir 1d4 puntos de daño atenuado por asalto. Además, cualquier ataque contra la criatura debe resolverse con un penalizador de -2 a la tirada para golpear debido a la repulsión que causa el pestilente hedor. Los necrarios poseen la facultad de paralizar a sus víctimas. El mero toque con éxito en un ataque de la criatura provoca que la víctima afectada quede paralizada durante 1d4 minutos si falla una tirada de salvación de FUE. Los elfos son inmunes a este efecto. Si la víctima es asesinada por el necrario, se convertiría en un necrófago o necrario (a discreción del Narrador) en pocos días, debido a la enfermedad conocida como fiebre de la sepultura. Los necrarios son inmunes a los conjuros de dormir y hechizar monstruo.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "cIJ22prvL82Wew7q",
+   "name": "Garras",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>×2 por asalto</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "×2 por asalto"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!c8XZz1oZGCJGnNZa.cIJ22prvL82Wew7q"
+  },
+  {
+   "_id": "ITpdVE2NqBfMrqAc",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!c8XZz1oZGCJGnNZa.ITpdVE2NqBfMrqAc"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Necrario",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!c8XZz1oZGCJGnNZa"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "R3ltpJbPpxNLQ2yx",
+ "name": "Luces Danzantes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Dependiendo de la versión elegida, el lanzador puede crear cuatro luces que se asemejan a antorchas o fanales, o bien cuatros esferas de luz o una silueta vagamente humana que brilla con luz trémula. Cada una de estas fuentes de luz (ya sean las antorchas o fanales y los globos de luz) deben permanecer cerca, no pudiendo separarse unas de otras más de seis metros. El lanzador puede trasladarlas a voluntad dentro del área de efecto, pudiendo desplazarlas arriba o abajo e incluso hacerlas torcer esquinas. Una criatura que interactúa con una de estas luces tiene derecho a una tirada de salvación de SAB para descubrir que son una mera ilusión.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 0,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "50 metros",
+  "duration": "1 turno",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!R3ltpJbPpxNLQ2yx"
+}

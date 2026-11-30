@@ -1,0 +1,34 @@
+{
+ "_id": "0xaAdjfV2eXFma2a",
+ "name": "Detectar Veneno",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado el conjuro, el druida puede detectar si algún objeto o ser vivo es venenoso o ha sido envenenado. Para ello el objeto ha de encontrarse dentro del alcance del conjuro. El druida es capaz detectar automáticamente la existencia del veneno, además existe un 5% de probabilidades por nivel de lanzador de que identifique el tipo de veneno.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "10 minutos + 1 minuto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0xaAdjfV2eXFma2a"
+}

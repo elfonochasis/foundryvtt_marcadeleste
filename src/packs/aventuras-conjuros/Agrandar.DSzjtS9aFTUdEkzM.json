@@ -1,0 +1,34 @@
+{
+ "_id": "DSzjtS9aFTUdEkzM",
+ "name": "Agrandar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjurador puede lanzar este hechizo contra una criatura u objeto. Si el objetivo no supera la tirada de salvación contra conjuros, su tamaño y su peso se verán incrementados inmediatamente hasta un 10% por nivel del lanzador, a elección del mismo. Por el contrario, si se supera la tirada de salvación, el conjuro no tiene efecto. El objetivo crece de manera proporcional a su altura, anchura y peso, además todo el equipo que porte en ese momento se incrementa en la misma proporción. Para lanzar este conjuro el objetivo ha de estar en el alcance visual del mago. Si en el lugar donde se encuentra el objetivo no existiera espacio suficiente para alcanzar el tamaño deseado por el conjurador, el objetivo crecerá lo máximo posible. Todas las características físicas del objetivo se ven afectadas al agrandarse, pero no las mágicas, la categoría de armadura (CA), ni las tiradas de ataque, que serán las de la criatura base. Este conjuro es reversible, y puede reducir con las mismas características que agrandar. Además, cualquiera de ellos sirve para negar al otro, es decir, un objetivo reducido que se vea afectado por un conjuro de Agrandar volverá a su tamaño normal. El límite existente para reducir es hasta el 90% del tamaño original; como mucho, el objetivo tendrá un 10% de su tamaño original.</p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "5 metros/nivel",
+  "duration": "5 asaltos/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DSzjtS9aFTUdEkzM"
+}

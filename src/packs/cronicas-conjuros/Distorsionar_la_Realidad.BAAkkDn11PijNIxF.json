@@ -1,0 +1,34 @@
+{
+ "_id": "BAAkkDn11PijNIxF",
+ "name": "Distorsionar la Realidad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este conjuro es similar a deseo limitado, y como tal, el lanzador debe tener cuidado y ser muy explícito sobre lo que quiere conseguir. Como guía, se pueden duplicar los efectos de cualquier hechizo de ilusionista de nivel 7 o inferior, de mago de nivel 5 o inferior o cualquier hechizo de clérigo o druida de nivel 4 o inferior. También puede proporcionar otros resultados en línea con el poder de los conjuros citados. Como siempre, la última palabra la tendrá el Narrador. Si el conjuro que se desea duplicar permite normalmente tiradas de salvación o se ve afectado por la resistencia a conjuros, se debería aplicar de igual modo en este caso, excepto porque cualquier tirada de salvación siempre será de INT.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "10 min/nivel",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Ilusionista",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BAAkkDn11PijNIxF"
+}

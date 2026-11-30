@@ -1,0 +1,25 @@
+{
+ "_id": "iZ5YITbzy0jIFEvH",
+ "name": "Lenguaje druídico (Druida)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Los druidas hablan su propio idioma druídico, el cual tienen prohibido enseñar a cualquier otro que no sea un druida. Si el druida tiene una inteligencia lo suficientemente alta para ganar lenguajes adicionales, puede elegirlos de entre los siguientes: centauro, dracónico, dríada (idioma de hadas y</p><p>espíritus de la naturaleza, como nixies, sprites, árboles, etc.), élfico, enano, gnomo o saurial (lenguaje de los hombres saurio), siempre a discreción del Narrador.</p>",
+  "source": "Clase: Druida",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iZ5YITbzy0jIFEvH"
+}

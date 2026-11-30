@@ -1,0 +1,34 @@
+{
+ "_id": "MMSefSg6dPvoxna6",
+ "name": "Bola de Fuego de Explosión Retardada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/fireball.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro es similar al de Bola de fuego, salvo que el daño se incrementa en un +1 para cada dado lanzado y el mago puede elegir el momento en que hará explosión la bola de fuego en un intervalo de cinco asaltos desde que el hechizo es lanzado.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros + 5 metros por nivel del lanzador",
+  "duration": "Leer descripción del conjuro",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MMSefSg6dPvoxna6"
+}

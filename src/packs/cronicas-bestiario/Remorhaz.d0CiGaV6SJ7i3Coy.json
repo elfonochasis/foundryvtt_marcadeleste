@@ -1,0 +1,100 @@
+{
+ "_id": "d0CiGaV6SJ7i3Coy",
+ "name": "Remorhaz",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/sea-serpent.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "hd": {
+   "count": 7,
+   "faces": 10,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 38,
+   "max": 38
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 8 metros trepando",
+  "saveText": "Físicas",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "7",
+  "alignment": "Neutral (N)",
+  "xp": 720,
+  "count": "1-4",
+  "size": "Grande",
+  "intelligence": "Baja",
+  "kind": "bestia mágica",
+  "special": "<p><b>Especial:</b> engullir entero, inmunidad al frío, infravisión, resistencia a conjuros 5</p><p>Los remorhaz son criaturas enormes de aspecto insectoide y cuerpo segmentado, como grandes gusanos cubiertos por placas quitinosas muy duras y varias docenas de pares de patas. Además, a ambos lados de la cabeza, el remorhaz cuenta con placas córneas palmeadas semejantes a alas. Su cuerpo es siempre de color azul oscuro, y son capaces de generar un intenso calor corporal que les protege del frío intenso, pues los remorhaz viven en lugares árticos. Si el remorhaz tiene éxito en una tirada de ataque sacando un resultado de 20 natural en el dado, puede engullir a su víctima, siempre que sea pequeña o mediana y no supere una tirada de salvación de DES. La víctima sufrirá 1d8+8 puntos de daño por cada asalto que permanezca en el vientre de la bestia, aunque podrá intentar abrirse camino hacia el exterior si dispone de un arma de filo y causa 17 puntos de daño al remorhaz. Estas criaturas generan un intenso calor corporal interior cuando se muestran enfurecidas o en peligro. Activar este efecto no consume ninguna acción. Cualquier golpe al remorhaz cuando está generando calor con un arma común, provocará que esta se derrita tras dos asaltos por el intenso calor. Además, tocar al monstruo cuando está generando este calor causará 5d8 puntos de daño, sin que el daño del mordisco del remorhaz se vea afectado.</p>",
+  "notes": "<p><em>Fuente: bestiario de Crónicas de la Marca del Este. BA = nº de DG; las salvaciones suman los DG.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "xeKn1yf6VVRALQek",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "cronicas",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "6d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!d0CiGaV6SJ7i3Coy.xeKn1yf6VVRALQek"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Remorhaz",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!d0CiGaV6SJ7i3Coy"
+}

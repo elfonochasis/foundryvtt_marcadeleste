@@ -1,0 +1,34 @@
+{
+ "_id": "hzd0qMvYBGpSQtIj",
+ "name": "Expiación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>El lanzador es capaz de expiar los actos malvados de una criatura determinada, siempre que esta se muestre arrepentida de manera genuina. De esta manera se podrán revertir cambios de alineamiento, incluso aquellos forzados gracias al concurso de la magia, y restaurar la habilidades propias de determinadas clases de aventurero. Por ejemplo, un paladín que haya cometido un acto impuro podría retomar su clase y todas sus habilidades gracias a este conjuro.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "1 hora",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hzd0qMvYBGpSQtIj"
+}

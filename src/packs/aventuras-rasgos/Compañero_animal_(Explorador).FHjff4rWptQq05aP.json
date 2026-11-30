@@ -1,0 +1,25 @@
+{
+ "_id": "FHjff4rWptQq05aP",
+ "name": "Compañero animal (Explorador)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al nivel 8 atrae a un animal de compañía (rapaz, perro, lobo, felino…) que puede entrenar. Si muere, no podrá atraer otro hasta pasado un mes.</p>",
+  "source": "Clase: Explorador",
+  "level": 8
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FHjff4rWptQq05aP"
+}

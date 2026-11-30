@@ -1,0 +1,67 @@
+{
+ "_id": "6BBakiJXnMDP8DtX",
+ "name": "Perder la dirección: Desierto (50%)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Al inicio de cada día de viaje campo a través (sin sendero ni camino) el Narrador tira 1d100. Resultado de 1 a 50: el grupo pierde la orientación. [Caja Roja, cap. 7 (Perder la dirección)]</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "ceMPimPCMoMEW8Mx",
+   "type": "text",
+   "name": "El grupo PIERDE la dirección.",
+   "text": "El grupo PIERDE la dirección.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 50,
+   "range": [
+    1,
+    50
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!6BBakiJXnMDP8DtX.ceMPimPCMoMEW8Mx"
+  },
+  {
+   "_id": "6nchmq0u6NZaKZpk",
+   "type": "text",
+   "name": "El grupo mantiene el rumbo.",
+   "text": "El grupo mantiene el rumbo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 50,
+   "range": [
+    51,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!6BBakiJXnMDP8DtX.6nchmq0u6NZaKZpk"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!6BBakiJXnMDP8DtX"
+}

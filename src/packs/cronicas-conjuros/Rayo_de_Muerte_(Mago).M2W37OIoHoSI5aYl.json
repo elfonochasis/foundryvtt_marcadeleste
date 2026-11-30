@@ -1,0 +1,34 @@
+{
+ "_id": "M2W37OIoHoSI5aYl",
+ "name": "Rayo de Muerte (Mago)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este letal conjuro matará instantáneamente a toda criatura que falle la tirada de salvación de CAR. En caso de tener éxito en la misma, la víctima sufrirá 3d6 más 1 punto de daño por nivel del lanzador.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> sí.</p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "20 metros",
+  "duration": "Instantáneo",
+  "save": "Ver texto",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "(@details.level)d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!M2W37OIoHoSI5aYl"
+}

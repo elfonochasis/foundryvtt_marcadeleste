@@ -1,0 +1,30 @@
+{
+ "_id": "2T0zhd8cU7vlTkuE",
+ "name": "Túnica de Archimago",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Blanca, gris o negra según alineamiento (blanca (bueno), gris (neutral) o negra (malvado)). Si el alineamiento difiere, el nivel de mago cuenta 3 menos (mínimo 1). Si coincide y el portador es mago o ilusionista: +5 a la CA (no se combina con otros bonificadores mágicos), un conjuro más por nivel en la lista diaria y +4 a todas las salvaciones.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 75000,
+  "equipped": false,
+  "acBonus": 5,
+  "saveBonus": 4
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2T0zhd8cU7vlTkuE"
+}

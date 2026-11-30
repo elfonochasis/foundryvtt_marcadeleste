@@ -1,0 +1,34 @@
+{
+ "_id": "r7dVu0iVgBBImE0N",
+ "name": "Comunión",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Mediante este ritual divino, el conjurador puede intentar entrar en comunión con su deidad, inquiriendo a la misma sobre asuntos que le inquietan. Las preguntas deben ser lo más concisas posibles, ya que los dioses contestan generalmente con un mero y lacónico “sí” o un “no”. Al conjurador se le permitirá una pregunta por nivel en la clase de aventurero que le otorga esta capacidad. El uso de este conjuro no está exento de peligros, pues los dioses podrían castigar al lanzador si empleara este conjuro con demasiada e interesada frecuencia.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "Ver texto",
+  "duration": "Ver texto",
+  "save": "No",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!r7dVu0iVgBBImE0N"
+}

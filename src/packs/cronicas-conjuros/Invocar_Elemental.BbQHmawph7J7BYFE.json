@@ -1,0 +1,34 @@
+{
+ "_id": "BbQHmawph7J7BYFE",
+ "name": "Invocar Elemental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Gracias a este poder arcano, el lanzador podrá invocar por la fuerza a un poderoso elemental de 12 DG de cualquiera de los cuatro planos elementales existentes (fuego, tierra, agua y aire). Mediante este conjuro solo se pueden invocar durante un mismo día cuatro elementales en total. El conjurador debe mantener la concentración para conservar el control de la criatura, no pudiendo realizar otra acción en dicho intervalo de tiempo, durante el cual podrá comandar al elemental e incluso ordenar que regrese a su plano de origen. No obstante, un conjuro de disipar el mal devolverá a la criatura a su plano. De igual modo, si el lanzador es perturbado en su concentración, atacado directamente o decide realizar otra acción, perderá el control del elemental, que se volverá contra él, atacándole furiosamente.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "10 min",
+  "range": "20 metros",
+  "duration": "Ver texto",
+  "save": "CAR niega",
+  "type": "arcane",
+  "classes": "Mago",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BbQHmawph7J7BYFE"
+}

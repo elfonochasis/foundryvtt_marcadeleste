@@ -1,0 +1,34 @@
+{
+ "_id": "cMm3rSkLU2XesLSd",
+ "name": "Desplazamiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "cronicas",
+  "description": "<p>Este hechizo desplaza rápidamente al lanzador entre los planos primario y etéreo. Este “parpadeo” tiene varios efectos defensivos. Los ataques contra el conjurador reciben un penalizador de -10. Sin embargo, si el atacante es capaz de golpear a criaturas etéreas o puede ver criaturas invisibles, el penalizador desciende a -2. Si el atacante puede tanto ver como golpear a criaturas etéreas, no sufre ninguna penalización. Los hechizos que elijan al conjurador como blanco tienen un 50% de probabilidad de fallar, a menos que el conjuro permita elegir a criaturas invisibles o etéreas como blanco. Los ataques de área, como el aliento de dragón o la bola de fuego, causan el daño normal. Los ataques que realice el lanzador también reciben un -2. Y sus hechizos tienen un 50% de probabilidad de activarse justo cuando el aventurero se vuelve etéreo, en cuyo caso surten efecto en el plano etéreo. El conjurador puede ver e incluso atacar a criaturas etéreas, y puede interactuar con dichas criaturas de la misma manera que interactúa con las materiales. Mientras se mantiene el desplazamiento, el lanzador puede atravesar, pero no ver a través de objetos sólidos de no más de 1,5 metros de grosor. Si el lanzador trata de atravesar una superficie de más de ese ancho, el hechizo termina, el lanzador aparece en el espacio abierto más cercano al otro lado y sufre 1d6 puntos de daño por cada 1,5 metros completos recorridos a través del objeto.</p><p><b>Componentes:</b> V y S. <b>Resistencia a conjuros:</b> no.</p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "1 asalto",
+  "range": "Ver texto",
+  "duration": "1 asalto/nivel",
+  "save": "No",
+  "type": "arcane",
+  "classes": "Ilusionista, Mago",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cMm3rSkLU2XesLSd"
+}
