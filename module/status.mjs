@@ -14,9 +14,17 @@ export function has(actor, id) { return !!actor?.effects?.some(e => !e.disabled 
 export const hasAny = (actor, ids) => ids.some(i => has(actor, i));
 
 /** Registra las condiciones en el HUD del token (conserva "muerto" e "inconsciente" del núcleo). */
+/** Lista de condiciones del HUD como array: en v13 CONFIG.statusEffects es un array y en v14 un objeto indexado por id. */
+export function statusList() {
+  const c = CONFIG.statusEffects;
+  return Array.isArray(c) ? c : Object.entries(c ?? {}).map(([id, s]) => ({ ...s, id: s.id ?? id }));
+}
 export function registerStatuses() {
-  const keep = CONFIG.statusEffects.filter(s => ["dead", "unconscious"].includes(s.id));
-  CONFIG.statusEffects = [...keep, ...STATUS_IDS.map(id => ({ id, name: `MARCA.Status.${id}`, img: `${GI}/${ICON[id]}.svg`, description: `MARCA.StatusHint.${id}` }))];
+  const keep = statusList().filter(s => ["dead", "unconscious"].includes(s.id));
+  const mine = STATUS_IDS.map(id => ({ id, name: `MARCA.Status.${id}`, img: `${GI}/${ICON[id]}.svg`, description: `MARCA.StatusHint.${id}` }));
+  const all = [...keep, ...mine];
+  if (Array.isArray(CONFIG.statusEffects)) CONFIG.statusEffects = all;                                   // Foundry v13
+  else CONFIG.statusEffects = Object.fromEntries(all.map(({ id, ...rest }) => [id, { id, ...rest }]));    // Foundry v14: objeto por id
 }
 
 /** Modificador al ataque por los estados del atacante y del defensor. Devuelve { mod, notes } */

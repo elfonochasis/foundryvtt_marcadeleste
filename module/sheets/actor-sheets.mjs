@@ -1,6 +1,7 @@
 import * as M from "../macros.mjs";
 import { rollInitiative, card, ICONS } from "../chat.mjs";
 import { foreign } from "../ruleset.mjs";
+import { statusList } from "../status.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 const TE = () => foundry.applications.ux.TextEditor.implementation;
@@ -13,8 +14,8 @@ const itemOf = (sheet, el) => sheet.document.items.get(el.closest("[data-item-id
 function stanceList(actor) {
   const d20 = CONFIG.MARCA.variant.engine === "d20", ids = d20 ? ["defensiva", "apuntando"] : ["carga", "apuntando"];
   const on = new Set(actor.effects.filter(e => !e.disabled).flatMap(e => [...e.statuses]));
-  const stance = ids.map(id => ({ id, on: on.has(id), label: `MARCA.Status.${id}`, hint: `MARCA.StatusHint.${id}`, img: CONFIG.statusEffects.find(s => s.id === id)?.img }));
-  const others = CONFIG.statusEffects.filter(s => on.has(s.id) && !ids.includes(s.id)).map(s => ({ id: s.id, label: s.name, img: s.img }));
+  const stance = ids.map(id => ({ id, on: on.has(id), label: `MARCA.Status.${id}`, hint: `MARCA.StatusHint.${id}`, img: statusList().find(s => s.id === id)?.img }));
+  const others = statusList().filter(s => on.has(s.id) && !ids.includes(s.id)).map(s => ({ id: s.id, label: s.name, img: s.img }));
   return { stance, others };
 }
 

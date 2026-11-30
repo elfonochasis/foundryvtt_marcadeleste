@@ -55,3 +55,14 @@ test("daño atenuado: deja a 0 PG y no mata ni desangra", async () => {
   act.system.hp.value = -2; await act.applyDamage(5, { nonlethal: true }); assert.equal(upd.at(-1)["system.hp.value"], -2);  // ya inconsciente: no baja más
   act.system.hp.value = 3; await act.applyDamage(8); assert.equal(upd.at(-1)["system.hp.value"], -5);                           // daño normal sí
 });
+
+test("registerStatuses funciona con CONFIG.statusEffects como array (v13) y como objeto por id (v14)", async () => {
+  const S = await import("../module/status.mjs");
+  const core = [{ id: "dead", name: "x", img: "a.svg" }, { id: "unconscious", name: "y", img: "b.svg" }, { id: "burning", name: "z", img: "c.svg" }];
+  CONFIG.statusEffects = core.map(s => ({ ...s })); S.registerStatuses();
+  assert.ok(Array.isArray(CONFIG.statusEffects)); assert.equal(S.statusList().length, 2 + S.STATUS_IDS.length);
+  CONFIG.statusEffects = Object.fromEntries(core.map(({ id, ...r }) => [id, r])); S.registerStatuses();
+  assert.ok(!Array.isArray(CONFIG.statusEffects)); assert.ok(CONFIG.statusEffects.ciego && CONFIG.statusEffects.dead && !CONFIG.statusEffects.burning);
+  const ids = S.statusList().map(s => s.id); assert.ok(ids.includes("ciego") && ids.includes("unconscious") && ids.length === 2 + S.STATUS_IDS.length);
+  CONFIG.statusEffects = [];
+});

@@ -1,4 +1,4 @@
-# La Marca del Este para FoundryVTT (v13)
+# La Marca del Este para FoundryVTT (v13 y v14)
 Instalación: copia esta carpeta en `Data/systems/marca-del-este`, reinicia Foundry y crea un mundo.
 Elige el juego en Configuración → Ajustes del juego → "Juego / Variante de reglas" (requiere recargar).
 Las reglas por variante están en `module/config.mjs` (marcadas con TODO donde hay que verificar contra el manual).
