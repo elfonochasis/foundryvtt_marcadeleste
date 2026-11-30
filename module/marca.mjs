@@ -91,6 +91,10 @@ Hooks.on("hotbarDrop", (bar, data, slot) => {
   })();
   return false;
 });
+Hooks.on("deleteCombat", combat => {   // fin de combate: los rasgos "por encuentro" se recuperan
+  if (!game.user.isGM) return;
+  for (const c of combat.combatants) if (c.actor) macros.resetEncounterUses(c.actor);
+});
 registerRulesetHooks();
 registerChatHooks();
 registerStatusHooks();

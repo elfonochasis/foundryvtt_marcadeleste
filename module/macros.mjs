@@ -1,4 +1,5 @@
 import { rowFor, askNumber } from "./rules.mjs";
+import { usesUpdate } from "./uses.mjs";
 const E = () => CONFIG.MARCA.engine;
 import { card, ICONS } from "./chat.mjs";
 const speaker = a => ChatMessage.getSpeaker({ actor: a });
@@ -22,10 +23,45 @@ export async function castSpell(actor, item) {
   return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell,
     rows: [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])], body: s.description });
 }
+/** Recalcula máximos de usos de los rasgos según el nivel (solo los marcados como automáticos o sin configurar). */
+export async function refreshUses(actor) {
+  const lvl = actor.system.details?.level ?? 1, engine = CONFIG.MARCA.variant.engine;
+  const ups = actor.items.filter(i => i.type === "feature").map(i => { const u = usesUpdate(i, lvl, engine); return u && { _id: i.id, ...u }; }).filter(Boolean);
+  if (ups.length) await actor.updateEmbeddedDocuments("Item", ups);
+  return ups.length;
+}
+export async function useFeature(actor, item) {
+  const u = item.system.uses;
+  if (u.max > 0) {
+    if (u.value <= 0) return ui.notifications.warn(game.i18n.format("MARCA.NoUses", { name: item.name }));
+    await item.update({ "system.uses.value": u.value - 1 });
+  }
+  return card({ actor, item, title: item.name.replace(/\s*\([^)]*\)\s*$/, "") || item.name, subtitle: item.system.source || L("MARCA.Features"), icon: ICONS.note,
+    rows: u.max > 0 ? [[L("MARCA.UsesLeft"), `${u.value - 1} / ${u.max} ${L(u.per === "encounter" ? "MARCA.PerEncounter" : "MARCA.PerDay")}`]] : [], body: item.system.description });
+}
+/** Recupera conjuros, usos de rasgos y (opcionalmente) PG. `heal`: fórmula de PG recuperados o vacío. */
+export async function applyRest(actor, { heal = "" } = {}) {
+  await refreshUses(actor);
+  const ups = actor.items.filter(i => i.type === "spell" && i.system.used).map(i => ({ _id: i.id, "system.used": 0 }));
+  for (const i of actor.items) if (i.type === "feature" && i.system.uses.max > 0 && i.system.uses.value < i.system.uses.max) ups.push({ _id: i.id, "system.uses.value": i.system.uses.max });
+  if (ups.length) await actor.updateEmbeddedDocuments("Item", ups);
+  let roll = null;
+  if (heal) { roll = await new Roll(heal, actor.getRollData()).evaluate(); await actor.applyHealing(roll.total); }
+  return card({ actor, title: L("MARCA.Chat.Rest"), subtitle: L("MARCA.RestDone"), icon: ICONS.rest, roll: roll ?? undefined,
+    rows: roll ? [[L("MARCA.HP"), `+${Math.max(0, roll.total)}`]] : [] });
+}
+/** Fin de combate: recupera los usos "por encuentro". */
+export async function resetEncounterUses(actor) {
+  const ups = actor.items.filter(i => i.type === "feature" && i.system.uses.per === "encounter" && i.system.uses.value < i.system.uses.max).map(i => ({ _id: i.id, "system.uses.value": i.system.uses.max }));
+  if (ups.length) await actor.updateEmbeddedDocuments("Item", ups);
+}
 export async function rest(actor) {
-  const updates = actor.items.filter(i => i.type === "spell").map(i => ({ _id: i.id, "system.used": 0 }));
-  if (updates.length) await actor.updateEmbeddedDocuments("Item", updates);
-  return card({ actor, title: L("MARCA.Chat.Rest"), subtitle: L("MARCA.RestDone"), icon: ICONS.rest });
+  const osr = CONFIG.MARCA.variant.engine === "osr";
+  const res = await Dialog().prompt({ window: { title: L("MARCA.Chat.Rest") }, rejectClose: false,
+    content: `<div class="form-group"><label>${L("MARCA.RestHeal")}</label><input type="text" name="heal" value="${osr ? "1d3" : "@level"}"></div><p class="hint">${L("MARCA.RestHealHint")}</p>`,
+    ok: { label: L("MARCA.Accept"), callback: (ev, b) => ({ heal: b.form.elements.heal.value.trim() }) } });
+  if (!res) return;
+  return applyRest(actor, res);
 }
 
 /* Consumibles y cantidades */
@@ -151,6 +187,7 @@ export async function grantFeatures(actor, owner) {
 export async function syncFeatures(actor, { announce = true } = {}) {
   const owners = actor.items.filter(i => ["class", "species"].includes(i.type)), made = [];
   for (const o of owners) made.push(...await grantFeatures(actor, o));
+  await refreshUses(actor);
   if (announce) {
     if (made.length) await card({ actor, title: L("MARCA.NewFeatures"), subtitle: `${L("MARCA.Level")} ${actor.system.details.level}`, icon: ICONS.level,
       body: `<ul>${made.map(f => `<li><b>${f.name}</b></li>`).join("")}</ul>` });

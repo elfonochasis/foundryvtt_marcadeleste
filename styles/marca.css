@@ -364,3 +364,5 @@ body.marca-estelar { --m-ink:#d6f1ff; --m-ink-soft:#8fb7cc; --m-parch:#0f1a2b; -
 .marca .feat-row .lvl { display:flex; align-items:center; gap:4px; } .marca .feat-row .lvl input { width:3.2em; }
 .marca .feat-row.sit { grid-template-columns:1fr 4.5em 9em auto; }
 .marca h4.ribbon em { margin-left:auto; font-style:normal; display:flex; gap:6px; }
+
+.marca li.feat .uses { display:inline-flex; gap:6px; align-items:center; font-size:.85em; padding:0 6px; border:1px solid var(--m-accent-2); border-radius:10px; white-space:nowrap; }

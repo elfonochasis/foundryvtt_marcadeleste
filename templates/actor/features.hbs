@@ -25,6 +25,7 @@
     {{#each items}}<li class="feat {{#if open}}open{{/if}}" data-item-id="{{id}}" draggable="true">
       <div class="feat-head"><a data-action="toggleFeature" class="chev" title="{{localize 'MARCA.ToggleDesc'}}"><i class="fa-solid fa-chevron-right"></i></a><img src="{{img}}" alt="">
         <span class="n"><a data-action="toggleFeature">{{name}}</a>{{#if (gt system.level 1)}} <small>({{localize "MARCA.Level"}} {{system.level}})</small>{{/if}}</span>
+        {{#if (gt system.uses.max 0)}}<span class="uses" title="{{#if (eq system.uses.per 'encounter')}}{{localize 'MARCA.PerEncounter'}}{{else}}{{localize 'MARCA.PerDay'}}{{/if}}"><a data-action="useFeature" title="{{localize 'MARCA.UseFeature'}}"><i class="fa-solid fa-bolt"></i> {{system.uses.value}}/{{system.uses.max}}</a><a data-action="usesUp" title="{{localize 'MARCA.RecoverUse'}}"><i class="fa-solid fa-plus"></i></a></span>{{/if}}
         <a data-action="itemChat" title="{{localize 'MARCA.ToChat'}}"><i class="fa-solid fa-comment-dots"></i></a><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></div>
       <div class="feat-desc">{{{system.description}}}</div></li>{{/each}}
   </ul>

@@ -14,7 +14,7 @@ class FakeRoll {
     expr = expr.replace(/\(?(\d+)d(\d+)\)?/g, (m, n, f) => { let t = 0; const res = [];
       for (let i = 0; i < +n; i++) { const r = queue.dice.length ? queue.dice.shift() : 1 + Math.floor(Math.random() * +f); res.push({ result: r, active: true }); t += r; }
       this.dice.push({ faces: +f, results: res, total: t }); return `(${t})`; });
-    this.total = Function(`const max=Math.max,min=Math.min;return (${expr})`)(); return this;
+    this.total = Function(`const max=Math.max,min=Math.min,floor=Math.floor;return (${expr})`)(); return this;
   }
 }
 export function install() {

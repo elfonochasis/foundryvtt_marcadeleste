@@ -51,7 +51,7 @@
  "MARCA.Silver": "Plata",
  "MARCA.Copper": "Cobre",
  "MARCA.Encumbrance": "Carga",
- "MARCA.Rest": "Descansar (recuperar conjuros)",
+ "MARCA.Rest": "Descansar (conjuros, usos y PG)",
  "MARCA.RestDone": "ha descansado y recupera sus conjuros",
  "MARCA.Prepared": "Memorizados",
  "MARCA.PreparedMax": "Memorizados",
@@ -354,5 +354,18 @@
  "MARCA.RemoveLevel": "Quitar último",
  "MARCA.Defense": "Defensa",
  "MARCA.ACNoArmor": "Bono de CA sin armadura",
- "MARCA.ACNoArmorHint": "Bono natural a la CA cuando no se lleva armadura corporal"
+ "MARCA.ACNoArmorHint": "Bono natural a la CA cuando no se lleva armadura corporal",
+ "MARCA.NoUses": "{name}: no quedan usos. Descansa para recuperarlos.",
+ "MARCA.UsesLeft": "Usos restantes",
+ "MARCA.PerDay": "/ día",
+ "MARCA.PerEncounter": "/ encuentro",
+ "MARCA.UseFeature": "Usar (gasta un uso)",
+ "MARCA.RecoverUse": "Recuperar un uso",
+ "MARCA.RestHeal": "PG recuperados (fórmula, vacío = ninguno)",
+ "MARCA.RestHealHint": "Se recuperan conjuros y usos diarios. Aventuras: 1d3 PG por día de reposo; Crónicas: según el Narrador (por defecto, tu nivel).",
+ "MARCA.UsesMax": "Usos máximos",
+ "MARCA.UsesPer": "Se recuperan",
+ "MARCA.UsesNone": "Sin límite",
+ "MARCA.UsesAuto": "Calcular según nivel",
+ "MARCA.UsesLegend": "Usos limitados"
 }

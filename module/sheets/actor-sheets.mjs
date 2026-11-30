@@ -46,6 +46,8 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       removeSlot: function (e, t) { return this.document.items.get(t.dataset.id)?.delete(); },
       itemEdit: function (e, t) { return itemOf(this, t).sheet.render(true); },
       itemChat: function (e, t) { return M.chatFeature(this.document, itemOf(this, t)); },
+      useFeature: function (e, t) { return M.useFeature(this.document, itemOf(this, t)); },
+      usesUp: function (e, t) { const i = itemOf(this, t); return i.update({ "system.uses.value": Math.min(i.system.uses.max, i.system.uses.value + 1) }); },
       syncFeatures: function () { return M.syncFeatures(this.document); },
       toggleFeature: function (e, t) {   // despliega/colapsa la descripción sin volver a pintar la hoja
         const li = t.closest("li"), id = li.dataset.itemId, set = (this._openFeatures ??= new Set());

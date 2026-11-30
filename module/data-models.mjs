@@ -103,7 +103,8 @@ export class SpellData extends foundry.abstract.TypeDataModel {
   }
 }
 export class FeatureData extends foundry.abstract.TypeDataModel {
-  static defineSchema() { return { ...base(), source: str(), level: int(1, { min: 1 }) }; }
+  static defineSchema() { return { ...base(), source: str(), level: int(1, { min: 1 }),
+    uses: new f.SchemaField({ value: int(0, { min: 0 }), max: int(0, { min: 0 }), per: str(""), auto: new f.BooleanField() }) }; }
 }
 export class ClassData extends foundry.abstract.TypeDataModel {
   static defineSchema() {

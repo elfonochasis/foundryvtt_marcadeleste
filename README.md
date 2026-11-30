@@ -28,6 +28,10 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 - Cada rasgo tiene un nivel de obtención (`system.level`, según el texto del manual). Al asignar una clase solo se conceden los del nivel actual; **Subir de nivel** concede los nuevos y los anuncia en el chat. El botón «Actualizar rasgos» (pestaña Habilidades) concede los que falten (personajes antiguos o cambios de nivel manuales).
 - La segunda clase (Crónicas) usa la mitad del nivel del personaje.
 
+## v0.15 – Calidad de vida (1.ª tanda)
+- **Usos limitados** en rasgos (por día / por encuentro): Imposición de manos, Furia desatada, Forma animal, Hechizar persona, etc. se configuran solos según el nivel y se pueden editar en el rasgo.
+- **Descansar** recupera conjuros, usos diarios y PG (fórmula configurable); los usos «por encuentro» se recuperan al terminar el combate.
+
 ## Publicación (GitHub Actions)
 Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.
 - **Manifest para instalar en Foundry:** `https://github.com/<usuario>/<repo>/releases/latest/download/system.json`
