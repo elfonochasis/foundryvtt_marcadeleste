@@ -4,7 +4,7 @@ import fs from "node:fs";
 const ES = JSON.parse(fs.readFileSync(new URL("../lang/es.json", import.meta.url), "utf8"));
 export const messages = [];
 export const queue = { dice: [] };       // valores naturales del siguiente dado (en orden)
-export const settings = { fixedND: false, critRule: true, variant: "aventuras" };
+export const settings = { fixedND: false, critRule: true, variant: "aventuras", chatButtons: true, autoFeatures: true, limitedUses: true, slotLimit: true, restHeal: true };
 export const dialogs = { next: [] };     // respuestas de DialogV2.prompt
 class FakeRoll {
   constructor(formula, data = {}) { this.formula = formula; this.data = data; }

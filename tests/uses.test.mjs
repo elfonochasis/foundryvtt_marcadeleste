@@ -16,16 +16,8 @@ test("usesUpdate conserva usos y sube el máximo", () => {
   assert.equal(usesUpdate({ name: "X", system: { uses: { value: 0, max: 0, per: "", auto: false } } }, 5, "osr"), null);
   assert.equal(usesUpdate({ name: "Aguante (Bárbaro)", system: { uses: { value: 1, max: 1, per: "day", auto: true } } }, 6, "osr"), null);
 });
-import { install, useVariant } from "./harness.mjs";
+import { install } from "./harness.mjs";
 install(); globalThis.Actor = class {}; globalThis.Item = class {};
-const { xpBonusPct } = await import("../module/rules.mjs");
-test("bono de PX por característica principal", () => {
-  const sys = v => ({ class1: { system: { primaryAbility: "FUE" } }, abilities: { fue: { value: v, primary: false }, des: { value: 18, primary: false } } });
-  assert.equal(xpBonusPct(sys(12), "osr"), 0);
-  assert.equal(xpBonusPct(sys(13), "osr"), 5);
-  assert.equal(xpBonusPct(sys(16), "osr"), 10);
-  assert.equal(xpBonusPct(sys(18), "d20"), 0);
-});
 const { arrangeScores } = await import("../module/macros.mjs");
 test("reparto de características del asistente", () => {
   const a = arrangeScores([8, 15, 11, 17, 9, 12], "best", ["fue"]);
@@ -42,4 +34,22 @@ test("memorizar respeta las ranuras", async () => {
   let { actor, sp, up } = mk(1, 2); await memorize(actor, sp, 1); assert.equal(up.length, 1);
   ({ actor, sp, up } = mk(2, 2)); globalThis.ui = { notifications: { warn() {} } }; await memorize(actor, sp, 1); assert.equal(up.length, 0);
   ({ actor, sp, up } = mk(2, 2)); await memorize(actor, sp, -1); assert.equal(up[0]["system.prepared"], 1);
+});
+
+const man = await import("../module/manual.mjs");
+test("reglas de los manuales", () => {
+  assert.equal(man.restHealFormula("osr"), "1d4");
+  assert.match(man.restHealFormula("d20"), /con\.mod/);
+  assert.deepEqual(man.startingMoney("osr", "Guerrero"), { formula: "3d8*10" });
+  assert.deepEqual(man.startingMoney("osr", "Bárbaro"), { formula: "3d6", twiceLowest: true });
+  assert.equal(man.startingMoney("d20", "Mago").formula, "1d10*10");
+  assert.equal(man.startingMoney("d20", "Caballero").formula, "6d4*10");
+  assert.equal(man.startingMoney("d20", "Inventada"), null);
+  assert.equal(man.EXPLORATION.osr.turnSeconds, 600); assert.equal(man.EXPLORATION.d20.turnSeconds, 60);
+  assert.equal(man.EXPLORATION.osr.torch, 6); assert.equal(man.EXPLORATION.d20.lantern, 240);
+  const it = d => [{ name: "Infravisión", system: { description: d } }];
+  assert.equal(man.infravisionRange(it("<p>habilidad de ver en la oscuridad (infravisión 18 metros).</p>"), "osr"), 18);
+  assert.equal(man.infravisionRange(it("<p>Infravisión.</p>"), "osr"), 30);
+  assert.equal(man.infravisionRange(it(""), "d20"), 18);
+  assert.equal(man.infravisionRange([{ name: "Otro", system: {} }], "osr"), 0);
 });

@@ -1,5 +1,7 @@
 import { rowFor, askNumber } from "./rules.mjs";
 import { usesUpdate } from "./uses.mjs";
+import { restHealFormula, startingMoney } from "./manual.mjs";
+const opt = k => game.settings.get("marca-del-este", k);
 const E = () => CONFIG.MARCA.engine;
 import { card, ICONS, damageButtons, healButton, saveButton } from "./chat.mjs";
 const speaker = a => ChatMessage.getSpeaker({ actor: a });
@@ -20,20 +22,19 @@ export async function castSpell(actor, item) {
   let r = null;
   if (s.formula) {
     r = await new Roll(s.formula, actor.getRollData()).evaluate();
-    if (/cura|sana|restaur/i.test(item.name)) buttons.push(healButton(r.total)); else buttons.push(...damageButtons(r.total));
+    if (/cura|sana|restaur/i.test(item.name)) { const hb = healButton(r.total); if (hb) buttons.push(hb); } else buttons.push(...damageButtons(r.total));
   }
   if (sv) buttons.push(sv);
   return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows, body: s.description, buttons });
 }
-/** Concede PX aplicando el bono por característica principal; avisa si ya puede subir de nivel */
-export async function awardXP(actor, amount, { bonus = true, silent = false } = {}) {
+/** Concede PX; avisa si ya puede subir de nivel */
+export async function awardXP(actor, amount, { silent = false } = {}) {
   amount = Math.round(amount);
   if (!amount) return 0;
-  const pct = bonus && amount > 0 ? actor.system.xpBonus ?? 0 : 0, total = Math.round(amount * (1 + pct / 100));
-  await actor.update({ "system.details.xp.value": actor.system.details.xp.value + total });
-  if (!silent) await card({ actor, title: L("MARCA.XPGain"), icon: ICONS.level, rows: [[L("MARCA.XP"), `+${total}${pct ? ` (${amount} +${pct} %)` : ""}`]],
+  await actor.update({ "system.details.xp.value": actor.system.details.xp.value + amount });
+  if (!silent) await card({ actor, title: L("MARCA.XPGain"), icon: ICONS.level, rows: [[L("MARCA.XP"), `+${amount}`]],
     outcome: actor.system.canLevel ? { type: "success", label: L("MARCA.CanLevelUp") } : undefined });
-  return total;
+  return amount;
 }
 export async function xpDialog(actor) {
   const n = await askNumber(L("MARCA.XPGain"), L("MARCA.XPAmount"), 0);
@@ -41,6 +42,7 @@ export async function xpDialog(actor) {
 }
 /** Recalcula máximos de usos de los rasgos según el nivel (solo los marcados como automáticos o sin configurar). */
 export async function refreshUses(actor) {
+  if (!opt("limitedUses")) return 0;
   const lvl = actor.system.details?.level ?? 1, engine = CONFIG.MARCA.variant.engine;
   const ups = actor.items.filter(i => i.type === "feature").map(i => { const u = usesUpdate(i, lvl, engine); return u && { _id: i.id, ...u }; }).filter(Boolean);
   if (ups.length) await actor.updateEmbeddedDocuments("Item", ups);
@@ -74,7 +76,7 @@ export async function resetEncounterUses(actor) {
 export async function rest(actor) {
   const osr = CONFIG.MARCA.variant.engine === "osr";
   const res = await Dialog().prompt({ window: { title: L("MARCA.Chat.Rest") }, rejectClose: false,
-    content: `<div class="form-group"><label>${L("MARCA.RestHeal")}</label><input type="text" name="heal" value="${osr ? "1d3" : "@level"}"></div><p class="hint">${L("MARCA.RestHealHint")}</p>`,
+    content: `<div class="form-group"><label>${L("MARCA.RestHeal")}</label><input type="text" name="heal" value="${opt("restHeal") ? restHealFormula(osr ? "osr" : "d20") : ""}"></div><p class="hint">${L("MARCA.RestHealHint")}</p>`,
     ok: { label: L("MARCA.Accept"), callback: (ev, b) => ({ heal: b.form.elements.heal.value.trim() }) } });
   if (!res) return;
   return applyRest(actor, res);
@@ -151,7 +153,7 @@ export async function levelUp(actor) {
     await card({ actor, title: L("MARCA.LevelUp"), subtitle: `${L("MARCA.Level")} ${lvl} · d${die} ${s.abilities.con.mod >= 0 ? "+" : "−"} ${Math.abs(s.abilities.con.mod)} CON`, icon: ICONS.level, roll: r });
   }
   await actor.update({ "system.details.level": lvl, "system.hp.max": s.hp.max + gain, "system.hp.value": s.hp.value + gain });
-  const news = [], granted = await syncFeatures(actor, { announce: false });
+  const news = [], granted = await syncFeatures(actor, { announce: false, auto: true });
   if (granted.length) news.push(`<p><b>${L("MARCA.NewFeatures")}:</b></p><ul>${granted.map(f => `<li><b>${f.name}</b> — <em>${f.system.source}</em></li>`).join("")}</ul>`);
   for (const [cls, l] of [[s.class1, lvl], [s.class2, Math.floor(lvl / 2)]]) {
     const row = cls && rowFor(cls, l), prev = cls && rowFor(cls, l - 1);
@@ -210,7 +212,8 @@ export async function grantFeatures(actor, owner) {
   return actor.createEmbeddedDocuments("Item", todo);
 }
 /** Concede los rasgos que falten a todas las clases y a la especie del personaje (p. ej. personajes creados antes). */
-export async function syncFeatures(actor, { announce = true } = {}) {
+export async function syncFeatures(actor, { announce = true, auto = false } = {}) {
+  if (auto && !opt("autoFeatures")) return [];
   const owners = actor.items.filter(i => ["class", "species"].includes(i.type)), made = [];
   for (const o of owners) made.push(...await grantFeatures(actor, o));
   await refreshUses(actor);
@@ -243,14 +246,14 @@ export async function assignItem(actor, item, secondary = false) {
     const [created] = await actor.createEmbeddedDocuments("Item", [data]);
     const bad = requirementWarnings(actor, created);
     if (bad.length) ui.notifications.warn(game.i18n.format("MARCA.ReqWarn", { cls: created.name, req: bad.join(", ") }));
-    await grantFeatures(actor, created);
+    if (opt("autoFeatures")) await grantFeatures(actor, created);
     if (!secondary && actor.system.hp.max <= 1 && actor.system.hdEff?.[0]) await initialHP(actor);
     return created;
   }
   if (item.type === "species") {
     await actor.deleteEmbeddedDocuments("Item", actor.items.filter(i => i.type === "species").map(i => i.id));
     const [created] = await actor.createEmbeddedDocuments("Item", [data]);
-    await grantFeatures(actor, created);
+    if (opt("autoFeatures")) await grantFeatures(actor, created);
     return created;
   }
 }
@@ -305,10 +308,9 @@ export async function useItem(uuid) {
   return item.sheet.render(true);
 }
 
-/* Asistente de creación de personaje: tira características, elige clase y especie, PG y dinero inicial */
+/* Asistente de creación de personaje (reglas de los manuales) */
 const ABIL = ["fue", "des", "con", "int", "sab", "car"];
-const ROLL_METHODS = { "3d6": "3d6", "4d6": "4d6kh3" };
-/** Reparte los seis valores: «orden» tal cual salen; «mejor» asigna de mayor a menor según la prioridad de la clase. */
+/** Reparte los seis valores. «order»: en el orden de las características (Aventuras). «best»: asignación sugerida de mayor a menor según la característica principal de la clase (Crónicas deja asignar a voluntad). */
 export function arrangeScores(values, method, primary = []) {
   if (method === "order") return Object.fromEntries(ABIL.map((k, i) => [k, values[i]]));
   const sorted = [...values].sort((a, b) => b - a);
@@ -316,34 +318,41 @@ export function arrangeScores(values, method, primary = []) {
   return Object.fromEntries(prio.map((k, i) => [k, sorted[i]]));
 }
 export async function createWizard(actor) {
-  const classes = await gatherChoices("class"), species = CONFIG.MARCA.variant.engine === "d20" ? await gatherChoices("species") : [];
+  const osr = CONFIG.MARCA.variant.engine === "osr";
+  const classes = await gatherChoices("class"), species = osr ? [] : await gatherChoices("species");
   if (!classes.length) return ui.notifications.warn(L("MARCA.NoChoices"));
-  const opt = l => l.map(c => `<option value="${c.uuid}">${c.name}</option>`).join("");
+  const optList = l => l.map(c => `<option value="${c.uuid}">${c.name}</option>`).join("");
+  const methods = osr ? `<option value="3d6:order">${L("MARCA.Wiz.3d6order")}</option><option value="4d6:order">${L("MARCA.Wiz.4d6order")}</option>`
+    : `<option value="3d6:best">${L("MARCA.Wiz.3d6best")}</option><option value="3d6:free">${L("MARCA.Wiz.3d6free")}</option>`;
   const res = await Dialog().prompt({ window: { title: L("MARCA.Wizard") }, rejectClose: false, content: `
-    <div class="form-group"><label>${L("MARCA.WizardMethod")}</label><select name="m">
-      <option value="3d6:order">${L("MARCA.Wiz.3d6order")}</option><option value="3d6:best">${L("MARCA.Wiz.3d6best")}</option>
-      <option value="4d6:best">${L("MARCA.Wiz.4d6best")}</option></select></div>
-    <div class="form-group"><label>${L("MARCA.Slot.class1")}</label><select name="c">${opt(classes)}</select></div>
-    ${species.length ? `<div class="form-group"><label>${L("MARCA.Slot.species")}</label><select name="s">${opt(species)}</select></div>` : ""}
+    <div class="form-group"><label>${L("MARCA.WizardMethod")}</label><select name="m">${methods}</select></div>
+    <div class="form-group"><label>${L("MARCA.Slot.class1")}</label><select name="c">${optList(classes)}</select></div>
+    ${species.length ? `<div class="form-group"><label>${L("MARCA.Slot.species")}</label><select name="s">${optList(species)}</select></div>` : ""}
     <div class="form-group"><label>${L("MARCA.WizardMoney")}</label><input type="checkbox" name="g" checked></div>`,
     ok: { label: L("MARCA.WizardGo"), callback: (e, b) => { const f = b.form.elements; return { m: f.m.value, c: f.c.value, s: f.s?.value, g: f.g.checked }; } } });
   if (!res) return;
   const [dice, how] = res.m.split(":"), vals = [];
-  for (let i = 0; i < 6; i++) vals.push((await new Roll(ROLL_METHODS[dice]).evaluate()).total);
+  for (let i = 0; i < 6; i++) vals.push((await new Roll(dice === "4d6" ? "4d6kh3" : "3d6").evaluate()).total);
   const cls = await fromUuid(res.c), primary = (cls.system.primaryAbility ?? "").toLowerCase().split(/[^a-z]+/).filter(Boolean);
-  const scores = arrangeScores(vals, how, primary);
-  await actor.update(Object.fromEntries(ABIL.map(k => [`system.abilities.${k}.value`, scores[k]])));
+  let scores = null;
+  if (how === "free") await card({ actor, title: L("MARCA.Wizard"), subtitle: L("MARCA.Wiz.3d6free"), icon: ICONS.level, rows: [[L("MARCA.Wiz.Values"), vals.join(", ")]] });
+  else { scores = arrangeScores(vals, how, primary); await actor.update(Object.fromEntries(ABIL.map(k => [`system.abilities.${k}.value`, scores[k]]))); }
   await assignItem(actor, cls);
   if (res.s) await assignItem(actor, await fromUuid(res.s));
   await initialHP(actor);
   let money = "";
   if (res.g) {
-    const r = await new Roll("3d6 * 10").evaluate();
-    await actor.update({ "system.money.oro": (actor.system.money.oro ?? 0) + r.total }); money = `${r.total} ${actor.coinDefs.find(c => c.key === "oro")?.short ?? ""}`;
+    const rule = startingMoney(CONFIG.MARCA.variant.engine, cls.name);
+    if (!rule) ui.notifications.warn(L("MARCA.Wiz.NoMoneyRule"));
+    else {
+      let total = (await new Roll(rule.formula).evaluate()).total;
+      if (rule.twiceLowest) total = Math.min(total, (await new Roll(rule.formula).evaluate()).total);
+      await actor.update({ "system.money.oro": (actor.system.money.oro ?? 0) + total });
+      money = `${total} ${actor.coinDefs.find(c => c.key === "oro")?.short ?? ""}`;
+    }
   }
-  return card({ actor, title: L("MARCA.Wizard"), subtitle: cls.name, icon: ICONS.level, rows: [...ABIL.map(k => [L("MARCA.Abilities." + k), scores[k]]), ...(money ? [[L("MARCA.WizardMoney"), money]] : [])] });
+  return card({ actor, title: L("MARCA.Wizard"), subtitle: cls.name, icon: ICONS.level, rows: [...(scores ? ABIL.map(k => [L("MARCA.Abilities." + k), scores[k]]) : []), ...(money ? [[L("MARCA.WizardMoney"), money]] : [])] });
 }
-
 /* Ayuda rápida dentro del juego */
 export function help() {
   return foundry.applications.api.DialogV2.prompt({ window: { title: L("MARCA.Help.Title") }, rejectClose: false, position: { width: 520 },
@@ -357,7 +366,7 @@ export async function memorize(actor, spell, delta = 1) {
   if (delta > 0) {
     const max = actor.system.spells.slots[lvl]?.max ?? 0;
     const used = actor.items.filter(i => i.type === "spell" && i.system.level === lvl).reduce((t, i) => t + i.system.prepared, 0);
-    if ((max > 0 || actor.system.slotsAuto) && used >= max) return ui.notifications.warn(game.i18n.format("MARCA.NoSlots", { level: lvl }));
+    if (opt("slotLimit") && (max > 0 || actor.system.slotsAuto) && used >= max) return ui.notifications.warn(game.i18n.format("MARCA.NoSlots", { level: lvl }));
     return spell.update({ "system.prepared": s.prepared + 1 });
   }
   const n = Math.max(0, s.prepared - 1);

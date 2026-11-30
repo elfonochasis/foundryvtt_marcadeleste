@@ -34,15 +34,18 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 - **Chat**: botones de aplicar daño / mitad / atenuado / curación a los tokens seleccionados o marcados, con **Deshacer**; los conjuros con salvación añaden un botón de tirada para los objetivos.
 - **Modificadores guardados** del personaje (pestaña Combate), p. ej. «+2 contra veneno», que aparecen como casillas al tirar.
 - **Inventario**: búsqueda, favoritos (aparecen primero), contenedores (mochilas) y dividir pilas; pagar ya devuelve el cambio automáticamente.
-- **Experiencia**: botón «Ganar experiencia» (con bono +5 %/+10 % por característica principal en Aventuras) y aviso cuando el personaje puede subir de nivel.
-- **Asistente de creación** (varita en la cabecera de la ficha): tira características (3d6 / 4d6), las asigna según la clase, elige clase y especie, PG iniciales y dinero.
-- **Herramientas del Director** (botón en el directorio de Actores o `game.marca.toolkit()`): hoja de grupo (PG, CA, PX, oro), reparto de PX y botín, descanso del grupo, exploración por turnos (antorcha/linterna, monstruos errantes, tiempo del mundo), tiradas de grupo y tablas aleatorias del juego.
+- **Experiencia**: botón «Ganar experiencia» y aviso cuando el personaje puede subir de nivel.
+- **Asistente de creación** (varita en la cabecera de la ficha): tira características (Aventuras: 3d6 por orden o 4d6 opcional; Crónicas: 3d6 ×6 con asignación sugerida o libre), elige clase y especie, PG iniciales y dinero inicial según el manual.
+- **Herramientas del Director** (botón en el directorio de Actores o `game.marca.toolkit()`): hoja de grupo (PG, CA, PX, oro), reparto de PX y botín, descanso del grupo, exploración por turnos (Aventuras: 10 min, antorcha 6 turnos, farol 24; Crónicas: 1 min, antorcha 60, farol 240; recordatorio opcional de monstruos errantes), tiradas de grupo y tablas aleatorias del juego.
 - **Monstruos**: al colocar un token sin vincular se tiran sus PG y se numeran los duplicados (opción en ajustes).
 - **Iniciativa** individual o por bandos (ajuste); **ayudantes** (casilla en la ficha de monstruo: lealtad, sueldo, patrón); **tiradas de grupo** con tabla resumen y modo secreto; token por defecto con barra de PG y visión nocturna de 20 m con Infravisión.
 
 - **Generadores**: «Tirar y crear objetos» crea en un personaje (o en el mundo) los objetos que salgan: pociones, varitas, objetos maravillosos del compendio y gemas, joyas y arte con su valor.
 
 - **Memorización**: arrastra un conjuro de tu libro a su nivel para memorizarlo (respeta las ranuras); «+» y «−» siguen disponibles.
+
+### Criterio y ajustes
+Solo se automatizan reglas que aparecen en los manuales (curación natural 1d4 PG/día en Aventuras y 1 PG + CON en Crónicas, dinero inicial, iniciativa por bandos en Aventuras, infravisión, duración de luces, VE de contenedores en Crónicas…). Las comodidades (botones de chat, favoritos, numeración de monstruos…) no cambian reglas. Todo se puede desactivar en *Ajustes del sistema*: rasgos automáticos, usos limitados, curación al descansar, botones de chat, límite de memorización, avisos, PG aleatorios, numeración, ajustes de token, infravisión, iniciativa y recordatorio de errantes.
 
 ## Publicación (GitHub Actions)
 Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.

@@ -13,13 +13,13 @@ export class MarcaActor extends Actor {
     const note = value <= this.system.hp.deathAt ? game.i18n.localize("MARCA.Dead") : value <= 0 ? game.i18n.localize("MARCA.Unconscious") : "";
     return card({ actor: this, title: game.i18n.localize("MARCA.Damage"), icon: ICONS.damage,
       rows: [[game.i18n.localize("MARCA.HP"), `−${damage}  →  ${value} / ${this.system.hp.max}`]], outcome: { type: note ? "fail" : "info", label: note || `${value} / ${this.system.hp.max}` },
-      buttons: [{ action: "undo", icon: "rest", label: game.i18n.localize("MARCA.Chat.Undo"), data: { actor: this.uuid, hp: before } }] });
+      buttons: !game.settings.get("marca-del-este", "chatButtons") ? [] : [{ action: "undo", icon: "rest", label: game.i18n.localize("MARCA.Chat.Undo"), data: { actor: this.uuid, hp: before } }] });
   }
   async applyHealing(amount) {
     const hp = this.system.hp, value = Math.min(hp.max, hp.value + Math.round(amount));
     await this.update({ "system.hp.value": value });
     return card({ actor: this, title: game.i18n.localize("MARCA.Healing"), icon: ICONS.heal, rows: [[game.i18n.localize("MARCA.HP"), `+${value - hp.value}  →  ${value} / ${hp.max}`]],
-      buttons: [{ action: "undo", icon: "rest", label: game.i18n.localize("MARCA.Chat.Undo"), data: { actor: this.uuid, hp: hp.value } }] });
+      buttons: !game.settings.get("marca-del-este", "chatButtons") ? [] : [{ action: "undo", icon: "rest", label: game.i18n.localize("MARCA.Chat.Undo"), data: { actor: this.uuid, hp: hp.value } }] });
   }
 
   get coinDefs() { return CONFIG.MARCA.variant.coins; }

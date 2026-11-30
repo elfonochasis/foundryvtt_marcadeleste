@@ -2,6 +2,7 @@
 import * as M from "./macros.mjs";
 import { card, ICONS, buildCard } from "./chat.mjs";
 import { splitAmount } from "./util.mjs";
+import { EXPLORATION } from "./manual.mjs";
 const { HandlebarsApplicationMixin, ApplicationV2, DialogV2 } = foundry.applications.api;
 const L = k => game.i18n.localize(k);
 const ID = "marca-del-este";
@@ -10,21 +11,21 @@ export const party = () => game.actors.filter(a => a.type === "character" && a.h
 const getExp = () => foundry.utils.mergeObject({ turns: 0, light: 0, lightName: "", every: 2, since: 0 }, game.settings.get(ID, "exploration") ?? {});
 const setExp = v => game.settings.set(ID, "exploration", v);
 
+const opt = k => game.settings.get(ID, k);
+const tkEngine = () => EXPLORATION[CONFIG.MARCA.variant.engine];
 export async function advanceTurn(n = 1) {
+  const X = tkEngine();
   for (let i = 0; i < n; i++) {
     const e = getExp(); e.turns++; e.since++;
     const notes = [];
     if (e.light > 0) { e.light--; if (e.light === 0) notes.push(game.i18n.format("MARCA.Tk.LightOut", { name: e.lightName || L("MARCA.Tk.Light") })); }
-    let roll = null;
-    if (e.every > 0 && e.since >= e.every) {
-      e.since = 0; roll = await new Roll("1d6").evaluate();
-      notes.push(roll.total === 1 ? L("MARCA.Tk.Wandering") : L("MARCA.Tk.NoWandering"));
-    }
+    const every = opt("wanderingEvery");   // el manual deja la frecuencia al Narrador: solo se recuerda cada N turnos (0 = nunca)
+    if (every > 0 && e.since >= every) { e.since = 0; notes.push(L("MARCA.Tk.WanderingReminder")); }
     await setExp(e);
-    if (game.time?.advance) await game.time.advance(600);
-    await card({ title: L("MARCA.Tk.Turn"), subtitle: `${L("MARCA.Tk.TurnN")} ${e.turns}`, icon: ICONS.distance, roll: roll ?? undefined,
+    if (game.time?.advance) await game.time.advance(X.turnSeconds);
+    await card({ title: L("MARCA.Tk.Turn"), subtitle: `${L("MARCA.Tk.TurnN")} ${e.turns}`, icon: ICONS.distance,
       rows: [...(e.light > 0 ? [[e.lightName || L("MARCA.Tk.Light"), `${e.light} ${L("MARCA.Tk.TurnsLeft")}`]] : [])],
-      outcome: notes.length ? { type: roll?.total === 1 ? "fail" : "info", label: notes.join(" · ") } : undefined });
+      outcome: notes.length ? { type: "info", label: notes.join(" · ") } : undefined });
   }
 }
 export async function lightSource(name, turns) { const e = getExp(); e.light = turns; e.lightName = name; await setExp(e); }
@@ -79,9 +80,9 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
       giveCoins: async function () { return this.#share("coins"); },
       restAll: async function () { for (const a of party()) await M.applyRest(a, {}); },
       turn: async function () { await advanceTurn(1); this.render(); },
-      turn6: async function () { await advanceTurn(6); this.render(); },
-      torch: async function () { await lightSource(L("MARCA.Tk.Torch"), 6); this.render(); },
-      lantern: async function () { await lightSource(L("MARCA.Tk.Lantern"), 24); this.render(); },
+      turn6: async function () { await advanceTurn(CONFIG.MARCA.variant.engine === "osr" ? 6 : 60); this.render(); },
+      torch: async function () { await lightSource(L("MARCA.Tk.Torch"), tkEngine().torch); this.render(); },
+      lantern: async function () { await lightSource(L("MARCA.Tk.Lantern"), tkEngine().lantern); this.render(); },
       resetExp: async function () { await setExp({ turns: 0, light: 0, lightName: "", every: getExp().every, since: 0 }); this.render(); },
       groupRoll: async function () {
         const f = this.element, v = f.querySelector("[name=roll]").value, [kind, key] = v.split(":");

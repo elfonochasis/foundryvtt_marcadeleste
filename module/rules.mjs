@@ -88,17 +88,7 @@ const targetActor = () => game.user.targets.first()?.actor;
 const targetAC = () => targetActor()?.system.ac?.value;
 const hitTxt = ok => (ok ? L("MARCA.Hit") : L("MARCA.Miss"));
 
-/** Bono de PX de Aventuras: característica principal 13-15 → +5 %, 16 o más → +10 % (se toma la más baja si hay varias) */
-export function xpBonusPct(sys, engine = CONFIG.MARCA.variant.engine) {
-  if (engine !== "osr") return 0;
-  const main = (sys.class1?.system.primaryAbility ?? "").toLowerCase().split(/[^a-z]+/).filter(Boolean);
-  const vals = Object.entries(sys.abilities).filter(([k, a]) => a.primary || main.includes(k)).map(([, a]) => a.value);
-  if (!vals.length) return 0;
-  const m = Math.min(...vals);
-  return m >= 16 ? 10 : m >= 13 ? 5 : 0;
-}
 function common(sys, actor) {
-  sys.xpBonus = xpBonusPct(sys);
   sys.xpNext = nextXP(sys);
   sys.classXpKnown = !!sys.class1?.system.progression.find(r => r.level === sys.details.level + 1)?.xp;
   sys.xpPct = sys.xpNext ? Math.clamp(Math.round(100 * sys.details.xp.value / sys.xpNext), 0, 100) : 0;
@@ -210,7 +200,7 @@ export const d20 = {
     sys.level2 = c2 ? Math.floor(sys.details.level / 2) : 0;
     const w = common(sys, actor);
     const lc = A.fue.value + (A.fue.isPrimary ? 3 : 0) + (A.fue.isPrimary && A.con.isPrimary ? 3 : 0);
-    const ve = Math.round((w.reduce((t, i) => t + i.system.ve * i.system.quantity, 0) + sys.coinCount / v.coinsPerUnit) * 100) / 100;
+    const ve = Math.round((w.filter(i => !i.system.container).reduce((t, i) => t + i.system.ve * i.system.quantity, 0) + sys.coinCount / v.coinsPerUnit) * 100) / 100;
     const cat = ve <= lc ? "ligera" : ve <= lc * 3 ? "media" : "sobrecarga";
     sys.encumbrance = { value: ve, max: lc, cat, pct: Math.min(100, Math.round(100 * ve / (lc * 3 || 1))) };
     sys.moveEff = cat === "ligera" ? sys.movement : cat === "media" ? Math.max(3, sys.movement - 3) : 3;

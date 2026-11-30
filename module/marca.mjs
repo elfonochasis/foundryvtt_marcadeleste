@@ -8,6 +8,7 @@ import { registerChatHooks } from "./chat.mjs";
 import { AventurasSheet, CronicasSheet, ClasicosSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
 import { registerStatuses, registerStatusHooks } from "./status.mjs";
 import { MarcaCombat } from "./combat.mjs";
+import { infravisionRange } from "./manual.mjs";
 import { openToolkit } from "./toolkit.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 const ID = "marca-del-este";
@@ -27,9 +28,13 @@ Hooks.once("init", () => {
   game.settings.register(ID, "critRule", { name: "MARCA.Settings.critRule.name", hint: "MARCA.Settings.critRule.hint", scope: "world", config: true, type: Boolean, default: true });
 
   game.settings.register(ID, "exploration", { scope: "world", config: false, type: Object, default: {} });
-  game.settings.register(ID, "initMode", { name: "MARCA.Settings.initMode.name", hint: "MARCA.Settings.initMode.hint", scope: "world", config: true, type: String, default: "individual",
+  const flag = (k, def = true) => game.settings.register(ID, k, { name: `MARCA.Settings.${k}.name`, hint: `MARCA.Settings.${k}.hint`, scope: "world", config: true, type: Boolean, default: def });
+  game.settings.register(ID, "initMode", { name: "MARCA.Settings.initMode.name", hint: "MARCA.Settings.initMode.hint", scope: "world", config: true, type: String,
+    default: MARCA.variants[game.settings.get(ID, "variant")]?.engine === "osr" ? "side" : "individual",
     choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
-  game.settings.register(ID, "monsterHP", { name: "MARCA.Settings.monsterHP.name", hint: "MARCA.Settings.monsterHP.hint", scope: "world", config: true, type: Boolean, default: true });
+  flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
+  flag("monsterHP"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
+  game.settings.register(ID, "wanderingEvery", { name: "MARCA.Settings.wanderingEvery.name", hint: "MARCA.Settings.wanderingEvery.hint", scope: "world", config: true, type: Number, default: 0 });
   game.settings.register(ID, "lastVersion", { scope: "world", config: false, type: String, default: "" });
   const key = game.settings.get(ID, "variant");
   MARCA.variantKey = key; MARCA.variant = MARCA.variants[key]; MARCA.engine = ENGINES[MARCA.variant.engine];
@@ -106,7 +111,7 @@ Hooks.on("preUpdateActor", (actor, changes) => {   // aviso al alcanzar los PX d
 });
 Hooks.on("updateActor", (actor, changes, opts, userId) => {
   if (userId !== game.user.id || actor.type !== "character" || foundry.utils.getProperty(changes, "system.details.xp.value") === undefined) return;
-  if (!actor._marcaCanLevel && actor.system.canLevel) ui.notifications.info(game.i18n.format("MARCA.CanLevelUpName", { name: actor.name }));
+  if (game.settings.get(ID, "levelUpNotice") && !actor._marcaCanLevel && actor.system.canLevel) ui.notifications.info(game.i18n.format("MARCA.CanLevelUpName", { name: actor.name }));
 });
 Hooks.on("deleteCombat", combat => {   // fin de combate: los rasgos "por encuentro" se recuperan
   if (!game.user.isGM) return;
@@ -122,17 +127,18 @@ Hooks.on("renderActorDirectory", (app, html) => {   // botón de herramientas de
   (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
 });
 /* Monstruos: PG aleatorios y numeración de duplicados al colocar tokens sin vincular */
-Hooks.on("preCreateActor", actor => {   // ficha de token por defecto: barra de PG, disposición y visión nocturna
+Hooks.on("preCreateActor", actor => {
+  if (!game.settings.get(ID, "tokenDefaults")) return;   // ficha de token por defecto: barra de PG, disposición y visión nocturna
   const npc = actor.type === "npc";
   actor.updateSource({ prototypeToken: { bar1: { attribute: "hp" }, displayBars: npc ? 40 : 50, displayName: npc ? 30 : 50, actorLink: !npc, disposition: npc ? -1 : 1, sight: { enabled: !npc } } });
 });
 Hooks.on("preCreateToken", (token) => {
   if (!game.user.isGM) return;
-  const dark = token.actor?.items?.some(i => /infravisi[oó]n|visi[oó]n nocturna/i.test(i.name));
-  if (dark) token.updateSource({ sight: { enabled: true, visionMode: "darkvision", range: 20 } });
+  const range = game.settings.get(ID, "nightVision") ? infravisionRange(token.actor?.items ?? [], CONFIG.MARCA.variant.engine) : 0;
+  if (range) token.updateSource({ sight: { enabled: true, visionMode: "darkvision", range } });
   const actor = token.actor; if (!actor || actor.type !== "npc" || token.actorLink) return;
   const base = actor.name, same = (token.parent?.tokens ?? []).filter(t => t.actorId === token.actorId);
-  token.updateSource({ name: `${base} ${same.length + 1}` });
+  if (game.settings.get(ID, "numberTokens")) token.updateSource({ name: `${base} ${same.length + 1}` });
   if (game.settings.get(ID, "monsterHP")) {
     const hd = actor.system.hd; if (!hd?.count) return;
     let hp = hd.bonus; for (let i = 0; i < hd.count; i++) hp += 1 + Math.floor(Math.random() * hd.faces);
@@ -151,7 +157,7 @@ Hooks.once("ready", async () => {
   if (last === cur) return;
   if (last) {   // personajes anteriores: conceder rasgos que falten y calcular usos limitados
     for (const a of game.actors.filter(a => a.type === "character")) { try { await macros.syncFeatures(a, { announce: false }); } catch (e) { console.warn(ID, "migración", a.name, e); } }
-    await ChatMessage.create({ whisper: [game.user.id], content: `<div class="marca-card"><h4>${game.i18n.format("MARCA.Updated", { version: cur })}</h4><div class="body">${game.i18n.localize("MARCA.Changelog")}</div></div>` });
+    if (game.settings.get(ID, "showChangelog")) await ChatMessage.create({ whisper: [game.user.id], content: `<div class="marca-card"><h4>${game.i18n.format("MARCA.Updated", { version: cur })}</h4><div class="body">${game.i18n.localize("MARCA.Changelog")}</div></div>` });
   }
   await game.settings.set(ID, "lastVersion", cur);
 });

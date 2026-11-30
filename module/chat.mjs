@@ -50,13 +50,14 @@ async function saveFor(actor, key) {
   return CONFIG.MARCA.saves.includes(key) ? E.rollSave(actor, key) : E.rollAbility(actor, key);
 }
 /** Botones de aplicar daño: normal, mitad y atenuado */
-export const damageButtons = total => [
+export const damageButtons = total => !game.settings.get("marca-del-este", "chatButtons") ? [] : [
   { action: "damage", amount: total, icon: "damage", label: L("MARCA.Chat.ApplyDamage") },
   { action: "half", amount: total, icon: "damage", label: L("MARCA.Chat.HalfDamage") },
   { action: "nonlethal", amount: total, icon: "rest", label: L("MARCA.Chat.NonLethal") }];
-export const healButton = total => ({ action: "heal", amount: total, icon: "heal", label: L("MARCA.Chat.ApplyHeal") });
+export const healButton = total => !game.settings.get("marca-del-este", "chatButtons") ? null : ({ action: "heal", amount: total, icon: "heal", label: L("MARCA.Chat.ApplyHeal") });
 /** Botón de salvación según el texto del conjuro. Aventuras: TS contra conjuros; Crónicas: «DES mitad», «INT niega»… */
 export function saveButton(spell) {
+  if (!game.settings.get("marca-del-este", "chatButtons")) return null;
   const t = spell.system.save ?? "";
   if (!t || /^(no|ninguna)/i.test(t)) return null;
   if (CONFIG.MARCA.variant.engine === "osr") return /TS|salvaci/i.test(t) ? { action: "save", icon: "save", label: L("MARCA.Chat.RollSave"), data: { key: "conjuros" } } : null;
