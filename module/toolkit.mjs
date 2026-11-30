@@ -47,6 +47,30 @@ export async function groupRoll(actors, kind, key, { secret = false } = {}) {
   return ChatMessage.implementation.create(data);
 }
 
+const norm = x => String(x ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+/** Tira en una tabla y crea los objetos obtenidos (de los compendios, o gemas/joyas/arte con su valor) en el actor indicado (o en el mundo) */
+export async function drawAndCreate(table, actor) {
+  const draw = await table.draw({ displayChat: true }), made = [];
+  const index = new Map();
+  for (const pack of game.packs.filter(p => p.documentName === "Item")) for (const e of await pack.getIndex({ fields: ["system.ruleset"] })) {
+    if (e.system?.ruleset && e.system.ruleset !== CONFIG.MARCA.variantKey) continue;
+    if (!index.has(norm(e.name))) index.set(norm(e.name), e.uuid);
+  }
+  for (const r of draw.results) {
+    const text = (r.name || r.text || "").trim(), m = text.match(/^(.*?)\s*\((\d+)\s*mo\)\s*$/i), name = (m ? m[1] : text).trim();
+    let data = null;
+    const uuid = index.get(norm(name)) ?? index.get(norm(text));
+    if (uuid) data = (await fromUuid(uuid))?.toObject();
+    else if (m) data = { name: text, type: "equipment", img: "icons/svg/item-bag.svg", system: { ruleset: CONFIG.MARCA.variantKey, cost: Number(m[2]), quantity: 1 } };
+    if (!data) continue;
+    delete data._id; made.push(data);
+  }
+  if (!made.length) { ui.notifications.info(L("MARCA.Tk.NothingToCreate")); return []; }
+  const created = actor ? await actor.createEmbeddedDocuments("Item", made) : await Item.createDocuments(made);
+  await card({ title: L("MARCA.Tk.Created"), subtitle: actor?.name ?? L("MARCA.World"), icon: ICONS.item, body: `<ul>${created.map(i => `<li>${i.name}</li>`).join("")}</ul>` });
+  return created;
+}
+
 class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
   static DEFAULT_OPTIONS = {
     id: "marca-toolkit", classes: ["marca", "toolkit"], position: { width: 560, height: "auto" }, window: { title: "MARCA.Tk.Title", resizable: true },
@@ -65,6 +89,10 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
         return groupRoll(actors, kind, key, { secret: f.querySelector("[name=secret]").checked });
       },
       drawTable: async function () { const t = await fromUuid(this.element.querySelector("[name=table]").value); return t?.draw(); },
+      drawCreate: async function () {
+        const t = await fromUuid(this.element.querySelector("[name=table]").value), id = this.element.querySelector("[name=target]").value;
+        return t && drawAndCreate(t, id ? game.actors.get(id) : null);
+      },
       openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render(true); }
     }
   };

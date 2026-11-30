@@ -40,6 +40,8 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 - **Monstruos**: al colocar un token sin vincular se tiran sus PG y se numeran los duplicados (opción en ajustes).
 - **Iniciativa** individual o por bandos (ajuste); **ayudantes** (casilla en la ficha de monstruo: lealtad, sueldo, patrón); **tiradas de grupo** con tabla resumen y modo secreto; token por defecto con barra de PG y visión nocturna de 20 m con Infravisión.
 
+- **Generadores**: «Tirar y crear objetos» crea en un personaje (o en el mundo) los objetos que salgan: pociones, varitas, objetos maravillosos del compendio y gemas, joyas y arte con su valor.
+
 ## Publicación (GitHub Actions)
 Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.
 - **Manifest para instalar en Foundry:** `https://github.com/<usuario>/<repo>/releases/latest/download/system.json`

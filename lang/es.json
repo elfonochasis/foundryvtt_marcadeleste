@@ -440,5 +440,8 @@
  "MARCA.Settings.initMode.name": "Iniciativa",
  "MARCA.Settings.initMode.hint": "Individual (cada uno) o por bandos (un 1d6 para los personajes y otro para los enemigos).",
  "MARCA.Settings.initMode.individual": "Individual",
- "MARCA.Settings.initMode.side": "Por bandos"
+ "MARCA.Settings.initMode.side": "Por bandos",
+ "MARCA.Tk.DrawCreate": "Tirar y crear objetos",
+ "MARCA.Tk.NothingToCreate": "El resultado no corresponde a ningún objeto.",
+ "MARCA.Tk.Created": "Objetos creados"
 }
