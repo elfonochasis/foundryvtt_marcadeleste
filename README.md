@@ -50,6 +50,8 @@ Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/ic
 
 **Revisado en los manuales y no aplicable** (no existe regla, así que no se ha añadido): conjuros a nivel superior, conjuros rituales, tabla de críticos, flanqueo como regla propia (solo el +1 de la tabla de circunstancias de Crónicas, ya incluido), maniobras en Aventuras, recarga diaria o lunar de objetos (las varitas y bastones tienen cargas, 50 al crearse o 5d10 al encontrarlos, y recargarlas queda a discreción del Narrador).
 
+- **Iconos por defecto** distintos según el actor: héroe, monstruo, ayudante, compañero animal y montura (cambian al cambiar la función si no has puesto uno propio).
+
 ### Criterio y ajustes
 Solo se automatizan reglas que aparecen en los manuales (curación natural 1d4 PG/día en Aventuras y 1 PG + CON en Crónicas, dinero inicial, iniciativa por bandos en Aventuras, infravisión, duración de luces, VE de contenedores en Crónicas…). Las comodidades (botones de chat, favoritos, numeración de monstruos…) no cambian reglas. Todo se puede desactivar en *Ajustes del sistema*: rasgos automáticos, usos limitados, curación al descansar, botones de chat, límite de memorización, avisos, PG aleatorios, numeración, ajustes de token, infravisión, iniciativa y recordatorio de errantes.
 

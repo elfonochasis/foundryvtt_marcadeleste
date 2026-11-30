@@ -21,7 +21,19 @@ export function registerRulesetHooks() {
       if (pkg === "marca-del-este" && PACK_RE.test(name) && !name.startsWith(`${cur()}-`)) li.style.display = "none";
     });
   });
-  Hooks.on("preCreateActor", (actor, data) => { if (!data.system?.ruleset) actor.updateSource({ "system.ruleset": cur() }); });
+  Hooks.on("preCreateActor", (actor, data) => {
+    if (!data.system?.ruleset) actor.updateSource({ "system.ruleset": cur() });
+    const img = actorIcon(actor.type, data.system?.role);   // icono por defecto distinto para héroes, monstruos, ayudantes…
+    if (img && (!data.img || data.img === "icons/svg/mystery-man.svg")) actor.updateSource({ img, "prototypeToken.texture.src": img });
+  });
+  Hooks.on("preUpdateActor", (actor, changes) => {   // al cambiar la función (ayudante, compañero, montura) cambia el icono si aún es uno por defecto
+    const role = foundry.utils.getProperty(changes, "system.role");
+    if (role === undefined || actor.type !== "npc" || changes.img) return;
+    const ours = Object.values(CONFIG.MARCA.actorImg);
+    if (actor.img !== "icons/svg/mystery-man.svg" && !ours.includes(actor.img)) return;
+    const img = actorIcon("npc", role);
+    changes.img = img; foreign_set(changes, "prototypeToken.texture.src", img);
+  });
   Hooks.on("preCreateItem", item => {
     const rs = item.system?.ruleset;
     if (item.parent) { if (rs && rs !== cur()) { ui.notifications.warn(L("MARCA.WrongRuleset")); return false; } return; }
@@ -31,6 +43,8 @@ export function registerRulesetHooks() {
     if (def && (!item.img || item.img === "icons/svg/item-bag.svg")) item.updateSource({ img: item.type === "spell" && item.system.type === "divine" ? CONFIG.MARCA.defaultImg.spellDivine : def });
   });
 }
+const actorIcon = (type, role) => CONFIG.MARCA.actorImg?.[type === "npc" && role ? role : type];
+const foreign_set = (obj, path, v) => foundry.utils.setProperty(obj, path, v);
 export function foreign(doc) {
   const rs = doc.system?.ruleset;
   if (rs && rs !== cur()) {

@@ -11,8 +11,11 @@ const D20_COINS = [
 const GI = "systems/marca-del-este/icons/gi";
 const DEFAULT_IMG = { weapon: `${GI}/weapon/broadsword.svg`, armor: `${GI}/armor/chest-armor.svg`, equipment: `${GI}/equipment/backpack.svg`, consumable: `${GI}/consumable/round-bottom-flask.svg`,
   spell: `${GI}/arcane/magic-swirl.svg`, spellDivine: `${GI}/divine/magic-swirl.svg`, feature: `${GI}/feature/scroll-unfurled.svg`, class: `${GI}/class/crossed-swords.svg`, species: `${GI}/species/inner-self.svg` };
+/** Iconos por defecto de los actores según su función */
+const ACTOR_IMG = { character: `${GI}/species/swordman.svg`, npc: `${GI}/monster/fanged-skull.svg`, hireling: `${GI}/class/archer.svg`,
+  companion: `${GI}/monster/wolf-head.svg`, mount: `${GI}/monster/unicorn.svg` };
 export const MARCA = {
-  defaultImg: DEFAULT_IMG,
+  defaultImg: DEFAULT_IMG, actorImg: ACTOR_IMG,
   abilities: ["fue", "des", "con", "int", "sab", "car"],
   saves: ["veneno", "varitas", "paralisis", "aliento", "conjuros"],
   rulesets: ["aventuras", "cronicas", "clasicos", "estelar"],
