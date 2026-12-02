@@ -14,6 +14,7 @@
       <label class="check"><input type="checkbox" name="system.isContainer" {{checked system.isContainer}}> {{localize "MARCA.IsContainer"}}</label>
       {{#if containerChoices}}<label>{{localize "MARCA.Container"}} <select name="system.container">{{selectOptions containerChoices selected=system.container}}</select></label>{{/if}}</fieldset>{{/if}}
     {{#if isFeature}}<fieldset class="grid"><legend>{{localize "MARCA.UsesLegend"}}</legend>
+      <label>{{localize "MARCA.TableLink"}} <input type="text" name="system.table" value="{{system.table}}" placeholder="{{localize 'MARCA.TableLinkHint'}}"></label>
       <label>{{localize "MARCA.UsesMax"}} <input type="number" min="0" name="system.uses.max" value="{{system.uses.max}}"></label>
       <label>{{localize "MARCA.UsesPer"}} <select name="system.uses.per">{{selectOptions usesChoices selected=system.uses.per}}</select></label>
       <label class="check"><input type="checkbox" name="system.uses.auto" {{checked system.uses.auto}}> {{localize "MARCA.UsesAuto"}}</label></fieldset>{{/if}}
@@ -49,6 +50,7 @@
       <label>{{localize "MARCA.Duration"}} <input type="text" name="system.duration" value="{{system.duration}}"></label>
       <label>{{localize "MARCA.SaveText"}} <input type="text" name="system.save" value="{{system.save}}"></label>
       <label>{{localize "MARCA.Formula"}} <input type="text" name="system.formula" value="{{system.formula}}"></label>
+      <label>{{localize "MARCA.TableLink"}} <input type="text" name="system.table" value="{{system.table}}" placeholder="{{localize 'MARCA.TableLinkHint'}}"></label>
       <label>{{localize "MARCA.PreparedMax"}} <input type="number" name="system.prepared" value="{{system.prepared}}"></label>
       <label>{{localize "MARCA.Used"}} <input type="number" name="system.used" value="{{system.used}}"></label></fieldset>{{/if}}
     {{#if isClass}}

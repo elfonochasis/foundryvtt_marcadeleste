@@ -59,6 +59,13 @@ def tablas(game):
             desc="Color y efecto de cada rayo que alcanza a una criatura. Las criaturas de menos de 5 DG quedan además cegadas 2d4 asaltos.",
             rows=_eq(["Rojo: 2d8 PG por frío", "Azul: 2d8 PG por fuego", "Verde: 2d8 PG por ácido", "Amarillo: 2d8 PG por electricidad", "Violeta: 1d6 turnos paralizado",
                       "Naranja: 1d6 puntos de pérdida de Constitución", "Púrpura: 1d6 puntos de pérdida de Destreza", "Negro: 1d6 puntos de pérdida de Fuerza"])))
+        T.append(dict(name="Efectos del conjuro Confusión (Clérigo)", formula="1d10", src="Caja Roja, cap. 5 (Confusión)",
+            desc="Reacción de las criaturas afectadas por el conjuro de clérigo. Se repite al terminar la duración si fallan una nueva tirada de salvación.",
+            rows=[(1, 3, "Salen corriendo en cualquier dirección durante 1d10 turnos."), (4, 7, "Permanecen quietas durante 1d10 turnos (aunque se les ataque permanecen igual)."), (8, 10, "Atacan a la criatura más próxima durante 1d10 turnos.")]))
+        T.append(dict(name="Familiares (Encontrar familiar)", formula="1d8", src="Caja Roja, cap. 5 (Encontrar familiar)",
+            desc="Familiar que encuentra el mago y poder sensorial que le concede mientras esté con él. El Narrador puede sustituir los animales por otros más típicos de la zona. Si no encuentra ninguno, no podrá repetir el conjuro hasta pasado un año.",
+            rows=[(1, 1, "Gato: visión nocturna 10 metros."), (2, 2, "Cuervo: +1 punto de inteligencia."), (3, 3, "Rata: +1 a las tiradas de salvación."), (4, 4, "Búho: +1 punto de sabiduría."),
+                  (5, 5, "Sapo: +1 punto de golpe."), (6, 7, "Comadreja: +1 a las tiradas de sorpresa e iniciativa."), (8, 8, "Nada: ningún familiar disponible.")]))
         T.append(dict(name="Puño golpeador de Fistan", formula="1d20", src="Caja Roja, cap. 5 (Puño golpeador de Fistan)",
             desc="Daño del golpe de la mano fantasmal cada asalto (siempre impacta).",
             rows=[(1, 9, "1d6"), (10, 15, "2d6"), (16, 19, "3d6 + aturdimiento durante 1 asalto"), (20, 20, "4d6 + aturdimiento durante 3 asaltos")]))

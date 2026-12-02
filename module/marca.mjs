@@ -34,7 +34,7 @@ Hooks.once("init", () => {
   game.settings.register(ID, "initMode", { name: "MARCA.Settings.initMode.name", hint: "MARCA.Settings.initMode.hint", scope: "world", config: true, type: String,
     default: MARCA.variants[game.settings.get(ID, "variant")]?.engine === "osr" ? "side" : "individual",
     choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
-  flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
+  flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("spellTables"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
   flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
   game.settings.register(ID, "wanderingEvery", { name: "MARCA.Settings.wanderingEvery.name", hint: "MARCA.Settings.wanderingEvery.hint", scope: "world", config: true, type: Number, default: 0 });
   game.settings.register(ID, "lastVersion", { scope: "world", config: false, type: String, default: "" });

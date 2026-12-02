@@ -81,6 +81,7 @@ export function registerChatHooks() {
         b.disabled = true;
         return actor.update({ "system.hp.value": Number(b.dataset.hp) });
       }
+      if (mode === "table") return (await fromUuid(b.dataset.uuid))?.draw();
       const list = await resolveTargets(msg, mode);
       if (!list.length) return ui.notifications.warn(L("MARCA.Chat.NoTargets"));
       for (const t of list) {

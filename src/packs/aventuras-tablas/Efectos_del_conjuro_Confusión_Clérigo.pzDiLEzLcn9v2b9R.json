@@ -1,0 +1,89 @@
+{
+ "_id": "pzDiLEzLcn9v2b9R",
+ "name": "Efectos del conjuro Confusión (Clérigo)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Reacción de las criaturas afectadas por el conjuro de clérigo. Se repite al terminar la duración si fallan una nueva tirada de salvación.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "nbuag1xXUp7zMZpl",
+   "type": "text",
+   "name": "Salen corriendo en cualquier dirección durante 1d10 turnos.",
+   "text": "Salen corriendo en cualquier dirección durante 1d10 turnos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    1,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pzDiLEzLcn9v2b9R.nbuag1xXUp7zMZpl"
+  },
+  {
+   "_id": "BLe18Jx1mZgbMasa",
+   "type": "text",
+   "name": "Permanecen quietas durante 1d10 turnos (aunque se les ataque permanecen igual).",
+   "text": "Permanecen quietas durante 1d10 turnos (aunque se les ataque permanecen igual).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 4,
+   "range": [
+    4,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pzDiLEzLcn9v2b9R.BLe18Jx1mZgbMasa"
+  },
+  {
+   "_id": "lATaZGQhkKqtQfD6",
+   "type": "text",
+   "name": "Atacan a la criatura más próxima durante 1d10 turnos.",
+   "text": "Atacan a la criatura más próxima durante 1d10 turnos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    8,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!pzDiLEzLcn9v2b9R.lATaZGQhkKqtQfD6"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!pzDiLEzLcn9v2b9R"
+}

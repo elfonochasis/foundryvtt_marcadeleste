@@ -103,11 +103,11 @@ export class ArmorData extends foundry.abstract.TypeDataModel {
 export class SpellData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return { ...base(), level: int(1, { min: 0, max: 9 }), school: str(), castingTime: str(), range: str(), duration: str(), save: str(),
-      type: str("arcane"), classes: str(), formula: str(), prepared: int(0, { min: 0 }), used: int(0, { min: 0 }) };
+      type: str("arcane"), classes: str(), formula: str(), table: str(), prepared: int(0, { min: 0 }), used: int(0, { min: 0 }) };
   }
 }
 export class FeatureData extends foundry.abstract.TypeDataModel {
-  static defineSchema() { return { ...base(), source: str(), level: int(1, { min: 1 }),
+  static defineSchema() { return { ...base(), source: str(), table: str(), level: int(1, { min: 1 }),
     uses: new f.SchemaField({ value: int(0, { min: 0 }), max: int(0, { min: 0 }), per: str(""), auto: new f.BooleanField() }) }; }
 }
 export class ClassData extends foundry.abstract.TypeDataModel {

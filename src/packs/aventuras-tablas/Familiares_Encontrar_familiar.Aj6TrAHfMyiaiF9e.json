@@ -1,0 +1,177 @@
+{
+ "_id": "Aj6TrAHfMyiaiF9e",
+ "name": "Familiares (Encontrar familiar)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Familiar que encuentra el mago y poder sensorial que le concede mientras esté con él. El Narrador puede sustituir los animales por otros más típicos de la zona. Si no encuentra ninguno, no podrá repetir el conjuro hasta pasado un año.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "nahhFDDn9ZQADqfV",
+   "type": "text",
+   "name": "Gato: visión nocturna 10 metros.",
+   "text": "Gato: visión nocturna 10 metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Aj6TrAHfMyiaiF9e.nahhFDDn9ZQADqfV"
+  },
+  {
+   "_id": "Rhb1Rs0oWBGFfN1K",
+   "type": "text",
+   "name": "Cuervo: +1 punto de inteligencia.",
+   "text": "Cuervo: +1 punto de inteligencia.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Aj6TrAHfMyiaiF9e.Rhb1Rs0oWBGFfN1K"
+  },
+  {
+   "_id": "xOxrJ7NmM0DMvabU",
+   "type": "text",
+   "name": "Rata: +1 a las tiradas de salvación.",
+   "text": "Rata: +1 a las tiradas de salvación.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Aj6TrAHfMyiaiF9e.xOxrJ7NmM0DMvabU"
+  },
+  {
+   "_id": "FGFg1o2JPSa3a7cC",
+   "type": "text",
+   "name": "Búho: +1 punto de sabiduría.",
+   "text": "Búho: +1 punto de sabiduría.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Aj6TrAHfMyiaiF9e.FGFg1o2JPSa3a7cC"
+  },
+  {
+   "_id": "SjduGV13Ehw4R6iC",
+   "type": "text",
+   "name": "Sapo: +1 punto de golpe.",
+   "text": "Sapo: +1 punto de golpe.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Aj6TrAHfMyiaiF9e.SjduGV13Ehw4R6iC"
+  },
+  {
+   "_id": "vk5IjdyLurP8VvHD",
+   "type": "text",
+   "name": "Comadreja: +1 a las tiradas de sorpresa e iniciativa.",
+   "text": "Comadreja: +1 a las tiradas de sorpresa e iniciativa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    6,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Aj6TrAHfMyiaiF9e.vk5IjdyLurP8VvHD"
+  },
+  {
+   "_id": "ba9I5i8IisWjZHnu",
+   "type": "text",
+   "name": "Nada: ningún familiar disponible.",
+   "text": "Nada: ningún familiar disponible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Aj6TrAHfMyiaiF9e.ba9I5i8IisWjZHnu"
+  }
+ ],
+ "formula": "1d8",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Aj6TrAHfMyiaiF9e"
+}

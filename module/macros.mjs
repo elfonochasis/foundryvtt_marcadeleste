@@ -1,6 +1,7 @@
 import { rowFor, askNumber, extraMod } from "./rules.mjs";
 import { currentTargets } from "./damage.mjs";
 import { usesUpdate } from "./uses.mjs";
+import { turnUndead, isTurnFeature, tableButton } from "./spelltables.mjs";
 import { restHealFormula, startingMoney } from "./manual.mjs";
 const opt = k => game.settings.get("marca-del-este", k);
 const E = () => CONFIG.MARCA.engine;
@@ -14,6 +15,7 @@ export const rollSave = (a, k) => E().rollSave(a, k);
 export const rollAttack = (a, i, o) => E().rollAttack(a, i, o);
 export const rollDamage = (a, i) => E().rollDamage(a, i);
 
+export { turnUndead };
 export async function castSpell(actor, item) {
   const s = item.system;
   if (s.level > 0 && s.used >= s.prepared) return ui.notifications.warn(game.i18n.format("MARCA.NotPrepared", { name: item.name }));
@@ -28,6 +30,7 @@ export async function castSpell(actor, item) {
     if (/cura|sana|restaur/i.test(item.name)) { const hb = healButton(r.total); if (hb) buttons.push(hb); } else buttons.push(...damageButtons(r.total));
   }
   if (sv) buttons.push(sv);
+  const tb = await tableButton(item); if (tb) buttons.push(tb);
   return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows, body: s.description, buttons, targets: currentTargets() });
 }
 /** Concede PX; avisa si ya puede subir de nivel */
@@ -52,13 +55,15 @@ export async function refreshUses(actor) {
   return ups.length;
 }
 export async function useFeature(actor, item) {
+  if (opt("spellTables") && isTurnFeature(item)) return turnUndead(actor, item);
   const u = item.system.uses;
   if (u.max > 0) {
     if (u.value <= 0) return ui.notifications.warn(game.i18n.format("MARCA.NoUses", { name: item.name }));
     await item.update({ "system.uses.value": u.value - 1 });
   }
   return card({ actor, item, title: item.name.replace(/\s*\([^)]*\)\s*$/, "") || item.name, subtitle: item.system.source || L("MARCA.Features"), icon: ICONS.note,
-    rows: u.max > 0 ? [[L("MARCA.UsesLeft"), `${u.value - 1} / ${u.max} ${L(u.per === "encounter" ? "MARCA.PerEncounter" : "MARCA.PerDay")}`]] : [], body: item.system.description });
+    rows: u.max > 0 ? [[L("MARCA.UsesLeft"), `${u.value - 1} / ${u.max} ${L(u.per === "encounter" ? "MARCA.PerEncounter" : "MARCA.PerDay")}`]] : [], body: item.system.description,
+    buttons: [await tableButton(item)].filter(Boolean) });
 }
 /** Recupera conjuros, usos de rasgos y (opcionalmente) PG. `heal`: fórmula de PG recuperados o vacío. */
 export async function applyRest(actor, { heal = "" } = {}) {
