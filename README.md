@@ -1,77 +1,196 @@
-# La Marca del Este para FoundryVTT (v13 y v14)
-Instalación: copia esta carpeta en `Data/systems/marca-del-este`, reinicia Foundry y crea un mundo.
-Elige el juego en Configuración → Ajustes del juego → "Juego / Variante de reglas" (requiere recargar).
-Las reglas por variante están en `module/config.mjs` (marcadas con TODO donde hay que verificar contra el manual).
+# La Marca del Este para FoundryVTT
 
-## Créditos de iconos
-Los iconos de objetos, conjuros, clases y de la interfaz proceden de [game-icons.net](https://game-icons.net) (licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); autores en `icons/gi/CREDITS.md`).
-Se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/icons>` y el mapa de `tools/icon_map.py`.
+Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del Este** en sus dos ediciones jugables:
 
+| Juego | Motor | Resumen |
+|---|---|---|
+| **Aventuras en la Marca del Este** (Caja Roja) | `osr` | CA descendente (base 9) o ascendente, THAC0, 5 tiradas de salvación, tiradas bajo característica, turnos de exploración de 10 minutos. |
+| **Crónicas de la Marca** | `d20` | CA 10, bono de ataque, salvaciones y pruebas contra ND (12 CP / 18 CS + GD), categorías primarias y secundarias, carga en VE/LC, rondas de 1 minuto. |
 
-## Desarrollo (v0.9)
-- `npm test` (Node 22) ejecuta las pruebas de reglas, estados de combate, compendios e idioma sin necesidad de Foundry (`tests/harness.mjs` simula lo mínimo del VTT).
-- **Todo el contenido sale de los dos PDF** y se regenera con scripts (PyMuPDF; ejecútalos con `python3 -I`):
-  - conjuros: `tools/spells_from_pdf.py caja_roja.pdf Cronicasdelamarca.pdf` → `tools/data/`;
-  - clases y progresiones: `tools/classes_aventuras_pdf.py`, `tools/classes_from_pdf.py` (Crónicas), `tools/species_data.py` (especies);
-  - equipo, armas, armaduras y transporte: `tools/equipment_data.py`; objetos mágicos: `tools/magic_data.py`;
-  - bestiarios: `tools/bestiary_aventuras_pdf.py` y `tools/bestiary_cronicas_pdf.py` extraen las fichas; `tools/bestiary_aventuras.py` / `tools/bestiary_cronicas.py` añaden las tablas en columnas (dragones, elementales, gigantes, gólems…);
-  - tablas aleatorias (RollTables): `tools/tables_data.py`, más las tablas de objetos mágicos enlazadas al compendio.
-- Los compendios se regeneran con `python3 tools/generate_packs.py` y se compilan con `node tools/build_packs.mjs` (requiere `@foundryvtt/foundryvtt-cli`). Después hay que copiar `tools/packs-manifest.json` al campo `packs` de `system.json`.
-- Aislamiento entre juegos: los compendios `aventuras-*`/`cronicas-*` (incluidas las tablas) solo se muestran en el juego correspondiente.
+*Clásicos de la Marca* y *La Marca Estelar* están en el código pero ocultos hasta que se desarrollen. Toda la interfaz está en español y cada juego queda aislado del otro (hojas, reglas y compendios).
 
-## v0.10
-- Compendios `*-rasgos`: habilidades de clase (ambos manuales) y rasgos de especie (Crónicas). Al asignar una clase o especie a un personaje se crean como objetos "Rasgo" agrupados por origen; al quitarla se retiran. Desde la pestaña Habilidades se envían al chat (clic en el nombre o en el icono de comentario).
-- Clásicos de la Marca y La Marca Estelar quedan ocultos del selector de juego hasta que se desarrollen (`hidden: true` en `module/config.mjs`).
-- Los rasgos se conceden todos al asignar la clase; el nivel en que se obtienen figura en el texto de cada uno.
+> **Criterio de diseño:** solo se automatiza lo que aparece en los manuales. No hay reglas inventadas, y cada automatismo se puede desactivar en los ajustes (ver [Ajustes](#ajustes)).
 
-## v0.11 — subida de nivel y rasgos
-- Cada rasgo tiene un nivel de obtención (`system.level`, según el texto del manual). Al asignar una clase solo se conceden los del nivel actual; **Subir de nivel** concede los nuevos y los anuncia en el chat. El botón «Actualizar rasgos» (pestaña Habilidades) concede los que falten (personajes antiguos o cambios de nivel manuales).
-- La segunda clase (Crónicas) usa la mitad del nivel del personaje.
+![Ficha de personaje, pestaña Combate](docs/img/combat.png)
 
-## v0.15 – Calidad de vida (1.ª tanda)
-- **Usos limitados** en rasgos (por día / por encuentro): Imposición de manos, Furia desatada, Forma animal, Hechizar persona, etc. se configuran solos según el nivel y se pueden editar en el rasgo.
-- **Descansar** recupera conjuros, usos diarios y PG (fórmula configurable); los usos «por encuentro» se recuperan al terminar el combate.
-- **Chat**: botones de aplicar daño / mitad / atenuado / curación a los tokens seleccionados o marcados, con **Deshacer**; los conjuros con salvación añaden un botón de tirada para los objetivos.
-- **Modificadores guardados** del personaje (pestaña Combate), p. ej. «+2 contra veneno», que aparecen como casillas al tirar.
-- **Inventario**: búsqueda, favoritos (aparecen primero), contenedores (mochilas) y dividir pilas; pagar ya devuelve el cambio automáticamente.
-- **Experiencia**: botón «Ganar experiencia» y aviso cuando el personaje puede subir de nivel.
-- **Asistente de creación** (varita en la cabecera de la ficha): tira características (Aventuras: 3d6 por orden o 4d6 opcional; Crónicas: 3d6 ×6 con asignación sugerida o libre), elige clase y especie, PG iniciales y dinero inicial según el manual.
-- **Herramientas del Director** (botón en el directorio de Actores o `game.marca.toolkit()`): hoja de grupo (PG, CA, PX, oro), reparto de PX y botín, descanso del grupo, exploración por turnos (Aventuras: 10 min, antorcha 6 turnos, farol 24; Crónicas: 1 min, antorcha 60, farol 240; recordatorio opcional de monstruos errantes), tiradas de grupo y tablas aleatorias del juego.
-- **Monstruos**: al colocar un token sin vincular se tiran sus PG y se numeran los duplicados (opción en ajustes).
-- **Iniciativa** individual o por bandos (ajuste); **ayudantes** (casilla en la ficha de monstruo: lealtad, sueldo, patrón); **tiradas de grupo** con tabla resumen y modo secreto; token por defecto con barra de PG y visión nocturna de 20 m con Infravisión.
+> Las capturas de este documento son renderizados de las plantillas y estilos reales del sistema con datos de ejemplo; el aspecto dentro de Foundry puede variar ligeramente según el tema y la versión.
 
-- **Generadores**: «Tirar y crear objetos» crea en un personaje (o en el mundo) los objetos que salgan: pociones, varitas, objetos maravillosos del compendio y gemas, joyas y arte con su valor.
+## Índice
+1. [Instalación](#instalación)
+2. [Primeros pasos](#primeros-pasos)
+3. [La ficha de personaje](#la-ficha-de-personaje)
+4. [Combate](#combate)
+5. [Conjuros y tablas](#conjuros-y-tablas)
+6. [Rasgos, usos y descanso](#rasgos-usos-y-descanso)
+7. [Equipo, contenedores y dinero](#equipo-contenedores-y-dinero)
+8. [Monstruos, ayudantes, compañeros y monturas](#monstruos-ayudantes-compañeros-y-monturas)
+9. [Tokens](#tokens)
+10. [Herramientas del Director](#herramientas-del-director)
+11. [Diario del personaje](#diario-del-personaje)
+12. [Compendios](#compendios)
+13. [Ajustes](#ajustes)
+14. [Reglas no incluidas](#reglas-no-incluidas)
+15. [Desarrollo y publicación](#desarrollo-y-publicación)
+16. [Créditos](#créditos)
 
-- **Memorización**: arrastra un conjuro de tu libro a su nivel para memorizarlo (respeta las ranuras); «+» y «−» siguen disponibles.
-- **Crónicas**: maniobras *Desarmar* (ataque contra CA 18 + DG) y *Presa* (CA 18/12 + BA, ±2 por tamaño) en la pestaña Combate; tirada de **Concentración** (INT/SAB) en Conjuros; los conjuros con duración «concentración» lo indican en su tarjeta.
-- **Reacción del encuentro** (Herramientas del Director): una sola tirada de 2d6 para todos los monstruos seleccionados (Aventuras: tabla de reacción; Crónicas: 6-12 = persiguen).
-- **Compañeros y monturas**: la ficha de monstruo permite marcar ayudante, compañero animal o montura (lealtad, sueldo, dueño).
-- **Diario del personaje** en la pestaña de biografía: entradas con fecha del mundo, título, etiquetas y búsqueda.
+## Instalación
+En Foundry: **Sistemas de juego → Instalar sistema → URL del manifest**:
 
-**Revisado en los manuales y no aplicable** (no existe regla, así que no se ha añadido): conjuros a nivel superior, conjuros rituales, tabla de críticos, flanqueo como regla propia (solo el +1 de la tabla de circunstancias de Crónicas, ya incluido), maniobras en Aventuras, recarga diaria o lunar de objetos (las varitas y bastones tienen cargas, 50 al crearse o 5d10 al encontrarlos, y recargarlas queda a discreción del Narrador).
+```
+https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json
+```
 
-- **Iconos por defecto** distintos según el actor: héroe, monstruo, ayudante, compañero animal y montura (cambian al cambiar la función si no has puesto uno propio).
-- **Tokens**: los que usan el icono por defecto llevan un anillo de color (héroe, monstruo, ayudante, compañero, montura) y, al colocarlos, su tamaño sigue al de la criatura (Grande 2×2, Enorme 3×3, Pequeño algo menor).
-- **Daño al objetivo**: al tirar el daño de un arma con un objetivo marcado se descuenta de sus PG (si el ataque no ha fallado) y las tarjetas de ataque, daño y conjuro indican el objetivo. «Aplicar daño» usa los objetivos de la tarjeta, luego los marcados y, por último, los seleccionados sin contar al atacante. Si el jugador no es propietario del objetivo, lo aplica el Director conectado.
-- **Mayús + clic** en una tirada (salvación, daño, conjuro, objeto) pide un modificador adicional.
-- **Equipo**: cada objeto se despliega para ver su descripción sin editarlo. Los contenedores muestran su contenido sangrado, con el número de objetos y su carga; se arrastra un objeto sobre un contenedor para guardarlo, hay un botón para sacarlo, no se admiten ciclos y al borrar el contenedor su contenido queda suelto.
-- **Bandos e iniciativa**: cada combatiente tiene un bando (Aventureros, Enemigos u Otros) visible como etiqueta en el rastreador; un clic la cambia. Por defecto, héroes, ayudantes, compañeros y monturas van con los aventureros y el resto según la disposición del token. Las Herramientas del Director asignan los tokens seleccionados a un bando. En modo «por bandos» se tira una vez por bando (1d6 en Aventuras, 1d10 en Crónicas), el resultado se explica en el chat y se conserva durante el asalto.
-- **Tokens**: iconos SVG con tamaño explícito, para que se vean centrados.
-- **Tablas de conjuros y rasgos**: los conjuros con tabla en el manual (Confusión, Encontrar familiar, Rayos multicolores, Reencarnación de Usher, Puño golpeador de Fistan, Enjambre, Rociada prismática, Quitar maldición…) muestran en su tarjeta un botón «Tirar en la tabla» que lanza la tirada en el chat; un campo «Tabla asociada» permite enlazar cualquier otra. **Expulsar muertos vivientes** se resuelve con la regla de cada manual: Aventuras usa la tabla de la Caja Roja (nivel del clérigo × DG, 2d6 y 2d6 de DG afectados; el paladín cuenta como clérigo de dos niveles menos) y Crónicas la tirada de SAB contra ND 12 + DG, 1d12 + CAR criaturas y destrucción si se supera en 5 niveles los DG. Se desactiva con «Tablas de conjuros y rasgos».
+Crea un mundo con este sistema. Al entrar por primera vez, el Director elige el juego en **Configuración → Ajustes del juego → Juego / Variante de reglas** (requiere recargar). Cada commit en `main` genera una versión nueva; Foundry avisa de la actualización y el Director recibe un resumen de cambios (desactivable).
 
-### Criterio y ajustes
-Solo se automatizan reglas que aparecen en los manuales (curación natural 1d4 PG/día en Aventuras y 1 PG + CON en Crónicas, dinero inicial, iniciativa por bandos en Aventuras, infravisión, duración de luces, VE de contenedores en Crónicas…). Las comodidades (botones de chat, favoritos, numeración de monstruos…) no cambian reglas. Todo se puede desactivar en *Ajustes del sistema*: rasgos automáticos, usos limitados, curación al descansar, botones de chat, límite de memorización, avisos, PG aleatorios, numeración, ajustes de token, infravisión, iniciativa y recordatorio de errantes.
+## Primeros pasos
+1. **Crea un Actor** de tipo personaje. Pulsa la **varita** de la cabecera para abrir el **asistente de creación**: tira características (Aventuras: 3d6 por orden o 4d6 opcional; Crónicas: 3d6 ×6 con asignación sugerida o libre), elige clase y especie, calcula los PG iniciales y el dinero inicial según el manual.
+2. **Clase y especie** se asignan arrastrándolas a las ranuras de la cabecera o con *Elegir*. Se crean automáticamente los **rasgos** del nivel actual; al **subir de nivel** se añaden los nuevos y se anuncian en el chat. La segunda clase (Crónicas) usa la mitad del nivel.
+3. **Arrastra** armas, armaduras, equipo y conjuros desde los compendios. Los conjuros se memorizan arrastrándolos a su nivel.
+4. Para jugar, el Director coloca tokens y usa las [herramientas del Director](#herramientas-del-director).
 
-## Publicación (GitHub Actions)
-Cada commit en `main` lanza `.github/workflows/release.yml`: compila los compendios (`src/packs` → `packs/`), pasa los tests, fija en `system.json` la versión `MAYOR.MENOR.<nº de commits>` y las URLs `manifest`/`download`, y crea una release `vX.Y.Z` con `marca-del-este.zip` y `system.json`.
-- **Manifest para instalar en Foundry:** `https://github.com/<usuario>/<repo>/releases/latest/download/system.json`
-- Para subir el MAYOR.MENOR, cambia `version` en `system.json` (p. ej. `0.12.0`). El patch lo calcula la acción.
-- Un commit con `[skip release]` en el mensaje no genera release.
-- Desarrollo local: `npm install && npm run build:packs && npm test`. Los fuentes de los compendios se regeneran con `tools/generate_packs.py` (necesita los PDF).
+## La ficha de personaje
+Hoja con aspecto de papel y seis pestañas: **Ficha** (características, salvaciones y datos derivados), **Combate**, **Equipo**, **Conjuros** (solo los juegos con magia), **Rasgos** y **Biografía**.
 
-## v0.13 — opciones de juego
-- **CA ascendente (solo Aventuras):** Ajustes del sistema → «Clase de armadura». En ascendente la ficha muestra la CA entre corchetes del manual (19 − CA) y el BA en lugar del THAC0; las reglas no cambian.
-- **Ataque con arma (ambos juegos):** «Solo ataque», «Ataque y daño solo si se supera la tirada» o «Ataque y daño siempre». Con «solo si se supera», sin objetivo seleccionado no se sabe si impacta y se avisa para tirar el daño aparte.
+- **Cabecera:** retrato, clase y especie, nivel, barras de PX y PG, CA, iniciativa y movimiento. Aviso de «Subir de nivel» cuando los PX alcanzan el siguiente nivel (desactivable).
+- **Aventuras:** característica → tirada bajo el valor; 5 salvaciones calculadas desde la clase (editables); THAC0 o BA (CA descendente/ascendente, ajuste).
+- **Crónicas:** característica → d20 + modificador + nivel + especie contra ND; casilla CP por característica, bonos de especie, botón de salvación por característica, resumen de BA, LC y VE.
+- **Modificadores guardados** (pestaña Combate): situaciones del tipo «+2 contra veneno» que aparecen como casillas al tirar.
+- **Mayús + clic** en cualquier tirada (salvación, ataque, daño, conjuro, objeto) pide un modificador adicional.
+- **Estados** (ciego, aturdido, postrado, invisible…) como iconos conmutables sobre la ficha y el token.
 
-## v0.14 — clases y especies propias
-Las hojas de clase y especie permiten definir todo: dados de golpe, requisitos, restricciones, tabla de progresión (añadir/quitar niveles, PX, BA/THAC0, salvaciones, conjuros por día), rasgos y habilidades con su nivel y descripción (se entregan al personaje al alcanzar el nivel), bonos situacionales y, en especies, modificadores de característica, tamaño, movimiento, idiomas y CA sin armadura. Las clases y especies del compendio llevan sus rasgos dentro, así que una copia editada es autosuficiente. En Aventuras las razas son clases; las especies se usan en Crónicas.
+## Combate
+- **Ataque y daño** desde las armas de la ficha. Ajuste «Ataque con arma»: solo ataque; ataque y daño solo si se supera la tirada; ataque y daño siempre. Críticos y pifias (20/1 naturales) como regla opcional.
+- **Objetivo:** al marcar un objetivo, las tarjetas de ataque, daño y conjuro indican contra quién se tira y si impacta. Con **Daño automático al objetivo** el daño se descuenta directamente de sus PG (si lo aplica un jugador que no es propietario, lo hace el Director conectado).
+- **Botones en el chat:** aplicar daño, mitad, daño atenuado, curación y **Deshacer**. Los conjuros con salvación añaden un botón de tirada para los objetivos. Los botones actúan sobre el objetivo de la tarjeta, luego sobre los objetivos marcados y por último sobre los tokens seleccionados (nunca sobre el atacante).
+- **Iniciativa:**
+  - *Por bandos*: una tirada por bando (Aventuras 1d6, Crónicas 1d10); el más alto actúa primero. Es el modo por defecto en Aventuras.
+  - *Individual*: tirada de cada combatiente. Por defecto en Crónicas.
+  - Cada combatiente pertenece a un bando (**Aventureros, Enemigos, Otros**), visible como etiqueta de color en el rastreador; un clic la cambia. Héroes, ayudantes, compañeros y monturas van con los aventureros; el resto, según la disposición del token. En las Herramientas del Director se asignan los tokens seleccionados.
+- **Moral automática** (opcional): tira la moral del bando enemigo cuando cae el primero y cuando queda reducido a la mitad.
+- **Crónicas:** maniobras *Desarmar* (ataque contra CA 18 + DG) y *Presa* (CA 18/12 + BA, ±2 por tamaño) en la pestaña Combate.
+- **Reacción del encuentro:** una sola tirada de 2d6 para todos los monstruos seleccionados (tabla de reacción en Aventuras; en Crónicas, 6–12 = persiguen).
+
+## Conjuros y tablas
+![Pestaña Conjuros](docs/img/spells.png)
+
+- **Memorización:** arrastra el conjuro del libro a su nivel; los puntos (●) indican los memorizados y gastados. Respeta las ranuras por día calculadas desde la clase (límite desactivable).
+- **Lanzar** gasta un uso y publica una tarjeta con alcance, duración, descripción, botón de daño/curación si la fórmula lo permite y botón de salvación para los objetivos.
+- **Concentración (Crónicas):** tirada de INT/SAB en la pestaña Conjuros y recordatorio en los conjuros de duración «concentración».
+- **Descansar** recupera conjuros, usos diarios y PG.
+
+### Tablas de conjuros y rasgos
+Los conjuros que remiten a una tabla del manual muestran en su tarjeta un botón **«Tirar en la tabla»** que hace la tirada en el chat:
+
+| Aventuras | Crónicas |
+|---|---|
+| Confusión (clérigo), Encontrar familiar, Rayos multicolores, Reencarnación de Usher, Puño golpeador de Fistan, Quitar maldición | Confusión, Enjambre, Encontrar familiar, Rociada prismática, Quitar maldición |
+
+En la hoja de cualquier conjuro o rasgo, el campo **Tabla asociada** admite el nombre o el UUID de otra tabla para enlazar las tuyas.
+
+![Tarjetas de chat](docs/img/chat.png)
+
+### Expulsar muertos vivientes
+El rasgo del clérigo y el del paladín se resuelve con la regla de cada manual:
+
+- **Aventuras (Caja Roja):** eliges los DG de los muertos (1–9 o *Infernal*) y se consulta la **tabla de expulsar muertos vivientes** según el nivel del clérigo (el paladín cuenta como clérigo de dos niveles menos, desde el nivel 3). Una cifra se debe igualar o superar con 2d6; **T** es éxito automático; **D** destruye; **–** significa que no tiene poder sobre ellos. Si funciona, otro 2d6 indica los DG afectados.
+- **Crónicas:** prueba de SAB contra ND 12 + DG del grupo; afecta a 1d12 + CAR criaturas; si el nivel supera en 5 los DG las destruye (máximo posible, 12 + CAR, si los supera en 10). Con un fallo no se puede reintentar con ese grupo en 24 horas.
+
+Consume un uso del rasgo si tiene límite. Se desactiva con el ajuste **Tablas de conjuros y rasgos**.
+
+## Rasgos, usos y descanso
+- **Rasgos** de clase y de especie (Crónicas) como objetos agrupados por origen, con su nivel de obtención. Se retiran al quitar la clase o la especie. «Conceder rasgos automáticamente» se puede desactivar y sincronizar a mano.
+- **Usos limitados** por día o por encuentro (Imposición de manos, Furia desatada, Forma animal, Hechizar persona, Expulsar muertos vivientes…): se configuran solos según el nivel, se editan en el rasgo y se gastan al usarlo desde la ficha.
+- **Descansar** restaura conjuros, usos diarios y PG con la curación natural del manual (Aventuras 1d4 por día; Crónicas 1 PG + CON). Los usos «por encuentro» se recuperan al terminar el combate.
+
+## Equipo, contenedores y dinero
+- Búsqueda, **favoritos** (aparecen primero) y **dividir pilas**.
+- Cada objeto se **despliega** para leer su descripción sin abrirlo.
+- **Contenedores** (mochilas, bolsas): su contenido se muestra sangrado con el número de objetos y su carga. Arrastra un objeto sobre un contenedor para guardarlo; al borrar el contenedor, el contenido sale al inventario.
+- **Dinero** por monedas del juego; pagar devuelve el cambio automáticamente.
+- **Carga:** Aventuras en kg y Crónicas en VE/LC, con el movimiento ajustado por la carga.
+- **Experiencia:** botón «Ganar experiencia» .
+- **Generadores:** «Tirar y crear objetos» crea en un personaje (o en el mundo) los objetos que salgan: pociones, varitas, objetos maravillosos del compendio, gemas, joyas y arte con su valor.
+
+## Monstruos, ayudantes, compañeros y monturas
+La ficha de monstruo es una ficha ligera con ataques, salvaciones, moral, tesoro y habilidades. Una **función** (monstruo, ayudante/mercenario, compañero animal, montura) define su icono por defecto, su bando y los datos propios: lealtad, sueldo y patrón. Tirada de **lealtad** desde la ficha.
+
+## Tokens
+- Al colocar un monstruo sin vincular se **tiran sus PG** y se **numeran los duplicados**.
+- Ajustes por defecto: barra de PG, disposición y nombre visible.
+- Los tokens con **icono por defecto** llevan un **anillo de color** según su función (héroe, monstruo, ayudante, compañero, montura) y su **tamaño** sigue al de la criatura (Grande 2×2, Enorme 3×3…).
+- **Infravisión:** los tokens con el rasgo ven en la oscuridad con el alcance del manual (30 m en Aventuras; 18 m en Crónicas).
+
+## Herramientas del Director
+Botón en el directorio de Actores o `game.marca.toolkit()` en una macro.
+
+![Herramientas del Director](docs/img/toolkit.png)
+
+- **Grupo:** PG, CA, PX y oro de los personajes; repartir PX y botín; **descansar a todos**.
+- **Bandos:** asigna los tokens seleccionados a Aventureros, Enemigos u Otros.
+- **Exploración:** contador de turnos (10 min en Aventuras, 1 min en Crónicas), antorcha (6 turnos) y linterna (24), avance por turno o por hora y recordatorio de monstruos errantes configurable.
+- **Tiradas de grupo** (características y salvaciones) con tabla resumen y modo secreto.
+- **Reacción del encuentro** para todos los monstruos seleccionados.
+- **Generadores:** tira en cualquier tabla y, si quieres, crea los objetos que salgan.
+
+## Diario del personaje
+En la pestaña de biografía: entradas por sesión con **fecha del mundo**, título, **etiquetas** y búsqueda.
+
+## Compendios
+Todo el contenido se genera a partir de los manuales; cada juego solo ve los suyos.
+
+| Contenido | Aventuras | Crónicas |
+|---|---|---|
+| Conjuros | 439 | 459 |
+| Clases | 17 | 13 |
+| Especies | — | 8 |
+| Rasgos | 73 | 134 |
+| Bestiario | 125 | 114 |
+| Armas | 34 | 38 |
+| Armaduras | 9 | 27 |
+| Equipo | 47 | 49 |
+| Transporte | 22 | 37 |
+| Objetos mágicos | 81 | 80 |
+| Tablas aleatorias | 28 | 33 |
+
+Las tablas incluyen objetos mágicos aleatorios (que enlazan con el compendio), gemas, joyas y objetos de arte, reacción de los monstruos, perder la dirección según el terreno, viento en el mar, maldiciones, dinero inicial y composición del tesoro (Crónicas) y las de conjuros descritas arriba.
+
+## Ajustes
+Todos los automatismos son opcionales (Configuración → Ajustes del juego → La Marca del Este).
+
+| Ajuste | Qué hace |
+|---|---|
+| Juego / Variante de reglas | Elige Aventuras o Crónicas (recarga). |
+| Crónicas: ND fijo (15 + GD) | Regla opcional: ND = 15 + GD, ±3 según característica primaria o secundaria. |
+| Críticos y pifias | 20 natural impacta siempre; 1 natural falla siempre. |
+| Moral automática de monstruos | Tira moral al caer el primero y al quedar la mitad. |
+| Clase de armadura (Aventuras) | Descendente (THAC0) o ascendente (BA); solo cambia la presentación. |
+| Ataque con arma | Solo ataque / ataque y daño si se supera / siempre. |
+| PG aleatorios de monstruos | Tira los DG al colocar un monstruo. |
+| Iniciativa | Por bandos o individual. |
+| Conceder rasgos automáticamente | Crea los rasgos al elegir clase/especie y subir de nivel. |
+| Usos limitados de rasgos | Usos por día o encuentro. |
+| Curación al descansar | Propone la curación natural del manual. |
+| Botones en las tarjetas de chat | Daño, mitad, curación, deshacer y salvación. |
+| Daño automático al objetivo | Descuenta el daño de los PG del objetivo marcado. |
+| Límite de conjuros memorizados | Impide superar las ranuras. |
+| Tablas de conjuros y rasgos | Botón de tabla y expulsión de muertos vivientes. |
+| Aviso de subida de nivel | Avisa al alcanzar los PX del siguiente nivel. |
+| Resumen de cambios al actualizar | Susurro al Director con las novedades. |
+| Numerar monstruos duplicados | Añade un número a cada token repetido. |
+| Ajustes de token por defecto | Barra de PG, disposición, nombre, anillo y tamaño. |
+| Infravisión en los tokens | Visión en la oscuridad según el rasgo. |
+| Recordatorio de monstruos errantes | Cada cuántos turnos recuerda tirar (0 = nunca). |
+
+## Reglas no incluidas
+Revisados los manuales, no existe regla para: conjuros a nivel superior, conjuros rituales, tabla de críticos, recarga de objetos mágicos por día o fase lunar ni flanqueo como regla propia (solo el +1 de la tabla de circunstancias). Por eso no se han añadido. La traducción al inglés no está hecha.
+
+## Desarrollo y publicación
+- `npm install && npm run build:packs && npm test` (Node 22). Las pruebas (`tests/`) simulan lo mínimo de Foundry con `tests/harness.mjs` y cubren reglas, usos, maniobras, botones de chat, estados, compendios, idioma y tablas de conjuros.
+- **Los compendios salen de los dos PDF** y se regeneran con `python3 tools/generate_packs.py` (PyMuPDF; ejecuta los scripts con `python3 -I`). Fuentes: `tools/spells_from_pdf.py`, `classes_aventuras_pdf.py`, `classes_from_pdf.py`, `species_data.py`, `equipment_data.py`, `magic_data.py`, `bestiary_*`, `tables_data.py`. Los JSON resultantes viven en `src/packs/` y se compilan con `@foundryvtt/foundryvtt-cli`.
+- **Publicación:** cada commit en `main` (salvo cambios solo de `README.md` o `docs/`) lanza `.github/workflows/release.yml`: compila los compendios, pasa los tests, fija la versión `MAYOR.MENOR.<nº de commits>` en `system.json` y publica la release con el manifest. Para subir MAYOR.MENOR cambia `version` en `system.json`; un commit con `[skip release]` no genera release.
+- Estructura: `module/` (reglas, hojas, chat, combate, macros, herramientas), `templates/` (Handlebars), `styles/`, `lang/es.json`, `icons/`, `tools/` y `tests/`.
+- Los iconos de interfaz se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/icons>` y `tools/icon_map.py`.
+
+## Créditos
+- Basado en **Aventuras en la Marca del Este** (Caja Roja) y **Crónicas de la Marca**. Proyecto de aficionados, sin ánimo de lucro; no incluye los manuales.
+- Iconos de [game-icons.net](https://game-icons.net) (licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); autores en `icons/gi/CREDITS.md`).
