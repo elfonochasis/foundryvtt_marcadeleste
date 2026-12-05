@@ -8,6 +8,17 @@ const D20_COINS = [
   { key: "electrum", short: "me", label: "Electro", value: 50 }, { key: "plata", short: "mp", label: "Plata", value: 10 },
   { key: "cobre", short: "mc", label: "Cobre", value: 1 }];
 
+/** Créditos (Cr) = oro, chips (Ch) = plata, bits (Bt) = cobre: 1 Cr = 10 Ch = 100 Bt */
+const ESTELAR_COINS = [
+  { key: "oro", short: "Cr", label: "Créditos", value: 100 }, { key: "plata", short: "Ch", label: "Chips", value: 10 }, { key: "cobre", short: "Bt", label: "Bits", value: 1 }];
+/** Habilidades de Estelar: generales (todos) y de clase. «base» = característica que da el valor inicial. */
+const ESTELAR_SKILLS = [
+  ["acrobacias", "Acrobacias", "des"], ["aguante", "Aguante", "con"], ["averiguar", "Averiguar Intenciones"], ["escalar", "Escalar", "fue"], ["intimidar", "Intimidar"], ["nadar", "Nadar", "fue"],
+  ["percepcion", "Percepción", "sab"], ["persuasion", "Persuasión", "car"], ["sigilo", "Sigilo"], ["supervivencia", "Supervivencia"]].map(([key, label, base]) => ({ key, label, base, cls: false }))
+  .concat([["ciencia", "Ciencia"], ["computadora", "Computadora"], ["comunicaciones", "Comunicaciones"], ["delito", "Delito"], ["demoliciones", "Demoliciones"], ["evaluar", "Evaluar"], ["medicina", "Medicina"],
+    ["pilotar", "Pilotar"], ["trampas", "Poner/Quitar Trampas"], ["rastrear", "Rastrear"], ["reparar", "Reparar"], ["aparatos", "Usar Aparatos Alienígenas"], ["sustancias", "Usar Sustancias Peligrosas"]]
+    .map(([key, label]) => ({ key, label, base: "", cls: true })));
+
 const GI = "systems/marca-del-este/icons/gi";
 const DEFAULT_IMG = { weapon: `${GI}/weapon/broadsword.svg`, armor: `${GI}/armor/chest-armor.svg`, equipment: `${GI}/equipment/backpack.svg`, consumable: `${GI}/consumable/round-bottom-flask.svg`,
   spell: `${GI}/arcane/magic-swirl.svg`, spellDivine: `${GI}/divine/magic-swirl.svg`, feature: `${GI}/feature/scroll-unfurled.svg`, class: `${GI}/class/crossed-swords.svg`, species: `${GI}/species/inner-self.svg` };
@@ -18,12 +29,14 @@ export const MARCA = {
   defaultImg: DEFAULT_IMG, actorImg: ACTOR_IMG,
   abilities: ["fue", "des", "con", "int", "sab", "car"],
   saves: ["veneno", "varitas", "paralisis", "aliento", "conjuros"],
+  skills: ESTELAR_SKILLS,
   rulesets: ["aventuras", "cronicas", "clasicos", "estelar"],
   variants: {
-    aventuras: { label: "MARCA.Variants.aventuras", theme: "aventuras", engine: "osr", initiative: "1d6 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg" },
-    cronicas: { label: "MARCA.Variants.cronicas", theme: "cronicas", engine: "d20", initiative: "1d10 + @abilities.des.mod", coins: D20_COINS, coinsPerUnit: 150, weightUnit: "VE" },
-    clasicos: { label: "MARCA.Variants.clasicos", theme: "clasicos", engine: "osr", initiative: "1d10 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg", hidden: true }, // TODO sin datos: oculto del selector hasta que se desarrolle
-    estelar: { label: "MARCA.Variants.estelar", theme: "estelar", engine: "d20", initiative: "1d10 + @abilities.des.mod", coins: D20_COINS, coinsPerUnit: 150, weightUnit: "VE", hidden: true }       // TODO sin datos: oculto del selector hasta que se desarrolle
+    aventuras: { label: "MARCA.Variants.aventuras", theme: "aventuras", engine: "osr", like: "osr", initiative: "1d6 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg" },
+    cronicas: { label: "MARCA.Variants.cronicas", theme: "cronicas", engine: "d20", like: "d20", initiative: "1d10 + @abilities.des.mod", coins: D20_COINS, coinsPerUnit: 150, weightUnit: "VE" },
+    clasicos: { label: "MARCA.Variants.clasicos", theme: "clasicos", engine: "osr", like: "osr", initiative: "1d10 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg", hidden: true }, // TODO sin datos: oculto del selector hasta que se desarrolle
+    estelar: { label: "MARCA.Variants.estelar", theme: "estelar", engine: "estelar", like: "osr", initiative: "1d20 + @abilities.des.init", coins: ESTELAR_COINS, coinsPerUnit: 100, weightUnit: "kg", skills: true,
+      saves: ["veneno", "aparatos", "radiacion", "aliento", "psionica"], hidden: true }
   },
   hdFaces: [4, 6, 8, 10, 12],
   hdMatrix: [[[4,1],[4,1],[6,2],[6,2],[8,3]],[[4,1],[6,2],[6,2],[8,3],[8,3]],[[6,2],[6,2],[8,3],[8,3],[10,4]],[[6,2],[8,3],[8,3],[10,4],[10,4]],[[8,3],[8,3],[10,4],[10,4],[12,3]]],

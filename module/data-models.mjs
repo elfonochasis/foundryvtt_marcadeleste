@@ -20,6 +20,8 @@ class ActorBase extends foundry.abstract.TypeDataModel {
         xp: new f.SchemaField({ value: int(0), next: int(0) }) }),
       money: new f.SchemaField(Object.fromEntries(["pt", "oro", "electrum", "plata", "cobre"].map(k => [k, int(0, { min: 0 })]))),
       spells: new f.SchemaField({ slots: new f.SchemaField(Object.fromEntries(Array.fromRange(9, 1).map(l => [l, new f.SchemaField({ max: int(0, { min: 0 }) })]))) }),
+      est: new f.SchemaField({ mut: int(0, { min: 0 }), psi: int(0, { min: 0 }), pp: new f.SchemaField({ value: int(0, { min: 0 }), max: int(0, { min: 0 }) }),
+        skills: new f.SchemaField(Object.fromEntries((CONFIG.MARCA.skills ?? []).map(k => [k.key, int(0, { min: 0, max: 9 })]))) }),
       notes: html(),
       journal: new f.ArrayField(new f.SchemaField({ world: str(), real: str(), title: str(), text: str(), tags: str() })),
       situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") }))
@@ -60,7 +62,7 @@ export class NpcData extends foundry.abstract.TypeDataModel {
     };
   }
   prepareDerivedData() {
-    const d20 = CONFIG.MARCA.variant.engine === "d20", cat = this.saveCat;
+    const d20 = CONFIG.MARCA.variant.like === "d20", cat = this.saveCat;
     const prim = { fue: "FM", des: "FM", con: "FM", int: "M", sab: "M", car: "M" };
     this.abilities = Object.fromEntries(["fue", "des", "con", "int", "sab", "car"].map(k => {
       const isPrimary = d20 && (cat === "FM" || cat === "F y M" || (cat === "F" && ["fue", "des", "con"].includes(k)) || (cat === "M" && ["int", "sab", "car"].includes(k)));
@@ -72,6 +74,8 @@ export class NpcData extends foundry.abstract.TypeDataModel {
     if (d20) { this.ba = this.hd.count; this.thac0Eff = 0; }
     else this.thac0Eff = 19 - this.ba;
     this.moveEff = this.movement;
+    this.acShown = this.ac.value; this.altAC = false; this.baShown = this.ba + this.attackBonus;
+    if (CONFIG.MARCA.variant.engine === "estelar") { this.abilities.des.init = this.hd.count; this.ascAC = true; }   // Estelar: iniciativa 1d20 + DG
     this.hp.deathAt = 0;
     this.hp.pct = Math.clamp(Math.round(100 * this.hp.value / (this.hp.max || 1)), 0, 100);
     this.status = this.hp.value <= 0 ? "dead" : "ok";
@@ -115,7 +119,8 @@ export class ClassData extends foundry.abstract.TypeDataModel {
     return { ...base(), hitDie: int(0, { min: 0 }), primaryAbility: str(), requirements: perAbility(() => int(0, { min: 0 })),
       casting: str(), armorText: str(), weaponText: str(), alignmentText: str(), xpIncrement: int(0, { min: 0 }), maxLevel: int(0, { min: 0 }), hpFixedFrom: int(0, { min: 0 }), hpFixed: int(0, { min: 0 }), secondary: new f.BooleanField(), features: new f.ArrayField(new f.SchemaField({ name: str(), description: str(), level: int(1, { min: 1 }) })), situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") })),
       progression: new f.ArrayField(new f.SchemaField({ level: int(1, { min: 1 }), xp: int(0, { min: 0 }), ba: int(0), thac0: int(0, { min: 0 }),
-        saves: new f.ArrayField(int(0)), slots: new f.ArrayField(int(0)), cantrips: int(0, { min: 0 }), features: str() })) };
+        saves: new f.ArrayField(int(0)), slots: new f.ArrayField(int(0)), cantrips: int(0, { min: 0 }), features: str(), sp: int(0, { min: 0 }), extra: new f.ArrayField(int(0)) })),
+      skills: new f.ArrayField(str()) };
   }
 }
 export class SpeciesData extends foundry.abstract.TypeDataModel {

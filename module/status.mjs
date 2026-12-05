@@ -31,9 +31,10 @@ export function registerStatuses() {
 export function attackModifiers(attacker, target, engine, weapon) {
   let mod = 0; const notes = [];
   const add = (v, txt) => { mod += v; notes.push(`${txt} ${v > 0 ? "+" : "−"}${Math.abs(v)}`); };
-  if (engine === "osr") {
+  if (engine === "osr" || engine === "estelar") {
     if (has(attacker, "ciego")) add(-4, L("MARCA.Status.ciego"));
     if (has(attacker, "carga")) add(2, L("MARCA.Status.carga"));
+    if (engine === "estelar" && has(attacker, "defensiva")) add(-4, L("MARCA.Status.defensiva"));
   } else {
     if (has(attacker, "ciego")) add(-10, L("MARCA.Status.ciego"));
     if (has(attacker, "defensiva")) add(-4, L("MARCA.Status.defensiva"));
@@ -49,6 +50,7 @@ export function attackModifiers(attacker, target, engine, weapon) {
 }
 /** Modificador a la CA por posturas */
 export function acStance(actor, engine) {
+  if (engine === "estelar") return (has(actor, "defensiva") ? 2 : 0) - (has(actor, "carga") ? 4 : 0);   // CA ascendente
   if (engine === "osr") return has(actor, "carga") ? 4 : 0;           // CA descendente: peor
   return has(actor, "defensiva") ? 2 : 0;                              // CA ascendente: mejor
 }
@@ -69,7 +71,7 @@ async function checkMorale(actor) {
   const disp = me.token?.disposition ?? -1;
   const group = combat.combatants.filter(c => c.actor?.type === "npc" && (c.token?.disposition ?? -1) === disp);
   const total = group.length, dead = group.filter(c => c.actor.system.hp.value <= 0).length;
-  const d20 = CONFIG.MARCA.variant.engine === "d20";
+  const d20 = CONFIG.MARCA.variant.like === "d20";
   const flags = foundry.utils.deepClone(combat.getFlag(ID, "moral") ?? {}), f = flags[disp] ??= { first: false, half: false };
   let reason = "";
   if (dead >= 1 && !f.first) { f.first = true; reason = L("MARCA.Moral.First"); }

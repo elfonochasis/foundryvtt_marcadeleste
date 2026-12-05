@@ -54,6 +54,8 @@ export async function askNumber(title, label, initial = 0) {
 const CIRC = {
   osr: [["Cambio de arma", -2], ["Apuntar un asalto completo (proyectil)", 4], ["Apuntar un asalto completo (ballesta)", 8], ["Carga (CA −4 al atacante)", 2],
     ["Oscuridad o ceguera", -4], ["Cobertura ligera", -1], ["Cobertura media", -2], ["Cobertura pesada", -4], ["Correr en exceso sin descanso", -2], ["Objetivo buscando en mochila", 2]],
+  estelar: [["Atacar por la espalda (pierde DES y escudo)", 2], ["Atacar a distancia desde montura", -2], ["Atacar cuerpo a cuerpo desde montura", 1], ["Apuntar un asalto completo (arma a distancia)", 4],
+    ["Apuntar con francotirador, visor o sensor", 8], ["Luchar a la defensiva (CA +2)", -4], ["Carga (CA −4)", 2]],
   d20: [["Defensor cegado o postrado", 5], ["Defensor postrado e indefenso", 10], ["Atacante en posición elevada", 1], ["Defensor aturdido o acobardado", 2],
     ["Defensor invisible o atacante ciego", -10], ["Atacante en superficie inestable", -2], ["A distancia desde montura/superficie inestable", -4],
     ["Cobertura 1/4 o niebla ligera", -2], ["Cobertura 1/2 o niebla densa", -4], ["Cobertura 3/4 o penumbra", -6], ["Cobertura casi completa", -10],
@@ -76,7 +78,7 @@ async function circDialog(title, engine, extra = []) {
 const critOn = () => game.settings.get("marca-del-este", "critRule");
 const opt = (k, d) => { try { return game.settings.get("marca-del-este", k) ?? d; } catch { return d; } };
 /** CA ascendente opcional en Aventuras: internamente la CA es descendente (base 9) y la ascendente es 19 − CA, como el valor entre corchetes del manual. */
-const ascAC = () => CONFIG.MARCA.variant.engine === "osr" && opt("acMode", "desc") === "asc";
+const ascAC = () => CONFIG.MARCA.variant.like === "osr" && opt("acMode", "desc") === "asc";
 const acShow = v => (v === undefined ? v : ascAC() ? 19 - v : v);
 /** Flujo del ataque con arma: "attackOnly" (solo ataque), "onHit" (daño solo si impacta), "always" (ataque y daño siempre). */
 async function followUp(engine, actor, item, msg, hit) {
@@ -132,7 +134,7 @@ export const osr = {
     if (sys.savesAuto) CONFIG.MARCA.saves.forEach((k, i) => (sys.saves[k] = row.saves[i]));
     sys.thac0Auto = !!row?.thac0;
     sys.thac0Eff = sys.thac0Auto ? row.thac0 : sys.thac0;
-    sys.ascAC = ascAC(); sys.acShown = acShow(sys.ac.value); sys.baShown = 19 - sys.thac0Eff + 0;
+    sys.ascAC = ascAC(); sys.altAC = sys.ascAC; sys.acShown = acShow(sys.ac.value); sys.baShown = 19 - sys.thac0Eff + 0;
     const c1 = sys.class1?.system, hasFix = c1?.hpFixed > 0;
     sys.hdEff = [c1?.hitDie || sys.details.hd, hasFix ? c1.hpFixed : null, hasFix ? c1.hpFixedFrom : 10];
     sys.maxLevel = c1?.maxLevel || 0;
@@ -292,4 +294,110 @@ export const d20 = {
     return msg;
   }
 };
-export const ENGINES = { osr, d20 };
+/* ---------- La Marca Estelar: CA ascendente (10 + armadura + DES), ataque 1d20 + BA, 5 salvaciones (1d20 ≥ valor), habilidades 1d6 ≤ nivel ---------- */
+const emod = v => (v <= 3 ? -3 : v <= 17 ? BX[band(v)] : 3 + Math.floor((v - 18) / 2));
+const einit = v => (v <= 5 ? -1 : v <= 8 ? 0 : v <= 15 ? 1 : v <= 19 ? 2 : 2 + Math.floor((v - 18) / 4));
+/** Característica de Mutación (MUT) y Psiónica (PSI): niveles y tiradas iniciales */
+const MUTT = v => { const b = band(v), x = v >= 18 ? Math.floor((v - 18) / 2) : 0; return { nmut: [0, 1, 1, 2, 3, 4, 5][b] + x, rolls: [0, 1, 2, 3, 4, 5, 6][b] + x, deform: [0, 0, 0, 0, 1, 2, 3][b] + x }; };
+const PSIT = v => { const b = band(v), x = v >= 18 ? Math.floor((v - 18) / 2) : 0; return { npp: [-2, -1, 0, 1, 2, 3, 4][b] + x, powers: [0, 0, 0, 1, 2, 3, 4][b] + x, deform: [0, 0, 0, 0, 0, 1, 2][b] + x }; };
+export const SKILL_BASE = (sys, sk) => (sk.base ? sys.abilities[sk.base].mod : 0);
+export const estelar = {
+  ...osr, id: "estelar",
+  prepare(sys, actor) {
+    const A = sys.abilities, v = CONFIG.MARCA.variant;
+    for (const [k, a] of Object.entries(A)) { a.mod = emod(a.value); a.isPrimary = a.primary || sys.class1?.system.primaryAbility?.toLowerCase().includes(k) ; a.speciesTotal = 0; }
+    A.des.init = einit(A.des.value); A.des.acMod = A.des.mod; A.car.react = 0;
+    const armors = equipped(actor, "armor"), cap = armors.reduce((m, i) => Math.min(m, i.system.maxDex), 99);
+    sys.level2 = 0;
+    sys.ac.value = 10 + Math.min(A.des.mod, cap) + armorSum(actor) + sys.ac.bonus + acStance(actor, "estelar");
+    sys.hp.deathAt = -3; sys.saveBonus = saveBonus(actor);
+    const row = rowFor(sys.class1, sys.details.level);
+    sys.savesAuto = !!row?.saves?.length;
+    if (sys.savesAuto) CONFIG.MARCA.saves.forEach((k, i) => (sys.saves[k] = row.saves[i]));
+    sys.thac0Auto = true; sys.thac0Eff = 0; sys.ascAC = true; sys.altAC = false; sys.acShown = sys.ac.value;
+    sys.ba = row?.ba ?? sys.attackBonus; sys.baShown = sys.ba + sys.attackBonus;
+    const c1 = sys.class1?.system, hasFix = c1?.hpFixed > 0;
+    sys.hdEff = [c1?.hitDie || sys.details.hd, hasFix ? c1.hpFixed : null, hasFix ? c1.hpFixedFrom : 10];
+    sys.maxLevel = c1?.maxLevel || 0;
+    // Movimiento: 9 + bono de DES; carga pesada desde 4 × FUE kg (movimiento a la mitad)
+    const w = common(sys, actor);
+    const value = Math.round((w.reduce((s, i) => s + i.system.weight * i.system.quantity, 0) + sys.coinCount / v.coinsPerUnit) * 100) / 100;
+    const heavy = sys.capacity > 0 ? sys.capacity : 4 * A.fue.value, cat = value > heavy ? "pesada" : "ligera";
+    sys.encumbrance = { value, max: heavy * 2, heavy, cat, over: false, pct: Math.min(100, Math.round(100 * value / (heavy * 2 || 1))) };
+    sys.moveEff = cat === "pesada" ? Math.floor(sys.movement / 2) : sys.movement; sys.dexAutoFail = false; sys.dexPenalty = 0; sys.armorPenalty = 0;
+    // MUT, PSI y puntos de poder
+    const m = MUTT(sys.est.mut), p = PSIT(sys.est.psi), lvl = sys.details.level, ex = row?.extra ?? [];
+    const psy = /ps[ií]quic/i.test(sys.class1?.name ?? "");
+    sys.est.nmut = m.nmut; sys.est.npp = p.npp + (psy ? Math.floor(lvl / 2) : 0);
+    if (psy && ex.length >= 2) sys.est.pp.max = ex[1];
+    sys.est.psyClass = psy; sys.est.mutClass = /mutante/i.test(sys.class1?.name ?? "");
+    sys.extras = [
+      { label: "Ataque y daño cuerpo a cuerpo, forzar puertas (FUE)", value: sgn(A.fue.mod) }, { label: "CA y ataque a distancia (DES)", value: sgn(A.des.mod) },
+      { label: "Iniciativa (DES)", value: sgn(A.des.init) }, { label: "PV por nivel y Aguante (CON)", value: sgn(A.con.mod) }, { label: "TS contra psiónica (SAB)", value: sgn(A.sab.mod) },
+      { label: "Idiomas (INT)", value: [0, 0, 1, 1, 2, 3, 4][band(A.int.value)] + (A.int.value >= 18 ? Math.floor((A.int.value - 18) / 2) : 0) },
+      { label: "Ayudantes máx. / moral (CAR)", value: `${[1, 2, 3, 4, 5, 6, 7][band(A.car.value)]} / ${[4, 5, 6, 7, 8, 9, 10][band(A.car.value)]}` },
+      { label: "Movimiento (9 + DES)", value: sys.moveEff }];
+    // Habilidades: valor inicial por característica + puntos gastados (máx. 5); puntos disponibles = clase + INT
+    const classSkills = new Set((sys.class1?.system.skills ?? []).map(x => x.toLowerCase()));
+    const intPts = [0, 0, 0, 1, 2, 4, 6][band(A.int.value)] + (A.int.value >= 18 ? 2 * Math.floor((A.int.value - 18) / 2) : 0);
+    let spent = 0;
+    sys.skillList = CONFIG.MARCA.skills.filter(k => !k.cls || classSkills.has(k.label.toLowerCase()) || sys.est.skills[k.key] > 0).map(k => {
+      const base = SKILL_BASE(sys, k), pts = sys.est.skills[k.key]; spent += pts;
+      return { ...k, base: base, spent: pts, level: Math.clamp(base + pts, 0, 5), allowed: !k.cls || classSkills.has(k.label.toLowerCase()) };
+    });
+    sys.skillPoints = { total: (row?.sp ?? 0) + intPts, spent }; sys.skillPoints.left = sys.skillPoints.total - spent;
+  },
+  async rollSkill(actor, key) {
+    const k = actor.system.skillList.find(s => s.key === key); if (!k) return;
+    const xm = await extraMod(k.label); if (xm === null) return;
+    const roll = await new Roll("1d6 + @x", { x: xm }).evaluate(), nat = roll.dice[0].total;
+    const ok = nat !== 6 && k.level > 0 && roll.total <= k.level;   // un 6 siempre falla
+    return card({ actor, title: k.label, subtitle: L("MARCA.Chat.Skill"), icon: ICONS.check, roll,
+      rows: [[L("MARCA.Chat.Target"), `≤ ${k.level}`], ...extraRow(xm)], outcome: { type: ok ? "success" : "fail", label: ok ? L("MARCA.Success") : L("MARCA.Failure") } });
+  },
+  /** TS: 1d20 ≥ valor; SAB modifica la psiónica */
+  async rollSave(actor, key) {
+    const s = actor.system, target = s.saves[key], magic = key === "psionica" ? s.abilities.sab.mod : 0;
+    const xm = await extraMod(L("MARCA.Saves." + key)); if (xm === null) return;
+    const roll = await new Roll("1d20 + @m + @e + @x", { m: magic, e: s.saveBonus ?? 0, x: xm }).evaluate();
+    const ok = roll.total >= target;
+    return card({ actor, title: L("MARCA.Saves." + key), subtitle: L("MARCA.Chat.SaveOSR"), icon: ICONS.save, roll,
+      rows: [[L("MARCA.Chat.Target"), `${target}+`], ...(magic ? [[L("MARCA.Abilities.sab"), sgn(magic)]] : []), ...extraRow(xm)], outcome: { type: ok ? "success" : "fail", label: ok ? L("MARCA.Success") : L("MARCA.Failure") } });
+  },
+  /** Característica: 1d20 con dificultad ajustada por el Narrador (≤ valor), como en Aventuras */
+  async rollAbility(actor, key) {
+    const adj = await askNumber(L(`MARCA.Abilities.${key}`), L("MARCA.Difficulty"), 0); if (adj === null) return;
+    const val = actor.system.abilities[key].value, roll = await new Roll("1d20 + @a", { a: adj }).evaluate(), ok = roll.total <= val;
+    return card({ actor, title: L("MARCA.Abilities." + key), subtitle: L("MARCA.Chat.CheckOSR"), icon: ICONS.check, roll,
+      rows: [[L("MARCA.Chat.Target"), `≤ ${val}`], ...(adj ? [[L("MARCA.Chat.Adjust"), sgn(adj)]] : [])], outcome: { type: ok ? "success" : "fail", label: ok ? L("MARCA.Success") : L("MARCA.Failure") } });
+  },
+  async rollAttack(actor, item, { ask } = {}) {
+    takeShift();
+    const s = actor.system, w = item.system, A = s.abilities;
+    let circ = 0, useDex = false, notes = [];
+    if (ask) { const r = await circDialog(item.name, "estelar", situational(actor, "attack")); if (!r) return; ({ circ, useDex, notes } = r); }
+    const mod = (w.ranged || useDex) ? A.des.mod : A.fue.mod;
+    const sm = attackModifiers(actor, targetActor(), "estelar", item); notes = [...notes, ...sm.notes];
+    const roll = await new Roll("1d20 + @mod + @ba + @b + @c", { mod, ba: s.ba + s.attackBonus, b: w.bonus, c: circ + sm.mod }).evaluate();
+    await consumeAim(actor);
+    const nat = roll.dice[0].total, ac = targetAC(), crit = critOn();
+    const hit = (crit && nat === 20) || (!(crit && nat === 1) && ac !== undefined && roll.total >= ac);
+    const outcome = crit && nat === 20 ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
+      : ac !== undefined ? { type: hit ? "success" : "fail", label: hitTxt(hit) } : { type: "info", label: L("MARCA.NoTarget") };
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll, targets: currentTargets(),
+      rows: [["BA", sgn(s.ba + s.attackBonus)], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
+    s._lastCrit = crit && nat === 20;
+    return followUp(estelar, actor, item, msg, crit && nat === 20 ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
+  },
+  /** Daño: FUE solo en melé; un crítico (20 natural) dobla el daño */
+  async rollDamage(actor, item) {
+    const w = item.system, useStr = !w.ranged || w.thrown, xm = await extraMod(item.name); if (xm === null) return;
+    const crit = !!actor.system._lastCrit; actor.system._lastCrit = false;
+    const base = `max(1, ${w.damage} + @m + @b + @x)`;
+    const roll = await new Roll(crit ? `2 * ${base}` : base, { m: useStr ? actor.system.abilities.fue.mod : 0, b: w.bonus, x: xm }).evaluate();
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets: currentTargets(), rows: [...extraRow(xm), ...(crit ? [[L("MARCA.Chat.Crit"), "×2"]] : [])], buttons: damageButtons(roll.total) });
+    await autoApply(actor, roll.total);
+    return msg;
+  }
+};
+export const ENGINES = { osr, d20, estelar };

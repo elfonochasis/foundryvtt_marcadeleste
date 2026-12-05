@@ -14,7 +14,7 @@ const getExp = () => foundry.utils.mergeObject({ turns: 0, light: 0, lightName: 
 const setExp = v => game.settings.set(ID, "exploration", v);
 
 const opt = k => game.settings.get(ID, k);
-const tkEngine = () => EXPLORATION[CONFIG.MARCA.variant.engine];
+const tkEngine = () => EXPLORATION[CONFIG.MARCA.variant.like];
 export async function advanceTurn(n = 1) {
   const X = tkEngine();
   for (let i = 0; i < n; i++) {
@@ -82,7 +82,7 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
       giveCoins: async function () { return this.#share("coins"); },
       restAll: async function () { for (const a of party()) await M.applyRest(a, {}); },
       turn: async function () { await advanceTurn(1); this.render(); },
-      turn6: async function () { await advanceTurn(CONFIG.MARCA.variant.engine === "osr" ? 6 : 60); this.render(); },
+      turn6: async function () { await advanceTurn(CONFIG.MARCA.variant.like === "osr" ? 6 : 60); this.render(); },
       torch: async function () { await lightSource(L("MARCA.Tk.Torch"), tkEngine().torch); this.render(); },
       lantern: async function () { await lightSource(L("MARCA.Tk.Lantern"), tkEngine().lantern); this.render(); },
       resetExp: async function () { await setExp({ turns: 0, light: 0, lightName: "", every: getExp().every, since: 0 }); this.render(); },
@@ -97,7 +97,7 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
         return t && drawAndCreate(t, id ? game.actors.get(id) : null);
       },
       encounterReaction: async function () {
-        const adj = CONFIG.MARCA.variant.engine === "osr" ? await askNumber(L("MARCA.Reaction"), L("MARCA.Man.ReactionAdj"), 0) : 0;
+        const adj = CONFIG.MARCA.variant.like === "osr" ? await askNumber(L("MARCA.Reaction"), L("MARCA.Man.ReactionAdj"), 0) : 0;
         if (adj !== null) return M.encounterReaction(adj);
       },
       setSide: function (e, t) { return assignSelected(t.dataset.side); },
@@ -117,7 +117,7 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
     await card({ title: L(what === "xp" ? "MARCA.Tk.XPShared" : "MARCA.Tk.LootShared"), icon: ICONS.coins, rows: sel.map((a, i) => [a.name, `+${parts[i]}`]) });
   }
   async _prepareContext() {
-    const v = CONFIG.MARCA.variant, osr = v.engine === "osr", e = getExp();
+    const v = CONFIG.MARCA.variant, osr = v.like === "osr", e = getExp();
     const tables = [];
     for (const p of game.packs.filter(p => p.documentName === "RollTable" && p.metadata.name.startsWith(CONFIG.MARCA.variantKey))) for (const x of await p.getIndex()) tables.push({ uuid: x.uuid, name: x.name });
     tables.sort((a, b) => a.name.localeCompare(b.name, "es"));

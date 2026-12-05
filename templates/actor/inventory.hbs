@@ -4,7 +4,7 @@
     <div class="purse-tools">
       <a class="btn" data-action="payMoney"><i class="gi gi-pay"></i> {{localize "MARCA.Pay"}}</a>
       <a class="btn" data-action="receiveMoney"><i class="gi gi-receive"></i> {{localize "MARCA.Receive"}}</a>
-      <span class="wealth">≈ {{system.wealth.gold}} {{#if isD20}}MO{{else}}PO{{/if}}</span>
+      <span class="wealth">≈ {{system.wealth.gold}} {{#if isEst}}Cr{{else}}{{#if isD20}}MO{{else}}PO{{/if}}{{/if}}</span>
     </div>
   </div>
   <div class="bar enc {{system.encumbrance.cat}}"><div class="fill" style="width:{{system.encumbrance.pct}}%"></div>

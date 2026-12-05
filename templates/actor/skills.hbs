@@ -1,0 +1,25 @@
+<section class="tab {{tab.cssClass}}" data-tab="skills" data-group="primary">
+  <div class="two-col">
+    <div class="col">
+      <h3 class="ribbon"><span>{{localize "MARCA.Est.Skills"}}</span><em>{{localize "MARCA.Est.PointsLeft"}}: <b>{{system.skillPoints.left}}</b> / {{system.skillPoints.total}}</em></h3>
+      <ul class="skill-list">
+        {{#each system.skillList}}
+        <li class="{{#if cls}}class-skill{{/if}}"><a class="roll" data-action="rollSkill" data-key="{{key}}" title="1d6 ≤ {{level}}"><i class="gi gi-d20"></i> {{label}}</a>
+          <span class="tag" title="{{localize 'MARCA.Est.SkillBase'}}">{{numberFormat base sign=true}}</span>
+          <input type="number" name="system.est.skills.{{key}}" value="{{spent}}" min="0" title="{{localize 'MARCA.Est.SkillSpent'}}"><b class="lvl">{{level}}</b></li>
+        {{/each}}
+      </ul>
+      <p class="hint">{{localize "MARCA.Est.SkillsHint"}}</p>
+    </div>
+    <div class="col">
+      <h3 class="ribbon"><span>{{localize "MARCA.Est.Mut"}} / {{localize "MARCA.Est.Psi"}}</span></h3>
+      <ul class="extras">
+        <li><span>{{localize "MARCA.Est.MutScore"}}</span><input type="number" name="system.est.mut" value="{{system.est.mut}}"></li>
+        <li><span>NMut</span><b>{{system.est.nmut}}</b></li>
+        <li><span>{{localize "MARCA.Est.PsiScore"}}</span><input type="number" name="system.est.psi" value="{{system.est.psi}}"></li>
+        <li><span>NPP</span><b>{{numberFormat system.est.npp sign=true}}</b></li>
+        <li><span>{{localize "MARCA.Est.PP"}}</span><span class="pp"><a data-action="ppMinus"><i class="fa-solid fa-minus"></i></a> <input type="number" name="system.est.pp.value" value="{{system.est.pp.value}}"> / <input type="number" name="system.est.pp.max" value="{{system.est.pp.max}}" {{#if system.est.psyClass}}readonly title="{{localize 'MARCA.AutoFromClass'}}"{{/if}}> <a data-action="ppPlus"><i class="fa-solid fa-plus"></i></a></span></li>
+      </ul>
+    </div>
+  </div>
+</section>

@@ -44,6 +44,6 @@ export async function encounterReaction(adj = 0) {
   const tokens = canvas.tokens?.controlled.length ? canvas.tokens.controlled : [...game.user.targets];
   const names = tokens.map(t => t.name);
   const r = await new Roll("2d6 + @a", { a: adj }).evaluate(), t = Math.clamp(r.total, 2, 12);
-  const label = CONFIG.MARCA.variant.engine === "osr" ? CONFIG.MARCA.reaction.find(([m]) => t <= m)[1] : (t >= 6 ? L("MARCA.Man.Pursue") : L("MARCA.Man.NoPursue"));
+  const label = CONFIG.MARCA.variant.like === "osr" ? CONFIG.MARCA.reaction.find(([m]) => t <= m)[1] : (t >= 6 ? L("MARCA.Man.Pursue") : L("MARCA.Man.NoPursue"));
   return card({ title: L("MARCA.Reaction"), subtitle: names.length ? names.join(", ") : L("MARCA.Man.WholeEncounter"), icon: ICONS.reaction, roll: r, outcome: { type: "info", label } });
 }

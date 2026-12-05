@@ -4,7 +4,7 @@
       {{#if isOSR}}{{#unless system.thac0Auto}}<input type="number" name="system.thac0" value="{{system.thac0}}" title="{{localize 'MARCA.Thac0Manual'}}">{{/unless}}{{/if}}</div>
     <div class="cb"><small>{{localize "MARCA.OtherAttackBonus"}}</small><input type="number" name="system.attackBonus" value="{{system.attackBonus}}"></div>
     <div class="cb"><small>{{localize "MARCA.ACBonus"}}</small><input type="number" name="system.ac.bonus" value="{{system.ac.bonus}}"></div>
-    <div class="cb"><small>{{localize "MARCA.AC"}}</small><b>{{system.acShown}}</b>{{#if system.ascAC}}<small class="alt">[{{system.ac.value}}]</small>{{/if}}</div>
+    <div class="cb"><small>{{localize "MARCA.AC"}}</small><b>{{system.acShown}}</b>{{#if system.altAC}}<small class="alt">[{{system.ac.value}}]</small>{{/if}}</div>
   </div>
 <div class="stances">
   {{#each stance}}<a class="stance {{#if on}}on{{/if}}" data-action="toggleStatus" data-status="{{id}}" title="{{localize hint}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}

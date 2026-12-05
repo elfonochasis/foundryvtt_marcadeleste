@@ -32,14 +32,14 @@ Hooks.once("init", () => {
   game.settings.register(ID, "exploration", { scope: "world", config: false, type: Object, default: {} });
   const flag = (k, def = true) => game.settings.register(ID, k, { name: `MARCA.Settings.${k}.name`, hint: `MARCA.Settings.${k}.hint`, scope: "world", config: true, type: Boolean, default: def });
   game.settings.register(ID, "initMode", { name: "MARCA.Settings.initMode.name", hint: "MARCA.Settings.initMode.hint", scope: "world", config: true, type: String,
-    default: MARCA.variants[game.settings.get(ID, "variant")]?.engine === "osr" ? "side" : "individual",
+    default: MARCA.variants[game.settings.get(ID, "variant")]?.like === "osr" ? "side" : "individual",
     choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
   flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("spellTables"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
-  flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
+  flag("powerPoints"); flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
   game.settings.register(ID, "wanderingEvery", { name: "MARCA.Settings.wanderingEvery.name", hint: "MARCA.Settings.wanderingEvery.hint", scope: "world", config: true, type: Number, default: 0 });
   game.settings.register(ID, "lastVersion", { scope: "world", config: false, type: String, default: "" });
   const key = game.settings.get(ID, "variant");
-  MARCA.variantKey = key; MARCA.variant = MARCA.variants[key]; MARCA.engine = ENGINES[MARCA.variant.engine];
+  MARCA.variantKey = key; MARCA.variant = MARCA.variants[key]; if (MARCA.variant.saves) MARCA.saves = MARCA.variant.saves; MARCA.engine = ENGINES[MARCA.variant.engine];
 
   CONFIG.Actor.documentClass = MarcaActor; CONFIG.Item.documentClass = MarcaItem;
   const track = { bar: ["hp"], value: ["details.level", "attackBonus", "movement", "thac0"] };
@@ -152,7 +152,7 @@ Hooks.on("preCreateToken", (token) => {
     if (!src || src.startsWith("icons/svg/") || src.includes("/marca-del-este/icons/"))
       token.updateSource({ ring: { enabled: true, colors: { ring: RING_COLORS[role] ?? RING_COLORS.npc, background: "#1a1a1a" } } });
   }
-  const range = game.settings.get(ID, "nightVision") ? infravisionRange(token.actor?.items ?? [], CONFIG.MARCA.variant.engine) : 0;
+  const range = game.settings.get(ID, "nightVision") ? infravisionRange(token.actor?.items ?? [], CONFIG.MARCA.variant.like) : 0;
   if (range) token.updateSource({ sight: { enabled: true, visionMode: "darkvision", range } });
   const actor = token.actor; if (!actor || actor.type !== "npc" || token.actorLink) return;
   const base = actor.name, same = (token.parent?.tokens ?? []).filter(t => t.actorId === token.actorId);

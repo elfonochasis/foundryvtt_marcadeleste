@@ -1,6 +1,6 @@
 /* Reglas tomadas de los manuales (Aventuras: Caja Roja; Crónicas de la Marca). Aquí no hay reglas propias. */
 /** Curación natural por día de descanso: Aventuras 1d4 PG; Crónicas 1 PG + modificador de CON. */
-export const restHealFormula = engine => engine === "osr" ? "1d4" : "max(0, 1 + @abilities.con.mod)";
+export const restHealFormula = engine => engine === "estelar" ? "max(0, 1d4 + @abilities.con.mod)" : engine === "osr" ? "1d4" : "max(0, 1 + @abilities.con.mod)";
 /** Dinero inicial (en monedas de oro). Aventuras: 3d8×10 (bárbaro: 3d6, tirando dos veces y tomando el menor). Crónicas: tabla por clase. */
 const D20_MONEY = [[/^(explorador|guerrero)$/i, "3d8*10"], [/^(asesino|bardo|ladr[oó]n)$/i, "3d4*10"], [/^(b[aá]rbaro|m[ií]stico)$/i, "2d4*10"],
   [/^(ilusionista|mago)$/i, "1d10*10"], [/^(cl[eé]rigo|druida)$/i, "2d10*10"], [/^(caballero|palad[ií]n)$/i, "6d4*10"]];

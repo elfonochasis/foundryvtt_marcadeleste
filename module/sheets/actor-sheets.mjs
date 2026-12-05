@@ -27,7 +27,7 @@ function arrange(actor, list) {
     if (c && byId.has(c) && c !== r.id && !insideContainer(actor, c, r.id)) { if (!kids.has(c)) kids.set(c, []); kids.get(c).push(r); } else roots.push(r);
     if (r.system.isContainer) {
       const inside = actor.items.filter(i => i.system.container === r.id);
-      r.contents = inside.length; r.contentsLoad = Math.round(inside.reduce((t, i) => t + (CONFIG.MARCA.variant.engine === "d20" ? i.system.ve : i.system.weight) * i.system.quantity, 0) * 100) / 100;
+      r.contents = inside.length; r.contentsLoad = Math.round(inside.reduce((t, i) => t + (CONFIG.MARCA.variant.like === "d20" ? i.system.ve : i.system.weight) * i.system.quantity, 0) * 100) / 100;
     }
   }
   const out = [], cmp = (x, y) => (y.fav - x.fav);
@@ -36,7 +36,7 @@ function arrange(actor, list) {
   return out;
 }
 function stanceList(actor) {
-  const d20 = CONFIG.MARCA.variant.engine === "d20", ids = d20 ? ["defensiva", "apuntando"] : ["carga", "apuntando"];
+  const d20 = CONFIG.MARCA.variant.like === "d20", ids = CONFIG.MARCA.variant.engine === "estelar" ? ["carga", "defensiva", "apuntando"] : d20 ? ["defensiva", "apuntando"] : ["carga", "apuntando"];
   const on = new Set(actor.effects.filter(e => !e.disabled).flatMap(e => [...e.statuses]));
   const stance = ids.map(id => ({ id, on: on.has(id), label: `MARCA.Status.${id}`, hint: `MARCA.StatusHint.${id}`, img: statusList().find(s => s.id === id)?.img }));
   const others = statusList().filter(s => on.has(s.id) && !ids.includes(s.id)).map(s => ({ id: s.id, label: s.name, img: s.img }));
@@ -114,7 +114,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   async render(options = {}, _options = {}) { if (foreign(this.document)) return this; return super.render(options, _options); }
 
   _getTabs() {
-    const defs = { stats: "gi-stats", combat: "gi-combat", inventory: "gi-inventory", spells: "gi-spells", features: "gi-features", bio: "gi-bio" };
+    const defs = { stats: "gi-stats", skills: "gi-features", combat: "gi-combat", inventory: "gi-inventory", spells: "gi-spells", features: "gi-features", bio: "gi-bio" };
     const tabs = {};
     for (const [id, icon] of Object.entries(defs)) {
       if (!(id in this.constructor.PARTS)) continue;
@@ -128,7 +128,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const ctx = await super._prepareContext(options);
     const actor = this.document, sys = actor.system, v = CONFIG.MARCA.variant, M_ = CONFIG.MARCA;
     ctx.appliesChoices = { save: L("MARCA.AppliesSave"), check: L("MARCA.AppliesCheck"), attack: L("MARCA.AppliesAttack") };
-    const isD20 = v.engine === "d20", lvl = sys.details.level;
+    const isD20 = v.like === "d20", lvl = sys.details.level;
     const load = i => Math.round((isD20 ? i.system.ve : i.system.weight) * i.system.quantity * 100) / 100;
     const rows = list => list.map(i => ({ id: i.id, name: i.name, img: i.img, system: i.system, load: load(i), type: i.type }));
     const byType = t => actor.items.filter(i => i.type === t).sort((a, b) => a.sort - b.sort);
@@ -150,7 +150,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
     return Object.assign(ctx, {
       actor, system: sys, variant: v, theme: v.theme, editable: this.isEditable,
-      isD20, isOSR: !isD20, savesAuto: sys.savesAuto, slotsAuto: sys.slotsAuto, tabs: this._getTabs(), unit: v.weightUnit,
+      isD20, isOSR: !isD20, isEst: v.engine === "estelar", savesAuto: sys.savesAuto, slotsAuto: sys.slotsAuto, tabs: this._getTabs(), unit: v.weightUnit,
       slotList: [
         { key: "class1", label: "MARCA.Slot.class1", item: sys.class1, show: true },
         { key: "class2", label: "MARCA.Slot.class2", item: sys.class2, show: isD20 },
@@ -221,7 +221,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const actor = this.document, v = CONFIG.MARCA.variant;
     if (item.type === "class") {
       let secondary = false;
-      if (v.engine === "d20" && actor.system.class1) {
+      if (v.like === "d20" && actor.system.class1) {
         const choice = await foundry.applications.api.DialogV2.wait({ window: { title: item.name }, content: `<p>${L("MARCA.ClassSlotQuestion")}</p>`, rejectClose: false,
           buttons: [{ action: "p", label: L("MARCA.Slot.class1"), default: true }, { action: "s", label: L("MARCA.Slot.class2") }] });
         if (!choice) return;
@@ -246,7 +246,15 @@ const noSpells = () => { const p = { ...MarcaActorSheet.PARTS }; delete p.spells
 export class AventurasSheet extends MarcaActorSheet { static DEFAULT_OPTIONS = { classes: ["aventuras"] }; }
 export class CronicasSheet extends MarcaActorSheet { static DEFAULT_OPTIONS = { classes: ["cronicas"] }; }
 export class ClasicosSheet extends MarcaActorSheet { static DEFAULT_OPTIONS = { classes: ["clasicos"] }; }
-export class EstelarSheet extends MarcaActorSheet { static DEFAULT_OPTIONS = { classes: ["estelar"] }; static PARTS = noSpells(); }
+export class EstelarSheet extends MarcaActorSheet {
+  static DEFAULT_OPTIONS = { classes: ["estelar"], actions: {
+    rollSkill: function (e, t) { return CONFIG.MARCA.engine.rollSkill(this.document, t.dataset.key); },
+    ppPlus: function () { const p = this.document.system.est.pp; return this.document.update({ "system.est.pp.value": Math.min(p.max, p.value + 1) }); },
+    ppMinus: function () { const p = this.document.system.est.pp; return this.document.update({ "system.est.pp.value": Math.max(0, p.value - 1) }); }
+  } };
+  static PARTS = (() => { const p = { ...MarcaActorSheet.PARTS }, out = {}; for (const [k, v] of Object.entries(p)) { out[k] = v; if (k === "stats") out.skills = { template: T("skills"), scrollable: [""] }; } return out; })();
+  _getTabs() { const t = super._getTabs(); if (t.spells) t.spells.label = "MARCA.Tabs.powers"; return t; }
+}
 
 /* ---- Hoja de monstruo ---- */
 export class MarcaNpcSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
@@ -279,7 +287,7 @@ export class MarcaNpcSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static PARTS = { body: { template: T("npc"), scrollable: [""] } };
   async render(options = {}, _options = {}) { if (foreign(this.document)) return this; return super.render(options, _options); }
   async _prepareContext(options) {
-    const ctx = await super._prepareContext(options), actor = this.document, sys = actor.system, isD20 = CONFIG.MARCA.variant.engine === "d20";
+    const ctx = await super._prepareContext(options), actor = this.document, sys = actor.system, isD20 = CONFIG.MARCA.variant.like === "d20";
     const rows = t => actor.items.filter(i => i.type === t).sort((a, b) => a.sort - b.sort).map(i => ({ id: i.id, name: i.name, img: i.img, system: i.system }));
     return Object.assign(ctx, { actor, system: sys, editable: this.isEditable, isD20, isOSR: !isD20, theme: CONFIG.MARCA.variant.theme,
       roleChoices: { "": "—", hireling: L("MARCA.Role.hireling"), companion: L("MARCA.Role.companion"), mount: L("MARCA.Role.mount") },

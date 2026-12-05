@@ -34,7 +34,7 @@ const spend = async item => {
 };
 
 export async function turnUndead(actor, item) {
-  const osr = CONFIG.MARCA.variant.engine === "osr";
+  const osr = CONFIG.MARCA.variant.like === "osr";
   const lvl = turnerLevel(actor.system.class1?.name, actor.system.details?.level ?? 1);
   if (lvl < 1) return ui.notifications.warn(L("MARCA.Turn.TooLow"));
   const dgOpts = Object.keys(TURN_TABLE).map(k => `<option value="${k}">${k === "I" ? L("MARCA.Turn.Infernal") : k + " DG"}</option>`).join("");

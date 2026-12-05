@@ -27,7 +27,7 @@
 <div class="combat-banner">
   <div class="cb"><small>{{#if isOSR}}BA{{else}}BA (= DG){{/if}}</small>{{#if isOSR}}<input type="number" name="system.ba" value="{{system.ba}}">{{else}}<b>{{numberFormat system.ba sign=true}}</b>{{/if}}</div>
   {{#if isOSR}}<div class="cb"><small>{{#if system.ascAC}}BA (THAC0){{else}}THAC0{{/if}}</small><b>{{#if system.ascAC}}{{numberFormat system.baShown sign=true}}{{else}}{{system.thac0Eff}}{{/if}}</b></div>{{/if}}
-  <div class="cb"><small>{{localize "MARCA.Npc.ACField"}}</small><input type="number" name="system.ac.value" value="{{system.ac.value}}">{{#if system.ascAC}}<small class="alt" title="{{localize 'MARCA.AscACHint'}}">= [{{system.acShown}}]</small>{{/if}}</div>
+  <div class="cb"><small>{{localize "MARCA.Npc.ACField"}}</small><input type="number" name="system.ac.value" value="{{system.ac.value}}">{{#if system.altAC}}<small class="alt" title="{{localize 'MARCA.AscACHint'}}">= [{{system.acShown}}]</small>{{/if}}</div>
   <div class="cb"><small>{{localize "MARCA.Npc.Morale"}}</small><a class="roll" data-action="rollMorale" title="{{localize 'MARCA.Morale'}}"><i class="gi gi-reaction"></i> <input type="number" name="system.morale" value="{{system.morale}}"></a></div>
   <div class="cb"><small>{{localize "MARCA.Npc.XP"}}</small><input type="number" name="system.xp" value="{{system.xp}}"></div>
 </div>

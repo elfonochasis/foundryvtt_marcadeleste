@@ -18,6 +18,14 @@ export const rollDamage = (a, i) => E().rollDamage(a, i);
 export { turnUndead };
 export async function castSpell(actor, item) {
   const s = item.system;
+  if (s.type === "psi" && opt("powerPoints")) {   // La Marca Estelar: cada poder cuesta tantos puntos como el nivel de poder (NPP) con el que se usa
+    const pp = actor.system.est?.pp;
+    const lv = await askNumber(item.name, L("MARCA.Est.PowerLevel"), 1); if (lv === null) return;
+    const cost = Math.max(1, Math.round(lv));
+    if (pp && pp.value < cost) return ui.notifications.warn(game.i18n.format("MARCA.Est.NoPP", { name: item.name, cost, have: pp.value }));
+    if (pp) await actor.update({ "system.est.pp.value": pp.value - cost });
+    s._ppCost = cost;
+  }
   if (s.level > 0 && s.used >= s.prepared) return ui.notifications.warn(game.i18n.format("MARCA.NotPrepared", { name: item.name }));
   if (s.level > 0) await item.update({ "system.used": s.used + 1 });
   const rows = [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])];
@@ -31,7 +39,7 @@ export async function castSpell(actor, item) {
   }
   if (sv) buttons.push(sv);
   const tb = await tableButton(item); if (tb) buttons.push(tb);
-  return card({ actor, item, title: item.name, subtitle: `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows, body: s.description, buttons, targets: currentTargets() });
+  return card({ actor, item, title: item.name, subtitle: s.type === "psi" ? L("MARCA.Est.Power") : `${L("MARCA.Level")} ${s.level}`, icon: ICONS.spell, roll: r ?? undefined, rows: s._ppCost ? [...rows, [L("MARCA.Est.PP"), `−${s._ppCost}`]] : rows, body: s.description, buttons, targets: currentTargets() });
 }
 /** Concede PX; avisa si ya puede subir de nivel */
 export async function awardXP(actor, amount, { silent = false } = {}) {
@@ -49,7 +57,7 @@ export async function xpDialog(actor) {
 /** Recalcula máximos de usos de los rasgos según el nivel (solo los marcados como automáticos o sin configurar). */
 export async function refreshUses(actor) {
   if (!opt("limitedUses")) return 0;
-  const lvl = actor.system.details?.level ?? 1, engine = CONFIG.MARCA.variant.engine;
+  const lvl = actor.system.details?.level ?? 1, engine = CONFIG.MARCA.variant.like;
   const ups = actor.items.filter(i => i.type === "feature").map(i => { const u = usesUpdate(i, lvl, engine); return u && { _id: i.id, ...u }; }).filter(Boolean);
   if (ups.length) await actor.updateEmbeddedDocuments("Item", ups);
   return ups.length;
@@ -82,9 +90,9 @@ export async function resetEncounterUses(actor) {
   if (ups.length) await actor.updateEmbeddedDocuments("Item", ups);
 }
 export async function rest(actor) {
-  const osr = CONFIG.MARCA.variant.engine === "osr";
+  const osr = CONFIG.MARCA.variant.like === "osr";
   const res = await Dialog().prompt({ window: { title: L("MARCA.Chat.Rest") }, rejectClose: false,
-    content: `<div class="form-group"><label>${L("MARCA.RestHeal")}</label><input type="text" name="heal" value="${opt("restHeal") ? restHealFormula(osr ? "osr" : "d20") : ""}"></div><p class="hint">${L("MARCA.RestHealHint")}</p>`,
+    content: `<div class="form-group"><label>${L("MARCA.RestHeal")}</label><input type="text" name="heal" value="${opt("restHeal") ? restHealFormula(CONFIG.MARCA.variant.engine === "estelar" ? "estelar" : osr ? "osr" : "d20") : ""}"></div><p class="hint">${L("MARCA.RestHealHint")}</p>`,
     ok: { label: L("MARCA.Accept"), callback: (ev, b) => ({ heal: b.form.elements.heal.value.trim() }) } });
   if (!res) return;
   return applyRest(actor, res);
@@ -150,7 +158,7 @@ export async function levelUp(actor) {
     if (!go) return;
   }
   let gain;
-  if (CONFIG.MARCA.variant.engine === "d20" && lvl > 12) {   // Crónicas: a partir del nivel 13 no aumentan PG ni BA
+  if (CONFIG.MARCA.variant.like === "d20" && lvl > 12) {   // Crónicas: a partir del nivel 13 no aumentan PG ni BA
     gain = 0;
     await card({ actor, title: L("MARCA.LevelUp"), subtitle: `${L("MARCA.Level")} ${lvl}`, icon: ICONS.level, rows: [[L("MARCA.HP"), "—"]] });
   } else if (fixed && lvl >= from) {
@@ -268,7 +276,7 @@ export async function assignItem(actor, item, secondary = false) {
 }
 export function checkRestrictions(actor, item) {
   if (item.type !== "armor") return true;
-  const strict = CONFIG.MARCA.variant.engine === "osr";   // Aventuras bloquea; Crónicas solo avisa (el Narrador puede conceder excepciones)
+  const strict = CONFIG.MARCA.variant.like === "osr";   // Aventuras bloquea; Crónicas solo avisa (el Narrador puede conceder excepciones)
   const cls = actor.system.class1?.name; if (!cls) return true;
   const list = s => s.split(",").map(x => x.trim()).filter(Boolean);
   const { onlyFor, forbidden } = item.system;
@@ -279,7 +287,7 @@ export function checkRestrictions(actor, item) {
 
 /* Utilidades de narrador */
 export async function reaction() {
-  const osr = CONFIG.MARCA.variant.engine === "osr";
+  const osr = CONFIG.MARCA.variant.like === "osr";
   const tok = canvas.tokens?.controlled[0]?.actor ?? game.user.character;
   const adj = osr ? await askNumber(L("MARCA.Reaction"), "Ajuste de reacción (CAR del grupo; negativo = mejor)", tok?.system.abilities?.car?.react ?? 0) : 0;
   if (adj === null) return;
@@ -297,7 +305,7 @@ export async function morale(value, actor) {
 }
 export async function distance() { const r = await new Roll("2d6 * 3").evaluate(); return card({ title: L("MARCA.InitialDistance"), subtitle: "2d6 × 3 m", icon: ICONS.distance, roll: r, outcome: { type: "info", label: `${r.total} m` } }); }
 export async function surprise() {
-  if (CONFIG.MARCA.variant.engine === "osr") {
+  if (CONFIG.MARCA.variant.like === "osr") {
     const a = await new Roll("1d6").evaluate(), b = await new Roll("1d6").evaluate();
     const f = r => (r.total <= 2 ? L("MARCA.Surprised") : "—");
     return card({ title: L("MARCA.Surprise"), subtitle: "1d6 · 1–2", icon: ICONS.surprise,
@@ -327,7 +335,7 @@ export function arrangeScores(values, method, primary = []) {
   return Object.fromEntries(prio.map((k, i) => [k, sorted[i]]));
 }
 export async function createWizard(actor) {
-  const osr = CONFIG.MARCA.variant.engine === "osr";
+  const osr = CONFIG.MARCA.variant.like === "osr";
   const classes = await gatherChoices("class"), species = osr ? [] : await gatherChoices("species");
   if (!classes.length) return ui.notifications.warn(L("MARCA.NoChoices"));
   const optList = l => l.map(c => `<option value="${c.uuid}">${c.name}</option>`).join("");
@@ -351,7 +359,7 @@ export async function createWizard(actor) {
   await initialHP(actor);
   let money = "";
   if (res.g) {
-    const rule = startingMoney(CONFIG.MARCA.variant.engine, cls.name);
+    const rule = startingMoney(CONFIG.MARCA.variant.like, cls.name);
     if (!rule) ui.notifications.warn(L("MARCA.Wiz.NoMoneyRule"));
     else {
       let total = (await new Roll(rule.formula).evaluate()).total;

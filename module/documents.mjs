@@ -5,7 +5,7 @@ export class MarcaActor extends Actor {
   /** nonlethal: daño atenuado (puñetazos, porras): deja a 0 PG como mucho; inconsciente pero sin desangrarse ni morir */
   async applyDamage(damage, { nonlethal = false } = {}) {
     damage = Math.round(damage);
-    if (CONFIG.MARCA.variant.engine === "osr") damage = Math.max(1, damage);
+    if (CONFIG.MARCA.variant.like === "osr") damage = Math.max(1, damage);
     const before = this.system.hp.value;
     let value = before - damage;
     if (nonlethal) value = Math.max(value, Math.min(this.system.hp.value, 0));
