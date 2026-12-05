@@ -1,0 +1,485 @@
+{
+ "armas": [
+  {
+   "name": "Linterna",
+   "price": 1000,
+   "text": "el arma ilumina como si tuviera una linterna acoplada, pero el alcance de esta es de 30 metros."
+  },
+  {
+   "name": "Alcance Mejorado",
+   "price": 2000,
+   "text": "este efecto solo se puede aplicar a armas a distancia ligeras, y añade 10 metros a cada una de las tres distancias."
+  },
+  {
+   "name": "Arma +1",
+   "price": 2500,
+   "text": ""
+  },
+  {
+   "name": "Penetrante",
+   "price": 5000,
+   "text": "solo se puede aplicar a armas a distancia, y un arma con esta característica concede un bonificador de +2 al daño del arma."
+  },
+  {
+   "name": "Arma +2",
+   "price": 10000,
+   "text": ""
+  },
+  {
+   "name": "Arma +3",
+   "price": 20000,
+   "text": ""
+  },
+  {
+   "name": "Detectar Alienígena",
+   "price": 20000,
+   "text": "un arma con esta habilidad se ilumina cuando hay algún no-humano en un radio de 15 metros a su alrededor."
+  },
+  {
+   "name": "Detectar Humano",
+   "price": 20000,
+   "text": "un arma con esta habilidad se ilumina cuando hay algún humano en un radio de 15 metros a su alrededor."
+  },
+  {
+   "name": "Detectar Muertos vivientes",
+   "price": 20000,
+   "text": "un arma con esta habilidad se ilumina cuando hay algún muerto viviente en un radio de 15 metros a su alrededor."
+  },
+  {
+   "name": "Defensiva",
+   "price": 40000,
+   "text": "solo se puede aplicar a armas cuerpo a cuerpo, y un arma con esta característica concede un bonificador de +2 a la CA del portador."
+  },
+  {
+   "name": "Arma +4",
+   "price": 40000,
+   "text": ""
+  },
+  {
+   "name": "Arma +5",
+   "price": 80000,
+   "text": ""
+  },
+  {
+   "name": "Vorpalina",
+   "price": 80000,
+   "text": "un arma vorpalina dobla el rango de tiradas para un crítico del arma, es decir si el aventurero saca un 19 o un 20 en la tirada de ataque, consigue un golpe crítico automático, además ha de volver a lanzar 1d20 y, si con la tirada vuelve a obtener un resultado un 19 ó 20 cortará la cabeza de la criatura a la que se enfrente (o impactará en ella, si es de un disparo) y ésta morirá en el acto. Armas ARMADURAS Y ESCUDOS Armadura +1 2.000 Escudo +1 2.000 Armadura +2 6.000 Escudo +2 6.000 Armadura +3 12.000 Escudo +3 12.000 Armadura +4 24.000 Escudo +4 24.000 Armadura +5 48.000 Escudo +5 48.000 Linterna 1.000 Alcance Mejorado 2.000 Arma +1 2.500 Penetrante 5.000 Arma +2 10.000 Arma +3 20.000 Detectar Alienígena 20.000 Detectar Humano 20.000 Detectar Muertos vivientes 20.000 Defensiva 40.000 Arma +4 40.000 Arma +5 80.000 Vorpalina 80.000  105 Biogeles Estabilizados y Drogas Alienígenas Los biogeles son creados por avanzadas bioherramientas y generalmente se aplican inmediatamente, pero en algunos casos se pueden crear los llamado biogeles estabilizados, que no pierden sus capacidades. Crear estos biogeles requiere bioherramientas muy caras y de gran tamaño que solo las megacorporaciones y los gobiernos pueden crear, y que venden a aquel que pueda pagarlos. Los biogeles estabilizados tienen el mismo efecto que los biogeles equivalentes, como si hubiesen sido creados por un médico del nivel mínimo necesario para componer dicho biogel. Pero aparte de los biogeles estabilizados, tenemos las drogas alienígenas. Todas las drogas alienígenas tienen que superar una tirada de la habilidad usar sustancias peligrosas o se sufrirá el efecto indicado. Dicho efecto también se sufrirá si se consume la sustancia sin siquiera hacer una tirada de usar sustancias peligrosas. Por ejemplo: usar sustancias peligrosas: 2 indica que se sufrirán 2 puntos de vida directos, cuando usar sustancias peligrosas: 2d6 indicará que se sufrirán 2d6 puntos de daño."
+  }
+ ],
+ "armaduras": [
+  {
+   "name": "Armadura +1",
+   "price": 2000
+  },
+  {
+   "name": "Armadura +2",
+   "price": 6000
+  },
+  {
+   "name": "Armadura +3",
+   "price": 12000
+  },
+  {
+   "name": "Armadura +4",
+   "price": 24000
+  },
+  {
+   "name": "Armadura +5",
+   "price": 48000
+  },
+  {
+   "name": "Escudo +1",
+   "price": 2000
+  },
+  {
+   "name": "Escudo +2",
+   "price": 6000
+  },
+  {
+   "name": "Escudo +3",
+   "price": 12000
+  },
+  {
+   "name": "Escudo +4",
+   "price": 24000
+  },
+  {
+   "name": "Escudo +5",
+   "price": 48000
+  }
+ ],
+ "biogeles": [
+  {
+   "name": "Curar Heridas Leves",
+   "price": 150,
+   "potencia": 1
+  },
+  {
+   "name": "Purificar Agua y Comida",
+   "price": 50,
+   "potencia": 1
+  },
+  {
+   "name": "Quitar el miedo",
+   "price": 50,
+   "potencia": 1
+  },
+  {
+   "name": "Resistencia al Frío",
+   "price": 100,
+   "potencia": 1
+  },
+  {
+   "name": "Resistencia al Fuego",
+   "price": 100,
+   "potencia": 1
+  },
+  {
+   "name": "Crecimiento Animal",
+   "price": 300,
+   "potencia": 2
+  },
+  {
+   "name": "Curar enfermedad",
+   "price": 750,
+   "potencia": 2
+  },
+  {
+   "name": "Curar Heridas Graves",
+   "price": 750,
+   "potencia": 2
+  },
+  {
+   "name": "Neutralizar Veneno",
+   "price": 500,
+   "potencia": 2
+  },
+  {
+   "name": "Curar Heridas Críticas",
+   "price": 1500,
+   "potencia": 3
+  },
+  {
+   "name": "Revivir a los Muertos",
+   "price": 5000,
+   "potencia": 3
+  },
+  {
+   "name": "Sanar",
+   "price": 10000,
+   "potencia": 4
+  },
+  {
+   "name": "Restablecimiento",
+   "price": 20000,
+   "potencia": 4
+  },
+  {
+   "name": "Resurrección",
+   "price": 25000,
+   "potencia": 4
+  }
+ ],
+ "drogas": [
+  {
+   "name": "Aceite de Resistencia al Ácido",
+   "price": 15000,
+   "text": "Este biogel de textura aceitosa podremos aplicarlo en la piel o en cualquier material. La criatura u objeto que sea impregnada con este aceite es inmune a los 10 primeros puntos de daño por daño de ácido, electricidad, fuego, frío, radiación o sonido (según corresponda) que reciba durante 24 horas. Con una unidad de este biogel se puede untar a una criatura de tamaño normal con su equipo de armadura y arma tres veces antes de terminar el blister aplicador. Usar Sustancias Peligrosas: 1d6."
+  },
+  {
+   "name": "Aceite de Resistencia a la Electricidad",
+   "price": 10000,
+   "text": ""
+  },
+  {
+   "name": "Aceite de Resistencia al Fuego",
+   "price": 15000,
+   "text": "Este biogel de textura aceitosa podremos aplicarlo en la piel o en cualquier material. La criatura u objeto que sea impregnada con este aceite es inmune a los 10 primeros puntos de daño por daño de ácido, electricidad, fuego, frío, radiación o sonido (según corresponda) que reciba durante 24 horas. Con una unidad de este biogel se puede untar a una criatura de tamaño normal con su equipo de armadura y arma tres veces antes de terminar el blister aplicador. Usar Sustancias Peligrosas: 1d6."
+  },
+  {
+   "name": "Aceite de Resistencia al Frío",
+   "price": 10000,
+   "text": "Este biogel de textura aceitosa podremos aplicarlo en la piel o en cualquier material. La criatura u objeto que sea impregnada con este aceite es inmune a los 10 primeros puntos de daño por daño de ácido, electricidad, fuego, frío, radiación o sonido (según corresponda) que reciba durante 24 horas. Con una unidad de este biogel se puede untar a una criatura de tamaño normal con su equipo de armadura y arma tres veces antes de terminar el blister aplicador. Usar Sustancias Peligrosas: 1d6."
+  },
+  {
+   "name": "Aceite de Resistencia a la Radiación",
+   "price": 15000,
+   "text": ""
+  },
+  {
+   "name": "Aceite de Resistencia al Sonido",
+   "price": 10000,
+   "text": "Este biogel de textura aceitosa podremos aplicarlo en la piel o en cualquier material. La criatura u objeto que sea impregnada con este aceite es inmune a los 10 primeros puntos de daño por daño de ácido, electricidad, fuego, frío, radiación o sonido (según corresponda) que reciba durante 24 horas. Con una unidad de este biogel se puede untar a una criatura de tamaño normal con su equipo de armadura y arma tres veces antes de terminar el blister aplicador. Usar Sustancias Peligrosas: 1d6."
+  },
+  {
+   "name": "Droga de Aliento de Ácido",
+   "price": 30000,
+   "text": "Una vez ingerida esta droga y durante el plazo máximo de una hora, la criatura que se bebió la misma puede lanzar una bocanada del elemento en concreto del que sea la droga. Ese ataque se considera un ataque de arma de aliento de 10 m de largo y 5 de ancho, como si se tratara del aliento de un dragón. Este aliento causa 2d10 + 5 puntos de daño del tipo correspondiente a la droga a cualquier criatura que esté dentro de su radio de acción, pero permite una TS contra armas de aliento para sufrir la miBIOGELES ESTABILIZADOS Nivel de Potencia 1 Curar Heridas Leves 150 Purificar Agua y Comida 50 Quitar el miedo 50 Resistencia al Frío 100 Resistencia al Fuego 100 Nivel de Potencia 2 Crecimiento Animal 300 Curar enfermedad 750 Curar Heridas Graves 750 Neutralizar Veneno 500 Nivel de Potencia 3 Curar Heridas Críticas 1.500 Revivir a los Muertos 5.000 Nivel de Potencia 4 Sanar 10.000 Restablecimiento 20.000 Resurrección 25.000  106 tad del daño. Una poción se puede beber en cinco veces, permitiendo lanzar hasta cinco bocanadas diferentes. Usar Sustancias Peligrosas: 2d10+5 del tipo correspondiente."
+  },
+  {
+   "name": "Droga de Aliento de Electricidad",
+   "price": 20000,
+   "text": "Una vez ingerida esta droga y durante el plazo máximo de una hora, la criatura que se bebió la misma puede lanzar una bocanada del elemento en concreto del que sea la droga. Ese ataque se considera un ataque de arma de aliento de 10 m de largo y 5 de ancho, como si se tratara del aliento de un dragón. Este aliento causa 2d10 + 5 puntos de daño del tipo correspondiente a la droga a cualquier criatura que esté dentro de su radio de acción, pero permite una TS contra armas de aliento para sufrir la miBIOGELES ESTABILIZADOS Nivel de Potencia 1 Curar Heridas Leves 150 Purificar Agua y Comida 50 Quitar el miedo 50 Resistencia al Frío 100 Resistencia al Fuego 100 Nivel de Potencia 2 Crecimiento Animal 300 Curar enfermedad 750 Curar Heridas Graves 750 Neutralizar Veneno 500 Nivel de Potencia 3 Curar Heridas Críticas 1.500 Revivir a los Muertos 5.000 Nivel de Potencia 4 Sanar 10.000 Restablecimiento 20.000 Resurrección 25.000  106 tad del daño. Una poción se puede beber en cinco veces, permitiendo lanzar hasta cinco bocanadas diferentes. Usar Sustancias Peligrosas: 2d10+5 del tipo correspondiente."
+  },
+  {
+   "name": "Droga de Aliento de Fuego",
+   "price": 30000,
+   "text": "Una vez ingerida esta droga y durante el plazo máximo de una hora, la criatura que se bebió la misma puede lanzar una bocanada del elemento en concreto del que sea la droga. Ese ataque se considera un ataque de arma de aliento de 10 m de largo y 5 de ancho, como si se tratara del aliento de un dragón. Este aliento causa 2d10 + 5 puntos de daño del tipo correspondiente a la droga a cualquier criatura que esté dentro de su radio de acción, pero permite una TS contra armas de aliento para sufrir la miBIOGELES ESTABILIZADOS Nivel de Potencia 1 Curar Heridas Leves 150 Purificar Agua y Comida 50 Quitar el miedo 50 Resistencia al Frío 100 Resistencia al Fuego 100 Nivel de Potencia 2 Crecimiento Animal 300 Curar enfermedad 750 Curar Heridas Graves 750 Neutralizar Veneno 500 Nivel de Potencia 3 Curar Heridas Críticas 1.500 Revivir a los Muertos 5.000 Nivel de Potencia 4 Sanar 10.000 Restablecimiento 20.000 Resurrección 25.000  106 tad del daño. Una poción se puede beber en cinco veces, permitiendo lanzar hasta cinco bocanadas diferentes. Usar Sustancias Peligrosas: 2d10+5 del tipo correspondiente."
+  },
+  {
+   "name": "Droga de Aliento de Frío",
+   "price": 20000,
+   "text": "Una vez ingerida esta droga y durante el plazo máximo de una hora, la criatura que se bebió la misma puede lanzar una bocanada del elemento en concreto del que sea la droga. Ese ataque se considera un ataque de arma de aliento de 10 m de largo y 5 de ancho, como si se tratara del aliento de un dragón. Este aliento causa 2d10 + 5 puntos de daño del tipo correspondiente a la droga a cualquier criatura que esté dentro de su radio de acción, pero permite una TS contra armas de aliento para sufrir la miBIOGELES ESTABILIZADOS Nivel de Potencia 1 Curar Heridas Leves 150 Purificar Agua y Comida 50 Quitar el miedo 50 Resistencia al Frío 100 Resistencia al Fuego 100 Nivel de Potencia 2 Crecimiento Animal 300 Curar enfermedad 750 Curar Heridas Graves 750 Neutralizar Veneno 500 Nivel de Potencia 3 Curar Heridas Críticas 1.500 Revivir a los Muertos 5.000 Nivel de Potencia 4 Sanar 10.000 Restablecimiento 20.000 Resurrección 25.000  106 tad del daño. Una poción se puede beber en cinco veces, permitiendo lanzar hasta cinco bocanadas diferentes. Usar Sustancias Peligrosas: 2d10+5 del tipo correspondiente."
+  },
+  {
+   "name": "Droga de Aliento de Radiación",
+   "price": 30000,
+   "text": "Una vez ingerida esta droga y durante el plazo máximo de una hora, la criatura que se bebió la misma puede lanzar una bocanada del elemento en concreto del que sea la droga. Ese ataque se considera un ataque de arma de aliento de 10 m de largo y 5 de ancho, como si se tratara del aliento de un dragón. Este aliento causa 2d10 + 5 puntos de daño del tipo correspondiente a la droga a cualquier criatura que esté dentro de su radio de acción, pero permite una TS contra armas de aliento para sufrir la miBIOGELES ESTABILIZADOS Nivel de Potencia 1 Curar Heridas Leves 150 Purificar Agua y Comida 50 Quitar el miedo 50 Resistencia al Frío 100 Resistencia al Fuego 100 Nivel de Potencia 2 Crecimiento Animal 300 Curar enfermedad 750 Curar Heridas Graves 750 Neutralizar Veneno 500 Nivel de Potencia 3 Curar Heridas Críticas 1.500 Revivir a los Muertos 5.000 Nivel de Potencia 4 Sanar 10.000 Restablecimiento 20.000 Resurrección 25.000  106 tad del daño. Una poción se puede beber en cinco veces, permitiendo lanzar hasta cinco bocanadas diferentes. Usar Sustancias Peligrosas: 2d10+5 del tipo correspondiente."
+  },
+  {
+   "name": "Droga de Aliento de Sonido",
+   "price": 20000,
+   "text": "Una vez ingerida esta droga y durante el plazo máximo de una hora, la criatura que se bebió la misma puede lanzar una bocanada del elemento en concreto del que sea la droga. Ese ataque se considera un ataque de arma de aliento de 10 m de largo y 5 de ancho, como si se tratara del aliento de un dragón. Este aliento causa 2d10 + 5 puntos de daño del tipo correspondiente a la droga a cualquier criatura que esté dentro de su radio de acción, pero permite una TS contra armas de aliento para sufrir la miBIOGELES ESTABILIZADOS Nivel de Potencia 1 Curar Heridas Leves 150 Purificar Agua y Comida 50 Quitar el miedo 50 Resistencia al Frío 100 Resistencia al Fuego 100 Nivel de Potencia 2 Crecimiento Animal 300 Curar enfermedad 750 Curar Heridas Graves 750 Neutralizar Veneno 500 Nivel de Potencia 3 Curar Heridas Críticas 1.500 Revivir a los Muertos 5.000 Nivel de Potencia 4 Sanar 10.000 Restablecimiento 20.000 Resurrección 25.000  106 tad del daño. Una poción se puede beber en cinco veces, permitiendo lanzar hasta cinco bocanadas diferentes. Usar Sustancias Peligrosas: 2d10+5 del tipo correspondiente."
+  },
+  {
+   "name": "Líquido de Disminución",
+   "price": 5000,
+   "text": "Cuando una criatura se bebe este líquido, la criatura y todo el equipo que lleva en ese momento disminuye de tamaño hasta tener unos 10 cm de altura, quedando el resto de dimensiones en proporción a su altura. Dura 4 horas. Usar Sustancias Peligrosas: 3d6."
+  },
+  {
+   "name": "Líquido de Aceleración",
+   "price": 10000,
+   "text": "Esta droga alienígena otorga a la criatura que la bebe un índice de movimiento dos veces superior al suyo normal, además la criatura tiene un ataque adicional cada dos asaltos si entra en combate bajo los efectos de la droga, que duran 2 horas. Usar Sustancias Peligrosas: 1d6."
+  },
+  {
+   "name": "Líquido de Velocidad",
+   "price": 50000,
+   "text": "Esta droga alienígena otorga a la criatura que la bebe un índice de movimiento tres veces superior al suyo normal, además la criatura tiene un ataque adicional por asalto si entra en combate bajo los efectos de la poción, que duran 6 horas. Usar Sustancias Peligrosas: 3d6. Joyas Alienígenas Parece ser que los anillos, broches, diademas, cadenas, coronas y pulseras no son únicamente un concepto humano. Los alienígenas también poseen este tipo de artefactos, pero sus joyas no son meros objetos decorativos, sino que muchos de ellos han sido imbuidos de extraordinarios poderes, gracias a arcanas tecnoenergías, capaces de lograr maravillosos y terroríficos efectos. Todos los objetos que presentamos a continuación pueden tomar la forma de cualquiera de esas joyas, u otras distintas, según consideremos oportuno, pero Drogas ALIENÍGENAS joyas ALIENÍGENAS Acción Libre 40.000 Caída de Pluma 2.200 Caminar sobre el Agua 2.500 Collar de Proyectiles 50.000 Devolver Poderes Psiónicos 40.000 Gema de Protección +1 2.000 Gema de Protección +2 8.000 Gema de Protección +3 18.000 Invisibilidad 20.000 Joya de la Falsa Verdad 25.000 Joya de la Verdad 25.000 Joya del Escudo Psíquico 80.000 Joya de Intelecto 5.000 Joya de Sabiduría 5.000 Nadar 2.500 Piedra de la Buena Suerte 10.000 Piedras de Poder 80.000 Resistencia a los Elementos 50.000 Teseracto de Salto 2.500 Teseracto de Telequinesis 25.000 Aceite de Resistencia al Ácido 15.000 Aceite de Resistencia a la Electricidad 10.000 Aceite de Resistencia al Fuego 15.000 Aceite de Resistencia al Frío 10.000 Aceite de Resistencia a la Radiación 15.000 Aceite de Resistencia al Sonido 10.000 Droga de Aliento de Ácido 30.000 Droga de Aliento de Electricidad 20.000 Droga de Aliento de Fuego 30.000 Droga de Aliento de Frío 20.000 Droga de Aliento de Radiación 30.000 Droga de Aliento de Sonido 20.000 Líquido de Disminución 5.000 Líquido de Aceleración 10.000 Líquido de Velocidad 50.000  107 para facilitar la labor siempre podremos lanzar 1d6 y consultar esta lista: 1.\tAnillos. 2.\tBroches. 3.\tDiademas. 4.\tCadenas. 5.\tCoronas. 6.\tPulseras"
+  }
+ ],
+ "joyas": [
+  {
+   "name": "Acción Libre",
+   "price": 40000,
+   "text": "Cualquier criatura que lleve esta joya puede moverse y atacar de manera normal aunque se encuentre en una zona que impida el movimiento convencional, o se vea afectado por un poder, mutación o cualquier efecto que ralentice su movimiento . Además, si se sumerge bajo el agua su índice de movimiento será el mismo que si estuviera en tierra."
+  },
+  {
+   "name": "Caída de Pluma",
+   "price": 2200,
+   "text": "Esta joya tiene grabadas tres plumas de un animal desconocido. Permite al portador, en caso de caída desde una altura superior a 2 metros y pronunciando la palabra de mando, caer como si fuera una pluma y evitar todo el daño que pudiera sufrir por la caída."
+  },
+  {
+   "name": "Caminar sobre el Agua",
+   "price": 2500,
+   "text": "El portador de esta joya puede caminar sobre el agua como si se tratara de tierra firme, pudiendo transportar su carga máxima sin problemas."
+  },
+  {
+   "name": "Collar de Proyectiles",
+   "price": 50000,
+   "text": "Esta especie de gargantilla de oro es una cadena con doce eslabones, en el centro de cada eslabón hay incrustada una gema, cada una de un tipo diferente. Cuando el usuario se pone el collar y pronuncia la palabra de mando, las gemas se convierten en pequeños proyectiles que el portador puede lanzar hasta una distancia máxima de 25 metros. Cuando llegan a esa distancia o impactan contra algo, estallan como una bola de fuego. Para determinar el daño que hace la bola de fuego se lanza 1d20, el número que salga será la cantidad de dados de seis de daño que hace el proyectil, es decir lanzamos 1d20, el resultado es de 17, lo que quiere decir que la bola de fuego causa 17d6 puntos de daño. Usar aparatos alienígenas: el daño del proyectil que se quiere usar que se determina después de usarlo."
+  },
+  {
+   "name": "Devolver Poderes Psiónicos",
+   "price": 40000,
+   "text": "esta joya está llena de símbolos obscenos y es desagradable al tacto, aunque nadie podría decir exactamente por qué. Una vez se activa, y durante la siguiente hora, provocará que los poderes psiónicos que sean lanzados contra su portador se vuelvan, si este lo desea, contra el psíquico que los ha lanzado, así este se verá afectado por el efecto del poder, aunque tiene derecho a las tiradas de salvación de conjuros si las hubiere. Usar aparatos alienígenas: 2d6  108"
+  },
+  {
+   "name": "Gema de Protección +1",
+   "price": 2000,
+   "text": "tiene la apariencia de un insecto alienígena tallado en una gema. Concede al portador un bonificador de mejora de armadura de +1, +2 ó +3 según el tipo, aunque para activarlo y que una persona pueda usarlo se requiere una tirada de usar aparatos alienígenas causando tantos dados de 8 de daño como protección proporcione la joya al que haga la tirada (no necesariamente el portador) en caso de fallo, o causando ese mismo daño al que va a llevarla, que a partir de ese momento tendrá la gema en forma de animal fusionada en el centro de su pecho, recibiendo el bono de la protección. La gema de protección solo se soltará cuando el portador muera, y para poder usarla habrá que realizar el proceso de nuevo."
+  },
+  {
+   "name": "Gema de Protección +2",
+   "price": 8000,
+   "text": "tiene la apariencia de un insecto alienígena tallado en una gema. Concede al portador un bonificador de mejora de armadura de +1, +2 ó +3 según el tipo, aunque para activarlo y que una persona pueda usarlo se requiere una tirada de usar aparatos alienígenas causando tantos dados de 8 de daño como protección proporcione la joya al que haga la tirada (no necesariamente el portador) en caso de fallo, o causando ese mismo daño al que va a llevarla, que a partir de ese momento tendrá la gema en forma de animal fusionada en el centro de su pecho, recibiendo el bono de la protección. La gema de protección solo se soltará cuando el portador muera, y para poder usarla habrá que realizar el proceso de nuevo."
+  },
+  {
+   "name": "Gema de Protección +3",
+   "price": 18000,
+   "text": "tiene la apariencia de un insecto alienígena tallado en una gema. Concede al portador un bonificador de mejora de armadura de +1, +2 ó +3 según el tipo, aunque para activarlo y que una persona pueda usarlo se requiere una tirada de usar aparatos alienígenas causando tantos dados de 8 de daño como protección proporcione la joya al que haga la tirada (no necesariamente el portador) en caso de fallo, o causando ese mismo daño al que va a llevarla, que a partir de ese momento tendrá la gema en forma de animal fusionada en el centro de su pecho, recibiendo el bono de la protección. La gema de protección solo se soltará cuando el portador muera, y para poder usarla habrá que realizar el proceso de nuevo."
+  },
+  {
+   "name": "Invisibilidad",
+   "price": 20000,
+   "text": "aparentemente es una joya de metal convencional, aunque si uno la toca, notará como pulsa y vibra gracias a la energía de su interior. Permite al portador volverse invisible como si se tratara del poder psiónico de mismo nombre, hasta un máximo de tres veces diarias. Usar aparatos alienígenas: 3"
+  },
+  {
+   "name": "Joya de la Falsa Verdad",
+   "price": 25000,
+   "text": "Esta joya funciona de manera sencilla, aquella criatura que se la ponga puede decir la verdad pero esto le causará dolor. O bien no contesta una pregunta, o bien miente, o sufre 1d6 de daño por cada verdad que diga. Es indistinguible de la Joya de la Verdad."
+  },
+  {
+   "name": "Joya de la Verdad",
+   "price": 25000,
+   "text": "Esta joya funciona de manera sencilla, aquella criatura que se la ponga no puede mentir de ninguna manera. O bien no contesta una pregunta, o bien dice la verdad, o sufre 1d6 de daño por cada mentira que diga. Es indistinguible de la Joya de la Falsa Verdad."
+  },
+  {
+   "name": "Joya del Escudo Psíquico",
+   "price": 80000,
+   "text": "esta joya inmuniza al usuario de los efectos de cualquier poder psiónico o mutante que intente penetrar en su mente."
+  },
+  {
+   "name": "Joya de Intelecto",
+   "price": 5000,
+   "text": "se trata de una joya con una gema incrustada en forma de cerebro en miniatura, bastante de desagradable de ver. Sin duda es caliente al tacto. Una vez puesta, el portador aumenta su puntuación de Inteligencia en 2, pero su puntuación en Carisma disminuye en 1."
+  },
+  {
+   "name": "Joya de Sabiduría",
+   "price": 5000,
+   "text": "se trata de una joya con una gema incrustada en forma de corazón en miniatura de gran detalle, bastante de desagradable de ver pues muestra venas e incluso al mirarlo uno juraría que gotea sangre, siendo caliente al tacto. Una vez puesta, el portador aumenta su puntuación de Sabiduría en 2, pero su puntuación en Carisma disminuye en 1."
+  },
+  {
+   "name": "Nadar",
+   "price": 2500,
+   "text": "este anillo hecho con extraños huesos procedentes de una criatura subacuática, permite al portador nadar sin tener en cuenta el peso de su equipo, sin fatigarse, aunque su portador no supiera nadar antes de poseer el anillo."
+  },
+  {
+   "name": "Piedra de la Buena Suerte",
+   "price": 10000,
+   "text": "esta piedra de obsidiana perfectamente pulida concede al portador un bonificador +1 a todas sus tiradas de salvación. Además, si se supera una tirada de usar aparatos alienígenas: 3d6, el portador puede repetir una tirada de salvación de su elección. Esta segunda tirada será definitiva aunque el resultado sea peor que el de la primera."
+  },
+  {
+   "name": "Piedras de Poder",
+   "price": 80000,
+   "text": "Estas piedras tras activarlas otorgan al portador diferentes poderes durante los siguientes 10 días en función del color de las mismas. Las piedras de poder flotan alrededor de la cabeza del portador para otorgar sus efectos, y son claramente visibles. Como máximo una criatura puede usar tres piedras de poder a la vez. Los colores de las piedras y sus poderes son los siguientes: azul (+ 1 punto a Fuerza), amarillo (+1 punto a Inteligencia), blanco (regenera 1 pg/turno), dorado (+2 a CA), naranja (+1 punto a Destreza), Negro (+1 nivel de experiencia), plateado  109 (+1 a CA), rojo (+1 punto a Sabiduría), violeta (+1 punto a Constitución), y verde (+1 punto a Carisma). Usar aparatos alienígenas: 1d20"
+  },
+  {
+   "name": "Resistencia a los Elementos",
+   "price": 50000,
+   "text": "existen un total de seis tipos diferentes de joyas dependiendo de la clase de energía que se trate. Confieren al portador una resistencia de 20 puntos de vida contra el daño causado por el tipo de energía correspondiente. Las diferentes joyas pueden ser de resistencia al ácido, electricidad, fuego, frío, radiación o sonido. Por ejemplo, si un aventurero recibe la descarga de un rayo que le causaría normalmente 28 puntos de daño, el aventurero ignoraría los 20 primeros puntos de daño y sólo recibiría 8. Si el daño causado hubiera sido, por ejemplo, de 16, el aventurero no recibiría daño alguno portando la joya."
+  },
+  {
+   "name": "Teseracto de Salto",
+   "price": 2500,
+   "text": "El portador de esta joya (generalmente un teseracto energético estabilizado engarzado en un gargantilla) puede realizar saltos de hasta 10 metros hacia delante y 5 hacia atrás, o bien a los lados o para arriba."
+  },
+  {
+   "name": "Teseracto de Telequinesis",
+   "price": 25000,
+   "text": "Mediante esta joya el usuario puede mover objetos de hasta un máximo de 200 kg, el Narrador lanzará 1d100 y multiplicara el número que salga por dos, este resultado será el peso máximo del objeto que se puede mover con este anillo. Sólo es posible mover un objeto a la vez. Usar aparatos alienígenas: 2d6 Objetos Alienígenas"
+  }
+ ],
+ "objetos": [
+  {
+   "name": "Bolsa de Tíndalos",
+   "price": 0,
+   "text": "Aparentemente se asemeja a una bolsa de cuero endurecido y encerado para impermeabilizarlo. No obstante, este objeto guarda en su interior un espacio dimensional enorme que nos permitirá guardar multitud de objetos, pudiendo alojar hasta un máxiOBJETOS ALIENÍGENAS Bolsa de Tíndalos Botas de Levitar 7.500 Botas de Movimiento Acelerado 12.000 Botas de Salto 5.000 Brazales +4 32.000 Brazales +8 64.000 Brazales de Destreza 5.000 Brazales de Fuerza 5.000 Capa Alada 25.000 Capa de Profundo 10.000 Capa de Protección +1 10.000 Capa de Protección +2 30.000 Capa de Protección +3 50.000 Cinturón de Constitución 7.000 Cuerda de Escalada 4.000 Cuerno Sónico 20.000 Disco Volador 50.000 Esfera cristalina de Dzinj 50.000 Figuritas de Invocación Alienígena 20.000 Gafas Alienígenas 2.000 Máscara de Comprender Lenguajes 5.000 Máscara de Disfraz 18.000 Rifle desintegrador tulsan 40000 Toga de resistencia a poderes psiónicos 50.000  110 mo de 500 kilogramos de peso en su interior. El saco, independientemente de la carga que guarde, nunca superará los 30 kilogramos de peso. Usar aparatos alienígenas: 2. Es posible que el uso continuado de este objeto atraiga a un Perro de Tíndalos, ya que la bolsa almacena los objetos en los pliegues espacio-temporales, donde viven estas horribles criaturas."
+  },
+  {
+   "name": "Botas de Levitar",
+   "price": 7500,
+   "text": "Estas botas permiten al usuario ascender o descender verticalmente, la velocidad de subida o de bajada es de 5 metros por asalto sin importar el peso de la criatura, además podrá cargar el peso que pueda llevar normalmente. Pero cada vez que deje de moverse verticalmente para moverse en otra dirección se considera un uso nuevo, y requiere usar aparatos alienígenas: 1"
+  },
+  {
+   "name": "Botas de Movimiento Acelerado",
+   "price": 12000,
+   "text": "estas botas de manufactura alienígena permiten al portador moverse tres veces al día al triple de su capacidad de movimiento."
+  },
+  {
+   "name": "Botas de Salto",
+   "price": 5000,
+   "text": "Cualquiera que se ponga estas botas tiene la habilidad de realizar grandes saltos de hasta 10 metros sin tener siquiera que correr para tomar impulso y de 20 metros si corre para tomar impulso."
+  },
+  {
+   "name": "Brazales +4",
+   "price": 32000,
+   "text": "los brazales tienen el aspecto de unas ajorcas ornamentales de extraña manufactura, pero en realidad conceden al portador un +4 a la CA. Hay que tener en cuenta que este beneficio a la CA no es aplicable si el aventurero lleva armadura."
+  },
+  {
+   "name": "Brazales +8",
+   "price": 64000,
+   "text": "igual que los brazales +4, pero conceden un bonificador de +8."
+  },
+  {
+   "name": "Brazales de Destreza",
+   "price": 5000,
+   "text": "este par de brazales fabricados en un extraño metal se colocan alrededor de las dos muñecas, obsequiando al portador con un +2 a la puntuación de Destreza si se activan correctamente. Para activarlos y que una persona pueda usarlos se requiere una tirada de usar aparatos alienígenas. Un fallo en la tirada causará 2d8 de daño al usuario. El portador a partir de ese momento tendrá el brazal completamente fusionado con su brazo, por lo que no se lo podrá quitar nunca, recibiendo el bono a su DES. Los brazales de destreza solo se soltarán cuando el portador muera, y para poder usarlos habrá que realizar el proceso de nuevo."
+  },
+  {
+   "name": "Brazales de Fuerza",
+   "price": 5000,
+   "text": "este par de brazales fabricados en un extraño metal se colocan alrededor de las dos muñecas, obsequiando al portador con un +2 a la puntuación de Fuerza si se activan correctamente. Para activarlos y que una persona pueda usarlos se requiere una tirada de usar aparatos alienígenas. Un fallo en la tirada causará 2d8 de daño al usuario. El portador a partir de ese momento tendrá el brazal completamente fusionado con su brazo, por lo que no se lo podrá quitar nunca, recibiendo el bono a su FUE. Los brazales de fuerza solo se soltarán cuando el portador muera, y para poder usarlos habrá que realizar el proceso de nuevo."
+  },
+  {
+   "name": "Capa Alada",
+   "price": 25000,
+   "text": "Esta capa de apariencia normal se transforma en un par de alas cuando se supera una tirada de usar aparatos alienígenas: 1d10, y concede al portador la capacidad de volar a una velocidad de 20 metros por asalto durante un máximo de una hora, una vez agotado este tiempo las alas no se podrán volver a usar hasta transcurridas 24 horas. El peso máximo que pueden transportar las alas es de 250 kg incluyendo el peso  111 del aventurero. Hay diferentes diseños de capas aladas que imitan cientos de alas de criaturas alienígenas. Usar aparatos alienígenas: 1d10"
+  },
+  {
+   "name": "Capa de Profundo",
+   "price": 10000,
+   "text": "Este objeto tiene el aspecto de una capa de cuero engrasado. Sin embargo cuando un individuo viste esta prenda y se introduce en agua salada, la capa se activa de inmediato, adhiriéndose al cuerpo y otorgándole así la capacidad de moverse bajo el agua con un índice de movimiento de 20 metros, además de dotar a la criatura con la capacidad de respirar bajo el agua. Por lo demás, el usuario mantiene todas las características que tuviera antes de sumergirse en el agua. Usar aparatos alienígenas: 2d6"
+  },
+  {
+   "name": "Capa de Protección +1",
+   "price": 10000,
+   "text": "Estas capas se pueden presentar de diferentes formas en función de su capacidad de protección, pero son todas de un extraño material sintético que nunca se mancha. Existen diferentes capas que ofrecen bonificadores a la categoría de armadura y a las tiradas de salvación, así una capa +1 incrementa en uno la categoría de armadura y da un +1 a las tiradas de salvación. Existen capas con bonificadores de +1 a +3. Si el aventurero lleva una armadura que no sea ligera sólo le será útil el bonificador a las tiradas de salvación, el bonificador a la CA, solo funciona si el aventurero no lleva armadura o lleva armadura ligera."
+  },
+  {
+   "name": "Capa de Protección +2",
+   "price": 30000,
+   "text": "Estas capas se pueden presentar de diferentes formas en función de su capacidad de protección, pero son todas de un extraño material sintético que nunca se mancha. Existen diferentes capas que ofrecen bonificadores a la categoría de armadura y a las tiradas de salvación, así una capa +1 incrementa en uno la categoría de armadura y da un +1 a las tiradas de salvación. Existen capas con bonificadores de +1 a +3. Si el aventurero lleva una armadura que no sea ligera sólo le será útil el bonificador a las tiradas de salvación, el bonificador a la CA, solo funciona si el aventurero no lleva armadura o lleva armadura ligera."
+  },
+  {
+   "name": "Capa de Protección +3",
+   "price": 50000,
+   "text": "Estas capas se pueden presentar de diferentes formas en función de su capacidad de protección, pero son todas de un extraño material sintético que nunca se mancha. Existen diferentes capas que ofrecen bonificadores a la categoría de armadura y a las tiradas de salvación, así una capa +1 incrementa en uno la categoría de armadura y da un +1 a las tiradas de salvación. Existen capas con bonificadores de +1 a +3. Si el aventurero lleva una armadura que no sea ligera sólo le será útil el bonificador a las tiradas de salvación, el bonificador a la CA, solo funciona si el aventurero no lleva armadura o lleva armadura ligera."
+  },
+  {
+   "name": "Cinturón de Constitución",
+   "price": 7000,
+   "text": "este cinturón está fabricado en un extraño metal de propiedades sigulares, obsequiando al portador con un +2 a la puntuación de constitución si se activa correctamente. Para activarlo y que una persona pueda usarlo se requiere una tirada de usar aparatos alienígenas. Un fallo en la tirada causará 3d6 de daño al usuario. El portador a partir de ese momento tendrá el cinturón completamente fusionado con su brazo, por lo que no se lo podrá quitar nunca, recibiendo el bono a su CON. Además, el cinturón es capaz de engancharse y soltar los pantalones del portador solo con que lo desee, pero resultará obvio para quien se fije que el usuario posee una especie de cinturón de metal fusionado a su cuerpo. El cinturón de constitución solo se soltará cuando el portador muera, y para poder usarlo habrá que realizar el proceso de nuevo."
+  },
+  {
+   "name": "Cuerda de Escalada",
+   "price": 4000,
+   "text": "tiene la apariencia de un trozo de cuerda de 20 cm, con una palabra de mando la cuerda se expandirá hasta 20 metros de largo y se moverá en la dirección que ordene el portador a una velocidad de 5 metros por turno; además la cuerda se atará a cualquier cosa que desee el portador, siempre que sea posible, pudiendo aguantar hasta un máximo de 1.500 kg. También se puede ordenar a la cuerda que se anude facilitando así que se pueda subir por ella, aunque esto acortará su longitud a 10 metros."
+  },
+  {
+   "name": "Cuerno Sónico",
+   "price": 20000,
+   "text": "Esta cosa, proveniente de una extraña criatura alienígena, suena como un cuerno normal, sin embargo, cuando se sopla por uno de sus extremos para hacerlo sonar, sale del mismo un sonido brutal que aturde e inflige daño a cualquier criatura que esté a menos de 25 metros de radio. Las criaturas afectadas deberán realizar una tirada de salvación contra poderes psiónicos, si la superan quedarán aturdidos durante un asalto, si la fallan quedarán aturdidos durante 2d4 asaltos y sufren 1d10 puntos de golpe. Usar aparatos alienígenas: mismo efecto que las víctimas.  112"
+  },
+  {
+   "name": "Disco Volador",
+   "price": 50000,
+   "text": "Nadie sabe cómo exactamente, pero algunas civilizaciones alienígenas disponen de la tecnología para fabricar estos maravilloso discos voladores, capaces de moldear la gravedad a su antojo. Cada tipo tendrá una velocidad de vuelo, carga y tamaño diferente tal y como se recoge en la siguiente tabla: Tamaño Capacidad Velocidad Peso 1 m x 1,50 m 1 persona 40 150 kg 1,50 m x 2 m 2 personas 35 300 kg 2 m x 2,5 m 3 personas 30 450 kg 2,5 m x 3 m 4 personas 25 600 kg El uso del disco requiere superar una tirada de usar aparatos alienígenas: 1d10. Una vez activado el disco, éste responderá a las acciones verbales del aventurero que lo activó, y funcionará durante las siguientes 6 horas, momento en el que será necesario realizar una nueva tirada de usar aparatos alienígenas. Si se desactiva en pleno vuelo nunca cae, sino que deposita a los que vayan en él en la superficie."
+  },
+  {
+   "name": "Esfera cristalina de Dzinj",
+   "price": 50000,
+   "text": "Esta bola de aspecto normal y unos 20 cm de diámetro, es un poderoso dispositivo de observación a distancia, a través de ella cualquiera que sepa como usarla puede ver lo que ocurre en cualquier plano de existencia. Para poder usarla se ha de conocer a la criatura o lugar que desea observar, las posibilidades de éxito dependerán del conocimiento del usuario, tal y como se describe en la siguiente tabla. Si se tienen éxito en la localización, el usuario podrá observar durante una hora, aunque la criatura observada tiene derecho a una tirada de salvación contra psiónica. Si superara la tirada, la criatura sabrá que está siendo observada. Una bola de cristal se puede usar tres veces al día. Usar aparatos alienígenas: 3d6 Localizar Criatura o Lugar Prob. Muy conocido personalmente 100% Poco conocido personalmente 85% Solo se tiene una descripción 50% Posesión de una prenda u objeto 50% Sin información 0% Si está en otro plano -25%"
+  },
+  {
+   "name": "Figuritas de Invocación Alienígena",
+   "price": 20000,
+   "text": "cada una de esta figuritas aparenta ser una estatua diminuta de aproximadamente 30 centímetros de alto representando a una criatura alienígena tipo arcaico menor. Si se lanza la figurita al tiempo que se pronuncia la palabra de mando, ésta se convertirá durante los próximos 5 minutos en la criatura alienígena representada. Usar aparatos alienígenas: si se falla la criatura aparece, pero ataca al portador."
+  },
+  {
+   "name": "Gafas Alienígenas",
+   "price": 2000,
+   "text": "Estas gafas formidables poseen los ojos de una criatura alienígena en lugar de cristales. Al colocar las gafas en la cara, los ojos alienígenas sustituyen (temporalmente) a los ojos del usuario, lo que incrementa  113 su límite de visión exponencialmente, pudiendo ver con claridad al triple de distancia que un humano normal. Usar aparatos alienígenas: ceguera 1d6 horas"
+  },
+  {
+   "name": "Máscara de Comprender Lenguajes",
+   "price": 5000,
+   "text": "Cualquier criatura que se ponga esta máscara será capaz de hablar y escribir cualquier idioma y de leer cualquier tipo de escritura con una probabilidad del 100% de éxito, siempre que active correctamente la máscara. Cada activación dura 24h. Usar aparatos alienígenas: 1d6"
+  },
+  {
+   "name": "Máscara de Disfraz",
+   "price": 18000,
+   "text": "El uso de esta máscara alienígena permite al portador cambiar su aspecto y equipo durante 6 horas de acuerdo con la siguiente lista: \u0017 \u0017 Altura: +/-50% de la altura real \u0017 \u0017 Peso: +/-50% del peso real \u0017 \u0017 Sexo: Varón o hembra \u0017 \u0017 Pelo: Cualquier color \u0017 \u0017 Ojos: Cualquier color \u0017 \u0017 Cutis: Cualquier color \u0017 \u0017 Rasgos faciales: Altamente mutables \u0017 \u0017 Raza: cualquiera humanoide del mismo tamaño. \u0017 \u0017 Equipo: acorde con la raza o el sexo cambiado. La única manera de detectar el cambio es mediante el poder de visión psiónica, ya que la criatura desprenderá un aura psiónica alterando la psicoesfera a su alrededor. Además, si el comportamiento de la criatura disfrazada no es acorde con su raza o sexo, podremos permitir a cualquier observador superar una TS contra poderes psiónicos para darse cuenta del engaño. Usar aparatos alienígenas: 2d8"
+  },
+  {
+   "name": "Rifle desintegrador tulsan",
+   "price": 40000,
+   "text": "se trata de una de las más letales y temidas armas de toda la Galaxia, tan difíciles de fabricar que apenas pueden encontrarse hoy. Cada uno de estos rifles es montado a mano por los más hábiles armeros tulsan, empleando avanzadas técnicas de ensamblaje. El desintegrador utiliza una pila de odium refinado, que le proporciona su brutal energía, capaz de reducir a nivel subatómico la materia de manera instantánea. Es necesario emplear ambas manos para manejar este rifle, que proyecta un rayo de color violáceo a alta velocidad. Cualquier criatura golpeada por el mismo debe realizar una tirada de salvación contra arma de aliento con un penalizador de 2 a la tirada. Si la víctima falla la tirada, ésta quedará desintegrada (no es posible revivirla por ningún medio). En caso de que la tirada de salvación tuviera éxito, el objetivo sólo sufrirá 6d6 de daño. Este rifle sólo tiene capacidad para desintegrar 6 metros cúbicos de materia. Cuando se dispara sobre una criatura enorme con éxito, ésta no se desintegrará por completo, tan sólo el equivalente a una porción de 6 metros cúbicos de materia. Las células de energía de odium refinado para hacer funcionar este arma son muy escasas, y su coste es de 1.000 créditos. Cada célula de energía proporciona munición para 20 disparos."
+  },
+  {
+   "name": "Toga de resistencia a poderes psiónicos",
+   "price": 50000,
+   "text": "realizada de tejido similar a la piel humana, ésta se lleva por encima de la armadura o la vestimenta normal. Una vez se activa, y durante la siguientes 12 horas, concederá al portador un +4 a sus tiradas de salvación contra poderes psiónicos. Usar aparatos alienígenas: 1d10. Rifle desintegrador tulsan Coste Daño Munición Disparos Peso Distancia Corta Distancia Media Distancia Larga 40.000 Cr. Desintegración o 6d6 Energía (20) 1 6 Kg. 100 m 150 m 300 m"
+  }
+ ],
+ "same": true
+}
