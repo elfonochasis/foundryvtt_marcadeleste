@@ -1,13 +1,14 @@
 # La Marca del Este para FoundryVTT
 
-Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del Este** en sus dos ediciones jugables:
+Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del Este** en sus tres ediciones jugables:
 
 | Juego | Motor | Resumen |
 |---|---|---|
 | **Aventuras en la Marca del Este** (Caja Roja) | `osr` | CA descendente (base 9) o ascendente, THAC0, 5 tiradas de salvación, tiradas bajo característica, turnos de exploración de 10 minutos. |
 | **Crónicas de la Marca** | `d20` | CA 10, bono de ataque, salvaciones y pruebas contra ND (12 CP / 18 CS + GD), categorías primarias y secundarias, carga en VE/LC, rondas de 1 minuto. |
+| **Aventuras en la Marca Estelar** | `estelar` | Ciencia ficción sobre la base de Aventuras: CA ascendente (10 + armadura + DES), ataque 1d20 + BA, 5 salvaciones propias (veneno, aparatos alienígenas, radiación, aliento, psiónica), habilidades 1d6 ≤ nivel, mutaciones, poderes psiónicos con puntos de poder, biogeles y créditos. |
 
-*Clásicos de la Marca* y *La Marca Estelar* están en el código pero ocultos hasta que se desarrollen. Toda la interfaz está en español y cada juego queda aislado del otro (hojas, reglas y compendios).
+*Clásicos de la Marca* está en el código pero oculto hasta que se desarrolle. Toda la interfaz está en español y cada juego queda aislado del otro (hojas, reglas y compendios).
 
 > **Criterio de diseño:** solo se automatiza lo que aparece en los manuales. No hay reglas inventadas, y cada automatismo se puede desactivar en los ajustes (ver [Ajustes](#ajustes)).
 
@@ -135,22 +136,31 @@ Botón en el directorio de Actores o `game.marca.toolkit()` en una macro.
 ## Diario del personaje
 En la pestaña de biografía: entradas por sesión con **fecha del mundo**, título, **etiquetas** y búsqueda.
 
+## La Marca Estelar
+Con la variante *La Marca Estelar* la ficha cambia así (todo sale del manual):
+
+- **Característica y combate:** modificadores por tramos (3 = −3 … 18-19 = +3, y +1 por cada 2 puntos más), iniciativa 1d20 + bono de iniciativa de DES (los monstruos, 1d20 + DG), CA = 10 + armadura + DES (las armaduras pesadas anulan el de DES), ataque 1d20 + BA + FUE o DES, crítico (20 natural, daño ×2) y pifia (1). Carga y lucha a la defensiva como posturas. Muerte a −3 PV.
+- **Salvaciones:** 1d20 ≥ valor de la tabla de la clase; la SAB modifica la psiónica.
+- **Pestaña Habilidades:** las 23 habilidades (10 generales y 13 de clase), con valor inicial por característica, puntos gastados y puntos sin gastar (tabla de la clase + INT). Tirada de 1d6: éxito si es ≤ al nivel; un 6 siempre falla.
+- **Mutación y psiónica:** MUT y PSI de la hoja dan NMut y NPP; los puntos de poder se descuentan al usar un poder psiónico (ajuste «Gastar puntos de poder»). Las mutaciones y deformaciones son rasgos; los poderes y los biogeles del Médico, entradas de la pestaña Poderes y biogeles (los biogeles ocupan los «niveles» 1 a 4 según su potencia y el Médico recibe sus usos diarios de la tabla de clase).
+- **Dinero:** créditos (Cr) = oro, chips (Ch) = plata, bits (Bt) = cobre (1 Cr = 10 Ch = 100 Bt); dinero inicial 3d8 × 10 Cr.
+
 ## Compendios
 Todo el contenido se genera a partir de los manuales; cada juego solo ve los suyos.
 
-| Contenido | Aventuras | Crónicas |
-|---|---|---|
-| Conjuros | 439 | 459 |
-| Clases | 17 | 13 |
-| Especies | — | 8 |
-| Rasgos | 73 | 134 |
-| Bestiario | 125 | 114 |
-| Armas | 34 | 38 |
-| Armaduras | 9 | 27 |
-| Equipo | 47 | 49 |
-| Transporte | 22 | 37 |
-| Objetos mágicos | 81 | 80 |
-| Tablas aleatorias | 28 | 33 |
+| Contenido | Aventuras | Crónicas | Estelar |
+|---|---|---|---|
+| Conjuros (Estelar: poderes psiónicos y biogeles) | 439 | 459 | 46 |
+| Clases | 17 | 13 | 12 |
+| Especies | — | 8 | — |
+| Rasgos (Estelar: mutaciones y deformaciones) | 73 | 134 | 37 |
+| Bestiario | 125 | 114 | 105 |
+| Armas | 34 | 38 | 72 |
+| Armaduras | 9 | 27 | 25 |
+| Equipo | 47 | 49 | 62 |
+| Transporte | 22 | 37 | — |
+| Objetos mágicos (Estelar: alienígenas) | 81 | 80 | 96 |
+| Tablas aleatorias | 28 | 33 | — |
 
 Las tablas incluyen objetos mágicos aleatorios (que enlazan con el compendio), gemas, joyas y objetos de arte, reacción de los monstruos, perder la dirección según el terreno, viento en el mar, maldiciones, dinero inicial y composición del tesoro (Crónicas) y las de conjuros descritas arriba.
 
@@ -159,7 +169,7 @@ Todos los automatismos son opcionales (Configuración → Ajustes del juego → 
 
 | Ajuste | Qué hace |
 |---|---|
-| Juego / Variante de reglas | Elige Aventuras o Crónicas (recarga). |
+| Juego / Variante de reglas | Elige Aventuras, Crónicas o La Marca Estelar (recarga). |
 | Crónicas: ND fijo (15 + GD) | Regla opcional: ND = 15 + GD, ±3 según característica primaria o secundaria. |
 | Críticos y pifias | 20 natural impacta siempre; 1 natural falla siempre. |
 | Moral automática de monstruos | Tira moral al caer el primero y al quedar la mitad. |
@@ -172,6 +182,7 @@ Todos los automatismos son opcionales (Configuración → Ajustes del juego → 
 | Curación al descansar | Propone la curación natural del manual. |
 | Botones en las tarjetas de chat | Daño, mitad, curación, deshacer y salvación. |
 | Daño automático al objetivo | Descuenta el daño de los PG del objetivo marcado. |
+| Gastar puntos de poder (Estelar) | Descuenta los puntos de poder al usar un poder psiónico. |
 | Límite de conjuros memorizados | Impide superar las ranuras. |
 | Tablas de conjuros y rasgos | Botón de tabla y expulsión de muertos vivientes. |
 | Aviso de subida de nivel | Avisa al alcanzar los PX del siguiente nivel. |
@@ -186,7 +197,7 @@ Revisados los manuales, no existe regla para: conjuros a nivel superior, conjuro
 
 ## Desarrollo y publicación
 - `npm install && npm run build:packs && npm test` (Node 22). Las pruebas (`tests/`) simulan lo mínimo de Foundry con `tests/harness.mjs` y cubren reglas, usos, maniobras, botones de chat, estados, compendios, idioma y tablas de conjuros.
-- **Los compendios salen de los dos PDF** y se regeneran con `python3 tools/generate_packs.py` (PyMuPDF; ejecuta los scripts con `python3 -I`). Fuentes: `tools/spells_from_pdf.py`, `classes_aventuras_pdf.py`, `classes_from_pdf.py`, `species_data.py`, `equipment_data.py`, `magic_data.py`, `bestiary_*`, `tables_data.py`. Los JSON resultantes viven en `src/packs/` y se compilan con `@foundryvtt/foundryvtt-cli`.
+- **Los compendios salen de los PDF de los manuales** y se regeneran con `python3 tools/generate_packs.py` (PyMuPDF; ejecuta los scripts con `python3 -I`). Fuentes: `tools/spells_from_pdf.py`, `classes_aventuras_pdf.py`, `classes_from_pdf.py`, `species_data.py`, `equipment_data.py`, `magic_data.py`, `bestiary_*`, `tables_data.py`. Los JSON resultantes viven en `src/packs/` y se compilan con `@foundryvtt/foundryvtt-cli`.
 - **Publicación:** cada commit en `main` (salvo cambios solo de `README.md` o `docs/`) lanza `.github/workflows/release.yml`: compila los compendios, pasa los tests, fija la versión `MAYOR.MENOR.<nº de commits>` en `system.json` y publica la release con el manifest. Para subir MAYOR.MENOR cambia `version` en `system.json`; un commit con `[skip release]` no genera release.
 - Estructura: `module/` (reglas, hojas, chat, combate, macros, herramientas), `templates/` (Handlebars), `styles/`, `lang/es.json`, `icons/`, `tools/` y `tests/`.
 - Los iconos de interfaz se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/icons>` y `tools/icon_map.py`.

@@ -35,7 +35,7 @@ def build(add, add_actor, p, packs, actors):
         if name == "Psíquico": desc += p("La tabla de progresión indica los poderes conocidos y los puntos de poder (cada poder cuesta tantos puntos como el nivel de poder con que se use).")
         if name == "Robot": desc += p("La tabla de progresión indica las capacidades de robot a elegir.")
         req = {k: c["req"].get(k, 0) for k in AB}
-        add("estelar-clases", RS, "class", name, {"description": desc, "hitDie": c["dg"], "primaryAbility": ", ".join(c["primary"]), "requirements": req,
+        add("estelar-clases", RS, "class", name, {"description": desc, "hitDie": c["dg"], "primaryAbility": next((x for x in c["primary"] if x in AB), ""), "requirements": req,
             "casting": "biogel" if name == "Médico" else "", "armorText": "", "weaponText": "", "alignmentText": "", "xpIncrement": 0, "maxLevel": c["maxLevel"],
             "hpFixedFrom": fixed_from, "hpFixed": fixed, "secondary": False, "features": [], "situational": [], "progression": prog, "skills": c["skills"]})
 

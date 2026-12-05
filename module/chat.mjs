@@ -63,7 +63,7 @@ export function saveButton(spell) {
   if (!game.settings.get("marca-del-este", "chatButtons")) return null;
   const t = spell.system.save ?? "";
   if (!t || /^(no|ninguna)/i.test(t)) return null;
-  if (CONFIG.MARCA.variant.like === "osr") return /TS|salvaci/i.test(t) ? { action: "save", icon: "save", label: L("MARCA.Chat.RollSave"), data: { key: "conjuros" } } : null;
+  if (CONFIG.MARCA.variant.like === "osr") return /TS|salvaci/i.test(t) ? { action: "save", icon: "save", label: L("MARCA.Chat.RollSave"), data: { key: CONFIG.MARCA.saves.at(-1) } } : null;
   const m = t.match(/\b(FUE|DES|CON|INT|SAB|CAR)\b/);
   return m ? { action: "save", icon: "save", label: `${L("MARCA.Chat.RollSave")} (${m[1]})`, data: { key: m[1].toLowerCase() } } : null;
 }

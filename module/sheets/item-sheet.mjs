@@ -42,7 +42,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       isSpell: t === "spell", isClass: t === "class", isSpecies: t === "species", isCustomizable: ["class", "species"].includes(t),
       abilityList: M.abilities.map(k => ({ key: k, short: `MARCA.AbilitiesShort.${k}` })),
       theme: M.variant.theme, unit: M.variant.weightUnit,
-      castingChoices: { "": "—", arcane: L("MARCA.Arcane"), divine: L("MARCA.Divine") },
+      castingChoices: { "": "—", arcane: L("MARCA.Arcane"), divine: L("MARCA.Divine"), ...(CONFIG.MARCA.variant.engine === "estelar" ? { biogel: "Biogel" } : {}) },
       primaryChoices: Object.fromEntries([["", "—"], ...M.abilities.map(k => [k, L(`MARCA.Abilities.${k}`)])]),
       rulesetChoices: Object.fromEntries(M.rulesets.map(r => [r, L(M.variants[r].label)])),
       progression: t === "class" ? sys.progression.map((r, i) => ({ ...r, i, savesText: r.saves.join(","), slotsText: r.slots.join(",") })) : [],

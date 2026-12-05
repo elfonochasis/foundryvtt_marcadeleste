@@ -7,7 +7,7 @@
   "ruleset": "estelar",
   "description": "<p>Estos aventureros se han especializado en la supervivencia en el infinito y variado Universo, siendo expertos rastreadores, con experiencia en muy diversos entornos y hábitats naturales. Además son hábiles luchadores, astutos y ágiles cazadores que pasan la mayor parte del tiempo viajando de un lugar a otro, disponiendo de un conocimiento muy importante de la flora y fauna alienígena. Los exploradores pueden portar cualquier tipo de armadura ligera o media, pero no pueden llevar ni escudos ni campos de fuerza, aunque se inclinan por las armaduras ligeras. De igual modo, los exploradores pueden usar cualquier arma, tanto cuerpo a cuerpo como a distancia. Reciben un bonificador +2 al ataque y daño cuando ataquen a criaturas que no sean humanoides. Los exploradores están siempre preparados y es difícil sorprenderlos, y es por ello que pueden empuñar su arma con celeridad, sin sufrir el penalizador por desenfundar un arma y atacar en la misma acción.</p><p><b>Requisitos:</b> Fuerza (FUE) 12, Destreza (DES) 9 y Sabiduría (SAB) 12. <b>Característica principal:</b> Fuerza (FUE) y Sabiduría (SAB). <b>Dado de golpe:</b> 1d8. <b>Habilidades de clase:</b> Comunicaciones, Evaluar, Poner/Quitar Trampas, Rastrear, Reparar y Usar Aparatos Alienígenas. <b>Nivel máximo:</b> 20.</p>",
   "hitDie": 8,
-  "primaryAbility": "fue, sab",
+  "primaryAbility": "fue",
   "requirements": {
    "fue": 12,
    "des": 9,
