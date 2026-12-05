@@ -1,0 +1,32 @@
+{
+ "_id": "Bp3i45OVn6RpE7EK",
+ "name": "Robot Flotante",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El robot levita entre 3 y 10 centímetros sobre el suelo, por lo que ignorará por completo el terreno difícil cuando se desplace, y podrá saltar el doble de distancia.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Bp3i45OVn6RpE7EK"
+}

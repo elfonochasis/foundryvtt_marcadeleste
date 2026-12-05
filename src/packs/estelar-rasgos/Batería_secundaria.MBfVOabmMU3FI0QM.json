@@ -1,0 +1,32 @@
+{
+ "_id": "MBfVOabmMU3FI0QM",
+ "name": "Batería secundaria",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Una batería secundaria (algunas veces llamada una batería superflua o batería de reserva) proporciona al robot energía adicional, permitiéndole operar durante más tiempo. La batería secundaria permite al robot continuar operativo durante 200 horas (en lugar de las 100 horas normales) antes de que necesite apagarse y entrar en modo de recarga.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MBfVOabmMU3FI0QM"
+}

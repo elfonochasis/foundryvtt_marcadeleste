@@ -1,0 +1,32 @@
+{
+ "_id": "G6NTZyWQiyRn3jRB",
+ "name": "Robot Blindado",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Proporciona +2 CA, no se nota que está blindado hasta que se le ataca o dispara.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!G6NTZyWQiyRn3jRB"
+}

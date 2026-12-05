@@ -1,0 +1,32 @@
+{
+ "_id": "4UenA01e6MDmzKtW",
+ "name": "Sistemas de Sensores Avanzados",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Requiere la Habilidad Percepción. Proporciona +2 al nivel de habilidad Percepción aunque esta capacidad nunca subirá la habilidad por encima de 5.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4UenA01e6MDmzKtW"
+}

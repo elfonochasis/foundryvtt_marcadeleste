@@ -1,0 +1,32 @@
+{
+ "_id": "hwVkH7cbq1b8fMNu",
+ "name": "Maestría en los Lenguajes",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Requiere la Habilidad Comunicaciones. El robot habla todos los lenguajes existentes como un nativo. Puede que además conozca lenguajes olvidados, pero para eso tendrá que superar tiradas de Comunicaciones con un -2 a su nivel de habilidad (si la tiene).</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hwVkH7cbq1b8fMNu"
+}

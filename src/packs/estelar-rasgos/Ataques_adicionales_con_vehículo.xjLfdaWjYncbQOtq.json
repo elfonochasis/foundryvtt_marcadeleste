@@ -1,0 +1,32 @@
+{
+ "_id": "xjLfdaWjYncbQOtq",
+ "name": "Ataques adicionales con vehículo",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>A nivel 10 tienen derecho a un ataque adicional por asalto con el armamento de un vehículo que piloten, y un segundo ataque extra a nivel 20.</p>",
+  "source": "Clase: Piloto",
+  "table": "",
+  "level": 10,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xjLfdaWjYncbQOtq"
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "0Sh2CAsn5VLcaG1C",
+ "name": "Sistema de Autodestrucción",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Para impedir la captura y análisis, el robot viene equipado con un poderoso explosivo. La carga destruye al robot desde dentro (no se requiere ataque), y un robot destruido de esta manera no puede ser reparado o recuperado. La explosión se trata como un ataque de área de 2 metros de efecto causando un daño de 4d6 + 1d6 /nivel del robot. El robot debe estar a 1 PV o más para activar este sistema.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0Sh2CAsn5VLcaG1C"
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "gVUAmEPwWhEHKW1j",
+ "name": "Sistemas de Reparación Avanzados",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Proporciona +2 al nivel de habilidad Reparar (esta capacidad permite a un robot tener la habilidad Reparar a 7 y así no fallar nunca una tirada, aunque no tendremos que olvidar que si se repara a si mismo sufrirá un -2, y dependerá de lo que repare, así como que la la falta de material puede proporcionar negativos adicionales).</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gVUAmEPwWhEHKW1j"
+}

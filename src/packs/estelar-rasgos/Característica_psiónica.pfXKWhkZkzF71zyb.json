@@ -1,0 +1,32 @@
+{
+ "_id": "pfXKWhkZkzF71zyb",
+ "name": "Característica psiónica",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>En lugar de 1d6, lanzan 2d6+6 para la característica de Psiónica. El valor indica su nivel de poder psiónico, los poderes iniciales y las tiradas en la Tabla de Deformaciones. Los puntos de poder dependen del nivel (cada poder cuesta tantos puntos como el nivel de poder con que se use).</p>",
+  "source": "Clase: Psíquico",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pfXKWhkZkzF71zyb"
+}

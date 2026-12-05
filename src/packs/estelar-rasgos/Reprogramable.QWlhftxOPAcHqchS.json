@@ -1,0 +1,32 @@
+{
+ "_id": "QWlhftxOPAcHqchS",
+ "name": "Reprogramable",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Las habilidades de un robot con esta capacidad pueden ser reasignadas con la habilidad Computadora (excepto la propia computadora). Un robot puede usar su propia habilidad de Computadora sobre sí mismo para llevar a cabo esta reprogramación, pero recibe un -2 a su nivel de habilidad.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QWlhftxOPAcHqchS"
+}

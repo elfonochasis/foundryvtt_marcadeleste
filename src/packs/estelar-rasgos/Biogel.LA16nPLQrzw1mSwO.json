@@ -1,0 +1,32 @@
+{
+ "_id": "LA16nPLQrzw1mSwO",
+ "name": "Biogel",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Cantidad de usos diarios de biogel según la tabla de progresión de aplicaciones de biogel. El médico elige cómo emplear el biogel entre todas las opciones de que dispone, siempre antes de su aplicación.</p>",
+  "source": "Clase: Médico",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LA16nPLQrzw1mSwO"
+}

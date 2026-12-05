@@ -1,0 +1,32 @@
+{
+ "_id": "5ZIkmTcaYYSDNvJt",
+ "name": "Ataques adicionales",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>A nivel 5 tienen derecho a un ataque adicional por asalto. Ganan un ataque extra cada cinco niveles a partir del 5 (niveles 10, 15 y 20), hasta un máximo de cuatro ataques por asalto.</p>",
+  "source": "Clase: Aventurero/a Espacial",
+  "table": "",
+  "level": 5,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5ZIkmTcaYYSDNvJt"
+}

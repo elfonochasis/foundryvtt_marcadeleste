@@ -1,0 +1,32 @@
+{
+ "_id": "RY7mqGBEqPyFJhgC",
+ "name": "Escudo Enorme",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>En lugar de una de una mano, el robot dispone de una especie de escudo móvil. Así pues, el robot no podrá llevar a cabo acciones que requieran las dos manos, pero esta capacidad proporciona un +2 a la clase de armadura (que se puede combinar con robot blindado y robot súper-blindado para un total de +6 CA).</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RY7mqGBEqPyFJhgC"
+}

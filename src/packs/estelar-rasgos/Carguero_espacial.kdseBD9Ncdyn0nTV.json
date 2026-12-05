@@ -1,0 +1,32 @@
+{
+ "_id": "kdseBD9Ncdyn0nTV",
+ "name": "Carguero espacial",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Siempre que el Narrador lo considere adecuado, comienza con un viejo carguero espacial de pequeño tamaño en propiedad.</p>",
+  "source": "Clase: Pirata Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kdseBD9Ncdyn0nTV"
+}

@@ -5,8 +5,8 @@
  "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
  "system": {
   "ruleset": "estelar",
-  "description": "<p>El mutante podrá ver en la oscuridad con una alcance efectivo de 10 metros por nivel de mutación que tenga.</p><p>Alcance: 10 x NMut</p>",
-  "source": "Mutación",
+  "description": "<p>El robot puede ver perfectamente en la oscuridad.</p>",
+  "source": "Capacidad de robot",
   "table": "",
   "level": 1,
   "uses": {

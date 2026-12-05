@@ -1,0 +1,32 @@
+{
+ "_id": "eUgDRBiE6yiquvdV",
+ "name": "Puños Aplastadores",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>En lugar de uno de los puños tiene una bola de acero. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con esa bola puede hacer 1d8 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, evidentemente).</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eUgDRBiE6yiquvdV"
+}

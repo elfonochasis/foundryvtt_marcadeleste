@@ -1,0 +1,32 @@
+{
+ "_id": "9cnIPmWY3E7hgDWq",
+ "name": "Mecanismo de Resorte",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Requiere la Habilidad Acrobacias. Este mecanismo permite a robots lanzar un objeto almacenado en un compartimento interno hasta 4 metros como una acción gratuita. El objeto no puede pesar más de 4 kg. Coger el objeto requiere una tirada de Acrobacias y se considera una acción gratuita.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9cnIPmWY3E7hgDWq"
+}

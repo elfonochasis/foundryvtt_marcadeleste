@@ -1,0 +1,32 @@
+{
+ "_id": "dqifFIKEtuBeqcSK",
+ "name": "Pinza en vez de Mano",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>En lugar de una de las manos el robot tiene una pinza reforzada. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con la pinza puede provocar 1d6+1 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, obviamente). Además, sirve para cortar toda clase de cosas e incluso puede llegar a cortar metales de hasta 1 cm de grosor.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dqifFIKEtuBeqcSK"
+}

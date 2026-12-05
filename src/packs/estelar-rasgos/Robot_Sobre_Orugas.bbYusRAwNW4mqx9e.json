@@ -1,0 +1,32 @@
+{
+ "_id": "bbYusRAwNW4mqx9e",
+ "name": "Robot Sobre Orugas",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El robot, en lugar de ser humanoide, va sobre orugas. Su rango de movimiento convierte en 13 + su bono de DES, aunque el robot ignorará por completo el terreno difícil cuando se desplace.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bbYusRAwNW4mqx9e"
+}

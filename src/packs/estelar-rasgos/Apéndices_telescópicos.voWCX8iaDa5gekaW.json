@@ -1,0 +1,32 @@
+{
+ "_id": "voWCX8iaDa5gekaW",
+ "name": "Apéndices telescópicos",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los brazos del robot se pueden estirar, llegando hasta los 2 metros, lo que no sólo le permite coger cosas que estén más lejos, sino que le habilita para atacar a enemigos que estén más lejos. Es compatible con garras enormes, garras retráctiles, pinza en vez de mano y puños aplastadores.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!voWCX8iaDa5gekaW"
+}

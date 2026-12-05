@@ -1,0 +1,32 @@
+{
+ "_id": "Jp0b80xwa9slpAAf",
+ "name": "Sojourn",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Pueden emplear su equipo, incluyendo la servoarmadura, mientras su unidad esté desmovilizada o inactiva. Durante su Sojourn están obligados a donar al ejército un 20 % de todo el tesoro que consigan.</p>",
+  "source": "Clase: Marine Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Jp0b80xwa9slpAAf"
+}

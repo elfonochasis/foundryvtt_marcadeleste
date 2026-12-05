@@ -1,0 +1,32 @@
+{
+ "_id": "3OU9NhwSdztIUb4w",
+ "name": "Inmunidades",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Inmune al veneno, la enfermedad, la radiación, los peligros no corrosivos atmosféricos, los críticos, el vacío y cualquier efecto que solo afecte a seres orgánicos.</p>",
+  "source": "Clase: Robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3OU9NhwSdztIUb4w"
+}

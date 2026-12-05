@@ -1,0 +1,32 @@
+{
+ "_id": "bBco4u79CLOICSoY",
+ "name": "Robot Súper-Blindado",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Requiere Robot Blindado. Proporciona otro +2 CA, para un total de +4 CA. El robot está claramente reforzado y se nota a simple vista.</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bBco4u79CLOICSoY"
+}

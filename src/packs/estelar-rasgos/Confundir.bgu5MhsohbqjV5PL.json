@@ -1,0 +1,32 @@
+{
+ "_id": "bgu5MhsohbqjV5PL",
+ "name": "Confundir",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Prueba de CAR contra dificultad 10 + el número de enemigos a los que quiera afectar. Los enemigos deben escucharle y observarle. Dura tantos asaltos como el modificador de CAR. Un enemigo confundido sufre −1 en ataque, daño y tiradas de salvación. Afecta como máximo a un número de enemigos igual a su nivel de cantante de rock.</p>",
+  "source": "Clase: Cantante de Rock",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bgu5MhsohbqjV5PL"
+}

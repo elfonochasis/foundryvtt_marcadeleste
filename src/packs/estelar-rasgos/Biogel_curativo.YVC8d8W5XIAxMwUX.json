@@ -1,0 +1,32 @@
+{
+ "_id": "YVC8d8W5XIAxMwUX",
+ "name": "Biogel curativo",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los exoesqueletos de los marines generan biogel cada día y pueden curar hasta 3 puntos de vida por nivel. Al nivel 5 también puede sanar a una persona enferma al día (como el biogel curar enfermedad), a 2 personas a nivel 10, a 3 a nivel 15 y a 4 a nivel 20.</p>",
+  "source": "Clase: Marine Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YVC8d8W5XIAxMwUX"
+}

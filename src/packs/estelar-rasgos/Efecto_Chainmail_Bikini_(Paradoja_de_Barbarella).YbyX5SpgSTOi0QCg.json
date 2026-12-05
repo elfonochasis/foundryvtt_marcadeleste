@@ -1,0 +1,32 @@
+{
+ "_id": "YbyX5SpgSTOi0QCg",
+ "name": "Efecto Chainmail Bikini (Paradoja de Barbarella)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Si el personaje es de sexo femenino se le llama aventurera espacial. Siempre que la jugadora describa que se le han rasgado las vestiduras tras un ataque, caída o evento similar, o la describa vestida con muy poca ropa, la aventurera tiene un bonificador adicional a la CA igual a su ajuste de reacción por CAR.</p>",
+  "source": "Clase: Aventurero/a Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YbyX5SpgSTOi0QCg"
+}

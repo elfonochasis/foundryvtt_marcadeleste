@@ -1,0 +1,32 @@
+{
+ "_id": "RlJ61ja0oyXSBpTD",
+ "name": "Reparación",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los robots no se curan de manera normal: solo mediante tiradas de Reparar. Con materiales, una tirada de Reparar cura tantos d6 de PV como nivel tenga la habilidad. Repararse a uno mismo reduce el nivel de habilidad en 2.</p>",
+  "source": "Clase: Robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RlJ61ja0oyXSBpTD"
+}

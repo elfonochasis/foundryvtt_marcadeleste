@@ -1,0 +1,32 @@
+{
+ "_id": "beWQhaeZHyvg3JP8",
+ "name": "Apuñalar por la espalda",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Deben sorprender a la víctima usando Sigilo. Si logran esconderse, reciben un bonificador +4 al ataque y multiplican el daño por 2.</p>",
+  "source": "Clase: Pirata Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!beWQhaeZHyvg3JP8"
+}

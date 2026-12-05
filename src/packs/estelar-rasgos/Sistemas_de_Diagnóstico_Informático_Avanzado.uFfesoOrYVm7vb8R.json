@@ -1,0 +1,32 @@
+{
+ "_id": "uFfesoOrYVm7vb8R",
+ "name": "Sistemas de Diagnóstico Informático Avanzado",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Proporciona +2 al nivel de habilidad Computadora (esta capacidad permite a un robot tener la habilidad Computadora a 7 y así no fallar nunca una tirada, aunque debemos recodar que los sistemas informáticos también imponen penalizadores).</p>",
+  "source": "Capacidad de robot",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uFfesoOrYVm7vb8R"
+}

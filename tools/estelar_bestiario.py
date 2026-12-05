@@ -86,6 +86,11 @@ def table_rows(t, n):
             out[LABELS[lab]] = [cl(c.split("\n")[-1]) if lab == "c.a." else cl(c) for c in cells]
         elif lab == "ataques":
             out["atq"] = [cl(c) for c in cells]
+        elif lab.startswith("salvaci") and "moral" in lab:   # salvación, habilidades, moral y tesoro apilados (serpientes)
+            for c in range(n):
+                ln = [x.strip() for x in ((cells[c] if c < len(cells) else "") or "").split("\n") if x.strip()]
+                out.setdefault("salv", [""] * n)[c] = ln[0]; out.setdefault("tesoro", [""] * n)[c] = ln[-1]; out.setdefault("moral", [""] * n)[c] = ln[-2]
+                out.setdefault("hab", [""] * n)[c] = " ".join(ln[1:-2])
         elif lab.startswith("moral"):
             for i, k in enumerate(("moral", "tesoro", "px")):
                 out[k] = [cl((c or "").split("\n")[i]) if i < len((c or "").split("\n")) else "" for c in cells]

@@ -1,0 +1,32 @@
+{
+ "_id": "vq23ynJyYEupguHT",
+ "name": "Inspirar",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Prueba de CAR contra dificultad 10 + el número de aliados a los que afecte. Los aliados deben escucharle y observarle. Dura tantos asaltos como el modificador de CAR. Un aliado inspirado gana +2 en ataque, daño y tiradas de salvación. No puede inspirarse a sí mismo y puede inspirar a un número de aliados igual a su nivel de clase. Solo puede mantener una canción a la vez.</p>",
+  "source": "Clase: Cantante de Rock",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vq23ynJyYEupguHT"
+}

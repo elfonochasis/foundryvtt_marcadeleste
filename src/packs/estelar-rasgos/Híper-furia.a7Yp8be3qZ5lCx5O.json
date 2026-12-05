@@ -1,0 +1,32 @@
+{
+ "_id": "a7Yp8be3qZ5lCx5O",
+ "name": "Híper-furia",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Una vez en combate, el macarra tira 1d6 cada turno; con un 1 o un 2 entra en híper-furia (+2 al ataque y al daño, −2 a la CA) hasta que no quede ningún enemigo en pie.</p>",
+  "source": "Clase: Macarra Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!a7Yp8be3qZ5lCx5O"
+}

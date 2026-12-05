@@ -1,0 +1,32 @@
+{
+ "_id": "6KItqgLDYs8ExWVn",
+ "name": "Instrumentos musicales",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Usan la habilidad Comunicaciones para tocar instrumentos musicales si necesitan hacer alguna tirada al respecto.</p>",
+  "source": "Clase: Cantante de Rock",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6KItqgLDYs8ExWVn"
+}

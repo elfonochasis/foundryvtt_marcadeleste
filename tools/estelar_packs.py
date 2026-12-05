@@ -99,6 +99,12 @@ def build(add, add_actor, p, packs, actors):
         src = m["kind"] or "Mutación"
         extra = " · ".join(x for x in (f"Alcance: {m['alcance']}" if m.get("alcance") else "", f"Duración: {m['duracion']}" if m.get("duracion") else "", f"Área: {m['area']}" if m.get("area") else "") if x)
         add("estelar-rasgos", RS, "feature", m["name"], {"description": p(m["text"].replace("\n", "<br>")) + (p(extra) if extra else ""), "source": src, "table": "", "level": 1, "uses": {"value": 0, "max": 0, "per": "", "auto": False}})
+    # ---------------- Rasgos de clase y capacidades de robot ----------------
+    import estelar_rasgos
+    for cl, n, lv, t in estelar_rasgos.F:
+        add("estelar-rasgos", RS, "feature", n, {"description": p(t), "source": f"Clase: {cl}", "table": "", "level": lv, "uses": {"value": 0, "max": 0, "per": "", "auto": False}}, seed=f"estelar-rasgos:{cl}:{n}")
+    for n, t in estelar_rasgos.capacidades(os.path.join(D, "estelar_classes.json")):
+        add("estelar-rasgos", RS, "feature", n, {"description": p(t), "source": "Capacidad de robot", "table": "", "level": 1, "uses": {"value": 0, "max": 0, "per": "", "auto": False}})
     # ---------------- Bestiario ----------------
     CODE = {"AE": "Aventurero/a Espacial", "E": "Explorador Estelar", "CT": "Científico/Técnico", "ME": "Marine Espacial", "PS": "Psíquico"}
     num = lambda s, d=0: int(re.search(r"\d+", re.sub(r"(?<=\d)[.,](?=\d{3})", "", s or "")).group()) if re.search(r"\d", s or "") else d

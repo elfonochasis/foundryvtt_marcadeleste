@@ -1,0 +1,32 @@
+{
+ "_id": "qWij6YPmRWn8hG4w",
+ "name": "Cazador de no humanoides",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Reciben un bonificador +2 al ataque y al daño cuando atacan a criaturas que no sean humanoides.</p>",
+  "source": "Clase: Explorador Estelar",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qWij6YPmRWn8hG4w"
+}

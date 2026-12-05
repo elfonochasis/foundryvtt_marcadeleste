@@ -31,15 +31,15 @@
   },
   "saveText": "Aventurero/a Espacial 1",
   "saveCat": "",
-  "morale": 3,
-  "treasure": "7",
+  "morale": 7,
+  "treasure": "Ninguno",
   "alignment": "",
   "xp": 20,
   "count": "",
   "size": "",
   "intelligence": "",
   "kind": "Serpientes",
-  "special": "<p></p>",
+  "special": "<p><b>Daño:</b> 1d6por mordedura<br><b>Habilidades generales:</b> Sigilo 3</p>",
   "notes": "Aventuras en la Marca Estelar, pág. 170"
  },
  "items": [

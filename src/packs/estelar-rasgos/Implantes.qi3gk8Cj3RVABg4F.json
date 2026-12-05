@@ -1,0 +1,32 @@
+{
+ "_id": "qi3gk8Cj3RVABg4F",
+ "name": "Implantes",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>A primer nivel el jugador escoge dos de los siguientes implantes: implantes subcutáneos de armadura (+1 a la CA); visores oculares (ven en la oscuridad perfectamente); navaja subcutánea retráctil (vibrodaga +1, 1d6 de daño, oculta en el antebrazo); sistema subcutáneo palmar y dactilar (interactuar con cerraduras electrónicas y sistemas de seguridad y alarmas, y detectar mecanismos ocultos y trampas); filtros nasales (respirar bajo el agua y evitar los efectos de gases tóxicos).</p>",
+  "source": "Clase: Macarra Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qi3gk8Cj3RVABg4F"
+}

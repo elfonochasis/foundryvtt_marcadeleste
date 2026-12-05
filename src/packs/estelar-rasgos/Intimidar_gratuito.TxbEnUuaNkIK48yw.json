@@ -1,0 +1,32 @@
+{
+ "_id": "TxbEnUuaNkIK48yw",
+ "name": "Intimidar gratuito",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Empiezan con la habilidad Intimidar a nivel 2, sin coste alguno.</p>",
+  "source": "Clase: Macarra Espacial",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TxbEnUuaNkIK48yw"
+}
