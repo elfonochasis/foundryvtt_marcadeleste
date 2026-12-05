@@ -1,0 +1,1276 @@
+{
+ "municion": [
+  {
+   "name": "Flechas (10)",
+   "cost": 3.0,
+   "weight": 0.5
+  },
+  {
+   "name": "Virotes (20)",
+   "cost": 5.0,
+   "weight": 1.0
+  },
+  {
+   "name": "Energía (1 Célula) *",
+   "cost": 10.0,
+   "weight": 0.5
+  },
+  {
+   "name": "Proyectiles (30) *",
+   "cost": 3.0,
+   "weight": 0.5
+  },
+  {
+   "name": "Proyectiles (1) *",
+   "cost": 1.0,
+   "weight": 0.0
+  }
+ ],
+ "distancia_ligera": [
+  {
+   "name": "Aceite (frasco)",
+   "cost": 0.1,
+   "damage": "1d6",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 0.5,
+   "range": [
+    "3 m",
+    "10 m",
+    "15 m"
+   ]
+  },
+  {
+   "name": "Arco Largo",
+   "cost": 25.0,
+   "damage": "1d8",
+   "ammo": "Flechas (1)",
+   "shots": "1",
+   "weight": 4.0,
+   "range": [
+    "25 m",
+    "45 m",
+    "70 m"
+   ]
+  },
+  {
+   "name": "Arco Corto",
+   "cost": 16.0,
+   "damage": "1d6",
+   "ammo": "Flechas (1)",
+   "shots": "1",
+   "weight": 5.0,
+   "range": [
+    "15 m",
+    "30 m",
+    "50 m"
+   ]
+  },
+  {
+   "name": "Ballesta Ligera",
+   "cost": 25.0,
+   "damage": "1d6",
+   "ammo": "Virotes (1)",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "25 m",
+    "50 m",
+    "80 m"
+   ]
+  },
+  {
+   "name": "Daga (arrojada)",
+   "cost": 3.0,
+   "damage": "1d4",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 0.5,
+   "range": [
+    "3 m",
+    "7 m",
+    "10 m"
+   ]
+  },
+  {
+   "name": "Dardo",
+   "cost": 5.0,
+   "damage": "1d4",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 0.5,
+   "range": [
+    "5 m",
+    "10 m",
+    "15 m"
+   ]
+  },
+  {
+   "name": "Granada de mano explosiva",
+   "cost": 100.0,
+   "damage": "1d12",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "3 m",
+    "10 m",
+    "15 m"
+   ]
+  },
+  {
+   "name": "Granada de mano de gas o humo",
+   "cost": 150.0,
+   "damage": "1d6 x 6 asaltos",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 1.5,
+   "range": [
+    "3 m",
+    "8 m",
+    "12 m"
+   ]
+  },
+  {
+   "name": "Hacha (arrojada)",
+   "cost": 1.0,
+   "damage": "1d6",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 2.0,
+   "range": [
+    "3 m",
+    "7 m",
+    "10 m"
+   ]
+  },
+  {
+   "name": "Honda",
+   "cost": 2.0,
+   "damage": "1d4",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 0.0,
+   "range": [
+    "12 m",
+    "25 m",
+    "50 m"
+   ]
+  },
+  {
+   "name": "Jabalina",
+   "cost": 1.0,
+   "damage": "1d6",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "7 m",
+    "12 m",
+    "20 m"
+   ]
+  },
+  {
+   "name": "Lanza",
+   "cost": 7.0,
+   "damage": "1d6",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 5.0,
+   "range": [
+    "7 m",
+    "12 m",
+    "20 m"
+   ]
+  },
+  {
+   "name": "Napalm (artefacto incendiario)",
+   "cost": 25.0,
+   "damage": "1d8",
+   "ammo": "-",
+   "shots": "1",
+   "weight": 0.5,
+   "range": [
+    "3 m",
+    "10 m",
+    "15 m"
+   ]
+  },
+  {
+   "name": "Pistola de Agujas (Flechette)",
+   "cost": 5000.0,
+   "damage": "1d4+2",
+   "ammo": "Proyectiles (10)",
+   "shots": "1/5",
+   "weight": 1.0,
+   "range": [
+    "50 m",
+    "100 m",
+    "150 m"
+   ]
+  },
+  {
+   "name": "Pistola Arcaica",
+   "cost": 750.0,
+   "damage": "1d6",
+   "ammo": "Proyectiles (2)",
+   "shots": "1",
+   "weight": 2.0,
+   "range": [
+    "20 m",
+    "40 m",
+    "60 m"
+   ]
+  },
+  {
+   "name": "Pistola Bláster",
+   "cost": 10000.0,
+   "damage": "2d4",
+   "ammo": "Energía (30)",
+   "shots": "1/4",
+   "weight": 1.0,
+   "range": [
+    "50 m",
+    "100 m",
+    "150 m"
+   ]
+  },
+  {
+   "name": "Pistola Bláster Ligera",
+   "cost": 1000.0,
+   "damage": "1d4",
+   "ammo": "Energía (10)",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "10 m",
+    "25 m",
+    "50 m"
+   ]
+  },
+  {
+   "name": "Pistola de Balines",
+   "cost": 200.0,
+   "damage": "1d4",
+   "ammo": "Proyectiles (20)",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "10 m",
+    "20 m",
+    "30 m"
+   ]
+  },
+  {
+   "name": "Pistola-Espada Láser",
+   "cost": 7500.0,
+   "damage": "1d6",
+   "ammo": "Energía (20)",
+   "shots": "1",
+   "weight": 2.0,
+   "range": [
+    "20 m",
+    "40 m",
+    "60 m"
+   ]
+  },
+  {
+   "name": "Pistola Gauss",
+   "cost": 5000.0,
+   "damage": "1d10",
+   "ammo": "Energía (60) y Proyectiles (30)",
+   "shots": "1/2",
+   "weight": 2.0,
+   "range": [
+    "30 m",
+    "60 m",
+    "90 m"
+   ]
+  },
+  {
+   "name": "Pistola Láser",
+   "cost": 10000.0,
+   "damage": "1d10",
+   "ammo": "Energía (20)",
+   "shots": "1/2",
+   "weight": 1.0,
+   "range": [
+    "50 m",
+    "100 m",
+    "150 m"
+   ]
+  },
+  {
+   "name": "Pistola Láser Ligera",
+   "cost": 1500.0,
+   "damage": "1d4",
+   "ammo": "Energía (20)",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "25 m",
+    "50 m",
+    "75 m"
+   ]
+  },
+  {
+   "name": "Pistola Rayos Gamma",
+   "cost": 15000.0,
+   "damage": "3d6 (radiación)",
+   "ammo": "Energía (70)",
+   "shots": "1",
+   "weight": 3.0,
+   "range": [
+    "30 m",
+    "60 m",
+    "90 m"
+   ]
+  },
+  {
+   "name": "Pistola Rayos Gamma Ligera",
+   "cost": 5500.0,
+   "damage": "1d6 (radiación)",
+   "ammo": "Energía (30)",
+   "shots": "1",
+   "weight": 2.0,
+   "range": [
+    "10 m",
+    "20 m",
+    "30 m"
+   ]
+  },
+  {
+   "name": "Pistola Semi-Automática",
+   "cost": 1000.0,
+   "damage": "1d8",
+   "ammo": "Proyectiles (15)",
+   "shots": "1",
+   "weight": 2.0,
+   "range": [
+    "40 m",
+    "80 m",
+    "120 m"
+   ]
+  },
+  {
+   "name": "Pistola Sónica",
+   "cost": 3000.0,
+   "damage": "1d8",
+   "ammo": "Energía (10)",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "50 m",
+    "100 m",
+    "150 m"
+   ]
+  },
+  {
+   "name": "Pistola Sónica Ligera",
+   "cost": 1500.0,
+   "damage": "1d4",
+   "ammo": "Energía (10)",
+   "shots": "1",
+   "weight": 1.0,
+   "range": [
+    "30 m",
+    "60 m",
+    "120 m"
+   ]
+  },
+  {
+   "name": "Revolver",
+   "cost": 4000.0,
+   "damage": "1d10",
+   "ammo": "Proyectiles (6)",
+   "shots": "1",
+   "weight": 3.0,
+   "range": [
+    "20 m",
+    "40 m",
+    "60 m"
+   ]
+  }
+ ],
+ "distancia_pesada": [
+  {
+   "name": "Ametralladora",
+   "cost": 8000.0,
+   "damage": "2d6",
+   "ammo": "Proyectiles (100)",
+   "shots": "0/8/20",
+   "weight": 6.0,
+   "range": [
+    "200 m",
+    "400 m",
+    "600 m"
+   ]
+  },
+  {
+   "name": "Ballesta Pesada",
+   "cost": 40.0,
+   "damage": "1d10",
+   "ammo": "Virotes (1)",
+   "shots": "1",
+   "weight": 2.0,
+   "range": [
+    "30 m",
+    "60 m",
+    "90 m"
+   ]
+  },
+  {
+   "name": "Escopeta",
+   "cost": 700.0,
+   "damage": "1d8+2",
+   "ammo": "Proyectiles (2)",
+   "shots": "1",
+   "weight": 4.0,
+   "range": [
+    "10 m",
+    "20 m",
+    "30 m"
+   ]
+  },
+  {
+   "name": "Fusil Pesado de Fusión",
+   "cost": 30000.0,
+   "damage": "8d6",
+   "ammo": "Energía (250)",
+   "shots": "1",
+   "weight": 8.0,
+   "range": [
+    "80 m",
+    "110 m",
+    "200 m"
+   ]
+  },
+  {
+   "name": "Rifle de Antimateria",
+   "cost": 50000.0,
+   "damage": "6d10",
+   "ammo": "Energía (300)",
+   "shots": "1",
+   "weight": 6.0,
+   "range": [
+    "60 m",
+    "80 m",
+    "120 m"
+   ]
+  },
+  {
+   "name": "Rifle Arcaico",
+   "cost": 1750.0,
+   "damage": "1d8",
+   "ammo": "Proyectiles (2)",
+   "shots": "1",
+   "weight": 3.0,
+   "range": [
+    "40 m",
+    "80 m",
+    "120 m"
+   ]
+  },
+  {
+   "name": "Rifle de Asalto",
+   "cost": 2000.0,
+   "damage": "1d10",
+   "ammo": "Proyectiles (50)",
+   "shots": "1/5/10",
+   "weight": 3.0,
+   "range": [
+    "45 m",
+    "90 m",
+    "135 m"
+   ]
+  },
+  {
+   "name": "Rifle Bláster",
+   "cost": 15000.0,
+   "damage": "2d4+2",
+   "ammo": "Energía (60)",
+   "shots": "1/4/8",
+   "weight": 4.0,
+   "range": [
+    "100 m",
+    "200 m",
+    "300 m"
+   ]
+  },
+  {
+   "name": "Rifle de Distorsión",
+   "cost": 28000.0,
+   "damage": "2d6+2",
+   "ammo": "Energía (50)",
+   "shots": "1/5",
+   "weight": 8.0,
+   "range": [
+    "150 m",
+    "300 m",
+    "450 m"
+   ]
+  },
+  {
+   "name": "Rifle de Francotirador",
+   "cost": 8000.0,
+   "damage": "1d10+1",
+   "ammo": "Proyectiles (5)",
+   "shots": "1",
+   "weight": 7.0,
+   "range": [
+    "250 m",
+    "600 m",
+    "900 m"
+   ]
+  },
+  {
+   "name": "Rifle Gauss",
+   "cost": 10000.0,
+   "damage": "1d12",
+   "ammo": "Energía (100) y Proyectiles (50)",
+   "shots": "1/5",
+   "weight": 5.0,
+   "range": [
+    "60 m",
+    "120 m",
+    "180 m"
+   ]
+  },
+  {
+   "name": "Rifle Láser",
+   "cost": 15000.0,
+   "damage": "2d6",
+   "ammo": "Energía (40)",
+   "shots": "1/4",
+   "weight": 5.0,
+   "range": [
+    "100 m",
+    "200 m",
+    "300 m"
+   ]
+  },
+  {
+   "name": "Rifle de Plasma",
+   "cost": 12000.0,
+   "damage": "1d10",
+   "ammo": "Energía (100)",
+   "shots": "1/5",
+   "weight": 4.0,
+   "range": [
+    "120 m",
+    "240 m",
+    "360 m"
+   ]
+  },
+  {
+   "name": "Rifle de Rayos Gamma",
+   "cost": 25000.0,
+   "damage": "5d6 (radiación)",
+   "ammo": "Energía (100)",
+   "shots": "1",
+   "weight": 5.5,
+   "range": [
+    "100 m",
+    "150 m",
+    "200 m"
+   ]
+  },
+  {
+   "name": "Rifle Sónico",
+   "cost": 6000.0,
+   "damage": "1d10",
+   "ammo": "Energía (20)",
+   "shots": "1",
+   "weight": 4.0,
+   "range": [
+    "60 m",
+    "120 m",
+    "180 m"
+   ]
+  }
+ ],
+ "melee_simple": [
+  {
+   "name": "Bastón",
+   "cost": 7.0,
+   "damage": "1d8",
+   "weight": 8.0
+  },
+  {
+   "name": "Cachiporra",
+   "cost": 2.0,
+   "damage": "1d6",
+   "weight": 2.0
+  },
+  {
+   "name": "Daga",
+   "cost": 3.0,
+   "damage": "1d4",
+   "weight": 0.5
+  },
+  {
+   "name": "Daga de Plata",
+   "cost": 30.0,
+   "damage": "1d4",
+   "weight": 0.5
+  },
+  {
+   "name": "Dardo",
+   "cost": 0.5,
+   "damage": "1d4",
+   "weight": 0.5
+  },
+  {
+   "name": "Espada Corta",
+   "cost": 7.0,
+   "damage": "1d6",
+   "weight": 1.0
+  },
+  {
+   "name": "Garrote",
+   "cost": 3.0,
+   "damage": "1d4",
+   "weight": 1.0
+  },
+  {
+   "name": "Hacha de Mano",
+   "cost": 1.0,
+   "damage": "1d6",
+   "weight": 2.0
+  },
+  {
+   "name": "Honda",
+   "cost": 2.0,
+   "damage": "1d4",
+   "weight": 0.0
+  },
+  {
+   "name": "Jabalina",
+   "cost": 1.0,
+   "damage": "1d6",
+   "weight": 1.0
+  },
+  {
+   "name": "Lanza",
+   "cost": 7.0,
+   "damage": "1d6",
+   "weight": 5.0
+  },
+  {
+   "name": "Maza",
+   "cost": 5.0,
+   "damage": "1d6",
+   "weight": 2.0
+  },
+  {
+   "name": "Tridente",
+   "cost": 4.0,
+   "damage": "1d6",
+   "weight": 2.0
+  }
+ ],
+ "melee_marcial": [
+  {
+   "name": "Cimitarra",
+   "cost": 15.0,
+   "damage": "1d8",
+   "weight": 2.0
+  },
+  {
+   "name": "Espada Bastarda",
+   "cost": 20.0,
+   "damage": "2d4",
+   "weight": 3.0
+  },
+  {
+   "name": "Espada de dos manos",
+   "cost": 15.0,
+   "damage": "1d10",
+   "weight": 8.0
+  },
+  {
+   "name": "Espada Larga",
+   "cost": 10.0,
+   "damage": "1d8",
+   "weight": 2.0
+  },
+  {
+   "name": "Espada Láser",
+   "cost": 3500.0,
+   "damage": "2d6",
+   "weight": 1.0
+  },
+  {
+   "name": "Hacha de Combate",
+   "cost": 6.0,
+   "damage": "1d8",
+   "weight": 3.0
+  },
+  {
+   "name": "Lucero del Alba",
+   "cost": 5.0,
+   "damage": "1d6",
+   "weight": 3.0
+  },
+  {
+   "name": "Látigo",
+   "cost": 3.0,
+   "damage": "1d6",
+   "weight": 2.0
+  },
+  {
+   "name": "Látigo Pesado",
+   "cost": 8.0,
+   "damage": "1d8",
+   "weight": 5.0
+  },
+  {
+   "name": "Martillo de Guerra",
+   "cost": 7.0,
+   "damage": "1d6",
+   "weight": 3.0
+  },
+  {
+   "name": "Martillo Ligero",
+   "cost": 1.0,
+   "damage": "1d4",
+   "weight": 1.0
+  },
+  {
+   "name": "Pica Ligera",
+   "cost": 5.0,
+   "damage": "1d6",
+   "weight": 2.0
+  },
+  {
+   "name": "Pica Pesada",
+   "cost": 8.0,
+   "damage": "1d8",
+   "weight": 3.0
+  },
+  {
+   "name": "Pistola-Espada Láser",
+   "cost": 7500.0,
+   "damage": "1d6+2",
+   "weight": 2.0
+  },
+  {
+   "name": "Vibroespada",
+   "cost": 1500.0,
+   "damage": "1d8+2",
+   "weight": 3.0
+  },
+  {
+   "name": "Vibrofilo",
+   "cost": 2000.0,
+   "damage": "2d4+1",
+   "weight": 3.0
+  }
+ ],
+ "armaduras": {
+  "Armaduras Ligeras": [
+   {
+    "name": "Ropa Normal",
+    "cost": 50.0,
+    "ca": "+1",
+    "weight": 2.0
+   },
+   {
+    "name": "Armadura de Cuero",
+    "cost": 200.0,
+    "ca": "+2",
+    "weight": 8.0
+   },
+   {
+    "name": "Chaleco Antibalas",
+    "cost": 550.0,
+    "ca": "+2",
+    "weight": 5.0
+   },
+   {
+    "name": "Cuero Tachonado",
+    "cost": 300.0,
+    "ca": "+3",
+    "weight": 10.0
+   },
+   {
+    "name": "Traje de Salto",
+    "cost": 35.0,
+    "ca": "+1",
+    "weight": 5.0
+   }
+  ],
+  "Armaduras Medias": [
+   {
+    "name": "Armadura Ablativa",
+    "cost": 1500.0,
+    "ca": "+4",
+    "weight": 8.0
+   },
+   {
+    "name": "Armadura de Bandas",
+    "cost": 250.0,
+    "ca": "+4",
+    "weight": 17.0
+   },
+   {
+    "name": "Armadura de Escamas",
+    "cost": 65.0,
+    "ca": "+5",
+    "weight": 20.0
+   },
+   {
+    "name": "Armadura de Biopiel",
+    "cost": 2000.0,
+    "ca": "+5",
+    "weight": 10.0
+   },
+   {
+    "name": "Armadura Reflex",
+    "cost": 2500.0,
+    "ca": "+6",
+    "weight": 12.0
+   },
+   {
+    "name": "Cota de Mallas",
+    "cost": 150.0,
+    "ca": "+6",
+    "weight": 15.0
+   }
+  ],
+  "Armaduras Pesadas": [
+   {
+    "name": "Armadura de Nanofibras",
+    "cost": 4500.0,
+    "ca": "+9",
+    "weight": 25.0
+   },
+   {
+    "name": "Armadura de Bioplástico",
+    "cost": 3500.0,
+    "ca": "+8",
+    "weight": 25.0
+   },
+   {
+    "name": "Armadura de Placas",
+    "cost": 600.0,
+    "ca": "+7",
+    "weight": 25.0
+   },
+   {
+    "name": "Armadura de Placas Completa",
+    "cost": 1000.0,
+    "ca": "+8",
+    "weight": 35.0
+   },
+   {
+    "name": "Armadura de Varillas",
+    "cost": 300.0,
+    "ca": "+7",
+    "weight": 20.0
+   },
+   {
+    "name": "Barda para Montura",
+    "cost": 150.0,
+    "ca": "+6",
+    "weight": 30.0
+   },
+   {
+    "name": "Exoesqueleto de Combate",
+    "cost": 6000.0,
+    "ca": "+10",
+    "weight": 35.0
+   }
+  ],
+  "Escudos": [
+   {
+    "name": "Escudo",
+    "cost": 10.0,
+    "ca": "+1",
+    "weight": 5.0
+   },
+   {
+    "name": "Escudo de Bioplástico",
+    "cost": 100.0,
+    "ca": "+1",
+    "weight": 2.0
+   },
+   {
+    "name": "Escudo de Nanofibras",
+    "cost": 300.0,
+    "ca": "+1",
+    "weight": 1.0
+   }
+  ],
+  "Campos de Fuerza": [
+   {
+    "name": "Brazalete de Fuerza",
+    "cost": 2000.0,
+    "ca": "4",
+    "weight": 1.0
+   },
+   {
+    "name": "Campo de Fuerza Ligero",
+    "cost": 6000.0,
+    "ca": "6",
+    "weight": 3.0
+   },
+   {
+    "name": "Campo de Fuerza Medio",
+    "cost": 10000.0,
+    "ca": "8",
+    "weight": 5.0
+   },
+   {
+    "name": "Campo de Fuerza Pesado",
+    "cost": 14000.0,
+    "ca": "10",
+    "weight": 10.0
+   }
+  ]
+ },
+ "equipo": [
+  {
+   "name": "Alforjas",
+   "cost": 0.1,
+   "weight": 0.5,
+   "notes": "Sirven para cualquier animal. Pueden llevar 10 Kg."
+  },
+  {
+   "name": "Antorchas (8)",
+   "cost": 0.3,
+   "weight": 4.0,
+   "notes": "Arden 6 turnos (1 hora) e iluminan 10 m en todas direcciones"
+  },
+  {
+   "name": "Cantimplora",
+   "cost": 1.0,
+   "weight": 2.0,
+   "notes": "Recipiente moderno para guardar hasta dos litros de líquido."
+  },
+  {
+   "name": "Cerrojo mecánico",
+   "cost": 20.0,
+   "weight": 1.0,
+   "notes": "Tirada de Delito para abrirlos si no se tiene la llave"
+  },
+  {
+   "name": "Cerrojo electrónico",
+   "cost": 200.0,
+   "weight": 0.5,
+   "notes": "Tirada de Delito para abrirlos si no se tiene la llave"
+  },
+  {
+   "name": "Cuerda (15 m)",
+   "cost": 10.0,
+   "weight": 5.0,
+   "notes": "Proporciona, si se usa con escarpias, un +1 a tiradas de Escalar, pudiendo en ese caso superar el nivel de HAB 5 y así evitar fallos"
+  },
+  {
+   "name": "Cuerda sintética (10 m.)",
+   "cost": 20.0,
+   "weight": 1.0,
+   "notes": ""
+  },
+  {
+   "name": "Detector de movimiento",
+   "cost": 1000.0,
+   "weight": 2.0,
+   "notes": "Detecta el movimiento de criaturas en un radio de 250 metros"
+  },
+  {
+   "name": "Dron de espionaje miniaturizado",
+   "cost": 10000.0,
+   "weight": 0.5,
+   "notes": "Pequeño dron dotado de microcámaras que puede manejarse por control remoto"
+  },
+  {
+   "name": "Escala (3 m.)",
+   "cost": 50.0,
+   "weight": 10.0,
+   "notes": ""
+  },
+  {
+   "name": "Escáner médico",
+   "cost": 8000.0,
+   "weight": 2.0,
+   "notes": "Escáner de diagnóstico médico"
+  },
+  {
+   "name": "Escarpias y garfios",
+   "cost": 1.0,
+   "weight": 2.0,
+   "notes": "Proporcionan, si se usan con una cuerda, un +1 a tiradas de Escalar, pudiendo superar el nivel de HAB 5 y así evitar fallos"
+  },
+  {
+   "name": "Espejo",
+   "cost": 10.0,
+   "weight": 0.5,
+   "notes": ""
+  },
+  {
+   "name": "Estacas (3)",
+   "cost": 0.05,
+   "weight": 0.5,
+   "notes": ""
+  },
+  {
+   "name": "Estuche (mapa, pergamino)",
+   "cost": 1.0,
+   "weight": 0.5,
+   "notes": ""
+  },
+  {
+   "name": "Farol de aceite",
+   "cost": 9.0,
+   "weight": 1.0,
+   "notes": ""
+  },
+  {
+   "name": "Filtros",
+   "cost": 150.0,
+   "weight": 2.0,
+   "notes": "Permiten respirar en atmósferas contaminadas"
+  },
+  {
+   "name": "Frasco (vacío)",
+   "cost": 0.03,
+   "weight": 0.5,
+   "notes": ""
+  },
+  {
+   "name": "Gafas de visión nocturna",
+   "cost": 1500.0,
+   "weight": 0.5,
+   "notes": "Permiten ver de noche hasta 20m"
+  },
+  {
+   "name": "Generador compacto",
+   "cost": 1600.0,
+   "weight": 6.0,
+   "notes": "Generador de energía compacto."
+  },
+  {
+   "name": "Grilletes",
+   "cost": 15.0,
+   "weight": 1.0,
+   "notes": "Tirada de Delito para abrirlos si no se tiene la llave"
+  },
+  {
+   "name": "Herramientas de delito",
+   "cost": 30.0,
+   "weight": 1.0,
+   "notes": ""
+  },
+  {
+   "name": "Herramientas de reparar",
+   "cost": 15.0,
+   "weight": 1.0,
+   "notes": ""
+  },
+  {
+   "name": "Intercomunicadores",
+   "cost": 250.0,
+   "weight": 0.5,
+   "notes": "Pareja de intercomunicadores miniaturizados para colocar en el oído."
+  },
+  {
+   "name": "Kit de cirugía portátil",
+   "cost": 500.0,
+   "weight": 10.0,
+   "notes": "Permite curar 1d6 en lugar de 1d4 con tiradas de medicina, pero un fallo causa 2 PV si se usa, no 1 PV."
+  },
+  {
+   "name": "Kit de primeros auxilios",
+   "cost": 20.0,
+   "weight": 1.0,
+   "notes": "Proporciona +1 a Medicina pudiendo, para el caso, incluso superar el nivel de habilidad 5 (y evitar así fallos). Sólo se puede usar 3 veces, tras eso hay que comprar otro."
+  },
+  {
+   "name": "Laboratorio médico",
+   "cost": 20000.0,
+   "weight": 250.0,
+   "notes": "Proporciona +2 a Medicina pudiendo, para el caso, incluso superar el nivel de habilidad 5 (y evitar así fallos). Permite curar 1d6+2 en lugar de 1d4 con tiradas de medicina, pero un fallo causa 3 PV si se usa, no 1 PV."
+  },
+  {
+   "name": "Linterna de mano",
+   "cost": 10.0,
+   "weight": 1.0,
+   "notes": "Ilumina 20m en una dirección, dura 60 turnos (6 horas)"
+  },
+  {
+   "name": "Linterna estática",
+   "cost": 25.0,
+   "weight": 5.0,
+   "notes": "Ilumina 10 m en todas direcciones, dura 120 turnos (12 horas)"
+  },
+  {
+   "name": "Macro-Binoculares",
+   "cost": 1000.0,
+   "weight": 0.5,
+   "notes": "Permiten ver hasta 5 Kilómetros de distancia"
+  },
+  {
+   "name": "Manta térmica",
+   "cost": 0.5,
+   "weight": 1.0,
+   "notes": ""
+  },
+  {
+   "name": "Martillo",
+   "cost": 0.5,
+   "weight": 1.0,
+   "notes": ""
+  },
+  {
+   "name": "Mechero",
+   "cost": 1.0,
+   "weight": 0.0,
+   "notes": ""
+  },
+  {
+   "name": "Mochila (vacía)",
+   "cost": 2.0,
+   "weight": 1.0,
+   "notes": "Puede llevar 10 Kg por cada 2 Cr."
+  },
+  {
+   "name": "Odre",
+   "cost": 1.0,
+   "weight": 2.0,
+   "notes": "Puede llevar hasta 2 litros de líquido"
+  },
+  {
+   "name": "Ordenador portátil",
+   "cost": 2000.0,
+   "weight": 2.0,
+   "notes": ""
+  },
+  {
+   "name": "Pala",
+   "cost": 2.0,
+   "weight": 4.0,
+   "notes": ""
+  },
+  {
+   "name": "Pértiga (3 m)",
+   "cost": 0.2,
+   "weight": 4.0,
+   "notes": ""
+  },
+  {
+   "name": "Petate",
+   "cost": 0.1,
+   "weight": 2.0,
+   "notes": ""
+  },
+  {
+   "name": "Pistola-Garfio",
+   "cost": 300.0,
+   "weight": 5.0,
+   "notes": "Proporciona un +2 a tiradas de Escalar, pudiendo en ese caso superar el nivel de HAB 5 y así evitar fallos"
+  },
+  {
+   "name": "Pluma",
+   "cost": 0.1,
+   "weight": 0.0,
+   "notes": ""
+  },
+  {
+   "name": "Polea",
+   "cost": 5.0,
+   "weight": 2.0,
+   "notes": ""
+  },
+  {
+   "name": "Púas (12)",
+   "cost": 1.0,
+   "weight": 4.0,
+   "notes": ""
+  },
+  {
+   "name": "Ración de comida convencional",
+   "cost": 0.4,
+   "weight": 0.5,
+   "notes": "Dura 1 mes sin ser abierto, 3 días tras abrirse"
+  },
+  {
+   "name": "Ración de comida en gel o pastilla",
+   "cost": 10.0,
+   "weight": 0.0,
+   "notes": ""
+  },
+  {
+   "name": "Radar de campaña portátil",
+   "cost": 9000.0,
+   "weight": 6.0,
+   "notes": "Radar portátil que permite detectar el movimiento a grandes distancias"
+  },
+  {
+   "name": "Radio de campaña galáctica",
+   "cost": 4000.0,
+   "weight": 5.0,
+   "notes": "Permite comunicarse a grandes distancias"
+  },
+  {
+   "name": "Respirador",
+   "cost": 1500.0,
+   "weight": 1.0,
+   "notes": "Permiten respirar durante 2 horas por cada bombona de aire comprimido (5 kg. por bombona, 100 Cr.)"
+  },
+  {
+   "name": "Saco grande",
+   "cost": 0.2,
+   "weight": 0.5,
+   "notes": "Puede llevar 5 Kg por cada 2 Ch."
+  },
+  {
+   "name": "Saco pequeño",
+   "cost": 0.1,
+   "weight": 0.5,
+   "notes": "Puede llevar 1 Kg por cada 1 Ch."
+  },
+  {
+   "name": "Sensores científicos",
+   "cost": 1000.0,
+   "weight": 1.0,
+   "notes": "Proporciona +1 a Ciencia pero nunca permiten superar el nivel de habilidad 5 y requieren tener Ciencia 1 y Computadora 2 para poder usarlos."
+  },
+  {
+   "name": "Tienda de campaña",
+   "cost": 100.0,
+   "weight": 5.0,
+   "notes": "Puede alojar 2 personas."
+  },
+  {
+   "name": "Tienda de campaña presurizada",
+   "cost": 1000.0,
+   "weight": 25.0,
+   "notes": "Puede alojar 2 personas y les proporciona aire para que sobrevivan durante 48 horas."
+  },
+  {
+   "name": "Traje de vacío",
+   "cost": 2000.0,
+   "weight": 5.0,
+   "notes": ""
+  },
+  {
+   "name": "Velas (10)",
+   "cost": 0.1,
+   "weight": 0.0,
+   "notes": ""
+  },
+  {
+   "name": "Visor térmico",
+   "cost": 1000.0,
+   "weight": 2.0,
+   "notes": "Permite detectar fuentes de calor."
+  },
+  {
+   "name": "Walkie Talkie",
+   "cost": 200.0,
+   "weight": 1.0,
+   "notes": "Pareja de radios portátiles de pequeño tamaño"
+  }
+ ]
+}
