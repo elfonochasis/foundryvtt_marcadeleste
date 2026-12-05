@@ -1,0 +1,133 @@
+{
+ "_id": "2PlySq8IBVjhVjkz",
+ "name": "Reacción de los enemigos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Reacción de una criatura en un encuentro (cap. 4).</p><p><em>Fuente: Aventuras en la Marca Estelar.</em></p>",
+ "results": [
+  {
+   "_id": "seW5eRkrbEseLswp",
+   "type": "text",
+   "name": "Amistoso, servicial",
+   "text": "Amistoso, servicial",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2PlySq8IBVjhVjkz.seW5eRkrbEseLswp"
+  },
+  {
+   "_id": "aXOfpAkwYKRRtolP",
+   "type": "text",
+   "name": "Indiferente, desinteresado",
+   "text": "Indiferente, desinteresado",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    3,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2PlySq8IBVjhVjkz.aXOfpAkwYKRRtolP"
+  },
+  {
+   "_id": "jhUSDGKdev1mDbID",
+   "type": "text",
+   "name": "Neutral, incierto",
+   "text": "Neutral, incierto",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    6,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2PlySq8IBVjhVjkz.jhUSDGKdev1mDbID"
+  },
+  {
+   "_id": "9xPmTdVaQabazo0T",
+   "type": "text",
+   "name": "Intratable, puede atacar",
+   "text": "Intratable, puede atacar",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    9,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2PlySq8IBVjhVjkz.9xPmTdVaQabazo0T"
+  },
+  {
+   "_id": "bYedLaSb3cAtuLMc",
+   "type": "text",
+   "name": "Hostil, ataca",
+   "text": "Hostil, ataca",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2PlySq8IBVjhVjkz.bYedLaSb3cAtuLMc"
+  }
+ ],
+ "formula": "2d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!2PlySq8IBVjhVjkz"
+}

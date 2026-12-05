@@ -501,7 +501,7 @@ import tables_data
 tables = {}
 def _tbl(pack, game, name, formula, desc, rows, linked=None):
     tid = mkid(f"{pack}:{name}")
-    mf = "Aventuras en la Marca del Este (Caja Roja)" if game == "aventuras" else "Crónicas de la Marca"
+    mf = {"aventuras": "Aventuras en la Marca del Este (Caja Roja)", "estelar": "Aventuras en la Marca Estelar"}.get(game, "Crónicas de la Marca")
     results = []
     for i, (lo, hi, text) in enumerate(rows):
         rid = mkid(f"{pack}:{name}:{i}")
@@ -536,7 +536,15 @@ for game, rs in (("aventuras", "aventuras"), ("cronicas", "cronicas")):
 # ================= LA MARCA ESTELAR =================
 import estelar_packs
 estelar_packs.build(add, add_actor, p, packs, actors)
-LAB2.update({"rasgos": "Mutaciones y deformaciones", "conjuros": "Poderes psiónicos y biogeles"}) if False else None
+import estelar_tablas
+_rg = {i["name"]: i for i in packs["estelar-rasgos"]}
+for _n, _f, _d, _rows, _lk in estelar_tablas.tablas():
+    _tbl("estelar-tablas", "estelar", _n, _f, _d, _rows, [("estelar-rasgos", t, _rg[t]["img"]) for _, _, t in _rows] if _lk else None)
+for _n, _tr, _pa, _ac, _vm, _ca, _kg, _pe in estelar_tablas.VEHICULOS:
+    add("estelar-transporte", "estelar", "equipment", _n, {"description": p(f"<b>Tripulación:</b> {_tr} · <b>Pasajeros:</b> {_pa} · <b>Aceleración:</b> {_ac} UA/día · <b>Velocidad máxima:</b> {_vm} UA/día · <b>Carga:</b> {fmt(_kg)} kg · <b>CA:</b> {_ca} · <b>Puntos estructurales:</b> {_pe}")
+        + p("1 punto estructural equivale a 5 puntos de vida normales; a 0 PE el vehículo queda destruido."), "quantity": 1, "weight": 0, "ve": 0, "cost": "", "equipped": False, "acBonus": 0, "saveBonus": 0})
+for _n, _t in estelar_tablas.ARMAS_VEHICULO:
+    add("estelar-transporte", "estelar", "equipment", _n, {"description": p(_t), "quantity": 1, "weight": 0, "ve": 0, "cost": "", "equipped": False, "acBonus": 0, "saveBonus": 0})
 
 if os.path.isdir(OUT): shutil.rmtree(OUT)
 for pack,docs in packs.items():

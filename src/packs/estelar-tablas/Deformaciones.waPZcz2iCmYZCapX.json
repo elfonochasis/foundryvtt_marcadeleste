@@ -1,0 +1,463 @@
+{
+ "_id": "waPZcz2iCmYZCapX",
+ "name": "Deformaciones",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Tabla de Deformaciones de los mutados (cap. 5).</p><p><em>Fuente: Aventuras en la Marca Estelar.</em></p>",
+ "results": [
+  {
+   "_id": "LXPyfUHWKPhUR2LD",
+   "type": "document",
+   "name": "Alas",
+   "text": "Alas",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.9ocDd931CumN3JNQ",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.LXPyfUHWKPhUR2LD"
+  },
+  {
+   "_id": "up0YWz3w6OY4WkfY",
+   "type": "document",
+   "name": "Amortiguador Psiónico",
+   "text": "Amortiguador Psiónico",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.T849QYl0X8COTywK",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.up0YWz3w6OY4WkfY"
+  },
+  {
+   "_id": "w3Cag0QhQUHvvReT",
+   "type": "document",
+   "name": "Boca del Glotón",
+   "text": "Boca del Glotón",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.WRfFhQTp30rntN1Q",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.w3Cag0QhQUHvvReT"
+  },
+  {
+   "_id": "n9MRGj9dt8OF6y1W",
+   "type": "document",
+   "name": "Brazos Extra",
+   "text": "Brazos Extra",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.ehPU7eJrwYCTYI2a",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.n9MRGj9dt8OF6y1W"
+  },
+  {
+   "_id": "N3iaKjPitT12kNxk",
+   "type": "document",
+   "name": "Brazos Hipertrofiados",
+   "text": "Brazos Hipertrofiados",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.sbZSBKwXCvqj0DMI",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.N3iaKjPitT12kNxk"
+  },
+  {
+   "_id": "o8XeqQMlVCNAaObH",
+   "type": "document",
+   "name": "Cambio Corporal",
+   "text": "Cambio Corporal",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.d4Rgt8d9Z8QelQPg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.o8XeqQMlVCNAaObH"
+  },
+  {
+   "_id": "nTdaq20k9Mo2P6Ps",
+   "type": "document",
+   "name": "Caparazón",
+   "text": "Caparazón",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.iO3wPp12yNyEfO07",
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.nTdaq20k9Mo2P6Ps"
+  },
+  {
+   "_id": "3M0ya4S3TsSVfi6H",
+   "type": "document",
+   "name": "Cola Vestigial",
+   "text": "Cola Vestigial",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.7moRDe4hSke9FzA6",
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.3M0ya4S3TsSVfi6H"
+  },
+  {
+   "_id": "cIml0YxdAiGhf0Np",
+   "type": "document",
+   "name": "Enanismo",
+   "text": "Enanismo",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.ENk9awv7szunRTYe",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.cIml0YxdAiGhf0Np"
+  },
+  {
+   "_id": "UeqFfkjdyKTb0CbU",
+   "type": "document",
+   "name": "Fotosíntesis Dermal",
+   "text": "Fotosíntesis Dermal",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.qBVTorwGgcObhb58",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.UeqFfkjdyKTb0CbU"
+  },
+  {
+   "_id": "E1NVqTgv4Qvp2h2j",
+   "type": "document",
+   "name": "Garras",
+   "text": "Garras",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.ypnSGkRlqPzhX19r",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.E1NVqTgv4Qvp2h2j"
+  },
+  {
+   "_id": "KYkkr0QJUfImJrdc",
+   "type": "document",
+   "name": "Gigantismo",
+   "text": "Gigantismo",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.TfXS2ByHOGHH4qjK",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.KYkkr0QJUfImJrdc"
+  },
+  {
+   "_id": "WwBtaRCcI3S0e99A",
+   "type": "document",
+   "name": "Piel Blanda",
+   "text": "Piel Blanda",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.FsyoOY4V9TloTpLL",
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.WwBtaRCcI3S0e99A"
+  },
+  {
+   "_id": "YeeAqOaplvWV8LSB",
+   "type": "document",
+   "name": "Piel de Piedra",
+   "text": "Piel de Piedra",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.6lk4FI7zRoIv7tOm",
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.YeeAqOaplvWV8LSB"
+  },
+  {
+   "_id": "uJ31AwQKugOvcNG2",
+   "type": "document",
+   "name": "Piernas Extra",
+   "text": "Piernas Extra",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.Ff9HIR4DlgRRg6g7",
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.uJ31AwQKugOvcNG2"
+  },
+  {
+   "_id": "Xck6SfE9iacmMkJX",
+   "type": "document",
+   "name": "Piernas Hipertrofiadas",
+   "text": "Piernas Hipertrofiadas",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.COvHNre3YMSz652j",
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.Xck6SfE9iacmMkJX"
+  },
+  {
+   "_id": "eq2uwtrbmYiDOfsM",
+   "type": "document",
+   "name": "Pinzas",
+   "text": "Pinzas",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.HwcCCNi44umGDhSx",
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.eq2uwtrbmYiDOfsM"
+  },
+  {
+   "_id": "IQM3h5fnnyyRwYj6",
+   "type": "document",
+   "name": "Pústulas Malolientes",
+   "text": "Pústulas Malolientes",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.97iOfEOmmCtQIURO",
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.IQM3h5fnnyyRwYj6"
+  },
+  {
+   "_id": "kJged8QHC1Ypucdp",
+   "type": "document",
+   "name": "Pústulas Venenosas",
+   "text": "Pústulas Venenosas",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.17WtrYIMbFrXpYjW",
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.kJged8QHC1Ypucdp"
+  },
+  {
+   "_id": "yxlxs1oxLHsdHqy2",
+   "type": "document",
+   "name": "Sentido Disminuido",
+   "text": "Sentido Disminuido",
+   "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+   "description": "",
+   "documentUuid": "Compendium.marca-del-este.estelar-rasgos.Item.zSrGVqmIStauR6JB",
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!waPZcz2iCmYZCapX.yxlxs1oxLHsdHqy2"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!waPZcz2iCmYZCapX"
+}

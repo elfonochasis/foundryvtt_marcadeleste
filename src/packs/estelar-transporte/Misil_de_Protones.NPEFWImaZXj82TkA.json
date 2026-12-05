@@ -1,0 +1,30 @@
+{
+ "_id": "NPEFWImaZXj82TkA",
+ "name": "Misil de Protones",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Cadencia de fuego variable: 1/5 asaltos con cuatro tripulantes de dotación, 1/8 con tres y 1/10 con dos. Radio de acción efectivo: 3 a 10 UA. Ataca como un guerrero de nivel igual a la dotación de la pieza. Daño: 1d6 PE (×5 para PV normales).</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": "",
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NPEFWImaZXj82TkA"
+}

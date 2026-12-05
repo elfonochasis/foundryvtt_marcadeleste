@@ -28,11 +28,12 @@ Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del 
 9. [Tokens](#tokens)
 10. [Herramientas del Director](#herramientas-del-director)
 11. [Diario del personaje](#diario-del-personaje)
-12. [Compendios](#compendios)
-13. [Ajustes](#ajustes)
-14. [Reglas no incluidas](#reglas-no-incluidas)
-15. [Desarrollo y publicación](#desarrollo-y-publicación)
-16. [Créditos](#créditos)
+12. [La Marca Estelar](#la-marca-estelar)
+13. [Compendios](#compendios)
+14. [Ajustes](#ajustes)
+15. [Reglas no incluidas](#reglas-no-incluidas)
+16. [Desarrollo y publicación](#desarrollo-y-publicación)
+17. [Créditos](#créditos)
 
 ## Instalación
 En Foundry: **Sistemas de juego → Instalar sistema → URL del manifest**:
@@ -50,7 +51,7 @@ Crea un mundo con este sistema. Al entrar por primera vez, el Director elige el 
 4. Para jugar, el Director coloca tokens y usa las [herramientas del Director](#herramientas-del-director).
 
 ## La ficha de personaje
-Hoja con aspecto de papel y seis pestañas: **Ficha** (características, salvaciones y datos derivados), **Combate**, **Equipo**, **Conjuros** (solo los juegos con magia), **Rasgos** y **Biografía**.
+Hoja plana y tipográfica (papel claro con tinta oscura; en Estelar, fondo oscuro con acento ámbar) y seis pestañas: **Ficha** (características, salvaciones y datos derivados), **Combate**, **Equipo**, **Conjuros** (solo los juegos con magia), **Rasgos** y **Biografía**. En Estelar se añade **Habilidades**. Si las pestañas no caben en una fila, pasan a una segunda.
 
 - **Cabecera:** retrato, clase y especie, nivel, barras de PX y PG, CA, iniciativa y movimiento. Aviso de «Subir de nivel» cuando los PX alcanzan el siguiente nivel (desactivable).
 - **Aventuras:** característica → tirada bajo el valor; 5 salvaciones calculadas desde la clase (editables); THAC0 o BA (CA descendente/ascendente, ajuste).
@@ -144,25 +145,31 @@ Con la variante *La Marca Estelar* la ficha cambia así (todo sale del manual):
 - **Pestaña Habilidades:** las 23 habilidades (10 generales y 13 de clase), con valor inicial por característica, puntos gastados y puntos sin gastar (tabla de la clase + INT). Tirada de 1d6: éxito si es ≤ al nivel; un 6 siempre falla.
 - **Mutación y psiónica:** MUT y PSI de la hoja dan NMut y NPP; los puntos de poder se descuentan al usar un poder psiónico (ajuste «Gastar puntos de poder»). Las mutaciones y deformaciones son rasgos; los poderes y los biogeles del Médico, entradas de la pestaña Poderes y biogeles (los biogeles ocupan los «niveles» 1 a 4 según su potencia y el Médico recibe sus usos diarios de la tabla de clase).
 - **Dinero:** créditos (Cr) = oro, chips (Ch) = plata, bits (Bt) = cobre (1 Cr = 10 Ch = 100 Bt); dinero inicial 3d8 × 10 Cr.
+- **Clases y robots:** las 12 clases con su tabla de progresión, sus rasgos por nivel y, para el Robot, las capacidades a elegir como rasgos.
+- **Tablas y vehículos:** reacción de los enemigos (2d6), mutaciones (1d100) y deformaciones (1d20) —que enlazan con los rasgos del compendio—, cambio corporal, sentido disminuido y muertos vivientes de un psicoliche. Los 11 vehículos espaciales del manual (con tripulación, aceleración, carga, CA y puntos estructurales) y sus cañones láser y misiles de protones están en el compendio de transporte.
+- **Bestiario:** 105 criaturas; las que el manual presenta en tablas de grupo (arañas, dragones, elementales, elfos, felinos, gigantes, serpientes, trasgoides…) llevan su descripción.
+
+![Ficha de Estelar](docs/img/estelar-ficha.png)
+![Pestaña Habilidades de Estelar](docs/img/estelar-habilidades.png)
 
 ## Compendios
-Todo el contenido se genera a partir de los manuales; cada juego solo ve los suyos.
+Todo el contenido se genera a partir de los manuales; cada juego solo ve los suyos y sus compendios están agrupados en una carpeta por juego (Aventuras, Crónicas, Estelar, y Clásicos cuando se activa).
 
 | Contenido | Aventuras | Crónicas | Estelar |
 |---|---|---|---|
 | Conjuros (Estelar: poderes psiónicos y biogeles) | 439 | 459 | 46 |
 | Clases | 17 | 13 | 12 |
 | Especies | — | 8 | — |
-| Rasgos (Estelar: mutaciones y deformaciones) | 73 | 134 | 37 |
+| Rasgos (Estelar: mutaciones, deformaciones, rasgos de clase y capacidades de robot) | 73 | 134 | 85 |
 | Bestiario | 125 | 114 | 105 |
 | Armas | 34 | 38 | 72 |
 | Armaduras | 9 | 27 | 25 |
 | Equipo | 47 | 49 | 62 |
-| Transporte | 22 | 37 | — |
+| Transporte (Estelar: vehículos espaciales y su armamento) | 22 | 37 | 13 |
 | Objetos mágicos (Estelar: alienígenas) | 81 | 80 | 96 |
-| Tablas aleatorias | 28 | 33 | — |
+| Tablas aleatorias | 28 | 33 | 6 |
 
-Las tablas incluyen objetos mágicos aleatorios (que enlazan con el compendio), gemas, joyas y objetos de arte, reacción de los monstruos, perder la dirección según el terreno, viento en el mar, maldiciones, dinero inicial y composición del tesoro (Crónicas) y las de conjuros descritas arriba.
+Las tablas incluyen objetos mágicos aleatorios (que enlazan con el compendio), gemas, joyas y objetos de arte, reacción de los monstruos, perder la dirección según el terreno, viento en el mar, maldiciones, dinero inicial y composición del tesoro (Crónicas) y las de conjuros descritas arriba. Las de Estelar son las descritas en su sección.
 
 ## Ajustes
 Todos los automatismos son opcionales (Configuración → Ajustes del juego → La Marca del Este).

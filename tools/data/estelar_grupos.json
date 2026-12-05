@@ -1,0 +1,246 @@
+{
+ "Aranea": {
+  "heading": "Aranea",
+  "text": "Las araneas son una raza inteligente de criaturas alienígenas similares a las arañas. Se dice que el origen de estas criaturas es una especie humanoide que fue mutada por un arcaico, pero no se puede demostrar. Sea como fuere, estas criaturas son duchas en el uso de la psiónica y pueden lanzar conjuros y avanzar niveles como un mago con PSI 16. Cerca de su cabeza, disponen de dos apéndices dispuestos con dedos similares a los de un humano, que les sirven para manipular objetos tal cual haría un humano. El mordisco de estas criaturas es muy venenoso, y puede resultar letal si se falla la tirada de salvación. También pueden segregar seda para fabricar sus propias telas de araña."
+ },
+ "Araña Astral": {
+  "heading": "Araña astral",
+  "text": "La araña astral es un peligroso adversario, nativo del plano astral, aunque es en el plano material donde cazan a sus presas. Su anatomía es la de una araña, de color negro brillante cuando se materializa en el plano material, aunque aparecen como transparente cristal en su plano natal. Su envergadura puede sobrepasar los 2,5 metros y su ataque puede inocular un veneno mortal, caso de no superar la tirada de salvación. Esta araña pueden entrar en fase, aparecer y desaparecer a voluntad, acechando a sus víctimas sin ser percibidas. Son depredadores inteligentes e implacables. Las arañas astrales son inmunes a los ataque basados en frío y electricidad."
+ },
+ "Araña Camaleón": {
+  "heading": "Araña Camaleón",
+  "text": "Este tipo de araña suelen medir aproximadamente 1 metro de longitud y tiene la habilidad de mimetizarse con el entorno como si fuera un camaleón, de tal forma que es muy difícil de detectar (Sigilo 5). Su táctica favorita consiste en colgarse del techo, o las paredes, y saltar sobre su presa. Después del primer ataque de la araña, su presencia queda delatada durante el resto del combate. La víctima de su picadura debe superar una tirada de salvación contra veneno o sufrir 1d8 adicional durante los siguiente 1d4 asaltos."
+ },
+ "Araña de las Arenas": {
+  "heading": "Araña de las arenas",
+  "text": "La araña de las arenas es un depredador muy agresivo que puede encontrarse en desiertos, ruinas antiguas, pirámides, tumbas hipogeas y lugares similares en ambientes cálidos y arenosos. Su pelo es de color ocre claro, para mimetizarse con el entorno, y su picadura venenosa es mortal de necesidad, caso de no superarse la tirada de salvación contra venenos. Estas arañas no fabrican telas, en su caso construyen guaridas bajo la arena, perfectamente ocultas, desde las que pueden surgir sorpresivamente para atacar a sus presas."
+ },
+ "Araña del Hielo": {
+  "heading": "Araña de hielo",
+  "text": "Estas arañas son criaturas extraordinarias de origen desconocido cuya anatomía está conformada por una especie de hielo viviente (por eso tienen un +2 a Sigilo en la nieve). Son tan grandes, inteligentes e implacables. Las arañas de hielo son inmunes a armas que no sean de origen alienígena."
+ },
+ "Araña de Leng": {
+  "heading": "Araña de Leng",
+  "text": "Las arañas de Leng son monstruosas criaturas arácnidas al servicio de Atlach-Nacha, oriundas de la Meseta de Leng, en las Tierras del Sueño. El cuerpo de una araña de Leng es muy parecido al de sus hermanas terrestres, salvo que sus proporciones son enormes, y pueden llegar a alcanzar el tamaño y altura de un poni o caballo pequeño. Además destaca el característico color violáceo de su piel, cubierta de un denso pelaje negruzco. Algunas de estas extraordinarias criaturas han sido capaces de viajes desde las Tierras del Sueño hasta el plano material a través del plano astral o los llamados túneles oníricos (desde donde se canalizan sueños y pesadillas desde las Tierras del Sueño a la realidad material de la Galaxia), apareciendo en diversos planetas."
+ },
+ "Viuda Negra": {
+  "heading": "Viuda Negra",
+  "text": "Esta araña puede llegar a alcanzar los 2 metros de altura y tiene una marca roja en forma de reloj de arena en el vientre. Cuando atrapa a una presa en su red, hay que gastar un turno completo y superar una TS contra aparatos alienígenas para poder liberarse. Una víctima de la picadura de una araña viuda negra, debe superar una tirada de salvación contra veneno o morirá en un turno."
+ },
+ "Tarántula": {
+  "heading": "Tarántula Espacial",
+  "text": "La tarántula espacial puede alcanzar los 2 metros de altura, lo que la convierte en una peligrosa criatura. Su naturaleza es claramente mutante y su picadura no mata, en lugar de ello, las víctimas que reciban su veneno caerán presa de unos terribles espasmos musculares, incapacitándolos de inmediato, aparte de contabilizar su daño como si fuese radiactivo. El efecto inmovilizador de la picadura dura de 2d6 asaltos y no incapacita por completo a la acción, sino que proporciona un penalizador -4 en sus tiradas de ataque. Al tiempo que quienes ataquen a los individuos ralentizados o parcialmente inmovilizados obtendrán +4 en sus tiradas de ataque."
+ },
+ "Constructo de Madera": {
+  "heading": "Constructos de Madera",
+  "text": "Estos monstruos son realizados con apariencia humanoide, aunque nunca completamente humana. Su movimiento es torpe y sufren un penalizador de -1 a las tiradas de iniciativa. Aunque son inmunes a todos los ataques basados en el frío y a los poderes psiónicos, sufren un penalizador de -2 en las tiradas de salvación contra fuego, ya que por su naturaleza arden fácilmente y el daño de fuego les causa el doble de PV."
+ },
+ "Constructo de Huesos Alienígenas": {
+  "heading": "Constructos de Huesos Alienígenas",
+  "text": "Estos constructos están forjados a base de entrelazar restos de cadáveres alienígenas hasta conseguir una forma humanoide de cuatro brazos (o quien sabe, quizás estén hechos a partir de una especie alien de cuatro brazos). Sea como fuere, en cada una de sus extremidades pueden portar un arma. Durante un encuentro, el constructo es capaz de combatir cuerpo a cuerpo contra dos enemigos al mismo tiempo."
+ },
+ "Constructo de Cristal Alienígena": {
+  "heading": "Constructos de Cristal de Leng",
+  "text": "Suelen parecer extraños monstruos con garras, pero están hechos de singulares aleaciones cristalinas que les permiten camuflarse en su entorno, y además, tienen una habilidad especial para detectar criaturas invisibles con un alcance de 20 metros."
+ },
+ "Constructo de Metal Estelar": {
+  "heading": "Constructos de Metal Estelar",
+  "text": "Estas creaciones se asemejan a gigantes de extraño metal verdoso que brilla con efectos rojizos, aunque es difícil de ver pues están ardiendo continuamente, su sangre es fuego líquido y cualquier criatura que reciba un ataque de un constructo de metal estelar sufre 1d10 puntos de daño extra debido al enorme calor que desprende la criatura (a menos que tenga resistencia al fuego). Asimismo, cualquiera que ataque a este monstruo cuerpo a cuerpo, deberá superar una TS contra armas de aliento o sufrirá 2d6 puntos de daño por el fuego que le rodea. Los constructos de metal estelar no se ven afectados por los ataques basados en el fuego o plasma."
+ },
+ "Dragón Gaseoso Joven": {
+  "heading": "Dragón Gaseoso",
+  "text": "Los dragones gaseosos son con diferencia los dragones más inquietos y con más tendencia a moverse de un sitio a otro y a inmiscuirse en los asuntos de humanos y alienígenas por igual, pero su naturaleza hace que les guste vivir en planetoides o cúmulos gigantes de gas, aunque es posible encontrarlo oculto entre las nubes, o en las montañas más altas. Los dragones gaseosos suelen tener colores claros, pero casi siempre poseen un brillo extraño en sus escamas. Los dragones gaseosos son psíquicos de un nivel igual a sus dados de golpe -2, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación)."
+ },
+ "Dragón Gaseoso Medio": {
+  "heading": "Dragón Gaseoso",
+  "text": "Los dragones gaseosos son con diferencia los dragones más inquietos y con más tendencia a moverse de un sitio a otro y a inmiscuirse en los asuntos de humanos y alienígenas por igual, pero su naturaleza hace que les guste vivir en planetoides o cúmulos gigantes de gas, aunque es posible encontrarlo oculto entre las nubes, o en las montañas más altas. Los dragones gaseosos suelen tener colores claros, pero casi siempre poseen un brillo extraño en sus escamas. Los dragones gaseosos son psíquicos de un nivel igual a sus dados de golpe -2, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación)."
+ },
+ "Dragón Gaseoso Venerable": {
+  "heading": "Dragón Gaseoso",
+  "text": "Los dragones gaseosos son con diferencia los dragones más inquietos y con más tendencia a moverse de un sitio a otro y a inmiscuirse en los asuntos de humanos y alienígenas por igual, pero su naturaleza hace que les guste vivir en planetoides o cúmulos gigantes de gas, aunque es posible encontrarlo oculto entre las nubes, o en las montañas más altas. Los dragones gaseosos suelen tener colores claros, pero casi siempre poseen un brillo extraño en sus escamas. Los dragones gaseosos son psíquicos de un nivel igual a sus dados de golpe -2, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación)."
+ },
+ "Dragón de Vacío Joven": {
+  "heading": "Dragón de Vacío",
+  "text": "Los dragones de vacío son de los habitantes más peligrosos que viajan y sobreviven en el vacío estelar. Todos los dragones pueden hacerlo, pero los dragones de vacío se sienten como en casa cuando están en el espacio, en el que sus escamas negras les hacen prácticamente invisibles. Pero los Arcaicoss se ocultan en lo más profundo de los rincones de la Marca Estelar, y muchos dragones de vacío se han visto atraídos por ellos, e incluso se han puesto a su servicio. El aliento de los dragones de vacío son está conformado por poderosos rayos cósmicos, que causan daño por radiación. Los dragones de vacío son completamente negros. Los dragones de vacío son psíquicos de un nivel igual a sus dados de golpe -3, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación)."
+ },
+ "Dragón de Vacío Medio": {
+  "heading": "Dragón de Vacío",
+  "text": "Los dragones de vacío son de los habitantes más peligrosos que viajan y sobreviven en el vacío estelar. Todos los dragones pueden hacerlo, pero los dragones de vacío se sienten como en casa cuando están en el espacio, en el que sus escamas negras les hacen prácticamente invisibles. Pero los Arcaicoss se ocultan en lo más profundo de los rincones de la Marca Estelar, y muchos dragones de vacío se han visto atraídos por ellos, e incluso se han puesto a su servicio. El aliento de los dragones de vacío son está conformado por poderosos rayos cósmicos, que causan daño por radiación. Los dragones de vacío son completamente negros. Los dragones de vacío son psíquicos de un nivel igual a sus dados de golpe -3, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación)."
+ },
+ "Dragón de Vacío Venerable": {
+  "heading": "Dragón de Vacío",
+  "text": "Los dragones de vacío son de los habitantes más peligrosos que viajan y sobreviven en el vacío estelar. Todos los dragones pueden hacerlo, pero los dragones de vacío se sienten como en casa cuando están en el espacio, en el que sus escamas negras les hacen prácticamente invisibles. Pero los Arcaicoss se ocultan en lo más profundo de los rincones de la Marca Estelar, y muchos dragones de vacío se han visto atraídos por ellos, e incluso se han puesto a su servicio. El aliento de los dragones de vacío son está conformado por poderosos rayos cósmicos, que causan daño por radiación. Los dragones de vacío son completamente negros. Los dragones de vacío son psíquicos de un nivel igual a sus dados de golpe -3, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación)."
+ },
+ "Dragón de Radiación Joven": {
+  "heading": "Dragón de Radiación",
+  "text": "Los dragones de radiación, o dragones mutantes, son todos aquellos dra gones que, por un motivo u otro, han mutado, fundamentalmente debido a los diferentes tipos de radiación presentes en el cosmos. Por eso, todos los dragones de radiación tienen característica de MUT 12 si son jóvenes, 15 de manera normal y 18 si son venerables, y tienen esas mutaciones como si fuesen mutantes. Los dragones de radiación suelen tener patrones de varios colores sin seguir ningún orden ni esquema. Los dragones de radiación son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 15 si son jóvenes, y 18 tanto los medios como los venerables (lo que quiere decir que todos los dragones de radiación de edad media o venerable tienen alguna deformación, aparte de las mutaciones que puedan tener por su característica de MUT). Los dragones de radiación son considerados aberraciones por la gran mayoría de dragones. radiación, unido a sus elevados poderes psiónicos, les convierten en criaturas realmente peligrosas, lo que hace que otros dragones, y criaturas aún más poderosas, los eviten a toda costa."
+ },
+ "Dragón de Radiación Medio": {
+  "heading": "Dragón de Radiación",
+  "text": "Los dragones de radiación, o dragones mutantes, son todos aquellos dra gones que, por un motivo u otro, han mutado, fundamentalmente debido a los diferentes tipos de radiación presentes en el cosmos. Por eso, todos los dragones de radiación tienen característica de MUT 12 si son jóvenes, 15 de manera normal y 18 si son venerables, y tienen esas mutaciones como si fuesen mutantes. Los dragones de radiación suelen tener patrones de varios colores sin seguir ningún orden ni esquema. Los dragones de radiación son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 15 si son jóvenes, y 18 tanto los medios como los venerables (lo que quiere decir que todos los dragones de radiación de edad media o venerable tienen alguna deformación, aparte de las mutaciones que puedan tener por su característica de MUT). Los dragones de radiación son considerados aberraciones por la gran mayoría de dragones. radiación, unido a sus elevados poderes psiónicos, les convierten en criaturas realmente peligrosas, lo que hace que otros dragones, y criaturas aún más poderosas, los eviten a toda costa."
+ },
+ "Dragón de Radiación Venerable": {
+  "heading": "Dragón de Radiación",
+  "text": "Los dragones de radiación, o dragones mutantes, son todos aquellos dra gones que, por un motivo u otro, han mutado, fundamentalmente debido a los diferentes tipos de radiación presentes en el cosmos. Por eso, todos los dragones de radiación tienen característica de MUT 12 si son jóvenes, 15 de manera normal y 18 si son venerables, y tienen esas mutaciones como si fuesen mutantes. Los dragones de radiación suelen tener patrones de varios colores sin seguir ningún orden ni esquema. Los dragones de radiación son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 15 si son jóvenes, y 18 tanto los medios como los venerables (lo que quiere decir que todos los dragones de radiación de edad media o venerable tienen alguna deformación, aparte de las mutaciones que puedan tener por su característica de MUT). Los dragones de radiación son considerados aberraciones por la gran mayoría de dragones. radiación, unido a sus elevados poderes psiónicos, les convierten en criaturas realmente peligrosas, lo que hace que otros dragones, y criaturas aún más poderosas, los eviten a toda costa."
+ },
+ "Dragón Terrestre Joven": {
+  "heading": "Dragón Terrestre",
+  "text": "Los dragones terrestres no solo gustan de vivir en planetas, sino que les atrae especialmente vivir bajo tierra, en cuevas y catacumbas, especialmente en templos abandonados, y son, junto con los dragones gaseosos, los dragones que más se inmiscuyen en asuntos de humanos y alienígenas. Estos dragones, en concreto, gustan de ser adorados y son posiblemente los dragones más megalómanos y con mayores fantasías delirantes de poder. Los dragones terrestres suelen ser de color ocre, a veces con toques de color verde. Los dragones terrestres son psíquicos de un nivel igual a sus dados de golpe -5, y se considera que tienen PSI 10 si son jóvenes, 12 de manera normal y 15 si son venerables."
+ },
+ "Dragón Terrestre Medio": {
+  "heading": "Dragón Terrestre",
+  "text": "Los dragones terrestres no solo gustan de vivir en planetas, sino que les atrae especialmente vivir bajo tierra, en cuevas y catacumbas, especialmente en templos abandonados, y son, junto con los dragones gaseosos, los dragones que más se inmiscuyen en asuntos de humanos y alienígenas. Estos dragones, en concreto, gustan de ser adorados y son posiblemente los dragones más megalómanos y con mayores fantasías delirantes de poder. Los dragones terrestres suelen ser de color ocre, a veces con toques de color verde. Los dragones terrestres son psíquicos de un nivel igual a sus dados de golpe -5, y se considera que tienen PSI 10 si son jóvenes, 12 de manera normal y 15 si son venerables."
+ },
+ "Dragón Terrestre Venerable": {
+  "heading": "Dragón Terrestre",
+  "text": "Los dragones terrestres no solo gustan de vivir en planetas, sino que les atrae especialmente vivir bajo tierra, en cuevas y catacumbas, especialmente en templos abandonados, y son, junto con los dragones gaseosos, los dragones que más se inmiscuyen en asuntos de humanos y alienígenas. Estos dragones, en concreto, gustan de ser adorados y son posiblemente los dragones más megalómanos y con mayores fantasías delirantes de poder. Los dragones terrestres suelen ser de color ocre, a veces con toques de color verde. Los dragones terrestres son psíquicos de un nivel igual a sus dados de golpe -5, y se considera que tienen PSI 10 si son jóvenes, 12 de manera normal y 15 si son venerables."
+ },
+ "Dragón Lunar Joven": {
+  "heading": "Dragón Lunar",
+  "text": "Los dragones lunares son criaturas extraordinarias, beatíficas, de inusitada belleza y sabiduría sin par. Dedican su existencia a viajar de luna en luna, observando las estrellas y velando por la paz y el equilibrio cósmico. Los dragones lunares tienen escamas de plata pulida, que reflejan la luz como si fueran espejos, otorgando a su fisonomía un aspecto formidable e impresionante. Los dragones lunares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (los dragones lunares nunca desarrollan deformaciones o mutaciones y son inmunes a cualquier tipo de radiación)."
+ },
+ "Dragón Lunar Medio": {
+  "heading": "Dragón Lunar",
+  "text": "Los dragones lunares son criaturas extraordinarias, beatíficas, de inusitada belleza y sabiduría sin par. Dedican su existencia a viajar de luna en luna, observando las estrellas y velando por la paz y el equilibrio cósmico. Los dragones lunares tienen escamas de plata pulida, que reflejan la luz como si fueran espejos, otorgando a su fisonomía un aspecto formidable e impresionante. Los dragones lunares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (los dragones lunares nunca desarrollan deformaciones o mutaciones y son inmunes a cualquier tipo de radiación)."
+ },
+ "Dragón Lunar Venerable": {
+  "heading": "Dragón Lunar",
+  "text": "Los dragones lunares son criaturas extraordinarias, beatíficas, de inusitada belleza y sabiduría sin par. Dedican su existencia a viajar de luna en luna, observando las estrellas y velando por la paz y el equilibrio cósmico. Los dragones lunares tienen escamas de plata pulida, que reflejan la luz como si fueran espejos, otorgando a su fisonomía un aspecto formidable e impresionante. Los dragones lunares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (los dragones lunares nunca desarrollan deformaciones o mutaciones y son inmunes a cualquier tipo de radiación)."
+ },
+ "Dragón Estelar Joven": {
+  "heading": "Dragón Estelar",
+  "text": "Se trata del tipo más extraño de dragón que incluso para otros dragones se encuentra a medio camino entre la fábula y las leyendas, pues son sumamente raros los encuentros con estas pode rosas entidades. Poseen la habilidad de polimorfarse en cualquier otra criatura existente. Su color, se dice, es como el de los soles más brillantes, y su aliento de plasma tan caliente como una estrella adulta. Los dragones estelares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 13 si son jóvenes, 16 de manera normal y 19 si son venerables (pero no sufren ninguna deformación). Los dragones estelares, por algún motivo desconocido, no sufren mutaciones y son completamente inmunes a los efectos de radiación (incluyendo todo daño considerado de radiación). A diferencia del resto de dragones, los dragones estelares no ponen huevos, sino que nacen del corazón muerto de aquellos soles que llegan al final natural de su ciclo vital."
+ },
+ "Dragón Estelar Medio": {
+  "heading": "Dragón Estelar",
+  "text": "Se trata del tipo más extraño de dragón que incluso para otros dragones se encuentra a medio camino entre la fábula y las leyendas, pues son sumamente raros los encuentros con estas pode rosas entidades. Poseen la habilidad de polimorfarse en cualquier otra criatura existente. Su color, se dice, es como el de los soles más brillantes, y su aliento de plasma tan caliente como una estrella adulta. Los dragones estelares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 13 si son jóvenes, 16 de manera normal y 19 si son venerables (pero no sufren ninguna deformación). Los dragones estelares, por algún motivo desconocido, no sufren mutaciones y son completamente inmunes a los efectos de radiación (incluyendo todo daño considerado de radiación). A diferencia del resto de dragones, los dragones estelares no ponen huevos, sino que nacen del corazón muerto de aquellos soles que llegan al final natural de su ciclo vital."
+ },
+ "Dragón Estelar Venerable": {
+  "heading": "Dragón Estelar",
+  "text": "Se trata del tipo más extraño de dragón que incluso para otros dragones se encuentra a medio camino entre la fábula y las leyendas, pues son sumamente raros los encuentros con estas pode rosas entidades. Poseen la habilidad de polimorfarse en cualquier otra criatura existente. Su color, se dice, es como el de los soles más brillantes, y su aliento de plasma tan caliente como una estrella adulta. Los dragones estelares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 13 si son jóvenes, 16 de manera normal y 19 si son venerables (pero no sufren ninguna deformación). Los dragones estelares, por algún motivo desconocido, no sufren mutaciones y son completamente inmunes a los efectos de radiación (incluyendo todo daño considerado de radiación). A diferencia del resto de dragones, los dragones estelares no ponen huevos, sino que nacen del corazón muerto de aquellos soles que llegan al final natural de su ciclo vital."
+ },
+ "Elemental de Aire": {
+  "heading": "Elementales de Aire",
+  "text": "Posee la apariencia de un gran tornado de viento sobre el que se pueden apreciar ciertas facciones. Al entrar en combate contra este ser todos los aventureros y criaturas con nivel 2 o 2 dados de golpe o menos, deben superar una tirada de salvación contra rayo mortal o serán desintegrados. El elemental inflige 1d8 de daño adicional si pelea contra un oponente que esté volando."
+ },
+ "Elemental de Tierra": {
+  "heading": "Elementales de Tierra",
+  "text": "Tiene la apariencia de un humanoide formado por duras rocas, un elemental de tierra puede llegar a medir hasta 5 metros de altura."
+ },
+ "Elemental de Fuego": {
+  "heading": "Elementales de Fuego",
+  "text": "Su aspecto es el de una columna de fuego del que saltan llamaradas. Es incapaz de cruzar el agua y todos los ataques que reciba a través de este elemento le causan el doble de daño. A su vez, el elemental de fuego inflige 1d8 de daño adicional a toda criatura cuya naturaleza sea fría o acuática."
+ },
+ "Elemental de Agua": {
+  "heading": "Elementales de Agua",
+  "text": "Este elemental es incapaz de desplazarse fuera de su elemento. Su apariencia es la de una gran ola, aunque puede adoptar diferentes formas dependiendo del medio en el que se encuentre. Aparte de los 4 elementos normales, en la Marca Estelar se pueden encontrar otros tres tipos de elementales más extraños aún: los elementales de ácido o radiación, que describimos a continuación"
+ },
+ "Elemental de Ácido": {
+  "heading": "Elemental de Ácido",
+  "text": "Este elemental parece haber sido creado en laboratorios a partir de una fusión de elementales de tierra con agua, y es una criatura muy peligrosa, pues sus ataques son de ácido, corroyendo cualquier cosa que tocan (las armas y armaduras tienen que hacer una TS contra venenos o quedar completamente inutilizadas)."
+ },
+ "Elemental de Radiación": {
+  "heading": "Elementales de Radiación",
+  "text": "Nadie conoce a ciencia cierta el origen de estos elementales, pero el que únicamente se les vea en servicio de criaturas asociadas con los Arcaicoss y sus servidores puede ser una señal de su procedencia. Todo el daño que causan es de radiación."
+ },
+ "Elfo Estelar Científico": {
+  "heading": "Elfos Estelares (Eidonitas)",
+  "text": "Hace miles de años, antes de que los humanos llegasen a la Marca Estelar, los elfos comenzaron a explorar el espacio, viajando primero a una de las lunas cercanas de su planeta (Eidon). La primera luna de Eidon era conocida desde tiempo remoto como Edarix, cubierta por una jungla laberíntica y oscura. Y en lo más profundo de la selva, que llamaron Erengazor, los primeros astronautas de los elfos encontraron el Árbol Negro o Xargusul, fascinados y atraídos por todo lo natural como eran, quedaron maravillados por la criatura. Xargusul era y es un poderoso avatar de Nyarlatothep, y contaminó los sueños de los pioneros cosmonautas elfos de Edarix, y cuando éstos volvieron a Eidon, su planeta, ya enfermos, fueron asesinados por sus congéneres, y los elfos estelares proscribieron el acceso a Edarix, custodiando Erengazor con la temida Guardia Negra, pues sabían del influjo malévolo del Árbol. Sólo los psiones más dotados y poderosos servían en el templo de Zaulizanir, comunicándose con la criatura alienígena, que les mostraría nuevas y maravillosa tecnologías, con las que poder viajar más allá de las estrellas. Los elfos estelares pueden ser psíquicos, en ese caso se les llama psiones y son como pśiquicos de nivel 10 con PSI 18, pero sin tener mutaciones. Los elfos estelares creen que el Árbol Negro protege a los psiones de las mutaciones, y por eso estos se convierten en elegidos por el Árbol, y es cierto que Xargusul les protege, pero la corrupción en este caso va por dentro."
+ },
+ "Elfo Estelar Soldado": {
+  "heading": "Elfos Estelares (Eidonitas)",
+  "text": "Hace miles de años, antes de que los humanos llegasen a la Marca Estelar, los elfos comenzaron a explorar el espacio, viajando primero a una de las lunas cercanas de su planeta (Eidon). La primera luna de Eidon era conocida desde tiempo remoto como Edarix, cubierta por una jungla laberíntica y oscura. Y en lo más profundo de la selva, que llamaron Erengazor, los primeros astronautas de los elfos encontraron el Árbol Negro o Xargusul, fascinados y atraídos por todo lo natural como eran, quedaron maravillados por la criatura. Xargusul era y es un poderoso avatar de Nyarlatothep, y contaminó los sueños de los pioneros cosmonautas elfos de Edarix, y cuando éstos volvieron a Eidon, su planeta, ya enfermos, fueron asesinados por sus congéneres, y los elfos estelares proscribieron el acceso a Edarix, custodiando Erengazor con la temida Guardia Negra, pues sabían del influjo malévolo del Árbol. Sólo los psiones más dotados y poderosos servían en el templo de Zaulizanir, comunicándose con la criatura alienígena, que les mostraría nuevas y maravillosa tecnologías, con las que poder viajar más allá de las estrellas. Los elfos estelares pueden ser psíquicos, en ese caso se les llama psiones y son como pśiquicos de nivel 10 con PSI 18, pero sin tener mutaciones. Los elfos estelares creen que el Árbol Negro protege a los psiones de las mutaciones, y por eso estos se convierten en elegidos por el Árbol, y es cierto que Xargusul les protege, pero la corrupción en este caso va por dentro."
+ },
+ "Elfo Estelar Psión": {
+  "heading": "Elfos Estelares (Eidonitas)",
+  "text": "Hace miles de años, antes de que los humanos llegasen a la Marca Estelar, los elfos comenzaron a explorar el espacio, viajando primero a una de las lunas cercanas de su planeta (Eidon). La primera luna de Eidon era conocida desde tiempo remoto como Edarix, cubierta por una jungla laberíntica y oscura. Y en lo más profundo de la selva, que llamaron Erengazor, los primeros astronautas de los elfos encontraron el Árbol Negro o Xargusul, fascinados y atraídos por todo lo natural como eran, quedaron maravillados por la criatura. Xargusul era y es un poderoso avatar de Nyarlatothep, y contaminó los sueños de los pioneros cosmonautas elfos de Edarix, y cuando éstos volvieron a Eidon, su planeta, ya enfermos, fueron asesinados por sus congéneres, y los elfos estelares proscribieron el acceso a Edarix, custodiando Erengazor con la temida Guardia Negra, pues sabían del influjo malévolo del Árbol. Sólo los psiones más dotados y poderosos servían en el templo de Zaulizanir, comunicándose con la criatura alienígena, que les mostraría nuevas y maravillosa tecnologías, con las que poder viajar más allá de las estrellas. Los elfos estelares pueden ser psíquicos, en ese caso se les llama psiones y son como pśiquicos de nivel 10 con PSI 18, pero sin tener mutaciones. Los elfos estelares creen que el Árbol Negro protege a los psiones de las mutaciones, y por eso estos se convierten en elegidos por el Árbol, y es cierto que Xargusul les protege, pero la corrupción en este caso va por dentro."
+ },
+ "Elfo Oscuro Científico": {
+  "heading": "Elfos Oscuros",
+  "text": "Los elfos oscuros provienen de los elfos estelares. Hace ya miles de años, la psión más dotada de los elfos estelares, Selamvra Arzefurit, encargada de custodiar los bosques de Erengazor en Edarix, y en particular el santuario de Xargusul, enloqueció. Así pues, siguiendo las instrucciones del propio Xargusul, avatar de Nyarlatothep, rompió varias de sus ramas y, junto con sus seguidores y los soldados que custodiaban Erengazor, llamados entonces la Guardia Negra, abandonaron Edarix. El Árbol Negro había mostrado a la psión y a sus seguidores el camino que debía seguir para alcanzar su nuevo hogar, el planeta negro de Zantifer. La psión usó las ramas robadas del Árbol Negro para fabricar una Máscara, la cual la imbuyó con la misma esencia de Nyarlatothep, convirtiéndola en la Matrona Abotargada. La Guardia Negra, comandada por Selamvra, finalmente arribaría a Zantifer. Allí, los pocos elfos que habían sobrevivido al viaje, asesinaron a los más débiles y moribundos, bebiendo su sangre, ya igualmente enloquecidos por el influjo arcano de la Máscara de Selamvra. Este postrer acto de iniquidad, satisfizo a la matrona, y la infamia oscurecería la piel de los pocos que resistieron alimentándose de sus congéneres. Aún así, pocos sobrevivirían a la mutación provocada por el terrible acto de canibalismo, y aquellos que lo consiguieron, se aparearon con la Matrona en un ritual obsceno. Y Selamvra puso miles de huevos, y de ellos nacieron elfos negros, servidores de la Matrona Abotargada. Y colonizaron las oscuras y laberínticas grutas de Zantifer, rebosantes de odium. Todos los elfos oscuros pueden usar poderes psiónicos como un psíquico con un nivel igual a sus dados de golpe, y se considera que tiene PSI 14 los científicos, PSI 16 los soldados y PSI 18 los sacerdotes."
+ },
+ "Elfo Oscuro Soldado": {
+  "heading": "Elfos Oscuros",
+  "text": "Los elfos oscuros provienen de los elfos estelares. Hace ya miles de años, la psión más dotada de los elfos estelares, Selamvra Arzefurit, encargada de custodiar los bosques de Erengazor en Edarix, y en particular el santuario de Xargusul, enloqueció. Así pues, siguiendo las instrucciones del propio Xargusul, avatar de Nyarlatothep, rompió varias de sus ramas y, junto con sus seguidores y los soldados que custodiaban Erengazor, llamados entonces la Guardia Negra, abandonaron Edarix. El Árbol Negro había mostrado a la psión y a sus seguidores el camino que debía seguir para alcanzar su nuevo hogar, el planeta negro de Zantifer. La psión usó las ramas robadas del Árbol Negro para fabricar una Máscara, la cual la imbuyó con la misma esencia de Nyarlatothep, convirtiéndola en la Matrona Abotargada. La Guardia Negra, comandada por Selamvra, finalmente arribaría a Zantifer. Allí, los pocos elfos que habían sobrevivido al viaje, asesinaron a los más débiles y moribundos, bebiendo su sangre, ya igualmente enloquecidos por el influjo arcano de la Máscara de Selamvra. Este postrer acto de iniquidad, satisfizo a la matrona, y la infamia oscurecería la piel de los pocos que resistieron alimentándose de sus congéneres. Aún así, pocos sobrevivirían a la mutación provocada por el terrible acto de canibalismo, y aquellos que lo consiguieron, se aparearon con la Matrona en un ritual obsceno. Y Selamvra puso miles de huevos, y de ellos nacieron elfos negros, servidores de la Matrona Abotargada. Y colonizaron las oscuras y laberínticas grutas de Zantifer, rebosantes de odium. Todos los elfos oscuros pueden usar poderes psiónicos como un psíquico con un nivel igual a sus dados de golpe, y se considera que tiene PSI 14 los científicos, PSI 16 los soldados y PSI 18 los sacerdotes."
+ },
+ "Elfo Oscuro Sacerdote": {
+  "heading": "Elfos Oscuros",
+  "text": "Los elfos oscuros provienen de los elfos estelares. Hace ya miles de años, la psión más dotada de los elfos estelares, Selamvra Arzefurit, encargada de custodiar los bosques de Erengazor en Edarix, y en particular el santuario de Xargusul, enloqueció. Así pues, siguiendo las instrucciones del propio Xargusul, avatar de Nyarlatothep, rompió varias de sus ramas y, junto con sus seguidores y los soldados que custodiaban Erengazor, llamados entonces la Guardia Negra, abandonaron Edarix. El Árbol Negro había mostrado a la psión y a sus seguidores el camino que debía seguir para alcanzar su nuevo hogar, el planeta negro de Zantifer. La psión usó las ramas robadas del Árbol Negro para fabricar una Máscara, la cual la imbuyó con la misma esencia de Nyarlatothep, convirtiéndola en la Matrona Abotargada. La Guardia Negra, comandada por Selamvra, finalmente arribaría a Zantifer. Allí, los pocos elfos que habían sobrevivido al viaje, asesinaron a los más débiles y moribundos, bebiendo su sangre, ya igualmente enloquecidos por el influjo arcano de la Máscara de Selamvra. Este postrer acto de iniquidad, satisfizo a la matrona, y la infamia oscurecería la piel de los pocos que resistieron alimentándose de sus congéneres. Aún así, pocos sobrevivirían a la mutación provocada por el terrible acto de canibalismo, y aquellos que lo consiguieron, se aparearon con la Matrona en un ritual obsceno. Y Selamvra puso miles de huevos, y de ellos nacieron elfos negros, servidores de la Matrona Abotargada. Y colonizaron las oscuras y laberínticas grutas de Zantifer, rebosantes de odium. Todos los elfos oscuros pueden usar poderes psiónicos como un psíquico con un nivel igual a sus dados de golpe, y se considera que tiene PSI 14 los científicos, PSI 16 los soldados y PSI 18 los sacerdotes."
+ },
+ "León": {
+  "heading": "León",
+  "text": "Son los cazadores por excelencia. Suelen reunirse en grandes manadas y poseen un fino olfato para detectar a los intrusos que invaden su territorio."
+ },
+ "León montañés": {
+  "heading": "León Montañés",
+  "text": "De costumbres similares a los leones comunes, los leones montañeses suelen ser más atrevidos y, en ocasiones, pueden ser localizados en mazmorras y oscuras cuevas subterráneas."
+ },
+ "Pantera": {
+  "heading": "Pantera",
+  "text": "Es el felino más ágil que se puede encontrar. Habita las grandes regiones esteparias y tiene una habilidad especial para trepar a los árboles."
+ },
+ "Tigre": {
+  "heading": "Tigre",
+  "text": "Gracias a su piel a rayas, los tigres se suelen camuflar bien en los grandes bosques. Cuando un tigre caza en la selva, suele sorprender a sus presas si el resultado es de 1-4 en 1d6."
+ },
+ "Dientes de sable": {
+  "heading": "Dientes de sable",
+  "text": "Esta antigua especie de felino es la más grande de todas. Posee dos enor mes colmillos creciéndole en las fauces con los que suele despedazar a sus presas. Son escasos en número y es poco frecuente encontrarse con ellos. Nota: Para darle un toque alienígena a los felinos en la Marca Estelar, el Narrador podrá escoger una de las siguientes características para complementar a estas criaturas tan clásicas: \u0017 \u0017 Piel mimética: el felino puede cambiar a voluntad la tonalidad de su piel, adaptándose al entorno por el que se mueva, como si se tratase de un camaleón. Esto dificultará las tiradas para detectar a la criatura, e incrementará en 1 su habilidadde sigilo. \u0017 \u0017 Parpadeo: el felino, una vez cada dos asaltos, puede “parpadear”, es decir, efectuar un salto dimensional instantáneo que le permita situarse a la espalda de su presa y efectuar un ataque con un bonificador +2. \u0017 \u0017 Invisibilidad: el animal es capaz de tornarse invisible a voluntad, dificultando las tiradas de ataque y otorgando bonificadores a sus ataques por sorpresa. Cuando permanezca invisible, la criatura perderá la invisibilidad una vez que ataque."
+ },
+ "Gigante Primitivo": {
+  "heading": "Gigantes Primitivos",
+  "text": "Estas enormes criaturas pueden llegar a medir hasta 4 metros de altura. Habitan en bosques y montañas donde buscan refugio en sucias cuevas. Visten con pieles de animales y se dejan crecer las barbas. Suelen ir armados con troncos de árboles a modo de mazas y lanzas. Pero tienen el mismo lenguaje que el resto de gigantes (aunque con un vocabulario más limitado), lo que muestra que claramente tuvieron un origen en común."
+ },
+ "Gigante de Vacío": {
+  "heading": "Gigantes de Vacío",
+  "text": "Más grandes que la versión primitiva de los gigante, el tamaño de los gigantes de vacío puede llegar a ser de hasta 5 metros de altura. Habitan en meteoritos, planetoides vacíos y planetas sin at mósfera, pues ellos no necesitan respirar. Pero no sólo habitan en esa clase de lugares porque les gusten, sino también porque minan el contenido de los satélites y los meteoritos colonizados para comerciar."
+ },
+ "Gigante de Hielo": {
+  "heading": "Gigantes de la Escarcha",
+  "text": "Los gigantes de hielo habitan en lugares fríos y solitarios, pero a diferencia de sus primos de vacío necesitan atmósferas para respirar, por lo que suelen encontrarse en planetas helados o en lugares de similar índole y que es el origen de su nombre. Su tamaño es de 6 metros y son completamente inmunes a los ataques basados en el frío o todo daño procedente de esa fuente. Son conocidos además por ser buenos mecánicos, y por ello se les puede encontrar también en comunidades de gigantes de otros tipos (especialmente gigantes espaciales y cósmicos)."
+ },
+ "Gigante Solar": {
+  "heading": "Gigantes Solares",
+  "text": "La piel de los gigantes solares es de un tono rojizo, sus cabelleras parecen crepi tar como si fueran de fuego y no necesitan respirar, pero no pueden sobrevivir en el vacío, pero extrañamente necesitan estar en lugares con atmósfera o acaban muriendo tras varios meses. Miden hasta 7 metros de altura y visten con armaduras y ropas de tonos rojizos. Construyen sus comunidades (que más de uno llamaría fortalezas) en planetas cercanos a los soles, preferiblemente con mucha actividad volcánica. Son muy belicosos y con diferencia los más xenófobos de todos los gigantes. Los ataques basados en el fuego y ácido no afectan a estos gigantes."
+ },
+ "Gigante Espacial": {
+  "heading": "Gigantes Espaciales",
+  "text": "Estos irascibles gigantes tienen un característico color azulado de piel y alcanzan los 8 metros de alto. No necesitan ni dormir, ni respirar ni comer y sobreviven en el espacio. Son, junto con los gigantes cósmicos, los más avanzados tecnológicamente, siendo capaces de grandes proezas tecnológicas, y no suelen vivir solos, sino que se les puede encontrar siempre junto con los gigantes cósmicos (y con algunos de frío). Son, además, los únicos gigantes que no son xenófobos, encargándose por ello de negociar con el resto de especies, si se da el caso."
+ },
+ "Gigante Cósmico": {
+  "heading": "Gigantes Cósmicos",
+  "text": "Son los gigantes de mayor tamaño de todos, pudiendo superar los 9 metros de altura. Su piel es similar a una aleación de bronce y sus ojos pueden tener un brillo que siempre es igual al color de la estrella del sistema solar en el que se encuentran, y son completamente negros si están fuera de un sistema solar. Estos gigantes pueden lanzar 1 rayo de energía cósmica cada cinco asaltos. Este ataque especial causa un daño equivalente a los puntos de vida que le queden al gigante (tirada de salvación contra poderes psiónicos para sufrir solo mitad de daño)."
+ },
+ "Cobra escupidora": {
+  "heading": "Cobra Escupidora",
+  "text": "Esta serpiente de color blanco mortecino puede llegar a medir casi 1 metro de largo. Dependiendo de la situación, la cobra puede elegir entre atacar a sus víctimas escupiéndole un chorro de veneno a los ojos (pueden llegar a alcanzar los 2 metros de distancia), o mordiendo con sus afilados colmillos. Si el salivazo alcanza su objetivo, la infortunada víctima deberá superar una tirada de salvación contra veneno o quedará ciega. Por el contrario, si la serpiente elige morder, su objetivo también deberá superar una TS contra veneno o morirá en 1d10 turnos."
+ },
+ "Corredora gigante": {
+  "heading": "Corredora Gigante",
+  "text": "La corredora gigante es una asesina letal que puede moverse y atacar a una velocidad increíble. No inyecta veneno en su víctima, pero sus afilados colmillos pueden causar importantes heridas en su víctima."
+ },
+ "Víbora con orificios": {
+  "heading": "Víbora con Orificios",
+  "text": "El nombre de esta serpiente viene dado por dos pequeños orificios que presenta en la cabeza y que actúan como sensores de calor a una distancia de 30 metros. Debido a la combinación de estos sensores y de su infravisión, es muy difícil pelear contra esta víbora, pues siempre ganará la iniciativa, sin necesidad de tirar los dados. Una víctima de la mordedura de la víbora con orificios deberá superar una tirada de salvación contra veneno o morirá en 1d10 asaltos."
+ },
+ "Cascabel gigante": {
+  "heading": "Cascabel Gigante",
+  "text": "Esta serpiente puede alcanzar fácilmente los 3 metros de tamaño. Su piel es de color blanco y marrón, a rombos. Su cola está formada por una costra de escamas secas que, al sacudirlas, generan un característico sonido que le sirve para ahuyentar a los intrusos. La víctima de una cascabel gigante debe superar una tirada de salvación contra veneno o morirá en 1d6 asaltos. Gracias a su velocidad, esta serpiente ataca dos veces por asalto."
+ },
+ "Pitón gigante": {
+  "heading": "Pitón Gigante",
+  "text": "Es la serpiente más grande que se conoce. Su longitud habitual ronda los 7 metros y su piel forma un patrón en espiral de color marrón y amarillo. En su primer ataque siempre intentará morder. Si acierta en su ataque, la pitón se enrolla alrededor de su víctima y la aprisiona en el mismo asalto causándole 2d4 puntos de daño adicional por asalto."
+ },
+ "Goblin": {
+  "heading": "Goblin",
+  "text": "Es la especie más común y la más débil de todas. Tienen escasa fuerza física, pero su tamaño les convierte en peligrosos ladrones y espias. Los goblin odian a todas las criaturas, incluyendo a otros goblins."
+ },
+ "Neogoblin": {
+  "heading": "Neogoblins",
+  "text": "Nadie sabe cómo, pero un científico goblin averiguó (probablemente lo robó) como crear goblins más grandes hace unos cientos de años. Los conocidos como neogoblins son de un aspecto similar a los goblins pero de mayor tamaño, capacidad e inteligencia."
+ },
+ "Osgoblin": {
+  "heading": "Osgoblins",
+  "text": "Son los trasgoides de mayor envergadura, resultado de mezclar en un laboratorio genes goblins con genes orcos. Poseen una gran fuerza física, por lo que suman +1 a sus tiradas de daño."
+ }
+}

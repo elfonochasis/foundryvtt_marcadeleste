@@ -135,7 +135,7 @@ def build(add, add_actor, p, packs, actors):
         special = []
         for lab, k in (("Daño", "dano"), ("Habilidades generales", "hab"), ("Habilidades de clase", "habc"), ("Arma de aliento", "aliento")):
             if b.get(k): special.append(f"<b>{lab}:</b> {b[k]}")
-        txt = b.get("text")
+        txt = b.get("text") or (J("estelar_grupos.json").get(n) or {}).get("text")
         body = (" ".join(txt) if isinstance(txt, list) else (txt or "")).strip()
         spec = p("<br>".join(special)) + (p(body) if body else "")
         sysd = {"hd": {"count": cnt, "faces": 8, "bonus": 0}, "hp": {"value": hp, "max": hp}, "ac": {"value": num(b.get("ca"), 10), "alt": ""}, "ba": 0, "attackBonus": 0,

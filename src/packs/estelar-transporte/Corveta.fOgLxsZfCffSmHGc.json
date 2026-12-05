@@ -1,0 +1,30 @@
+{
+ "_id": "fOgLxsZfCffSmHGc",
+ "name": "Corveta",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p><b>Tripulación:</b> 15 · <b>Pasajeros:</b> 90 · <b>Aceleración:</b> 8 UA/día · <b>Velocidad máxima:</b> 85 UA/día · <b>Carga:</b> 18 kg · <b>CA:</b> 10000 · <b>Puntos estructurales:</b> 75-100</p><p>1 punto estructural equivale a 5 puntos de vida normales; a 0 PE el vehículo queda destruido.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": "",
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fOgLxsZfCffSmHGc"
+}

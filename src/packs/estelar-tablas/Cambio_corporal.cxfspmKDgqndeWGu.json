@@ -1,0 +1,441 @@
+{
+ "_id": "cxfspmKDgqndeWGu",
+ "name": "Cambio corporal",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Cambio estético de la deformación «Cambio Corporal» (cap. 5).</p><p><em>Fuente: Aventuras en la Marca Estelar.</em></p>",
+ "results": [
+  {
+   "_id": "sx5K5gdDvquOhfvS",
+   "type": "text",
+   "name": "Antenas",
+   "text": "Antenas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.sx5K5gdDvquOhfvS"
+  },
+  {
+   "_id": "FenjStggb1143ooC",
+   "type": "text",
+   "name": "Cráneo con protuberancias óseas",
+   "text": "Cráneo con protuberancias óseas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.FenjStggb1143ooC"
+  },
+  {
+   "_id": "K3NCCBOUWTn20N1k",
+   "type": "text",
+   "name": "Sin pelo en todo el cuerpo",
+   "text": "Sin pelo en todo el cuerpo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.K3NCCBOUWTn20N1k"
+  },
+  {
+   "_id": "1ewNP7olpONxf07t",
+   "type": "text",
+   "name": "Cresta correosa por toda la espalda",
+   "text": "Cresta correosa por toda la espalda",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.1ewNP7olpONxf07t"
+  },
+  {
+   "_id": "AavxdPuxyHYoCIos",
+   "type": "text",
+   "name": "6 dedos en cada mano y pie",
+   "text": "6 dedos en cada mano y pie",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.AavxdPuxyHYoCIos"
+  },
+  {
+   "_id": "BV3ZR3qSaGvLKEOb",
+   "type": "text",
+   "name": "Lengua viperina",
+   "text": "Lengua viperina",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.BV3ZR3qSaGvLKEOb"
+  },
+  {
+   "_id": "02eOAsgjW1oYQbnw",
+   "type": "text",
+   "name": "4 dedos en una mano y 6 dedos en la otra",
+   "text": "4 dedos en una mano y 6 dedos en la otra",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.02eOAsgjW1oYQbnw"
+  },
+  {
+   "_id": "2W7PnM5gwAUrvSK7",
+   "type": "text",
+   "name": "Rasgos faciales cambiados de lugar",
+   "text": "Rasgos faciales cambiados de lugar",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.2W7PnM5gwAUrvSK7"
+  },
+  {
+   "_id": "Vsoo5pmWzq2jPbO7",
+   "type": "text",
+   "name": "Cabeza incrustada en el pecho o barriga (¡Kuato!)",
+   "text": "Cabeza incrustada en el pecho o barriga (¡Kuato!)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.Vsoo5pmWzq2jPbO7"
+  },
+  {
+   "_id": "u3hE8J5MAvizEjFD",
+   "type": "text",
+   "name": "Color de piel extraño",
+   "text": "Color de piel extraño",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.u3hE8J5MAvizEjFD"
+  },
+  {
+   "_id": "e9gy2fJpNVY6RW8I",
+   "type": "text",
+   "name": "Color de pelo extraño",
+   "text": "Color de pelo extraño",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.e9gy2fJpNVY6RW8I"
+  },
+  {
+   "_id": "RQtZ7icj9gMmJAmw",
+   "type": "text",
+   "name": "Todo el cuerpo cubierto de pelo",
+   "text": "Todo el cuerpo cubierto de pelo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.RQtZ7icj9gMmJAmw"
+  },
+  {
+   "_id": "WnXpIQwAISdkErsJ",
+   "type": "text",
+   "name": "Escamas en vez de piel",
+   "text": "Escamas en vez de piel",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.WnXpIQwAISdkErsJ"
+  },
+  {
+   "_id": "IchoMk3FGs8E5pip",
+   "type": "text",
+   "name": "Todo el cuerpo cubierto de plumas",
+   "text": "Todo el cuerpo cubierto de plumas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.IchoMk3FGs8E5pip"
+  },
+  {
+   "_id": "Dm6xLEtVIUJaxLt4",
+   "type": "text",
+   "name": "Un tercer ojo",
+   "text": "Un tercer ojo",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.Dm6xLEtVIUJaxLt4"
+  },
+  {
+   "_id": "kFePJaeyXBNHDVtT",
+   "type": "text",
+   "name": "Piel trasparente",
+   "text": "Piel trasparente",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.kFePJaeyXBNHDVtT"
+  },
+  {
+   "_id": "3lW1WJ8UMNxwwV7w",
+   "type": "text",
+   "name": "Alas vestigiales",
+   "text": "Alas vestigiales",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.3lW1WJ8UMNxwwV7w"
+  },
+  {
+   "_id": "30VRkjzAC4Nvo7m5",
+   "type": "text",
+   "name": "Pies y manos palmeados",
+   "text": "Pies y manos palmeados",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.30VRkjzAC4Nvo7m5"
+  },
+  {
+   "_id": "VacCFYFe8sXPaZe9",
+   "type": "text",
+   "name": "A elección del Narrador",
+   "text": "A elección del Narrador",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!cxfspmKDgqndeWGu.VacCFYFe8sXPaZe9"
+  }
+ ],
+ "formula": "2d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!cxfspmKDgqndeWGu"
+}

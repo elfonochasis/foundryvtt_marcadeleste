@@ -1,0 +1,155 @@
+{
+ "_id": "3DUwgVALNiqJcLRO",
+ "name": "Sentido disminuido",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Sentido afectado por la deformación «Sentido Disminuido» (cap. 5).</p><p><em>Fuente: Aventuras en la Marca Estelar.</em></p>",
+ "results": [
+  {
+   "_id": "Pch1Z0df8dVlOSLc",
+   "type": "text",
+   "name": "Vista: no distingue los colores (lo ve todo en blanco y negro) y no ve nada a una distancia igual o superior a 30 + (5 × NMut) metros.",
+   "text": "Vista: no distingue los colores (lo ve todo en blanco y negro) y no ve nada a una distancia igual o superior a 30 + (5 × NMut) metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3DUwgVALNiqJcLRO.Pch1Z0df8dVlOSLc"
+  },
+  {
+   "_id": "6PHQvItKzf0ZGrED",
+   "type": "text",
+   "name": "Oído: incapaz de escuchar cualquier ruido que se produzca a más de 30 + (5 × NMut) metros.",
+   "text": "Oído: incapaz de escuchar cualquier ruido que se produzca a más de 30 + (5 × NMut) metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3DUwgVALNiqJcLRO.6PHQvItKzf0ZGrED"
+  },
+  {
+   "_id": "JRtg87ZfAjOsQOcK",
+   "type": "text",
+   "name": "Tacto: no tiene sentido del tacto ni siente las heridas (aunque le causan daño igualmente).",
+   "text": "Tacto: no tiene sentido del tacto ni siente las heridas (aunque le causan daño igualmente).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3DUwgVALNiqJcLRO.JRtg87ZfAjOsQOcK"
+  },
+  {
+   "_id": "KR9fZbgTk97fUHSe",
+   "type": "text",
+   "name": "Olfato: incapaz de oler cualquier olor a más de 30 + (5 × NMut) metros.",
+   "text": "Olfato: incapaz de oler cualquier olor a más de 30 + (5 × NMut) metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3DUwgVALNiqJcLRO.KR9fZbgTk97fUHSe"
+  },
+  {
+   "_id": "HBIivY1w6iglqoaG",
+   "type": "text",
+   "name": "Gusto: incapaz de distinguir sabores; jamás sabrá por el gusto si lo que ha tomado es un veneno.",
+   "text": "Gusto: incapaz de distinguir sabores; jamás sabrá por el gusto si lo que ha tomado es un veneno.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3DUwgVALNiqJcLRO.HBIivY1w6iglqoaG"
+  },
+  {
+   "_id": "B4iVDjDgCR80Sc6U",
+   "type": "text",
+   "name": "El jugador escoge el sentido disminuido.",
+   "text": "El jugador escoge el sentido disminuido.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3DUwgVALNiqJcLRO.B4iVDjDgCR80Sc6U"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!3DUwgVALNiqJcLRO"
+}

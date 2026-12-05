@@ -292,6 +292,20 @@
       "type": "Item",
       "path": "packs/estelar-rasgos",
       "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-tablas",
+      "label": "Tablas aleatorias",
+      "type": "RollTable",
+      "path": "packs/estelar-tablas",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-transporte",
+      "label": "Transporte y servicios",
+      "type": "Item",
+      "path": "packs/estelar-transporte",
+      "system": "marca-del-este"
     }
   ],
   "packFolders": [
@@ -342,7 +356,9 @@
         "estelar-conjuros",
         "estelar-equipo",
         "estelar-objetos-magicos",
-        "estelar-rasgos"
+        "estelar-rasgos",
+        "estelar-tablas",
+        "estelar-transporte"
       ]
     }
   ]

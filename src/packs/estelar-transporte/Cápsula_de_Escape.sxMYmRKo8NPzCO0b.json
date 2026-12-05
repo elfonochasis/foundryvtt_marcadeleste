@@ -1,0 +1,30 @@
+{
+ "_id": "sxMYmRKo8NPzCO0b",
+ "name": "Cápsula de Escape",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p><b>Tripulación:</b> 1 · <b>Pasajeros:</b> 2 · <b>Aceleración:</b> 0,5 UA/día · <b>Velocidad máxima:</b> 5 UA/día · <b>Carga:</b> 11 kg · <b>CA:</b> 750 · <b>Puntos estructurales:</b> 12-18</p><p>1 punto estructural equivale a 5 puntos de vida normales; a 0 PE el vehículo queda destruido.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": "",
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sxMYmRKo8NPzCO0b"
+}

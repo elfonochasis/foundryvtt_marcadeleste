@@ -147,7 +147,7 @@ test("especies de Crónicas: rasgos completos y bonos de salvación", { skip: !h
 const rollMax = f => { const m = f.match(/^(\d+)d(\d+)(\*(\d+))?$/); const n = +m[1], d = +m[2], k = m[4] ? +m[4] : 1; return [n * k, n * d * k]; };
 test("RollTables: rangos contiguos, pesos y fórmulas coherentes", { skip: !has }, () => {
   for (const pack of allPacks.filter(p => p.endsWith("-tablas"))) {
-    const docs = load(pack); assert.ok(docs.length >= 20, `${pack}: pocas tablas (${docs.length})`);
+    const docs = load(pack); assert.ok(docs.length >= (pack.startsWith("estelar") ? 6 : 20), `${pack}: pocas tablas (${docs.length})`);
     for (const t of docs) {
       const [min, max] = rollMax(t.formula), rs = [...t.results].sort((a, b) => a.range[0] - b.range[0]);
       assert.equal(rs[0].range[0], min, `${pack}/${t.name}: empieza en ${rs[0].range[0]}, la fórmula ${t.formula} empieza en ${min}`);
@@ -170,6 +170,14 @@ test("RollTables: los enlaces apuntan a objetos del mismo juego y que existen", 
     }
     assert.ok(linked >= 50, `${game}: pocas entradas enlazadas (${linked})`);
   }
+});
+test("Estelar: tablas de mutaciones y deformaciones enlazan con los rasgos; vehículos en transporte", { skip: !has }, () => {
+  const feats = new Set(load("estelar-rasgos").map(d => d._id)), tabs = Object.fromEntries(load("estelar-tablas").map(t => [t.name, t]));
+  for (const n of ["Mutaciones", "Deformaciones"]) for (const r of tabs[n].results) {
+    const m = r.documentUuid.match(/^Compendium\.marca-del-este\.estelar-rasgos\.Item\.(\w+)$/); assert.ok(m && feats.has(m[1]), `${n}: enlace roto ${r.name}`);
+  }
+  assert.equal(tabs["Reacción de los enemigos"].formula, "2d6");
+  const v = load("estelar-transporte").map(d => d.name); for (const n of ["Moto Espacial", "Destructor", "Cañón Láser"]) assert.ok(v.includes(n), n);
 });
 test("RollTables: contenido del manual (reacción, viento, perderse, dinero inicial)", { skip: !has }, () => {
   for (const game of ["aventuras", "cronicas"]) {
