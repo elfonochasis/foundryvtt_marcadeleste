@@ -1,0 +1,688 @@
+{
+ "mutaciones": [
+  {
+   "name": "Alas",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "Al mutado o mutante le salen alas que le permiten volar con un rango de movimiento igual a 5 x NMut. Las reglas de carga se aplican como si estuviese andando. Además, el mutado o mutante nunca sufrirá daño por caídas iguales o inferiores a 10 x NMut metros. Pero el personaje no podrá usar armadura alguna, aunque si campos de fuerza."
+  },
+  {
+   "name": "Aliento de Fuego",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "cono de 2 x NMut metros",
+   "text": "El mutante o mutando puede exhalar una bocanada de fuego que causa 1d6 + NMut de daño de fuego. Los objetivos del aliento pueden hacer una TS contra armas de aliento, y si la superan, recibirán sólo la mitad del daño. Además, el mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causa en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque deben anunciar esto antes de atacar, y si el ataque falla, pierden los PV igualmente."
+  },
+  {
+   "name": "Amortiguador Psiónico",
+   "kind": "Mutación y Deformación",
+   "alcance": "1 x NMut metros",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado o mutante tiene unos bultos en su cerebro que emiten una especie de estática continua que dificulta el uso de los poderes psíquicos a todos los psiónicos que estén cerca de él. Esta mutación hace que cualquier persona que quiera usar un poder psiónico dentro del alcance tiene que gastar una cantidad de puntos de poder adicional igual al nivel de mutación (NMut). Si esta mutación la tiene un psíquico (por ser una deformación) y quiere usar un poder psiónico, también tendrá que pagar dicho coste adicional en puntos de poder."
+  },
+  {
+   "name": "Boca del Glotón",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado tiene una boca enorme que ocupa todo su estómago. Es capaz de digerir todo tipo de sustancia que se le introduzca, obteniendo de ello nutrientes, por pocos que tenga. Aunque, la boca no para de babear, salivar y eructar, por lo que la característica de Carisma del mutado disminuye en una cantidad igual a su nivel de mutación."
+  },
+  {
+   "name": "Branquias",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene branquias con las que puede respirar bajo el agua sin problema."
+  },
+  {
+   "name": "Brazos Extra",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "Al mutado o mutante le salen tantos brazos como su nivel de mutación (NMut), y puede realizar un ataque adicional por cada 2 brazos extra, pero perderá tantos puntos de su característica de Carisma como su NMut; y cualquier pieza de equipo que quiera que cubra sus brazos le costará un 25% extra por cada brazo de más que tenga."
+  },
+  {
+   "name": "Brazos Hipertrofiados",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado o mutante ve aumentada su característica de Fuerza (FUE) en un valor igual a su nivel de mutación (NMut), pero perderá la misma cantidad en su Carisma."
+  },
+  {
+   "name": "Brazos Telescópicos",
+   "kind": "Mutación",
+   "alcance": "Personal (tantos metros como NMut)",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante puede alargar sus brazos a voluntad, pudiendo atacar con armas cuerpo a cuerpo a enemigos que estén a tantos metros de él como su nivel de mutación (NMut). Por desgracia, no puede llevar ninguna clase de armadura que cubra los brazos."
+  },
+  {
+   "name": "Cambio Corporal",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado tiene una parte de su cuerpo alterada de manera estética. Esta mutación no tiene ningún efecto a nivel de reglas, es algo meramente estético, pero por lo general serán mutaciones difíciles de ocultar. Para saber exactamente el cambio corporal, deberemos tirar 2d10 en la siguiente tabla: 2d10 Cambio Corporal 2 Antenas 3 Cráneo con protuberancias óseas 4 Sin pelo en todo el cuerpo 5 Cresta correosa por toda la espalda 6 6 dedos en cada mano y pie 7 Lengua viperina 8 4 dedos en una mano y 6 dedos en la otra 9 Rasgos faciales cambiados de lugar Cabeza incrustada en el pecho o barriga (¡Kuato!)\nColor de piel extraño Color de pelo extraño Todo el cuerpo cubierto de pelo Escamas en vez de piel Todo el cuerpo cubierto de plumas Un tercer ojo Piel trasparente Alas vestigiales Pies y manos palmeados A elección del Narrador"
+  },
+  {
+   "name": "Caparazón",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado tiene un caparazón que cubre toda su espalda. Su CA aumenta permanentemente en una cantidad igual a su nivel de mutación (NMut), pero el personaje no puede llevar ninguna clase de armadura y su característica de Carisma disminuye en una cantidad igual a su nivel de mutación."
+  },
+  {
+   "name": "Cola",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene una cola con la que puede atacar, y con la que causa un daño de 1d6 +NMut. Pero por desgracia, la cola no puede manipular nada. Además, el mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causa en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque deben anunciar esto antes de atacar, y si el ataque falla pierden los PV igualmente."
+  },
+  {
+   "name": "Cola Prensil",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene una cola prensil, con la que puede atacar y coger cosas como si fuese una mano más. Si ataca con ella causa un daño de 1d4 +NMut."
+  },
+  {
+   "name": "Cola Vestigial",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado tiene una cola vestigial, con la que puede atacar, pero sus ataques son muy débiles, causando un daño igual a su nivel de mutación (NMut). Por suerte, la cola vestigial es de las pocas mutaciones que es relativamente fácil ocultar."
+  },
+  {
+   "name": "Cuernos",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene cuernos con los que causa un daño de 1d8 +NMut si realiza una carga."
+  },
+  {
+   "name": "Curación Rápida",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante se cura a la hora tantos puntos de vida como nivel de mutación (NMut) tenga, pero esto es una curación natural muy rápida, no una regeneración."
+  },
+  {
+   "name": "Enanismo",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado ve disminuido su tamaño y con el su característica de Fuerza y su característica de Constitución en un valor igual a la mitad de su nivel de mutación (NMut) redondeando hacia abajo. Pero todas las piezas de equipo le costarán un 30% menos."
+  },
+  {
+   "name": "Enorme",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante ve aumentada su característica de Fuerza en un valor igual a la mitad de su nivel de mutación (NMut)\nredondeando hacia abajo. Todas las piezas de equipo le costarán un 20% más."
+  },
+  {
+   "name": "Escupitajo de Ácido",
+   "kind": "Mutación",
+   "alcance": "10 x NMut metros",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante puede lanzar un escupitajo de ácido 1d8 + NMut de daño. El objetivo del salivazo puede hacer una TS contra armas de aliento, y si la supera recibirá la mitad del daño.\nAdemás, el mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causa en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque debe anunciar esto antes de atacar, y si el ataque falla pierden los PV igualmente."
+  },
+  {
+   "name": "Fotosíntesis Dermal",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante o mutado tiene la piel de color verde, al igual que la sangre, y son capaces de hacer la fotosíntesis, así pues, mientras esté bajo la luz del sol, se cura a la hora tantos puntos de vida como nivel de mutación (NMut) tenga, aunque realmente es una curación natural muy rápida, no una regeneración. Si el mutante o mutado se pasa más de 24 horas sin estar bajo la luz del sol, como mínimo tantas horas como su nivel de mutación, dejará de curarse de manera natural hasta que pueda volver a estar bajo la luz solar tantas horas como su nivel de mutación. Nota: No necesariamente tiene que ser la luz de nuestro Sol, sino de cualquier estrella en un sistema planetario, obviamente."
+  },
+  {
+   "name": "Garras",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado o mutante tiene unas enormes garras que causan un daño de 1d6 +NMut. Pero el mutante tiene unos negativos iguales a su NMut para cualquier ataque que haga con un arma que se maneje con las manos.\nAdemás, el mutado o mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causa en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque debe anunciar esto antes de atacar, y si el ataque falla pierden los PV igualmente."
+  },
+  {
+   "name": "Gigantismo",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado o mutante ve aumentada su tamaño y con el su característica de Fuerza y su característica de Constitución en un valor igual a la mitad de su nivel de mutación (NMut) redondeando hacia abajo. Todas las piezas de equipo le costarán un 50% más."
+  },
+  {
+   "name": "Mutante Empático",
+   "kind": "Mutación",
+   "alcance": "5 x NMut metros",
+   "duracion": "5 x NMut minutos",
+   "area": "",
+   "text": "El mutante tiene una capacidad inhumana para entender las motivaciones de otras personas (tantas como su nivel de mutación) que se encuentren a una distancia de 5 x NMut en metros, obteniendo un bono a las tiradas de HAB de averiguar intenciones y persuasión, pudiendo en este caso incluso superar el nivel de habilidad 5 (y evitar así fallos), aunque si el oponente es un mutante empático o usa también el poder psiónico Empatía, los bonos se anulan. Activar este poder causa al mutante una cantidad de puntos de vida igual al nivel de mutación, y cuando se acaba la duración debe ser activado de nuevo. Exactamente igual ocurre con piel de camaleón, que es la única otra mutación que tiene duración."
+  },
+  {
+   "name": "Órganos Redundantes",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene dos corazones, un tercer pulmón y más órganos redundantes de tal forma que obtiene una canti dad de puntos de vida adicionales cada dos niveles de aventurero (a nivel 1, 3, 5, 7, etc.) igual a su nivel de mutación."
+  },
+  {
+   "name": "Piel Blanda",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene una piel muy blanda, de tal forma que su CA disminuye permanentemente en una cantidad igual a la mitad de su nivel de mutación (NMut) redondeando hacia abajo."
+  },
+  {
+   "name": "Piel de Camaleón",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "5 x NMut minutos",
+   "area": "",
+   "text": "El mutante tiene una piel capaz de cambiar de color y tonos simulando los colores y formas de su entorno, obteniendo, gracias a ello, un bono a las tiradas de HAB de Sigilo igual a su nivel de mutación, pudiendo en este caso incluso superar el nivel de habilidad 5 (y evitar así fallos), pero para que la mutación sea efectiva es necesario que vaya desnudo.\nActivar este poder le causa al mutante una cantidad de puntos de vida igual al nivel de mutación, y cuando se acaba la duración debe ser activado de nuevo."
+  },
+  {
+   "name": "Piel de Piedra",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado o mutante tiene la piel de piedra de tal forma que su CA aumenta permanentemente en una cantidad igual a su nivel de mutación (NMut), pero el personaje no puede llevar ninguna clase de armadura."
+  },
+  {
+   "name": "Piel Dura",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene una piel muy dura de tal forma que su CA aumenta permanentemente en una cantidad igual a la mitad de su nivel de mutación (NMut) redondeando hacia abajo, pero esta no le afecta y le permite llevar la clase de armadura que desee."
+  },
+  {
+   "name": "Piernas de Doble Articulación",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "Las piernas del mutante se transforman, obteniendo una doble articulación con la que puede saltar hasta 5x NMut metros a lo alto, o 8 x NMut metros a lo largo. Las reglas de carga se aplican como si estuviese andando."
+  },
+  {
+   "name": "Piernas Extra",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "Al mutado o mutante le salen tantas piernas adicionales como su nivel de mutación (NMut), y por cada pierna extra suma 5 a su rango de movimiento, pero perderá tantos puntos de su característica de Carisma como su NMut, y cualquier pieza de equipo que quiera que cubra sus piernas le costará un 25% extra por cada pierna de más que tenga."
+  },
+  {
+   "name": "Piernas Hipertrofiadas",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado o mutante ve aumentada su característica de DES en un valor igual a su nivel de mutación (NMut), pero perderá la misma cantidad en su Carisma."
+  },
+  {
+   "name": "Pinzas",
+   "kind": "Mutación y Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado o mutante tiene unas enormes pinzas que hacen un daño de 1d8 +NMut. Pero el mutante no puede coger nada con esas pinzas, ya que todo lo que coge se parte.\nAdemás, el mutado o mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causan las pinzas en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque debe anunciar esto antes de atacar y si el ataque falla pierden los PV igualmente."
+  },
+  {
+   "name": "Pústulas Malolientes",
+   "kind": "Deformación",
+   "alcance": "NMut metros",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado tiene la piel recubierta de lo que parecen ser una especie de pústulas de desagradable apariencia y olor (que el mutado no huele). Todo el que entre dentro del alcance sin tener la nariz y los ojos cubiertos, tendrá que hacer una TS contra venenos o obtener unos negativos a toda acción iguales al nivel de mutación del mutado."
+  },
+  {
+   "name": "Pústulas Venenosas",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado tiene la piel recubierta de pústulas de desagradable apariencia y que tienen un extraño efecto abrasivo al entrar en contacto con otras pieles (no la del propio mutado). Todo el que toque al mutado tendrá que hacer una TS contra venenos o sufrir un 1d4 de daño por nivel de mutación debido al efecto abrasivo de las pústulas venenosas que recubren al mutado. Los ataques de toque del mutado tienen ese efecto adicional aparte de otros efectos que puedan tener (positivos o negativos). Además perderá tantos puntos de la característica Carisma como su nivel de mutación (NMut)."
+  },
+  {
+   "name": "Segundo Cerebro",
+   "kind": "Mutación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante tiene un segundo cerebro. Esta mutación hace que cualquier persona que quiera usar un poder psiónico contra el mutante tiene que gastar una cantidad de puntos de poder adicional para usar su poder igual al nivel de mutación (NMut)."
+  },
+  {
+   "name": "Sentido Disminuido",
+   "kind": "Deformación",
+   "alcance": "",
+   "duracion": "",
+   "area": "",
+   "text": "El mutado tiene una mutación que le afecta a uno de sus sentidos. Para saber exactamente cual es el sentido afectado deberemos usar la tabla a continuación, lanzando 1d6: 1d6 Sentido Disminuido 1 Vista: El mutado no distingue los colores, lo ve todo en blanco y negro, pero además no puede ver nada que tenga un Rango de Movimiento igual o superior a 30 + (5x NMut).\n2 Oído: El mutado es completamente incapaz de escuchar cualquier ruido que se produzca a más de 30 + (5x NMut) metros de el.\n3 Tacto: el mutado no tiene sentido del tacto, ni siente las heridas (aunque estas le causan daño igualmente).\n4 Olfato: El mutado es incapaz de oler cualquier olor que se encuentre a más de 30 + (5x NMut) metro de el.\n5 Gusto: El mutado es incapaz de distinguir sabores, y jamás sabrá por gusto si lo que ha tomado es un veneno.\n6 El jugador escoge escoge el sentido que tiene disminuido"
+  },
+  {
+   "name": "Vampiro",
+   "kind": "Mutación",
+   "alcance": "Toque",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante puede absorber puntos de vida de una víctima y ganarlos él a base de absorber su sangre por medio de sus colmillos (y únicamente sus colmillos).\nPara usar el poder debe realizar un ata que, a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque. Si el ataque tiene éxito, la víctima sufrirá una pérdida de 1d4+NMut PV, y el mutante obtendrá tantos puntos de vida como haya provocado con el ataque (sin poder superar su máximo)."
+  },
+  {
+   "name": "Visión en la Oscuridad",
+   "kind": "Mutación",
+   "alcance": "10 x NMut",
+   "duracion": "",
+   "area": "",
+   "text": "El mutante podrá ver en la oscuridad con una alcance efectivo de 10 metros por nivel de mutación que tenga."
+  }
+ ],
+ "poderes": [
+  {
+   "name": "Amortiguación Psiónica",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "5 x NPP asaltos",
+   "area": "",
+   "text": "El psíquico puede usar sus propios poderes mentales para dificultar que otros psíquicos usen poderes. Así pues, cuando activa este poder provoca que cualquier persona que quiera usar un poder psiónico dentro del alcance tiene que gastar una cantidad de puntos de poder adicional para usar su poder igual al nivel de poder psiónico (NPP) con el que se lance el poder. No obstante, si el psíquico quisiera usar otro poder psiónico mientras este poder está activo, también tendría que pagar dicho coste adicional en puntos de poder."
+  },
+  {
+   "name": "Arma Psiónica",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "10 x NPP asaltos",
+   "area": "",
+   "text": "El psíquico puede crear un arma hecha de energía psíquica que hace 1d6 +NPP de daño mental. El arma puede tener cualquier apariencia, aunque no tiene efectos adicionales por ello. El poder psiónico Escudo Mental protege de esta clase de ataques, ver la descripción del mismo."
+  },
+  {
+   "name": "Ataque Cerebral",
+   "kind": "",
+   "alcance": "Toque (debe tocar el cerebro, un casco protege efectivamente de este poder)",
+   "duracion": "Permanente o 1 x NPP horas.",
+   "area": "",
+   "text": "El psíquico puede consumir la mente de su víctima, para lo que debe tocar la cabeza de la misma. Para usar el poder debe realizar un ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos), a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque. Si el objetivo lleva cualquier clase de casco, el poder fallará directamente. Si el ataque tiene éxito la víctima sufrirá una pérdida de INT o SAB (escogido por la víctima) igual al NPP con el que se lance el poder, y éste obtendrá 50 PX por cada punto de INT o SAB que haya consumido (para representar el conocimiento que ha asimilado de su víctima). La víctima puede hacer una TS contra psiónica para recuperarse de la pérdida de características en una cantidad de horas igual al NPP con el que se lance el poder, pero si falla dicha TS, la pérdida será permanente."
+  },
+  {
+   "name": "Aumentar Característica Física",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP asaltos",
+   "area": "",
+   "text": "El psíquico puede concentrar su energía mental hasta tal grado que una de sus características físicas se ve aumentada en un valor igual al NPP con el que se lance el poder, con todos los efectos que ese aumento pueda conllevar."
+  },
+  {
+   "name": "Campo de Fuerza",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP asaltos",
+   "area": "un área de NPP metros de radio",
+   "text": "El psíquico puede crear una barrera de energía centrada en él, pero que puede resguardar a otras personas. Este escudo le protegerá de 1d8 puntos de daño por cada nivel de poder psiónico (NPP) con el que se lance el poder a todos los que estén dentro del campo de fuerza, pero cualquier ataque físico o energético (no poderes psíquicos) que afecte a una de las personas que estén dentro, le quitará daño al total que puede proteger el campo. Si los puntos de daño de aquellos que protege el campo de fuerza son superados, la cantidad por la que se supere se aplicará como daño al psíquico (independientemente de a quien afectase originalmente el ataque)."
+  },
+  {
+   "name": "Curación Acelerada",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "El psíquico puede curarse 1d4 PV por nivel de poder psiónico."
+  },
+  {
+   "name": "Disipar Poderes Psiónicos",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Disipar poderes psiónicos quizás sea uno de los poderes más útiles para un psíquico, pues permite anular los efectos activos de otros poderes. Este potente poder contrarresta, limita o finaliza poderes psiónicos activos en un área circular de 2 metros de radio por NPP con el que se lance el poder, siempre que dichos poderes hayan sido lanzados por psíquicos del mismo nivel de poder psiónico o inferior. Si el poder a disipar ha sido lanzado con un NPP mayor que el NPP de nuestro psiónico, el poder no podrá ser disipado. Es importante tener en cuenta que un poder de efecto o duración instantánea, como por ejemplo un rayo mental, no puede ser disipado."
+  },
+  {
+   "name": "Dormir",
+   "kind": "",
+   "alcance": "20 x NPP metros",
+   "duracion": "1d4 x NPP turnos",
+   "area": "",
+   "text": "Este poder provocará que todas las criaturas objetivo dentro del alcance caigan en un sopor parecido al sueño. El poder sólo afectará a criaturas pequeñas, o humanoides no mayores que un hombre con 4 DG o menos, con un máximo de 2d8 DG de criaturas afectadas por nivel de poder psiónico con el que se lance el poder. Las criaturas con menos DG serán las primeras afectadas, y aquellos con menos de 1 DG serán considerados, para los efectos de este poder, como de 1 DG de golpe. Las criaturas que fallen una TS contra psiónica caerán dormidas y quedarán indefensas. No obstante, una herida o golpe no mortal despertará al individuo.\nLos muertos vivientes y otras criaturas específicas son inmunes a estos efectos."
+  },
+  {
+   "name": "Empatía",
+   "kind": "",
+   "alcance": "5 x NPP metros",
+   "duracion": "5 x NPP minutos",
+   "area": "",
+   "text": "El psíquico puede usar sus poderes mentales para entender las motivaciones de una cantidad de personas hasta su nivel de poder psiónico (no el que use para lanzar el poder) que se encuentre a una distancia de 5 x NPP en metros, obteniendo un bono a las tiradas de HAB de averiguar intenciones y persuasión, pudiendo en este caso incluso superar el nivel de habilidad 5 (y evitar así fallos), aunque si el oponente es un mutante empático o usa también el poder psiónico Empatía, los bonos se anulan."
+  },
+  {
+   "name": "Empatía Defensiva de Combate",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP asaltos",
+   "area": "",
+   "text": "El psíquico puede usar sus poderes mentales para entender el lenguaje corporal de los que le van a atacar, y por tanto predecir sus movimientos. Esta empática presciencia le permite defenderse mucho mejor de los ataques físicos de sus oponentes, aumentando su CA en una cantidad igual al nivel de poder psiónico (NPP) con el que se lance el poder."
+  },
+  {
+   "name": "Empatía Ofensiva de Combate",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP asaltos",
+   "area": "",
+   "text": "El psíquico puede usar sus poderes mentales para entender el lenguaje corporal de aquellos a los que se dispone a atacar, y por tanto predecir sus movimientos. Esta empatía le permite penetrar mucho mejor las defensas de sus oponentes, obteniendo una bonificación a sus ataques igual al nivel de poder psiónico (NPP) con el que se lance el poder."
+  },
+  {
+   "name": "Empujón Mental",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "",
+   "area": "un área de NPP metros de radio",
+   "text": "El psíquico puede proyectar una onda de energía mental afectando a todos los enemigos que se encuentre en un área de tantos metros de radio como el NPP con el que se lanza el poder, causando 1d4 puntos de daño mental por nivel de poder psiónico (NPP) con el que se lanza el poder a todos los enemigos que estén dentro del área. Los objetivos del empujón mental puede hacer una TS contra psiónica, y si la superan sufrirán sólo la mitad del daño. El poder psiónico Escudo Mental protege de esta clase de ataques, ver la descripción del mismo."
+  },
+  {
+   "name": "Enlace Telepático",
+   "kind": "",
+   "alcance": "100 x NPP metros",
+   "duracion": "5 x NPP minutos",
+   "area": "",
+   "text": "El psíquico puede enlazar a tantas personas como su nivel de psíquico (sin contarlo a él) en un enlace telepático (que puede ser resistido con una TS contra psiónica) y que permite a quienes participen en él comunicarse mentalmente sin que nadie lo pueda percibir por métodos no psiónicos."
+  },
+  {
+   "name": "Entender Lenguas",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "10 x NPP minutos",
+   "area": "",
+   "text": "El psíquico puede usar sus poderes para intuir lo que una persona quería decir cuando escribía algo, entendiendo así cosas escritas en lenguas que no habla o conoce, por muy distintas que sean de la propia lengua materna de nuestro psiónico."
+  },
+  {
+   "name": "Escudo Mental",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP asaltos",
+   "area": "",
+   "text": "El psíquico puede crear una barrera de energía mental rodeando su cuerpo. Este escudo le protegerá de 1d6 puntos de daño mental por cada nivel de poder psiónico (NPP) con el que se lance el poder. El poder protege contra los poderes Arma Psiónica, Rayo Mental y Empujón Mental, aparte de cualquier otro poder, arma, artefacto o efecto que cause daño mental."
+  },
+  {
+   "name": "Falsa Amistad",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "Leer abajo",
+   "area": "",
+   "text": "Este poder sólo afecta a criaturas humanoides inteligentes o semi-inteligentes. La víctima de este poder psiónico tiene derecho a realizar una TS contra psiónica. Si logra tener éxito, el poder no causará efecto alguno en su persona.\nEn caso contrario, la víctima creerá que el psíquico es el mejor de sus amigos, tratando, por tanto, de defenderlo ante cualquier amenaza existente.\nEste poder psiónico no tiene efecto alguno sobre animales, constructos, muertos vivientes o monstruos humanoides de más DG que el nivel del psíquico. El lanzador deberá hablar la lengua del oponente y nunca será obedecida una orden que obligue a la víctima a quitarse su propia vida o llevar a cabo una acción suicida.\nEl poder puede durar meses o incluso años, aunque la víctima tendrá derecho a una TS contra psiónica diaria, semanal o mensual para comprobar si sigue bajo los efectos del poder, dependiendo de su INT, tal como viene reflejado en la siguiente tabla. El efecto de falsa amistad quedará roto de manera inmediata si el psíquico ataca deliberadamente a la víctima, ya sea mediante otro poder o apelando a la fuerza física. La víctima se defenderá de igual modo si es atacado por los aliados del psíquico.\nInteligencia Tirada de Salvación 3-8 Mensual 9-12 Semanal 13+ Diaria"
+  },
+  {
+   "name": "Forma Astral",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP minutos",
+   "area": "",
+   "text": "El psíquico se vuelve intangible (con todo el equipo que pueda transportar, pero nunca llevando a otro ser vivo) y puede moverse en cualquier dirección con un rango de movimiento igual a 5 x NPP metros. Mientras tiene forma astral no necesita respirar, pero no puede interactuar con el mundo normal (aunque puede verlo y escuchar lo que suceda), y nada puede interactuar con el (aunque también puede ser visto y oído). En forma astral el daño mental afecta igualmente, pero es el único tipo de daño que lo hace. Las reglas de carga se aplican como si estuviese andando."
+  },
+  {
+   "name": "Imagen Reflejada",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP turnos",
+   "area": "",
+   "text": "El psíquico puede crear una cantidad de reflejos de su propia imagen igual al nivel de poder psiónico con el que se lance el poder, que imitarán todos sus movimientos, siendo indistinguibles. Estas imágenes aparecerán próximas al psíquico y se moverán a la par que él mismo. El psíquico no necesita mantener la concentración y sus imágenes reflejadas permanecerán junto a él hasta que se acabe la duración del poder. Las imágenes no son reales y no pueden, por tanto, realizar tareas, pues son una mera ilusión. Cualquier ataque sobre el psíquico golpeará primero contra una de estas imágenes, haciendo que desaparezca hasta que no quede ninguna."
+  },
+  {
+   "name": "Infravisión",
+   "kind": "",
+   "alcance": "10 x NPP",
+   "duracion": "2 x NPP horas",
+   "area": "",
+   "text": "El psíquico podrá ver en la oscuridad con una alcance efectivo de 10 metros por nivel de poder psiónico con el que se lance el poder."
+  },
+  {
+   "name": "Invisibilidad",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "5 x NPP minutos",
+   "area": "",
+   "text": "El psíquico se vuelve invisible (con todo el equipo que pueda transportar, pero nuca llevando a otro ser vivo), y permanecerá invisible hasta que realice un ataque o use otro poder psíquico, o se acabe la duración del poder, lo que suceda primero."
+  },
+  {
+   "name": "Percepción Extrasensorial",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "5 x NPP turnos",
+   "area": "",
+   "text": "El psíquico puede percibir los pensamientos de otras criaturas. Para ello debe poder ver a la criatura, que además debe estar dentro de su alcance. El objetivo puede hacer una TS contra psiónica para evitar que lean su mente, pero no se dará cuenta de lo sucedido salvo que sea psíquico. Si fallara la tirada, el psíquico podrá percibir y comprender todo lo que piense (aunque no hable el lenguaje del objetivo). Los pensamientos de muertos vivientes o constructos no pueden escucharse, solo los de criaturas vivas con cerebros. Este poder permite comprender lo que piensan animales, pero no comunicarse con ellos.\nNota: Algunos alienígenas, dada la fisiología de sus cerebros, pueden resultar inmunes a la percepción extrasensorial. Como siempre, el Narrador tendrá la última palabra."
+  },
+  {
+   "name": "Rayo Mental",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "",
+   "area": "",
+   "text": "El psíquico puede lanzar un rayo de energía mental concentrada sobre un objetivo causando 1d6 puntos de daño mental por cada nivel de poder psiónico (NPP) con el que se lance el poder. El objetivo del rayo mental puede hacer una TS contra psiónica, y si la supera sufrirá la mitad del daño. El poder psiónico Escudo Mental protege de esta clase de ataques, ver la descripción del mismo."
+  },
+  {
+   "name": "Rayo Radiactivo",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "",
+   "area": "",
+   "text": "Los psíquicos y los mutantes tienen alguna clase de relación, como evidencia este poder. El psíquico puede lanzar un rayo de energía mental que es radiactivo causando 1d4+1 puntos de daño de radiación por cada nivel de poder psiónico (NPP) con el que se lance el poder. El objetivo del rayo radiactivo puede hacer una TS contra radiación, y si la supera sufrirá la mitad del daño."
+  },
+  {
+   "name": "Salto Psiónico",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "10 x NPP asaltos",
+   "area": "",
+   "text": "El psíquico puede saltar hasta 5x NPP metros a lo alto, o 8 x NPP metros a lo largo mientras dura el poder. Las reglas de carga se aplican como si estuviese andando. Además, el psíquico nunca sufrirá daño por caídas iguales o inferiores a 20 x NPP metros, aunque el poder no esté activado (pero tendrá que descontar PP como si lo hubiese usado, y para ello debe tener PP disponibles)."
+  },
+  {
+   "name": "Sanguijuela",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "",
+   "area": "",
+   "text": "El psíquico puede absorber puntos de vida de una víctima y ganarlos él. Para usar el poder debe realizar un ataque (ignorando el bono por armadura, pero no el de destreza u otros bonos), a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque. Si el ataque tiene éxito, la víctima sufrirá una pérdida de 1d4+2 por NPP con el que se lance el poder, y nuestro psiónico obtendrá tantos puntos de vida como haya quitado con el ataque (sin poder superar su máximo)."
+  },
+  {
+   "name": "Telepatía",
+   "kind": "",
+   "alcance": "200 x NPP metros",
+   "duracion": "10 x NPP minutos",
+   "area": "",
+   "text": "El psíquico puede hablar telepáticamente con otra persona, que le puede responder sin problema de manera mental sin que nadie lo pueda percibir por métodos no psiónicos."
+  },
+  {
+   "name": "Teleportación",
+   "kind": "",
+   "alcance": "100 x NPP metros",
+   "duracion": "Instantáneo",
+   "area": "",
+   "text": "El psíquico puede desaparecer de un lugar y aparecer en otro lugar que pueda ver y que se encuentre dentro del alcance."
+  },
+  {
+   "name": "Telequinesis",
+   "kind": "",
+   "alcance": "10 x NPP metros",
+   "duracion": "5 x NPP turnos",
+   "area": "",
+   "text": "El psíquico puede levantar y mover (a la misma velocidad que si lo llevase el mismo) objetos (nunca seres vivos)\ncuyo peso no puede exceder 5 kilos por NPP con el que se lance el poder.\nSi intenta romper algo o arrancar algún objeto con la telequinesis, funcionará como si tuviese la misma fuerza que el psíquico."
+  },
+  {
+   "name": "Visión Psiónica",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "10 x NPP minutos",
+   "area": "",
+   "text": "El psíquico puede usar sus poderes para percibir con estos en lugar de sus ojos, esto le permite detectar a simple vista si alguien es psiónico, si tiene algún poder psiónico activo y en tal caso cuál es. Este poder permite ver, por ejemplo, quién tiene enlaces telepáticos activos."
+  },
+  {
+   "name": "Vuelo Psiónico",
+   "kind": "",
+   "alcance": "Personal",
+   "duracion": "Tantos minutos como el NPP con el que se lance el poder",
+   "area": "",
+   "text": "El psíquico puede volar con un rango de movimiento igual a 5 x NPP metros.\nLas reglas de carga se aplican como si estuviese andando. Además, el psíquico nunca sufrirá daño por caídas iguales o inferiores a 10 x NPP metros, aunque el poder no esté activado (pero tendrá que descontar PP como si lo hubiese usado, y para ello debe tener PP disponibles)."
+  }
+ ],
+ "biogeles": [
+  {
+   "name": "Curar Heridas Leves",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Este útil biogel permitirá al médico sanar una herida leve o eliminar la parálisis de un aventurero o criatura. Si usamos el biogel para curar una herida, la misma sanará 1d8+1 puntos de daño.\nPor el contrario, no curará punto alguno si el biogel es empleado para eliminar los efectos de la parálisis (si el médico está paralizado, no podrán curarle con su biogel). Este biogel nunca subirá los puntos de vida por encima del máximo actual del aventurero.\nEste biogel tiene un reverso, denominado Causar Heridas Leves que provocará una herida de 1d8 puntos de daño en una criatura, siempre que el médico logre tocarla con una tirada normal de ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos), a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque.",
+   "potencia": 1
+  },
+  {
+   "name": "Purificar agua y comida",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Este biogel hace que cualquier tipo de comida y agua que haya sido contaminada, esté en mal estado o envenenada, se vuelva pura y en perfecto estado para ser ingerida. Se pueden purificar hasta 10 metros cúbicos de agua por nivel del médico. Este biogel es reversible y se puede transformar en un Intoxicar Comida y Agua. Este biogel es capaz de estropear incluso el agua sagrada.",
+   "potencia": 1
+  },
+  {
+   "name": "Resistencia al frío",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "6 turnos",
+   "area": "",
+   "text": "El receptor de este biogel queda protegido de los efectos del frío, ya sean de naturaleza convencional o psíquica. De manera adicional, el biogel otorga un bonificador +2 a las tiradas de salvación contra ataques basados en el frío. De igual manera, 1 punto de daño es restado de cada dado de daño producido al receptor en un ataque (aunque cada dado causa 1 punto de daño como mínimo). Por ejemplo, un cañón de nitrógeno líquido es disparado contra uno de nuestros aventureros. Éste realiza la tirada de salvación con los bonificadores y aun así la falla. El rayo gélido supone 6d6 puntos de daño. Al resultado de esta tirada le restaremos un 6 (1 punto por cada dado lanzado).",
+   "potencia": 1
+  },
+  {
+   "name": "Quitar el miedo",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "2 turnos",
+   "area": "",
+   "text": "El médico inspira valor al receptor de este biogel, elevando sus tiradas de salvación contra los ataques por miedo en un +2, y anulando los efectos del miedo si ya se encuentra bajo esa clase de efectos. No tiene impacto sobre muertos vivientes.",
+   "potencia": 1
+  },
+  {
+   "name": "Resistencia al fuego",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "6 turnos",
+   "area": "",
+   "text": "El receptor de este biogel queda protegido de los efectos del calor, ya sean de naturaleza convencional o psíquica.\nDe manera adicional, el biogel otorga un bonificador +2 a las tiradas de salvación contra biogeles y ataques basados en el fuego. De igual manera, 1 punto de daño es restado de cada dado de daño producido al receptor en un ataque (aunque cada dado causa 1 punto de daño como mínimo). Por ejemplo, un enemigo con un lanzallamas lanza un chorro ardiente contra uno de nuestros aventureros. Éste realiza la tirada de salvación con los bonificadores y aun así la falla. La llamarada abrasadora del arma supone 6d6 puntos de daño. Al resultado de esta tirada le restaremos un 6 (1 punto por cada dado lanzado).",
+   "potencia": 1
+  },
+  {
+   "name": "Animar a los muertos",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Este biogel convierte los huesos o cadáveres de criaturas ya fallecidas en esqueletos y zombis no-muertos que obedecen las órdenes del médico. Los no-muertos seguirán al médico allá donde vaya, o pueden ser emplazados en una localización con la orden de atacar a todo aquel que entre en ella. Los esqueletos y zombies permanecen es este estado de no-muerte hasta que son destruidos mediante las armas o a través de la liberación de energías psíquicas.\nEl médico puede animar a un número de muertos vivientes igual a su nivel de médico. Por ejemplo, un médico de nivel 7 puede animar a 7 esqueletos (1 DG cada uno), pero sólo podrá hacerlo con 3 zombies (2 DG cada uno). Estas criaturas carecen de inteligencia y no conservan ninguna de las habilidades que tuvieran en vida. Es importante señalar, que la utilización de este biogel es ilegal en la mayoría de civilizaciones de la Marca Estelar y está penado de manera muy severa.",
+   "potencia": 2
+  },
+  {
+   "name": "Crecimiento animal",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "12 turnos",
+   "area": "",
+   "text": "Un animal normal puede doblar su tamaño gracias a este biogel, ganando 1d8 puntos de vida adicionales.",
+   "potencia": 2
+  },
+  {
+   "name": "Curar enfermedad",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "El médico puede curar la mayoría de las enfermedades tocando a la criatura afectada. El enfermo se recupera en un plazo de diez días, dependiendo de la gravedad de la enfermedad, aunque siempre notará mejoría de manera inmediata (el Narrador decidirá el tiempo de recuperación).\nEste biogel es reversible, y puede ser empleado como Contagiar Enfermedad.\nAl igual que con curar enfermedad, el médico ha de tocar a la víctima, la cual tiene derecho a una tirada de salvación contra venenos y afecciones. La enfermedad infligida puede ser curada por el biogel de curar enfermedad. Si no supera la tirada, el médico decidirá la gravedad de la infección entre leve y grave: Leve: el efecto comienza el asalto posterior al uso del biogel. En ese momento, la criatura comienza a perder 1 punto de Fuerza o Constitución (a elección del médico) por hora hasta que se vea reducida a 2, lo cual llevará al receptor a un estado de máxima debilidad y se encontrará virtualmente impotente.\nEn 1d3 semanas la víctima comenzará a recuperar 1 punto de característica perdido por día de descanso. Grave: el efecto es inmediato para la víctima, la cual no puede recuperar los puntos de vida perdidos de ninguna manera, ni siquiera mediante otros biogeles. Cada semana que la enfermedad no haya sido sanada hace perder a la víctima 2 puntos de Carisma de forma permanente. Una vez que el Carisma llegue a cero puntos, la criatura muere.",
+   "potencia": 2
+  },
+  {
+   "name": "Crear comida y agua",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Especial",
+   "area": "",
+   "text": "Este biogel hace aparecer de la nada comida y agua. Con cada uso de este biogel, se consigue mantener a tres criaturas de tamaño humano, o a una grande, durante todo un día, +1 criatura adicional por nivel del médico. Cuando transcurren 24 horas, la comida y el agua se vuelven inservibles, aunque se pueden restablecer por otras 24 horas con un biogel de purificar agua y comida.",
+   "potencia": 2
+  },
+  {
+   "name": "Curar heridas graves",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Este biogel nos permitirá sanar una herida grave o eliminar la parálisis. Si usamos el biogel para curar una herida, la misma sanará 2d8+2 puntos de daño. Por el contrario, no curará punto alguno si el biogel es empleado para eliminar los efectos de la parálisis. Este biogel nunca subirá los puntos de vida por encima del máximo actual del aventurero. Obviamente, un médico puede curarse a sí mismo.\nTambién puede emplearse su reverso, Causar Heridas Graves, lo cual ocasiona un daño de 2d8+2 a la criatura tocada. Es necesario una tirada de ataque (ignorando el bono por armadura, pero no el de DES u otros bonos) para lograr tocar a la víctima y que el biogel tenga éxito. Si el receptor está incapacitado para defenderse, no será necesaria esta tirada.",
+   "potencia": 2
+  },
+  {
+   "name": "Neutralizar veneno",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Cuando el médico lanza este biogel sobre una criatura envenenada consigue que ésta se vuelva inmune al veneno que le afecta durante tantos días como nivel tenga el médico. Adicionalmente, repara los efectos que el veneno pudiera haberle causado (daño incluido). Si un personaje ha muerto debido al efecto de un veneno, este biogel puede traerlo a la vida si no han transcurrido más de 10 asaltos desde su muerte.",
+   "potencia": 2
+  },
+  {
+   "name": "Curar heridas críticas",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Este biogel nos permitirá sanar una herida grave o eliminar la parálisis. Si usamos el biogel para curar una herida, la misma sanará 3d8+3 puntos de daño.\nPor el contrario, no curará punto alguno si el biogel es empleado para eliminar los efectos de la parálisis. Este biogel nunca subirá los puntos de vida por encima del máximo actual del aventurero. Obviamente, un médico puede curarse a sí mismo.\nTambién puede emplearse su reverso, Causar Heridas Graves, lo cual ocasiona un daño de 3d8+3 a la criatura tocada. Es necesario una tirada de ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos) para lograr tocar a la víctima y que el biogel tenga éxito. Si el receptor está incapacitado para defenderse, no será necesaria esta tirada.",
+   "potencia": 3
+  },
+  {
+   "name": "Revivir a los muertos",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Este biogel permite al médico devolver a la vida a criaturas humanoides. Para que el biogel tenga efecto la criatura revivida sólo puede llevar muerta 1 día por nivel de experiencia del médico.\nEl cuerpo ha de estar completo, si alguna parte hubiera sido amputada, no se regenerará, al igual que si la criatura tuviera alguna enfermedad o veneno, el cual seguirá actuando una vez revivido.\nUna vez devuelto a la vida, sólo tendrá un punto de golpe y no podrá combatir o conjurar en una semana. Si este biogel es lanzado contra una criatura muerta viviente, ésta debe realizar una tirada de salvación contra venenos y afecciones, o morirá de forma inmediata.\nEste biogel es reversible (Toque de la Muerte) y puede matar a los vivos. Es necesario una tirada de ataque (ignorando el bono por armadura, pero no el de DES u otros bonos) para lograr tocar a la víctima y que el biogel tenga éxito. Además, la víctima tiene derecho a una tirada de salvación de venenos y afecciones. De no superarla, morirá de forma automática, aunque si la supera no tendrá ningún efecto. El uso de este biogel está duramente penado en todas las sociedades.",
+   "potencia": 3
+  },
+  {
+   "name": "Sanar",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "instantáneo",
+   "area": "",
+   "text": "Este biogel restablece todos los puntos de vida perdidos por la criatura tocada.\nPor otra parte, el biogel se considera reversible (Dañar). Si el médico tiene éxito en un ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos) contra un enemigo, éste debe realizar una tirada de salvación contra venenos y afecciones. Si la supera, el biogel sólo le inflige 6d8 puntos de vida, en caso contrario la criatura muere inmediatamente. Si la criatura tiene más de 100 PV pierde un máximo de 10d10 puntos de vida si falla la tirada pero no muere. El uso de este biogel está duramente penado en todas las sociedades.",
+   "potencia": 4
+  },
+  {
+   "name": "Restablecimiento",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Este biogel hace que el receptor recupere su energía vital y restablece los niveles que hubiera perdido por durante un combate con una criatura capaz de drenar la energía a sus víctimas. Este restablecimiento ha de producirse en las 24 horas posteriores al drenaje de energía para que sea efectivo. Además este biogel también restaura los puntos de característica perdidos de manera no permanente.\nEl reverso de este biogel (Drenaje Energético) es capaz de drenar la energía a la criatura tocada con un ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos) en 1 nivel si ésta fallara una tirada de salvación contra venenos y afecciones.",
+   "potencia": 4
+  },
+  {
+   "name": "Resurrección",
+   "kind": "",
+   "alcance": "Toque",
+   "duracion": "Permanente",
+   "area": "",
+   "text": "Funciona igual que revivir a los muertos pero sin límite de tiempo para la resurrección, es decir, no importa si la víctima lleva 1 día o diez años muerta.\nAdemás sólo es necesario un fragmento de su cuerpo para llevar a cabo la resurrección. El receptor resucitará curado de cualquier enfermedad y con todos sus puntos de vida, de característica y habilidades restaurados.\nEl reverso de este biogel (Desintegración) destruye a la víctima y la convierte en polvo de manera inmediata. Para poder destruir a la víctima, el médico ha de tocarla teniendo éxito en un ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos). Si el objetivo es un muerto viviente deberá superar una tirada de salvación contra venenos y afecciones para no ser destruido.\nUna vez se aplique este biogel, el médico deberá descansar 1 día por nivel del personaje resucitado o destruido, no pudiendo aplicar más biogeles o combatir hasta que haya descansado.",
+   "potencia": 4
+  }
+ ]
+}
