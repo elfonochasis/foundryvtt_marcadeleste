@@ -1,0 +1,3742 @@
+{
+ "Aventurero/a Espacial": {
+  "name": "Aventurero/a Espacial",
+  "requisitos": "Fuerza (FUE) 10, Carisma (CAR) 13 si se trata de una mujer o criatura de sexo femenino.",
+  "req": {
+   "fue": 10,
+   "car": 13
+  },
+  "principal": "Fuerza (FUE)",
+  "primary": [
+   "fue"
+  ],
+  "dg": 10,
+  "habilidades_txt": "Ninguna",
+  "skills": [],
+  "maxLevel": 20,
+  "text": "20 Los aventureros/as espaciales son luchadores experimentados que consagran su existencia a embarcarse en aventuras, siempre dispuestos a correr riesgos, con más razón aún si pueden obtener algo valioso a cambio, aunque sea sólo por el mero placer de la experiencia. Son especialistas en el uso de armas y armaduras de, prácticamente, todo tipo, a excepción hecha de los exoesqueletos, y son una parte fundamental de cualquier grupo de héroes que se precie, ya que sus fuertes brazos, resistencia e inclinación natural por la lucha, los convierten en imprescindibles. Su entrenamiento les permite hacer uso de cualquier arma disponible, y pueden usar todas las armaduras menos los exoesqueletos. Bikinis y paradojas La realidad es que las historias de esta época siempre presentan a las mujeres ligeras de ropa. Y aunque es un género en el que podemos encontrar también muchos personajes femeninos liberados sexualmente, y tan potentes como los masculinos, la idea del “chainmail bikini” persiste en este tipo de historias, y hemos decidido reírnos un poco de ese tropo propio del género y del machismo del que emana, de ahí esta regla tan peregrina. Cuando alcanzan el nivel 5, tienen derecho a realizar un ataque adicional por cada asalto. Ganarán un ataque extra cada cinco niveles a partir del nivel 5 (en los niveles 10, 15 y 20) hasta un máximo de cuatro ataques por asalto. Además, si el personaje es de sexo femenino se le llamará aventurera espacial en lugar de aventurero espacial, y tendrá una capacidad de clase añadida: Efecto Chainmail Bikini o Paradoja de Barbarella, y es que siempre que el jugador (o jugadora) describa que se le han rasgado las vestiduras a su aventurera tras un ataque, caída o evento similar, o directamente la describa vestida con muy poca ropa, la aventurera espacial tendrá una bonificación a su CA adicional, igual a su ajuste de reacción proveniente de su característica básica de Carisma (CAR).",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 1,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "dg": "2",
+    "ba": 2,
+    "sp": 1,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 4000,
+    "dg": "3",
+    "ba": 3,
+    "sp": 1,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 8000,
+    "dg": "4",
+    "ba": 4,
+    "sp": 2,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 16000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 2,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 32500,
+    "dg": "6",
+    "ba": 5,
+    "sp": 2,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 65000,
+    "dg": "7",
+    "ba": 6,
+    "sp": 3,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 120000,
+    "dg": "8",
+    "ba": 7,
+    "sp": 3,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 240000,
+    "dg": "9",
+    "ba": 8,
+    "sp": 3,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 360000,
+    "dg": "+2 PV *",
+    "ba": 8,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 480000,
+    "dg": "+4 PV *",
+    "ba": 9,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 600000,
+    "dg": "+6 PV *",
+    "ba": 10,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 720000,
+    "dg": "+8 PV *",
+    "ba": 11,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 840000,
+    "dg": "+10 PV *",
+    "ba": 12,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 950000,
+    "dg": "+12 PV *",
+    "ba": 12,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 1100000,
+    "dg": "+14 PV *",
+    "ba": 13,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1200000,
+    "dg": "+16 PV *",
+    "ba": 14,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1300000,
+    "dg": "+18 PV *",
+    "ba": 15,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1400000,
+    "dg": "+20 PV *",
+    "ba": 16,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1500000,
+    "dg": "+22 PV *",
+    "ba": 16,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "Cantante de Rock": {
+  "name": "Cantante de Rock",
+  "requisitos": "Fuerza (FUE) 10, Inteligencia (INT) 12 y Carisma (CAR) 15",
+  "req": {
+   "fue": 10,
+   "int": 12,
+   "car": 15
+  },
+  "principal": "Carisma (CAR)",
+  "primary": [
+   "car"
+  ],
+  "dg": 8,
+  "habilidades_txt": "Comunicaciones, Delito y Usar Sustancia Peligrosa.",
+  "skills": [
+   "Comunicaciones",
+   "Delito"
+  ],
+  "maxLevel": 20,
+  "text": "20 Sexo, drogas y rock & roll ha sido una máxima para muchos seres humanos desde que esas palabras fueron pronunciadas por primera vez, muchos años antes de la llegada de los humanos a la Marca Estelar. Pero el paso del tiempo no ha cambiado un ápice su significado emocional, y siguen siendo un lema, todo un leitmotiv bajo el que se conduce mucha gente, entre ellos los cantantes de rock. Son espíritus libres que viajan por la galaxia recopilando historias, epopeyas y sagas que convertir en éxitos del metal. Son artistas consumados, músicos diestros y conocidos pendencieros. Donde haya un cantante de rock, sin duda, habrá diversión, drogas, chicas o chicos, bronca y desenfreno. Los cantantes de rock aprenden muchas y variadas capacidades viajando de aquí para allá, de concierto en concierto, y por ello son auténticos hombres de mundo que pueden equipar armaduras ligeras y medias, aunque no pueden usar escudos, ni campos de fuerza. Sin embargo, pueden emplear todas las armas a distancia (ligeras y pesadas) con las que se encuentren, así como las armas simples cuerpo a cuerpo. Los cantantes de rock usan la habilidad comunicaciones para tocar instrumentos musicales, si necesitan hacer alguna tirada al respecto. Pero realizan tiradas de Carisma contra una dificultad de 10 más la gente a la que quiera afectar para cantar, y sus canciones solo pueden tener un efecto a la vez: Inspirar: el cantante de rock puede inspirar a sus aliados, apoyándolos y mejorando sus oportunidades de éxito. Un aliado debe escuchar y observar al cantante de rock actuando para que la inspiración le afecte (lo que quiere decir que todos aquellos que le escuchen se verán afectados), y el cantante de rock debe realizar un prueba de CAR contra dificultad 10+ el número de aliados a los que afecte. El efecto dura un número de asaltos igual al modificador de CAR del cantante de rock. Un aliado inspirado gana un bonificador +2 en tiradas de ataque, de daño y en las tiradas de salvación. Un cantante de rock no puede inspirarse a sí mismo, pero puede inspirar a un número de aliados igual a su nivel de clase como cantante de rock. Confundir: el cantante de rock puede confundir a sus enemigos, empeorando sus oportunidades de éxito. Un enemigo debe escuchar y observar al cantante de rock actuando para que la confusión le afecte (lo que quiere decir que todos aquellos enemigos que le escuchen se podrán ver afectados), y el cantante de rock debe realizar un prueba de CAR contra dificultad 10 + la cantidad de enemigos a los que quiera afectar. El efecto dura un número de asaltos igual al modificador de CAR del cantante de rock. Un enemigo confundido gana un penalizador de -1 en tiradas de ataque, de daño y en las tiradas de salvación. Un cantante de rock no puede confundir a un número de aliados igual a su nivel de cantante de rock, independientemente de la gente que le vea. Sugestión: el cantante de rock puede influir en los que escuchan sus canciones. Los objetivos deben escuchar al cantante de rock actuando durante un minuto completo para que la sugestión les afecte, y el cantante debe realizar un prueba de CAR contra dificultad 10 + la cantidad de objetivos a los que desee afectar. El efecto dura un número de asaltos igual al modificador de CAR del cantante. La siguiente tirada de Persuasión que el cantante de rock o un aliado suyo realice sobre las personas sugestionadas, tendrá un bonificador de +2 al nivel de habilidad, pudiendo llegar hasta nivel 7.",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     14,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "dg": "2",
+    "ba": 2,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     14,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "dg": "3",
+    "ba": 2,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     14,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "dg": "4",
+    "ba": 3,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     14,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 40000,
+    "dg": "6",
+    "ba": 4,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 80000,
+    "dg": "7",
+    "ba": 5,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 160000,
+    "dg": "8",
+    "ba": 6,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 310000,
+    "dg": "9",
+    "ba": 6,
+    "sp": 11,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 460000,
+    "dg": "+2 PV *",
+    "ba": 7,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 610000,
+    "dg": "+4 PV *",
+    "ba": 8,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 760000,
+    "dg": "+6 PV *",
+    "ba": 8,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 910000,
+    "dg": "+8 PV *",
+    "ba": 9,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 1060000,
+    "dg": "+10 PV *",
+    "ba": 10,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 1210000,
+    "dg": "+12 PV *",
+    "ba": 10,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 1360000,
+    "dg": "+14 PV *",
+    "ba": 11,
+    "sp": 16,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1510000,
+    "dg": "+16 PV *",
+    "ba": 12,
+    "sp": 16,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     5,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1660000,
+    "dg": "+18 PV *",
+    "ba": 12,
+    "sp": 17,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     5,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1810000,
+    "dg": "+20 PV *",
+    "ba": 13,
+    "sp": 18,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     5,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1960000,
+    "dg": "+22 PV *",
+    "ba": 14,
+    "sp": 18,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     5,
+     8,
+     6
+    ]
+   }
+  ]
+ },
+ "Científico/Técnico": {
+  "name": "Científico/Técnico",
+  "requisitos": "Inteligencia (INT) 13",
+  "req": {
+   "int": 13
+  },
+  "principal": "Inteligencia (INT)",
+  "primary": [
+   "int"
+  ],
+  "dg": 6,
+  "habilidades_txt": "Ciencia, Computadora, Comunicaciones, Demoliciones, Medicina, Poner/Quitar Trampas, Reparar y Usar Aparatos Alienígenas. Progresión de Niveles del Cantante de Rock Nivel Puntos de Experiencia Dados de Golpe (1d8) Ataque Base Puntos de Habilidad (+ bono de INT) 1 0 1 +1 4 2 2.000 2 +2 5 3 5.000 3 +2 6 4 10.000 4 +3 7 5 20.000 5 +4 8 6 40.000 6 +4 9 7 80.000 7 +5 10 8 160.000 8 +6 10 9 310.000 9 +6 11 10 460.000 +2 PV * +7 12 11 610.000 +4 PV * +8 12 12 760.000 +6 PV * +8 13 13 910.000 +8 PV * +9 14 14 1.060.000 +10 PV * +10 14 15 1.210.000 +12 PV * +10 15 16 1.360.000 +14 PV * +11 16 17 1.510.000 +16 PV * +12 16 18 1.660.000 +18 PV * +12 17 19 1.810.000 +20 PV * +13 18 20 1.960.000 +22 PV * +14 18 * Los modificadores de Puntos de Vida de Constitución son ignorados. 27 CLASES DE PERSONAJE",
+  "skills": [
+   "Ciencia",
+   "Computadora",
+   "Comunicaciones",
+   "Demoliciones",
+   "Medicina",
+   "Poner/Quitar Trampas",
+   "Reparar",
+   "Usar Aparatos Alienígenas"
+  ],
+  "maxLevel": 20,
+  "text": "20 Desde diseñadores de drogas sintéticas a creadores de avanzados sistemas de propulsión, desde aquellos que reparan las naves a los que estudian la vida extraterrestre en su hábitat natural, los científicos representan una de las clases de aventurero más clásicas y recurrentes en la ciencia ficción. Ni los científicos ni los técnicos son hombres de acción, y por ello sólo pueden llevar armaduras ligeras y no pueden usar escudos, aunque si campos de fuerza. Sin embargo, gracias a su elevado conocimiento técnico, pueden emplear todas las armas a distancia (ligeras y pesadas), así como las armas simples cuerpo a cuerpo.",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     16,
+     15,
+     14
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 1200,
+    "dg": "2",
+    "ba": 1,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     16,
+     15,
+     14
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 2500,
+    "dg": "3",
+    "ba": 2,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     16,
+     15,
+     14
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 5000,
+    "dg": "4",
+    "ba": 2,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     16,
+     15,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 10000,
+    "dg": "5",
+    "ba": 3,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     14,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 20000,
+    "dg": "6",
+    "ba": 3,
+    "sp": 11,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     14,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 40000,
+    "dg": "7",
+    "ba": 4,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     14,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 80000,
+    "dg": "8",
+    "ba": 4,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     14,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 160000,
+    "dg": "9",
+    "ba": 5,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     12,
+     11,
+     10
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 280000,
+    "dg": "+1 PV *",
+    "ba": 5,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     12,
+     11,
+     10
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 400000,
+    "dg": "+2 PV *",
+    "ba": 6,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     12,
+     11,
+     10
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 520000,
+    "dg": "+3 PV *",
+    "ba": 6,
+    "sp": 16,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     12,
+     11,
+     10
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 640000,
+    "dg": "+4 PV *",
+    "ba": 7,
+    "sp": 16,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     10,
+     9,
+     8
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 760000,
+    "dg": "+5 PV *",
+    "ba": 7,
+    "sp": 17,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     10,
+     9,
+     8
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 880000,
+    "dg": "+6 PV *",
+    "ba": 8,
+    "sp": 17,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     10,
+     9,
+     8
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 1000000,
+    "dg": "+7 PV *",
+    "ba": 8,
+    "sp": 18,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     10,
+     9,
+     8
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1100000,
+    "dg": "+8 PV *",
+    "ba": 9,
+    "sp": 18,
+    "extra": [],
+    "saves": [
+     6,
+     5,
+     8,
+     7,
+     6
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1250000,
+    "dg": "+9 PV *",
+    "ba": 9,
+    "sp": 19,
+    "extra": [],
+    "saves": [
+     6,
+     5,
+     8,
+     7,
+     6
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1350000,
+    "dg": "+10 PV *",
+    "ba": 10,
+    "sp": 19,
+    "extra": [],
+    "saves": [
+     6,
+     5,
+     8,
+     7,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1500000,
+    "dg": "+11 PV *",
+    "ba": 10,
+    "sp": 20,
+    "extra": [],
+    "saves": [
+     6,
+     5,
+     8,
+     7,
+     6
+    ]
+   }
+  ]
+ },
+ "Explorador Estelar": {
+  "name": "Explorador Estelar",
+  "requisitos": "Fuerza (FUE) 12, Destreza (DES) 9 y Sabiduría (SAB) 12",
+  "req": {
+   "fue": 12,
+   "des": 9,
+   "sab": 12
+  },
+  "principal": "Fuerza (FUE) y Sabiduría (SAB)",
+  "primary": [
+   "fue",
+   "sab"
+  ],
+  "dg": 8,
+  "habilidades_txt": "Comunicaciones, Evaluar, Poner/Quitar Trampas, Rastrear, Reparar y Usar Aparatos Alienígenas",
+  "skills": [
+   "Comunicaciones",
+   "Evaluar",
+   "Poner/Quitar Trampas",
+   "Rastrear",
+   "Reparar",
+   "Usar Aparatos Alienígenas"
+  ],
+  "maxLevel": 20,
+  "text": "20 Estos aventureros se han especializado en la supervivencia en el infinito y variado Universo, siendo expertos rastreadores, con experiencia en muy diversos entornos y hábitats naturales. Además son hábiles luchadores, astutos y ágiles cazadores que pasan la mayor parte del tiempo viajando de un lugar a otro, disponiendo de un conocimiento muy importante de la flora y fauna alienígena. Los exploradores pueden portar cualquier tipo de armadura ligera o media, pero no pueden llevar ni escudos ni campos de fuerza, aunque se inclinan por las armaduras ligeras. De igual modo, los exploradores pueden usar cualquier arma, tanto cuerpo a cuerpo como a distancia. Reciben un bonificador +2 al ataque y daño cuando ataquen a criaturas que no sean humanoides. Los exploradores están siempre preparados y es difícil sorprenderlos, y es por ello que pueden empuñar su arma con celeridad, sin sufrir el penalizador por desenfundar un arma y atacar en la misma acción.",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "dg": "2",
+    "ba": 2,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 4000,
+    "dg": "3",
+    "ba": 3,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 8000,
+    "dg": "4",
+    "ba": 3,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 16000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 32500,
+    "dg": "6",
+    "ba": 5,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 65000,
+    "dg": "7",
+    "ba": 6,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 120000,
+    "dg": "8",
+    "ba": 6,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 240000,
+    "dg": "9",
+    "ba": 7,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 360000,
+    "dg": "+2 PV *",
+    "ba": 8,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 480000,
+    "dg": "+4 PV *",
+    "ba": 9,
+    "sp": 11,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 600000,
+    "dg": "+6 PV *",
+    "ba": 9,
+    "sp": 11,
+    "extra": [],
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 720000,
+    "dg": "+8 PV *",
+    "ba": 10,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 840000,
+    "dg": "+10 PV *",
+    "ba": 11,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 950000,
+    "dg": "+12 PV *",
+    "ba": 12,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 1100000,
+    "dg": "+14 PV *",
+    "ba": 12,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1200000,
+    "dg": "+16 PV *",
+    "ba": 13,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1300000,
+    "dg": "+18 PV *",
+    "ba": 14,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1400000,
+    "dg": "+20 PV *",
+    "ba": 15,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1500000,
+    "dg": "+22 PV *",
+    "ba": 15,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "Macarra Espacial": {
+  "name": "Macarra Espacial",
+  "requisitos": "Destreza (DES) 13",
+  "req": {
+   "des": 13
+  },
+  "principal": "Destreza (DES)",
+  "primary": [
+   "des"
+  ],
+  "dg": 6,
+  "habilidades_txt": "Delito, Evaluar, Pilotar, Reparar, Usar Sustancias Peligrosas.",
+  "skills": [
+   "Delito",
+   "Evaluar",
+   "Pilotar",
+   "Reparar",
+   "Usar Sustancias Peligrosas"
+  ],
+  "maxLevel": 12,
+  "text": "12 Los macarras espaciales son literalmente una tribu aparte. Son humanos pendencieros, violentos y achulados que viven intensamente, siempre bordeando la ley, cuando no delinquiendo para sobrevivir en los confines de la Galaxia. Estos individuos se agrupan generalmente en bandas o clanes, controlando su territorio con mano de hierro. Es muy habitual encontrar a estos sujetos traficando con todo tipo de mercancías, desde drogas a armas, pasando por implantes, biotecnología, y cosas peores. Roban, extorsionan, chantajean, mienten por costumbre, putañean y beben como si no hubiera un mañana. Con todo, en muchos de ellos aún resta un poco de humanidad y sentido común, y no dudarán en luchar hombro con hombro con otros aventureros si tiene a estos por individuos que merecen su respeto y hay expectativas de obtener lucrativas ganancias. A su manera, estos chulos galácticos tienen un código de honor, que muchas veces les empuja a acometer grandes gestas, luchando contra los poderosos para defender a los más débiles... Aunque no siempre es así. Los macarras espaciales prefieren las armaduras ligeras, y no suelen equipar ni escudos ni campos de fuerza, pues in terfieren con sus implantes. Sin embargo, pueden emplear cualquier arma que deseen sin problemas. Los macarras espaciales empiezan todos con la habilidad Intimidar a nivel 2, sin coste alguno. Debido al tipo de vida que han escogido, siempre en las más peligrosas localizaciones de la Galaxia, los macarras espaciales se equipan con los más avanzados implantes, que les ayudan a perdurar en las calles. A primer nivel, el jugador podrá escoger dos entre los siguientes implantes para su macarra del espacio: \u0017 \u0017 Implantes subcutáneos de armadura que proporcionan un +1 a la CA. \u0017 \u0017 Visores oculares que permiten ver en la oscuridad perfectamente. \u0017 \u0017 Navaja subcutánea retráctil, oculta en la muñeca. que permiten al macarra obtener un medio de defensa rápido. Se trata de una vibrodaga +1 que causa 1d6 de daño, oculta en el antebrazo y muñeca. \u0017 \u0017 Sistema subcutáneo palmar y dactilar que permite al macarra interaccionar con cerraduras electrónicas y sistemas de seguridad y alarmas, así como detectar mecanismos ocultos y trampas. \u0017 \u0017 Filtros nasales que habilitan al macarra para respirar bajo el agua y evitar los efectos de gases tóxicos. Una vez entre en combate un macarra espacial tirará todos los turnos 1d6, y con un resultado de 1 o 2 entrará en híper-furia (+2 ataque y daño pero -2 CA) hasta que no quede ningún enemigo en pie.",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     16,
+     13,
+     13,
+     15,
+     14
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "dg": "2",
+    "ba": 2,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     16,
+     13,
+     13,
+     15,
+     14
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "dg": "3",
+    "ba": 3,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     16,
+     13,
+     13,
+     15,
+     14
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "dg": "4",
+    "ba": 4,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     14,
+     11,
+     11,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     14,
+     11,
+     11,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 40000,
+    "dg": "6",
+    "ba": 5,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     14,
+     11,
+     11,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 80000,
+    "dg": "7",
+    "ba": 6,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     12,
+     9,
+     9,
+     11,
+     10
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 160000,
+    "dg": "8",
+    "ba": 7,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     12,
+     9,
+     9,
+     11,
+     10
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 310000,
+    "dg": "9",
+    "ba": 8,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     12,
+     9,
+     9,
+     11,
+     10
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 460000,
+    "dg": "+3 PV *",
+    "ba": 8,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     10,
+     7,
+     7,
+     9,
+     8
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 610000,
+    "dg": "+6 PV *",
+    "ba": 9,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     10,
+     7,
+     7,
+     9,
+     8
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 760000,
+    "dg": "+9 PV *",
+    "ba": 10,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     10,
+     7,
+     7,
+     9,
+     8
+    ]
+   }
+  ]
+ },
+ "Marine Espacial": {
+  "name": "Marine Espacial",
+  "requisitos": "Fuerza (FUE) 13, Destreza (DES) 13 y Constitución (CON) 13",
+  "req": {
+   "fue": 13,
+   "des": 13,
+   "con": 13
+  },
+  "principal": "Fuerza (FUE) y Constitución (CON)",
+  "primary": [
+   "fue",
+   "con"
+  ],
+  "dg": 10,
+  "habilidades_txt": "Comunicaciones, Demoliciones y Rastrear",
+  "skills": [
+   "Comunicaciones",
+   "Demoliciones",
+   "Rastrear"
+  ],
+  "maxLevel": 20,
+  "text": "20 Los marines espaciales son guerreros entrenados, soldados de élite siempre equipados con las más modernas armas y armaduras. Como leales servidores de la Emperatriz, consagran todas sus energías a velar y salvaguardar los principios rectores del Imperio de la Marca Estelar. Sujetos a un estricto código de honor, los marines espaciales deben su vida al Imperio, y cualquier falta, por leve que sea, conlleva la expulsión del cuerpo. La traición está penada con la muerte. Los marines espaciales pueden conservar su armadura de combate siempre que se licencien del cuerpo con honor. Adicionalmente, es posible que un marine espacial pueda emplear su equipo, incluyendo la pesada servoarmadura, en los periodos en los que su unidad se encuentre desmovilizada o inactiva, así se fomenta la iniciativa del marine, pues se le autoriza a correr aventuras por su cuenta mientras permanezca de permiso, incrementando así la experiencia en combate y manteniendo por tanto el tono físico. A esta eventualidad se la conoce como Sojourn. Los marines espaciales no tienen restricciones a la hora de elegir armas o armaduras, aunque su armadura reglamentaria son los exoesqueletos imperial de combate, llamadas oficialmente Servoarmaduras Emperatriz. Biogel Curativo: Los exoesqueletos de los marines espaciales generan por si mismos una cierta cantidad de biogel todos los días, pudiendo curar hasta 3 puntos de vida por nivel. Adicionalmente, dicho biogel, cuando el marine alcanza nivel 5, puede sanar también a una persona enferma al día como el efecto de biogel curar enfermedad, a 2 personas a nivel 10, a 3 personas en nivel 15 y a 4 personas al llegar a nivel 20. Además, mientras tenga puesta la servoarmadura, el marine espacial es inmune a toda enfermedad. Los marines espaciales reciben un bonificador de +2 a todas sus tiradas de salvación. Los marines espaciales, durante su Sojourn (todos los jugadores de esta clase de personaje), están obligados a donar al ejército un 20% de todo el tesoro que logren en el trascurso de sus aventuras.",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 3,
+    "extra": [],
+    "saves": [
+     12,
+     14,
+     13,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "dg": "2",
+    "ba": 2,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     12,
+     14,
+     13,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "dg": "3",
+    "ba": 3,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     12,
+     14,
+     13,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "dg": "4",
+    "ba": 4,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     10,
+     12,
+     11,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     10,
+     12,
+     11,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 45000,
+    "dg": "6",
+    "ba": 5,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     10,
+     12,
+     11,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 90000,
+    "dg": "7",
+    "ba": 6,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     8,
+     10,
+     9,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 170000,
+    "dg": "8",
+    "ba": 7,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     8,
+     10,
+     9,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 350000,
+    "dg": "9",
+    "ba": 8,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     8,
+     10,
+     9,
+     9,
+     12
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 550000,
+    "dg": "+3 PV *",
+    "ba": 8,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     6,
+     8,
+     7,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 800000,
+    "dg": "+6 PV *",
+    "ba": 9,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     6,
+     8,
+     7,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 1000000,
+    "dg": "+9 PV *",
+    "ba": 10,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     6,
+     8,
+     7,
+     7,
+     10
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 1200000,
+    "dg": "+12 PV *",
+    "ba": 11,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     4,
+     6,
+     5,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 1400000,
+    "dg": "+15 PV *",
+    "ba": 12,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     4,
+     6,
+     5,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 1650000,
+    "dg": "+18 PV *",
+    "ba": 12,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     4,
+     6,
+     5,
+     5,
+     8
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 1800000,
+    "dg": "+21 PV *",
+    "ba": 13,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     4,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 2000000,
+    "dg": "+24 PV *",
+    "ba": 14,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     4,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 2200000,
+    "dg": "+27 PV *",
+    "ba": 15,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     4,
+     5,
+     4,
+     4,
+     7
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 2500000,
+    "dg": "+30 PV *",
+    "ba": 16,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     3,
+     4,
+     3,
+     4,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 3000000,
+    "dg": "+33 PV *",
+    "ba": 16,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     3,
+     4,
+     3,
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "Médico": {
+  "name": "Médico",
+  "requisitos": "Inteligencia (INT) 13 y Sabiduría (SAB) 10",
+  "req": {
+   "int": 13,
+   "sab": 10
+  },
+  "principal": "Inteligencia (INT)",
+  "primary": [
+   "int"
+  ],
+  "dg": 6,
+  "habilidades_txt": "Ciencia, Computadora, Medicina y Usar Sustancias Peligrosas",
+  "skills": [
+   "Ciencia",
+   "Computadora",
+   "Medicina",
+   "Usar Sustancias Peligrosas"
+  ],
+  "maxLevel": 20,
+  "text": "20 Los médicos son hombres de ciencia que han consagrado su vida a curar a los demás, y lo hacen por medio de una sustancia llamada biogel. El biogel es un elemento concentrado nanotecnológico capaz de restañar todo tipo de heridas, y los médicos son diestros en sus muchas aplicaciones y efectos. La cantidad de usos diarios de biogel de que dispone el médico dependerá de su nivel de aventurero, tal y como muestra la tabla de progresión de aplicaciones biogel. El médico escogerá cómo quiere emplear el biogel de entre todas las opciones de las que dispone, siempre antes de su aplicación. Los médicos pueden usar todo tipo de armaduras y pueden emplear armas a distancia ligeras y armas simples cuerpo a cuerpo. Biogel de Potencia 1 \u0017 \u0017 Curar Heridas Leves \u0017 \u0017 Purificar agua y comida \u0017 \u0017 Resistencia al frío \u0017 \u0017 Quitar el miedo \u0017 \u0017 Resistencia al fuego. Biogel de Potencia 2 \u0017 \u0017 Animar a los muertos \u0017 \u0017 Crecimiento animal \u0017 \u0017 Curar enfermedad \u0017 \u0017 Crear comida y agua \u0017 \u0017 Curar heridas graves \u0017 \u0017 Neutralizar veneno Biogel de Potencia 3 \u0017 \u0017 Curar heridas críticas \u0017 \u0017 Revivir a los muertos Biogel de Potencia 4 \u0017 \u0017 Sanar \u0017 \u0017 Restablecimiento \u0017 \u0017 Resurrección",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 4,
+    "extra": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 1500,
+    "dg": "2",
+    "ba": 1,
+    "sp": 5,
+    "extra": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 3500,
+    "dg": "3",
+    "ba": 2,
+    "sp": 6,
+    "extra": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 6500,
+    "dg": "4",
+    "ba": 2,
+    "sp": 7,
+    "extra": [
+     3,
+     1,
+     0,
+     0
+    ],
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 12500,
+    "dg": "5",
+    "ba": 3,
+    "sp": 8,
+    "extra": [
+     4,
+     2,
+     0,
+     0
+    ],
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 25000,
+    "dg": "6",
+    "ba": 3,
+    "sp": 9,
+    "extra": [
+     4,
+     3,
+     0,
+     0
+    ],
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 50000,
+    "dg": "7",
+    "ba": 4,
+    "sp": 10,
+    "extra": [
+     4,
+     3,
+     0,
+     0
+    ],
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 100000,
+    "dg": "8",
+    "ba": 4,
+    "sp": 10,
+    "extra": [
+     5,
+     3,
+     1,
+     0
+    ],
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 200000,
+    "dg": "9",
+    "ba": 4,
+    "sp": 11,
+    "extra": [
+     5,
+     4,
+     2,
+     0
+    ],
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 300000,
+    "dg": "+1 PV *",
+    "ba": 5,
+    "sp": 12,
+    "extra": [
+     5,
+     4,
+     3,
+     0
+    ],
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 400000,
+    "dg": "+2 PV *",
+    "ba": 5,
+    "sp": 12,
+    "extra": [
+     6,
+     4,
+     3,
+     0
+    ],
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 500000,
+    "dg": "+3 PV *",
+    "ba": 6,
+    "sp": 13,
+    "extra": [
+     6,
+     5,
+     3,
+     1
+    ],
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 600000,
+    "dg": "+4 PV *",
+    "ba": 6,
+    "sp": 14,
+    "extra": [
+     7,
+     5,
+     4,
+     1
+    ],
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 700000,
+    "dg": "+5 PV *",
+    "ba": 7,
+    "sp": 14,
+    "extra": [
+     7,
+     5,
+     4,
+     2
+    ],
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 800000,
+    "dg": "+6 PV *",
+    "ba": 7,
+    "sp": 15,
+    "extra": [
+     8,
+     6,
+     4,
+     2
+    ],
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 900000,
+    "dg": "+7 PV *",
+    "ba": 8,
+    "sp": 16,
+    "extra": [
+     8,
+     6,
+     5,
+     3
+    ],
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1000000,
+    "dg": "+8 PV *",
+    "ba": 8,
+    "sp": 16,
+    "extra": [
+     9,
+     7,
+     5,
+     3
+    ],
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1100000,
+    "dg": "+9 PV *",
+    "ba": 8,
+    "sp": 17,
+    "extra": [
+     9,
+     7,
+     5,
+     3
+    ],
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1200000,
+    "dg": "+10 PV *",
+    "ba": 9,
+    "sp": 18,
+    "extra": [
+     10,
+     8,
+     6,
+     4
+    ],
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1300000,
+    "dg": "+11 PV *",
+    "ba": 9,
+    "sp": 18,
+    "extra": [
+     10,
+     8,
+     6,
+     4
+    ],
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ]
+   }
+  ]
+ },
+ "Mutante": {
+  "name": "Mutante",
+  "requisitos": "Mutación (MUT) 9",
+  "req": {
+   "mut": 9
+  },
+  "principal": "Mutación (MUT)",
+  "primary": [
+   "mut"
+  ],
+  "dg": 8,
+  "habilidades_txt": "Delito, Rastrear, Usar Aparatos Alienígenas y Usar Sustancias Peligrosas",
+  "skills": [
+   "Delito",
+   "Rastrear",
+   "Usar Aparatos Alienígenas",
+   "Usar Sustancias Peligrosas"
+  ],
+  "maxLevel": 20,
+  "text": "20 Un mutante es una criatura que bien ha heredado de sus padres mutantes (padre, madre o ambos) alteraciones mutagénicas, o bien durante el proceso de gestación de la criatura, la exposición a diferentes agentes y efectos mutágenos, alteraron el normal devenir del proceso, convirtiendo al retoño en un mutante. Muchos son los condicionantes ambientales que podrían condicionar el embarazo, como la potente Psicoesfera (energía preterpsíquica, dentro de las Paraenergías Primordiales) que impregna determinados rincones de la Galaxia en la Marca Estelar, desde que los Arcaicos la abandonaron, o la atmósfera tóxica de un planeta-vertedero, o un exceso de radiaciones cósmicas durante la gravidez, radiación nuclear, potentes sustancias químicas, nanotecnología bio-tech, e incluso ingeniería genética avanzada, tanto humana como alienígena. Los mutantes no suelen recibir entrenamiento militar, pues su condición les impide entrar en el Ejército Imperial, así que sólo se han acostumbrado ha emplear armaduras ligeras. Sin embargo, sí pueden usar escudos, aunque no campos de fuerza, pues la energía Característica de Mutación Puntuación Nivel de Mutación (NMut) Cantidad de tiradas en la Tabla de Mutaciones Cantidad de tiradas en la Tabla de Deformaciones 3 0 0 0 4-5 +1 1 0 6-8 +1 2 0 9-12 +2 3 0 13-15 +3 4 1 16-17 +4 5 2 18-19 +5* 6** 3*** * Y así sucesivamente, cada 2 puntos más suponen un +1 en el Nivel de Mutación. ** Y así sucesivamente, cada 2 puntos más suponen un +1 en la cantidad de tiradas. *** Y así sucesivamente, cada 2 puntos más suponen un +1 en la cantidad de tiradas. residual puede inducirles problemas de salud, dada la particular fisiología de los mutantes. No obstante, debido a sus vidas abocadas a la violencia que muchos de estos desdichados individuos debe arrostrar desde su más tierna infancia, aprenden pronto a emplear todo tipo de armas a distancia (ligeras y pesadas), así como las armas simples cuerpo a cuerpo. Los mutantes tiran 2d6+6 en la característica de mutación (MUT), y ese valor nos indicará el Nivel de Mutación (NMut) del mutante. A partir de este número, podremos inferir y la cantidad de tiradas que deberemos realizar en la Tabla de Mutaciones (ver Capítulo 1º, característica básica de mutación, aunque reproducimos la tabla en la página 34), que nos ofrecerá, básicamente, la cantidad de mutaciones que sufrirá nuestro personaje. La tercera columna de la tabla de Característica de Mutación, no afecta a los mutantes, sino más bien a los mutados, pues indica la cantidad de tiradas que tendrán que hacer los mutados en la Tabla de Deformaciones, que es similar a la Tabla de Mutaciones, pero tiende a tener más mutaciones perjudiciales que beneficiosas. Los que pertenezcan a la clase de personaje mutante sufren el daño de exposición a cualquier agente mutágeno al que se exponga en el curso de sus aventuras, pero no mutarán más allá de lo que ya mutaron de nacimiento y no acumulan puntos de mutación por recibir daño de radiación o semejante (o sea, son inmunes a los efectos secundarios del daño de radiación o similar).",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     15,
+     13,
+     13,
+     15,
+     12
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "dg": "2",
+    "ba": 2,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     15,
+     13,
+     13,
+     15,
+     12
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "dg": "3",
+    "ba": 2,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     15,
+     13,
+     13,
+     15,
+     12
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "dg": "4",
+    "ba": 3,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     13,
+     11,
+     11,
+     13,
+     10
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "dg": "5",
+    "ba": 3,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     13,
+     11,
+     11,
+     13,
+     10
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 45000,
+    "dg": "6",
+    "ba": 4,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     13,
+     11,
+     11,
+     13,
+     10
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 90000,
+    "dg": "7",
+    "ba": 4,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     11,
+     9,
+     9,
+     11,
+     8
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 170000,
+    "dg": "8",
+    "ba": 5,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     11,
+     9,
+     9,
+     11,
+     8
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 350000,
+    "dg": "9",
+    "ba": 5,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     11,
+     9,
+     9,
+     11,
+     8
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 550000,
+    "dg": "+1 PV *",
+    "ba": 6,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 800000,
+    "dg": "+2 PV *",
+    "ba": 6,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 1000000,
+    "dg": "+3 PV *",
+    "ba": 7,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 1200000,
+    "dg": "+4 PV *",
+    "ba": 7,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 1400000,
+    "dg": "+5 PV *",
+    "ba": 8,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 1650000,
+    "dg": "+6 PV *",
+    "ba": 8,
+    "sp": 11,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 1800000,
+    "dg": "+7 PV *",
+    "ba": 9,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 2000000,
+    "dg": "+8 PV *",
+    "ba": 9,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 2200000,
+    "dg": "+9 PV *",
+    "ba": 10,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 2500000,
+    "dg": "+10 PV *",
+    "ba": 10,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 3000000,
+    "dg": "+11 PV *",
+    "ba": 11,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ]
+   }
+  ]
+ },
+ "Piloto": {
+  "name": "Piloto",
+  "requisitos": "Destreza (DES) 13 e Inteligencia (INT) 12",
+  "req": {
+   "des": 13,
+   "int": 12
+  },
+  "principal": "Destreza (DES) e Inteligencia (INT)",
+  "primary": [
+   "des",
+   "int"
+  ],
+  "dg": 8,
+  "habilidades_txt": "Computadora, Comunicaciones, Pilotar, y Reparar",
+  "skills": [
+   "Computadora",
+   "Comunicaciones",
+   "Pilotar",
+   "Reparar"
+  ],
+  "maxLevel": 20,
+  "text": "20 Estos aventureros se han especializado en conducir todo tipo de vehículos, así como en su mantenimiento. Además, son hábiles luchadores, astutos y ágiles supervivientes que pasan la mayor parte del tiempo viajando de un lugar a otro, transportando mercancías tanto legales como ilegales, según sea necesario. Los pilotos pueden portar cualquier tipo de armadura ligera o media, pero no pueden llevar escudos, aunque sí campos de fuerza. De igual modo, los pilotos pueden emplear todas las armas a distancia (ligeras y pesadas) con las que se encuentren, así armas simples cuerpo a cuerpo. Reciben un bonificador +2 al ataque cuando usan armamento montado en vehículos. Cuando alcanzan el nivel 10, tienen derecho a realizar un ataque adicional por cada asalto con el armamento de un vehículo que piloten. Ganarán un segundo ataque extra cuando lleguen a nivel 20.",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     13,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 1700,
+    "dg": "2",
+    "ba": 2,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     13,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 3500,
+    "dg": "3",
+    "ba": 2,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     13,
+     12,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 7000,
+    "dg": "4",
+    "ba": 3,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     11,
+     10,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 14000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     11,
+     10,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 27500,
+    "dg": "6",
+    "ba": 4,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     11,
+     10,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 55000,
+    "dg": "7",
+    "ba": 5,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     9,
+     8,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 110000,
+    "dg": "8",
+    "ba": 6,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     9,
+     8,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 220000,
+    "dg": "9",
+    "ba": 6,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     9,
+     8,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 330000,
+    "dg": "+2 PV *",
+    "ba": 7,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     7,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 440000,
+    "dg": "+4 PV *",
+    "ba": 8,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     7,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 550000,
+    "dg": "+6 PV *",
+    "ba": 8,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     7,
+     6,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 660000,
+    "dg": "+8 PV *",
+    "ba": 9,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     5,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 770000,
+    "dg": "+10 PV *",
+    "ba": 10,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     5,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 880000,
+    "dg": "+12 PV *",
+    "ba": 10,
+    "sp": 11,
+    "extra": [],
+    "saves": [
+     5,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 990000,
+    "dg": "+14 PV *",
+    "ba": 11,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     5,
+     7
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1100000,
+    "dg": "+16 PV *",
+    "ba": 12,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     5,
+     7
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1200000,
+    "dg": "+18 PV *",
+    "ba": 12,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     4,
+     4,
+     5,
+     5,
+     7
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1300000,
+    "dg": "+20 PV *",
+    "ba": 13,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1400000,
+    "dg": "+22 PV *",
+    "ba": 14,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "Pirata Espacial": {
+  "name": "Pirata Espacial",
+  "requisitos": "Destreza (DES) 10",
+  "req": {
+   "des": 10
+  },
+  "principal": "Destreza (DES)",
+  "primary": [
+   "des"
+  ],
+  "dg": 6,
+  "habilidades_txt": "Delito, Demoliciones, Evaluar, Pilotar, Poner/Quitar Trampas y Usar Sustancias Peligrosas",
+  "skills": [
+   "Delito",
+   "Demoliciones",
+   "Evaluar",
+   "Pilotar",
+   "Poner/Quitar Trampas",
+   "Usar Sustancias Peligrosas"
+  ],
+  "maxLevel": 20,
+  "text": "20 Los piratas espaciales son buscavidas hábiles y astutos acostumbrados a ganarse la vida en la dura y despiadada Galaxia, trapicheando, robando y engañando, recopilando información o simplemente sobreviviendo como pueden, por lo general a costa de otros. Los piratas espaciales pueden pertenecer una banda de piratas local y cederles un 10% de sus ganancias como diezmo, aunque también pueden actuar por libre, como un pirata espacial solitario e independiente. Debido en parte a la pericia, sigilo y rapidez que precisan para realizar sus acciones, los piratas espaciales suelen utilizar armaduras ligeras únicamente, y no pueden llevar ni escudos ni campos de fuerza. Sin embargo, pueden emplear cualquier arma que deseen con notable destreza. Un pirata espacial tiene la habilidad de apuñalar por la espalda a un adversario. Para ello, deberá sorprender a la víctima usando la habilidad de Sigilo. Si logra esconderse, el pirata espacial recibirá un bonificador +4 al ataque y multiplicará el daño por 2. Esta clase de personaje, siempre que lo considere adecuado el Narrador, comenzará su vida como aventurero disponiendo en propiedad de un viejo carguero espacial de pequeño tamaño, que podría ser usado por el grupo de aventureros como medio de transporte habitual (como la Serenity en Firefly o el mítico Halcón Milenario de La Guerra de las Galaxias).",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 1700,
+    "dg": "2",
+    "ba": 2,
+    "sp": 4,
+    "extra": [],
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 3500,
+    "dg": "3",
+    "ba": 2,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 7000,
+    "dg": "4",
+    "ba": 3,
+    "sp": 5,
+    "extra": [],
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 14000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 27500,
+    "dg": "6",
+    "ba": 4,
+    "sp": 6,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 55000,
+    "dg": "7",
+    "ba": 5,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 110000,
+    "dg": "8",
+    "ba": 6,
+    "sp": 7,
+    "extra": [],
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 220000,
+    "dg": "9",
+    "ba": 6,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 330000,
+    "dg": "+2 PV *",
+    "ba": 7,
+    "sp": 8,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 440000,
+    "dg": "+4 PV *",
+    "ba": 8,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 550000,
+    "dg": "+6 PV *",
+    "ba": 8,
+    "sp": 9,
+    "extra": [],
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 660000,
+    "dg": "+8 PV *",
+    "ba": 9,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 770000,
+    "dg": "+10 PV *",
+    "ba": 10,
+    "sp": 10,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 880000,
+    "dg": "+12 PV *",
+    "ba": 10,
+    "sp": 11,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 990000,
+    "dg": "+14 PV *",
+    "ba": 11,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1100000,
+    "dg": "+16 PV *",
+    "ba": 12,
+    "sp": 12,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1200000,
+    "dg": "+18 PV *",
+    "ba": 12,
+    "sp": 13,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1300000,
+    "dg": "+20 PV *",
+    "ba": 13,
+    "sp": 14,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1400000,
+    "dg": "+22 PV *",
+    "ba": 14,
+    "sp": 15,
+    "extra": [],
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ]
+   }
+  ]
+ },
+ "Psíquico": {
+  "name": "Psíquico",
+  "requisitos": "Inteligencia (INT) 12",
+  "req": {
+   "int": 12
+  },
+  "principal": "Inteligencia (INT)",
+  "primary": [
+   "int"
+  ],
+  "dg": 4,
+  "habilidades_txt": "Ciencia, Delito, Medicina y Usar Aparatos Alienígenas",
+  "skills": [
+   "Ciencia",
+   "Delito",
+   "Medicina",
+   "Usar Aparatos Alienígenas"
+  ],
+  "maxLevel": 14,
+  "text": "14 Aquellos versados en el uso de las fuerzas psiónicas, en la manipulación de la energía preterpsíquica que impregna el mundo de la Marca Estelar desde que los Arcaicos se retiraron, son conocidos como psiónicos o, más comúnmente, psíquicos (psiones para los elfos). Los psíquicos son capaces de desencadenar poderes extraordinarios a medida que ganan niveles y experiencia, pero por ello pasan gran parte de su vida entrenando y perfeccionando sus mentes, lo que les impide descollar en otros campos. Los psíquicos no pueden llevar ningún tipo de armadura o escudo, pero si campos de fuerza. Sólo les está permitido emplear armas ligeras a distancia y armas simples cuerpo a cuerpo. Los psíquicos, en lugar de tirar 1d6 para la característica de Psiónica, lanzarán 2d6+6. El valor resultante nos indicará su nivel de poder psiónico, la cantidad de poderes psiónicos iniciales (que se sumarán a los poderes que el psíquico conoce por nivel) y la cantidad de tiradas que efectuar en la Tabla de Deformaciones (en realidad, la capacidad de los psíquicos de captar el poder de la Psicoesfera y emplearlo a voluntad, es fruto de la facultad mutagénica de la energía preterpsíquica, que ha alterado su fisiología encefálica y neuronal). Además, el nivel del psíquico determinará la cantidad de puntos de poder de los que dispone para usar sus poderes (cada poder cuesta tantos puntos como el nivel de poder al que se usen).",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 4,
+    "extra": [
+     1,
+     5
+    ],
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "dg": "2",
+    "ba": 1,
+    "sp": 4,
+    "extra": [
+     2,
+     7
+    ],
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "dg": "3",
+    "ba": 2,
+    "sp": 5,
+    "extra": [
+     2,
+     13
+    ],
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "dg": "4",
+    "ba": 2,
+    "sp": 5,
+    "extra": [
+     3,
+     15
+    ],
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "dg": "5",
+    "ba": 3,
+    "sp": 6,
+    "extra": [
+     4,
+     17
+    ],
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 40000,
+    "dg": "6",
+    "ba": 3,
+    "sp": 6,
+    "extra": [
+     4,
+     23
+    ],
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 80000,
+    "dg": "7",
+    "ba": 4,
+    "sp": 7,
+    "extra": [
+     5,
+     25
+    ],
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 160000,
+    "dg": "8",
+    "ba": 4,
+    "sp": 7,
+    "extra": [
+     6,
+     27
+    ],
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 300000,
+    "dg": "9",
+    "ba": 4,
+    "sp": 8,
+    "extra": [
+     6,
+     33
+    ],
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 450000,
+    "dg": "+1 PV *",
+    "ba": 5,
+    "sp": 8,
+    "extra": [
+     7,
+     35
+    ],
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 600000,
+    "dg": "+2 PV *",
+    "ba": 5,
+    "sp": 9,
+    "extra": [
+     8,
+     37
+    ],
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 750000,
+    "dg": "+3 PV *",
+    "ba": 6,
+    "sp": 9,
+    "extra": [
+     8,
+     43
+    ],
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 900000,
+    "dg": "+4 PV *",
+    "ba": 6,
+    "sp": 10,
+    "extra": [
+     9,
+     45
+    ],
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 1100000,
+    "dg": "+5 PV *",
+    "ba": 7,
+    "sp": 10,
+    "extra": [
+     10,
+     47
+    ],
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ]
+   }
+  ]
+ },
+ "Robot": {
+  "name": "Robot",
+  "requisitos": "Inteligencia (INT) 13 y todos los demás a 10",
+  "req": {
+   "int": 13
+  },
+  "principal": "Inteligencia (INT)",
+  "primary": [
+   "int"
+  ],
+  "dg": 10,
+  "habilidades_txt": "Computadora, Reparar, más 4 Habilidades de Clase adicionales a elección del jugador",
+  "skills": [
+   "Computadora",
+   "Reparar"
+  ],
+  "maxLevel": 13,
+  "text": "13 Un robot es un engendro mecánico antropomorfo inteligente, diseñado por el hombre para ejecutar muy diversas tareas y cometidos. Estos ingenios mecánicos pueden estar programados para obedecer las ordenes de un “amo”, o bien actuar de manera autónoma. Por regla general, los personajes jugadores robots en el juego, gozarán de plena libertad, pudiendo tomar decisiones a su libre albedrío. De igual modo, la mayoría de ellos tendrán una configuración anlista de Poderes Psiónicos Amortiguación Psiónica Arma Psiónica Ataque Cerebral Aumentar Característica Física Campo de Fuerza Curación Acelerada Disipar Poderes Psiónicos Dormir Empatía Empatía Defensiva de Combate Empatía Ofensiva de Combate Empujón Mental Enlace Telepático Entender Lenguas Escudo Mental Falsa Amistad Forma Astral Imagen Reflejada Infravisión Invisibilidad Percepción Extrasensorial Rayo Mental Rayo Radiactivo Salto Psiónico Sanguijuela Telepatía Teleportación Telequinesis Visión Psiónica Vuelo Psiónico tropomórfica, lo que no quita para que el jugador pueda elegir una forma alternativa para su personaje robot, imitando un animal o una criatura alienígena, o cualquier cosa por el estilo, siempre que el Narrador lo considere oportuno. Como decimos, existen cientos, si no miles, de modelos distintos de robots a lo largo y ancho de la Marca Estelar, aunque nosotros, a continuación, ofrecemos una configuración estándar, pues sería imposible abarcar todas las variantes. Todos los robots compartirán unos rasgos, y aparte escogerán 3 capacidades del robot de entre todas las presentes. Los robots no pueden llevar armaduras de ningún tipo (su “piel” ya es, en sí, una armadura), ni pueden llevar escudos, pero sí pueden equipar campos de fuerza. Sin embargo, pueden emplear cualquier arma que deseen con notable destreza. Los robots no se curan de manera normal, sino que sólo se pueden curar por medio de tiradas de Reparar. Siempre que se disponga de materiales, una tirada de Reparar curará tantos dados de 6 caras en PV como nivel de la habilidad Reparar tenga. Repararse a uno mismo reduce el nivel de habilidad que se tiene en 2, tanto para la tirada como para calcular los dados que se curan, por lo que un robot con Reparar 5 que intente repararse a si mismo, tirará como si su nivel de Reparar fuese 3... Y si tiene éxito se curará 3d6 dados. Los robots no duermen, no comen ni respiran. Sin embargo, necesitan entrar en modo de recarga durante 1 hora cada 100 horas de funcionamiento continuado. Si un robot no lo hiciera así, deberá realizar una tirada de Aguante cada hora o entrar en modo de recarga directamente durante 1 hora + 10 minutos por cada hora adicional que haya funcionado sin recargar. Un robot es inmune a la siguientes sustancias o efectos: el veneno, la enfermedad, la radiación, los peligros no corrosivos atmosféricos, los críticos, el vacío y cualquier otro efecto que afecte solo a seres orgánicos. Capacidades de Robot Escogeremos 3 capacidades de entre las siguientes. Además, al llegar a nivel 4, conseguiremos 1 capacidad adicional, también en nivel 8 y en nivel 12: Apéndices telescópicos: Los brazos del robot se pueden estirar, llegando hasta los 2 metros, lo que no sólo le permite coger cosas que estén más lejos, sino que le habilita para atacar a enemigos que estén más lejos. Es compatible con garras enormes, garras retráctiles, pinza en vez de mano y puños aplastadores. Batería secundaria: Una batería secundaria (algunas veces llamada una batería superflua o batería de reserva) proporciona al robot energía adicional, permitiéndole operar durante más tiempo. La batería secundaria permite al robot continuar operativo durante 200 horas (en lugar de las 100 horas normales) antes de que necesite apagarse y entrar en modo de recarga. Escudo Enorme: En lugar de una de una mano, el robot dispone de una especie de escudo móvil. Así pues, el robot no podrá llevar a cabo acciones que requieran las dos manos, pero esta capacidad proporciona un +2 a la clase de armadura (que se puede combinar con robot blindado y robot súper-blindado para un total de +6 CA). Escudo Retráctil: Uno de los brazos contiene un pequeño escudo retráctil que, cuando se extrae, proporciona un +1 a la clase de armadura. Garras Enormes: En lugar de una de las manos, el engendro mecánico tiene una garra enorme. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con esa garra puede causar 2d4 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, claro). Garras Retráctiles: Una de las manos contiene unas garras (retráctiles) que puede usar para combatir. Esas garras se consideran armas cuerpo a cuerpo y hacen daño 1d4+1. Maestría en los Lenguajes: Requiere la Habilidad Comunicaciones. El robot habla todos los lenguajes existentes como un nativo. Puede que además conozca lenguajes olvidados, pero para eso tendrá que superar tiradas de Comunicaciones con un -2 a su nivel de habilidad (si la tiene). Mecanismo de Resorte: Requiere la Habilidad Acrobacias. Este mecanismo permite a robots lanzar un objeto almacenado en un compartimento interno hasta 4 metros como una acción gratuita. El objeto no puede pesar más de 4 kg. Coger el objeto requiere una tirada de Acrobacias y se considera una acción gratuita. Pinza en vez de Mano: En lugar de una de las manos el robot tiene una pinza reforzada. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con la pinza puede provocar 1d6+1 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, obviamente). Además, sirve para cortar toda clase de cosas e incluso puede llegar a cortar metales de hasta 1 cm de grosor. Puños Aplastadores: En lugar de uno de los puños tiene una bola de acero. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con esa bola puede hacer 1d8 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, evidentemente). Robot Blindado: Proporciona +2 CA, no se nota que está blindado hasta que se le ataca o dispara. Robot Flotante: El robot levita entre 3 y 10 centímetros sobre el suelo, por lo que ignorará por completo el terreno difícil cuando se desplace, y podrá saltar el doble de distancia. Robot Sobre Orugas: El robot, en lugar de ser humanoide, va sobre orugas. Su rango de movimiento convierte en 13 + su bono de DES, aunque el robot ignorará por completo el terreno difícil cuando se desplace. Robot Sobre Ruedas: El robot, en lugar de ser humanoide, se desplaza sobre ruedas. El rango de movimiento se convierte en 18 + su bono de DES. Robot Súper-Blindado: Requiere Robot Blindado. Proporciona otro +2 CA, para un total de +4 CA. El robot está claramente reforzado y se nota a simple vista. Reprogramable: Las habilidades de un robot con esta capacidad pueden ser reasignadas con la habilidad Computadora (excepto la propia computadora). Un robot puede usar su propia habilidad de Computadora sobre sí mismo para llevar a cabo esta reprogramación, pero recibe un -2 a su nivel de habilidad. Sistema de Autodestrucción: Para impedir la captura y análisis, el robot viene equipado con un poderoso explosivo. La carga destruye al robot desde dentro (no se requiere ataque), y un robot destruido de esta manera no puede ser reparado o recuperado. La explosión se trata como un ataque de área de 2 metros de efecto causando un daño de 4d6 + 1d6 /nivel del robot. El robot debe estar a 1 PV o más para activar este sistema. Sistemas de Diagnóstico Informático Avanzado: Proporciona +2 al nivel de habilidad Computadora (esta capacidad permite a un robot tener la habilidad Computadora a 7 y así no fallar nunca una tirada, aunque debemos recodar que los sistemas informáticos también imponen penalizadores). Sistemas de Sensores Avanzados: Requiere la Habilidad Percepción. Proporciona +2 al nivel de habilidad Percepción aunque esta capacidad nunca subirá la habilidad por encima de 5. Sistemas de Reparación Avanzados: Proporciona +2 al nivel de habilidad Reparar (esta capacidad permite a un robot tener la habilidad Reparar a 7 y así no fallar nunca una tirada, aunque no tendremos que olvidar que si se repara a si mismo sufrirá un -2, y dependerá de lo que repare, así como que la la falta de material puede proporcionar negativos adicionales). Visión en la Oscuridad: El robot puede ver perfectamente en la oscuridad.",
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "dg": "1",
+    "ba": 1,
+    "sp": 6,
+    "extra": [
+     3
+    ],
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 3000,
+    "dg": "2",
+    "ba": 2,
+    "sp": 7,
+    "extra": [
+     3
+    ],
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 6000,
+    "dg": "3",
+    "ba": 3,
+    "sp": 8,
+    "extra": [
+     3
+    ],
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 12000,
+    "dg": "4",
+    "ba": 4,
+    "sp": 9,
+    "extra": [
+     4
+    ],
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 24000,
+    "dg": "5",
+    "ba": 4,
+    "sp": 10,
+    "extra": [
+     4
+    ],
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 48000,
+    "dg": "6",
+    "ba": 5,
+    "sp": 11,
+    "extra": [
+     4
+    ],
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 96000,
+    "dg": "7",
+    "ba": 6,
+    "sp": 12,
+    "extra": [
+     4
+    ],
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 192000,
+    "dg": "8",
+    "ba": 6,
+    "sp": 13,
+    "extra": [
+     5
+    ],
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 385000,
+    "dg": "9",
+    "ba": 7,
+    "sp": 14,
+    "extra": [
+     5
+    ],
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 585000,
+    "dg": "+1 PV *",
+    "ba": 8,
+    "sp": 15,
+    "extra": [
+     5
+    ],
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 850000,
+    "dg": "+2 PV *",
+    "ba": 8,
+    "sp": 15,
+    "extra": [
+     5
+    ],
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 1100000,
+    "dg": "+3 PV *",
+    "ba": 9,
+    "sp": 16,
+    "extra": [
+     6
+    ],
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 1300000,
+    "dg": "+4 PV *",
+    "ba": 10,
+    "sp": 16,
+    "extra": [
+     6
+    ],
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ]
+   }
+  ]
+ }
+}
