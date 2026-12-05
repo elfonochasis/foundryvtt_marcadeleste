@@ -1,203 +1,203 @@
 [
  {
   "name": "aventuras-armaduras",
-  "label": "Aventuras: Armaduras",
+  "label": "Armaduras",
   "type": "Item",
   "path": "packs/aventuras-armaduras",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-armas",
-  "label": "Aventuras: Armas",
+  "label": "Armas",
   "type": "Item",
   "path": "packs/aventuras-armas",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-bestiario",
-  "label": "Aventuras: Bestiario",
+  "label": "Bestiario",
   "type": "Actor",
   "path": "packs/aventuras-bestiario",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-clases",
-  "label": "Aventuras: Clases",
+  "label": "Clases",
   "type": "Item",
   "path": "packs/aventuras-clases",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-conjuros",
-  "label": "Aventuras: Conjuros",
+  "label": "Conjuros",
   "type": "Item",
   "path": "packs/aventuras-conjuros",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-equipo",
-  "label": "Aventuras: Equipo",
+  "label": "Equipo",
   "type": "Item",
   "path": "packs/aventuras-equipo",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-objetos-magicos",
-  "label": "Aventuras: Objetos mágicos",
+  "label": "Objetos mágicos",
   "type": "Item",
   "path": "packs/aventuras-objetos-magicos",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-rasgos",
-  "label": "Aventuras: Rasgos y habilidades",
+  "label": "Rasgos y habilidades",
   "type": "Item",
   "path": "packs/aventuras-rasgos",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-tablas",
-  "label": "Aventuras: Tablas aleatorias",
+  "label": "Tablas aleatorias",
   "type": "RollTable",
   "path": "packs/aventuras-tablas",
   "system": "marca-del-este"
  },
  {
   "name": "aventuras-transporte",
-  "label": "Aventuras: Transporte y servicios",
+  "label": "Transporte y servicios",
   "type": "Item",
   "path": "packs/aventuras-transporte",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-armaduras",
-  "label": "Crónicas: Armaduras",
+  "label": "Armaduras",
   "type": "Item",
   "path": "packs/cronicas-armaduras",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-armas",
-  "label": "Crónicas: Armas",
+  "label": "Armas",
   "type": "Item",
   "path": "packs/cronicas-armas",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-bestiario",
-  "label": "Crónicas: Bestiario",
+  "label": "Bestiario",
   "type": "Actor",
   "path": "packs/cronicas-bestiario",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-clases",
-  "label": "Crónicas: Clases",
+  "label": "Clases",
   "type": "Item",
   "path": "packs/cronicas-clases",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-conjuros",
-  "label": "Crónicas: Conjuros",
+  "label": "Conjuros",
   "type": "Item",
   "path": "packs/cronicas-conjuros",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-equipo",
-  "label": "Crónicas: Equipo",
+  "label": "Equipo",
   "type": "Item",
   "path": "packs/cronicas-equipo",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-especies",
-  "label": "Crónicas: Especies",
+  "label": "Especies",
   "type": "Item",
   "path": "packs/cronicas-especies",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-objetos-magicos",
-  "label": "Crónicas: Objetos mágicos",
+  "label": "Objetos mágicos",
   "type": "Item",
   "path": "packs/cronicas-objetos-magicos",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-rasgos",
-  "label": "Crónicas: Rasgos y habilidades",
+  "label": "Rasgos y habilidades",
   "type": "Item",
   "path": "packs/cronicas-rasgos",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-tablas",
-  "label": "Crónicas: Tablas aleatorias",
+  "label": "Tablas aleatorias",
   "type": "RollTable",
   "path": "packs/cronicas-tablas",
   "system": "marca-del-este"
  },
  {
   "name": "cronicas-transporte",
-  "label": "Crónicas: Transporte y servicios",
+  "label": "Transporte y servicios",
   "type": "Item",
   "path": "packs/cronicas-transporte",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-armaduras",
-  "label": "Estelar: Armaduras",
+  "label": "Armaduras",
   "type": "Item",
   "path": "packs/estelar-armaduras",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-armas",
-  "label": "Estelar: Armas",
+  "label": "Armas",
   "type": "Item",
   "path": "packs/estelar-armas",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-bestiario",
-  "label": "Estelar: Bestiario",
+  "label": "Bestiario",
   "type": "Actor",
   "path": "packs/estelar-bestiario",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-clases",
-  "label": "Estelar: Clases",
+  "label": "Clases",
   "type": "Item",
   "path": "packs/estelar-clases",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-conjuros",
-  "label": "Estelar: Conjuros",
+  "label": "Conjuros",
   "type": "Item",
   "path": "packs/estelar-conjuros",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-equipo",
-  "label": "Estelar: Equipo",
+  "label": "Equipo",
   "type": "Item",
   "path": "packs/estelar-equipo",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-objetos-magicos",
-  "label": "Estelar: Objetos mágicos",
+  "label": "Objetos mágicos",
   "type": "Item",
   "path": "packs/estelar-objetos-magicos",
   "system": "marca-del-este"
  },
  {
   "name": "estelar-rasgos",
-  "label": "Estelar: Rasgos y habilidades",
+  "label": "Rasgos y habilidades",
   "type": "Item",
   "path": "packs/estelar-rasgos",
   "system": "marca-del-este"

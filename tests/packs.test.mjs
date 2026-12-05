@@ -244,3 +244,9 @@ test("clases y especies llevan sus rasgos dentro (copias propias autosuficientes
   const elfo = load("cronicas-especies").find(d => d.name === "Elfo");
   assert.ok(elfo.system.features.length > 0 && elfo.system.features.every(f => f.level === 1));
 });
+test("system.json agrupa todos los compendios en una carpeta por juego", () => {
+  const sys = JSON.parse(fs.readFileSync(path.join(ROOT, "system.json"), "utf8"));
+  const inFolders = sys.packFolders.flatMap(f => f.packs);
+  assert.deepEqual([...inFolders].sort(), sys.packs.map(p => p.name).sort());
+  for (const f of sys.packFolders) for (const n of f.packs) assert.ok(n.startsWith(f.name.includes("Estelar") ? "estelar" : f.name.includes("Crónicas") ? "cronicas" : "aventuras"), n);
+});

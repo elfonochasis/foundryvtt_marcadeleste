@@ -551,9 +551,16 @@ for pack,docs in tables.items():
     os.makedirs(os.path.join(OUT,pack))
     for doc in docs:
         json.dump(doc,open(os.path.join(OUT,pack,f"{doc['name'].replace('/','-').replace(' ','_').replace('(','').replace(')','').replace(':','').replace('%','')}.{doc['_id']}.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
-json.dump([{"name":k,"label":("Aventuras: " if k.startswith("aventuras") else "Estelar: " if k.startswith("estelar") else "Crónicas: ")+LAB2[k.split("-",1)[1]],"type":"Actor" if k in actors else "RollTable" if k in tables else "Item","path":f"packs/{k}","system":SYS} for k in sorted(list(packs)+list(actors)+list(tables))],
+json.dump([{"name":k,"label":LAB2[k.split("-",1)[1]],"type":"Actor" if k in actors else "RollTable" if k in tables else "Item","path":f"packs/{k}","system":SYS} for k in sorted(list(packs)+list(actors)+list(tables))],
           open(os.path.join(ROOT,"tools","packs-manifest.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 print({k:len(v) for k,v in {**packs,**actors,**tables}.items()})
+# system.json: lista de compendios y carpetas por juego (Foundry v13 «packFolders»)
+_sj = os.path.join(ROOT, "system.json"); _sys = json.load(open(_sj, encoding="utf-8"))
+_man = json.load(open(os.path.join(ROOT, "tools", "packs-manifest.json"), encoding="utf-8"))
+_sys["packs"] = _man
+_GAMES = [("aventuras", "Aventuras en la Marca del Este", "#8a2a22"), ("cronicas", "Crónicas de la Marca", "#3f5f7a"), ("estelar", "La Marca Estelar", "#18a9a0")]
+_sys["packFolders"] = [{"name": n, "sorting": "m", "color": c, "packs": [m["name"] for m in _man if m["name"].startswith(g + "-")]} for g, n, c in _GAMES]
+open(_sj, "w", encoding="utf-8").write(json.dumps(_sys, ensure_ascii=False, indent=2) + "\n")
 
 # nombres de fichero seguros en Windows (el repositorio se clona en cualquier sistema)
 import re as _re2
