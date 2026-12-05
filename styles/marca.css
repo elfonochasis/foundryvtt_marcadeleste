@@ -1,11 +1,11 @@
 /* La Marca del Este — hojas planas, tipográficas. Sin degradados, sombras ni animaciones. */
 body { --m-ink:#231a10; --m-ink-soft:#5f5444; --m-parch:#f1e9d6; --m-card:#f8f3e6; --m-accent:#8a2b22; --m-accent-2:#8a6a22; --m-line:#c9b98f; --m-leather:#2e2318; --m-gold:#8a6a22;
-  --m-bar-xp:#456a94; --m-bar-hp:#a33a30; --m-bar-ok:#4f7a48; --m-bar-mid:#b58a2a;
+  --m-bar-xp:#2f4f78; --m-bar-hp:#8c2f27; --m-bar-ok:#3d6a37; --m-bar-mid:#8a6410;
   --m-font-title:"Modesto Condensed","Palatino Linotype","Book Antiqua",Georgia,serif; --m-font:"Amiri","Palatino Linotype","Book Antiqua",Georgia,serif; }
 body.marca-cronicas { --m-ink:#1b2628; --m-ink-soft:#506063; --m-parch:#e9ece4; --m-card:#f4f6f0; --m-accent:#1d5a60; --m-accent-2:#4e6b6e; --m-line:#b4beb4; --m-leather:#1d2e30; --m-gold:#4e6b6e; }
 body.marca-clasicos { --m-parch:#eee3c8; --m-card:#f7efd9; --m-accent:#6b4510; --m-accent-2:#8a2b22; --m-line:#c4b07c; --m-leather:#33270f; --m-gold:#8a2b22; }
 body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; --m-card:#1d2128; --m-accent:#e0a030; --m-accent-2:#c98a1c; --m-line:#363c47; --m-leather:#0d0f12; --m-gold:#e0a030;
-  --m-bar-xp:#5b7fb0; --m-bar-hp:#b8473c; --m-bar-ok:#5f9157; --m-bar-mid:#c99a2e;
+  --m-bar-xp:#34557f; --m-bar-hp:#97352c; --m-bar-ok:#40703a; --m-bar-mid:#8f6a12;
   --m-font-title:"Signika","Segoe UI",system-ui,sans-serif; --m-font:"Signika","Segoe UI",system-ui,sans-serif; }
 
 .marca.sheet { font-family:var(--m-font); }
@@ -43,7 +43,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca .level-orb input { position:absolute; bottom:2px; left:8px; width:36px; height:28px; font-size:1.5rem; font-weight:bold; font-family:var(--m-font-title); border:none; }
 .marca .level-orb em { position:absolute; right:-1px; top:-1px; font-style:normal; background:var(--m-accent); color:var(--m-parch); width:16px; height:16px; font-size:.7rem; line-height:16px; }
 .marca .bars { flex:1; display:flex; flex-direction:column; gap:4px; min-width:0; }
-.marca .bar { position:relative; height:24px; background:color-mix(in srgb,var(--m-ink) 10%,transparent); border:1px solid var(--m-line); border-radius:2px; overflow:hidden; }
+.marca .bar { position:relative; height:24px; background:#2b2b2b; border:1px solid var(--m-leather); border-radius:2px; overflow:hidden; }
 .marca .bar .fill { height:100%; }
 .marca .bar.xp .fill { background:var(--m-bar-xp); } .marca .bar.hp .fill { background:var(--m-bar-hp); }
 .marca .bar.hp.down .fill { background:var(--m-bar-mid); } .marca .bar.hp.dead .fill { background:#444; }
@@ -63,8 +63,8 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca .badge.init { cursor:pointer; border-color:var(--m-ink-soft); } .marca .badge.init i { display:none; } .marca .badge.init b { font-size:1.2rem; }
 
 /* Pestañas */
-.marca nav.tabs { display:flex; gap:0; border-bottom:1px solid var(--m-ink-soft); padding:0; margin:0; }
-.marca nav.tabs a { flex:1; display:flex; gap:6px; align-items:center; justify-content:center; padding:5px 4px; white-space:nowrap; font-family:var(--m-font-title); letter-spacing:.06em; font-size:.98rem; text-transform:uppercase; color:var(--m-ink-soft); border-bottom:3px solid transparent; margin-bottom:-1px; }
+.marca nav.tabs { display:flex; flex-wrap:wrap; max-width:100%; gap:0 2px; border-bottom:1px solid var(--m-ink-soft); padding:0; margin:0; }
+.marca nav.tabs a { flex:1 1 auto; min-width:0; display:flex; gap:5px; align-items:center; justify-content:center; padding:5px 6px; white-space:nowrap; font-family:var(--m-font-title); letter-spacing:.06em; font-size:.92rem; text-transform:uppercase; color:var(--m-ink-soft); border-bottom:3px solid transparent; margin-bottom:-1px; }
 .marca nav.tabs a.active { color:var(--m-accent); border-bottom-color:var(--m-accent); }
 .marca nav.tabs a:hover { color:var(--m-ink); } .marca section.tab { padding:6px 6px 12px; }
 
