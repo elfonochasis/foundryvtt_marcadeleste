@@ -1,0 +1,107 @@
+{
+ "_id": "uKKtLwv1uOgR9AHO",
+ "name": "Kobold",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 0,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 3,
+   "max": 3
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 1",
+  "saveCat": "",
+  "morale": 5,
+  "treasure": "50 Cr",
+  "alignment": "",
+  "xp": 5,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> pueden usar armas simples (con un -1 al Daño) y armas ligeras a distancia<br><b>Habilidades generales:</b> Percepción 1, Sigilo 1 Habilidades de Clase: Delito 2</p><p>Los kobolds son pequeños humanoides malvados de aspecto reptiliano y piel escamosa que habitan por toda la Marca Estelar, siendo una raza conocida por ser cobardes ladronzuelos en los que no se debe confiar nunca (no es que los humanos confíen en muchos alienígenas, vaya). Pueden ver en la oscuridad hasta 30 metros de distancia, pero al carecer de una fortaleza física significativa, prefieren atacar formando grandes manadas y, a menos que estén comandados por un líder poderoso, huirán al menor atisbo de derrota. Por esa debilidad física, los kobols sufren un penalizador de -1 al daño que causen cuando utilicen armas cuerpo a cuerpo. Siempre que peleen junto a un jefe de grupo, los kobolds tendrán una moral de 8, en lugar del 6 habitual. Odian especialmente a los gnomos, con los que tienen una cierta animosidad. Los líderes kobolds son psiónicos de 4 DG con PSI 13.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "cie2AE73fjhcIrua",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 1,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +1"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!uKKtLwv1uOgR9AHO.cie2AE73fjhcIrua"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Kobold",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!uKKtLwv1uOgR9AHO"
+}

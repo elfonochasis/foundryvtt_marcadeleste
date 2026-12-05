@@ -1,0 +1,34 @@
+{
+ "_id": "H2ocxaP6dYgDodEY",
+ "name": "Exoesqueleto de Combate",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Armadura pesadas. No se suma el bono de DES a la CA.</p>",
+  "quantity": 1,
+  "weight": 35.0,
+  "ve": 0,
+  "cost": 6000.0,
+  "acBonus": 10,
+  "maxDex": 0,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Cantante de Rock, Científico/Técnico, Explorador Estelar, Macarra Espacial, Mutante, Piloto, Pirata Espacial, Psíquico, Robot, Aventurero/a Espacial",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!H2ocxaP6dYgDodEY"
+}

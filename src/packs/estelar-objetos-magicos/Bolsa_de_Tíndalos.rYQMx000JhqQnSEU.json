@@ -1,0 +1,30 @@
+{
+ "_id": "rYQMx000JhqQnSEU",
+ "name": "Bolsa de Tíndalos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Aparentemente se asemeja a una bolsa de cuero endurecido y encerado para impermeabilizarlo. No obstante, este objeto guarda en su interior un espacio dimensional enorme que nos permitirá guardar multitud de objetos, pudiendo alojar hasta un máximo de 500 kilogramos de peso en su interior. El saco, independientemente de la carga que guarde, nunca superará los 30 kilogramos de peso. Usar aparatos alienígenas: 2. Es posible que el uso continuado de este objeto atraiga a un Perro de Tíndalos, ya que la bolsa almacena los objetos en los pliegues espacio-temporales, donde viven estas horribles criaturas.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!rYQMx000JhqQnSEU"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "sVjFIRyNZ47hIZSy",
+ "name": "Arbusto arquero",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 10,
+   "max": 10
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 1,
+  "movementText": "1",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 2",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "500",
+  "alignment": "",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 1d4<br><b>Habilidades generales:</b> Aguante 1, Percepción 1 y Sigilo 2</p><p>Los arbustos arqueros son plantas carnívoras capaces de lanzar una nube de espinas sobres sus víctimas para luego, muy lentamente, una vez muertas, desplazarse hasta ellas y devorarlas. Su aspecto es el de un arbusto de unos dos metros de envergadura, de hojas verde oscuras ovaladas y tronco nudoso y retorcido, que esconde una boca repleta de espinas que usan para deglutir a sus presas.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "GZnJWE55ECxAyfiB",
+   "name": "Nube de dardos",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 2,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!sVjFIRyNZ47hIZSy.GZnJWE55ECxAyfiB"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Arbusto arquero",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!sVjFIRyNZ47hIZSy"
+}

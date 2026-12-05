@@ -1,0 +1,144 @@
+{
+ "_id": "58UtyTHoi4dL1ZhA",
+ "name": "Morlock",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 10,
+   "max": 10
+  },
+  "ac": {
+   "value": 11,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 1",
+  "saveCat": "",
+  "morale": 6,
+  "treasure": "50 Cr",
+  "alignment": "",
+  "xp": 5,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> arma simple cuerpo a cuerpo o 1d4 por puñetazo<br><b>Habilidades generales:</b> Aguante 1, Percepción 2, Sigilo 1 Habilidades de Clase: Rastrear 2</p><p>Los morlocks son temidos y odiados por igual en el mundo de la Marca Estelar. Son una especie degenerada de humanos que se han adaptado a vivir bajo tierra. Y lo extraño no es que hayan aparecido, sino que se les puede encontrar en más de un planeta, en algunos casos incluso en lugares donde se supone que no hay humanos. Y es que son humanos que han evolucionado desarrollando una poderosa infravisión con un alcance de 30 metros. Su piel se ha vuelto azulada y está cubierta por una gruesa capa de pelo albino y sus ojos negros de forma circular han crecido desproporcionadamente en sus cabezas. Se agrupan en colonias que viven en grandes cavernas, pues no les gusta la luz del sol. Los morlocks suelen emplear armas simples cuerpo a cuerpo para defenderse. Rara vez estas criaturas se aventuran durante el día a salir a la superficie de los planetas que habítan, y en tal caso, dada su especial adaptación a la oscuridad, sufren un penalizador -2 a sus tiradas de ataque a plena luz del día. Por el contrario, es habitual que los morlocks salga de noche y ataquen poblados cercanos, preferiblemente humanos, para matar y raptar a sus víctimas, que arrastran de vuelta a sus cavernas para devorar su carne, pues estros seres son caníbales. Hay quien dice que adoran a extraños dioses alienígenas a quienes realizan sacrificios, pero nadie ha estado con ellos y vuelto para contarlo. Muertos Vivientes En la Marca Estelar se pueden encontrar una considerablemente variada cantidad de muertos vivientes, muchos de ellos creados por medio de la misma tecnología de biogeles que los humanos usan para curarse (aunque crear muertos vivientes es ilegal en gran cantidad de planetas). Pero no todos los no-muerto son de origen humano, o usan tecnología humana, como los aventureros descubrirán tarde o temprano.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "IT5uI3FqBewIQfmB",
+   "name": "Arma simple cuerpo a cuerpo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 2,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!58UtyTHoi4dL1ZhA.IT5uI3FqBewIQfmB"
+  },
+  {
+   "_id": "2dQ5BKy7v7X7a43a",
+   "name": "Puñetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 2,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!58UtyTHoi4dL1ZhA.2dQ5BKy7v7X7a43a"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Morlock",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!58UtyTHoi4dL1ZhA"
+}

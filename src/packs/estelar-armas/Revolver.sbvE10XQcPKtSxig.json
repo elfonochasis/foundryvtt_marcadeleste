@@ -1,0 +1,37 @@
+{
+ "_id": "sbvE10XQcPKtSxig",
+ "name": "Revolver",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia ligera. Munición: Proyectiles (6)</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 4000.0,
+  "damage": "1d10",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "20 m / 40 m / 60 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia ligera. Munición: Proyectiles (6)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sbvE10XQcPKtSxig"
+}

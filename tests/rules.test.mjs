@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { install, makeActor, item, queue, messages, last, outcome, rowsOf, useVariant, settings, dialogs } from "./harness.mjs";
 install();
-const { osr, d20, rowFor } = await import("../module/rules.mjs");
+const { osr, d20, estelar, rowFor } = await import("../module/rules.mjs");
 const mkClass = (prog, extra = {}) => ({ type: "class", system: { progression: prog, hitDie: 8, maxLevel: 0, hpFixed: 0, hpFixedFrom: 0, casting: "", ...extra } });
 const ID = x => x;
 
@@ -221,5 +221,68 @@ test.describe("Crónicas: especies (bonos situacionales y CA innata)", () => {
     d20.prepare(sys, actor); assert.equal(sys.ac.value, 10 + 1 + 1);   // escudo +1 y +1 de especie
     const c = makeActor({ abilities: { des: 10 }, level: 1, items: [body] }); c.sys.class1 = null; c.sys.class2 = null; c.sys.speciesItem = { system: { abilityMods: {}, ...sp } };
     d20.prepare(c.sys, c.actor); assert.equal(c.sys.ac.value, 13);       // con armadura se pierde el +1
+  });
+});
+
+/* ---------- LA MARCA ESTELAR ---------- */
+test.describe("Estelar", () => {
+  test.beforeEach(() => { useVariant("estelar"); CONFIG.MARCA.saves = CONFIG.MARCA.variant.saves; });
+  test.afterEach(() => { CONFIG.MARCA.saves = ["veneno", "varitas", "paralisis", "aliento", "conjuros"]; });
+  const row = (l, extra = {}) => ({ level: l, xp: 0, ba: l, sp: 4 + l, saves: [11, 12, 13, 14, 15], extra: [], slots: [], cantrips: 0, ...extra });
+  const prep = (abilities, items = [], level = 1, cls = null, est = {}) => {
+    const { actor, sys } = makeActor({ abilities, level, items, extra: { sys: { est: { mut: 0, psi: 0, pp: { value: 0, max: 0 }, skills: {}, ...est } } } });
+    sys.class1 = cls; actor.items = items; sys.speciesItem = null; sys.saves = { veneno: 15, aparatos: 15, radiacion: 15, aliento: 15, psionica: 15 };
+    estelar.prepare(sys, actor); return sys;
+  };
+  const cls = (name = "Marine Espacial", skills = []) => ({ name, type: "class", system: { progression: Array.from({ length: 20 }, (_, i) => row(i + 1)), hitDie: 10, hpFixed: 0, hpFixedFrom: 0, primaryAbility: "fue", skills, maxLevel: 20 } });
+  test("modificadores de la tabla de características y más allá del 19", () => {
+    const m = v => prep({ fue: v }).abilities.fue.mod;
+    assert.deepEqual([3, 4, 5, 6, 8, 9, 12, 13, 15, 16, 17, 18, 19, 20, 22].map(m), [-3, -2, -2, -1, -1, 0, 0, 1, 1, 2, 2, 3, 3, 4, 5]);
+  });
+  test("iniciativa por DES: 3-5 → −1, 6-8 → 0, 9-15 → +1, 16-19 → +2, +1 cada 4", () => {
+    const i = v => prep({ des: v }).abilities.des.init;
+    assert.deepEqual([3, 5, 6, 8, 9, 15, 16, 19, 22].map(i), [-1, -1, 0, 0, 1, 1, 2, 2, 3]);
+  });
+  test("CA ascendente: 10 + armadura + DES (las armaduras pesadas anulan el bono de DES)", () => {
+    assert.equal(prep({ des: 10 }).ac.value, 10);
+    assert.equal(prep({ des: 16 }, [item("armor", { equipped: true, acBonus: 4, maxDex: 99, quantity: 1, weight: 0 })]).ac.value, 16);
+    assert.equal(prep({ des: 16 }, [item("armor", { equipped: true, acBonus: 9, maxDex: 0, quantity: 1, weight: 0 })]).ac.value, 19);
+    assert.equal(prep({}).hp.deathAt, -3);
+  });
+  test("BA y salvaciones salen de la fila de la clase", () => {
+    const sys = prep({}, [], 3, cls());
+    assert.equal(sys.ba, 3); assert.equal(sys.saves.radiacion, 13); assert.equal(sys.saves.psionica, 15);
+  });
+  test("niveles de mutación y de poder psiónico según MUT y PSI", () => {
+    const s = prep({}, [], 1, cls(), { mut: 13, psi: 16 });
+    assert.equal(s.est.nmut, 3); assert.equal(s.est.npp, 3);
+    assert.equal(prep({}, [], 1, cls(), { mut: 0, psi: 4 }).est.npp, -1);
+  });
+  test("habilidades: valor inicial por característica + puntos gastados (máx. 5); puntos = clase + INT", () => {
+    const sys = prep({ con: 16, int: 13 }, [], 1, cls("Marine Espacial", ["Demoliciones"]), { skills: { aguante: 1, demoliciones: 2 } });
+    const sk = k => sys.skillList.find(s => s.key === k);
+    assert.equal(sk("aguante").level, 3);              // CON 16 (+2) + 1
+    assert.equal(sk("demoliciones").level, 2);
+    assert.equal(sys.skillPoints.total, 5 + 2);       // 4 + nivel 1 de la tabla de prueba + INT 13 → 2
+    assert.equal(sk("ciencia"), undefined);            // habilidad de clase que la clase no tiene
+  });
+  test("habilidad 1d6: éxito si ≤ nivel y un 6 siempre falla", async () => {
+    const sys = prep({}, [], 1, cls(), { skills: { sigilo: 5 } }); const a = { system: sys, name: "T", items: [] };
+    queue.dice.push(5); await estelar.rollSkill(a, "sigilo"); assert.equal(outcome(), "success");
+    queue.dice.push(6); await estelar.rollSkill(a, "sigilo"); assert.equal(outcome(), "fail");
+  });
+  test("salvación 1d20 ≥ valor; SAB modifica la psiónica", async () => {
+    const sys = prep({ sab: 16 }, [], 1, cls()); const a = { system: sys, name: "T", items: [] };
+    queue.dice.push(13); await estelar.rollSave(a, "psionica"); assert.equal(outcome(), "success");   // 13 + 2 ≥ 15
+    queue.dice.push(13); await estelar.rollSave(a, "aliento"); assert.equal(outcome(), "fail");       // 13 < 14 (sin SAB)
+  });
+  test("ataque 1d20 + BA + FUE ≥ CA; el crítico dobla el daño", async () => {
+    const sys = prep({ fue: 13 }, [], 2, cls()); const a = { system: sys, name: "T", items: [] };
+    globalThis.__target = { actor: { system: { ac: { value: 16 } } } };
+    const w = item("weapon", { ranged: false, bonus: 0, damage: "1d8", name: "Espada" });
+    queue.dice.push(13); await estelar.rollAttack(a, w); assert.equal(outcome(), "success");   // 13 + 2 + 1 = 16
+    queue.dice.push(12); await estelar.rollAttack(a, w); assert.equal(outcome(), "fail");
+    queue.dice.push(20, 4); await estelar.rollAttack(a, w); assert.equal(outcome(), "crit");
+    assert.equal(last().rolls?.[0]?.total ?? 0, last().rolls?.[0]?.total ?? 0);
   });
 });

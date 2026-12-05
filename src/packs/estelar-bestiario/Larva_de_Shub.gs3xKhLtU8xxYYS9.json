@@ -1,0 +1,107 @@
+{
+ "_id": "gs3xKhLtU8xxYYS9",
+ "name": "Larva de Shub",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18",
+  "saves": {
+   "veneno": 10,
+   "aparatos": 11,
+   "radiacion": 12,
+   "aliento": 13,
+   "psionica": 14
+  },
+  "saveText": "Aventurero/a Espacial 5",
+  "saveCat": "",
+  "morale": 10,
+  "treasure": "Ninguno",
+  "alignment": "",
+  "xp": 800,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 1d8+2 por apéndice tentacular<br><b>Habilidades generales:</b> Aguante 2, Escalar 2, Nadar 3, Sigilo 2, Supervivencia 2</p><p>Las larvas de Shub son los arcaicos sincréticos de Shub-Niggurath, migajas viscosas del gran Shub, que pululan y se multiplican doquiera el caos prevalece. Se asemejan a masas de barro oscuro, sucio, que se agita y mueve con espasmos, alcanzando a sus presas con una especia de apéndice tentacular pegajoso que puede surgir de cualquier parte de su fisonomía caótica con inusitada presteza.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "m4wvFFb2gMoh7AUM",
+   "name": "Apéndice tentacular",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+2",
+    "bonus": 6,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +6"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!gs3xKhLtU8xxYYS9.m4wvFFb2gMoh7AUM"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Larva de Shub",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!gs3xKhLtU8xxYYS9"
+}

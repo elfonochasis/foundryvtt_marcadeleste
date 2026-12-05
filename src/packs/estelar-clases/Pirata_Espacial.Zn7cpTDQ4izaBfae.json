@@ -1,0 +1,414 @@
+{
+ "_id": "Zn7cpTDQ4izaBfae",
+ "name": "Pirata Espacial",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los piratas espaciales son buscavidas hábiles y astutos acostumbrados a ganarse la vida en la dura y despiadada Galaxia, trapicheando, robando y engañando, recopilando información o simplemente sobreviviendo como pueden, por lo general a costa de otros. Los piratas espaciales pueden pertenecer una banda de piratas local y cederles un 10% de sus ganancias como diezmo, aunque también pueden actuar por libre, como un pirata espacial solitario e independiente. Debido en parte a la pericia, sigilo y rapidez que precisan para realizar sus acciones, los piratas espaciales suelen utilizar armaduras ligeras únicamente, y no pueden llevar ni escudos ni campos de fuerza. Sin embargo, pueden emplear cualquier arma que deseen con notable destreza. Un pirata espacial tiene la habilidad de apuñalar por la espalda a un adversario. Para ello, deberá sorprender a la víctima usando la habilidad de Sigilo. Si logra esconderse, el pirata espacial recibirá un bonificador +4 al ataque y multiplicará el daño por 2. Esta clase de personaje, siempre que lo considere adecuado el Narrador, comenzará su vida como aventurero disponiendo en propiedad de un viejo carguero espacial de pequeño tamaño, que podría ser usado por el grupo de aventureros como medio de transporte habitual (como la Serenity en Firefly o el mítico Halcón Milenario de La Guerra de las Galaxias).</p><p><b>Requisitos:</b> Destreza (DES) 10. <b>Característica principal:</b> Destreza (DES). <b>Dado de golpe:</b> 1d6. <b>Habilidades de clase:</b> Delito, Demoliciones, Evaluar, Pilotar, Poner/Quitar Trampas y Usar Sustancias Peligrosas. <b>Nivel máximo:</b> 20.</p>",
+  "hitDie": 6,
+  "primaryAbility": "des",
+  "requirements": {
+   "fue": 0,
+   "des": 10,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 2,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 2,
+    "xp": 1700,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 3,
+    "xp": 3500,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 4,
+    "xp": 7000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     16,
+     15,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 5,
+    "xp": 14000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 6,
+    "xp": 27500,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 7,
+    "xp": 55000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 8,
+    "xp": 110000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     14,
+     13,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 9,
+    "xp": 220000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 10,
+    "xp": 330000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 11,
+    "xp": 440000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 12,
+    "xp": 550000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     12,
+     11,
+     9,
+     12,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 13,
+    "xp": 660000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 14,
+    "xp": 770000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 15,
+    "xp": 880000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 11,
+    "extra": []
+   },
+   {
+    "level": 16,
+    "xp": 990000,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [
+     10,
+     9,
+     7,
+     10,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 17,
+    "xp": 1100000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": []
+   },
+   {
+    "level": 18,
+    "xp": 1200000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 19,
+    "xp": 1300000,
+    "ba": 13,
+    "thac0": 0,
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": []
+   },
+   {
+    "level": 20,
+    "xp": 1400000,
+    "ba": 14,
+    "thac0": 0,
+    "saves": [
+     8,
+     7,
+     5,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": []
+   }
+  ],
+  "skills": [
+   "Delito",
+   "Demoliciones",
+   "Evaluar",
+   "Pilotar",
+   "Poner/Quitar Trampas",
+   "Usar Sustancias Peligrosas"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Zn7cpTDQ4izaBfae"
+}

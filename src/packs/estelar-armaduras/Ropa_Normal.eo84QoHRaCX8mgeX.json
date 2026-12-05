@@ -1,0 +1,34 @@
+{
+ "_id": "eo84QoHRaCX8mgeX",
+ "name": "Ropa Normal",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Armadura ligeras.</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 0,
+  "cost": 50.0,
+  "acBonus": 1,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Psíquico, Robot",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eo84QoHRaCX8mgeX"
+}

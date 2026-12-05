@@ -1,0 +1,30 @@
+{
+ "_id": "NvDldW4JrycQ3WBD",
+ "name": "Acción Libre",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Cualquier criatura que lleve esta joya puede moverse y atacar de manera normal aunque se encuentre en una zona que impida el movimiento convencional, o se vea afectado por un poder, mutación o cualquier efecto que ralentice su movimiento . Además, si se sumerge bajo el agua su índice de movimiento será el mismo que si estuviera en tierra.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 40000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NvDldW4JrycQ3WBD"
+}

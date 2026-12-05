@@ -1,0 +1,34 @@
+{
+ "_id": "7x9hrJWm9W5LKG7N",
+ "name": "Campo de Fuerza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede crear una barrera de energía centrada en él, pero que puede resguardar a otras personas. Este escudo le protegerá de 1d8 puntos de daño por cada nivel de poder psiónico (NPP) con el que se lance el poder a todos los que estén dentro del campo de fuerza, pero cualquier ataque físico o energético (no poderes psíquicos) que afecte a una de las personas que estén dentro, le quitará daño al total que puede proteger el campo. Si los puntos de daño de aquellos que protege el campo de fuerza son superados, la cantidad por la que se supere se aplicará como daño al psíquico (independientemente de a quien afectase originalmente el ataque).</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "5 x NPP asaltos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7x9hrJWm9W5LKG7N"
+}

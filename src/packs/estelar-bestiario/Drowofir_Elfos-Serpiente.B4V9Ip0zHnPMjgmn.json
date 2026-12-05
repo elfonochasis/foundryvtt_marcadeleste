@@ -1,0 +1,144 @@
+{
+ "_id": "B4V9Ip0zHnPMjgmn",
+ "name": "Drowofir (Elfos-Serpiente)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15",
+  "saves": {
+   "veneno": 10,
+   "aparatos": 12,
+   "radiacion": 11,
+   "aliento": 13,
+   "psionica": 14
+  },
+  "saveText": "Marine Espacial 6",
+  "saveCat": "",
+  "morale": 11,
+  "treasure": "2.000 Cr",
+  "alignment": "",
+  "xp": 600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> según arma o 1d4+veneno<br><b>Habilidades generales:</b> Aguante 2, Sigilo 3, Supervivencia 3 Habilidades de Clase: Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2</p><p>Los elfos-serpiente son seres horribles, una hibridación impía entre elfos oscuros y ofídeos. Sus torsos, cabezas y brazos son aquellos de los elfos oscuros, empero sus bocas están dotadas de aguzados colmillos que supuran un veneno mortal y sus piernas están unidas en una cola de serpiente. La piel de estas criaturas es escamosa, brillante y aceitosa, desprendiendo un olor intenso y penetrante, como de hojarasca mojada y pútrida o agua estancada. Los elfos-serpiente, o drowofir, tal y como se les conoce entre ellos, veneran a la Matrona Abotargada, como el resto de elfos oscuros, y en realidad son elfos negros transformados por la propia Matrona como recompensa por algún acto. Pueden morder a sus contrincantes e inocularles un veneno si tienen éxito en la tirada de ataque. Los elfos-serpiente disponen de 2 dosis por día. Su mordedura causa 1d4 puntos de daño, y el veneno inyectado causa 3d6 puntos de daño si la víctima no pasa una TS contra veneno. Los drowofir son inmunes a su propio veneno y a una nada desdeñable cantidad de venenos de otras serpientes y criaturas venenosas, como arañas o lagartos. Los poseen infravisión con un alcance de 20 metros. Pueden usar poderes psiónicos como un Psíquico de Nivel 4 y se considera que tiene PSI 15. Los elfos-serpiente pueden comunicarse con otros reptiles, especialmente sus hermanas las serpientes.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "RrLyBB2qxDwpixBE",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 6,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +6"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!B4V9Ip0zHnPMjgmn.RrLyBB2qxDwpixBE"
+  },
+  {
+   "_id": "A0LfEGT2d356onfx",
+   "name": "Mordisco venenoso",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 6,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +6"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!B4V9Ip0zHnPMjgmn.A0LfEGT2d356onfx"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Drowofir (Elfos-Serpiente)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!B4V9Ip0zHnPMjgmn"
+}

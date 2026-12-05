@@ -1,0 +1,34 @@
+{
+ "_id": "N3vHhIiYZ4WPdik7",
+ "name": "Empatía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede usar sus poderes mentales para entender las motivaciones de una cantidad de personas hasta su nivel de poder psiónico (no el que use para lanzar el poder) que se encuentre a una distancia de 5 x NPP en metros, obteniendo un bono a las tiradas de HAB de averiguar intenciones y persuasión, pudiendo en este caso incluso superar el nivel de habilidad 5 (y evitar así fallos), aunque si el oponente es un mutante empático o usa también el poder psiónico Empatía, los bonos se anulan.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "5 x NPP metros",
+  "duration": "5 x NPP minutos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!N3vHhIiYZ4WPdik7"
+}

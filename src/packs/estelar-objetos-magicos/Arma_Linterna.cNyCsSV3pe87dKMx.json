@@ -1,0 +1,30 @@
+{
+ "_id": "cNyCsSV3pe87dKMx",
+ "name": "Arma: Linterna",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/lantern.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>el arma ilumina como si tuviera una linterna acoplada, pero el alcance de esta es de 30 metros.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 1000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cNyCsSV3pe87dKMx"
+}

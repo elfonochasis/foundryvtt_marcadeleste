@@ -1,0 +1,144 @@
+{
+ "_id": "G6AGNcver0ecu6sd",
+ "name": "Cobra escupidora",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 1",
+  "saveCat": "",
+  "morale": 2,
+  "treasure": "7",
+  "alignment": "",
+  "xp": 15,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Serpientes",
+  "special": "<p></p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 170"
+ },
+ "items": [
+  {
+   "_id": "acrgHaGgT9FzdIA3",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 1,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +1"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!G6AGNcver0ecu6sd.acrgHaGgT9FzdIA3"
+  },
+  {
+   "_id": "QTX5G3FXplDmp0bv",
+   "name": "Escupitajo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/acid-blob.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 1,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +1"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!G6AGNcver0ecu6sd.QTX5G3FXplDmp0bv"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cobra escupidora",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!G6AGNcver0ecu6sd"
+}

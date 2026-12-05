@@ -1,0 +1,37 @@
+{
+ "_id": "iBHut6fwvycEQSXE",
+ "name": "Jabalina",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/thrown-spear.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia ligera</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 1.0,
+  "damage": "1d6",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": true,
+  "range": "7 m / 12 m / 20 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia ligera"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iBHut6fwvycEQSXE"
+}

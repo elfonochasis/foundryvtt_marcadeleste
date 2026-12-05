@@ -1,0 +1,32 @@
+{
+ "_id": "Aele8f4JCZg4gocF",
+ "name": "Piel de Camaleón",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante tiene una piel capaz de cambiar de color y tonos simulando los colores y formas de su entorno, obteniendo, gracias a ello, un bono a las tiradas de HAB de Sigilo igual a su nivel de mutación, pudiendo en este caso incluso superar el nivel de habilidad 5 (y evitar así fallos), pero para que la mutación sea efectiva es necesario que vaya desnudo.<br>Activar este poder le causa al mutante una cantidad de puntos de vida igual al nivel de mutación, y cuando se acaba la duración debe ser activado de nuevo.</p><p>Duración: 5 x NMut minutos</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Aele8f4JCZg4gocF"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "TK8QodTswFMYJwMW",
+ "name": "Visión Psiónica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede usar sus poderes para percibir con estos en lugar de sus ojos, esto le permite detectar a simple vista si alguien es psiónico, si tiene algún poder psiónico activo y en tal caso cuál es. Este poder permite ver, por ejemplo, quién tiene enlaces telepáticos activos.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "10 x NPP minutos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TK8QodTswFMYJwMW"
+}

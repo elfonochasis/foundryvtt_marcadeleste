@@ -1,0 +1,34 @@
+{
+ "_id": "9Z97t1EcL9dfmtr6",
+ "name": "Invisibilidad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/invisible.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico se vuelve invisible (con todo el equipo que pueda transportar, pero nuca llevando a otro ser vivo), y permanecerá invisible hasta que realice un ataque o use otro poder psíquico, o se acabe la duración del poder, lo que suceda primero.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "5 x NPP minutos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9Z97t1EcL9dfmtr6"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "Lo6HK1OCZcyCZ7nE",
+ "name": "Elfo Oscuro Sacerdote",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12",
+  "saves": {
+   "veneno": 9,
+   "aparatos": 9,
+   "radiacion": 9,
+   "aliento": 12,
+   "psionica": 8
+  },
+  "saveText": "Psíquico 10",
+  "saveCat": "",
+  "morale": 8,
+  "treasure": "5.500 Cr.",
+  "alignment": "",
+  "xp": 1000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Elfos Oscuros",
+  "special": "<p><b>Daño:</b> Armas Simples y/o a Distancia Ligeras<br><b>Habilidades generales:</b> Acrobacias 2, Aguante 4, Averiguar Intenciones 3, Intimidar 3, Percepción 3<br><b>Habilidades de clase:</b> Usar Aparatos Alienígenas 5</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 152"
+ },
+ "items": [
+  {
+   "_id": "SNomBS6AFHoymzYl",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +10</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 10,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +10"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Lo6HK1OCZcyCZ7nE.SNomBS6AFHoymzYl"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Elfo Oscuro Sacerdote",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Lo6HK1OCZcyCZ7nE"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "FhKyCcAwFOh09AXy",
+ "name": "Abeja Espacial",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 15,
+   "max": 15
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 1,
+  "movementText": "1, Volar 20",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 3",
+  "saveCat": "",
+  "morale": 9,
+  "treasure": "800",
+  "alignment": "",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 1d8 +veneno (1d4+1)<br><b>Habilidades generales:</b> Aguante 1, Percepción 2 y Sigilo 3</p><p>Estas abejas espaciales son parientes de la abeja común, y se pueden encontrar en varios planetas alienígenas, principalmente en aquellos que contienen grandes bosques o selvas, pues viven en lo más profundo de las forestas. Habitan en grandes colmenas, con docenas de individuos. Estas abejas tienen el tamaño de un gato montés y poseen una picadura mortal. Cualquier desgraciado golpeado por la picadura de estas abejas espaciales deberán realizar una TS contra veneno o sufrirá 1d4+1 daño adicional, sufriendo daño todos los asaltos hasta que supere una TS contra veneno. Suelen atacar en grupos de 2d8 abejas, y en cuanto la mitad de ellas mueren, se retiran.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "M8C86yd504tbIi7l",
+   "name": "Picadura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 3,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +3"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!FhKyCcAwFOh09AXy.M8C86yd504tbIi7l"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Abeja Espacial",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!FhKyCcAwFOh09AXy"
+}

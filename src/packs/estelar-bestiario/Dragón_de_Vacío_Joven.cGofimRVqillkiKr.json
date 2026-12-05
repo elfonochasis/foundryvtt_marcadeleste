@@ -1,0 +1,144 @@
+{
+ "_id": "cGofimRVqillkiKr",
+ "name": "Dragón de Vacío Joven",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 24,
+   "max": 24
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 (24 volando)",
+  "saves": {
+   "veneno": 8,
+   "aparatos": 9,
+   "radiacion": 10,
+   "aliento": 9,
+   "psionica": 12
+  },
+  "saveText": "Aventurero/a Espacial 7",
+  "saveCat": "",
+  "morale": 7,
+  "treasure": "1.900 mo",
+  "alignment": "",
+  "xp": 400,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Dragón del Vacío",
+  "special": "<p><b>Daño:</b> 1d6 / 1d6 / 2d8<br><b>Habilidades generales:</b> Acrobacias 1, Aguante 1, Averiguar Intenciones 1, Percepción 2 y Sigilo 2<br><b>Habilidades de clase:</b> Ciencia 2, Usar Sustancias Peligrosas 2<br><b>Arma de aliento:</b> 15x2 - Línea de Rayos Cósmicos (radiación)</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 143"
+ },
+ "items": [
+  {
+   "_id": "Jm2NacsfNLYbkwPv",
+   "name": "Garras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!cGofimRVqillkiKr.Jm2NacsfNLYbkwPv"
+  },
+  {
+   "_id": "0tMX6wMV8f8XG0pC",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!cGofimRVqillkiKr.0tMX6wMV8f8XG0pC"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón de Vacío Joven",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!cGofimRVqillkiKr"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "AnS91Zoi4qcEERn1",
+ "name": "Invisibilidad",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>aparentemente es una joya de metal convencional, aunque si uno la toca, notará como pulsa y vibra gracias a la energía de su interior. Permite al portador volverse invisible como si se tratara del poder psiónico de mismo nombre, hasta un máximo de tres veces diarias. Usar aparatos alienígenas: 3</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 20000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AnS91Zoi4qcEERn1"
+}

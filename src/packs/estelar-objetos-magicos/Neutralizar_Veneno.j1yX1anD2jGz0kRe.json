@@ -1,0 +1,34 @@
+{
+ "_id": "j1yX1anD2jGz0kRe",
+ "name": "Neutralizar Veneno",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Neutralizar Veneno</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 500,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!j1yX1anD2jGz0kRe"
+}

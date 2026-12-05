@@ -1,0 +1,32 @@
+{
+ "_id": "Ff9HIR4DlgRRg6g7",
+ "name": "Piernas Extra",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Al mutado o mutante le salen tantas piernas adicionales como su nivel de mutación (NMut), y por cada pierna extra suma 5 a su rango de movimiento, pero perderá tantos puntos de su característica de Carisma como su NMut, y cualquier pieza de equipo que quiera que cubra sus piernas le costará un 25% extra por cada pierna de más que tenga.</p>",
+  "source": "Mutación y Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ff9HIR4DlgRRg6g7"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "iIpGpX3Vs1pTw6Pr",
+ "name": "Radar de campaña portátil",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Radar portátil que permite detectar el movimiento a grandes distancias</p>",
+  "quantity": 1,
+  "weight": 6.0,
+  "ve": 0,
+  "cost": 9000.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iIpGpX3Vs1pTw6Pr"
+}

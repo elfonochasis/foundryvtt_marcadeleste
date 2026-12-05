@@ -1,0 +1,412 @@
+{
+ "_id": "aOyXIqWVpwErjO54",
+ "name": "Piloto",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Estos aventureros se han especializado en conducir todo tipo de vehículos, así como en su mantenimiento. Además, son hábiles luchadores, astutos y ágiles supervivientes que pasan la mayor parte del tiempo viajando de un lugar a otro, transportando mercancías tanto legales como ilegales, según sea necesario. Los pilotos pueden portar cualquier tipo de armadura ligera o media, pero no pueden llevar escudos, aunque sí campos de fuerza. De igual modo, los pilotos pueden emplear todas las armas a distancia (ligeras y pesadas) con las que se encuentren, así armas simples cuerpo a cuerpo. Reciben un bonificador +2 al ataque cuando usan armamento montado en vehículos. Cuando alcanzan el nivel 10, tienen derecho a realizar un ataque adicional por cada asalto con el armamento de un vehículo que piloten. Ganarán un segundo ataque extra cuando lleguen a nivel 20.</p><p><b>Requisitos:</b> Destreza (DES) 13 e Inteligencia (INT) 12. <b>Característica principal:</b> Destreza (DES) e Inteligencia (INT). <b>Dado de golpe:</b> 1d8. <b>Habilidades de clase:</b> Computadora, Comunicaciones, Pilotar, y Reparar. <b>Nivel máximo:</b> 20.</p>",
+  "hitDie": 8,
+  "primaryAbility": "des, int",
+  "requirements": {
+   "fue": 0,
+   "des": 13,
+   "con": 0,
+   "int": 12,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 2,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     13,
+     12,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 2,
+    "xp": 1700,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     13,
+     12,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 3,
+    "xp": 3500,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     13,
+     12,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 4,
+    "xp": 7000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     11,
+     10,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 5,
+    "xp": 14000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     11,
+     10,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 6,
+    "xp": 27500,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     11,
+     10,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 7,
+    "xp": 55000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     9,
+     8,
+     10,
+     11,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 8,
+    "xp": 110000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     9,
+     8,
+     10,
+     11,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 9,
+    "xp": 220000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     9,
+     8,
+     10,
+     11,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 10,
+    "xp": 330000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     7,
+     6,
+     8,
+     9,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 11,
+    "xp": 440000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     7,
+     6,
+     8,
+     9,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 12,
+    "xp": 550000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     7,
+     6,
+     8,
+     9,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 13,
+    "xp": 660000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     5,
+     4,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 14,
+    "xp": 770000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     5,
+     4,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 15,
+    "xp": 880000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     5,
+     4,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 11,
+    "extra": []
+   },
+   {
+    "level": 16,
+    "xp": 990000,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     5,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 17,
+    "xp": 1100000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     5,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": []
+   },
+   {
+    "level": 18,
+    "xp": 1200000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     5,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 19,
+    "xp": 1300000,
+    "ba": 13,
+    "thac0": 0,
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": []
+   },
+   {
+    "level": 20,
+    "xp": 1400000,
+    "ba": 14,
+    "thac0": 0,
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": []
+   }
+  ],
+  "skills": [
+   "Computadora",
+   "Comunicaciones",
+   "Pilotar",
+   "Reparar"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aOyXIqWVpwErjO54"
+}

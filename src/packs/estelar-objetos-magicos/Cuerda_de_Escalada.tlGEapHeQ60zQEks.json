@@ -1,0 +1,30 @@
+{
+ "_id": "tlGEapHeQ60zQEks",
+ "name": "Cuerda de Escalada",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rope-coil.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>tiene la apariencia de un trozo de cuerda de 20 cm, con una palabra de mando la cuerda se expandirá hasta 20 metros de largo y se moverá en la dirección que ordene el portador a una velocidad de 5 metros por turno; además la cuerda se atará a cualquier cosa que desee el portador, siempre que sea posible, pudiendo aguantar hasta un máximo de 1.500 kg. También se puede ordenar a la cuerda que se anude facilitando así que se pueda subir por ella, aunque esto acortará su longitud a 10 metros.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 4000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tlGEapHeQ60zQEks"
+}

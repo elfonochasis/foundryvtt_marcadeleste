@@ -1,0 +1,32 @@
+{
+ "_id": "HG7cEl71tsveTeKD",
+ "name": "Cola",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante tiene una cola con la que puede atacar, y con la que causa un daño de 1d6 +NMut. Pero por desgracia, la cola no puede manipular nada. Además, el mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causa en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque deben anunciar esto antes de atacar, y si el ataque falla pierden los PV igualmente.</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HG7cEl71tsveTeKD"
+}

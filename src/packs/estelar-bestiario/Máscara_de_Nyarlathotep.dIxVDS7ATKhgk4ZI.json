@@ -1,0 +1,144 @@
+{
+ "_id": "dIxVDS7ATKhgk4ZI",
+ "name": "Máscara de Nyarlathotep",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 100,
+   "max": 100
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36",
+  "saves": {
+   "veneno": 3,
+   "aparatos": 4,
+   "radiacion": 3,
+   "aliento": 4,
+   "psionica": 6
+  },
+  "saveText": "Marine Espacial 20",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 10000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d8+5 por golpe, 2d10 por mordisco<br><b>Habilidades generales:</b> Todas a 4. Habilidades de Clase: Todas a 4.</p><p>Las Máscaras de Nyarlatothep pueden usar poderes psiónicos como un psíquico que nivel 14 y se considera que tiene PSI 20 (solo que sin tener deformaciones). Además es inmune a los poderes psiónicos que no provengan de otro Arcaico Absoluto. Las Máscaras sólo puede ser herida por armas alienígenas +3 o superior. Arcaicos Menores: Los Arcaicos Menores que sirven directamente a la Máscara de la Matrona Abotargada son los Ammyt, los Drowofir y las Medusas. El Árbol Eterno no es servido por Arcaicos Menores, pero hay una raza de Árboles Sentientes que le adoran junto con los Elfos Estelares. Shub-Niggurath De todos los Arcaicos Absolutos, Shub-Niggurath es el más desconocido, pero no por ello el menos peligroso. Poca información podemos ofrecer sobre esta elusiva entidad, más allá de identificarla con la fertilidad, con todo aquello que se multiplica, divide, crece, se expande, anida, eclosiona, desova, pulula, coloniza y parasita. Shub-Niggurath es la infección, la gangrena de heridas abiertas, la enfermedad, el decaimiento y la decadencia física que conduce hacia la muerte, siendo la muerte fuente de vida, pues de la carne pútrida de los cadáveres nacerá una legión de servidores, larvas de Shub, que anidarán y devorarán la carne para recomenzar el ciclo de la vida. Vida y muerte, decaimiento y renacimiento. ¡Iä Shub-Niggurath! ¿Y qué aspecto físico tiene esta criatura? Nadie se atreve a aventurarlo, a riesgo de quebrantar su mente sólo de pensarlo. Shub-Niggurath es una ola tentacular de caos gelatinoso, como una niebla húmeda de mucus viviente que se agita con furia al ritmo pausado y monótono de la danza macabra del eterno retorno. Shub es la rueda de la vida, la maldad insana de la inexorable finitud del ser.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "sToifG3fePy71Ibj",
+   "name": "Golpes (×3)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +20</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+5",
+    "bonus": 20,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +20"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!dIxVDS7ATKhgk4ZI.sToifG3fePy71Ibj"
+  },
+  {
+   "_id": "zZYNS4NyiV9yYeNa",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +20</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 20,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +20"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!dIxVDS7ATKhgk4ZI.zZYNS4NyiV9yYeNa"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Máscara de Nyarlathotep",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!dIxVDS7ATKhgk4ZI"
+}

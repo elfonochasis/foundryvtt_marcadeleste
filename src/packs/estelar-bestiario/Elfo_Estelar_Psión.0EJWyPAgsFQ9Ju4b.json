@@ -1,0 +1,107 @@
+{
+ "_id": "0EJWyPAgsFQ9Ju4b",
+ "name": "Elfo Estelar Psión",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12",
+  "saves": {
+   "veneno": 9,
+   "aparatos": 9,
+   "radiacion": 9,
+   "aliento": 12,
+   "psionica": 8
+  },
+  "saveText": "Psíquico 10",
+  "saveCat": "",
+  "morale": 8,
+  "treasure": "5.500 Cr.",
+  "alignment": "",
+  "xp": 1000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Elfos Estelares",
+  "special": "<p><b>Daño:</b> Distancia Ligeras<br><b>Habilidades generales:</b> Acrobacias 3, Aguante 3, Averiguar Intenciones 3, Percepción 3 Delito 2, Medicina 2, Usar Aparatos Alienígenas 3</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 151"
+ },
+ "items": [
+  {
+   "_id": "yocWXfO8UaZQ90HY",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0EJWyPAgsFQ9Ju4b.yocWXfO8UaZQ90HY"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Elfo Estelar Psión",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!0EJWyPAgsFQ9Ju4b"
+}

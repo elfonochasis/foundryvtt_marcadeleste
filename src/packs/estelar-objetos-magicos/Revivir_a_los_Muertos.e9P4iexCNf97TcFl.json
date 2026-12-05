@@ -1,0 +1,34 @@
+{
+ "_id": "e9P4iexCNf97TcFl",
+ "name": "Revivir a los Muertos",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Revivir a los Muertos</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 5000,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!e9P4iexCNf97TcFl"
+}

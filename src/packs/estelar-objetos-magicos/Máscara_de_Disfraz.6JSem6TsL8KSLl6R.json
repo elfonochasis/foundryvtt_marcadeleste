@@ -1,0 +1,30 @@
+{
+ "_id": "6JSem6TsL8KSLl6R",
+ "name": "Máscara de Disfraz",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El uso de esta máscara alienígena permite al portador cambiar su aspecto y equipo durante 6 horas de acuerdo con la siguiente lista: \u0017 \u0017 Altura: +/-50% de la altura real \u0017 \u0017 Peso: +/-50% del peso real \u0017 \u0017 Sexo: Varón o hembra \u0017 \u0017 Pelo: Cualquier color \u0017 \u0017 Ojos: Cualquier color \u0017 \u0017 Cutis: Cualquier color \u0017 \u0017 Rasgos faciales: Altamente mutables \u0017 \u0017 Raza: cualquiera humanoide del mismo tamaño. \u0017 \u0017 Equipo: acorde con la raza o el sexo cambiado. La única manera de detectar el cambio es mediante el poder de visión psiónica, ya que la criatura desprenderá un aura psiónica alterando la psicoesfera a su alrededor. Además, si el comportamiento de la criatura disfrazada no es acorde con su raza o sexo, podremos permitir a cualquier observador superar una TS contra poderes psiónicos para darse cuenta del engaño. Usar aparatos alienígenas: 2d8</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 18000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6JSem6TsL8KSLl6R"
+}

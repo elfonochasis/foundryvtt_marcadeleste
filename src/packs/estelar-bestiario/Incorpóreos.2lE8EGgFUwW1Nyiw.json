@@ -1,0 +1,107 @@
+{
+ "_id": "2lE8EGgFUwW1Nyiw",
+ "name": "Incorpóreos",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/shadow-follower.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 15,
+   "max": 15
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9",
+  "saves": {
+   "veneno": 13,
+   "aparatos": 13,
+   "radiacion": 13,
+   "aliento": 16,
+   "psionica": 14
+  },
+  "saveText": "Psíquico 4",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "800 Cr",
+  "alignment": "",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> Pérdida de Energía<br><b>Habilidades generales:</b> Aguante 2, Percepción 2 y Sigilo 3</p><p>Un incorpóreo es un espíritu muerto viviente con la capacidad de habitar en el cadáver de algún humanoide fallecido. Los incorpóreos son seres peligrosos, ya que su ataque puede producir la pérdida de energía vital de su víctima. Con cada golpe, se pierde un nivel de experiencia o dado de golpe. Una persona que haya perdido toda su energía se convertirá, a su vez, en un incorpóreo transcurridos 1d4 días y pasará a servir como esclavo de su asesino. A los incorpóreos sólo se les puede atacar con armas alienígena o armas fabricadas con plata.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "11UKWP4Yg0rIpsxO",
+   "name": "Toque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 3,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +3"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!2lE8EGgFUwW1Nyiw.11UKWP4Yg0rIpsxO"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Incorpóreos",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!2lE8EGgFUwW1Nyiw"
+}

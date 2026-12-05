@@ -1,0 +1,144 @@
+{
+ "_id": "8KIZx2CTaBi3hYIi",
+ "name": "Dragón Lunar Joven",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 42,
+   "max": 42
+  },
+  "ac": {
+   "value": 18,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 (24 volando)",
+  "saves": {
+   "veneno": 6,
+   "aparatos": 7,
+   "radiacion": 8,
+   "aliento": 7,
+   "psionica": 10
+  },
+  "saveText": "Aventurero/a Espacial 11",
+  "saveCat": "",
+  "morale": 11,
+  "treasure": "6.000 mo",
+  "alignment": "",
+  "xp": 1000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Dragón Lunar",
+  "special": "<p><b>Daño:</b> 1d6 / 1d6 / 3d8<br><b>Habilidades generales:</b> Acrobacias 2, Aguante 2, Averiguar Intenciones 3, Percepción 2 y Sigilo 2<br><b>Habilidades de clase:</b> Ciencia 3, Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2<br><b>Arma de aliento:</b> 24x8 - Cono de Neutrones</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 146"
+ },
+ "items": [
+  {
+   "_id": "Q41T3ZPu0zSSw8KB",
+   "name": "Garras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +7</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 7,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +7"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8KIZx2CTaBi3hYIi.Q41T3ZPu0zSSw8KB"
+  },
+  {
+   "_id": "FBPdHQB1VYDAUggR",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +7</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d8",
+    "bonus": 7,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +7"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8KIZx2CTaBi3hYIi.FBPdHQB1VYDAUggR"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón Lunar Joven",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!8KIZx2CTaBi3hYIi"
+}

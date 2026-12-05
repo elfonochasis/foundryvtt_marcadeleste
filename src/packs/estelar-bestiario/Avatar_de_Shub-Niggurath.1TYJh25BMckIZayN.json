@@ -1,0 +1,144 @@
+{
+ "_id": "1TYJh25BMckIZayN",
+ "name": "Avatar de Shub-Niggurath",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 100,
+   "max": 100
+  },
+  "ac": {
+   "value": 18,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36",
+  "saves": {
+   "veneno": 4,
+   "aparatos": 5,
+   "radiacion": 4,
+   "aliento": 4,
+   "psionica": 7
+  },
+  "saveText": "Marine Espacial 17",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 8000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d8 por apéndice tentacular, 3d10 por mordisco (engulle con un 20 natural, provocando la muerte inmediata)<br><b>Habilidades generales:</b> Todas a 4. Habilidades de Clase: Todas a 2.</p><p>Los Avatares de Shub-Niggurath pueden usar poderes psiónicos como un psíquico que nivel 14 y se considera que tiene PSI 20. Siempre aparece acompañado por 4d10 Larvas de Shub y sólo puede ser alcanzado por armas alienígenas +2 o superior. Arcaicos Menores: Los Arcaicos Menores que sirven directamente al Shub-Niggurath son las Larvas de Shub y las Masas Informes. Yog-Shothoth Yog-Sothoth es un Arcaico Absoluto cuyo poder podría rivalizar con el del propio Azathoth. Pero si bien éste último ejemplifica la volubilidad y mutabilidad inherente al caos primigenio, Yog-Sothoth es el conocimiento, la noción inmediata de todo lo que es, ha sido y será, pues existe a un mismo tiempo en el ayer, en el hoy y en el mañana. Nadie ha visto a Yog-Sothoth y ha vivido para contarlo pero, según se rumorea, su cuerpo es enorme y amorfo, conformado por una bullente y cambiante masa de esferas viscosas que supuran una babaza traslúcida que desprende un olor nauseabundo a sepultura y tierra húmeda. Algunos sabios que han perdido la razón recurren a viejas y olvidadas salmodias con el fin de convocar la sabiduría atemporal del gran Yog-Sothoth, pues se dice que es la llave que abre todas las puertas, sean las del Conocimiento, las del Espacio, o las más poderosas: las del Tiempo. Los que buscan a Yog-Shothoth creen que persiguen con ello iluminar las tinieblas de su propia ignorancia, accediendo a conocimientos y saberes alienígenas que ninguna mente humana debería conocer, y Yog-Shothoth a veces concede dichos dones, pero esas son las menos, pues las más esos incautos solo traen a un Avatar de Yog-Shothoth al mundo para morir a sus manos, y luego dejarlo suelto para que ejecute los designios del Señor de las Llaves y las Puertas.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "soFvXWFMfIGC0ZED",
+   "name": "Apéndices tentaculares (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +20</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 20,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +20"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1TYJh25BMckIZayN.soFvXWFMfIGC0ZED"
+  },
+  {
+   "_id": "EHq5qjNptKX1se2P",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +20</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 20,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +20"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1TYJh25BMckIZayN.EHq5qjNptKX1se2P"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Avatar de Shub-Niggurath",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!1TYJh25BMckIZayN"
+}

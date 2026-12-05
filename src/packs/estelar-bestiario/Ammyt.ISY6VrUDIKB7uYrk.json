@@ -1,0 +1,107 @@
+{
+ "_id": "ISY6VrUDIKB7uYrk",
+ "name": "Ammyt",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 30,
+   "max": 30
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18",
+  "saves": {
+   "veneno": 4,
+   "aparatos": 4,
+   "radiacion": 5,
+   "aliento": 4,
+   "psionica": 7
+  },
+  "saveText": "Aventurero/a Espacial 17",
+  "saveCat": "",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 1d10+2 por mordisco, o 5d6 por nube de vapor<br><b>Habilidades generales:</b> Aguante 3, Escalar 2, Intimidar 3, Nadar 4, Sigilo 2, Supervivencia 3 Habilidades de Clase: Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 3</p><p>También conocidas como amemets o ammuts, estas criaturas se relacionan frecuentemente con el culto a Nyarlathotep, y en concreto como servidores de la Matrona Abotargada, la Máscara de Nyarlatothep a la que adoran los elfo negros. Son monstruos de aspecto terrible, con cabeza de cocodrilo adornada por una espesa cabellera de león, cuerpo moteado de leopardo y patas traseras de hipopótamo. Una vez cada 5 asaltos, esta criatura puede lanzar por su boca una nube de vapor hirviente sulfuroso que causa 5d6 a todos los que se encuentren frente a la criatura a una distancia menor de 5 metros, que se puede evitar con una TS contra arma de aliento. Además, sólo pueden ser dañados por armas de plata o alienígenas+1 o superior.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "eIdSvMJMhdjx8XpE",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10+2",
+    "bonus": 6,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +6"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ISY6VrUDIKB7uYrk.eIdSvMJMhdjx8XpE"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ammyt",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ISY6VrUDIKB7uYrk"
+}

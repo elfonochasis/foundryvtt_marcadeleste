@@ -1,0 +1,30 @@
+{
+ "_id": "GFkTYbp7NWvUkjvo",
+ "name": "Toga de resistencia a poderes psiónicos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>realizada de tejido similar a la piel humana, ésta se lleva por encima de la armadura o la vestimenta normal. Una vez se activa, y durante la siguientes 12 horas, concederá al portador un +4 a sus tiradas de salvación contra poderes psiónicos. Usar aparatos alienígenas: 1d10. Rifle desintegrador tulsan Coste Daño Munición Disparos Peso Distancia Corta Distancia Media Distancia Larga 40.000 Cr. Desintegración o 6d6 Energía (20) 1 6 Kg. 100 m 150 m 300 m</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 50000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GFkTYbp7NWvUkjvo"
+}

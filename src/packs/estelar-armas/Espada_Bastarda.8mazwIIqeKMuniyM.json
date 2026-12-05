@@ -1,0 +1,37 @@
+{
+ "_id": "8mazwIIqeKMuniyM",
+ "name": "Espada Bastarda",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma marcial cuerpo a cuerpo</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 20.0,
+  "damage": "2d4",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma marcial cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8mazwIIqeKMuniyM"
+}

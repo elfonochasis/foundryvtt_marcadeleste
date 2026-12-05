@@ -1,0 +1,34 @@
+{
+ "_id": "Ns3W8XMSl5am4qxU",
+ "name": "Forma Astral",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico se vuelve intangible (con todo el equipo que pueda transportar, pero nunca llevando a otro ser vivo) y puede moverse en cualquier dirección con un rango de movimiento igual a 5 x NPP metros. Mientras tiene forma astral no necesita respirar, pero no puede interactuar con el mundo normal (aunque puede verlo y escuchar lo que suceda), y nada puede interactuar con el (aunque también puede ser visto y oído). En forma astral el daño mental afecta igualmente, pero es el único tipo de daño que lo hace. Las reglas de carga se aplican como si estuviese andando.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "5 x NPP minutos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ns3W8XMSl5am4qxU"
+}

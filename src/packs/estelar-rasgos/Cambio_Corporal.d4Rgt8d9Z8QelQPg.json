@@ -1,0 +1,32 @@
+{
+ "_id": "d4Rgt8d9Z8QelQPg",
+ "name": "Cambio Corporal",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado tiene una parte de su cuerpo alterada de manera estética. Esta mutación no tiene ningún efecto a nivel de reglas, es algo meramente estético, pero por lo general serán mutaciones difíciles de ocultar. Para saber exactamente el cambio corporal, deberemos tirar 2d10 en la siguiente tabla: 2d10 Cambio Corporal 2 Antenas 3 Cráneo con protuberancias óseas 4 Sin pelo en todo el cuerpo 5 Cresta correosa por toda la espalda 6 6 dedos en cada mano y pie 7 Lengua viperina 8 4 dedos en una mano y 6 dedos en la otra 9 Rasgos faciales cambiados de lugar Cabeza incrustada en el pecho o barriga (¡Kuato!)<br>Color de piel extraño Color de pelo extraño Todo el cuerpo cubierto de pelo Escamas en vez de piel Todo el cuerpo cubierto de plumas Un tercer ojo Piel trasparente Alas vestigiales Pies y manos palmeados A elección del Narrador</p>",
+  "source": "Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!d4Rgt8d9Z8QelQPg"
+}

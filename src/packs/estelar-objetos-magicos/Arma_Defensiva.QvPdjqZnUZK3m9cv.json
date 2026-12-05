@@ -1,0 +1,30 @@
+{
+ "_id": "QvPdjqZnUZK3m9cv",
+ "name": "Arma: Defensiva",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>solo se puede aplicar a armas cuerpo a cuerpo, y un arma con esta característica concede un bonificador de +2 a la CA del portador.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 40000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QvPdjqZnUZK3m9cv"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "Y3jNv8gtHegZcgWm",
+ "name": "Arma: Alcance Mejorado",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>este efecto solo se puede aplicar a armas a distancia ligeras, y añade 10 metros a cada una de las tres distancias.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Y3jNv8gtHegZcgWm"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "a1mwfFFhpXOWtJpY",
+ "name": "Pistola de Agujas (Flechette)",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia ligera. Munición: Proyectiles (10). Disparos: 1/5</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 5000.0,
+  "damage": "1d4+2",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "50 m / 100 m / 150 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia ligera. Munición: Proyectiles (10). Disparos: 1/5"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!a1mwfFFhpXOWtJpY"
+}

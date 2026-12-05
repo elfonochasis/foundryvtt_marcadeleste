@@ -1,0 +1,30 @@
+{
+ "_id": "Ez6cVN9rh4L8SXPg",
+ "name": "Máscara de Comprender Lenguajes",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Cualquier criatura que se ponga esta máscara será capaz de hablar y escribir cualquier idioma y de leer cualquier tipo de escritura con una probabilidad del 100% de éxito, siempre que active correctamente la máscara. Cada activación dura 24h. Usar aparatos alienígenas: 1d6</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 5000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ez6cVN9rh4L8SXPg"
+}

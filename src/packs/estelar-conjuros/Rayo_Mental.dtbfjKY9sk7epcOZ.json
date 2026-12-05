@@ -1,0 +1,34 @@
+{
+ "_id": "dtbfjKY9sk7epcOZ",
+ "name": "Rayo Mental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede lanzar un rayo de energía mental concentrada sobre un objetivo causando 1d6 puntos de daño mental por cada nivel de poder psiónico (NPP) con el que se lance el poder. El objetivo del rayo mental puede hacer una TS contra psiónica, y si la supera sufrirá la mitad del daño. El poder psiónico Escudo Mental protege de esta clase de ataques, ver la descripción del mismo.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP metros",
+  "duration": "",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dtbfjKY9sk7epcOZ"
+}

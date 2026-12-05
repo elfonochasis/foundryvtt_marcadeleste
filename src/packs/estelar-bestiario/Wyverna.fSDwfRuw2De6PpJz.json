@@ -1,0 +1,107 @@
+{
+ "_id": "fSDwfRuw2De6PpJz",
+ "name": "Wyverna",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 2,
+  "movementText": "2, 12 Volando (tanto por planetas como espacio)",
+  "saves": {
+   "veneno": 10,
+   "aparatos": 11,
+   "radiacion": 12,
+   "aliento": 13,
+   "psionica": 14
+  },
+  "saveText": "Aventurero/a Espacial 4",
+  "saveCat": "",
+  "morale": 7,
+  "treasure": "1.100 Cr",
+  "alignment": "",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 1d10 y veneno<br><b>Habilidades generales:</b> Aguante 3, Percepción 3 y Sigilo 3</p><p>Las wyvernas son enormes criaturas similares a grandes lagartos. Se desconoce su mundo de origen, ya que tienen la capacidad de volar por el espacio, lo que hace que muchos piensen que están relacionados con los dragones espaciales. Se desplazan sobre sus dos patas traseras y presentan dos enormes alas. Las wyvernas son carnívoros que necesitan grandes cantidades de alimento para saciar su voraz apetito. No dudan en atacar cuando detectan una posible presa cercana, y además poseen un poderoso veneno que pueden inocular al golpear con su cola. Cualquier criatura afectada por este veneno, deberá realizar una tirada de salvación contra veneno o morirá en 1d6 asaltos.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "4TEBzclgysULXcnZ",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!fSDwfRuw2De6PpJz.4TEBzclgysULXcnZ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Wyverna",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!fSDwfRuw2De6PpJz"
+}

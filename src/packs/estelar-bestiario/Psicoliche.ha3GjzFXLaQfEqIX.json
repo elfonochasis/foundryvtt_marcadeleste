@@ -1,0 +1,107 @@
+{
+ "_id": "ha3GjzFXLaQfEqIX",
+ "name": "Psicoliche",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 19,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 30,
+  "movementText": "30",
+  "saves": {
+   "veneno": 6,
+   "aparatos": 4,
+   "radiacion": 5,
+   "aliento": 7,
+   "psionica": 4
+  },
+  "saveText": "Psíquico 14",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "80.000 mo (+15.000 mo por nivel superior al 20)",
+  "alignment": "",
+  "xp": 0,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d10<br><b>Habilidades generales:</b> Aguante 3, Averiguar Intenciones 3, Intimidar 3, Percepción 3, Persuasión 3 y Sigilo 2 Habilidades de Clase: Ciencia 5, Delito 3, Medicina 5 y Usar Aparatos Alienígenas 5</p><p>Un psicoliche es un poderoso psíquico que ha conseguido burlar la muerte por medio de artificios psiónicos y así como una mezcla de biogeles tan experimentales como ilegales. A pesar de todo, su cuerpo sigue envejeciendo y su aspecto suele ser el de un decrépito cadáver anciano. Todos los psicoliches deben ser al menos psíquicos de nivel 14 o superior para conseguir tener el nivel de conocimientos que le permitan llevar a buen término su transformación, y deben tener como mínimo un PSI de 18 o más (con las deformaciones correspondientes). Esto les permite progresar, como se muestra en la tabla inferior, hasta alcanzar niveles de conocimiento muy elevados. Sólo la presencia de un psicoliche provoca miedo a todos aquellos aventureros cuyo nivel sea 5 o inferior (sin posibilidad de tirada de salvación). El resto debe superar una tirada de salvación contra psíónica o quedarán petrificados durante 1d10 días por el terror de enfrentarse a una criatura de estas características. Como el resto de muertos vivientes, los psicoliches son inmunes a muchos poderes psíquicos, y además sólo se les puede causar daño por medio de armas alienígenas. En sus muchos años de estudios, la mayoría de los psicoliches son capaces de poseer, e incluso fabricar, objetos alienígenas con los que protegerse. Siempre llevan en su poder al menos 1d4+1 de estos artefactos. El Narrador tiene libertad en la selección de los mismos. Además debe seleccionar con cuidado las trampas y otros artilugios con los que los psicoliches salvaguardan sus fortalezas y tesoros. Los psicoliches comandan a todo un séquito de criaturas muertas vivientes, muchas veces fruto de los experimentos que le han proporcionado la inmortalidad. Por medio de la concentración, el liche invoca a las fuerzas oscuras y transcurridos 1d100 turnos se materializa el tipo de criatura deseada. Esta habilidad sólo está limitada a un espécimen de criatura convocada cada vez. Para determinar aleatoriamente el tipo de muerto viviente que convoca el psicoliche, lanza un 1d20 y selecciona lo aparecido de la siguiente tabla: Tirada Criatura 1-5 Esqueleto (1d20) 6-9 Zombie (1d20) 10-12 Necrófago (1d10) 13-15 Sombra (1d10) 16-17 Momia (1d4) Fantasma (1d4) Vampiro (1d6) Ojo Tirano no muerto Los psicoliches han perfeccionado la manera definitiva de no ser destruidos. En secreto descargan toda su fuerza vital en un artefacto de biogel, llamado filacteria, que puede ser desde un medallón, hasta una piedra preciosa o cualquier objeto que almacene el espíritu del psicoliche. En caso de que éste muera, su alma regresa a la filacteria y el psicoliche vuelve a materializarse transcurridos 1d100 días. La única manera de acabar definitivamente con un psicoliche es encontrando y destruyendo su filacteria. Por ese motivo, los psicoliches nunca guardan su filacteria en el mismo lugar donde habitan, sino que la ocultan lejos, en lugares secretos y bien protegidos. En la siguiente tabla se muestran unos ejemplos de psicoliches en base a su nivel de experiencia. Incluimos también los poderes conocidos (con un PSI de 18), así como los puntos de poder. Nivel DG Valor PX Poderes Conocidos Puntos de Poder 9d6 + 6 9.000 9d6 + 7 10.000 9d6 + 8 11.000 9d6 + 9 12.000 9d6 + 10 13.000 9d6 + 11 14.000 9d6 + 12 15.000 9d6 + 13 16.000 9d6 + 14 17.000 9d6 + 15 18.000 9d6 + 16 19.000 9d6 + 17 20.000 9d6 + 18 21.000 9d6 + 19 22.000 9d6 + 20 23.000 9d6 + 21 24.000</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "zNFh5eDPf5FEVrat",
+   "name": "Toque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +15</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 15,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +15"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ha3GjzFXLaQfEqIX.zNFh5eDPf5FEVrat"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Psicoliche",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ha3GjzFXLaQfEqIX"
+}

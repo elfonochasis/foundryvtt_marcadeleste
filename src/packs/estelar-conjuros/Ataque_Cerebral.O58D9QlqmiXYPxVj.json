@@ -1,0 +1,34 @@
+{
+ "_id": "O58D9QlqmiXYPxVj",
+ "name": "Ataque Cerebral",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede consumir la mente de su víctima, para lo que debe tocar la cabeza de la misma. Para usar el poder debe realizar un ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos), a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque. Si el objetivo lleva cualquier clase de casco, el poder fallará directamente. Si el ataque tiene éxito la víctima sufrirá una pérdida de INT o SAB (escogido por la víctima) igual al NPP con el que se lance el poder, y éste obtendrá 50 PX por cada punto de INT o SAB que haya consumido (para representar el conocimiento que ha asimilado de su víctima). La víctima puede hacer una TS contra psiónica para recuperarse de la pérdida de características en una cantidad de horas igual al NPP con el que se lance el poder, pero si falla dicha TS, la pérdida será permanente.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Toque (debe tocar el cerebro, un casco protege efectivamente de este poder)",
+  "duration": "Permanente o 1 x NPP horas.",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!O58D9QlqmiXYPxVj"
+}

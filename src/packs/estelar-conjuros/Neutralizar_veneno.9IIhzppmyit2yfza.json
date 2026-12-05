@@ -1,0 +1,34 @@
+{
+ "_id": "9IIhzppmyit2yfza",
+ "name": "Neutralizar veneno",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Cuando el médico lanza este biogel sobre una criatura envenenada consigue que ésta se vuelva inmune al veneno que le afecta durante tantos días como nivel tenga el médico. Adicionalmente, repara los efectos que el veneno pudiera haberle causado (daño incluido). Si un personaje ha muerto debido al efecto de un veneno, este biogel puede traerlo a la vida si no han transcurrido más de 10 asaltos desde su muerte.</p>",
+  "level": 2,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9IIhzppmyit2yfza"
+}

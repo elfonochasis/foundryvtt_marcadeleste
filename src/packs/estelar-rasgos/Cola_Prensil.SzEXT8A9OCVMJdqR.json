@@ -1,0 +1,32 @@
+{
+ "_id": "SzEXT8A9OCVMJdqR",
+ "name": "Cola Prensil",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante tiene una cola prensil, con la que puede atacar y coger cosas como si fuese una mano más. Si ataca con ella causa un daño de 1d4 +NMut.</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SzEXT8A9OCVMJdqR"
+}

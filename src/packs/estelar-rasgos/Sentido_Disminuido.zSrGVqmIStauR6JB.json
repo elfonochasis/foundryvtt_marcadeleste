@@ -1,0 +1,32 @@
+{
+ "_id": "zSrGVqmIStauR6JB",
+ "name": "Sentido Disminuido",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado tiene una mutación que le afecta a uno de sus sentidos. Para saber exactamente cual es el sentido afectado deberemos usar la tabla a continuación, lanzando 1d6: 1d6 Sentido Disminuido 1 Vista: El mutado no distingue los colores, lo ve todo en blanco y negro, pero además no puede ver nada que tenga un Rango de Movimiento igual o superior a 30 + (5x NMut).<br>2 Oído: El mutado es completamente incapaz de escuchar cualquier ruido que se produzca a más de 30 + (5x NMut) metros de el.<br>3 Tacto: el mutado no tiene sentido del tacto, ni siente las heridas (aunque estas le causan daño igualmente).<br>4 Olfato: El mutado es incapaz de oler cualquier olor que se encuentre a más de 30 + (5x NMut) metro de el.<br>5 Gusto: El mutado es incapaz de distinguir sabores, y jamás sabrá por gusto si lo que ha tomado es un veneno.<br>6 El jugador escoge escoge el sentido que tiene disminuido</p>",
+  "source": "Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zSrGVqmIStauR6JB"
+}

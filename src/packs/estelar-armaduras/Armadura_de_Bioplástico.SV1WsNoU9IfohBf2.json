@@ -1,0 +1,34 @@
+{
+ "_id": "SV1WsNoU9IfohBf2",
+ "name": "Armadura de Bioplástico",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Armadura pesadas. No se suma el bono de DES a la CA.</p>",
+  "quantity": 1,
+  "weight": 25.0,
+  "ve": 0,
+  "cost": 3500.0,
+  "acBonus": 8,
+  "maxDex": 0,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Cantante de Rock, Científico/Técnico, Explorador Estelar, Macarra Espacial, Mutante, Piloto, Pirata Espacial, Psíquico, Robot",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SV1WsNoU9IfohBf2"
+}

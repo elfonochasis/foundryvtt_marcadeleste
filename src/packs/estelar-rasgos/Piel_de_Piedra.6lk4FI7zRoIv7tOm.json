@@ -1,0 +1,32 @@
+{
+ "_id": "6lk4FI7zRoIv7tOm",
+ "name": "Piel de Piedra",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado o mutante tiene la piel de piedra de tal forma que su CA aumenta permanentemente en una cantidad igual a su nivel de mutación (NMut), pero el personaje no puede llevar ninguna clase de armadura.</p>",
+  "source": "Mutación y Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6lk4FI7zRoIv7tOm"
+}

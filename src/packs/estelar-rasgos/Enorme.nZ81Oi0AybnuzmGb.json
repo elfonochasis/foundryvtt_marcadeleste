@@ -1,0 +1,32 @@
+{
+ "_id": "nZ81Oi0AybnuzmGb",
+ "name": "Enorme",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante ve aumentada su característica de Fuerza en un valor igual a la mitad de su nivel de mutación (NMut)<br>redondeando hacia abajo. Todas las piezas de equipo le costarán un 20% más.</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nZ81Oi0AybnuzmGb"
+}

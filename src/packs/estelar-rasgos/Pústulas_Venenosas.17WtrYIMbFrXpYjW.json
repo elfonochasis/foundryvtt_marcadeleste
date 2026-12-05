@@ -1,0 +1,32 @@
+{
+ "_id": "17WtrYIMbFrXpYjW",
+ "name": "Pústulas Venenosas",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado tiene la piel recubierta de pústulas de desagradable apariencia y que tienen un extraño efecto abrasivo al entrar en contacto con otras pieles (no la del propio mutado). Todo el que toque al mutado tendrá que hacer una TS contra venenos o sufrir un 1d4 de daño por nivel de mutación debido al efecto abrasivo de las pústulas venenosas que recubren al mutado. Los ataques de toque del mutado tienen ese efecto adicional aparte de otros efectos que puedan tener (positivos o negativos). Además perderá tantos puntos de la característica Carisma como su nivel de mutación (NMut).</p>",
+  "source": "Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!17WtrYIMbFrXpYjW"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "TxXO8lBNBSKY4Xys",
+ "name": "Empujón Mental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede proyectar una onda de energía mental afectando a todos los enemigos que se encuentre en un área de tantos metros de radio como el NPP con el que se lanza el poder, causando 1d4 puntos de daño mental por nivel de poder psiónico (NPP) con el que se lanza el poder a todos los enemigos que estén dentro del área. Los objetivos del empujón mental puede hacer una TS contra psiónica, y si la superan sufrirán sólo la mitad del daño. El poder psiónico Escudo Mental protege de esta clase de ataques, ver la descripción del mismo.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP metros",
+  "duration": "",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TxXO8lBNBSKY4Xys"
+}

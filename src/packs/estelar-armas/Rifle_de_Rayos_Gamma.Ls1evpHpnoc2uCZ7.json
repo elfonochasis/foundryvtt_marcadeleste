@@ -1,0 +1,37 @@
+{
+ "_id": "Ls1evpHpnoc2uCZ7",
+ "name": "Rifle de Rayos Gamma",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Energía (100)</p>",
+  "quantity": 1,
+  "weight": 5.5,
+  "ve": 0,
+  "cost": 25000.0,
+  "damage": "5d6 (radiación)",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "100 m / 150 m / 200 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Energía (100)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ls1evpHpnoc2uCZ7"
+}

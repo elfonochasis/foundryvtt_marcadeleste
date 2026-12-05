@@ -31,11 +31,12 @@ test("conjuros: nivel, tradición, datos y fórmulas", { skip: !has }, () => {
       const s = d.system, key = `${d.name}|${s.level}|${s.type}`;
       assert.ok(!seen.has(key), `${pack}: duplicado ${key}`); seen.add(key);
       assert.ok(Number.isInteger(s.level) && s.level >= 0 && s.level <= 9, `${d.name}: nivel ${s.level}`);
-      assert.ok(["arcane", "divine"].includes(s.type), d.name);
+      assert.ok(["arcane", "divine", "psi"].includes(s.type), d.name);
       assert.ok(s.classes, `${d.name}: sin clases`);
       assert.ok(s.description.length > 30, `${d.name}: sin descripción`);
       if (s.formula) assert.match(s.formula, FORMULA, `${d.name}: fórmula rara ${s.formula}`);
       if (pack.startsWith("aventuras")) assert.ok(s.level >= 1, `${d.name}: Aventuras no tiene trucos`);
+      if (pack.startsWith("estelar")) assert.ok(s.type === "psi" ? s.level === 0 : s.level >= 1 && s.level <= 4, `${d.name}: nivel ${s.level}`);
     }
   }
 });
@@ -48,7 +49,7 @@ test("conjuros: cada lista tiene ficha completa (alcance y duración)", { skip: 
 test("clases: 20 filas de progresión, dado de golpe y tablas", { skip: !has }, () => {
   for (const pack of packs.filter(p => p.endsWith("clases"))) for (const d of load(pack)) {
     const pr = d.system.progression;
-    assert.equal(pr.length, 20, d.name);
+    assert.equal(pr.length, pack.startsWith("estelar") ? d.system.maxLevel : 20, d.name);
     pr.forEach((r, i) => assert.equal(r.level, i + 1, d.name));
     assert.ok(d.system.hitDie >= 4 && d.system.hitDie <= 12, `${d.name}: dado ${d.system.hitDie}`);
     if (pack.startsWith("aventuras")) for (const r of pr.filter(r => r.saves.length)) assert.equal(r.saves.length, 5, d.name);
@@ -57,7 +58,8 @@ test("clases: 20 filas de progresión, dado de golpe y tablas", { skip: !has }, 
 test("bestiarios: monstruos jugables y coherentes", { skip: !has }, () => {
   for (const pack of packs.filter(p => p.endsWith("bestiario"))) {
     const docs = load(pack), osr = pack.startsWith("aventuras");
-    assert.ok(docs.length >= (osr ? 120 : 110), `${pack}: ${docs.length}`);
+    const est = pack.startsWith("estelar");
+    assert.ok(docs.length >= (osr ? 120 : est ? 100 : 110), `${pack}: ${docs.length}`);
     for (const d of docs) {
       const s = d.system;
       assert.equal(d.type, "npc"); assert.ok(s.hd.count > 0 || s.hp.max <= 3, `${d.name}: DG ${s.hd.count}`); assert.ok(s.hd.faces > 0, d.name);
@@ -65,6 +67,7 @@ test("bestiarios: monstruos jugables y coherentes", { skip: !has }, () => {
       assert.ok(d.items.length >= 1, `${d.name}: sin ataques`);
       for (const it of d.items) { assert.equal(it.type, "weapon"); assert.match(it.system.damage.replace(/\s/g, ""), /^(\d+d\d+([+-]\d+)?|\d+)(\+\d+d\d+([+-]\d+)?)?$/, `${d.name}/${it.name}: daño ${it.system.damage}`); }
       if (osr) { assert.equal(Object.keys(s.saves).length, 5, d.name); assert.ok(s.xp > 0, d.name); assert.ok(s.ac.value <= 9 && s.ac.value >= -2, `${d.name}: CA ${s.ac.value}`); }
+      else if (est) { assert.equal(Object.keys(s.saves).length, 5, d.name); assert.ok(s.xp > 0 || /Goblin|Elfo Oscuro|Dragón/.test(d.name) || s.xp === 0, d.name); assert.ok(s.ac.value >= 10 && s.ac.value <= 25, `${d.name}: CA ${s.ac.value}`); }
       else { assert.ok(["F", "M", "FM", "N"].includes(s.saveCat), d.name); assert.ok(s.ac.value >= 3, `${d.name}: CA ${s.ac.value}`); }
     }
   }

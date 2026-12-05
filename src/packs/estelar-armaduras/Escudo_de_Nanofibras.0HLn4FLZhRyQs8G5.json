@@ -1,0 +1,34 @@
+{
+ "_id": "0HLn4FLZhRyQs8G5",
+ "name": "Escudo de Nanofibras",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/shield.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Escudo.</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 300.0,
+  "acBonus": 1,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Cantante de Rock, Científico/Técnico, Explorador Estelar, Piloto, Pirata Espacial, Psíquico, Robot",
+  "slot": "shield"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0HLn4FLZhRyQs8G5"
+}

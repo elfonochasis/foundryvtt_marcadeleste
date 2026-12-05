@@ -1,0 +1,107 @@
+{
+ "_id": "7FrH4TwJOljEDlp4",
+ "name": "Elfo Oscuro Científico",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 24,
+   "max": 24
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10",
+  "saves": {
+   "veneno": 14,
+   "aparatos": 13,
+   "radiacion": 16,
+   "aliento": 15,
+   "psionica": 14
+  },
+  "saveText": "Científico/Técnico 4",
+  "saveCat": "",
+  "morale": 6,
+  "treasure": "1.100 Cr.",
+  "alignment": "",
+  "xp": 80,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Elfos Oscuros",
+  "special": "<p><b>Daño:</b> Armas Simples y/o a Distancia Pesadas<br><b>Habilidades generales:</b> Percepción 3<br><b>Habilidades de clase:</b> Ciencia 2, Medicina 3, Reparar 2, Usar Aparatos Alienígenas 3,</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 152"
+ },
+ "items": [
+  {
+   "_id": "CSia8erF1LsashZs",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7FrH4TwJOljEDlp4.CSia8erF1LsashZs"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Elfo Oscuro Científico",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!7FrH4TwJOljEDlp4"
+}

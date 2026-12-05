@@ -1,0 +1,30 @@
+{
+ "_id": "dKh2vH3lBi5NkeSR",
+ "name": "Joya del Escudo Psíquico",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>esta joya inmuniza al usuario de los efectos de cualquier poder psiónico o mutante que intente penetrar en su mente.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 80000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dKh2vH3lBi5NkeSR"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "KOwqrtRI9oLJK0bW",
+ "name": "Arma Psiónica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede crear un arma hecha de energía psíquica que hace 1d6 +NPP de daño mental. El arma puede tener cualquier apariencia, aunque no tiene efectos adicionales por ello. El poder psiónico Escudo Mental protege de esta clase de ataques, ver la descripción del mismo.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "10 x NPP asaltos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KOwqrtRI9oLJK0bW"
+}

@@ -1,0 +1,181 @@
+{
+ "_id": "W8DqjNZ148JpzHjr",
+ "name": "Espumarios",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 15,
+   "max": 15
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6, 15 nadando",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 3",
+  "saveCat": "",
+  "morale": 7,
+  "treasure": "ninguno",
+  "alignment": "",
+  "xp": 35,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d8 el mordisco, 1d8 las garras delanteras y 1d6 las garras traseras<br><b>Habilidades generales:</b> Aguante 2, Nadar 4, Percepción 2 y Sigilo 2</p><p>Los espumarios son una raza creada por los aboleth utilizando humanoides para servir como bestias de carga y guardaespaldas. Los espumarios no se parecen en nada a la criatura original de la que provienen. Tienen una cola muy similar a la de los aboleth y 4 extremidades muy poderosas, cada una de ellas termina en una garra retráctil provista de membrana, con dos dedos y un pulgar oponible. Su cuerpo está cubierto con una membrana transparente y legamosa de color gris verdoso. Aunque no tienen orejas, no son sordos, fuera del agua escuchan como un humano normal, pero en el agua pueden oír el doble de bien que un humano en el aire. Sus ojos son muy similares a los de un aboleth - con un tono entre púrpura y rojo - pero más esféricos. Habiendo sido creados para funcionar también bajo tierra, los espumarios tienen infravisión hasta 18 metros. En combate son muy peligrosos, pudiendo atacar hasta a 3 oponentes a la vez (aunque habitualmente eligen sólo uno). A todos los efectos su fuerza (FUE) es de 18, siendo las hembras ligeramente más poderosas que los machos. El agua es su elemento natural, y cuando están en ella pueden atacar con su mordisco y sus cuatro garras. En tierra sus cuerpos se mueven con torpeza, por lo que sufren un penalizador de -2 a las tiradas de ataque. Mientras haya un aboleth presente, lucharán hasta ser destruidos o se les ordene retirarse. Pues no solo les siguen ciegamente, sino es que sus mentes están acostumbradas al control mental, por ello no hacen tiradas de salvación contra el poder de Falsa Amistad de los aboleth, y tienen un -4 a su TS si lo lanza alguien que no es un aboleth. Son el resultado de milenios de experimentación, por lo que pueden variar en aptitudes y aspecto visual. El perfil presentado aquí muestra al espécimen típico, pero el Narrador puede crear sus propias variaciones. Arañas Las arañas aguardan pacientes tejiendo redes con las que atrapar a sus víctimas, y se pueden encontrar en muchos planetas de la Marca Estelar, en algunos casos transportadas ahí por los humanos, en otros casos como monstruos alienígenas similares a las arañas comunes. La mayoría de ellas son venenosas y su picadura puede ser letal. No les agrada el fuego ni la luz intensa. Aranea Las araneas son una raza inteligente de criaturas alienígenas similares a las arañas. Se dice que el origen de estas criaturas es una especie humanoide que fue mutada por un arcaico, pero no se puede demostrar. Sea como fuere, estas criaturas son duchas en el uso de la psiónica y pueden lanzar conjuros y avanzar niveles como un mago con PSI 16. Cerca de su cabeza, disponen de dos apéndices dispuestos con dedos similares a los de un humano, que les sirven para manipular objetos tal cual haría un humano. El mordisco de estas criaturas es muy venenoso, y puede resultar letal si se falla la tirada de salvación. También pueden segregar seda para fabricar sus propias telas de araña. Araña astral La araña astral es un peligroso adversario, nativo del plano astral, aunque es en el plano material donde cazan a sus presas. Su anatomía es la de una araña, de color negro brillante cuando se materializa en el plano material, aunque aparecen como transparente cristal en su plano natal. Su envergadura puede sobrepasar los 2,5 metros y su ataque puede inocular un veneno mortal, caso de no superar la tirada de salvación. Esta araña pueden entrar en fase, aparecer y desaparecer a voluntad, acechando a sus víctimas sin ser percibidas. Son depredadores inteligentes e implacables. Las arañas astrales son inmunes a los ataque basados en frío y electricidad. Araña Camaleón Este tipo de araña suelen medir aproximadamente 1 metro de longitud y tiene la habilidad de mimetizarse con el entorno como si fuera un camaleón, de tal forma que es muy difícil de detectar (Sigilo 5). Su táctica favorita consiste en colgarse del techo, o las paredes, y saltar sobre su presa. Después del primer ataque de la araña, su presencia queda delatada durante el resto del combate. La víctima de su picadura debe superar una tirada de salvación contra veneno o sufrir 1d8 adicional durante los siguiente 1d4 asaltos. Araña de las arenas La araña de las arenas es un depredador muy agresivo que puede encontrarse en desiertos, ruinas antiguas, pirámides, tumbas hipogeas y lugares similares en ambientes cálidos y arenosos. Su pelo es de color ocre claro, para mimetizarse con el entorno, y su picadura venenosa es mortal de necesidad, caso de no superarse la tirada de salvación contra venenos. Estas arañas no fabrican telas, en su caso construyen guaridas bajo la arena, perfectamente ocultas, desde las que pueden surgir sorpresivamente para atacar a sus presas. Arañas Aranea Araña Astral Araña Camaleón Araña de las Arenas C.A. DG (PV) 3 (15 PV) 6 (30 PV) 2 (10 PV) 2 (10 PV) Rango de Movimiento Ataque Mordisco +3 Mordisco +6 Picadura +2 Mordisco +3 Daño 1d6 + Veneno 1d6 + veneno 1d8 + Veneno 1d6 + Veneno Salvación PS 3 AE 6 AE 1 AE 2 Habilidades Generales Acrobacias 2, Percepción 1, Sigilo 3 Acrobacias 5, Percepción 3, Sigilo 3 Acrobacias 3, Percepción 2, Sigilo 5 Acrobacias 1, Percepción 1, Sigilo 2 Moral 7 8 7 8 Valor de tesoro 500 Cr. 2.000 Cr. 500 Cr. 500 Cr. Valor PX Araña de hielo Estas arañas son criaturas extraordinarias de origen desconocido cuya anatomía está conformada por una especie de hielo viviente (por eso tienen un +2 a Sigilo en la nieve). Son tan grandes, inteligentes e implacables. Las arañas de hielo son inmunes a armas que no sean de origen alienígena. Araña de Leng Las arañas de Leng son monstruosas criaturas arácnidas al servicio de Atlach-Nacha, oriundas de la Meseta de Leng, en las Tierras del Sueño. El cuerpo de una araña de Leng es muy parecido al de sus hermanas terrestres, salvo que sus proporciones son enormes, y pueden llegar a alcanzar el tamaño y altura de un poni o caballo pequeño. Además destaca el característico color violáceo de su piel, cubierta de un denso pelaje negruzco. Algunas de estas extraordinarias criaturas han sido capaces de viajes desde las Tierras del Sueño hasta el plano material a través del plano astral o los llamados túneles oníricos (desde donde se canalizan sueños y pesadillas desde las Tierras del Sueño a la realidad material de la Galaxia), apareciendo en diversos planetas. Viuda Negra Esta araña puede llegar a alcanzar los 2 metros de altura y tiene una marca roja en forma de reloj de arena en el vientre. Cuando atrapa a una presa en su red, hay que gastar un turno completo y superar una TS contra aparatos alienígenas para Arañas Araña del Hielo Araña de Leng Viuda Negra Tarántula C.A. DG 7 (35 PV) 8 (45 PV) 3 (15 PV) 4 (20 PV) Rango de Movimiento 6, 12 Telaraña Ataque 2 Golpes +7 Mordisco +7 Picadura +3 Picadura +4 Daño 1d10 Frío / 1d10 Frío 1d12 + Veneno 2d6 + Veneno 1d8 + Veneno Salvación AE 7 PS 5 AE 1 AE 1 Habilidades Generales Aguante 5, Percepción 3, Sigilo 1 (+2 nieve) Acrobacias 5, Percepción 4, Sigilo 5 Acrobacias 3, Percepción 2, Sigilo 5 Acrobacias 2, Percepción 1, Sigilo 3 Moral 8 8 Valor de tesoro 2.500 3.000 Cr. 800 Cr. 1.100 Cr. Valor PX 1.350 1500 poder liberarse. Una víctima de la picadura de una araña viuda negra, debe superar una tirada de salvación contra veneno o morirá en un turno. Tarántula Espacial La tarántula espacial puede alcanzar los 2 metros de altura, lo que la convierte en una peligrosa criatura. Su naturaleza es claramente mutante y su picadura no mata, en lugar de ello, las víctimas que reciban su veneno caerán presa de unos terribles espasmos musculares, incapacitándolos de inmediato, aparte de contabilizar su daño como si fuese radiactivo. El efecto inmovilizador de la picadura dura de 2d6 asaltos y no incapacita por completo a la acción, sino que proporciona un penalizador -4 en sus tiradas de ataque. Al tiempo que quienes ataquen a los individuos ralentizados o parcialmente inmovilizados obtendrán +4 en sus tiradas de ataque. Arcaicos Absolutos Los Arcaicos Absolutos (conocidos también como Arcaicos Mayores) son criaturas anteriores incluso al tiempo, tan antiguos como la estrella más vetusta, ancianos cuando el Universo era joven, que habitan más allá de toda lógica, inabarcables para la razón, inaprensibles e incomprensibles, por encima de la moral y la ética que encadena a los humanos y toda raza alienígena, poseedores de un poder inmenso, empero sumidos en un letargo atemporal cuya finalidad nos es ignota.... Todo esto y mucho más son los Arcaicos, criaturas que son y han sido, desgajadas de la misma esencia sideral que forjó el cosmos. Migajas monstruosas que aguardan en las encrucijadas del tiempo, en la oscuridad, en los confines galácticos, en la ruinas extrañas de otrora, en los meandros de la locura estelar, en las horas perdidas y los angostos sumideros temporales de los agujeros negros, en el polvo cósmico, en enigmas y criptogramas, en los ciclópeos templos alienígenas, en los profundidades abisales, en la oscuridad total de sistemas solares cuyas estrellas murieron hace eones. Muchos son los que consideran a los Arcaicos anteriores incluso a esta realidad, como supervivientes de la destrucción del anterior Universo, y es por ello que odian con denuedo todo lo que está vivo ahora. Hay quien dice que fueron los primeros en nacer cuando el Universo fue creado, hijos primigenios de la mutación. Otros simplemente piensan que son las fuerzas primordiales configuradas, metáforas personificadas capaces de alterar el cosmos con su mera presencia. Sea como fuere, el Universo no es más que una prisión para los Arcaicos, un destino que comparten con todas las demás razas del cosmos, para nuestra desgracia. Algunos de los Arcaicos están cautivos en esta realidad, y otros simplemente permanecen aletargados, sumidos en una especie de entasis de energía primordial (Psicoesfera), aguardando pacientemente a que las estrellas se alineen para desvelarse ante todos. A continuación incluimos las descripciones, e incluso, en algunos casos, las características de juego de los Arcaicos. Cada descripción contiene también una lista de Arcaicos Menores relacionados, que son los que podremos encontrar descritos en la sección Arcaicos Menores. Es importante resaltar que todo el daño producido por un ataque de un Arcaico se considera daño por radiación. Azathoth Nota: Azathoth no posee características establecidas dada su particular naturaleza. Más que un ser, Azathoth es un concepto: el caos puro. Es la negrura ultramundana del firmamento nocturno en la más oscura y fría noche. Azathoth es el caos cósmico de mil estrellas danzando en espiral, del vacío, de la pérdida, la desesperanza y la desdicha eternas, la incertidumbre de lo que está por venir, de lo absurdo, de la locura y el cruel y caprichoso azar... estúpido en ocasiones. Azathoth es un Arcaico Absoluto, cuya presencia física es inabarcable, inaprensible para la razón de los todas las criaturas que son y han sido. Se dice que en el centro de la Nebulosa de Almeron, en la Marca Estelar, existe un lugar conocido como la Estrella Negra. La Estrella Negra no es sólo un sol que baña el interior de la nebulosa con su radiactiva luz negra, sino que es un portal que lleva ante el propio Azathoth, en el centro de la propia galaxia de la Marca Estelar, haciendo que toda la realidad gire a su alrededor bailando su mismo baile estúpido. Lo que le pasa a quienes atraviesan ese portal es algo que es mejor no saber. Arcaicos Menores: Azatoth no tiene Arcaicos Menores que le sirvan directamente, pero cada vez que un Arcaico Menor expande el caos y la mutación le sirve indirectamente. Cthulhu El Gran Cthulhu es un ente de fuera de este mundo, anterior al tiempo de los hombres, a las horas y años de evolución natural, alienado del propio devenir existencial, desgajado de la realidad, anclado en una dimensión ignota alimentada por las pesadillas cósmicas. Pero de alguna forma el gran Cthulhu ha conseguido separar pedazos de si mismo y usarlos para crear avatares suyos en aquellos lugares en los que sus siervos habitan. Estos avatares, también conocidos como semillas, adoptan su misma imagen, la de una tenebrosa montaña oscura en movimiento, dotada de alas de dragón y garras demoníacas tan grandes como una casa, que se mueven violentamente sobre su testuz desmedida, dotada de tentáculos y ojos brillantes de un color rojo intenso que miran desde el abismo del tiempo a todo aquel lo suficientemente loco para arrostrar esta implacable entidad atemporal.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "fsa2KR4Tyd4sB2NN",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 3,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +3"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!W8DqjNZ148JpzHjr.fsa2KR4Tyd4sB2NN"
+  },
+  {
+   "_id": "Qe33R4Svj2Ls7sb0",
+   "name": "Garras delanteras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 3,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +3"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!W8DqjNZ148JpzHjr.Qe33R4Svj2Ls7sb0"
+  },
+  {
+   "_id": "ebqFyegQYzALLJta",
+   "name": "Garras traseras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 3,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +3"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!W8DqjNZ148JpzHjr.ebqFyegQYzALLJta"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Espumarios",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!W8DqjNZ148JpzHjr"
+}

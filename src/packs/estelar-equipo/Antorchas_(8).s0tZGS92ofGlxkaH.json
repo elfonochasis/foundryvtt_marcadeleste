@@ -1,0 +1,30 @@
+{
+ "_id": "s0tZGS92ofGlxkaH",
+ "name": "Antorchas (8)",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/torch.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arden 6 turnos (1 hora) e iluminan 10 m en todas direcciones</p>",
+  "quantity": 1,
+  "weight": 4.0,
+  "ve": 0,
+  "cost": 0.3,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!s0tZGS92ofGlxkaH"
+}

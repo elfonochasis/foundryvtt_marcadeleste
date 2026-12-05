@@ -1,0 +1,30 @@
+{
+ "_id": "fJCDNgdZS8osbkpx",
+ "name": "Capa de Protección +1",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Estas capas se pueden presentar de diferentes formas en función de su capacidad de protección, pero son todas de un extraño material sintético que nunca se mancha. Existen diferentes capas que ofrecen bonificadores a la categoría de armadura y a las tiradas de salvación, así una capa +1 incrementa en uno la categoría de armadura y da un +1 a las tiradas de salvación. Existen capas con bonificadores de +1 a +3. Si el aventurero lleva una armadura que no sea ligera sólo le será útil el bonificador a las tiradas de salvación, el bonificador a la CA, solo funciona si el aventurero no lleva armadura o lleva armadura ligera.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 10000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fJCDNgdZS8osbkpx"
+}

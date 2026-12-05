@@ -1,0 +1,34 @@
+{
+ "_id": "SQkwcHwtaX3fcyiB",
+ "name": "Vuelo Psiónico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede volar con un rango de movimiento igual a 5 x NPP metros.<br>Las reglas de carga se aplican como si estuviese andando. Además, el psíquico nunca sufrirá daño por caídas iguales o inferiores a 10 x NPP metros, aunque el poder no esté activado (pero tendrá que descontar PP como si lo hubiese usado, y para ello debe tener PP disponibles).</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "Tantos minutos como el NPP con el que se lance el poder",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SQkwcHwtaX3fcyiB"
+}

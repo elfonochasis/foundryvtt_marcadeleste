@@ -1,0 +1,34 @@
+{
+ "_id": "4RvhDnN0VkGQPCNt",
+ "name": "Rayo Radiactivo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los psíquicos y los mutantes tienen alguna clase de relación, como evidencia este poder. El psíquico puede lanzar un rayo de energía mental que es radiactivo causando 1d4+1 puntos de daño de radiación por cada nivel de poder psiónico (NPP) con el que se lance el poder. El objetivo del rayo radiactivo puede hacer una TS contra radiación, y si la supera sufrirá la mitad del daño.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP metros",
+  "duration": "",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4RvhDnN0VkGQPCNt"
+}

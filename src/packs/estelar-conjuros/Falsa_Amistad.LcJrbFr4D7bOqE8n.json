@@ -1,0 +1,34 @@
+{
+ "_id": "LcJrbFr4D7bOqE8n",
+ "name": "Falsa Amistad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Este poder sólo afecta a criaturas humanoides inteligentes o semi-inteligentes. La víctima de este poder psiónico tiene derecho a realizar una TS contra psiónica. Si logra tener éxito, el poder no causará efecto alguno en su persona.<br>En caso contrario, la víctima creerá que el psíquico es el mejor de sus amigos, tratando, por tanto, de defenderlo ante cualquier amenaza existente.<br>Este poder psiónico no tiene efecto alguno sobre animales, constructos, muertos vivientes o monstruos humanoides de más DG que el nivel del psíquico. El lanzador deberá hablar la lengua del oponente y nunca será obedecida una orden que obligue a la víctima a quitarse su propia vida o llevar a cabo una acción suicida.<br>El poder puede durar meses o incluso años, aunque la víctima tendrá derecho a una TS contra psiónica diaria, semanal o mensual para comprobar si sigue bajo los efectos del poder, dependiendo de su INT, tal como viene reflejado en la siguiente tabla. El efecto de falsa amistad quedará roto de manera inmediata si el psíquico ataca deliberadamente a la víctima, ya sea mediante otro poder o apelando a la fuerza física. La víctima se defenderá de igual modo si es atacado por los aliados del psíquico.<br>Inteligencia Tirada de Salvación 3-8 Mensual 9-12 Semanal 13+ Diaria</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP metros",
+  "duration": "Leer abajo",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LcJrbFr4D7bOqE8n"
+}

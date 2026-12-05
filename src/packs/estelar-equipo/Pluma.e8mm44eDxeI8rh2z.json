@@ -1,0 +1,30 @@
+{
+ "_id": "e8mm44eDxeI8rh2z",
+ "name": "Pluma",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Pluma</p>",
+  "quantity": 1,
+  "weight": 0.0,
+  "ve": 0,
+  "cost": 0.1,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!e8mm44eDxeI8rh2z"
+}

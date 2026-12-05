@@ -1,0 +1,32 @@
+{
+ "_id": "ImgMdfeyhJ9krcCj",
+ "name": "Segundo Cerebro",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante tiene un segundo cerebro. Esta mutación hace que cualquier persona que quiera usar un poder psiónico contra el mutante tiene que gastar una cantidad de puntos de poder adicional para usar su poder igual al nivel de mutación (NMut).</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ImgMdfeyhJ9krcCj"
+}

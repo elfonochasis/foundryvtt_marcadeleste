@@ -1,0 +1,34 @@
+{
+ "_id": "f12XC5lwc9nxE9ZB",
+ "name": "Resistencia al fuego",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El receptor de este biogel queda protegido de los efectos del calor, ya sean de naturaleza convencional o psíquica.<br>De manera adicional, el biogel otorga un bonificador +2 a las tiradas de salvación contra biogeles y ataques basados en el fuego. De igual manera, 1 punto de daño es restado de cada dado de daño producido al receptor en un ataque (aunque cada dado causa 1 punto de daño como mínimo). Por ejemplo, un enemigo con un lanzallamas lanza un chorro ardiente contra uno de nuestros aventureros. Éste realiza la tirada de salvación con los bonificadores y aun así la falla. La llamarada abrasadora del arma supone 6d6 puntos de daño. Al resultado de esta tirada le restaremos un 6 (1 punto por cada dado lanzado).</p>",
+  "level": 1,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!f12XC5lwc9nxE9ZB"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "xdn88X7aMbS8eqPb",
+ "name": "Rifle de Francotirador",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Proyectiles (5)</p>",
+  "quantity": 1,
+  "weight": 7.0,
+  "ve": 0,
+  "cost": 8000.0,
+  "damage": "1d10+1",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "250 m / 600 m / 900 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Proyectiles (5)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xdn88X7aMbS8eqPb"
+}

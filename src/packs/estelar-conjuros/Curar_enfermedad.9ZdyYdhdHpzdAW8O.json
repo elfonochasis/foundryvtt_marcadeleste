@@ -1,0 +1,34 @@
+{
+ "_id": "9ZdyYdhdHpzdAW8O",
+ "name": "Curar enfermedad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/medicine-pills.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El médico puede curar la mayoría de las enfermedades tocando a la criatura afectada. El enfermo se recupera en un plazo de diez días, dependiendo de la gravedad de la enfermedad, aunque siempre notará mejoría de manera inmediata (el Narrador decidirá el tiempo de recuperación).<br>Este biogel es reversible, y puede ser empleado como Contagiar Enfermedad.<br>Al igual que con curar enfermedad, el médico ha de tocar a la víctima, la cual tiene derecho a una tirada de salvación contra venenos y afecciones. La enfermedad infligida puede ser curada por el biogel de curar enfermedad. Si no supera la tirada, el médico decidirá la gravedad de la infección entre leve y grave: Leve: el efecto comienza el asalto posterior al uso del biogel. En ese momento, la criatura comienza a perder 1 punto de Fuerza o Constitución (a elección del médico) por hora hasta que se vea reducida a 2, lo cual llevará al receptor a un estado de máxima debilidad y se encontrará virtualmente impotente.<br>En 1d3 semanas la víctima comenzará a recuperar 1 punto de característica perdido por día de descanso. Grave: el efecto es inmediato para la víctima, la cual no puede recuperar los puntos de vida perdidos de ninguna manera, ni siquiera mediante otros biogeles. Cada semana que la enfermedad no haya sido sanada hace perder a la víctima 2 puntos de Carisma de forma permanente. Una vez que el Carisma llegue a cero puntos, la criatura muere.</p>",
+  "level": 2,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9ZdyYdhdHpzdAW8O"
+}

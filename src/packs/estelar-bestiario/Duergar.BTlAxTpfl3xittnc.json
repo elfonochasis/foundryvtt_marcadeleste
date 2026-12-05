@@ -1,0 +1,107 @@
+{
+ "_id": "BTlAxTpfl3xittnc",
+ "name": "Duergar",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 10,
+   "max": 10
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 14,
+   "radiacion": 13,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Marine Espacial 2",
+  "saveCat": "",
+  "morale": 8,
+  "treasure": "500 Cr",
+  "alignment": "",
+  "xp": 30,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> según arma<br><b>Habilidades generales:</b> Aguante 2, Percepción 3, Sigilo 3 Habilidades de Clase: Reparar 2, Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2</p><p>Los duergar son una raza de humanoides bajos con piel grisácea y sin ningún pelo en el cuerpo. Los duergar poseen infravisión con un alcance de 25 metros y sufren un penalizador -2 en sus tiradas de ataque cuando combate a plena luz del día. Son criaturas muy silenciosas y Dragón Estelar Dragón Estelar Joven Dragón Estelar Medio Dragón Estelar Venerable C.A. DG (PV) 8 (48) 11 (66) 14 (84) Movimiento 9 (24 volando) 9 (24 volando) 9 (24 volando) Ataque 2 garras +8 y 1 mordedura +8 2 garras +11 y 1 mordedura +11 2 garras +14, 1 mordedura +14 y un coletazo +11 Daño 2d8 / 2d8 / 4d6 2d8 / 2d8 / 6d6 2d8 / 2d8 / 6d6 / 6d4 Arma de Aliento 27x9 - Cono de Plasma 30x10 - Cono de Plasma 30x10 - Cono de Plasma Salvación AE12 AE16 AE20 Habilidades Generales Acrobacias 3, Aguante 3, Averiguar Intenciones 3, Percepción 3 y Sigilo 3 Acrobacias 4, Aguante 4, Averiguar Intenciones 4, Percepción 4 y Sigilo 4 Acrobacias 5, Aguante 5, Averiguar Intenciones 5, Percepción 5 y Sigilo 5 Habilidades de Clase Ciencia 3, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 3 Ciencia 4, Usar Aparatos Alienígenas 4, Usar Sustancias Peligrosas 4 Ciencia 5, Usar Aparatos Alienígenas 5, Usar Sustancias Peligrosas 5 Moral Valor del tesoro 6.000 mo 21.000 mo 42.000 mo Valor P.X. 2.500 5.000 10.000 arteras, y es muy complicado sorprenderles. Son inmunes a todo tipo de venenos y cualquier efecto que produzca parálisis. Son conocidos por esclavizar a otras especies con las que se cruzan para emplearlos en sus minas de odium y por ser grandes constructores de vehículos espaciales y artefactos tecnológicos avanzados. Elementales Los elementales son criaturas extraplanarias pertenecientes a cada uno de los cuatro elementos primarios. Su aspecto es el de criaturas gigantescas compuestas íntegramente por el material del plano al que pertenecen y sólo las armas alienígenas y los poderes psíquicos pueden causarles daño. Su mundo es el de los planos y en muy contadas ocasiones suelen interrelacionarse con el nuestro. La única manera de conseguirlo es a través de un portal que comunique ambos planos de existencia. Elementales de Aire Posee la apariencia de un gran tornado de viento sobre el que se pueden apreciar ciertas facciones. Al entrar en combate contra este ser todos los aventureros y criaturas con nivel 2 o 2 dados de golpe o menos, deben superar una tirada de salvación contra rayo mortal o serán desintegrados. El elemental inflige 1d8 de daño adicional si pelea contra un oponente que esté volando. Elementales de Tierra Tiene la apariencia de un humanoide formado por duras rocas, un elemental de tierra puede llegar a medir hasta 5 metros de altura. Elementales de Fuego Su aspecto es el de una columna de fuego del que saltan llamaradas. Es incapaz de cruzar el agua y todos los ataques que reciba a través de este elemento le causan el doble de daño. A su vez, el elemental de fuego inflige 1d8 de daño adicional a toda criatura cuya naturaleza sea fría o acuática. Elementales de Agua Este elemental es incapaz de desplazarse fuera de su elemento. Su apariencia es la de una gran ola, aunque puede adoptar diferentes formas dependiendo del medio en el que se encuentre. Aparte de los 4 elementos normales, en la Marca Estelar se pueden encontrar otros tres tipos de elementales más extraños aún: los elementales de ácido o radiación, que describimos a continuación Elemental de Ácido Este elemental parece haber sido creado en laboratorios a partir de una fusión de elementales de tierra con agua, y es una criatura muy peligrosa, pues sus ataques son de ácido, corroyendo cualquier cosa que tocan (las armas y armaduras tienen que hacer una TS contra venenos o quedar completamente inutilizadas). Elementales Elementales Elemental de Aire Elemental de Tierra Elemental de Fuego Elemental de Agua C.A. DG (PV) 8 (48) 8 (48) 8 (48) 8 (48) Movimiento 40 (120 volando) 20 (120 nadando) Ataque 2 ataques +5 1 ataque +8 1 ataque +10 1 ataque +8 Daño 2d6 2d8 1d8 2d8 Salvación AE 10 AE 10 AE 10 AE 10 Habilidades Generales Aguante 3, Percepción 3 y Sigilo 4 Aguante 5, Percepción 3 y Sigilo 2 Aguante 2, Percepción 4 y Sigilo 4 Aguante 4, Percepción 2 y Sigilo 4 Moral Valor del tesoro Ninguno Ninguno Ninguno Ninguno Valor P.X. 1.200 1.200 1.200 1.200 Elemental de Ácido Elemental de Radiación C.A. DG (PV) 10 (60) 8 (48) Movimiento 20 (40 nadando) Ataque 1 ataque +10 1 ataque +8 Daño 2d10 2d8 Salvación AE 10 AE 10 Habilidades Generales Aguante 5, Percepción 3 y Sigilo 2 Aguante 3, Percepción 3 y Sigilo 4 Moral Valor del tesoro Ninguno Ninguno Valor P.X. 1.500 1.200 Elementales de Radiación Nadie conoce a ciencia cierta el origen de estos elementales, pero el que únicamente se les vea en servicio de criaturas asociadas con los Arcaicoss y sus servidores puede ser una señal de su procedencia. Todo el daño que causan es de radiación. Elfos Los elfos son una de las especies alienígenas más comunes que se puede encontrar en la Marca Estelar, pero eso no es bueno, ya que los elfos son una de las razas más peligrosas ahí fuera. No solo son grandes maestros de la psiónica, sino que poseen tecnologías mucho más avanzadas que las propias de los humanos. Esto, unido a que practican sacrificios rituales y a que son esclavistas, dificulta enormemente las relaciones de éstos con cualquier otra raza inteligente de la Galaxia. Y es que se dice dos cosas de los elfos, sean del tipo que sean: los elfos nunca dicen toda la verdad y los elfos son tan hermosos como terroríficos. Existen dos tipos de elfos, cada uno con sus particularidades y sus diferencias: Los elfos estelares y los elfos oscuros. Pese a sus diferencias, todos tienen ciertos rasgos en común: poseen la habilidad de ver en la oscuridad (infravisión) con un alcance de 20 metros. Ningún elfo necesita dormir y todos son inmunes a los efectos que producen sueño, sea por una sustancia, una tecnología del tipo que sea o un poder psiónico, simplemente sus cuerpos no pueden dormir, y los elfos pueden vivir cientos de años, hay quien dice que miles de años, aunque la realidad es que sus sociedades son muy violentas, así que muy pocos pueden llegar a disfrutar de la longevidad propia de su raza. Elfos Estelares (Eidonitas) Hace miles de años, antes de que los humanos llegasen a la Marca Estelar, los elfos comenzaron a explorar el espacio, viajando primero a una de las lunas cercanas de su planeta (Eidon). La primera luna de Eidon era conocida desde tiempo remoto como Edarix, cubierta por una jungla laberíntica y oscura. Y en lo más profundo de la selva, que llamaron Erengazor, los primeros astronautas de los elfos encontraron el Árbol Negro o Xargusul, fascinados y atraídos por todo lo natural como eran, quedaron maravillados por la criatura. Xargusul era y es un poderoso avatar de Nyarlatothep, y contaminó los sueños de los pioneros cosmonautas elfos de Edarix, y cuando éstos volvieron a Eidon, su planeta, ya enfermos, fueron asesinados por sus congéneres, y los elfos estelares proscribieron el acceso a Edarix, custodiando Erengazor con la temida Guardia Negra, pues sabían del influjo malévolo del Árbol. Sólo los psiones más dotados y poderosos servían en el templo de Zaulizanir, comunicándose con la criatura alienígena, que les mostraría nuevas y maravillosa tecnologías, con las que poder viajar más allá de las estrellas. Los elfos estelares pueden ser psíquicos, en ese caso se les llama psiones y son como pśiquicos de nivel 10 con PSI 18, pero sin tener mutaciones. Los elfos estelares creen que el Árbol Negro protege a los psiones de las mutaciones, y por eso estos se convierten en elegidos por el Árbol, y es cierto que Xargusul les protege, pero la corrupción en este caso va por dentro. Elfos Oscuros Los elfos oscuros provienen de los elfos estelares. Hace ya miles de años, la psión más dotada de los elfos estelares, Selamvra Arzefurit, encargada de custodiar los bosques de Erengazor en Edarix, y en particular el santuario de Xargusul, enloqueció. Así pues, siguiendo las instrucciones del propio Xargusul, avatar de Nyarlatothep, rompió varias de sus ramas y, junto con sus seguidores y los soldados que custodiaban Erengazor, llamados entonces la Guardia Negra, abandonaron Edarix. El Árbol Negro había mostrado a la psión y a sus seguidores el camino que debía Elfos Estelares Científico Soldado Estelar Psión C.A. DG (PV) 4 (24) 5 (30) 10 (50) Movimiento Ataque Arma +3 Arma +5 Arma +10 o poder Daño Armas Simples y/o a Distancia Pesadas Armas Marciales y/o a Distancia Pesadas Armas Simples y/o a Distancia Ligeras Salvación CT4 ME5 PS10 Habilidades Generales Percepción 3 Aguante 2, Percepción 2, Sigilo 2 Acrobacias 3, Aguante 3, Averiguar Intenciones 3, Percepción 3 Habilidades de Clase Ciencia 2, Medicina 3, Reparar 2, Usar Aparatos Alienígenas 3, Demoliciones 2, Rastrear 2 Delito 2, Medicina 2, Usar Aparatos Alienígenas 3 Moral 6 8 8 Valor del tesoro 1.100 Cr. 1.500 Cr. 5.500 Cr. Valor P.X. 1.000 seguir para alcanzar su nuevo hogar, el planeta negro de Zantifer. La psión usó las ramas robadas del Árbol Negro para fabricar una Máscara, la cual la imbuyó con la misma esencia de Nyarlatothep, convirtiéndola en la Matrona Abotargada. La Guardia Negra, comandada por Selamvra, finalmente arribaría a Zantifer. Allí, los pocos elfos que habían sobrevivido al viaje, asesinaron a los más débiles y moribundos, bebiendo su sangre, ya igualmente enloquecidos por el influjo arcano de la Máscara de Selamvra. Este postrer acto de iniquidad, satisfizo a la matrona, y la infamia oscurecería la piel de los pocos que resistieron alimentándose de sus congéneres. Aún así, pocos sobrevivirían a la mutación provocada por el terrible acto de canibalismo, y aquellos que lo consiguieron, se aparearon con la Matrona en un ritual obsceno. Y Selamvra puso miles de huevos, y de ellos nacieron elfos negros, servidores de la Matrona Abotargada. Y colonizaron las oscuras y laberínticas grutas de Zantifer, rebosantes de odium. Todos los elfos oscuros pueden usar poderes psiónicos como un psíquico con un nivel igual a sus dados de golpe, y se considera que tiene PSI 14 los científicos, PSI 16 los soldados y PSI 18 los sacerdotes. Felinos Los grandes felinos pueden ser encontrados, por lo general, habitando las grandes estepas, selvas y bosques de muchos planetas. Si bien se han encontrado Elfos Oscuros Científico Soldado Sacerdote C.A. DG (PV) 4 (24) 5 (30) 10 (50) Movimiento Ataque Arma +4 Arma +5 Arma +10 o poder Daño Armas Simples y/o a Distancia Pesadas Armas Marciales y/o a Distancia Pesadas Armas Simples y/o a Distancia Ligeras Salvación CT4 ME5 PS10 Habilidades Generales Percepción 3 Aguante 2, Percepción 2, Sigilo 2 Acrobacias 2, Aguante 4, Averiguar Intenciones 3, Intimidar 3, Percepción 3 Habilidades de Clase Ciencia 2, Medicina 3, Reparar 2, Usar Aparatos Alienígenas 3, Demoliciones 2, Rastrear 2 Usar Aparatos Alienígenas 5 Moral 6 8 8 Valor del tesoro 1.100 Cr. 1.500 Cr. 5.500 Cr. Valor P.X. 1.000 versiones similares de dichos animales. En contadas ocasiones suelen ser localizados lejos de estas grandes extensiones donde pueden desarrollar a pleno rendimiento su gran velocidad y fuerza, que son, en definitiva, las dos principales cualidades de estos animales. León Son los cazadores por excelencia. Suelen reunirse en grandes manadas y poseen un fino olfato para detectar a los intrusos que invaden su territorio. León Montañés De costumbres similares a los leones comunes, los leones montañeses suelen ser más atrevidos y, en ocasiones, pueden ser localizados en mazmorras y oscuras cuevas subterráneas. Pantera Es el felino más ágil que se puede encontrar. Habita las grandes regiones esteparias y tiene una habilidad especial para trepar a los árboles. Tigre Gracias a su piel a rayas, los tigres se suelen camuflar bien en los grandes bosques. Cuando un tigre caza en la selva, suele sorprender a sus presas si el resultado es de 1-4 en 1d6. Dientes de sable Esta antigua especie de felino es la más grande de todas. Posee dos enorFelinos León León montañés Pantera C.A. DG (PV) 5 (25) 4 (20) 4 (20) Movimiento Ataques 2 zarpazos +5 o 1 mordedura +5 2 zarpazos +4 o 1 mordedura +4 2 zarpazos +4 o 1 mordedura +4 Daño 1d6 por zarpazos o 1d10 por mordedura 1d6 por zarpazos o 1d8 por mordedura 1d6 por zarpazos o 1d8 por mordedura Salvación AE5 AE4 AE4 Habilidades Generales Acrobacias 2, Aguante 2, Escalar 2, Percepción 2, Sigilo 2 Acrobacias 2, Aguante 2, Escalar 3, Percepción 1 Acrobacias 3, Escalar 2, Percepción 1, Sigilo 2 Moral 9 8 8 Valor del tesoro 1.500 Cr. 800 Cr. 1.100 Cr. Valor P.X. mes colmillos creciéndole en las fauces con los que suele despedazar a sus presas. Son escasos en número y es poco frecuente encontrarse con ellos. Nota: Para darle un toque alienígena a los felinos en la Marca Estelar, el Narrador podrá escoger una de las siguientes características para complementar a estas criaturas tan clásicas: \u0017 \u0017 Piel mimética: el felino puede cambiar a voluntad la tonalidad de su piel, adaptándose al entorno por el que se mueva, como si se tratase de un camaleón. Esto dificultará las tiradas para detectar a la criatura, e incrementará en 1 su habilidadde sigilo. \u0017 \u0017 Parpadeo: el felino, una vez cada dos asaltos, puede “parpadear”, es decir, efectuar un salto dimensional instantáneo que le permita situarse a la espalda de su presa y efectuar un ataque con un bonificador +2. \u0017 \u0017 Invisibilidad: el animal es capaz de tornarse invisible a voluntad, dificultando las tiradas de ataque y otorgando bonificadores a sus ataques por sorpresa. Cuando permanezca invisible, la criatura perderá la invisibilidad una vez que ataque. Gigantes Los gigantes son humanoides de tamaño colosal. Hay quien piensa que son la especie de la que proviene la especie humana, ya que los gigantes han demostrado una enorme capacidad para adaptarse a distintos tipos de mundos, igual que los humanos. Pero otros piensan que es al revés, que alguien hace milenios viajó al planeta natal de los humanos, los cogió y los cambió, creando los gigantes. La realidad es desconocida incluso por los propios gigantes. Gigantes Primitivos Estas enormes criaturas pueden llegar a medir hasta 4 metros de altura. Habitan en bosques y montañas donde buscan refugio en sucias cuevas. Visten con pieles de animales y se dejan crecer las barbas. Suelen ir armados con troncos de árboles a modo de mazas y lanzas. Pero tienen el mismo lenguaje que el resto de gigantes (aunque con un vocabulario más limitado), lo que muestra que claramente tuvieron un origen en común. Felinos Tigre Dientes de sable C.A. DG (PV) 6 (30) 8 (40) Movimiento Ataques 2 zarpazos +6 o 1 mordedura +6 2 zarpazos +8 o 1 mordedura +8 Daño 1d6 por zarpazos o 2d6 por mordedura 1d8 por zarpazos o 2d8 por mordedura Salvación AE3 AE5 Habilidades Generales Acrobacias 2, Aguante 2, Percepción 2, Sigilo 3 Acrobacias 2, Aguante 3, Escalar 3, Percepción 2, Sigilo 3 Moral 9 Valor del tesoro 2.000 Cr. 3.000 Cr. Valor P.X. Gigantes de Vacío Más grandes que la versión primitiva de los gigante, el tamaño de los gigantes de vacío puede llegar a ser de hasta 5 metros de altura. Habitan en meteoritos, planetoides vacíos y planetas sin atmósfera, pues ellos no necesitan respirar. Pero no sólo habitan en esa clase de lugares porque les gusten, sino también porque minan el contenido de los satélites y los meteoritos colonizados para comerciar. Gigantes de la Escarcha Los gigantes de hielo habitan en lugares fríos y solitarios, pero a diferencia de sus primos de vacío necesitan atmósferas para respirar, por lo que suelen encontrarse en planetas helados o en lugares de similar índole y que es el origen de su nombre. Su tamaño es de 6 metros y son completamente inmunes a los ataques basados en el frío o todo daño procedente de esa fuente. Son conocidos además por ser buenos mecánicos, y por ello se les puede encontrar también en comunidades de gigantes de otros tipos (especialmente gigantes espaciales y cósmicos). Gigantes Solares La piel de los gigantes solares es de un tono rojizo, sus cabelleras parecen crepiGigantes Gigantes Primitivos Gigantes de Vacío Gigantes de Hielo C.A. DG (PV) 8 (40) 9 (45) 10 (50) Movimiento Ataque Puñetazo o Arma +8 Puñetazo o Arma +9 Puñetazo o Arma +10 Daño Puñetazo 2d6 o Arma Puñetazo 3d6 o Arma Puñetazo 3d6 o Arma Salvación ME8 ME9 ME10 Habilidades Generales Acrobacias 2, Aguante 4, Escalar 3, Nadar 3, Percepción 2, Sigilo 2 Acrobacias 4, Aguante 3, Percepción 2, Sigilo 2 Acrobacias 3, Aguante 3, Escalar 2, Nadar 4, Percepción 3 Habilidades de Clase Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 4 Reparar 2, Usar Aparatos Alienígenas 3 Moral 8 9 9 Valor del tesoro 600 Cr. 9.000 Cr. 11.000 Cr. Valor P.X. 1.600 tar como si fueran de fuego y no necesitan respirar, pero no pueden sobrevivir en el vacío, pero extrañamente necesitan estar en lugares con atmósfera o acaban muriendo tras varios meses. Miden hasta 7 metros de altura y visten con armaduras y ropas de tonos rojizos. Construyen sus comunidades (que más de uno llamaría fortalezas) en planetas cercanos a los soles, preferiblemente con mucha actividad volcánica. Son muy belicosos y con diferencia los más xenófobos de todos los gigantes. Los ataques basados en el fuego y ácido no afectan a estos gigantes. Gigantes Espaciales Estos irascibles gigantes tienen un característico color azulado de piel y alcanzan los 8 metros de alto. No necesitan ni dormir, ni respirar ni comer y sobreviven en el espacio. Son, junto con los gigantes cósmicos, los más avanzados tecnológicamente, siendo capaces de grandes proezas tecnológicas, y no suelen vivir solos, sino que se les puede encontrar siempre junto con los gigantes cósmicos (y con algunos de frío). Son, además, los únicos gigantes que no son xenófobos, encargándose por ello de negociar con el resto de especies, si se da el caso. Gigantes Gigantes Solares Gigantes Espaciales Gigantes Cósmicos C.A. DG (PV) 11 (55) 13 (65) 15 (75) Movimiento Ataque Puñetazo o Arma +10 Puñetazo o Arma +12 Puñetazo o Arma +15 y Especial Daño Puñetazo 6d6 o Arma Puñetazo 6d6 o Arma Puñetazo 6d6 o Arma Salvación ME11 ME12 ME15 Habilidades Generales Acrobacias 3, Aguante 4, Escalar 2, Percepción 3, Sigilo 3 Acrobacias 2, Aguante 3, Averiguar Intenciones 4, Percepción 2, Persuasión 4 Acrobacias 2, Aguante 3, Escalar 3, Nadar 3, Percepción 2, Sigilo 2 Habilidades de Clase Delito 2, Demoliciones 4, Rastrear 2 Ciencia 2, Computadora 4, Comunicaciones 3, Usar Aparatos Alienígenas 1 Ciencia 4, Computadora 2, Comunicaciones 2, Medicina 3, Usar Aparatos Alienígenas 4 Moral 9 Valor del tesoro 14.000 Cr. 24.000 Cr. 42.000 Cr. Valor P.X. 2.000 2.000 3.000 Gigantes Cósmicos Son los gigantes de mayor tamaño de todos, pudiendo superar los 9 metros de altura. Su piel es similar a una aleación de bronce y sus ojos pueden tener un brillo que siempre es igual al color de la estrella del sistema solar en el que se encuentran, y son completamente negros si están fuera de un sistema solar. Estos gigantes pueden lanzar 1 rayo de energía cósmica cada cinco asaltos. Este ataque especial causa un daño equivalente a los puntos de vida que le queden al gigante (tirada de salvación contra poderes psiónicos para sufrir solo mitad de daño).</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "6iW4YwVjmFuXw9hl",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 2,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!BTlAxTpfl3xittnc.6iW4YwVjmFuXw9hl"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Duergar",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!BTlAxTpfl3xittnc"
+}

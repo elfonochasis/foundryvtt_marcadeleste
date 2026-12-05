@@ -1,0 +1,30 @@
+{
+ "_id": "t2qv03aiaU88dCPJ",
+ "name": "Pistola-Garfio",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/grapple.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Proporciona un +2 a tiradas de Escalar, pudiendo en ese caso superar el nivel de HAB 5 y así evitar fallos</p>",
+  "quantity": 1,
+  "weight": 5.0,
+  "ve": 0,
+  "cost": 300.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!t2qv03aiaU88dCPJ"
+}

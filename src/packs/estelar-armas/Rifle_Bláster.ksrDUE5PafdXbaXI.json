@@ -1,0 +1,37 @@
+{
+ "_id": "ksrDUE5PafdXbaXI",
+ "name": "Rifle Bláster",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Energía (60). Disparos: 1/4/8</p>",
+  "quantity": 1,
+  "weight": 4.0,
+  "ve": 0,
+  "cost": 15000.0,
+  "damage": "2d4+2",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "100 m / 200 m / 300 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Energía (60). Disparos: 1/4/8"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ksrDUE5PafdXbaXI"
+}

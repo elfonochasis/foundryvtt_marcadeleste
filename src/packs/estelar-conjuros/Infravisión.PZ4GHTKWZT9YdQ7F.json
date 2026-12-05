@@ -1,0 +1,34 @@
+{
+ "_id": "PZ4GHTKWZT9YdQ7F",
+ "name": "Infravisión",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico podrá ver en la oscuridad con una alcance efectivo de 10 metros por nivel de poder psiónico con el que se lance el poder.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP",
+  "duration": "2 x NPP horas",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PZ4GHTKWZT9YdQ7F"
+}

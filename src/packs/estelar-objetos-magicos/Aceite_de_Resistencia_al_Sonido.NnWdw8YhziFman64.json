@@ -1,0 +1,34 @@
+{
+ "_id": "NnWdw8YhziFman64",
+ "name": "Aceite de Resistencia al Sonido",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Este biogel de textura aceitosa podremos aplicarlo en la piel o en cualquier material. La criatura u objeto que sea impregnada con este aceite es inmune a los 10 primeros puntos de daño por daño de ácido, electricidad, fuego, frío, radiación o sonido (según corresponda) que reciba durante 24 horas. Con una unidad de este biogel se puede untar a una criatura de tamaño normal con su equipo de armadura y arma tres veces antes de terminar el blister aplicador. Usar Sustancias Peligrosas: 1d6.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 10000,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NnWdw8YhziFman64"
+}

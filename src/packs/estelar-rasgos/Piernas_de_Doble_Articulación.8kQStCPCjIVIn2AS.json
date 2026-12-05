@@ -1,0 +1,32 @@
+{
+ "_id": "8kQStCPCjIVIn2AS",
+ "name": "Piernas de Doble Articulación",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Las piernas del mutante se transforman, obteniendo una doble articulación con la que puede saltar hasta 5x NMut metros a lo alto, o 8 x NMut metros a lo largo. Las reglas de carga se aplican como si estuviese andando.</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8kQStCPCjIVIn2AS"
+}

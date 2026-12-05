@@ -1,0 +1,30 @@
+{
+ "_id": "84LYliEsKQ4H1W95",
+ "name": "Brazales de Fuerza",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>este par de brazales fabricados en un extraño metal se colocan alrededor de las dos muñecas, obsequiando al portador con un +2 a la puntuación de Fuerza si se activan correctamente. Para activarlos y que una persona pueda usarlos se requiere una tirada de usar aparatos alienígenas. Un fallo en la tirada causará 2d8 de daño al usuario. El portador a partir de ese momento tendrá el brazal completamente fusionado con su brazo, por lo que no se lo podrá quitar nunca, recibiendo el bono a su FUE. Los brazales de fuerza solo se soltarán cuando el portador muera, y para poder usarlos habrá que realizar el proceso de nuevo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 5000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!84LYliEsKQ4H1W95"
+}

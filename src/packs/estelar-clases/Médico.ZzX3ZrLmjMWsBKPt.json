@@ -1,0 +1,612 @@
+{
+ "_id": "ZzX3ZrLmjMWsBKPt",
+ "name": "Médico",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los médicos son hombres de ciencia que han consagrado su vida a curar a los demás, y lo hacen por medio de una sustancia llamada biogel. El biogel es un elemento concentrado nanotecnológico capaz de restañar todo tipo de heridas, y los médicos son diestros en sus muchas aplicaciones y efectos. La cantidad de usos diarios de biogel de que dispone el médico dependerá de su nivel de aventurero, tal y como muestra la tabla de progresión de aplicaciones biogel. El médico escogerá cómo quiere emplear el biogel de entre todas las opciones de las que dispone, siempre antes de su aplicación. Los médicos pueden usar todo tipo de armaduras y pueden emplear armas a distancia ligeras y armas simples cuerpo a cuerpo. Biogel de Potencia 1 \u0017 \u0017 Curar Heridas Leves \u0017 \u0017 Purificar agua y comida \u0017 \u0017 Resistencia al frío \u0017 \u0017 Quitar el miedo \u0017 \u0017 Resistencia al fuego. Biogel de Potencia 2 \u0017 \u0017 Animar a los muertos \u0017 \u0017 Crecimiento animal \u0017 \u0017 Curar enfermedad \u0017 \u0017 Crear comida y agua \u0017 \u0017 Curar heridas graves \u0017 \u0017 Neutralizar veneno Biogel de Potencia 3 \u0017 \u0017 Curar heridas críticas \u0017 \u0017 Revivir a los muertos Biogel de Potencia 4 \u0017 \u0017 Sanar \u0017 \u0017 Restablecimiento \u0017 \u0017 Resurrección</p><p><b>Requisitos:</b> Inteligencia (INT) 13 y Sabiduría (SAB) 10. <b>Característica principal:</b> Inteligencia (INT). <b>Dado de golpe:</b> 1d6. <b>Habilidades de clase:</b> Ciencia, Computadora, Medicina y Usar Sustancias Peligrosas. <b>Nivel máximo:</b> 20.</p><p>La tabla de progresión indica los usos diarios de biogeles de potencia 1 a 4 (se llevan como «niveles» de la hoja de poderes).</p>",
+  "hitDie": 6,
+  "primaryAbility": "int",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 13,
+   "sab": 10,
+   "car": 0
+  },
+  "casting": "biogel",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 1,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ],
+    "slots": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": [
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 1500,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ],
+    "slots": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": [
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 3500,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ],
+    "slots": [
+     3,
+     0,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": [
+     3,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 6500,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     11,
+     14,
+     12,
+     16,
+     15
+    ],
+    "slots": [
+     3,
+     1,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": [
+     3,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 12500,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ],
+    "slots": [
+     4,
+     2,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": [
+     4,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 25000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ],
+    "slots": [
+     4,
+     3,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": [
+     4,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 50000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ],
+    "slots": [
+     4,
+     3,
+     0,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": [
+     4,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 100000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     9,
+     12,
+     10,
+     14,
+     12
+    ],
+    "slots": [
+     5,
+     3,
+     1,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": [
+     5,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 200000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ],
+    "slots": [
+     5,
+     4,
+     2,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 11,
+    "extra": [
+     5,
+     4,
+     2,
+     0
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 300000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ],
+    "slots": [
+     5,
+     4,
+     3,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": [
+     5,
+     4,
+     3,
+     0
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 400000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ],
+    "slots": [
+     6,
+     4,
+     3,
+     0
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": [
+     6,
+     4,
+     3,
+     0
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 500000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     7,
+     10,
+     8,
+     12,
+     9
+    ],
+    "slots": [
+     6,
+     5,
+     3,
+     1
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": [
+     6,
+     5,
+     3,
+     1
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 600000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ],
+    "slots": [
+     7,
+     5,
+     4,
+     1
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": [
+     7,
+     5,
+     4,
+     1
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 700000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ],
+    "slots": [
+     7,
+     5,
+     4,
+     2
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": [
+     7,
+     5,
+     4,
+     2
+    ]
+   },
+   {
+    "level": 15,
+    "xp": 800000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ],
+    "slots": [
+     8,
+     6,
+     4,
+     2
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": [
+     8,
+     6,
+     4,
+     2
+    ]
+   },
+   {
+    "level": 16,
+    "xp": 900000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     3,
+     8,
+     6,
+     8,
+     6
+    ],
+    "slots": [
+     8,
+     6,
+     5,
+     3
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 16,
+    "extra": [
+     8,
+     6,
+     5,
+     3
+    ]
+   },
+   {
+    "level": 17,
+    "xp": 1000000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ],
+    "slots": [
+     9,
+     7,
+     5,
+     3
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 16,
+    "extra": [
+     9,
+     7,
+     5,
+     3
+    ]
+   },
+   {
+    "level": 18,
+    "xp": 1100000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ],
+    "slots": [
+     9,
+     7,
+     5,
+     3
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 17,
+    "extra": [
+     9,
+     7,
+     5,
+     3
+    ]
+   },
+   {
+    "level": 19,
+    "xp": 1200000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ],
+    "slots": [
+     10,
+     8,
+     6,
+     4
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 18,
+    "extra": [
+     10,
+     8,
+     6,
+     4
+    ]
+   },
+   {
+    "level": 20,
+    "xp": 1300000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     2,
+     6,
+     4,
+     6,
+     5
+    ],
+    "slots": [
+     10,
+     8,
+     6,
+     4
+    ],
+    "cantrips": 0,
+    "features": "",
+    "sp": 18,
+    "extra": [
+     10,
+     8,
+     6,
+     4
+    ]
+   }
+  ],
+  "skills": [
+   "Ciencia",
+   "Computadora",
+   "Medicina",
+   "Usar Sustancias Peligrosas"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZzX3ZrLmjMWsBKPt"
+}

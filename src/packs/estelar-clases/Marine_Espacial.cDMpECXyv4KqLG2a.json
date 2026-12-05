@@ -1,0 +1,411 @@
+{
+ "_id": "cDMpECXyv4KqLG2a",
+ "name": "Marine Espacial",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los marines espaciales son guerreros entrenados, soldados de élite siempre equipados con las más modernas armas y armaduras. Como leales servidores de la Emperatriz, consagran todas sus energías a velar y salvaguardar los principios rectores del Imperio de la Marca Estelar. Sujetos a un estricto código de honor, los marines espaciales deben su vida al Imperio, y cualquier falta, por leve que sea, conlleva la expulsión del cuerpo. La traición está penada con la muerte. Los marines espaciales pueden conservar su armadura de combate siempre que se licencien del cuerpo con honor. Adicionalmente, es posible que un marine espacial pueda emplear su equipo, incluyendo la pesada servoarmadura, en los periodos en los que su unidad se encuentre desmovilizada o inactiva, así se fomenta la iniciativa del marine, pues se le autoriza a correr aventuras por su cuenta mientras permanezca de permiso, incrementando así la experiencia en combate y manteniendo por tanto el tono físico. A esta eventualidad se la conoce como Sojourn. Los marines espaciales no tienen restricciones a la hora de elegir armas o armaduras, aunque su armadura reglamentaria son los exoesqueletos imperial de combate, llamadas oficialmente Servoarmaduras Emperatriz. Biogel Curativo: Los exoesqueletos de los marines espaciales generan por si mismos una cierta cantidad de biogel todos los días, pudiendo curar hasta 3 puntos de vida por nivel. Adicionalmente, dicho biogel, cuando el marine alcanza nivel 5, puede sanar también a una persona enferma al día como el efecto de biogel curar enfermedad, a 2 personas a nivel 10, a 3 personas en nivel 15 y a 4 personas al llegar a nivel 20. Además, mientras tenga puesta la servoarmadura, el marine espacial es inmune a toda enfermedad. Los marines espaciales reciben un bonificador de +2 a todas sus tiradas de salvación. Los marines espaciales, durante su Sojourn (todos los jugadores de esta clase de personaje), están obligados a donar al ejército un 20% de todo el tesoro que logren en el trascurso de sus aventuras.</p><p><b>Requisitos:</b> Fuerza (FUE) 13, Destreza (DES) 13 y Constitución (CON) 13. <b>Característica principal:</b> Fuerza (FUE) y Constitución (CON). <b>Dado de golpe:</b> 1d10. <b>Habilidades de clase:</b> Comunicaciones, Demoliciones y Rastrear. <b>Nivel máximo:</b> 20.</p>",
+  "hitDie": 10,
+  "primaryAbility": "fue, con",
+  "requirements": {
+   "fue": 13,
+   "des": 13,
+   "con": 13,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 3,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     12,
+     14,
+     13,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 3,
+    "extra": []
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     12,
+     14,
+     13,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     12,
+     14,
+     13,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     10,
+     12,
+     11,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     10,
+     12,
+     11,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 6,
+    "xp": 45000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     10,
+     12,
+     11,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 7,
+    "xp": 90000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     8,
+     10,
+     9,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 8,
+    "xp": 170000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     8,
+     10,
+     9,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 9,
+    "xp": 350000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     8,
+     10,
+     9,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 10,
+    "xp": 550000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     6,
+     8,
+     7,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 11,
+    "xp": 800000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     6,
+     8,
+     7,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 12,
+    "xp": 1000000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     6,
+     8,
+     7,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 13,
+    "xp": 1200000,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [
+     4,
+     6,
+     5,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 14,
+    "xp": 1400000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     6,
+     5,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 15,
+    "xp": 1650000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     6,
+     5,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 16,
+    "xp": 1800000,
+    "ba": 13,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     4,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 17,
+    "xp": 2000000,
+    "ba": 14,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     4,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 18,
+    "xp": 2200000,
+    "ba": 15,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     4,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 19,
+    "xp": 2500000,
+    "ba": 16,
+    "thac0": 0,
+    "saves": [
+     3,
+     4,
+     3,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 20,
+    "xp": 3000000,
+    "ba": 16,
+    "thac0": 0,
+    "saves": [
+     3,
+     4,
+     3,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   }
+  ],
+  "skills": [
+   "Comunicaciones",
+   "Demoliciones",
+   "Rastrear"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cDMpECXyv4KqLG2a"
+}

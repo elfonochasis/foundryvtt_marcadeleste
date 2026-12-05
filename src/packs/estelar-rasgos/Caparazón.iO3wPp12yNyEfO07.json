@@ -1,0 +1,32 @@
+{
+ "_id": "iO3wPp12yNyEfO07",
+ "name": "Caparazón",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado tiene un caparazón que cubre toda su espalda. Su CA aumenta permanentemente en una cantidad igual a su nivel de mutación (NMut), pero el personaje no puede llevar ninguna clase de armadura y su característica de Carisma disminuye en una cantidad igual a su nivel de mutación.</p>",
+  "source": "Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iO3wPp12yNyEfO07"
+}

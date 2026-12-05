@@ -1,0 +1,37 @@
+{
+ "_id": "en40h8hBG0qrJhrP",
+ "name": "Pistola Gauss",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia ligera. Munición: Energía (60) y Proyectiles (30). Disparos: 1/2</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 0,
+  "cost": 5000.0,
+  "damage": "1d10",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "30 m / 60 m / 90 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia ligera. Munición: Energía (60) y Proyectiles (30). Disparos: 1/2"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!en40h8hBG0qrJhrP"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "3gQgyap6MHbBwjBS",
+ "name": "Avatar de Yog-Sothoth",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 30,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 240,
+   "max": 240
+  },
+  "ac": {
+   "value": 25,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "teleportación instantánea a voluntad a donde quiera del universo",
+  "saves": {
+   "veneno": 3,
+   "aparatos": 4,
+   "radiacion": 3,
+   "aliento": 4,
+   "psionica": 6
+  },
+  "saveText": "Marine Espacial 20",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 30000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b>  2d10+10 por tentáculo, 3d6+12 por mordisco (engulle con un 20 natural, provocando la muerte inmediata)<br><b>Habilidades generales:</b> Todas a 4 Habilidades de Clase: Todas a 5</p><p>Los Avatares de Yog-Sothoth pueden usar poderes psiónicos como un psíquico que nivel 14 y se considera que tiene PSI 20. Yog-Sothoth regenera 50 puntos de daño por asalto y sólo puede ser alcanzado por armas alienígenas +4 o superior. Arcaicos Menores: Los Arcaicos Menores que sirven directamente al Yog-Sothoth son los Shoggoths. Arcaicos Menores Los Arcaicos Menores, también conocidos como Arcaicos Sincréticos, son los distintos servidores de los arcaicos absolutos, aunque se pueden usar también como monstruos independientes según sea necesario.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "ksUdbOsJRmo6PhYC",
+   "name": "Tentáculos negros (×10)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +30</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10+10",
+    "bonus": 30,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +30"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!3gQgyap6MHbBwjBS.ksUdbOsJRmo6PhYC"
+  },
+  {
+   "_id": "q3wL2JZ5XkGbl0jr",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +30</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6+12",
+    "bonus": 30,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +30"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!3gQgyap6MHbBwjBS.q3wL2JZ5XkGbl0jr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Avatar de Yog-Sothoth",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!3gQgyap6MHbBwjBS"
+}

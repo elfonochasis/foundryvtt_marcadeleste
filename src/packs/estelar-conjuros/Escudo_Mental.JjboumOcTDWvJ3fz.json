@@ -1,0 +1,34 @@
+{
+ "_id": "JjboumOcTDWvJ3fz",
+ "name": "Escudo Mental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-shield.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede crear una barrera de energía mental rodeando su cuerpo. Este escudo le protegerá de 1d6 puntos de daño mental por cada nivel de poder psiónico (NPP) con el que se lance el poder. El poder protege contra los poderes Arma Psiónica, Rayo Mental y Empujón Mental, aparte de cualquier otro poder, arma, artefacto o efecto que cause daño mental.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "5 x NPP asaltos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JjboumOcTDWvJ3fz"
+}

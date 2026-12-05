@@ -1,0 +1,414 @@
+{
+ "_id": "eAjKdF55fkGOPomz",
+ "name": "Explorador Estelar",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/archer.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Estos aventureros se han especializado en la supervivencia en el infinito y variado Universo, siendo expertos rastreadores, con experiencia en muy diversos entornos y hábitats naturales. Además son hábiles luchadores, astutos y ágiles cazadores que pasan la mayor parte del tiempo viajando de un lugar a otro, disponiendo de un conocimiento muy importante de la flora y fauna alienígena. Los exploradores pueden portar cualquier tipo de armadura ligera o media, pero no pueden llevar ni escudos ni campos de fuerza, aunque se inclinan por las armaduras ligeras. De igual modo, los exploradores pueden usar cualquier arma, tanto cuerpo a cuerpo como a distancia. Reciben un bonificador +2 al ataque y daño cuando ataquen a criaturas que no sean humanoides. Los exploradores están siempre preparados y es difícil sorprenderlos, y es por ello que pueden empuñar su arma con celeridad, sin sufrir el penalizador por desenfundar un arma y atacar en la misma acción.</p><p><b>Requisitos:</b> Fuerza (FUE) 12, Destreza (DES) 9 y Sabiduría (SAB) 12. <b>Característica principal:</b> Fuerza (FUE) y Sabiduría (SAB). <b>Dado de golpe:</b> 1d8. <b>Habilidades de clase:</b> Comunicaciones, Evaluar, Poner/Quitar Trampas, Rastrear, Reparar y Usar Aparatos Alienígenas. <b>Nivel máximo:</b> 20.</p>",
+  "hitDie": 8,
+  "primaryAbility": "fue, sab",
+  "requirements": {
+   "fue": 12,
+   "des": 9,
+   "con": 0,
+   "int": 0,
+   "sab": 12,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 2,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 3,
+    "xp": 4000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 4,
+    "xp": 8000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 5,
+    "xp": 16000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 6,
+    "xp": 32500,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 7,
+    "xp": 65000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 8,
+    "xp": 120000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 9,
+    "xp": 240000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 10,
+    "xp": 360000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 11,
+    "xp": 480000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 11,
+    "extra": []
+   },
+   {
+    "level": 12,
+    "xp": 600000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 11,
+    "extra": []
+   },
+   {
+    "level": 13,
+    "xp": 720000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": []
+   },
+   {
+    "level": 14,
+    "xp": 840000,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": []
+   },
+   {
+    "level": 15,
+    "xp": 950000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 16,
+    "xp": 1100000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 17,
+    "xp": 1200000,
+    "ba": 13,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": []
+   },
+   {
+    "level": 18,
+    "xp": 1300000,
+    "ba": 14,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": []
+   },
+   {
+    "level": 19,
+    "xp": 1400000,
+    "ba": 15,
+    "thac0": 0,
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": []
+   },
+   {
+    "level": 20,
+    "xp": 1500000,
+    "ba": 15,
+    "thac0": 0,
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": []
+   }
+  ],
+  "skills": [
+   "Comunicaciones",
+   "Evaluar",
+   "Poner/Quitar Trampas",
+   "Rastrear",
+   "Reparar",
+   "Usar Aparatos Alienígenas"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eAjKdF55fkGOPomz"
+}

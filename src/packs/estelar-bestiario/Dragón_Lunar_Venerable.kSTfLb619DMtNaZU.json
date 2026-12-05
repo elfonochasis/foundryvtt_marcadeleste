@@ -1,0 +1,181 @@
+{
+ "_id": "kSTfLb619DMtNaZU",
+ "name": "Dragón Lunar Venerable",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 13,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 78,
+   "max": 78
+  },
+  "ac": {
+   "value": 22,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 (24 volando)",
+  "saves": {
+   "veneno": 3,
+   "aparatos": 3,
+   "radiacion": 4,
+   "aliento": 4,
+   "psionica": 6
+  },
+  "saveText": "Aventurero/a Espacial 19",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "30.000 mo",
+  "alignment": "",
+  "xp": 6000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Dragón Lunar",
+  "special": "<p><b>Daño:</b> 1d8 / 1d8 / 4d8 / 4d6<br><b>Habilidades generales:</b> Acrobacias 2, Aguante 4, Averiguar Intenciones 5, Percepción 4 y Sigilo 4<br><b>Habilidades de clase:</b> Ciencia 5, Usar Aparatos Alienígenas 4, Usar Sustancias Peligrosas 4<br><b>Arma de aliento:</b> 30x10 - Cono de Neutrones</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 146"
+ },
+ "items": [
+  {
+   "_id": "Uat5nA8t8A5JNfUz",
+   "name": "Garras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +13</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 13,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +13"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kSTfLb619DMtNaZU.Uat5nA8t8A5JNfUz"
+  },
+  {
+   "_id": "Zz1drU5VNzCHMv5u",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +13</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d8",
+    "bonus": 13,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +13"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kSTfLb619DMtNaZU.Zz1drU5VNzCHMv5u"
+  },
+  {
+   "_id": "IubnB2qAbIFwbm00",
+   "name": "Un coletazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +10</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d6",
+    "bonus": 10,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +10"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kSTfLb619DMtNaZU.IubnB2qAbIFwbm00"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón Lunar Venerable",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!kSTfLb619DMtNaZU"
+}

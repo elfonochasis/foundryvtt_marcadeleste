@@ -1,0 +1,30 @@
+{
+ "_id": "BYtflkjnV6uHaIfv",
+ "name": "Arma: Vorpalina",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>un arma vorpalina dobla el rango de tiradas para un crítico del arma, es decir si el aventurero saca un 19 o un 20 en la tirada de ataque, consigue un golpe crítico automático, además ha de volver a lanzar 1d20 y, si con la tirada vuelve a obtener un resultado un 19 ó 20 cortará la cabeza de la criatura a la que se enfrente (o impactará en ella, si es de un disparo) y ésta morirá en el acto. Armas ARMADURAS Y ESCUDOS Armadura +1 2.000 Escudo +1 2.000 Armadura +2 6.000 Escudo +2 6.000 Armadura +3 12.000 Escudo +3 12.000 Armadura +4 24.000 Escudo +4 24.000 Armadura +5 48.000 Escudo +5 48.000 Linterna 1.000 Alcance Mejorado 2.000 Arma +1 2.500 Penetrante 5.000 Arma +2 10.000 Arma +3 20.000 Detectar Alienígena 20.000 Detectar Humano 20.000 Detectar Muertos vivientes 20.000 Defensiva 40.000 Arma +4 40.000 Arma +5 80.000 Vorpalina 80.000  105 Biogeles Estabilizados y Drogas Alienígenas Los biogeles son creados por avanzadas bioherramientas y generalmente se aplican inmediatamente, pero en algunos casos se pueden crear los llamado biogeles estabilizados, que no pierden sus capacidades. Crear estos biogeles requiere bioherramientas muy caras y de gran tamaño que solo las megacorporaciones y los gobiernos pueden crear, y que venden a aquel que pueda pagarlos. Los biogeles estabilizados tienen el mismo efecto que los biogeles equivalentes, como si hubiesen sido creados por un médico del nivel mínimo necesario para componer dicho biogel. Pero aparte de los biogeles estabilizados, tenemos las drogas alienígenas. Todas las drogas alienígenas tienen que superar una tirada de la habilidad usar sustancias peligrosas o se sufrirá el efecto indicado. Dicho efecto también se sufrirá si se consume la sustancia sin siquiera hacer una tirada de usar sustancias peligrosas. Por ejemplo: usar sustancias peligrosas: 2 indica que se sufrirán 2 puntos de vida directos, cuando usar sustancias peligrosas: 2d6 indicará que se sufrirán 2d6 puntos de daño.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 80000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BYtflkjnV6uHaIfv"
+}

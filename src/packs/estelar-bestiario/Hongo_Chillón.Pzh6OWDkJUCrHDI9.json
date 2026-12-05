@@ -1,0 +1,107 @@
+{
+ "_id": "Pzh6OWDkJUCrHDI9",
+ "name": "Hongo Chillón",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 15,
+   "max": 15
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 1,
+  "movementText": "1",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 1",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "Ninguno",
+  "alignment": "",
+  "xp": 35,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> Ninguno<br><b>Habilidades generales:</b> Aguante 1 y Percepción 3</p><p>Los chillones son criaturas similares a hongos repugnantes que habitan en lugares oscuros. Su escaso tamaño, así como su debilidad estructural, no les hace especialmente peligrosos, si bien son temidas criaturas para todo amante del sigilo, pues los chillones son alarmas naturales que pueden alertar a enemigos más poderosos que se encuentren en las inmediaciones. Los chillones reaccionan ante la luz (a 20 metros) y al movimiento (a 10 metros), si superan una tirada de Percepción, emitiendo un agudo sonido similar al grito de un niño que puede alertar a monstruos errantes o patrullas. Serpientes Arrastrándose sobre su cuerpo entre las dunas de los desiertos de toda la galaxia, o al acecho sobre las ramas de los árboles en las espesas selvas alienígenas, no es difícil tener un desagradable encuentro con estos sigilosos reptiles siempre al acecho de posibles víctimas. Las serpientes son animales considerados traiciones o malvados por muchas culturas, salvo por los elfos oscuros, que las consideran el animal mas hermoso del universo. Que los elegidos por la Mujer Abotargada, el Avatar de Nyarlatothep al que veneran sean transformados en criaturas con rasgos serpentinos no ayuda. Y es que las serpientes tienen una clara relación con los servidores de la Máscara de Nyarlatothep a la que adoran los elfos oscuros. Serpientes Cobra escupidora Corredora gigante Víbora con orificios Cascabel gigante Pitón Gigante C.A. DG 1 2 2 4 5 Rango de Movimiento 6 6 9 9 Ataque 1 mordedura +1 o escupitajo +1 1 mordedura +2 1 mordedura +2 2 mordeduras +4 1 mordedura +4 y 1 apretón +6 Daño 1d4por mordedura + veneno 1d6por mordedura 1d4 por mordedura + veneno 1d4 por mordedura + veneno 1d4 por mordedura/ 2d4 apretón Salvación AE1 AE1 E1 E2 E2 Habilidades Generales Sigilo 2 Sigilo 3 Sigilo 3 Aguante 3, Sigilo 3 Aguante 2, Intimidar 3, Sigilo 2 Moral 7 7 7 8 8 Valor de tesoro Ninguno Ninguno Ninguno Ninguno Ninguno. Valor PX Cobra Escupidora Esta serpiente de color blanco mortecino puede llegar a medir casi 1 metro de largo. Dependiendo de la situación, la cobra puede elegir entre atacar a sus víctimas escupiéndole un chorro de veneno a los ojos (pueden llegar a alcanzar los 2 metros de distancia), o mordiendo con sus afilados colmillos. Si el salivazo alcanza su objetivo, la infortunada víctima deberá superar una tirada de salvación contra veneno o quedará ciega. Por el contrario, si la serpiente elige morder, su objetivo también deberá superar una TS contra veneno o morirá en 1d10 turnos. Corredora Gigante La corredora gigante es una asesina letal que puede moverse y atacar a una velocidad increíble. No inyecta veneno en su víctima, pero sus afilados colmillos pueden causar importantes heridas en su víctima. Víbora con Orificios El nombre de esta serpiente viene dado por dos pequeños orificios que presenta en la cabeza y que actúan como sensores de calor a una distancia de 30 metros. Debido a la combinación de estos sensores y de su infravisión, es muy difícil pelear contra esta víbora, pues siempre ganará la iniciativa, sin necesidad de tirar los dados. Una víctima de la mordedura de la víbora con orificios deberá superar una tirada de salvación contra veneno o morirá en 1d10 asaltos. Cascabel Gigante Esta serpiente puede alcanzar fácilmente los 3 metros de tamaño. Su piel es de color blanco y marrón, a rombos. Su cola está formada por una costra de escamas secas que, al sacudirlas, generan un característico sonido que le sirve para ahuyentar a los intrusos. La víctima de una cascabel gigante debe superar una tirada de salvación contra veneno o morirá en 1d6 asaltos. Gracias a su velocidad, esta serpiente ataca dos veces por asalto. Pitón Gigante Es la serpiente más grande que se conoce. Su longitud habitual ronda los 7 metros y su piel forma un patrón en espiral de color marrón y amarillo. En su primer ataque siempre intentará morder. Si acierta en su ataque, la pitón se enrolla alrededor de su víctima y la aprisiona en el mismo asalto causándole 2d4 puntos de daño adicional por asalto. Trasgoides Los trasgoides son un grupo de especies humanoides de piel terrosa y aspecto siniestro. Sus ojos adquieren una tonalidad rojiza y brillan cruelmente en la oscuridad. Poseen grandes orejas puntiagudas y, en ocasiones, se dejan crecer las uñas para que parezcan garras. Gustan de vivir en lugares subterráneos, por lo que han desarrollado un avanzado sistema de visión en la oscuridad, que puede llegar a alcanzar los 20 metros de distancia. Las tres principales razas de trasgoides que existen son: goblins, neogoblins y osgoblins. Estas tres razas sirven, de común, a los orcos, y pueden encontrarse conviviendo en los mismos sistemas planetarios, así como en los ejércitos orcos. Goblin Es la especie más común y la más débil de todas. Tienen escasa fuerza física, pero su tamaño les convierte en peligrosos ladrones y espias. Los goblin odian a todas las criaturas, incluyendo a otros goblins. Neogoblins Nadie sabe cómo, pero un científico goblin averiguó (probablemente lo robó) como crear goblins más grandes hace unos cientos de años. Los conocidos como neogoblins son de un aspecto similar a los goblins pero de mayor tamaño, capacidad e inteligencia. Trasgoides Goblins Neogoblins Osgoblins C.A. DG (PV) 1 3 4 Movimiento 9 metros 9 metros 9 metros Ataque 1 arma +1 1 arma+3 1 arma +4 Daño Arma Simple y Ligera Arma Marcial o Pesada Arma Marcial +1 y Pesada Salvación E1 AE32 ME4 Habilidades Generales Percepción 2, Sigilo 2 Aguante 2, Intimidar 1, Percepción 2 Aguante 2, Intimidar 3, Habilidades de Clase Delito 2, Rastrear 1 Delito 2, Demoliciones 1, Usar Sustancias Alienígenas 2 Demoliciones 3 Moral 6 8 Valor del tesoro 125 Cr. 125 Cr. 400 Cr. Valor P.X. 5 Osgoblins Son los trasgoides de mayor envergadura, resultado de mezclar en un laboratorio genes goblins con genes orcos. Poseen una gran fuerza física, por lo que suman +1 a sus tiradas de daño.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "TcZ8WrAujIxK6LGh",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Pzh6OWDkJUCrHDI9.TcZ8WrAujIxK6LGh"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Hongo Chillón",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Pzh6OWDkJUCrHDI9"
+}

@@ -1,0 +1,181 @@
+{
+ "_id": "bch4p8nhOyeCwZRf",
+ "name": "Profundos",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 15,
+   "max": 15
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10, 20 nadando.",
+  "saves": {
+   "veneno": 13,
+   "aparatos": 13,
+   "radiacion": 13,
+   "aliento": 16,
+   "psionica": 14
+  },
+  "saveText": "Psíquico 4",
+  "saveCat": "",
+  "morale": 9,
+  "treasure": "800 Cr",
+  "alignment": "",
+  "xp": 300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 1d6 por mordisco, 1d4 por garra y 1d8 + veneno (TS contra veneno o se morirá en 1d4 asaltos) por cola<br><b>Habilidades generales:</b> Aguante 2, Sigilo 3, Supervivencia 3 Habilidades de Clase: Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2</p><p>Los profundos son arcaicos sincréticos de Cthulhu. Estos seres poseen un tamaño similar al de un ser humano pero de apariencia ictínea, semejantes a peces. Cuando salen del agua, andan pesadamente sobre unas patas traseras cortas y musculosas, respirando con dificultad por sus membranas rasgadas, localizadas tras unas orejas puntiagudas, encrespadas y equipadas con púas aguzadas que nacen en su cabeza, bajan por su columna y acaban en una cola recortada, dotada de un aguijón venenoso que son capaces de proyectar hasta dos metros para golpear a sus presas. Su piel húmeda y viscosa es de color verde oscuro o azul marino, con manchas atigradas amarillentas, y sus cabezas son achaparradas y anchas, con dos ojos grandes, abultados, saltones y gelatinosos, que parecen salirse de sus órbitas y que pueden dirigir en direcciones opuestas, el uno independiente del otro. Sus bocas enormes poseen varias filas de dientes finos y afilados como agujas de coser. Desprenden un olor desagradable como de pescado podrido y agua estancada. Los profundos poseen infravisión, tanto fuera como dentro del agua, con un alcance de 20 metros. Pueden usar poderes psiónicos como un psíquico de nivel 4 y se considera que tiene PSI 15.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "yT6oprtpgfI5fNKy",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 3,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +3"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!bch4p8nhOyeCwZRf.yT6oprtpgfI5fNKy"
+  },
+  {
+   "_id": "PDjqjpnQeZovCbCt",
+   "name": "Garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!bch4p8nhOyeCwZRf.PDjqjpnQeZovCbCt"
+  },
+  {
+   "_id": "dfXt8nFWsKwdUuCR",
+   "name": "Cola",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 2,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!bch4p8nhOyeCwZRf.dfXt8nFWsKwdUuCR"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Profundos",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!bch4p8nhOyeCwZRf"
+}

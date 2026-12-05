@@ -1,0 +1,30 @@
+{
+ "_id": "xgZ1SbKktjljBl8U",
+ "name": "Resistencia a los Elementos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>existen un total de seis tipos diferentes de joyas dependiendo de la clase de energía que se trate. Confieren al portador una resistencia de 20 puntos de vida contra el daño causado por el tipo de energía correspondiente. Las diferentes joyas pueden ser de resistencia al ácido, electricidad, fuego, frío, radiación o sonido. Por ejemplo, si un aventurero recibe la descarga de un rayo que le causaría normalmente 28 puntos de daño, el aventurero ignoraría los 20 primeros puntos de daño y sólo recibiría 8. Si el daño causado hubiera sido, por ejemplo, de 16, el aventurero no recibiría daño alguno portando la joya.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 50000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xgZ1SbKktjljBl8U"
+}

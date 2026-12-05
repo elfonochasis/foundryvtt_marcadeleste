@@ -1,0 +1,107 @@
+{
+ "_id": "N0GDqYzDA4YZu8BV",
+ "name": "Doppelganger",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/two-shadows.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 20,
+   "max": 20
+  },
+  "ac": {
+   "value": 14,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9",
+  "saves": {
+   "veneno": 6,
+   "aparatos": 7,
+   "radiacion": 8,
+   "aliento": 7,
+   "psionica": 10
+  },
+  "saveText": "Aventurero/a Espacial 10",
+  "saveCat": "",
+  "morale": 8,
+  "treasure": "1.500 Cr",
+  "alignment": "",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 1d12<br><b>Habilidades generales:</b> Averiguar Intenciones 3, Delito 2, Percepción 2, Persuasión 4 y Sigilo 3</p><p>Un doppelganger es una especie extraña de alienígena con la facultad innata de adoptar la apariencia de cualquier criatura de forma humana (de hasta 2 metros) que vea, lo que le convierte en un consumado maestro del disfraz. Su metamorfosis es tan perfecta que nadie, ni aun los más allegados al suplantado, son capaces de descubrir el engaño. El doppelganger es inmune a los poderes psiónicos de Dormir, Empatía y Falsa Amistad, y sus tiradas de salvación son las mismas que las de un guerrero de nivel 10. Una vez que un doppelganger muere, vuelve a adoptar su forma originaria. Dragones Espaciales De todas las criaturas existentes en la Marca Estelar, los dragones espaciales son los más temidos y odiados. Incluso los marines espaciales más curtidos y los psiquicos más sabios, se echan a temblar ante la presencia de una gran sierpe estelar. Ancianos como el Universo, los dragones espaciales presentan una gran variedad de características, si bien comparten un pasado común que los caracteriza como criaturas singulares. Los dragones espaciales no viven aislados del mundo que les rodea, y no es raro verles inmiscuirse en la política de planetas y razas alienígenas. Hay quien dice que los dragones se oponen a la voluntad de los Arcaicos, otros dicen que les sirven. La verdad es tan variada como dragones espaciales existen, pues cada uno de ellos tiene sus filias y sus fobias, sus sueños, deseos y miedos, y cada uno unas intenciones, aunque bien es cierto que cada uno de los tipos de dragón predetermina ciertos aspectos, la variedad real dentro de un mismo tipo es tan grande como la que se encuentra entre los propios seres humanos. Lejos de las convicciones que existen sobre los dragones espaciales, su mayor poder no es su temido aliento. Su principal y mayor arma reside en su conocimiento, pues los dragones son virtualmente inmortales (en lo que al paso del tiempo se refiere, pues pueden morir de forma violenta). De una poderosa fortaleza física, los dragones son fieros luchadores cuando se les ofende o agrede. Sus terribles garras son capaces de descuartizar a fuertes guerreros de un solo zarpazo y su aliento puede acabar con ejércitos enteros. Con sus dos enormes alas, que son capaces de batir con fuerza, pueden recorrer largas distancias en muy poco tiempo y pueden viajar también por el espacio, en el que pueden sobrevivir sin dificultad. Edad y tamaño: A diferencia de otras criaturas, los dragones nunca dejan de crecer durante su ciclo vital. Así pues, los datos reflejados hacen referencia a un dragón de tamaño medio dentro de su clase. Los dragones jóvenes son más pequeños y débiles, mientras que los dragones venerables pueden llegar a medir el doble de lo indicado. Los dragones jóvenes miden 1,5 x 1,5 metros, los medianos miden 3 x 3 metros, y los venerables miden desde 4,5 x 4,5 hasta 10 x 10 metros. Daño causado por el aliento de un dragón espacial: Además de sus garras y fauces, los dragones son capaces de lanzar sobre sus enemigos su terrible ataque de aliento. Siempre que tenga ocasión, un dragón utilizará su aliento como arma principal. Son capaces de hacerlo hasta tres veces al día y el daño que causa es igual a los puntos de vida del dragón. De esta forma, un dragón causará menos daños a medida que va perdiendo vitalidad durante un encuentro. Formas del aliento: Dependiendo del tipo de dragón espacial las armas de aliento pueden tener tres formatos distintos: en forma de cono, en línea recta o mediante una nube de gas. \u0017 \u0017 El aliento con forma de cono comienza en la mandíbula del dragón y es capaz de alcanzar una distancia máxima de 30 metros de largo. A su vez, el aliento va expandiéndose a lo ancho, llegando a alcanzar los 10 metros. \u0017 \u0017 Un aliento en forma de línea recta, es un ataque selectivo que lanza el dragón contra una víctima concreta. Un potente haz de fuego lanzado directamente que puede llegar a alcanzar los 60 metros de largo. \u0017 \u0017 Por último, el aliento con forma de nube es un ataque que crea de inmediato una nube de gas de como máximo 15 metros de radio alrededor del objetivo del dragón. Salvaciones: Todas las criaturas espaciales que se vean afectadas por el aliento de un dragón, tienen derecho a realizar una tirada de salvación contra arma de aliento. Si superan la prueba con éxito, sólo recibirán la mitad del daño que causaría normalmente el aliento del dragón. Los dragones son completamente inmunes al daño del mismo tipo que causan sus armas de aliento, sea la fuente que sea. Comunicación: Los dragones son criaturas extremadamente inteligentes y tienen la capacidad de comunicarse en todos los lenguajes de la Marca Estelar Tesoro: Como hemos dicho, hay tantos Dragón Gaseoso Dragón Gaseoso Joven Dragón Gaseoso Medio Dragón Gaseoso Venerable C.A. DG (PV) 3 (18) 6 (36) 9 (54) Movimiento 9 (24 volando) 9 (24 volando) 9 (24 volando) Ataque 2 garras +3 y 1 mordedura +3 2 garras +6 y 1 mordedura +6 2 garras +9, 1 mordedura +9 y un coletazo +6 Daño 1d4 / 1d4 / 2d8 1d6 / 1d6 / 2d8 1d6 / 1d6 / 2d8 / 2d6 Arma de Aliento 9 m radio - Nube de Gas 12 m radio - Nube de Gas 15 m radio - Nube de Gas Salvación AE6 AE11 AE16 Habilidades Generales Acrobacias 2, Aguante 2, Averiguar Intenciones 1 y Percepción 1 Acrobacias 2, Aguante 2, Averiguar Intenciones 3, Percepción 3 y Sigilo 1 Acrobacias 3, Aguante 3, Averiguar Intenciones 4, Percepción 4 y Sigilo 2 Habilidades de Clase Ciencia 2, Usar Aparatos Alienígenas 1 Ciencia 3, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 1 Ciencia 4, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 2 Moral 7 8 9 Valor del tesoro 1.500 mo 6.000 mo 12.000 mo Valor P.X. 2.300 estilos de dragones espaciales como dragones existen, y cada uno de ellos trata sus posesiones de manera distinta. A unos pocos les gusta ser como los dragones de las antiguas leyendas humanas, guardando su tesoro en oscuras guaridas, tras infranqueables pasadizos y lugares repletos de trampas. Pero otros siempre acarrean sus posesiones, en forma de joyas y objetos creados específicamente, poderoso artefactos. Es necesario tener en cuenta que el tesoro acumulado de los dragones también variará en función de la edad. Así por ejemplo, un dragón venerable puede llegar a acumular hasta el doble de la cantidad indicada. Por el contrario, un dragón joven sólo será poseedor, por lo general, de una cuarta parte de lo reseñado. Todos los dragones espaciales pueden volar tanto por planetas de todo tipo, como por el espacio, y son capaces de sobrevivir en el espacio sin problema. Sin embargo cada dragón tendrá un lugar favorito en el que es más fácil encontrarle. Dragón Gaseoso Los dragones gaseosos son con diferencia los dragones más inquietos y con más tendencia a moverse de un sitio a DRAGÓN del Vacío Dragón de Vacío Joven Dragón de Vacío Medio Dragón de Vacío Venerable C.A. DG (PV) 4 (24) 7 (42) 10 (60) Movimiento 9 (24 volando) 9 (24 volando) 9 (24 volando) Ataque 2 garras +4 y 1 mordedura +4 2 garras +7 y 1 mordedura +7 2 garras +10, 1 mordedura +10 y un coletazo +7 Daño 1d6 / 1d6 / 2d8 2d4 / 2d4 / 2d10 2d4 / 2d4 / 2d10 / 2d8 Arma de Aliento 15x2 - Línea de Rayos Cósmicos (radiación) 20x2 - Línea de Rayos Cósmicos (radiación) 25x2 - Línea de Rayos Cósmicos (radiación) Salvación AE7 AE12 E17 Habilidades Generales Acrobacias 1, Aguante 1, Averiguar Intenciones 1, Percepción 2 y Sigilo 2 Acrobacias 2, Aguante 2, Averiguar Intenciones 2, Percepción 3 y Sigilo 3 Acrobacias 2, Aguante 3, Averiguar Intenciones 2, Percepción 5 y Sigilo 5 Habilidades de Clase Ciencia 2, Usar Sustancias Peligrosas 2 Ciencia 2, Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 3 Ciencia 4, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 2 Moral 7 8 9 Valor del tesoro 1.900 mo 7.500 mo 15.000 mo Valor P.X. 1.250 2.300 otro y a inmiscuirse en los asuntos de humanos y alienígenas por igual, pero su naturaleza hace que les guste vivir en planetoides o cúmulos gigantes de gas, aunque es posible encontrarlo oculto entre las nubes, o en las montañas más altas. Los dragones gaseosos suelen tener colores claros, pero casi siempre poseen un brillo extraño en sus escamas. Los dragones gaseosos son psíquicos de un nivel igual a sus dados de golpe -2, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación). Dragón de Vacío Los dragones de vacío son de los habitantes más peligrosos que viajan y sobreviven en el vacío estelar. Todos los dragones pueden hacerlo, pero los dragones de vacío se sienten como en casa cuando están en el espacio, en el que sus escamas negras les hacen prácticamente invisibles. Pero los Arcaicoss se ocultan en lo más profundo de los rincones de la Marca Estelar, y muchos dragones de vacío se han visto atraídos por ellos, e incluso se han puesto a su servicio. El aliento de los dragones de vacío son está conformado por poderosos rayos cósmicos, que causan daño por radiación. Los dragones de vacío son completamente negros. Los dragones de vacío son psíquicos de un nivel igual a sus dados de golpe -3, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (lo que quiere decir que todos los dragones venerable tienen alguna deformación). Dragón de Radiación Los dragones de radiación, o dragones mutantes, son todos aquellos draDRAGÓN DE RADIACIÓN Dragón de Radiación Joven Dragón de Radiación Medio Dragón de Radiación Venerable C.A. DG (PV) 5 (30) 8 (48) 11 (66) Movimiento 9 (24 volando) 9 (24 volando) 9 (24 volando) Ataque 2 garras +5 y 1 mordedura +5 2 garras +8 y 1 mordedura +8 2 garras +11, 1 mordedura +11 y un coletazo +8 Daño 1d6 / 1d6 / 2d8 2d4 / 2d4 / 3d8 1d6 / 1d6 / 3d8 / 3d6 Arma de Aliento 21x7 - Cono de Radiación 24x8 - Cono de Radiación 27x9 - Cono de Radiación Salvación AE8 AE13 AE18 Habilidades Generales Acrobacias 2, Aguante 2, Averiguar Intenciones 1, Percepción 2 y Sigilo 1 Acrobacias 2, Aguante 4, Averiguar Intenciones 2, Percepción 3 y Sigilo 2 Acrobacias 2, Aguante 5, Averiguar Intenciones 3, Percepción 5 y Sigilo 3 Habilidades de Clase Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 2 Ciencia 2, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 3 Ciencia 3, Usar Aparatos Alienígenas 4, Usar Sustancias Peligrosas 4 Moral 8 9 Valor del tesoro 2.250 mo 9.000 mo 18.000 mo Valor P.X. 1.000 4.000 8.000 gones que, por un motivo u otro, han mutado, fundamentalmente debido a los diferentes tipos de radiación presentes en el cosmos. Por eso, todos los dragones de radiación tienen característica de MUT 12 si son jóvenes, 15 de manera normal y 18 si son venerables, y tienen esas mutaciones como si fuesen mutantes. Los dragones de radiación suelen tener patrones de varios colores sin seguir ningún orden ni esquema. Los dragones de radiación son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 15 si son jóvenes, y 18 tanto los medios como los venerables (lo que quiere decir que todos los dragones de radiación de edad media o venerable tienen alguna deformación, aparte de las mutaciones que puedan tener por su característica de MUT). Los dragones de radiación son considerados aberraciones por la gran mayoría de dragones. Las mutaciones de los dragones de radiación, unido a sus elevados poderes psiónicos, les convierten en criaturas realmente peligrosas, lo que hace que otros dragones, y criaturas aún más poderosas, los eviten a toda costa. Dragón Terrestre Los dragones terrestres no solo gustan de vivir en planetas, sino que les atrae especialmente vivir bajo tierra, en cuevas y catacumbas, especialmente en templos abandonados, y son, junto con los dragones gaseosos, los dragones que más se inmiscuyen en asuntos de humanos y alienígenas. Estos dragones, en concreto, gustan de ser adorados y son posiblemente los dragones más megalómanos y con mayores fantasías delirantes de poder. Los dragones terrestres suelen ser de color ocre, a veces con toques de color verde. Los dragones terrestres son psíquicos de un nivel igual a sus dados de golpe DRAGÓN TERRESTRE Dragón Terrestre Joven Dragón Terrestre Medio Dragón Terrestre Venerable C.A. DG (PV) 6 (36) 9 (54) 12 (72) Movimiento 9 (24 volando) 9 (24 volando) 9 (24 volando) Ataque 2 garras +6 y 1 mordedura +6 2 garras +9 y 1 mordedura +9 2 garras +12, 1 mordedura +12 y un coletazo +9 Daño 1d8 / 1d8 / 2d10 2d6 / 2d6 / 3d10 2d6 / 2d6 / 3d10 / 3d8 Arma de Aliento 20x1 - Línea de Ácido 30x1 - Línea de Ácido 30x2 - Línea de Ácido Salvación AE9 AE14 AE19 Habilidades Generales Acrobacias 1, Aguante 2, Averiguar Intenciones 1, Escalar 1, Nadar 1, Percepción 2 y Sigilo 2 Acrobacias 2, Aguante 2, Averiguar Intenciones 2, Escalar 2, Nadar 2, Percepción 2 y Sigilo 3 Acrobacias 2, Aguante 4, Averiguar Intenciones 3, Escalar 2, Nadar 3, Percepción 4 y Sigilo 4 Habilidades de Clase Ciencia 1, Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2 Ciencia 2, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 3 Ciencia 3, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 3 Moral 8 9 Valor del tesoro 3.250 mo 13.000 mo 26.000 mo Valor P.X. 1.150 2.300 4.600 -5, y se considera que tienen PSI 10 si son jóvenes, 12 de manera normal y 15 si son venerables. Dragón Lunar Los dragones lunares son criaturas extraordinarias, beatíficas, de inusitada belleza y sabiduría sin par. Dedican su existencia a viajar de luna en luna, observando las estrellas y velando por la paz y el equilibrio cósmico. Los dragones lunares tienen escamas de plata pulida, que reflejan la luz como si fueran espejos, otorgando a su fisonomía un aspecto formidable e impresionante. Los dragones lunares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 12 si son jóvenes, 15 de manera normal y 18 si son venerables (los dragones lunares nunca desarrollan deformaciones o mutaciones y son inmunes a cualquier tipo de radiación). Dragón Estelar Se trata del tipo más extraño de dragón que incluso para otros dragones se encuentra a medio camino entre la fábula y las leyendas, pues son sumamente raros los encuentros con estas podeDRAGÓN Lunar Dragón Lunar Joven Dragón Lunar Medio Dragón Lunar Venerable C.A. DG (PV) 7 (42) 10 (60) 13 (78) Movimiento 9 (24 volando) 9 (24 volando) 9 (24 volando) Ataque 2 garras +7 y 1 mordedura +7 2 garras +10 y 1 mordedura +10 2 garras +13, 1 mordedura +13 y un coletazo +10 Daño 1d6 / 1d6 / 3d8 1d8 / 1d8 / 4d8 1d8 / 1d8 / 4d8 / 4d6 Arma de Aliento 24x8 - Cono de Neutrones 27x9 - Cono de Neutrones 30x10 - Cono de Neutrones Salvación AE11 AE15 AE19 Habilidades Generales Acrobacias 2, Aguante 2, Averiguar Intenciones 3, Percepción 2 y Sigilo 2 Acrobacias 2, Aguante 3, Averiguar Intenciones 4, Percepción 3 y Sigilo 3 Acrobacias 2, Aguante 4, Averiguar Intenciones 5, Percepción 4 y Sigilo 4 Habilidades de Clase Ciencia 3, Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2 Ciencia 4, Usar Aparatos Alienígenas 3, Usar Sustancias Peligrosas 3 Ciencia 5, Usar Aparatos Alienígenas 4, Usar Sustancias Peligrosas 4 Moral Valor del tesoro 6.000 mo 15.000 mo 30.000 mo Valor P.X. 1.000 3.000 6.000 rosas entidades. Poseen la habilidad de polimorfarse en cualquier otra criatura existente. Su color, se dice, es como el de los soles más brillantes, y su aliento de plasma tan caliente como una estrella adulta. Los dragones estelares son psíquicos de un nivel igual a sus dados de golpe, y se considera que tienen PSI 13 si son jóvenes, 16 de manera normal y 19 si son venerables (pero no sufren ninguna deformación). Los dragones estelares, por algún motivo desconocido, no sufren mutaciones y son completamente inmunes a los efectos de radiación (incluyendo todo daño considerado de radiación). A diferencia del resto de dragones, los dragones estelares no ponen huevos, sino que nacen del corazón muerto de aquellos soles que llegan al final natural de su ciclo vital.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "Hid4VG69oyblJ01k",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!N0GDqYzDA4YZu8BV.Hid4VG69oyblJ01k"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Doppelganger",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!N0GDqYzDA4YZu8BV"
+}

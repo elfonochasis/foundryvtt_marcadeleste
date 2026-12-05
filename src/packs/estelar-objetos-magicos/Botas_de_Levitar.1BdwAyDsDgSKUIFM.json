@@ -1,0 +1,30 @@
+{
+ "_id": "1BdwAyDsDgSKUIFM",
+ "name": "Botas de Levitar",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Estas botas permiten al usuario ascender o descender verticalmente, la velocidad de subida o de bajada es de 5 metros por asalto sin importar el peso de la criatura, además podrá cargar el peso que pueda llevar normalmente. Pero cada vez que deje de moverse verticalmente para moverse en otra dirección se considera un uso nuevo, y requiere usar aparatos alienígenas: 1</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 7500,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1BdwAyDsDgSKUIFM"
+}

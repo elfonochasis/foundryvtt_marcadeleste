@@ -1,0 +1,37 @@
+{
+ "_id": "GLhyRaKdcon8UMWG",
+ "name": "Rifle Arcaico",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Proyectiles (2)</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 1750.0,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "40 m / 80 m / 120 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Proyectiles (2)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GLhyRaKdcon8UMWG"
+}

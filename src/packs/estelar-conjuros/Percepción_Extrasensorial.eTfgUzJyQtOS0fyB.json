@@ -1,0 +1,34 @@
+{
+ "_id": "eTfgUzJyQtOS0fyB",
+ "name": "Percepción Extrasensorial",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede percibir los pensamientos de otras criaturas. Para ello debe poder ver a la criatura, que además debe estar dentro de su alcance. El objetivo puede hacer una TS contra psiónica para evitar que lean su mente, pero no se dará cuenta de lo sucedido salvo que sea psíquico. Si fallara la tirada, el psíquico podrá percibir y comprender todo lo que piense (aunque no hable el lenguaje del objetivo). Los pensamientos de muertos vivientes o constructos no pueden escucharse, solo los de criaturas vivas con cerebros. Este poder permite comprender lo que piensan animales, pero no comunicarse con ellos.<br>Nota: Algunos alienígenas, dada la fisiología de sus cerebros, pueden resultar inmunes a la percepción extrasensorial. Como siempre, el Narrador tendrá la última palabra.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP metros",
+  "duration": "5 x NPP turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eTfgUzJyQtOS0fyB"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "iObfGQ8xInbXgcIU",
+ "name": "Semilla de Cthulhu",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 50,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 400,
+   "max": 400
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 100,
+  "movementText": "100 Andando y Nadando, 50 Volando",
+  "saves": {
+   "veneno": 3,
+   "aparatos": 4,
+   "radiacion": 3,
+   "aliento": 4,
+   "psionica": 6
+  },
+  "saveText": "Marine Espacial 20",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 40000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d10+15 por garra, 1d10+5 y Especial por tentáculo<br><b>Habilidades generales:</b> Todas a 5 Habilidades de Clase: Todas a 5</p><p>Las Semillas de Cthulhu pueden usar poderes psiónicos como un psíquico que nivel 14 y se considera que tiene PSI 30 (solo que sin tener deformaciones). Además es inmune a los poderes psiónicos que no provengan de otro Arcaico Absoluto. Si un tentáculo golpea a un contrincante, éste debe tener éxito en una tirada de salvación contra muerte o perderá 2 puntos de fuerza (FUE). La semilla sólo puede ser herida por armas alienígenas +4 o superior. Además regenera 20 puntos de golpe por asalto. Arcaicos Menores: Los arcaicos menores que sirven directamente al Gran Cthulhu son los Profundos y los Shullu. Nyarlatothep Nyarlatothep es un ser de origen desconocido y naturaleza ignota, pero es sin duda el más activo de los Arcaicos Absolutos. Aparecen vestigios de su existencia en prácticamente todos los planetas de la galaxia, donde pueden encontrarse estructuras consagradas a Nyarlathotep. Nyarlatothep no tiene una única forma, sino todo lo contrario: muestra miles de formas distintas, que los estudiosos y sus adoradores llaman Máscaras. Los elfos oscuros adoran a una Máscara de Nyarlatothep, La Matrona Abotargada, que es físicamente la madre de todas las líneas de sangre de los elfos oscuros.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "zUtKaBdF2zY42Ub1",
+   "name": "Garras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +20</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10+15",
+    "bonus": 20,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +20"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iObfGQ8xInbXgcIU.zUtKaBdF2zY42Ub1"
+  },
+  {
+   "_id": "34d339744cgUDiNB",
+   "name": "Tentáculos (×4)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +30</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10+5",
+    "bonus": 30,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +30"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iObfGQ8xInbXgcIU.34d339744cgUDiNB"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Semilla de Cthulhu",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!iObfGQ8xInbXgcIU"
+}

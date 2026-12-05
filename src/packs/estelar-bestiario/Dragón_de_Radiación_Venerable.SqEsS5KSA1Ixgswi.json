@@ -1,0 +1,181 @@
+{
+ "_id": "SqEsS5KSA1Ixgswi",
+ "name": "Dragón de Radiación Venerable",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 66,
+   "max": 66
+  },
+  "ac": {
+   "value": 20,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 (24 volando)",
+  "saves": {
+   "veneno": 4,
+   "aparatos": 4,
+   "radiacion": 5,
+   "aliento": 4,
+   "psionica": 7
+  },
+  "saveText": "Aventurero/a Espacial 18",
+  "saveCat": "",
+  "morale": 10,
+  "treasure": "18.000 mo",
+  "alignment": "",
+  "xp": 8000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Dragón de Radiación",
+  "special": "<p><b>Daño:</b> 1d6 / 1d6 / 3d8 / 3d6<br><b>Habilidades generales:</b> Acrobacias 2, Aguante 5, Averiguar Intenciones 3, Percepción 5 y Sigilo 3<br><b>Habilidades de clase:</b> Ciencia 3, Usar Aparatos Alienígenas 4, Usar Sustancias Peligrosas 4<br><b>Arma de aliento:</b> 27x9 - Cono de Radiación</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 144"
+ },
+ "items": [
+  {
+   "_id": "xtLdve1Y5UznJTpr",
+   "name": "Garras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +11</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 11,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +11"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SqEsS5KSA1Ixgswi.xtLdve1Y5UznJTpr"
+  },
+  {
+   "_id": "ro3nZqDCK1jJulSk",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +11</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d8",
+    "bonus": 11,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +11"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SqEsS5KSA1Ixgswi.ro3nZqDCK1jJulSk"
+  },
+  {
+   "_id": "nLNRehwBp8JPe7nJ",
+   "name": "Un coletazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +8</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 8,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +8"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SqEsS5KSA1Ixgswi.nLNRehwBp8JPe7nJ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón de Radiación Venerable",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!SqEsS5KSA1Ixgswi"
+}

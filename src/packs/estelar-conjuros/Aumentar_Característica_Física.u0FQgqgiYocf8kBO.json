@@ -1,0 +1,34 @@
+{
+ "_id": "u0FQgqgiYocf8kBO",
+ "name": "Aumentar Característica Física",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede concentrar su energía mental hasta tal grado que una de sus características físicas se ve aumentada en un valor igual al NPP con el que se lance el poder, con todos los efectos que ese aumento pueda conllevar.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "5 x NPP asaltos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!u0FQgqgiYocf8kBO"
+}

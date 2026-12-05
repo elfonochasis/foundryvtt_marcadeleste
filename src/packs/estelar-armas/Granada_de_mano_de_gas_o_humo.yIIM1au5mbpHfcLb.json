@@ -1,0 +1,37 @@
+{
+ "_id": "yIIM1au5mbpHfcLb",
+ "name": "Granada de mano de gas o humo",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia ligera</p>",
+  "quantity": 1,
+  "weight": 1.5,
+  "ve": 0,
+  "cost": 150.0,
+  "damage": "1d6 x 6 asaltos",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": true,
+  "range": "3 m / 8 m / 12 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia ligera"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yIIM1au5mbpHfcLb"
+}

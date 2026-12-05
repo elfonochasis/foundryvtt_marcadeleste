@@ -1,0 +1,144 @@
+{
+ "_id": "L8iCWsPtH3n8D7kB",
+ "name": "Troll (Pueblo Tulsan)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/troll.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 42,
+   "max": 42
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36",
+  "saves": {
+   "veneno": 10,
+   "aparatos": 12,
+   "radiacion": 11,
+   "aliento": 13,
+   "psionica": 14
+  },
+  "saveText": "Marine Espacial 6",
+  "saveCat": "",
+  "morale": 10,
+  "treasure": "2.000 Cr",
+  "alignment": "",
+  "xp": 650,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d6+2 por garra o según arma (marciales y pesadas habitualmente)<br><b>Habilidades generales:</b> Todas a 3 Habilidades de Clase: Todas a 3</p><p>Los trolls son la raza alienígena más peligrosa de la Marca Estelar, más comúnmente conocidos como los tulsans (oriundos del planeta Tulsan, en los confines de las Marcas Libres de Otalvian. Son criaturas de aspecto humanoide dotados de considerable inteligencia. Pueden llegar a medir hasta 3 metros de altura y, aunque su aspecto es el de criaturas muy escuálidas, en realidad poseen una extraordinaria fuerza física. Su piel es de un verde ceniciento, áspera y moteada. Son criaturas tan crueles como inteligentes, y su ciencia es culpable de buena parte de los objetos alienígenas de la Marca. Si no fuese por la frecuencia con la que luchan entre sí habrían conquistado ya la Marca Estelar. Se alimentan preferentemente de carne de criaturas inteligentes, salvo de su propia especie, pero aunque eso es muy común entre los adoradores de los Arcaicos, los trolls no los idolatran, e incluso les profieren una nada disimulada animadversión, por razones que nadie conoce con certeza. Durante un combate, pueden atacar utilizando sus afiladas garras, pero además son capaces de utilizar todo tipo de armas, aunque por lo general emplean armas marciales cuerpo a cuerpo y armas pesadas a distancia. Poseen la habilidad innata de regenerarse cuando son dañados. Transcurridos 3 asaltos a partir de recibir la herida, el troll comienza a sanar 3 puntos de daño por asalto. Esta habilidad incluye además la capacidad de regenerar miembros amputados o heridas muy profundas. Sólo el fuego y el ácido pueden causarles heridas que no volverán a sanar. En esos casos, la moral del troll baja a 8 en lugar de su puntuación de 10 habitual. Hasta que el troll no esté completamente destruido con fuego o ácido, seguirá manteniendo su capacidad de regeneración.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "Dk2TJQc9n7g10Jz8",
+   "name": "Garras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +7</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6+2",
+    "bonus": 7,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +7"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!L8iCWsPtH3n8D7kB.Dk2TJQc9n7g10Jz8"
+  },
+  {
+   "_id": "nBFTVVJmBH15Iuf2",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +7</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6+2",
+    "bonus": 7,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +7"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!L8iCWsPtH3n8D7kB.nBFTVVJmBH15Iuf2"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Troll (Pueblo Tulsan)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!L8iCWsPtH3n8D7kB"
+}

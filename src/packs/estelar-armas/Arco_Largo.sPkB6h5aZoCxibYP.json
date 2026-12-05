@@ -1,0 +1,37 @@
+{
+ "_id": "sPkB6h5aZoCxibYP",
+ "name": "Arco Largo",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/bow-arrow.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia ligera. Munición: Flechas (1)</p>",
+  "quantity": 1,
+  "weight": 4.0,
+  "ve": 0,
+  "cost": 25.0,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "25 m / 45 m / 70 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia ligera. Munición: Flechas (1)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sPkB6h5aZoCxibYP"
+}

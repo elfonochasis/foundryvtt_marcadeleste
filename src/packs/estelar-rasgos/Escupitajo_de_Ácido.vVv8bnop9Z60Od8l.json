@@ -1,0 +1,32 @@
+{
+ "_id": "vVv8bnop9Z60Od8l",
+ "name": "Escupitajo de Ácido",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante puede lanzar un escupitajo de ácido 1d8 + NMut de daño. El objetivo del salivazo puede hacer una TS contra armas de aliento, y si la supera recibirá la mitad del daño.<br>Además, el mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causa en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque debe anunciar esto antes de atacar, y si el ataque falla pierden los PV igualmente.</p><p>Alcance: 10 x NMut metros</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vVv8bnop9Z60Od8l"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "U7m1dGzAduwgp3KO",
+ "name": "Ghaunt",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 60,
+  "movementText": "60 volando",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 3",
+  "saveCat": "",
+  "morale": 9,
+  "treasure": "Ninguno",
+  "alignment": "",
+  "xp": 200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d6 por mordisco<br><b>Habilidades generales:</b> Sigilo 4 Habilidades de Clase: Rastrear 2</p><p>Los ghaunts, también conocidos como nocturnos alados, son seres caquécticos, horriblemente demacrados, delgados y consumidos por el vacío, que vuelan en las noches más oscuras batiendo sus alas coriáceas. Aparentan ser cadáveres revividos, consuntos por la maldad del Arcaico Absoluto al que sirven, pues los ghaunt no adoran a ningún Arcaico en concreto, sino que pueden servir a cualquiera de ellos. Estos seres son heraldos de acontecimientos aciagos, aunque también pueden ser convocados por individuos lo suficientemente desquiciados o materializarse en lugares donde se han cometido actos de naturaleza inenarrable. Los nocturnos alados siempre aparecen a la noche, o en lugares sumidos en la penumbra perpetua, como las profundas cavernas planetarias sumidas en la infraoscuridad.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "GmCeDwezoAElSxr8",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 3,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +3"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!U7m1dGzAduwgp3KO.GmCeDwezoAElSxr8"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ghaunt",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!U7m1dGzAduwgp3KO"
+}

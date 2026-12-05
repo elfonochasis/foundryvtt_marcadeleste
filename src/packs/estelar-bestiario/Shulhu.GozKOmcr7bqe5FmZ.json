@@ -1,0 +1,144 @@
+{
+ "_id": "GozKOmcr7bqe5FmZ",
+ "name": "Shulhu",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 48,
+   "max": 48
+  },
+  "ac": {
+   "value": 16,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10, 20 nadando",
+  "saves": {
+   "veneno": 11,
+   "aparatos": 11,
+   "radiacion": 11,
+   "aliento": 14,
+   "psionica": 12
+  },
+  "saveText": "Psíquico 8",
+  "saveCat": "",
+  "morale": 10,
+  "treasure": "3.000 Cr",
+  "alignment": "",
+  "xp": 1700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> arma o 2d10 por tentáculo o poderes psiónicos<br><b>Habilidades generales:</b> Aguante 2, Sigilo 3, Supervivencia 3 Habilidades de Clase: Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2</p><p>Los shulhus son arcaicos sincréticos relacionados con Cthulhu, pero de tamaño humano. Los shulhus poseen una piel de color violáceo o gris oscuro sobre un cuerpo enjuto, huesudo, alargado y algo achaparrado. No disponen de alas, pero sus cabezas horribles están dotadas de cuatro tentáculos con los que atrapan a sus víctimas para marchitar sus cerebros y absorber la esencia vital, recuerdos, sueños y pesadillas de los desdichados que cautivan. Estas criaturas viven bajo tierra por lo general, conviviendo junto a los profundos en ciudades cercanas a lagunas subterráneas, donde los shulhus adultos desovan sus huevas para que, al cabo de una semanas, eclosionen las larvas que crecerán hasta formarse en nuevos shulhus. Así pues, como el gran Cthulhu y sus primos menores los profundos, la existencia de los shulhus parece estar relacionada con el líquido elemento. Se dice que los shulhus poseen extraordinarios poderes metales, capaces de hipnotizar a sus víctimas sumiéndolas en un letargo de pesadilla que las convierte en esclavos bajo las ordenes de los horribles sincréticos del gran Cthulhu. La realidad es que pueden usar poderes psiónicos como un psíquico de Nivel 8 y se considera que tiene PSI 18. Los shulhus son criaturas muy peligrosas, ya que si impactan con su ataque tentacular, consiguen aferrar la cabeza entre sus apéndices pegajosos y acercarla a sus horribles mandíbulas. Al siguiente asalto, si tienen éxito en una tirada de ataque con un bonificador de +8, consiguen abrir el cráneo de sus víctimas y chupar el cerebro, matándolo al instante. La víctima, una vez atrapada en los tentáculos, no puede atacar al shulhu, y sólo sus compañeros podrán romper la presa atacando con éxito uno de sus tentáculos.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "oYU8fVfjoIdbof4V",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +8</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 8,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +8"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!GozKOmcr7bqe5FmZ.oYU8fVfjoIdbof4V"
+  },
+  {
+   "_id": "bUSGtnW9QmnzBmea",
+   "name": "Tentáculos (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +8</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 8,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +8"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!GozKOmcr7bqe5FmZ.bUSGtnW9QmnzBmea"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Shulhu",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!GozKOmcr7bqe5FmZ"
+}

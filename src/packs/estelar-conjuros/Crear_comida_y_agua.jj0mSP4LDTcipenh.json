@@ -1,0 +1,34 @@
+{
+ "_id": "jj0mSP4LDTcipenh",
+ "name": "Crear comida y agua",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Este biogel hace aparecer de la nada comida y agua. Con cada uso de este biogel, se consigue mantener a tres criaturas de tamaño humano, o a una grande, durante todo un día, +1 criatura adicional por nivel del médico. Cuando transcurren 24 horas, la comida y el agua se vuelven inservibles, aunque se pueden restablecer por otras 24 horas con un biogel de purificar agua y comida.</p>",
+  "level": 2,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jj0mSP4LDTcipenh"
+}

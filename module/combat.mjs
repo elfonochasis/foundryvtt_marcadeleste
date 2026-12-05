@@ -34,7 +34,7 @@ export async function assignSelected(side) {
 
 export class MarcaCombat extends Combat {
   get sideMode() { return game.settings.get(ID, "initMode") === "side"; }
-  get sideDie() { return CONFIG.MARCA.variant.like === "osr" ? "1d6" : "1d10"; }
+  get sideDie() { return CONFIG.MARCA.variant.engine === "estelar" ? "1d20" : CONFIG.MARCA.variant.like === "osr" ? "1d6" : "1d10"; }
 
   async rollInitiative(ids, options = {}) {
     if (!this.sideMode) return super.rollInitiative(ids, options);

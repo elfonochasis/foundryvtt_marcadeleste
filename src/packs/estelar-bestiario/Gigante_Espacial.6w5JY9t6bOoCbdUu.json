@@ -1,0 +1,107 @@
+{
+ "_id": "6w5JY9t6bOoCbdUu",
+ "name": "Gigante Espacial",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 13,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 65,
+   "max": 65
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40",
+  "saves": {
+   "veneno": 6,
+   "aparatos": 8,
+   "radiacion": 7,
+   "aliento": 7,
+   "psionica": 10
+  },
+  "saveText": "Marine Espacial 12",
+  "saveCat": "",
+  "morale": 10,
+  "treasure": "24.000 Cr.",
+  "alignment": "",
+  "xp": 2000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Gigantes",
+  "special": "<p><b>Daño:</b> Computadora 4, Comunicaciones 3, Usar Aparatos Alienígenas 1</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 156"
+ },
+ "items": [
+  {
+   "_id": "U4h9LdvCQLDAIc12",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!6w5JY9t6bOoCbdUu.U4h9LdvCQLDAIc12"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gigante Espacial",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!6w5JY9t6bOoCbdUu"
+}

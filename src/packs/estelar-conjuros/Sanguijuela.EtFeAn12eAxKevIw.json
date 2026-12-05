@@ -1,0 +1,34 @@
+{
+ "_id": "EtFeAn12eAxKevIw",
+ "name": "Sanguijuela",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede absorber puntos de vida de una víctima y ganarlos él. Para usar el poder debe realizar un ataque (ignorando el bono por armadura, pero no el de destreza u otros bonos), a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque. Si el ataque tiene éxito, la víctima sufrirá una pérdida de 1d4+2 por NPP con el que se lance el poder, y nuestro psiónico obtendrá tantos puntos de vida como haya quitado con el ataque (sin poder superar su máximo).</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EtFeAn12eAxKevIw"
+}

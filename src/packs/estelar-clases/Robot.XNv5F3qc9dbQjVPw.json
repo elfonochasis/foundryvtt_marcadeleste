@@ -1,0 +1,310 @@
+{
+ "_id": "XNv5F3qc9dbQjVPw",
+ "name": "Robot",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Un robot es un engendro mecánico antropomorfo inteligente, diseñado por el hombre para ejecutar muy diversas tareas y cometidos. Estos ingenios mecánicos pueden estar programados para obedecer las ordenes de un “amo”, o bien actuar de manera autónoma. Por regla general, los personajes jugadores robots en el juego, gozarán de plena libertad, pudiendo tomar decisiones a su libre albedrío. De igual modo, la mayoría de ellos tendrán una configuración anlista de Poderes Psiónicos Amortiguación Psiónica Arma Psiónica Ataque Cerebral Aumentar Característica Física Campo de Fuerza Curación Acelerada Disipar Poderes Psiónicos Dormir Empatía Empatía Defensiva de Combate Empatía Ofensiva de Combate Empujón Mental Enlace Telepático Entender Lenguas Escudo Mental Falsa Amistad Forma Astral Imagen Reflejada Infravisión Invisibilidad Percepción Extrasensorial Rayo Mental Rayo Radiactivo Salto Psiónico Sanguijuela Telepatía Teleportación Telequinesis Visión Psiónica Vuelo Psiónico tropomórfica, lo que no quita para que el jugador pueda elegir una forma alternativa para su personaje robot, imitando un animal o una criatura alienígena, o cualquier cosa por el estilo, siempre que el Narrador lo considere oportuno. Como decimos, existen cientos, si no miles, de modelos distintos de robots a lo largo y ancho de la Marca Estelar, aunque nosotros, a continuación, ofrecemos una configuración estándar, pues sería imposible abarcar todas las variantes. Todos los robots compartirán unos rasgos, y aparte escogerán 3 capacidades del robot de entre todas las presentes. Los robots no pueden llevar armaduras de ningún tipo (su “piel” ya es, en sí, una armadura), ni pueden llevar escudos, pero sí pueden equipar campos de fuerza. Sin embargo, pueden emplear cualquier arma que deseen con notable destreza. Los robots no se curan de manera normal, sino que sólo se pueden curar por medio de tiradas de Reparar. Siempre que se disponga de materiales, una tirada de Reparar curará tantos dados de 6 caras en PV como nivel de la habilidad Reparar tenga. Repararse a uno mismo reduce el nivel de habilidad que se tiene en 2, tanto para la tirada como para calcular los dados que se curan, por lo que un robot con Reparar 5 que intente repararse a si mismo, tirará como si su nivel de Reparar fuese 3... Y si tiene éxito se curará 3d6 dados. Los robots no duermen, no comen ni respiran. Sin embargo, necesitan entrar en modo de recarga durante 1 hora cada 100 horas de funcionamiento continuado. Si un robot no lo hiciera así, deberá realizar una tirada de Aguante cada hora o entrar en modo de recarga directamente durante 1 hora + 10 minutos por cada hora adicional que haya funcionado sin recargar. Un robot es inmune a la siguientes sustancias o efectos: el veneno, la enfermedad, la radiación, los peligros no corrosivos atmosféricos, los críticos, el vacío y cualquier otro efecto que afecte solo a seres orgánicos. Capacidades de Robot Escogeremos 3 capacidades de entre las siguientes. Además, al llegar a nivel 4, conseguiremos 1 capacidad adicional, también en nivel 8 y en nivel 12: Apéndices telescópicos: Los brazos del robot se pueden estirar, llegando hasta los 2 metros, lo que no sólo le permite coger cosas que estén más lejos, sino que le habilita para atacar a enemigos que estén más lejos. Es compatible con garras enormes, garras retráctiles, pinza en vez de mano y puños aplastadores. Batería secundaria: Una batería secundaria (algunas veces llamada una batería superflua o batería de reserva) proporciona al robot energía adicional, permitiéndole operar durante más tiempo. La batería secundaria permite al robot continuar operativo durante 200 horas (en lugar de las 100 horas normales) antes de que necesite apagarse y entrar en modo de recarga. Escudo Enorme: En lugar de una de una mano, el robot dispone de una especie de escudo móvil. Así pues, el robot no podrá llevar a cabo acciones que requieran las dos manos, pero esta capacidad proporciona un +2 a la clase de armadura (que se puede combinar con robot blindado y robot súper-blindado para un total de +6 CA). Escudo Retráctil: Uno de los brazos contiene un pequeño escudo retráctil que, cuando se extrae, proporciona un +1 a la clase de armadura. Garras Enormes: En lugar de una de las manos, el engendro mecánico tiene una garra enorme. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con esa garra puede causar 2d4 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, claro). Garras Retráctiles: Una de las manos contiene unas garras (retráctiles) que puede usar para combatir. Esas garras se consideran armas cuerpo a cuerpo y hacen daño 1d4+1. Maestría en los Lenguajes: Requiere la Habilidad Comunicaciones. El robot habla todos los lenguajes existentes como un nativo. Puede que además conozca lenguajes olvidados, pero para eso tendrá que superar tiradas de Comunicaciones con un -2 a su nivel de habilidad (si la tiene). Mecanismo de Resorte: Requiere la Habilidad Acrobacias. Este mecanismo permite a robots lanzar un objeto almacenado en un compartimento interno hasta 4 metros como una acción gratuita. El objeto no puede pesar más de 4 kg. Coger el objeto requiere una tirada de Acrobacias y se considera una acción gratuita. Pinza en vez de Mano: En lugar de una de las manos el robot tiene una pinza reforzada. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con la pinza puede provocar 1d6+1 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, obviamente). Además, sirve para cortar toda clase de cosas e incluso puede llegar a cortar metales de hasta 1 cm de grosor. Puños Aplastadores: En lugar de uno de los puños tiene una bola de acero. El robot no podrá llevar a cabo acciones que requieran las dos manos, pero con esa bola puede hacer 1d8 de daño cuerpo a cuerpo, y no puede ser desarmado (sin quitarle el brazo, evidentemente). Robot Blindado: Proporciona +2 CA, no se nota que está blindado hasta que se le ataca o dispara. Robot Flotante: El robot levita entre 3 y 10 centímetros sobre el suelo, por lo que ignorará por completo el terreno difícil cuando se desplace, y podrá saltar el doble de distancia. Robot Sobre Orugas: El robot, en lugar de ser humanoide, va sobre orugas. Su rango de movimiento convierte en 13 + su bono de DES, aunque el robot ignorará por completo el terreno difícil cuando se desplace. Robot Sobre Ruedas: El robot, en lugar de ser humanoide, se desplaza sobre ruedas. El rango de movimiento se convierte en 18 + su bono de DES. Robot Súper-Blindado: Requiere Robot Blindado. Proporciona otro +2 CA, para un total de +4 CA. El robot está claramente reforzado y se nota a simple vista. Reprogramable: Las habilidades de un robot con esta capacidad pueden ser reasignadas con la habilidad Computadora (excepto la propia computadora). Un robot puede usar su propia habilidad de Computadora sobre sí mismo para llevar a cabo esta reprogramación, pero recibe un -2 a su nivel de habilidad. Sistema de Autodestrucción: Para impedir la captura y análisis, el robot viene equipado con un poderoso explosivo. La carga destruye al robot desde dentro (no se requiere ataque), y un robot destruido de esta manera no puede ser reparado o recuperado. La explosión se trata como un ataque de área de 2 metros de efecto causando un daño de 4d6 + 1d6 /nivel del robot. El robot debe estar a 1 PV o más para activar este sistema. Sistemas de Diagnóstico Informático Avanzado: Proporciona +2 al nivel de habilidad Computadora (esta capacidad permite a un robot tener la habilidad Computadora a 7 y así no fallar nunca una tirada, aunque debemos recodar que los sistemas informáticos también imponen penalizadores). Sistemas de Sensores Avanzados: Requiere la Habilidad Percepción. Proporciona +2 al nivel de habilidad Percepción aunque esta capacidad nunca subirá la habilidad por encima de 5. Sistemas de Reparación Avanzados: Proporciona +2 al nivel de habilidad Reparar (esta capacidad permite a un robot tener la habilidad Reparar a 7 y así no fallar nunca una tirada, aunque no tendremos que olvidar que si se repara a si mismo sufrirá un -2, y dependerá de lo que repare, así como que la la falta de material puede proporcionar negativos adicionales). Visión en la Oscuridad: El robot puede ver perfectamente en la oscuridad.</p><p><b>Requisitos:</b> Inteligencia (INT) 13 y todos los demás a 10. <b>Característica principal:</b> Inteligencia (INT). <b>Dado de golpe:</b> 1d10. <b>Habilidades de clase:</b> Computadora, Reparar, más 4 Habilidades de Clase adicionales a elección del jugador. <b>Nivel máximo:</b> 13.</p><p>La tabla de progresión indica las capacidades de robot a elegir.</p>",
+  "hitDie": 10,
+  "primaryAbility": "int",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 13,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 13,
+  "hpFixedFrom": 10,
+  "hpFixed": 1,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": [
+     3
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 3000,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": [
+     3
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 6000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": [
+     3
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 12000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": [
+     4
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 24000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": [
+     4
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 48000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     10,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 11,
+    "extra": [
+     4
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 96000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": [
+     4
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 192000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": [
+     5
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 385000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": [
+     5
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 585000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": [
+     5
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 850000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": [
+     5
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 1100000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 16,
+    "extra": [
+     6
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 1300000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     2,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 16,
+    "extra": [
+     6
+    ]
+   }
+  ],
+  "skills": [
+   "Computadora",
+   "Reparar"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XNv5F3qc9dbQjVPw"
+}

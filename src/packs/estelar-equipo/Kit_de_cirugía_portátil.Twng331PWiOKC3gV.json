@@ -1,0 +1,30 @@
+{
+ "_id": "Twng331PWiOKC3gV",
+ "name": "Kit de cirugía portátil",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Permite curar 1d6 en lugar de 1d4 con tiradas de medicina, pero un fallo causa 2 PV si se usa, no 1 PV.</p>",
+  "quantity": 1,
+  "weight": 10.0,
+  "ve": 0,
+  "cost": 500.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Twng331PWiOKC3gV"
+}

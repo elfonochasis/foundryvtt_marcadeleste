@@ -1,0 +1,107 @@
+{
+ "_id": "lXkKHLSOeQBsA4Pe",
+ "name": "Broza Asesina",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 19,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6",
+  "saves": {
+   "veneno": 10,
+   "aparatos": 11,
+   "radiacion": 12,
+   "aliento": 13,
+   "psionica": 14
+  },
+  "saveText": "Aventurero/a Espacial 4",
+  "saveCat": "",
+  "morale": 10,
+  "treasure": "3.000",
+  "alignment": "",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d8<br><b>Habilidades generales:</b> Aguante 2, Escalar 2, Nadar 2, Percepción 2 y Sigilo 4</p><p>La broza asesina tiene el aspecto de un montón de vegetación en descomposición. En realidad se trata de una forma inteligente de planta con forma vagamente humanoide y un centro de control (su “cerebro”) en la zona del pecho. Se las puede encontrar en zonas de densa vegetación y lluvias abundantes. Planeta pantanosos, planetas ciénaga y sobre todo en planetas selváticos son sus lugares preferidos, pero cualquier lugar húmedo y subterráneo puede servir como guarida, y se les puede encontrar por toda la Marca Estelar. Son solitarias por naturaleza y no suelen compartir sus territorios con otras brozas. La única excepción sería un lugar con comida abundante. En su entorno natural son muy silenciosas y casi invisibles. La broza movediza espera pacientemente oculta en el suelo del pantano (en agujeros o en el agua), cuando alguna criatura pasa cerca o sobre ella, ataca. Son excelentes nadadoras, y se sabe que se han infiltrado en los campamentos de viajeros por la noche. Para atacar golpea con sus apéndices similares a brazos; una víctima golpeada por los dos en el mismo asalto queda enmarañada en la materia vegetal, y comenzará a ahogarse por el limo que cubre el cuerpo de la broza. El ahogamiento será letal en 2d4 asaltos, y la víctima puede intentar escapar con una tirada de Aguante. La muerte de la broza también la liberará. La vegetación que protege su cuerpo interno hace a la broza inmune a las armas romas, y recibe sólo la mitad del daño de armas cortantes y perforantes. La criatura es inmune al fuego, y sufre la mitad o ningún daño del frío dependiendo de si supera la tirada de salvación (cuando sea aplicable). El relámpago y las armas energéticas hacen que la broza crezca con cada ataque de este tipo, aumentando sus dados de golpe en 1 y su tamaño en 30 centímetros. Por la localización de su cerebro la broza asesina no puede ser destruida decapitándola o cercenándole sus miembros. La vegetación restante formará una nueva extremidad en un asalto. Sólo cuando se ha destruido suficiente cantidad de vegetación de su cuerpo finalmente morirá. Una broza herida sólo necesita descansar en una zona de follaje húmedo para sanar; se alzará de nuevo en doce horas, con sus puntos de golpe completos, y probablemente muy mal genio.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "kk8uAzPP7qsgqpNr",
+   "name": "Golpetazos (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 6,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +6"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lXkKHLSOeQBsA4Pe.kk8uAzPP7qsgqpNr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Broza Asesina",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lXkKHLSOeQBsA4Pe"
+}

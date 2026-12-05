@@ -1,0 +1,34 @@
+{
+ "_id": "g4gY2vteHOQIVzRn",
+ "name": "Salto Psiónico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede saltar hasta 5x NPP metros a lo alto, o 8 x NPP metros a lo largo mientras dura el poder. Las reglas de carga se aplican como si estuviese andando. Además, el psíquico nunca sufrirá daño por caídas iguales o inferiores a 20 x NPP metros, aunque el poder no esté activado (pero tendrá que descontar PP como si lo hubiese usado, y para ello debe tener PP disponibles).</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "10 x NPP asaltos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!g4gY2vteHOQIVzRn"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "P1FMz26cVOtdNueA",
+ "name": "Piedras de Poder",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Estas piedras tras activarlas otorgan al portador diferentes poderes durante los siguientes 10 días en función del color de las mismas. Las piedras de poder flotan alrededor de la cabeza del portador para otorgar sus efectos, y son claramente visibles. Como máximo una criatura puede usar tres piedras de poder a la vez. Los colores de las piedras y sus poderes son los siguientes: azul (+ 1 punto a Fuerza), amarillo (+1 punto a Inteligencia), blanco (regenera 1 pg/turno), dorado (+2 a CA), naranja (+1 punto a Destreza), Negro (+1 nivel de experiencia), plateado  109 (+1 a CA), rojo (+1 punto a Sabiduría), violeta (+1 punto a Constitución), y verde (+1 punto a Carisma). Usar aparatos alienígenas: 1d20</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 80000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!P1FMz26cVOtdNueA"
+}

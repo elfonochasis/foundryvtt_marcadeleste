@@ -1,0 +1,32 @@
+{
+ "_id": "D8yY65GMEWEvND5J",
+ "name": "Piel Dura",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante tiene una piel muy dura de tal forma que su CA aumenta permanentemente en una cantidad igual a la mitad de su nivel de mutación (NMut) redondeando hacia abajo, pero esta no le afecta y le permite llevar la clase de armadura que desee.</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!D8yY65GMEWEvND5J"
+}

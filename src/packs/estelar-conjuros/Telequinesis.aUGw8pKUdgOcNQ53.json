@@ -1,0 +1,34 @@
+{
+ "_id": "aUGw8pKUdgOcNQ53",
+ "name": "Telequinesis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede levantar y mover (a la misma velocidad que si lo llevase el mismo) objetos (nunca seres vivos)<br>cuyo peso no puede exceder 5 kilos por NPP con el que se lance el poder.<br>Si intenta romper algo o arrancar algún objeto con la telequinesis, funcionará como si tuviese la misma fuerza que el psíquico.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP metros",
+  "duration": "5 x NPP turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aUGw8pKUdgOcNQ53"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "rZ4ogu1XsxWsPQh5",
+ "name": "Vampiros Estelares",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 35,
+   "max": 35
+  },
+  "ac": {
+   "value": 17,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36 (60 volando)",
+  "saves": {
+   "veneno": 11,
+   "aparatos": 11,
+   "radiacion": 11,
+   "aliento": 14,
+   "psionica": 12
+  },
+  "saveText": "Psíquico 7",
+  "saveCat": "",
+  "morale": 11,
+  "treasure": "5.000 Cr",
+  "alignment": "",
+  "xp": 1750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> según arma o 1d10 + doble Pérdida de Energía o Especial<br><b>Habilidades generales:</b> Aguante 3, Averiguar Intenciones 3, Percepción 4 y Sigilo 4</p><p>Nadie sabe cuales fueron los primeros vampiros estelares, pero son los más peligrosos de los muertos vivientes. Poseen una fuerza descomunal y son temidos incluso entre los demás no muertos. Algunos habitan en cementerios en ruinas y criptas subterráneas y, en general, en lugares donde no pueden ser molestados por ningún mortal. Los que viven en planetas con soles amarillos rehuyen la luz solar ocultándose de sus nocivos efectos dormitando en sus ataúdes durante el día. De esta manera, además regeneran su vitalidad. Pero los que viven en otros planetas solo duermen en ataúdes para regenerar su vitalidad. Tienen la capacidad de cambiar su aspecto, pudiéndose transformar en dos criaturas nativas del planeta del que sean originarios, pero gustan de transformarse siempre en una criatura voladora y en algún cazador. En este estado de transmutación, el vampiro atacaría como si se tratara de la criatura en la que se ha transformado, pero conservando su CA, dados de golpe, tiradas de salvación y moral sin cambios. Durante cada transformación, el vampiro regenera 1 tercera parte de sus puntos de daño. Otra de las terribles habilidades de estos seres es su capacidad de cambiar a un estado gaseoso. De esta manera se puede evaporar de la vista de sus enemigos y volar. En estado gaseoso un vampiro sigue conservando sus características, pero no puede atacar ni ser atacado, excepto por medio de la psiónica. En su forma humanoide (la de su especie original), el vampiro estelar puede realizar un ataque de toque o un ataque de mirada, además de comandar a otras criaturas: El toque de un vampiro causa en su víctima una doble pérdida de energía (eliminando 2 niveles de experiencia), además del daño infligido. Con su mirada el vampiro estelar puede hechizar a su presa como si usase el poder psiónico Falsa Amistad. Cualquier víctima de la mirada del vampiro estelar debe superar una TS contra psíquica con un penalizador de -2 o caerá bajo los efectos del poder Falsa Amistad. Cualquier aventurero que haya muerto a manos de un vampiro estelar, regresará de la muerte transcurridos 3 días convertido, a su vez, en un vampiro estelar esclavo de quien le causó tal desdicha. Existen unas pocas maneras de enfrentarse a un vampiro estelar, pero tienen varias debilidades. No pueden cruzar una corriente natural de agua, ni siquiera pueden sobrevolarla, a menos que lo hagan a través de un puente, a bordo de un barco o mientras reposan en sus ataúdes. Si son salpicados por este elemento, reciben 1d8 puntos de daño, y los biogeles curativos que se le lancen le causan el mismo daño que deberían curar. Una de las maneras más efectivas de eliminar a los vampiros estelares es atravesando su corazón con una estaca de madera. Esta herida le causa una muerte fulminante. También son especialmente sensibles a la luz natural de los soles amarillos (no del resto de soles). Si un vampiro queda expuesto a los rayos de un sol amarillo, debe superar una tirada de salvación contra radiación cada asalto o morirá desintegrado. Sólo la luz natural de un sol amarillo le causa daño real.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "fzneE8r0fSC0Rhdc",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +7</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 7,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +7"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rZ4ogu1XsxWsPQh5.fzneE8r0fSC0Rhdc"
+  },
+  {
+   "_id": "9hvDgsY24eLqnl3C",
+   "name": "Toque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gooey-daemon.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +7</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 7,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +7"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!rZ4ogu1XsxWsPQh5.9hvDgsY24eLqnl3C"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Vampiros Estelares",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!rZ4ogu1XsxWsPQh5"
+}

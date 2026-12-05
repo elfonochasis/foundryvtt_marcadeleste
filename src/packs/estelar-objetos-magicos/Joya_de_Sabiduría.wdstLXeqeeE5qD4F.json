@@ -1,0 +1,30 @@
+{
+ "_id": "wdstLXeqeeE5qD4F",
+ "name": "Joya de Sabiduría",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>se trata de una joya con una gema incrustada en forma de corazón en miniatura de gran detalle, bastante de desagradable de ver pues muestra venas e incluso al mirarlo uno juraría que gotea sangre, siendo caliente al tacto. Una vez puesta, el portador aumenta su puntuación de Sabiduría en 2, pero su puntuación en Carisma disminuye en 1.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 5000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wdstLXeqeeE5qD4F"
+}

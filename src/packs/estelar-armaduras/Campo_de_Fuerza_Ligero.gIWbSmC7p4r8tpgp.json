@@ -1,0 +1,34 @@
+{
+ "_id": "gIWbSmC7p4r8tpgp",
+ "name": "Campo de Fuerza Ligero",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Campo de fuerza (ver Equipo del manual).</p>",
+  "quantity": 1,
+  "weight": 3.0,
+  "ve": 0,
+  "cost": 6000.0,
+  "acBonus": 6,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "Cantante de Rock, Explorador Estelar, Mutante, Pirata Espacial",
+  "slot": "field"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gIWbSmC7p4r8tpgp"
+}

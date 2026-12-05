@@ -1,0 +1,37 @@
+{
+ "_id": "kLnoPdcwdzbPgJLr",
+ "name": "Rifle Gauss",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Energía (100) y Proyectiles (50). Disparos: 1/5</p>",
+  "quantity": 1,
+  "weight": 5.0,
+  "ve": 0,
+  "cost": 10000.0,
+  "damage": "1d12",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "60 m / 120 m / 180 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Energía (100) y Proyectiles (50). Disparos: 1/5"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kLnoPdcwdzbPgJLr"
+}

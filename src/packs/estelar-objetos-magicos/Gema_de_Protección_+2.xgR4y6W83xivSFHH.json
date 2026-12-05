@@ -1,0 +1,30 @@
+{
+ "_id": "xgR4y6W83xivSFHH",
+ "name": "Gema de Protección +2",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>tiene la apariencia de un insecto alienígena tallado en una gema. Concede al portador un bonificador de mejora de armadura de +1, +2 ó +3 según el tipo, aunque para activarlo y que una persona pueda usarlo se requiere una tirada de usar aparatos alienígenas causando tantos dados de 8 de daño como protección proporcione la joya al que haga la tirada (no necesariamente el portador) en caso de fallo, o causando ese mismo daño al que va a llevarla, que a partir de ese momento tendrá la gema en forma de animal fusionada en el centro de su pecho, recibiendo el bono de la protección. La gema de protección solo se soltará cuando el portador muera, y para poder usarla habrá que realizar el proceso de nuevo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 8000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xgR4y6W83xivSFHH"
+}

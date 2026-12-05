@@ -1,0 +1,30 @@
+{
+ "_id": "slPepbJ4P6g7oeKg",
+ "name": "Sensores científicos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Proporciona +1 a Ciencia pero nunca permiten superar el nivel de habilidad 5 y requieren tener Ciencia 1 y Computadora 2 para poder usarlos.</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 1000.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!slPepbJ4P6g7oeKg"
+}

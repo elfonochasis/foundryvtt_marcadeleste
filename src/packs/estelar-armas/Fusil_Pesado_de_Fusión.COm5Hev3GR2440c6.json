@@ -1,0 +1,37 @@
+{
+ "_id": "COm5Hev3GR2440c6",
+ "name": "Fusil Pesado de Fusión",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Energía (250)</p>",
+  "quantity": 1,
+  "weight": 8.0,
+  "ve": 0,
+  "cost": 30000.0,
+  "damage": "8d6",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "80 m / 110 m / 200 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Energía (250)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!COm5Hev3GR2440c6"
+}

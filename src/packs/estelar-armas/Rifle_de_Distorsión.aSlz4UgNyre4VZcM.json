@@ -1,0 +1,37 @@
+{
+ "_id": "aSlz4UgNyre4VZcM",
+ "name": "Rifle de Distorsión",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Energía (50). Disparos: 1/5</p>",
+  "quantity": 1,
+  "weight": 8.0,
+  "ve": 0,
+  "cost": 28000.0,
+  "damage": "2d6+2",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "150 m / 300 m / 450 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Energía (50). Disparos: 1/5"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aSlz4UgNyre4VZcM"
+}

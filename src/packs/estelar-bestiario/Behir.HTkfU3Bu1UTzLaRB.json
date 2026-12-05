@@ -1,0 +1,255 @@
+{
+ "_id": "HTkfU3Bu1UTzLaRB",
+ "name": "Behir",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/sea-serpent.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 60,
+   "max": 60
+  },
+  "ac": {
+   "value": 15,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15, 7 trepando",
+  "saves": {
+   "veneno": 6,
+   "aparatos": 7,
+   "radiacion": 8,
+   "aliento": 7,
+   "psionica": 10
+  },
+  "saveText": "Aventurero/a Espacial 12",
+  "saveCat": "",
+  "morale": 9,
+  "treasure": "9.000 Cr",
+  "alignment": "",
+  "xp": 2125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> 2d4 mordisco y 1d4+1 constricción o 2d4 mordisco y 1d6 garrazo o 6d6 relámpago<br><b>Habilidades generales:</b> Acrobacias 3, Aguante 4, Escalar 4, Nadar 3, Percepción 2 y Sigilo 2</p><p>Un behir es una criatura alienígena con forma de serpiente con doce patas y de escamas de color azulado. Sus patas le permiten desplazarse a una velocidad considerable y también trepar por todo tipo de superficies. La cabeza tiene una forma similar a la de un cocodrilo. Los behir son inmunes a la electricidad y al veneno. Ataca mordiendo con sus fauces y enroscando su cuerpo alrededor de su víctima para constreñirla. Si el ataque de constricción tiene éxito, la víctima sufrirá 6 ataques de garra en el siguiente asalto. El behir puede descargar un relámpago de 6 metros de largo desde sus fauces una vez cada 10 asaltos. Este relámpago causará 6d6 puntos de daño a no ser que la víctima supere una salvación contra arma de aliento, en cuyo caso recibirá sólo la mitad del daño. Si obtiene un 20 en una tirada de ataque de mordisco, engullirá a su presa de un solo golpe. La criatura engullida recibe 1/6 de sus puntos de vida actuales en daño cada asalto posterior, hasta que muere en el sexto asalto. Se puede intentar escapar de las entrañas del behir atacándole (CA 7, sólo armas de filo, se ataca con un penalizador de -4 por el escaso sitio que hay para moverse). Cada asalto que la víctima permanezca dentro la debilita, sufriendo un penalizador acumulativo de -1 a sus tiradas de daño. El behir tarda 12 turnos en digerir el cuerpo, llegado ese punto la víctima se disuelve por completo y no puede siquiera ser resucitada. La tendencia del behir a tragarse enteras a sus presas puede hacer que en un 10% de las ocasiones se encuentren algunos objetos de valor en las entrañas del monstruo. La mayor parte de las veces serán gemas (01-60 en 1d100). Otras posibilidades incluyen joyas variadas (61-90) o un pequeño objeto alienígena de naturaleza indigesta (91-100). Las escamas de los behir son muy valoradas por su dureza y color, y algunos herreros pueden llegar a pagar hasta 500 créditos por ellas para crear una armadura de escamas azul increíblemente ornada. Constructos Los constructos, también llamados golems por los más doctos, son creaciones monstruosas no robóticas a las que se les insufla vida gracias a antiquísimos rituales alienígenas. A estos constructos sólo les afectan las armas alienígenas y los poderes psiónicos. Son inmunes a los poderes de Dormir y Falsa amistad, así como a los efectos de ataques basados en gases y otras sustancias tóxicas como venenos. La creación de un constructo es muy costosa tanto en tiempo como en recursos. Los constructos aquí mostrador son los más usuales, aunque pueden ser construidos de diferentes materiales. El Narrador tiene libertad para imaginar sus propias creaciones y dotarlas de poderes especiales. Constructos de Madera Estos monstruos son realizados con apariencia humanoide, aunque nunca completamente humana. Su movimiento es torpe y sufren un penalizador de -1 a las tiradas de iniciativa. Aunque son inmunes a todos los ataques basados en el frío y a los poderes psiónicos, sufren un penalizador de -2 en las tiradas de salvación contra fuego, ya que por su naturaleza arden fácilmente y el daño de fuego les causa el doble de PV. Constructos de Huesos Alienígenas Constructos Madera Huesos Alienígenas Cristal Alienígena Metal Estelar C.A. DG (PV) 3 (15) 6 (30) 10 (60) 20 (120) Movimiento Ataque 1 puñetazo +3 4 armas +6 2 garras +10 o 1 mordisco +10 1 puñetazo +20 + especial Daño 1d8 por puñetazo Según armas 2d6 por garras o 2d10 por mordisco 3d10 + especial Salvación AE2 AE4 AE5 AE10 Habilidades Generales Aguante 3, Intimidar 2 Aguante 4, Intimidar 4 Aguante 3, Intimidar 3, Sigilo 4 Aguante 5, Intimidar 5 Moral Valor del tesoro Ninguno Ninguno Ninguno Ninguno Valor P.X. 1.600 4.300 Estos constructos están forjados a base de entrelazar restos de cadáveres alienígenas hasta conseguir una forma humanoide de cuatro brazos (o quien sabe, quizás estén hechos a partir de una especie alien de cuatro brazos). Sea como fuere, en cada una de sus extremidades pueden portar un arma. Durante un encuentro, el constructo es capaz de combatir cuerpo a cuerpo contra dos enemigos al mismo tiempo. Constructos de Cristal de Leng Suelen parecer extraños monstruos con garras, pero están hechos de singulares aleaciones cristalinas que les permiten camuflarse en su entorno, y además, tienen una habilidad especial para detectar criaturas invisibles con un alcance de 20 metros. Constructos de Metal Estelar Estas creaciones se asemejan a gigantes de extraño metal verdoso que brilla con efectos rojizos, aunque es difícil de ver pues están ardiendo continuamente, su sangre es fuego líquido y cualquier criatura que reciba un ataque de un constructo de metal estelar sufre 1d10 puntos de daño extra debido al enorme calor que desprende la criatura (a menos que tenga resistencia al fuego). Asimismo, cualquiera que ataque a este monstruo cuerpo a cuerpo, deberá superar una TS contra armas de aliento o sufrirá 2d6 puntos de daño por el fuego que le rodea. Los constructos de metal estelar no se ven afectados por los ataques basados en el fuego o plasma.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "7vpnjajs6u8qTUQe",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +12</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 12,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +12"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HTkfU3Bu1UTzLaRB.7vpnjajs6u8qTUQe"
+  },
+  {
+   "_id": "tGqDM1vpvnvbJrnX",
+   "name": "Constricción",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +10</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+1",
+    "bonus": 10,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +10"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HTkfU3Bu1UTzLaRB.tGqDM1vpvnvbJrnX"
+  },
+  {
+   "_id": "YGGzSmff9CMZCwmd",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +12</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 12,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +12"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HTkfU3Bu1UTzLaRB.YGGzSmff9CMZCwmd"
+  },
+  {
+   "_id": "deVEbarc5AabqnpM",
+   "name": "Garrazos (×6)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +10</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 10,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +10"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HTkfU3Bu1UTzLaRB.deVEbarc5AabqnpM"
+  },
+  {
+   "_id": "VsR8YZrhCy5gSySU",
+   "name": "Relámpago",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +12</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "6d6",
+    "bonus": 12,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +12"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HTkfU3Bu1UTzLaRB.VsR8YZrhCy5gSySU"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Behir",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!HTkfU3Bu1UTzLaRB"
+}

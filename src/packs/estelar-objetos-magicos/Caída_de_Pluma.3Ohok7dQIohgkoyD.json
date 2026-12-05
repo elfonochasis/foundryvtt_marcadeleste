@@ -1,0 +1,30 @@
+{
+ "_id": "3Ohok7dQIohgkoyD",
+ "name": "Caída de Pluma",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Esta joya tiene grabadas tres plumas de un animal desconocido. Permite al portador, en caso de caída desde una altura superior a 2 metros y pronunciando la palabra de mando, caer como si fuera una pluma y evitar todo el daño que pudiera sufrir por la caída.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2200,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3Ohok7dQIohgkoyD"
+}

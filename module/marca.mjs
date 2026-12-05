@@ -32,7 +32,7 @@ Hooks.once("init", () => {
   game.settings.register(ID, "exploration", { scope: "world", config: false, type: Object, default: {} });
   const flag = (k, def = true) => game.settings.register(ID, k, { name: `MARCA.Settings.${k}.name`, hint: `MARCA.Settings.${k}.hint`, scope: "world", config: true, type: Boolean, default: def });
   game.settings.register(ID, "initMode", { name: "MARCA.Settings.initMode.name", hint: "MARCA.Settings.initMode.hint", scope: "world", config: true, type: String,
-    default: MARCA.variants[game.settings.get(ID, "variant")]?.like === "osr" ? "side" : "individual",
+    default: MARCA.variants[game.settings.get(ID, "variant")]?.like === "osr" && MARCA.variants[game.settings.get(ID, "variant")]?.engine !== "estelar" ? "side" : "individual",
     choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
   flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("spellTables"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
   flag("powerPoints"); flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");

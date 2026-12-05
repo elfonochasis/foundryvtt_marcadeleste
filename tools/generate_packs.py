@@ -533,6 +533,11 @@ for game, rs in (("aventuras", "aventuras"), ("cronicas", "cronicas")):
     sel(lambda n: n.startswith("Poción"), "Pociones (aleatoria)", "Poción al azar del compendio.")
     sel(lambda n: n.startswith("Pergamino"), "Pergaminos (aleatoria)", "Pergamino al azar del compendio (tipo según el nivel del conjuro inscrito).")
 
+# ================= LA MARCA ESTELAR =================
+import estelar_packs
+estelar_packs.build(add, add_actor, p, packs, actors)
+LAB2.update({"rasgos": "Mutaciones y deformaciones", "conjuros": "Poderes psiónicos y biogeles"}) if False else None
+
 if os.path.isdir(OUT): shutil.rmtree(OUT)
 for pack,docs in packs.items():
     os.makedirs(os.path.join(OUT,pack))
@@ -546,7 +551,7 @@ for pack,docs in tables.items():
     os.makedirs(os.path.join(OUT,pack))
     for doc in docs:
         json.dump(doc,open(os.path.join(OUT,pack,f"{doc['name'].replace('/','-').replace(' ','_').replace('(','').replace(')','').replace(':','').replace('%','')}.{doc['_id']}.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
-json.dump([{"name":k,"label":("Aventuras: " if k.startswith("aventuras") else "Crónicas: ")+LAB2[k.split("-",1)[1]],"type":"Actor" if k in actors else "RollTable" if k in tables else "Item","path":f"packs/{k}","system":SYS} for k in sorted(list(packs)+list(actors)+list(tables))],
+json.dump([{"name":k,"label":("Aventuras: " if k.startswith("aventuras") else "Estelar: " if k.startswith("estelar") else "Crónicas: ")+LAB2[k.split("-",1)[1]],"type":"Actor" if k in actors else "RollTable" if k in tables else "Item","path":f"packs/{k}","system":SYS} for k in sorted(list(packs)+list(actors)+list(tables))],
           open(os.path.join(ROOT,"tools","packs-manifest.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 print({k:len(v) for k,v in {**packs,**actors,**tables}.items()})
 

@@ -1,0 +1,30 @@
+{
+ "_id": "Ax5EwewkohY38rao",
+ "name": "Teseracto de Salto",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El portador de esta joya (generalmente un teseracto energético estabilizado engarzado en un gargantilla) puede realizar saltos de hasta 10 metros hacia delante y 5 hacia atrás, o bien a los lados o para arriba.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2500,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ax5EwewkohY38rao"
+}

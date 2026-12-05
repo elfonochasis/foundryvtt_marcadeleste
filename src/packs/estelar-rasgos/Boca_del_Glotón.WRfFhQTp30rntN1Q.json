@@ -1,0 +1,32 @@
+{
+ "_id": "WRfFhQTp30rntN1Q",
+ "name": "Boca del Glotón",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado tiene una boca enorme que ocupa todo su estómago. Es capaz de digerir todo tipo de sustancia que se le introduzca, obteniendo de ello nutrientes, por pocos que tenga. Aunque, la boca no para de babear, salivar y eructar, por lo que la característica de Carisma del mutado disminuye en una cantidad igual a su nivel de mutación.</p>",
+  "source": "Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WRfFhQTp30rntN1Q"
+}

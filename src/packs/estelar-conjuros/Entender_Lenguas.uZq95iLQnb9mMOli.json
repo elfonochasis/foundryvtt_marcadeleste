@@ -1,0 +1,34 @@
+{
+ "_id": "uZq95iLQnb9mMOli",
+ "name": "Entender Lenguas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede usar sus poderes para intuir lo que una persona quería decir cuando escribía algo, entendiendo así cosas escritas en lenguas que no habla o conoce, por muy distintas que sean de la propia lengua materna de nuestro psiónico.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "10 x NPP minutos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uZq95iLQnb9mMOli"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "uJUrxQRLCCltSN7p",
+ "name": "Enlace Telepático",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede enlazar a tantas personas como su nivel de psíquico (sin contarlo a él) en un enlace telepático (que puede ser resistido con una TS contra psiónica) y que permite a quienes participen en él comunicarse mentalmente sin que nadie lo pueda percibir por métodos no psiónicos.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "100 x NPP metros",
+  "duration": "5 x NPP minutos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uJUrxQRLCCltSN7p"
+}

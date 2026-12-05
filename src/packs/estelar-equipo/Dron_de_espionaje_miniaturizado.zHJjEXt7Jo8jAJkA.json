@@ -1,0 +1,30 @@
+{
+ "_id": "zHJjEXt7Jo8jAJkA",
+ "name": "Dron de espionaje miniaturizado",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Pequeño dron dotado de microcámaras que puede manejarse por control remoto</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 0,
+  "cost": 10000.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zHJjEXt7Jo8jAJkA"
+}

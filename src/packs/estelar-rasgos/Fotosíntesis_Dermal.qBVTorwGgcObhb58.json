@@ -1,0 +1,32 @@
+{
+ "_id": "qBVTorwGgcObhb58",
+ "name": "Fotosíntesis Dermal",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante o mutado tiene la piel de color verde, al igual que la sangre, y son capaces de hacer la fotosíntesis, así pues, mientras esté bajo la luz del sol, se cura a la hora tantos puntos de vida como nivel de mutación (NMut) tenga, aunque realmente es una curación natural muy rápida, no una regeneración. Si el mutante o mutado se pasa más de 24 horas sin estar bajo la luz del sol, como mínimo tantas horas como su nivel de mutación, dejará de curarse de manera natural hasta que pueda volver a estar bajo la luz solar tantas horas como su nivel de mutación. Nota: No necesariamente tiene que ser la luz de nuestro Sol, sino de cualquier estrella en un sistema planetario, obviamente.</p>",
+  "source": "Mutación y Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qBVTorwGgcObhb58"
+}

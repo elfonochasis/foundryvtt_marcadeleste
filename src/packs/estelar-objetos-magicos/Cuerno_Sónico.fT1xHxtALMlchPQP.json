@@ -1,0 +1,30 @@
+{
+ "_id": "fT1xHxtALMlchPQP",
+ "name": "Cuerno Sónico",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Esta cosa, proveniente de una extraña criatura alienígena, suena como un cuerno normal, sin embargo, cuando se sopla por uno de sus extremos para hacerlo sonar, sale del mismo un sonido brutal que aturde e inflige daño a cualquier criatura que esté a menos de 25 metros de radio. Las criaturas afectadas deberán realizar una tirada de salvación contra poderes psiónicos, si la superan quedarán aturdidos durante un asalto, si la fallan quedarán aturdidos durante 2d4 asaltos y sufren 1d10 puntos de golpe. Usar aparatos alienígenas: mismo efecto que las víctimas.  112</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 20000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fT1xHxtALMlchPQP"
+}

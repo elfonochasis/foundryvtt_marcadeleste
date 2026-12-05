@@ -1,0 +1,30 @@
+{
+ "_id": "2mo80x7ZWpr7zaWB",
+ "name": "Teseracto de Telequinesis",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Mediante esta joya el usuario puede mover objetos de hasta un máximo de 200 kg, el Narrador lanzará 1d100 y multiplicara el número que salga por dos, este resultado será el peso máximo del objeto que se puede mover con este anillo. Sólo es posible mover un objeto a la vez. Usar aparatos alienígenas: 2d6 Objetos Alienígenas</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 25000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2mo80x7ZWpr7zaWB"
+}

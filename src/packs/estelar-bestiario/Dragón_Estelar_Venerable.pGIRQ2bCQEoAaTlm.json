@@ -1,0 +1,181 @@
+{
+ "_id": "pGIRQ2bCQEoAaTlm",
+ "name": "Dragón Estelar Venerable",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/dragon-head.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 14,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 84,
+   "max": 84
+  },
+  "ac": {
+   "value": 23,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 (24 volando)",
+  "saves": {
+   "veneno": 3,
+   "aparatos": 3,
+   "radiacion": 4,
+   "aliento": 4,
+   "psionica": 6
+  },
+  "saveText": "Aventurero/a Espacial 20",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "42.000 mo",
+  "alignment": "",
+  "xp": 10000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "Dragón Estelar",
+  "special": "<p><b>Daño:</b> 2d8 / 2d8 / 6d6 / 6d4<br><b>Habilidades generales:</b> Acrobacias 5, Aguante 5, Averiguar Intenciones 5, Percepción 5 y Sigilo 5<br><b>Habilidades de clase:</b> Ciencia 5, Usar Aparatos Alienígenas 5, Usar Sustancias Peligrosas 5<br><b>Arma de aliento:</b> 30x10 - Cono de Plasma</p>",
+  "notes": "Aventuras en la Marca Estelar, pág. 147"
+ },
+ "items": [
+  {
+   "_id": "TwTri3qC15Ac6ai9",
+   "name": "Garras (×2)",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +14</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 14,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +14"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pGIRQ2bCQEoAaTlm.TwTri3qC15Ac6ai9"
+  },
+  {
+   "_id": "1U5XMgl4pXUKnX2M",
+   "name": "Mordedura",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +14</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "6d6",
+    "bonus": 14,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +14"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pGIRQ2bCQEoAaTlm.1U5XMgl4pXUKnX2M"
+  },
+  {
+   "_id": "iXvQ0y5eW37Z5s14",
+   "name": "Un coletazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +11</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "6d4",
+    "bonus": 11,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +11"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pGIRQ2bCQEoAaTlm.iXvQ0y5eW37Z5s14"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dragón Estelar Venerable",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!pGIRQ2bCQEoAaTlm"
+}

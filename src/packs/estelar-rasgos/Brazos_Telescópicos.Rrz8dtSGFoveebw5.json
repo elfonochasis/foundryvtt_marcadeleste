@@ -1,0 +1,32 @@
+{
+ "_id": "Rrz8dtSGFoveebw5",
+ "name": "Brazos Telescópicos",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante puede alargar sus brazos a voluntad, pudiendo atacar con armas cuerpo a cuerpo a enemigos que estén a tantos metros de él como su nivel de mutación (NMut). Por desgracia, no puede llevar ninguna clase de armadura que cubra los brazos.</p><p>Alcance: Personal (tantos metros como NMut)</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Rrz8dtSGFoveebw5"
+}

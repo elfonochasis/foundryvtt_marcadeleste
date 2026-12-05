@@ -1,0 +1,30 @@
+{
+ "_id": "6FS0h3Msv9ZF3PrB",
+ "name": "Botas de Salto",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Cualquiera que se ponga estas botas tiene la habilidad de realizar grandes saltos de hasta 10 metros sin tener siquiera que correr para tomar impulso y de 20 metros si corre para tomar impulso.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 5000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6FS0h3Msv9ZF3PrB"
+}

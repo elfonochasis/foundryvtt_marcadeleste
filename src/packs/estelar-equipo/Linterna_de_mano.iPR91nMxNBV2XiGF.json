@@ -1,0 +1,30 @@
+{
+ "_id": "iPR91nMxNBV2XiGF",
+ "name": "Linterna de mano",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/lantern.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Ilumina 20m en una dirección, dura 60 turnos (6 horas)</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 10.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iPR91nMxNBV2XiGF"
+}

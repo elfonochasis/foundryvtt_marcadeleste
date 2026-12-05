@@ -1,0 +1,346 @@
+{
+ "_id": "cwRKuqPET8dSxTkv",
+ "name": "Psíquico",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Aquellos versados en el uso de las fuerzas psiónicas, en la manipulación de la energía preterpsíquica que impregna el mundo de la Marca Estelar desde que los Arcaicos se retiraron, son conocidos como psiónicos o, más comúnmente, psíquicos (psiones para los elfos). Los psíquicos son capaces de desencadenar poderes extraordinarios a medida que ganan niveles y experiencia, pero por ello pasan gran parte de su vida entrenando y perfeccionando sus mentes, lo que les impide descollar en otros campos. Los psíquicos no pueden llevar ningún tipo de armadura o escudo, pero si campos de fuerza. Sólo les está permitido emplear armas ligeras a distancia y armas simples cuerpo a cuerpo. Los psíquicos, en lugar de tirar 1d6 para la característica de Psiónica, lanzarán 2d6+6. El valor resultante nos indicará su nivel de poder psiónico, la cantidad de poderes psiónicos iniciales (que se sumarán a los poderes que el psíquico conoce por nivel) y la cantidad de tiradas que efectuar en la Tabla de Deformaciones (en realidad, la capacidad de los psíquicos de captar el poder de la Psicoesfera y emplearlo a voluntad, es fruto de la facultad mutagénica de la energía preterpsíquica, que ha alterado su fisiología encefálica y neuronal). Además, el nivel del psíquico determinará la cantidad de puntos de poder de los que dispone para usar sus poderes (cada poder cuesta tantos puntos como el nivel de poder al que se usen).</p><p><b>Requisitos:</b> Inteligencia (INT) 12. <b>Característica principal:</b> Inteligencia (INT). <b>Dado de golpe:</b> 1d4. <b>Habilidades de clase:</b> Ciencia, Delito, Medicina y Usar Aparatos Alienígenas. <b>Nivel máximo:</b> 14.</p><p>La tabla de progresión indica los poderes conocidos y los puntos de poder (cada poder cuesta tantos puntos como el nivel de poder con que se use).</p>",
+  "hitDie": 4,
+  "primaryAbility": "int",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 12,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 14,
+  "hpFixedFrom": 10,
+  "hpFixed": 1,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": [
+     1,
+     5
+    ]
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": [
+     2,
+     7
+    ]
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": [
+     2,
+     13
+    ]
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": [
+     3,
+     15
+    ]
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": [
+     4,
+     17
+    ]
+   },
+   {
+    "level": 6,
+    "xp": 40000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": [
+     4,
+     23
+    ]
+   },
+   {
+    "level": 7,
+    "xp": 80000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": [
+     5,
+     25
+    ]
+   },
+   {
+    "level": 8,
+    "xp": 160000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": [
+     6,
+     27
+    ]
+   },
+   {
+    "level": 9,
+    "xp": 300000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": [
+     6,
+     33
+    ]
+   },
+   {
+    "level": 10,
+    "xp": 450000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": [
+     7,
+     35
+    ]
+   },
+   {
+    "level": 11,
+    "xp": 600000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": [
+     8,
+     37
+    ]
+   },
+   {
+    "level": 12,
+    "xp": 750000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": [
+     8,
+     43
+    ]
+   },
+   {
+    "level": 13,
+    "xp": 900000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": [
+     9,
+     45
+    ]
+   },
+   {
+    "level": 14,
+    "xp": 1100000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": [
+     10,
+     47
+    ]
+   }
+  ],
+  "skills": [
+   "Ciencia",
+   "Delito",
+   "Medicina",
+   "Usar Aparatos Alienígenas"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cwRKuqPET8dSxTkv"
+}

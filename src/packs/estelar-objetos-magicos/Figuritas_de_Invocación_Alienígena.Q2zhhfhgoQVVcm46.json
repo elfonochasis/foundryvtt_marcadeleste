@@ -1,0 +1,30 @@
+{
+ "_id": "Q2zhhfhgoQVVcm46",
+ "name": "Figuritas de Invocación Alienígena",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>cada una de esta figuritas aparenta ser una estatua diminuta de aproximadamente 30 centímetros de alto representando a una criatura alienígena tipo arcaico menor. Si se lanza la figurita al tiempo que se pronuncia la palabra de mando, ésta se convertirá durante los próximos 5 minutos en la criatura alienígena representada. Usar aparatos alienígenas: si se falla la criatura aparece, pero ataca al portador.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 20000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Q2zhhfhgoQVVcm46"
+}

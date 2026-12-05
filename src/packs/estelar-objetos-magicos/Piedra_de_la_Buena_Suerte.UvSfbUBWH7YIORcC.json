@@ -1,0 +1,30 @@
+{
+ "_id": "UvSfbUBWH7YIORcC",
+ "name": "Piedra de la Buena Suerte",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>esta piedra de obsidiana perfectamente pulida concede al portador un bonificador +1 a todas sus tiradas de salvación. Además, si se supera una tirada de usar aparatos alienígenas: 3d6, el portador puede repetir una tirada de salvación de su elección. Esta segunda tirada será definitiva aunque el resultado sea peor que el de la primera.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 10000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UvSfbUBWH7YIORcC"
+}

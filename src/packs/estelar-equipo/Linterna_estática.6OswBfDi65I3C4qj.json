@@ -1,0 +1,30 @@
+{
+ "_id": "6OswBfDi65I3C4qj",
+ "name": "Linterna estática",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/lantern.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Ilumina 10 m en todas direcciones, dura 120 turnos (12 horas)</p>",
+  "quantity": 1,
+  "weight": 5.0,
+  "ve": 0,
+  "cost": 25.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6OswBfDi65I3C4qj"
+}

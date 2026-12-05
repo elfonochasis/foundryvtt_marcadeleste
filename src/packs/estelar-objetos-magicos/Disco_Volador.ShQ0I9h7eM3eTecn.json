@@ -1,0 +1,30 @@
+{
+ "_id": "ShQ0I9h7eM3eTecn",
+ "name": "Disco Volador",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Nadie sabe cómo exactamente, pero algunas civilizaciones alienígenas disponen de la tecnología para fabricar estos maravilloso discos voladores, capaces de moldear la gravedad a su antojo. Cada tipo tendrá una velocidad de vuelo, carga y tamaño diferente tal y como se recoge en la siguiente tabla: Tamaño Capacidad Velocidad Peso 1 m x 1,50 m 1 persona 40 150 kg 1,50 m x 2 m 2 personas 35 300 kg 2 m x 2,5 m 3 personas 30 450 kg 2,5 m x 3 m 4 personas 25 600 kg El uso del disco requiere superar una tirada de usar aparatos alienígenas: 1d10. Una vez activado el disco, éste responderá a las acciones verbales del aventurero que lo activó, y funcionará durante las siguientes 6 horas, momento en el que será necesario realizar una nueva tirada de usar aparatos alienígenas. Si se desactiva en pleno vuelo nunca cae, sino que deposita a los que vayan en él en la superficie.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 50000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ShQ0I9h7eM3eTecn"
+}

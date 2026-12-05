@@ -1,0 +1,144 @@
+{
+ "_id": "aYx2Y3zJwgiQJRxt",
+ "name": "Medusa",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/medusa-head.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 24,
+   "max": 24
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9",
+  "saves": {
+   "veneno": 10,
+   "aparatos": 12,
+   "radiacion": 11,
+   "aliento": 13,
+   "psionica": 14
+  },
+  "saveText": "Marine Espacial 4",
+  "saveCat": "",
+  "morale": 8,
+  "treasure": "1.100 Cr",
+  "alignment": "",
+  "xp": 175,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> según arma o 1d6 + veneno o Especial<br><b>Habilidades generales:</b> Aguante 2, Sigilo 3, Supervivencia 3 Habilidades de Clase: Usar Aparatos Alienígenas 2, Usar Sustancias Peligrosas 2</p><p>Una medusa es un arcaico sincrético servidor de Nyarlatothep (por lo general de la Matrona Abotargada) de aspecto femenino con la cabeza cubierta de serpientes vivas a modo de horrible cabello. Su mirada penetrante es su arma más terrible, pues con ella es capaz de transformar a sus víctimas en estatuas de piedra. Cualquiera que se halle en presencia de una medusa debe superar una TS contra radiación o terminará convertido en piedra para siempre. Cualquiera que ataque a una medusa evitando su mirada debe restar 4 a sus tiradas de ataque.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "A5GuiJa0nNYUtZej",
+   "name": "Ataque con arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!aYx2Y3zJwgiQJRxt.A5GuiJa0nNYUtZej"
+  },
+  {
+   "_id": "e3jqzJh05IPll878",
+   "name": "Mordisco venenoso",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 4,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +4"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!aYx2Y3zJwgiQJRxt.e3jqzJh05IPll878"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Medusa",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!aYx2Y3zJwgiQJRxt"
+}

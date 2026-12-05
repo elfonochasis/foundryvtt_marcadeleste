@@ -1,0 +1,30 @@
+{
+ "_id": "qLByIDp7OLtg3MGp",
+ "name": "Capa de Profundo",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Este objeto tiene el aspecto de una capa de cuero engrasado. Sin embargo cuando un individuo viste esta prenda y se introduce en agua salada, la capa se activa de inmediato, adhiriéndose al cuerpo y otorgándole así la capacidad de moverse bajo el agua con un índice de movimiento de 20 metros, además de dotar a la criatura con la capacidad de respirar bajo el agua. Por lo demás, el usuario mantiene todas las características que tuviera antes de sumergirse en el agua. Usar aparatos alienígenas: 2d6</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 10000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qLByIDp7OLtg3MGp"
+}

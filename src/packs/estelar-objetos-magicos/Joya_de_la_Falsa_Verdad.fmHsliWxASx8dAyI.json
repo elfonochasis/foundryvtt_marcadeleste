@@ -1,0 +1,30 @@
+{
+ "_id": "fmHsliWxASx8dAyI",
+ "name": "Joya de la Falsa Verdad",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Esta joya funciona de manera sencilla, aquella criatura que se la ponga puede decir la verdad pero esto le causará dolor. O bien no contesta una pregunta, o bien miente, o sufre 1d6 de daño por cada verdad que diga. Es indistinguible de la Joya de la Verdad.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 25000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fmHsliWxASx8dAyI"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "eINnP6zX5iQil6Gm",
+ "name": "Orcos",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/orc-head.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "ac": {
+   "value": 13,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 1",
+  "saveCat": "",
+  "morale": 8,
+  "treasure": "125 Cr",
+  "alignment": "",
+  "xp": 10,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> según arma<br><b>Habilidades generales:</b> Aguante 2, Percepción 1 y Sigilo 1 Habilidades de Clase: Delito 1 y Rastrear 1</p><p>Si existe una especie alienígena que especialmente haya hostigado a los planetas de humanos, elfos y duergar a lo largo de la historia son los orcos. Odiados por todos, los orcos son criaturas de aspecto humanoide y horrible piel curtida con un color verde enfermizo. Los orcos se suelen agrupar formando pequeñas huestes que se dedican a asaltar cargueros comerciales, estaciones orbitales y saquear todo lo que puedan, lo que hace que se les considere una raza de piratas. Los orcos detestan la luz solar y tienen infravisión hasta 30 metros, pero un orco que pelee a la luz del día, sufrirá un penalizador de -1 en todas sus tiradas de ataque. En ocasiones se suelen reunir varias milicias de orcos bajo las órdenes de un mismo comandante, que puede llegar a tener 8 puntos de vida. Cuando el líder de uno de estos ejércitos cae durante la batalla, la moral de los orcos desciende hasta los 6 puntos, en lugar de los 8 habituales. De cuando en cuando nace un orco con piel roja y una actitud especialmente violenta (para un orco). Los humanos y elfos los conocen como “desangradores”. Estos individuos normalmente llegan a ser líderes de muchas partidas de guerra y tienen la particularidad de que cuando más heridas tienen más fuertes se vuelven, obteniendo un bono al daño de sus ataques igual a los PV que le falten. Y de ahí el nombre, pues se lanzan a la batalla cortándose a si mismos para llegar al combate faltándole algún PV (y con algún bono al daño). Un desangrador da un 50% PX más que un orco normal. Plantas Alienígenas En la Marca Estelar se pueden encontrar muchas plantas llevadas al espacio por los humanos, pero al llegar al espacio estos encontraron también cientos de plantas nativas de los planetas que visitaban, algunas de ellas muy similares a las plantas que ya conocían, mientras que otras muy distintas.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "0vpbwTG29FfDfZ15",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 1,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +1"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!eINnP6zX5iQil6Gm.0vpbwTG29FfDfZ15"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Orcos",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!eINnP6zX5iQil6Gm"
+}

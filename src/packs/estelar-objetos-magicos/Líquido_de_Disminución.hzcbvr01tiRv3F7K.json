@@ -1,0 +1,34 @@
+{
+ "_id": "hzcbvr01tiRv3F7K",
+ "name": "Líquido de Disminución",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Cuando una criatura se bebe este líquido, la criatura y todo el equipo que lleva en ese momento disminuye de tamaño hasta tener unos 10 cm de altura, quedando el resto de dimensiones en proporción a su altura. Dura 4 horas. Usar Sustancias Peligrosas: 3d6.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 5000,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hzcbvr01tiRv3F7K"
+}

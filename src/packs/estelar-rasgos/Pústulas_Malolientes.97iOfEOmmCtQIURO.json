@@ -1,0 +1,32 @@
+{
+ "_id": "97iOfEOmmCtQIURO",
+ "name": "Pústulas Malolientes",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado tiene la piel recubierta de lo que parecen ser una especie de pústulas de desagradable apariencia y olor (que el mutado no huele). Todo el que entre dentro del alcance sin tener la nariz y los ojos cubiertos, tendrá que hacer una TS contra venenos o obtener unos negativos a toda acción iguales al nivel de mutación del mutado.</p><p>Alcance: NMut metros</p>",
+  "source": "Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!97iOfEOmmCtQIURO"
+}

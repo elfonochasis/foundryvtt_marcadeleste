@@ -1,0 +1,30 @@
+{
+ "_id": "wFNARLqz8uSa4qj5",
+ "name": "Joya de Intelecto",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>se trata de una joya con una gema incrustada en forma de cerebro en miniatura, bastante de desagradable de ver. Sin duda es caliente al tacto. Una vez puesta, el portador aumenta su puntuación de Inteligencia en 2, pero su puntuación en Carisma disminuye en 1.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 5000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wFNARLqz8uSa4qj5"
+}

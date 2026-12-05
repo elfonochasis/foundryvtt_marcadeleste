@@ -1,0 +1,30 @@
+{
+ "_id": "AUqN1tfUNcyDACKC",
+ "name": "Cinturón de Constitución",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>este cinturón está fabricado en un extraño metal de propiedades sigulares, obsequiando al portador con un +2 a la puntuación de constitución si se activa correctamente. Para activarlo y que una persona pueda usarlo se requiere una tirada de usar aparatos alienígenas. Un fallo en la tirada causará 3d6 de daño al usuario. El portador a partir de ese momento tendrá el cinturón completamente fusionado con su brazo, por lo que no se lo podrá quitar nunca, recibiendo el bono a su CON. Además, el cinturón es capaz de engancharse y soltar los pantalones del portador solo con que lo desee, pero resultará obvio para quien se fije que el usuario posee una especie de cinturón de metal fusionado a su cuerpo. El cinturón de constitución solo se soltará cuando el portador muera, y para poder usarlo habrá que realizar el proceso de nuevo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 7000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AUqN1tfUNcyDACKC"
+}

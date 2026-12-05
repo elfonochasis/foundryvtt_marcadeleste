@@ -1,0 +1,30 @@
+{
+ "_id": "70mClCCREaMav9v3",
+ "name": "Capa Alada",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Esta capa de apariencia normal se transforma en un par de alas cuando se supera una tirada de usar aparatos alienígenas: 1d10, y concede al portador la capacidad de volar a una velocidad de 20 metros por asalto durante un máximo de una hora, una vez agotado este tiempo las alas no se podrán volver a usar hasta transcurridas 24 horas. El peso máximo que pueden transportar las alas es de 250 kg incluyendo el peso  111 del aventurero. Hay diferentes diseños de capas aladas que imitan cientos de alas de criaturas alienígenas. Usar aparatos alienígenas: 1d10</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 25000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!70mClCCREaMav9v3"
+}

@@ -236,6 +236,62 @@
       "type": "Item",
       "path": "packs/cronicas-transporte",
       "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-armaduras",
+      "label": "Estelar: Armaduras",
+      "type": "Item",
+      "path": "packs/estelar-armaduras",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-armas",
+      "label": "Estelar: Armas",
+      "type": "Item",
+      "path": "packs/estelar-armas",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-bestiario",
+      "label": "Estelar: Bestiario",
+      "type": "Actor",
+      "path": "packs/estelar-bestiario",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-clases",
+      "label": "Estelar: Clases",
+      "type": "Item",
+      "path": "packs/estelar-clases",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-conjuros",
+      "label": "Estelar: Conjuros",
+      "type": "Item",
+      "path": "packs/estelar-conjuros",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-equipo",
+      "label": "Estelar: Equipo",
+      "type": "Item",
+      "path": "packs/estelar-equipo",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-objetos-magicos",
+      "label": "Estelar: Objetos mágicos",
+      "type": "Item",
+      "path": "packs/estelar-objetos-magicos",
+      "system": "marca-del-este"
+    },
+    {
+      "name": "estelar-rasgos",
+      "label": "Estelar: Rasgos y habilidades",
+      "type": "Item",
+      "path": "packs/estelar-rasgos",
+      "system": "marca-del-este"
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+ "_id": "B4zzTnKzO5hourve",
+ "name": "Resistencia al frío",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El receptor de este biogel queda protegido de los efectos del frío, ya sean de naturaleza convencional o psíquica. De manera adicional, el biogel otorga un bonificador +2 a las tiradas de salvación contra ataques basados en el frío. De igual manera, 1 punto de daño es restado de cada dado de daño producido al receptor en un ataque (aunque cada dado causa 1 punto de daño como mínimo). Por ejemplo, un cañón de nitrógeno líquido es disparado contra uno de nuestros aventureros. Éste realiza la tirada de salvación con los bonificadores y aun así la falla. El rayo gélido supone 6d6 puntos de daño. Al resultado de esta tirada le restaremos un 6 (1 punto por cada dado lanzado).</p>",
+  "level": 1,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!B4zzTnKzO5hourve"
+}

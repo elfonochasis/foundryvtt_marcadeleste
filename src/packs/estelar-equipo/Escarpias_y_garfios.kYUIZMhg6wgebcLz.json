@@ -1,0 +1,30 @@
+{
+ "_id": "kYUIZMhg6wgebcLz",
+ "name": "Escarpias y garfios",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/grapple.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Proporcionan, si se usan con una cuerda, un +1 a tiradas de Escalar, pudiendo superar el nivel de HAB 5 y así evitar fallos</p>",
+  "quantity": 1,
+  "weight": 2.0,
+  "ve": 0,
+  "cost": 1.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kYUIZMhg6wgebcLz"
+}

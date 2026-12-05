@@ -1,0 +1,407 @@
+{
+ "_id": "tX7jwL2Nc4vmTDle",
+ "name": "Aventurero/a Espacial",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los aventureros/as espaciales son luchadores experimentados que consagran su existencia a embarcarse en aventuras, siempre dispuestos a correr riesgos, con más razón aún si pueden obtener algo valioso a cambio, aunque sea sólo por el mero placer de la experiencia. Son especialistas en el uso de armas y armaduras de, prácticamente, todo tipo, a excepción hecha de los exoesqueletos, y son una parte fundamental de cualquier grupo de héroes que se precie, ya que sus fuertes brazos, resistencia e inclinación natural por la lucha, los convierten en imprescindibles. Su entrenamiento les permite hacer uso de cualquier arma disponible, y pueden usar todas las armaduras menos los exoesqueletos. Bikinis y paradojas La realidad es que las historias de esta época siempre presentan a las mujeres ligeras de ropa. Y aunque es un género en el que podemos encontrar también muchos personajes femeninos liberados sexualmente, y tan potentes como los masculinos, la idea del “chainmail bikini” persiste en este tipo de historias, y hemos decidido reírnos un poco de ese tropo propio del género y del machismo del que emana, de ahí esta regla tan peregrina. Cuando alcanzan el nivel 5, tienen derecho a realizar un ataque adicional por cada asalto. Ganarán un ataque extra cada cinco niveles a partir del nivel 5 (en los niveles 10, 15 y 20) hasta un máximo de cuatro ataques por asalto. Además, si el personaje es de sexo femenino se le llamará aventurera espacial en lugar de aventurero espacial, y tendrá una capacidad de clase añadida: Efecto Chainmail Bikini o Paradoja de Barbarella, y es que siempre que el jugador (o jugadora) describa que se le han rasgado las vestiduras a su aventurera tras un ataque, caída o evento similar, o directamente la describa vestida con muy poca ropa, la aventurera espacial tendrá una bonificación a su CA adicional, igual a su ajuste de reacción proveniente de su característica básica de Carisma (CAR).</p><p><b>Requisitos:</b> Fuerza (FUE) 10, Carisma (CAR) 13 si se trata de una mujer o criatura de sexo femenino.. <b>Característica principal:</b> Fuerza (FUE). <b>Dado de golpe:</b> 1d10. <b>Habilidades de clase:</b> Ninguna. <b>Nivel máximo:</b> 20.</p>",
+  "hitDie": 10,
+  "primaryAbility": "fue",
+  "requirements": {
+   "fue": 10,
+   "des": 0,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 13
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 2,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 1,
+    "extra": []
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 1,
+    "extra": []
+   },
+   {
+    "level": 3,
+    "xp": 4000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 1,
+    "extra": []
+   },
+   {
+    "level": 4,
+    "xp": 8000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 2,
+    "extra": []
+   },
+   {
+    "level": 5,
+    "xp": 16000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 2,
+    "extra": []
+   },
+   {
+    "level": 6,
+    "xp": 32500,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 2,
+    "extra": []
+   },
+   {
+    "level": 7,
+    "xp": 65000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 3,
+    "extra": []
+   },
+   {
+    "level": 8,
+    "xp": 120000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 3,
+    "extra": []
+   },
+   {
+    "level": 9,
+    "xp": 240000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     8,
+     9,
+     10,
+     9,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 3,
+    "extra": []
+   },
+   {
+    "level": 10,
+    "xp": 360000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 11,
+    "xp": 480000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 12,
+    "xp": 600000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     6,
+     7,
+     8,
+     7,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 13,
+    "xp": 720000,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 14,
+    "xp": 840000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 15,
+    "xp": 950000,
+    "ba": 12,
+    "thac0": 0,
+    "saves": [
+     4,
+     5,
+     6,
+     5,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 16,
+    "xp": 1100000,
+    "ba": 13,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 17,
+    "xp": 1200000,
+    "ba": 14,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 18,
+    "xp": 1300000,
+    "ba": 15,
+    "thac0": 0,
+    "saves": [
+     4,
+     4,
+     5,
+     4,
+     7
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 19,
+    "xp": 1400000,
+    "ba": 16,
+    "thac0": 0,
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 20,
+    "xp": 1500000,
+    "ba": 16,
+    "thac0": 0,
+    "saves": [
+     3,
+     3,
+     4,
+     4,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   }
+  ],
+  "skills": []
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tX7jwL2Nc4vmTDle"
+}

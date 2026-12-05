@@ -1,0 +1,32 @@
+{
+ "_id": "TfXS2ByHOGHH4qjK",
+ "name": "Gigantismo",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado o mutante ve aumentada su tamaño y con el su característica de Fuerza y su característica de Constitución en un valor igual a la mitad de su nivel de mutación (NMut) redondeando hacia abajo. Todas las piezas de equipo le costarán un 50% más.</p>",
+  "source": "Mutación y Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TfXS2ByHOGHH4qjK"
+}

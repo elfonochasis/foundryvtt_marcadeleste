@@ -1,0 +1,32 @@
+{
+ "_id": "5DnqNvplXypASVSR",
+ "name": "Aliento de Fuego",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante o mutando puede exhalar una bocanada de fuego que causa 1d6 + NMut de daño de fuego. Los objetivos del aliento pueden hacer una TS contra armas de aliento, y si la superan, recibirán sólo la mitad del daño. Además, el mutante podrán sufrir una cantidad de puntos de vida igual al nivel de mutación que tenga para aumentar el daño que causa en un ataque en tantos dados de 4 caras como su nivel de mutación, aunque deben anunciar esto antes de atacar, y si el ataque falla, pierden los PV igualmente.</p><p>Área: cono de 2 x NMut metros</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5DnqNvplXypASVSR"
+}

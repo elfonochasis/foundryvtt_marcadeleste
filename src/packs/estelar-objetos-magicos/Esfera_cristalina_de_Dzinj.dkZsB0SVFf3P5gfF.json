@@ -1,0 +1,30 @@
+{
+ "_id": "dkZsB0SVFf3P5gfF",
+ "name": "Esfera cristalina de Dzinj",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Esta bola de aspecto normal y unos 20 cm de diámetro, es un poderoso dispositivo de observación a distancia, a través de ella cualquiera que sepa como usarla puede ver lo que ocurre en cualquier plano de existencia. Para poder usarla se ha de conocer a la criatura o lugar que desea observar, las posibilidades de éxito dependerán del conocimiento del usuario, tal y como se describe en la siguiente tabla. Si se tienen éxito en la localización, el usuario podrá observar durante una hora, aunque la criatura observada tiene derecho a una tirada de salvación contra psiónica. Si superara la tirada, la criatura sabrá que está siendo observada. Una bola de cristal se puede usar tres veces al día. Usar aparatos alienígenas: 3d6 Localizar Criatura o Lugar Prob. Muy conocido personalmente 100% Poco conocido personalmente 85% Solo se tiene una descripción 50% Posesión de una prenda u objeto 50% Sin información 0% Si está en otro plano -25%</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 50000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dkZsB0SVFf3P5gfF"
+}

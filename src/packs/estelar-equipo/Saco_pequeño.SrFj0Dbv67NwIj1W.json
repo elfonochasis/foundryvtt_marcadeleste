@@ -1,0 +1,30 @@
+{
+ "_id": "SrFj0Dbv67NwIj1W",
+ "name": "Saco pequeño",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/knapsack.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Puede llevar 1 Kg por cada 1 Ch.</p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 0,
+  "cost": 0.1,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SrFj0Dbv67NwIj1W"
+}

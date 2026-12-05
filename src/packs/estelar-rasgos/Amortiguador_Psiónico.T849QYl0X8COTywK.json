@@ -1,0 +1,32 @@
+{
+ "_id": "T849QYl0X8COTywK",
+ "name": "Amortiguador Psiónico",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutado o mutante tiene unos bultos en su cerebro que emiten una especie de estática continua que dificulta el uso de los poderes psíquicos a todos los psiónicos que estén cerca de él. Esta mutación hace que cualquier persona que quiera usar un poder psiónico dentro del alcance tiene que gastar una cantidad de puntos de poder adicional igual al nivel de mutación (NMut). Si esta mutación la tiene un psíquico (por ser una deformación) y quiere usar un poder psiónico, también tendrá que pagar dicho coste adicional en puntos de poder.</p><p>Alcance: 1 x NMut metros</p>",
+  "source": "Mutación y Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!T849QYl0X8COTywK"
+}

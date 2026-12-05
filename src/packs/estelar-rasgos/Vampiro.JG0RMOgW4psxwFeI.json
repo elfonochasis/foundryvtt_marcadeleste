@@ -1,0 +1,32 @@
+{
+ "_id": "JG0RMOgW4psxwFeI",
+ "name": "Vampiro",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante puede absorber puntos de vida de una víctima y ganarlos él a base de absorber su sangre por medio de sus colmillos (y únicamente sus colmillos).<br>Para usar el poder debe realizar un ata que, a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque. Si el ataque tiene éxito, la víctima sufrirá una pérdida de 1d4+NMut PV, y el mutante obtendrá tantos puntos de vida como haya provocado con el ataque (sin poder superar su máximo).</p><p>Alcance: Toque</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JG0RMOgW4psxwFeI"
+}

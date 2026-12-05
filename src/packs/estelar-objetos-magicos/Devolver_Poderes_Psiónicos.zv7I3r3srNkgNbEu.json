@@ -1,0 +1,30 @@
+{
+ "_id": "zv7I3r3srNkgNbEu",
+ "name": "Devolver Poderes Psiónicos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>esta joya está llena de símbolos obscenos y es desagradable al tacto, aunque nadie podría decir exactamente por qué. Una vez se activa, y durante la siguiente hora, provocará que los poderes psiónicos que sean lanzados contra su portador se vuelvan, si este lo desea, contra el psíquico que los ha lanzado, así este se verá afectado por el efecto del poder, aunque tiene derecho a las tiradas de salvación de conjuros si las hubiere. Usar aparatos alienígenas: 2d6  108</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 40000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zv7I3r3srNkgNbEu"
+}

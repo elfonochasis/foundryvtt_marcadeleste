@@ -1,0 +1,34 @@
+{
+ "_id": "cZecuQdqQ5fbBUdE",
+ "name": "Crecimiento animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Un animal normal puede doblar su tamaño gracias a este biogel, ganando 1d8 puntos de vida adicionales.</p>",
+  "level": 2,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cZecuQdqQ5fbBUdE"
+}

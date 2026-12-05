@@ -1,0 +1,37 @@
+{
+ "_id": "fTqiXAr8GRGudYaN",
+ "name": "Martillo Ligero",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/warhammer.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma marcial cuerpo a cuerpo</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 1.0,
+  "damage": "1d4",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma marcial cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fTqiXAr8GRGudYaN"
+}

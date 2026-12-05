@@ -1,0 +1,32 @@
+{
+ "_id": "FsyoOY4V9TloTpLL",
+ "name": "Piel Blanda",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante tiene una piel muy blanda, de tal forma que su CA disminuye permanentemente en una cantidad igual a la mitad de su nivel de mutación (NMut) redondeando hacia abajo.</p>",
+  "source": "Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FsyoOY4V9TloTpLL"
+}

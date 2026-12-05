@@ -1,0 +1,30 @@
+{
+ "_id": "gOZA6zVVOXcxpgzf",
+ "name": "Collar de Proyectiles",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Esta especie de gargantilla de oro es una cadena con doce eslabones, en el centro de cada eslabón hay incrustada una gema, cada una de un tipo diferente. Cuando el usuario se pone el collar y pronuncia la palabra de mando, las gemas se convierten en pequeños proyectiles que el portador puede lanzar hasta una distancia máxima de 25 metros. Cuando llegan a esa distancia o impactan contra algo, estallan como una bola de fuego. Para determinar el daño que hace la bola de fuego se lanza 1d20, el número que salga será la cantidad de dados de seis de daño que hace el proyectil, es decir lanzamos 1d20, el resultado es de 17, lo que quiere decir que la bola de fuego causa 17d6 puntos de daño. Usar aparatos alienígenas: el daño del proyectil que se quiere usar que se determina después de usarlo.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 50000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gOZA6zVVOXcxpgzf"
+}

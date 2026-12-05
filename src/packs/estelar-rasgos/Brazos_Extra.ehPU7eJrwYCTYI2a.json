@@ -1,0 +1,32 @@
+{
+ "_id": "ehPU7eJrwYCTYI2a",
+ "name": "Brazos Extra",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Al mutado o mutante le salen tantos brazos como su nivel de mutación (NMut), y puede realizar un ataque adicional por cada 2 brazos extra, pero perderá tantos puntos de su característica de Carisma como su NMut; y cualquier pieza de equipo que quiera que cubra sus brazos le costará un 25% extra por cada brazo de más que tenga.</p>",
+  "source": "Mutación y Deformación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ehPU7eJrwYCTYI2a"
+}

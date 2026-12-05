@@ -1,0 +1,37 @@
+{
+ "_id": "CO91TmBH5WAVuGnA",
+ "name": "Rifle de Antimateria",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia pesada. Munición: Energía (300)</p>",
+  "quantity": 1,
+  "weight": 6.0,
+  "ve": 0,
+  "cost": 50000.0,
+  "damage": "6d10",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "60 m / 80 m / 120 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia pesada. Munición: Energía (300)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CO91TmBH5WAVuGnA"
+}

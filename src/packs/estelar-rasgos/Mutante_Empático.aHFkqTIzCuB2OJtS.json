@@ -1,0 +1,32 @@
+{
+ "_id": "aHFkqTIzCuB2OJtS",
+ "name": "Mutante Empático",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El mutante tiene una capacidad inhumana para entender las motivaciones de otras personas (tantas como su nivel de mutación) que se encuentren a una distancia de 5 x NMut en metros, obteniendo un bono a las tiradas de HAB de averiguar intenciones y persuasión, pudiendo en este caso incluso superar el nivel de habilidad 5 (y evitar así fallos), aunque si el oponente es un mutante empático o usa también el poder psiónico Empatía, los bonos se anulan. Activar este poder causa al mutante una cantidad de puntos de vida igual al nivel de mutación, y cuando se acaba la duración debe ser activado de nuevo. Exactamente igual ocurre con piel de camaleón, que es la única otra mutación que tiene duración.</p><p>Alcance: 5 x NMut metros · Duración: 5 x NMut minutos</p>",
+  "source": "Mutación",
+  "table": "",
+  "level": 1,
+  "uses": {
+   "value": 0,
+   "max": 0,
+   "per": "",
+   "auto": false
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aHFkqTIzCuB2OJtS"
+}

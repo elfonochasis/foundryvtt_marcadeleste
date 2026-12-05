@@ -1,0 +1,34 @@
+{
+ "_id": "kbsBhwdhd3ifothd",
+ "name": "Amortiguación Psiónica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El psíquico puede usar sus propios poderes mentales para dificultar que otros psíquicos usen poderes. Así pues, cuando activa este poder provoca que cualquier persona que quiera usar un poder psiónico dentro del alcance tiene que gastar una cantidad de puntos de poder adicional para usar su poder igual al nivel de poder psiónico (NPP) con el que se lance el poder. No obstante, si el psíquico quisiera usar otro poder psiónico mientras este poder está activo, también tendría que pagar dicho coste adicional en puntos de poder.</p>",
+  "level": 0,
+  "school": "Poder psiónico",
+  "castingTime": "",
+  "range": "10 x NPP metros",
+  "duration": "5 x NPP asaltos",
+  "save": "",
+  "type": "psi",
+  "classes": "Psíquico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kbsBhwdhd3ifothd"
+}

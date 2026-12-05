@@ -1,0 +1,34 @@
+{
+ "_id": "0A8eFGynrRdnSaUb",
+ "name": "Curar Heridas Leves",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/healing.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Este útil biogel permitirá al médico sanar una herida leve o eliminar la parálisis de un aventurero o criatura. Si usamos el biogel para curar una herida, la misma sanará 1d8+1 puntos de daño.<br>Por el contrario, no curará punto alguno si el biogel es empleado para eliminar los efectos de la parálisis (si el médico está paralizado, no podrán curarle con su biogel). Este biogel nunca subirá los puntos de vida por encima del máximo actual del aventurero.<br>Este biogel tiene un reverso, denominado Causar Heridas Leves que provocará una herida de 1d8 puntos de daño en una criatura, siempre que el médico logre tocarla con una tirada normal de ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos), a no ser que la criatura esté indefensa, en cuyo caso no será necesaria la tirada de ataque.</p>",
+  "level": 1,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0A8eFGynrRdnSaUb"
+}

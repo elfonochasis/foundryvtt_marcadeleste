@@ -1,0 +1,34 @@
+{
+ "_id": "aIyc7iVffRsdMLB2",
+ "name": "Resurrección",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Funciona igual que revivir a los muertos pero sin límite de tiempo para la resurrección, es decir, no importa si la víctima lleva 1 día o diez años muerta.<br>Además sólo es necesario un fragmento de su cuerpo para llevar a cabo la resurrección. El receptor resucitará curado de cualquier enfermedad y con todos sus puntos de vida, de característica y habilidades restaurados.<br>El reverso de este biogel (Desintegración) destruye a la víctima y la convierte en polvo de manera inmediata. Para poder destruir a la víctima, el médico ha de tocarla teniendo éxito en un ataque (ignorando el bono por armadura, pero no el de Destreza u otros bonos). Si el objetivo es un muerto viviente deberá superar una tirada de salvación contra venenos y afecciones para no ser destruido.<br>Una vez se aplique este biogel, el médico deberá descansar 1 día por nivel del personaje resucitado o destruido, no pudiendo aplicar más biogeles o combatir hasta que haya descansado.</p>",
+  "level": 4,
+  "school": "Biogel",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Médico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aIyc7iVffRsdMLB2"
+}

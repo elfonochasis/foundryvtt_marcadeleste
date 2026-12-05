@@ -1,0 +1,269 @@
+{
+ "_id": "QiMDqu9J0PfX4Szp",
+ "name": "Macarra Espacial",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Los macarras espaciales son literalmente una tribu aparte. Son humanos pendencieros, violentos y achulados que viven intensamente, siempre bordeando la ley, cuando no delinquiendo para sobrevivir en los confines de la Galaxia. Estos individuos se agrupan generalmente en bandas o clanes, controlando su territorio con mano de hierro. Es muy habitual encontrar a estos sujetos traficando con todo tipo de mercancías, desde drogas a armas, pasando por implantes, biotecnología, y cosas peores. Roban, extorsionan, chantajean, mienten por costumbre, putañean y beben como si no hubiera un mañana. Con todo, en muchos de ellos aún resta un poco de humanidad y sentido común, y no dudarán en luchar hombro con hombro con otros aventureros si tiene a estos por individuos que merecen su respeto y hay expectativas de obtener lucrativas ganancias. A su manera, estos chulos galácticos tienen un código de honor, que muchas veces les empuja a acometer grandes gestas, luchando contra los poderosos para defender a los más débiles... Aunque no siempre es así. Los macarras espaciales prefieren las armaduras ligeras, y no suelen equipar ni escudos ni campos de fuerza, pues in terfieren con sus implantes. Sin embargo, pueden emplear cualquier arma que deseen sin problemas. Los macarras espaciales empiezan todos con la habilidad Intimidar a nivel 2, sin coste alguno. Debido al tipo de vida que han escogido, siempre en las más peligrosas localizaciones de la Galaxia, los macarras espaciales se equipan con los más avanzados implantes, que les ayudan a perdurar en las calles. A primer nivel, el jugador podrá escoger dos entre los siguientes implantes para su macarra del espacio: \u0017 \u0017 Implantes subcutáneos de armadura que proporcionan un +1 a la CA. \u0017 \u0017 Visores oculares que permiten ver en la oscuridad perfectamente. \u0017 \u0017 Navaja subcutánea retráctil, oculta en la muñeca. que permiten al macarra obtener un medio de defensa rápido. Se trata de una vibrodaga +1 que causa 1d6 de daño, oculta en el antebrazo y muñeca. \u0017 \u0017 Sistema subcutáneo palmar y dactilar que permite al macarra interaccionar con cerraduras electrónicas y sistemas de seguridad y alarmas, así como detectar mecanismos ocultos y trampas. \u0017 \u0017 Filtros nasales que habilitan al macarra para respirar bajo el agua y evitar los efectos de gases tóxicos. Una vez entre en combate un macarra espacial tirará todos los turnos 1d6, y con un resultado de 1 o 2 entrará en híper-furia (+2 ataque y daño pero -2 CA) hasta que no quede ningún enemigo en pie.</p><p><b>Requisitos:</b> Destreza (DES) 13. <b>Característica principal:</b> Destreza (DES). <b>Dado de golpe:</b> 1d6. <b>Habilidades de clase:</b> Delito, Evaluar, Pilotar, Reparar, Usar Sustancias Peligrosas.. <b>Nivel máximo:</b> 12.</p>",
+  "hitDie": 6,
+  "primaryAbility": "des",
+  "requirements": {
+   "fue": 0,
+   "des": 13,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 12,
+  "hpFixedFrom": 10,
+  "hpFixed": 3,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     16,
+     13,
+     13,
+     15,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 2,
+    "xp": 2000,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     16,
+     13,
+     13,
+     15,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     16,
+     13,
+     13,
+     15,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     14,
+     11,
+     11,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     14,
+     11,
+     11,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 6,
+    "xp": 40000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     14,
+     11,
+     11,
+     13,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 7,
+    "xp": 80000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     12,
+     9,
+     9,
+     11,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 8,
+    "xp": 160000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     12,
+     9,
+     9,
+     11,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 9,
+    "xp": 310000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     12,
+     9,
+     9,
+     11,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 10,
+    "xp": 460000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     10,
+     7,
+     7,
+     9,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 11,
+    "xp": 610000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     10,
+     7,
+     7,
+     9,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 12,
+    "xp": 760000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     10,
+     7,
+     7,
+     9,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   }
+  ],
+  "skills": [
+   "Delito",
+   "Evaluar",
+   "Pilotar",
+   "Reparar",
+   "Usar Sustancias Peligrosas"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!QiMDqu9J0PfX4Szp"
+}

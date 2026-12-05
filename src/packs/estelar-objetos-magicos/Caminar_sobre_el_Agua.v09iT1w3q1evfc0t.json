@@ -1,0 +1,30 @@
+{
+ "_id": "v09iT1w3q1evfc0t",
+ "name": "Caminar sobre el Agua",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>El portador de esta joya puede caminar sobre el agua como si se tratara de tierra firme, pudiendo transportar su carga máxima sin problemas.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2500,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!v09iT1w3q1evfc0t"
+}

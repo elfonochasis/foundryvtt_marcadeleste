@@ -1,0 +1,412 @@
+{
+ "_id": "a0iQ9ZWzlxu5bP9m",
+ "name": "Mutante",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Un mutante es una criatura que bien ha heredado de sus padres mutantes (padre, madre o ambos) alteraciones mutagénicas, o bien durante el proceso de gestación de la criatura, la exposición a diferentes agentes y efectos mutágenos, alteraron el normal devenir del proceso, convirtiendo al retoño en un mutante. Muchos son los condicionantes ambientales que podrían condicionar el embarazo, como la potente Psicoesfera (energía preterpsíquica, dentro de las Paraenergías Primordiales) que impregna determinados rincones de la Galaxia en la Marca Estelar, desde que los Arcaicos la abandonaron, o la atmósfera tóxica de un planeta-vertedero, o un exceso de radiaciones cósmicas durante la gravidez, radiación nuclear, potentes sustancias químicas, nanotecnología bio-tech, e incluso ingeniería genética avanzada, tanto humana como alienígena. Los mutantes no suelen recibir entrenamiento militar, pues su condición les impide entrar en el Ejército Imperial, así que sólo se han acostumbrado ha emplear armaduras ligeras. ** Y así sucesivamente, cada 2 puntos más suponen un +1 en la cantidad de tiradas. *** Y así sucesivamente, cada 2 puntos más suponen un +1 en la cantidad de tiradas. residual puede inducirles problemas de salud, dada la particular fisiología de los mutantes. No obstante, debido a sus vidas abocadas a la violencia que muchos de estos desdichados individuos debe arrostrar desde su más tierna infancia, aprenden pronto a emplear todo tipo de armas a distancia (ligeras y pesadas), así como las armas simples cuerpo a cuerpo. Los mutantes tiran 2d6+6 en la característica de mutación (MUT), y ese valor nos indicará el Nivel de Mutación (NMut) del mutante. A partir de este número, podremos inferir y la cantidad de tiradas que deberemos realizar en la Tabla de Mutaciones (ver Capítulo 1º, característica básica de mutación, aunque reproducimos la tabla en la página 34), que nos ofrecerá, básicamente, la cantidad de mutaciones que sufrirá nuestro personaje. La tercera columna de la tabla de Característica de Mutación, no afecta a los mutantes, sino más bien a los mutados, pues indica la cantidad de tiradas que tendrán que hacer los mutados en la Tabla de Deformaciones, que es similar a la Tabla de Mutaciones, pero tiende a tener más mutaciones perjudiciales que beneficiosas. Los que pertenezcan a la clase de personaje mutante sufren el daño de exposición a cualquier agente mutágeno al que se exponga en el curso de sus aventuras, pero no mutarán más allá de lo que ya mutaron de nacimiento y no acumulan puntos de mutación por recibir daño de radiación o semejante (o sea, son inmunes a los efectos secundarios del daño de radiación o similar).</p><p><b>Requisitos:</b> Mutación (MUT) 9. <b>Característica principal:</b> Mutación (MUT). <b>Dado de golpe:</b> 1d8. <b>Habilidades de clase:</b> Delito, Rastrear, Usar Aparatos Alienígenas y Usar Sustancias Peligrosas. <b>Nivel máximo:</b> 20.</p>",
+  "hitDie": 8,
+  "primaryAbility": "mut",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "",
+  "armorText": "",
+  "weaponText": "",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 20,
+  "hpFixedFrom": 10,
+  "hpFixed": 1,
+  "secondary": false,
+  "features": [],
+  "situational": [],
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 1,
+    "thac0": 0,
+    "saves": [
+     15,
+     13,
+     13,
+     15,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     15,
+     13,
+     13,
+     15,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 4,
+    "extra": []
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "ba": 2,
+    "thac0": 0,
+    "saves": [
+     15,
+     13,
+     13,
+     15,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     13,
+     11,
+     11,
+     13,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 5,
+    "extra": []
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "ba": 3,
+    "thac0": 0,
+    "saves": [
+     13,
+     11,
+     11,
+     13,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 6,
+    "xp": 45000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     13,
+     11,
+     11,
+     13,
+     10
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 6,
+    "extra": []
+   },
+   {
+    "level": 7,
+    "xp": 90000,
+    "ba": 4,
+    "thac0": 0,
+    "saves": [
+     11,
+     9,
+     9,
+     11,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 8,
+    "xp": 170000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     11,
+     9,
+     9,
+     11,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 7,
+    "extra": []
+   },
+   {
+    "level": 9,
+    "xp": 350000,
+    "ba": 5,
+    "thac0": 0,
+    "saves": [
+     11,
+     9,
+     9,
+     11,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 10,
+    "xp": 550000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 8,
+    "extra": []
+   },
+   {
+    "level": 11,
+    "xp": 800000,
+    "ba": 6,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 12,
+    "xp": 1000000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 9,
+    "extra": []
+   },
+   {
+    "level": 13,
+    "xp": 1200000,
+    "ba": 7,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 14,
+    "xp": 1400000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 10,
+    "extra": []
+   },
+   {
+    "level": 15,
+    "xp": 1650000,
+    "ba": 8,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 11,
+    "extra": []
+   },
+   {
+    "level": 16,
+    "xp": 1800000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 17,
+    "xp": 2000000,
+    "ba": 9,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 12,
+    "extra": []
+   },
+   {
+    "level": 18,
+    "xp": 2200000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 13,
+    "extra": []
+   },
+   {
+    "level": 19,
+    "xp": 2500000,
+    "ba": 10,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 14,
+    "extra": []
+   },
+   {
+    "level": 20,
+    "xp": 3000000,
+    "ba": 11,
+    "thac0": 0,
+    "saves": [
+     9,
+     7,
+     7,
+     9,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": "",
+    "sp": 15,
+    "extra": []
+   }
+  ],
+  "skills": [
+   "Delito",
+   "Rastrear",
+   "Usar Aparatos Alienígenas",
+   "Usar Sustancias Peligrosas"
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!a0iQ9ZWzlxu5bP9m"
+}

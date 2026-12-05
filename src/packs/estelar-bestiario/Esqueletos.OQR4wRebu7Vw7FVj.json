@@ -1,0 +1,107 @@
+{
+ "_id": "OQR4wRebu7Vw7FVj",
+ "name": "Esqueletos",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "estelar",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 5,
+   "max": 5
+  },
+  "ac": {
+   "value": 12,
+   "alt": ""
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6",
+  "saves": {
+   "veneno": 12,
+   "aparatos": 13,
+   "radiacion": 14,
+   "aliento": 15,
+   "psionica": 16
+  },
+  "saveText": "Aventurero/a Espacial 1",
+  "saveCat": "",
+  "morale": 12,
+  "treasure": "Ninguno",
+  "alignment": "",
+  "xp": 10,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><b>Daño:</b> según arma<br><b>Habilidades generales:</b> Aguante 2, Percepción 1 y Sigilo 1</p><p>Los esqueletos son muertos vivientes compuestos por huesos roídos y restos de sus antiguas posesiones. Normalmente son animados por medio del Biogel de potencia 2, Animar a los Muertos (aunque crear muertos vivientes es ilegal en gran cantidad de planetas). Pero no todos los no-muerto son de origen humano, o usan tecnología humana, como los aventureros descubrirán tarde o temprano. Un esqueleto hace siempre lo le ordena quien le ha creado. Reacciona ante órdenes sencillas y no puede razonar ni tomar la iniciativa. Al carecer de vida, no se ven afectados por poderes psiónicos capaces de dormir o crear una falsa amistad, ni por cualquier forma de lectura mental.</p>",
+  "notes": ""
+ },
+ "items": [
+  {
+   "_id": "DMvgvAk5jrYaH3lb",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "estelar",
+    "description": "<p>Ataque +1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 1,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque +1"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!OQR4wRebu7Vw7FVj.DMvgvAk5jrYaH3lb"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Esqueletos",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!OQR4wRebu7Vw7FVj"
+}

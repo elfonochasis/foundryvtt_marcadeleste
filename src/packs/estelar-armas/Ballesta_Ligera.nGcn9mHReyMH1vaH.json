@@ -1,0 +1,37 @@
+{
+ "_id": "nGcn9mHReyMH1vaH",
+ "name": "Ballesta Ligera",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/crossbow.svg",
+ "system": {
+  "ruleset": "estelar",
+  "description": "<p>Arma a distancia ligera. Munición: Virotes (1)</p>",
+  "quantity": 1,
+  "weight": 1.0,
+  "ve": 0,
+  "cost": 25.0,
+  "damage": "1d6",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "25 m / 50 m / 80 m",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma a distancia ligera. Munición: Virotes (1)"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nGcn9mHReyMH1vaH"
+}
