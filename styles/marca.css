@@ -323,3 +323,9 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca .journal-entry { margin-bottom:6px; } .marca .journal-entry textarea { width:100%; min-height:3.6em; resize:vertical; background:transparent; border:1px solid var(--m-line); border-radius:2px; padding:4px 6px; }
 .marca .feat-row small { color:var(--m-ink-soft); white-space:nowrap; }
 .marca .journal-entry .feat-row { grid-template-columns:auto 1fr 1fr auto; }
+
+/* Rasgos físicos */
+.marca fieldset.physical { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .3rem .8rem; margin: .5rem 0; padding: .3rem .6rem .5rem; }
+.marca fieldset.physical label { display: flex; flex-direction: column; align-items: stretch; text-align: left; font-size: .8em; margin: 0; }
+.marca fieldset.physical label.wide { grid-column: 1 / -1; }
+.marca fieldset.physical input { width: 100%; box-sizing: border-box; text-align: left; }

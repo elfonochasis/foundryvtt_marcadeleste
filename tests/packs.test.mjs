@@ -331,3 +331,14 @@ test("macros: scripts válidos, carpetas coherentes y solo usan la API que exist
   assert.ok(es("estelar-macros").includes("Tirada de habilidad") && !es("aventuras-macros").includes("Tirada de habilidad"));
   assert.ok(es("aventuras-macros").includes("Expulsar muertos vivientes") && !es("estelar-macros").includes("Expulsar muertos vivientes"));
 });
+
+test("rasgos físicos e idiomas: esquema, hoja y textos", () => {
+  const dm = fs.readFileSync("module/data-models.mjs", "utf8");
+  const bio = fs.readFileSync("templates/actor/bio.hbs", "utf8");
+  const es = JSON.parse(fs.readFileSync("lang/es.json", "utf8"));
+  for (const [k, l] of [["height", "Height"], ["weight", "Weight"], ["sex", "Sex"], ["age", "Age"], ["hair", "Hair"], ["eyes", "Eyes"], ["marks", "Marks"], ["languages", "Languages"]]) {
+    assert.match(dm, new RegExp(`\\b${k}: str\\(\\)`), k);
+    assert.ok(bio.includes(`name="system.details.${k}"`), k);
+    assert.ok(es[`MARCA.${l}`], l);
+  }
+});

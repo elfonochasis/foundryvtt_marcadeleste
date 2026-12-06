@@ -1,5 +1,15 @@
 <section class="tab {{tab.cssClass}}" data-tab="bio" data-group="primary">
   <label class="line">{{localize "MARCA.Alignment"}} <input type="text" name="system.details.alignment" value="{{system.details.alignment}}"></label>
+  <fieldset class="physical"><legend>{{localize "MARCA.Physical"}}</legend>
+    <label>{{localize "MARCA.Height"}} <input type="text" name="system.details.height" value="{{system.details.height}}"></label>
+    <label>{{localize "MARCA.Weight"}} <input type="text" name="system.details.weight" value="{{system.details.weight}}"></label>
+    <label>{{localize "MARCA.Sex"}} <input type="text" name="system.details.sex" value="{{system.details.sex}}"></label>
+    <label>{{localize "MARCA.Age"}} <input type="text" name="system.details.age" value="{{system.details.age}}"></label>
+    <label>{{localize "MARCA.Hair"}} <input type="text" name="system.details.hair" value="{{system.details.hair}}"></label>
+    <label>{{localize "MARCA.Eyes"}} <input type="text" name="system.details.eyes" value="{{system.details.eyes}}"></label>
+    <label class="wide">{{localize "MARCA.Marks"}} <input type="text" name="system.details.marks" value="{{system.details.marks}}"></label>
+    <label class="wide">{{localize "MARCA.Languages"}} <input type="text" name="system.details.languages" value="{{system.details.languages}}" placeholder="{{localize 'MARCA.LanguagesHint'}}"></label>
+  </fieldset>
   <prose-mirror name="system.notes" value="{{system.notes}}" toggled="true" collaborate="false">{{{enrichedNotes}}}</prose-mirror>
   <h3 class="ribbon"><span>{{localize "MARCA.Journal"}}</span><em><a class="btn small" data-action="addJournal"><i class="fa-solid fa-plus"></i> {{localize "MARCA.AddJournal"}}</a></em></h3>
   <input type="search" class="journal-search" placeholder="{{localize 'MARCA.JournalSearch'}}">

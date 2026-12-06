@@ -16,7 +16,7 @@ class ActorBase extends foundry.abstract.TypeDataModel {
       hp: new f.SchemaField({ value: int(1), max: int(1) }),
       ac: new f.SchemaField({ bonus: int(0) }),
       thac0: int(19), attackBonus: int(0), movement: int(12), capacity: int(0, { min: 0 }),
-      details: new f.SchemaField({ alignment: str(), level: int(1, { min: 0 }), hd: int(8, { min: 0 }),
+      details: new f.SchemaField({ alignment: str(), height: str(), weight: str(), sex: str(), age: str(), hair: str(), eyes: str(), marks: str(), languages: str(), level: int(1, { min: 0 }), hd: int(8, { min: 0 }),
         xp: new f.SchemaField({ value: int(0), next: int(0) }) }),
       money: new f.SchemaField(Object.fromEntries(["pt", "oro", "electrum", "plata", "cobre"].map(k => [k, int(0, { min: 0 })]))),
       spells: new f.SchemaField({ slots: new f.SchemaField(Object.fromEntries(Array.fromRange(9, 1).map(l => [l, new f.SchemaField({ max: int(0, { min: 0 }) })]))) }),
