@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { install, makeActor, item, queue, messages, last, outcome, rowsOf, useVariant, settings, dialogs } from "./harness.mjs";
 install();
 const { osr, d20, estelar, rowFor } = await import("../module/rules.mjs");
+globalThis.__sk = await import("../module/skills.mjs");
 const mkClass = (prog, extra = {}) => ({ type: "class", system: { progression: prog, hitDie: 8, maxLevel: 0, hpFixed: 0, hpFixedFrom: 0, casting: "", ...extra } });
 const ID = x => x;
 
@@ -284,5 +285,37 @@ test.describe("Estelar", () => {
     queue.dice.push(12); await estelar.rollAttack(a, w); assert.equal(outcome(), "fail");
     queue.dice.push(20, 4); await estelar.rollAttack(a, w); assert.equal(outcome(), "crit");
     assert.equal(last().rolls?.[0]?.total ?? 0, last().rolls?.[0]?.total ?? 0);
+  });
+});
+
+/* ---------- Habilidades extendidas ---------- */
+test.describe("Habilidades extendidas", () => {
+  const { skillPointsTotal, prepareExtSkills, rollExtSkill, defaultAbility } = globalThis.__sk;
+  test("puntos: 4 + bono de INT positivo + 3 por nivel sobre el 1.º (muestras del generador)", () => {
+    // [nivel, bono INT, totales según el generador]
+    for (const [lvl, int, tot] of [[11, 0, 34], [10, 1, 32], [13, 2, 42], [8, 1, 26], [10, 0, 31]]) assert.equal(skillPointsTotal(int, lvl), tot, `nivel ${lvl}`);
+    assert.equal(skillPointsTotal(-1, 1), 4);   // un INT negativo no resta
+  });
+  test("característica por defecto, ignorando el texto entre paréntesis", () => {
+    assert.equal(defaultAbility("Acrobacias"), "des"); assert.equal(defaultAbility("Folclore (enano)"), "sab");
+    assert.equal(defaultAbility("Oficio (herrero)"), "des"); assert.equal(defaultAbility("Desconocida"), "int");
+  });
+  test("derivados y tirada 1d20 ≤ característica + puntos", async () => {
+    useVariant("aventuras");
+    const { sys } = makeActor({ abilities: { des: 16, int: 14 }, level: 5 });
+    sys.abilities.int.mod = 1; sys.extSkills = [{ name: "Acrobacias", ability: "des", points: 3 }, { name: "Leyes", ability: "int", points: 4 }];
+    prepareExtSkills(sys);
+    assert.equal(sys.ext.total, 4 + 1 + 12); assert.equal(sys.ext.spent, 7); assert.equal(sys.ext.left, 10);
+    assert.equal(sys.ext.list[0].target, 19);
+    const actor = { system: sys, name: "T" };
+    dialogs.next.push(0, 0);   // ajuste y extra
+    queue.dice.push(19); await rollExtSkill(actor, 0); assert.equal(outcome(), "success");
+    dialogs.next.push(0, 0);
+    queue.dice.push(20); await rollExtSkill(actor, 0); assert.equal(outcome(), "fail");
+  });
+  test("Crónicas: lista sin puntos", () => {
+    const { sys } = makeActor({ abilities: { sab: 14 } }); sys.extSkills = [{ name: "Historia", ability: "int", points: 0 }];
+    prepareExtSkills(sys, { points: false });
+    assert.equal(sys.ext.points, false); assert.equal(sys.ext.list[0].target, sys.ext.list[0].base);
   });
 });

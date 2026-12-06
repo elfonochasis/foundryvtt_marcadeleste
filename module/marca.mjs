@@ -13,6 +13,7 @@ import { registerSocket } from "./damage.mjs";
 import { markShift } from "./rules.mjs";
 import { openToolkit, advanceTurn, groupRoll, drawAndCreate, light } from "./toolkit.mjs";
 import { assignSelected } from "./combat.mjs";
+import * as skills from "./skills.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 const ID = "marca-del-este";
 
@@ -36,7 +37,7 @@ Hooks.once("init", () => {
     default: MARCA.variants[game.settings.get(ID, "variant")]?.like === "osr" && MARCA.variants[game.settings.get(ID, "variant")]?.engine !== "estelar" ? "side" : "individual",
     choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
   flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("spellTables"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
-  flag("powerPoints"); flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
+  flag("extSkills", false); flag("powerPoints"); flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
   game.settings.register(ID, "supplements", { name: "MARCA.Settings.supplements.name", hint: "MARCA.Settings.supplements.hint", scope: "world", config: true, type: Boolean, default: false,
     onChange: () => { try { ui.compendium?.render(); } catch { /* sin barra lateral */ } } });
   game.settings.register(ID, "wanderingEvery", { name: "MARCA.Settings.wanderingEvery.name", hint: "MARCA.Settings.wanderingEvery.hint", scope: "world", config: true, type: Number, default: 0 });
@@ -52,7 +53,7 @@ Hooks.once("init", () => {
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
   CONFIG.Combat.documentClass = MarcaCombat;
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
-  game.marca = { ...macros, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
+  game.marca = { ...macros, rollExtSkill: skills.rollExtSkill, addExtSkill: skills.addExtSkill, removeExtSkill: skills.removeExtSkill, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
   game.marca.help = macros.help;
   registerStatuses();
 

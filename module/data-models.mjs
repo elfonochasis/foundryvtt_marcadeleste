@@ -22,6 +22,7 @@ class ActorBase extends foundry.abstract.TypeDataModel {
       spells: new f.SchemaField({ slots: new f.SchemaField(Object.fromEntries(Array.fromRange(9, 1).map(l => [l, new f.SchemaField({ max: int(0, { min: 0 }) })]))) }),
       est: new f.SchemaField({ mut: int(0, { min: 0 }), psi: int(0, { min: 0 }), pp: new f.SchemaField({ value: int(0, { min: 0 }), max: int(0, { min: 0 }) }),
         skills: new f.SchemaField(Object.fromEntries((CONFIG.MARCA.skills ?? []).map(k => [k.key, int(0, { min: 0, max: 9 })]))) }),
+      extSkills: new f.ArrayField(new f.SchemaField({ name: str(), ability: str("int"), points: int(0, { min: 0 }) })),
       notes: html(),
       journal: new f.ArrayField(new f.SchemaField({ world: str(), real: str(), title: str(), text: str(), tags: str() })),
       situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") }))

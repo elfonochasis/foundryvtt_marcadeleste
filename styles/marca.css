@@ -329,3 +329,8 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca fieldset.physical label { display: flex; flex-direction: column; align-items: stretch; text-align: left; font-size: .8em; margin: 0; }
 .marca fieldset.physical label.wide { grid-column: 1 / -1; }
 .marca fieldset.physical input { width: 100%; box-sizing: border-box; text-align: left; }
+
+/* Habilidades extendidas */
+.marca ul.skill-list.ext li { grid-template-columns:1fr 4.6em 3.4em 2.2em 1.4em; }
+.marca ul.skill-list.ext li select { font-size:.85em; }
+.marca .ribbon em b.over { color:var(--m-danger, #b02a1c); }

@@ -4,6 +4,7 @@ const sgn = n => (n >= 0 ? `+${n}` : `${n}`);
 import { card, ICONS, damageButtons } from "./chat.mjs";
 import { currentTargets, noteAttack, autoApply } from "./damage.mjs";
 import { attackModifiers, acStance, consumeAim } from "./status.mjs";
+import { prepareExtSkills } from "./skills.mjs";
 const band = v => (v <= 3 ? 0 : v <= 5 ? 1 : v <= 8 ? 2 : v <= 12 ? 3 : v <= 15 ? 4 : v <= 17 ? 5 : 6);
 const BX = [-3, -2, -1, 0, 1, 2, 3];
 const d20mod = v => (v <= 1 ? -4 : v <= 3 ? -3 : v <= 5 ? -2 : v <= 8 ? -1 : v <= 12 ? 0 : v <= 15 ? 1 : v <= 17 ? 2 : v <= 19 ? 3 : 3 + Math.floor((v - 19) / 2));
@@ -147,6 +148,7 @@ export const osr = {
     const cat = value >= heavy ? "pesada" : "ligera";
     sys.encumbrance = { value, max: hardMax, heavy, cat, over: value > hardMax, pct: Math.min(100, Math.round(100 * value / hardMax)) };
     sys.moveEff = cat === "pesada" ? Math.floor(sys.movement / 2) : sys.movement; sys.dexAutoFail = false; sys.dexPenalty = 0; sys.armorPenalty = 0;
+    prepareExtSkills(sys);
   },
   async rollAbility(actor, key) {
     const adj = await askNumber(L(`MARCA.Abilities.${key}`), L("MARCA.Difficulty"), 0);
@@ -241,6 +243,7 @@ export const d20 = {
     sys.savesAuto = false; sys.thac0Auto = false; sys.thac0Eff = 0;
     sys.extras = [{ label: "Movimiento (m/asalto)", value: sys.moveEff }, { label: "Marcha deprisa (×2)", value: sys.moveEff * 2 }, { label: "Correr (×4)", value: sys.moveEff * 4 },
       { label: "Límite de Carga (LC)", value: lc }];
+    prepareExtSkills(sys, { points: false });
   },
   async roll(actor, key, kind) {
     const sit = situational(actor, kind === "save" ? "save" : "check");

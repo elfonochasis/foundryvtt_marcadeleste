@@ -2,6 +2,7 @@ import * as M from "../macros.mjs";
 import { rollInitiative, card, ICONS } from "../chat.mjs";
 import { foreign } from "../ruleset.mjs";
 import { statusList } from "../status.mjs";
+import * as SK from "../skills.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 const TE = () => foundry.applications.ux.TextEditor.implementation;
@@ -48,6 +49,9 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     classes: ["marca", "sheet", "actor"], position: { width: 860, height: 900 }, window: { resizable: true },
     form: { submitOnChange: true },
     actions: {
+      rollExtSkill: function (e, t) { return SK.rollExtSkill(this.document, Number(t.dataset.index)); },
+      addExtSkill: function () { return SK.addExtSkillDialog(this.document); },
+      delExtSkill: function (e, t) { return SK.removeExtSkill(this.document, Number(t.dataset.index)); },
       rollAbility: function (e, t) { return M.rollAbility(this.document, t.dataset.key); },
       rollSave: function (e, t) { return M.rollSave(this.document, t.dataset.key); },
       rollAttack: function (e, t) { return M.rollAttack(this.document, itemOf(this, t), { ask: e.shiftKey }); },
@@ -104,7 +108,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   };
   static PARTS = {
     header: { template: T("header") }, tabs: { template: "templates/generic/tab-navigation.hbs" },
-    stats: { template: T("stats"), scrollable: [""] }, combat: { template: T("combat"), scrollable: [""] },
+    stats: { template: T("stats"), scrollable: [""] }, extskills: { template: T("extskills"), scrollable: [""] }, combat: { template: T("combat"), scrollable: [""] },
     inventory: { template: T("inventory"), scrollable: [""] }, spells: { template: T("spells"), scrollable: [""] },
     features: { template: T("features"), scrollable: [""] }, bio: { template: T("bio"), scrollable: [""] }
   };
@@ -113,11 +117,16 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   async render(options = {}, _options = {}) { if (foreign(this.document)) return this; return super.render(options, _options); }
 
+  /** La pestaña de habilidades extendidas solo existe en Aventuras y Crónicas, con el ajuste activado o si el personaje ya tiene habilidades. */
+  _showExtSkills() { return CONFIG.MARCA.variant.engine !== "estelar" && (SK.skillsOn() || this.document.system.extSkills?.length > 0); }
+  _configureRenderParts(options) { const parts = super._configureRenderParts(options); if (!this._showExtSkills()) delete parts.extskills; return parts; }
+
   _getTabs() {
-    const defs = { stats: "gi-stats", skills: "gi-features", combat: "gi-combat", inventory: "gi-inventory", spells: "gi-spells", features: "gi-features", bio: "gi-bio" };
+    const defs = { stats: "gi-stats", skills: "gi-features", extskills: "gi-features", combat: "gi-combat", inventory: "gi-inventory", spells: "gi-spells", features: "gi-features", bio: "gi-bio" };
     const tabs = {};
     for (const [id, icon] of Object.entries(defs)) {
       if (!(id in this.constructor.PARTS)) continue;
+      if (id === "extskills" && !this._showExtSkills()) continue;
       const active = this.tabGroups.primary === id;
       tabs[id] = { id, group: "primary", icon: `gi ${icon}`, label: `MARCA.Tabs.${id}`, active, cssClass: active ? "active" : "" };
     }

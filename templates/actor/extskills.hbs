@@ -1,0 +1,20 @@
+<section class="tab {{tab.cssClass}}" data-tab="extskills" data-group="primary">
+  <h3 class="ribbon"><span>{{localize "MARCA.Tabs.extskills"}}</span>
+    <em>{{#if system.ext.points}}{{localize "MARCA.Est.PointsLeft"}}: <b class="{{#if system.ext.over}}over{{/if}}">{{system.ext.left}}</b> / {{system.ext.total}}{{/if}}
+      {{#if editable}}<a class="btn small" data-action="addExtSkill"><i class="fa-solid fa-plus"></i> {{localize "MARCA.Skills.Add"}}</a>{{/if}}</em></h3>
+  {{#if system.ext.list.length}}
+  <ul class="skill-list ext">
+    {{#each system.ext.list}}
+    <li><a class="roll" data-action="rollExtSkill" data-index="{{index}}" title="{{#if ../system.ext.points}}1d20 ≤ {{target}}{{else}}{{abilityLabel}}{{/if}}"><i class="gi gi-d20"></i> {{name}}</a>
+      <select name="system.extSkills.{{index}}.ability" title="{{localize 'MARCA.Skills.Ability'}}">
+        {{#each ../abilities}}<option value="{{key}}" {{#if (eq key ../ability)}}selected{{/if}}>{{localize (mconcat "MARCA.AbilitiesShort." key)}}</option>{{/each}}</select>
+      {{#if ../system.ext.points}}
+      <input type="number" name="system.extSkills.{{index}}.points" value="{{points}}" min="0" title="{{localize 'MARCA.Skills.Points'}}">
+      <b class="lvl" title="{{localize 'MARCA.Chat.Target'}}">{{target}}</b>
+      {{/if}}
+      {{#if ../editable}}<a data-action="delExtSkill" data-index="{{index}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</li>
+    {{/each}}
+  </ul>
+  {{else}}<p class="hint">{{localize "MARCA.Skills.Empty"}}</p>{{/if}}
+  <p class="hint">{{#if system.ext.points}}{{localize "MARCA.Skills.HintOSR"}}{{else}}{{localize "MARCA.Skills.HintD20"}}{{/if}}</p>
+</section>
