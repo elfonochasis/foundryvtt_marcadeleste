@@ -8,7 +8,7 @@ const SRC = path.join(ROOT, "src", "packs");
 const has = fs.existsSync(SRC);
 const load = pack => fs.readdirSync(path.join(SRC, pack)).map(f => JSON.parse(fs.readFileSync(path.join(SRC, pack, f), "utf8")));
 const allPacks = has ? fs.readdirSync(SRC) : [];
-const packs = allPacks.filter(p => !p.endsWith("-tablas"));
+const packs = allPacks.filter(p => !p.endsWith("-tablas") && !p.endsWith("-escenas") && !p.endsWith("-diarios"));
 const exists = img => fs.existsSync(path.join(ROOT, img.replace(/^systems\/marca-del-este\//, "")));
 const FORMULA = /^[\d\s@\w.()+\-*,]+$/;
 
@@ -290,4 +290,20 @@ test("suplemento: maestría en armas con sus tablas por arma y las cualidades", 
   assert.ok(m.length >= 55);
   for (const n of ["Maestría: Espada larga", "Maestría: Katana", "Maestría: Lanza de justa", "Cualidad de arma: Atrapar", "Maestría en armas: opciones por nivel"]) assert.ok(m.some(d => d.name === n), n);
   for (const d of m.filter(x => x.name.startsWith("Maestría: "))) assert.equal((d.system.description.match(/<tr>/g) || []).length, 7, `${d.name}: cabecera + 6 niveles`);
+});
+
+test("suplemento: escena de Valion con cuadrícula hexagonal y diarios del mundo", { skip: !has }, () => {
+  const [sc] = load("aventuras-suplemento-escenas");
+  assert.equal(sc.name, "Mapamundi de Valion");
+  assert.equal(sc.grid.type, 4); assert.ok(sc.grid.size >= 50, "Foundry exige cuadrícula >= 50 px");
+  assert.ok(exists(sc.background.src) && exists(sc.thumb), "faltan la imagen o la miniatura");
+  assert.ok(sc.width > 10000 && sc.height > 7000);
+  const di = load("aventuras-suplemento-diarios"), nombres = di.map(d => d.name).join("|");
+  for (const n of ["escalas", "movimiento", "Calendario", "Leyenda", "Heráldica"]) assert.match(nombres, new RegExp(n), n);
+  const pages = di.flatMap(d => d.pages);
+  assert.ok(pages.length >= 7);
+  for (const pg of pages) assert.ok(pg.text.content.length > 200, pg.name);
+  const mov = pages.find(pg => pg.name === "Movimiento terrestre").text.content;
+  assert.equal((mov.match(/<tr>/g) || []).length, 19, "9 criaturas + 8 terrenos + 2 cabeceras");
+  assert.equal((pages.find(pg => pg.name === "Movimiento marítimo").text.content.match(/<tr>/g) || []).length, 17 + 3);
 });

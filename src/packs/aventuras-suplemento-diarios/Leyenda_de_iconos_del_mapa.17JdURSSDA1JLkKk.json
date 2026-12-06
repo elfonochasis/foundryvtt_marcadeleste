@@ -1,0 +1,50 @@
+{
+ "_id": "17JdURSSDA1JLkKk",
+ "name": "Leyenda de iconos del mapa",
+ "pages": [
+  {
+   "_id": "V1o5MeOJrJB3XAJF",
+   "name": "Leyenda",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Iconos que aparecen en el mapamundi. Los hexágonos con símbolo rojo marcan capitales; las localizaciones propias de cada región se agrupan por reino.</p><h3>Caminos</h3><p>Calzada, camino, senda, vado y ruta marítima.</p><h3>Terreno</h3><p>Arrecife, costa, aguas costeras, alta mar, remolino, río, lago, iceberg, playa, pantano, desierto, pradera, estepa, taiga, tundra, cerro, colinas, quebradas, estribación montañosa, cordillera montañosa, cadena montañosa, pico, volcán, glaciar, meseta, dehesa, arboleda, bosque, bosque virgen, bosque frío, sabana, oasis, palmeral selva y jungla.</p><h3>Localizaciones generales</h3><p>Menhir, túmulo, ruinas, mina, lugar peligroso, fortaleza, guardia, poblado, jardín en ruina, aceso, zigurat, enclave, templo, cueva, campo de batalla, pirata, coloso o estatua, árbol singular, atalaya, fuerte, torreón, bastión, paso fronterizo, castillo, aldea, pueblo, mansión, ciudad, puerto, metrópoli o capital, faro, torre de mago, campamento, molino, posada, monasterio y puente.</p><h3>Imperio Cobra</h3><p>Ciudad cobra y fuerte.</p><h3>Boreal</h3><p>Aldea, pueblo, pueblo iglú, sepulcro y palacio de hielo.</p><h3>Dormunder y Scandia</h3><p>Pueblo, fortaleza, ciudad y capital; ciudad enana y ciudad elfa.</p><h3>Neferu</h3><p>Poblado, ciudad, ruinas, templo, pirámide y esfinge.</p><h3>Barambali</h3><p>Poblado, poblado, ciudad (capital) y templo.</p><h3>Vankor</h3><p>Pueblo y ciudad.</p><h3>Tierras Nómadas</h3><p>Pueblo.</p><h3>Losang</h3><p>Pueblo, templo y ciudad (capital).</p><h3>Endo</h3><p>Puerta, templo y ciudad.</p><h3>Visirtán</h3><p>Pueblo, ciudad, capital, templo y ciudad sagrada.</p><h3>Selva de Bandaraji</h3><p>Pueblo, hacienda, ciudad, ciudad palacio, ciudad abandonada, capital y mausoleo.</p><h3>Imperio Kang</h3><p>Pueblo, templo, ciudad y capital.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!17JdURSSDA1JLkKk.V1o5MeOJrJB3XAJF"
+  }
+ ],
+ "folder": null,
+ "sort": 400000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!17JdURSSDA1JLkKk"
+}

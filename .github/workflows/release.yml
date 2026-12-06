@@ -56,7 +56,7 @@ jobs:
 
       - name: Empaquetar
         run: |
-          zip -r marca-del-este.zip system.json module styles templates lang icons packs \
+          zip -r marca-del-este.zip system.json module styles templates lang icons assets packs \
             -x '*.DS_Store'
           unzip -l marca-del-este.zip | tail -1
 

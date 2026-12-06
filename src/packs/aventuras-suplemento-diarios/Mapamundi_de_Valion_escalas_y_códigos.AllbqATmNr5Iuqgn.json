@@ -1,0 +1,50 @@
+{
+ "_id": "AllbqATmNr5Iuqgn",
+ "name": "Mapamundi de Valion: escalas y códigos",
+ "pages": [
+  {
+   "_id": "fR1dbAyhIuKtEnLy",
+   "name": "Escalas y códigos de hexágono",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>El mapamundi de Valion mide 88 × 60 cm. Los <strong>hexágonos grandes (Hg)</strong> llevan su número en una esquina y se dibujan con trazo blanco grueso; cada uno contiene 36 <strong>hexágonos medianos (Hp)</strong>, que son los de la retícula fina. La escena <em>Mapamundi de Valion</em> del compendio «Suplemento: Escenas» está configurada con la cuadrícula de los Hp: cada casilla es un día de viaje.</p><table><thead><tr><th>Hexágono</th><th>Contiene</th><th>Tamaño</th><th>Área</th><th>Viaje</th></tr></thead><tbody><tr><td>Hg (grande)</td><td>36 Hp</td><td>Radio 144 km</td><td>13.464 km²</td><td>1 semana</td></tr><tr><td>Hp (mediano)</td><td>36 H</td><td>Radio 24 km</td><td>374 km²</td><td>1 día</td></tr><tr><td>H (pequeño)</td><td>—</td><td>Radio 4 km</td><td>10,4 km²</td><td>4 horas</td></tr></tbody></table><p>El hexágono pequeño (H, cuatro horas de viaje) no está dibujado en el mapamundi: se usa en las hojas de exploración de cada Hp.</p><h3>Códigos de hexágono</h3><p>Cada lugar se identifica con el número del Hg (el de la esquina del hexágono grande, rellenado a cuatro cifras en las fichas, p. ej. 0351), seguido del Hp (del 01 al 30 si está en el interior, o una letra de la A a la L si está en el borde) y, si hace falta, del H. Ejemplos de los anexos: <strong>092 - 07</strong> (el Hp 07 del Hg 92) y <strong>092 - C</strong> (un Hp del borde, que también puede nombrarse desde los vecinos, como 091-G o 117-I).</p><p>La ficha de hexágono grande reserva una línea por cada Hp (01-30 y A-L) para anotar sus localizaciones. En el ejemplo resuelto, el Hg 0351 reúne la Bahía Calavera, Roca Cráneo, los Playazos, el Volcán Kamwana, el Templo de Ngolinga, el puente colgante y la aldea Mursi, entre otros.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!AllbqATmNr5Iuqgn.fR1dbAyhIuKtEnLy"
+  }
+ ],
+ "folder": null,
+ "sort": 100000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!AllbqATmNr5Iuqgn"
+}

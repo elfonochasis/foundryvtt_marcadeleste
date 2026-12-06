@@ -91,10 +91,24 @@
   "system": "marca-del-este"
  },
  {
+  "name": "aventuras-suplemento-diarios",
+  "label": "Suplemento: Diarios",
+  "type": "JournalEntry",
+  "path": "packs/aventuras-suplemento-diarios",
+  "system": "marca-del-este"
+ },
+ {
   "name": "aventuras-suplemento-equipo",
   "label": "Suplemento: Equipo",
   "type": "Item",
   "path": "packs/aventuras-suplemento-equipo",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-escenas",
+  "label": "Suplemento: Escenas",
+  "type": "Scene",
+  "path": "packs/aventuras-suplemento-escenas",
   "system": "marca-del-este"
  },
  {

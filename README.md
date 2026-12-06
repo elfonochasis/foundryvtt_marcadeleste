@@ -183,6 +183,8 @@ Todo el contenido se genera a partir de los manuales; cada juego solo ve los suy
 | Suplemento: Objetos mágicos | 47 | Tomo de magia, Xorandor, artefactos del Compendio (Baraja de Nébula, Martillo de Moru…) y armas especiales de la Miscelánea |
 | Suplemento: Maestría en armas | 61 | Regla opcional del Compendio: opciones por nivel, niveles y coste de aprendizaje, las 14 cualidades de arma y las 42 tablas por arma (de «Alabarda» a «Red») |
 | Suplemento: Tablas aleatorias | 21 | Las 11 tablas de «Vestir el megadungeon» y las de la Miscelánea (pociones, objetos varios, armas y armaduras mágicas, gemas…) |
+| Suplemento: Escenas | 1 | **Mapamundi de Valion** (88 × 60 cm, a todo color) como escena con cuadrícula hexagonal: cada casilla es un hexágono mediano (Hp), un día de viaje, de 20,78 km |
+| Suplemento: Diarios | 5 | Escalas y códigos de hexágono, tablas de movimiento (terrestre, persecución, marítimo), calendario de la Marca, leyenda de iconos del mapa y heráldica |
 
 Notas: el ninja y el tiefling no traen tabla de PX propia en el texto y usan la del ladrón; el místico (monje) usa las salvaciones del guerrero; el dracónido usa la progresión del guerrero (el suplemento no imprime sus PX). Las razas de ALMDE (suplemento no oficial) se ofrecen como rasgos de referencia; sus clases duales, tablas hasta nivel 36 y sistema de magia por puntos no están modeladas. Las reglas de maestría en armas se ofrecen como fichas de consulta (tablas por arma y cualidades), no como automatización en el combate. La Guía de Marjalnegro es solo ambientación y no genera compendio.
 

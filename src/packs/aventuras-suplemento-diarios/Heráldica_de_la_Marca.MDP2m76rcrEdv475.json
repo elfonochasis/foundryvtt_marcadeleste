@@ -1,0 +1,50 @@
+{
+ "_id": "MDP2m76rcrEdv475",
+ "name": "Heráldica de la Marca",
+ "pages": [
+  {
+   "_id": "bBygafpQqfjoNwEm",
+   "name": "Escudos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Escudos de los reinos y pueblos de Valion que aparecen en los anexos.</p><table><thead><tr><th>Reino</th><th>Escudo</th></tr></thead><tbody><tr><td>La Marca del Este</td><td>Calavera blanca sobre campo negro.</td></tr><tr><td>Esmeril</td><td>Cabeza de unicornio blanca; campo partido en azul y verde.</td></tr><tr><td>La Marca del Oeste</td><td>Árbol negro; campo partido en blanco y gris.</td></tr><tr><td>Visirtán</td><td>Estrella blanca de cuatro puntas sobre campo verde.</td></tr><tr><td>Endo</td><td>Fénix anaranjado sobre campo negro.</td></tr><tr><td>Neferu</td><td>Sol sobre una pirámide, en amarillo y naranja.</td></tr><tr><td>Tierras Nómadas</td><td>Caballo verde sobre campo blanco, con terreno verde en la punta.</td></tr><tr><td>Salmanasar</td><td>Cabeza de Medusa sobre campo azul, con olas blancas en la punta.</td></tr><tr><td>Kang</td><td>Dragón negro sobre campo rojo.</td></tr><tr><td>Ungoloz</td><td>Águila negra con corona de laurel sobre campo rojo oscuro.</td></tr><tr><td>Reinos Enanos</td><td>Espadas cruzadas sobre un yunque negro; campo gris y blanco.</td></tr></tbody></table><p>La hoja de heráldica incluye cuatro escudos en blanco para crear los de nuevas casas o reinos.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!MDP2m76rcrEdv475.bBygafpQqfjoNwEm"
+  }
+ ],
+ "folder": null,
+ "sort": 500000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!MDP2m76rcrEdv475"
+}

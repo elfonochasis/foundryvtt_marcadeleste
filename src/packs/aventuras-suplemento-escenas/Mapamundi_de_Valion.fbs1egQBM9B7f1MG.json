@@ -1,0 +1,112 @@
+{
+ "_id": "fbs1egQBM9B7f1MG",
+ "name": "Mapamundi de Valion",
+ "active": false,
+ "navigation": false,
+ "navOrder": 0,
+ "navName": "Valion",
+ "thumb": "systems/marca-del-este/assets/maps/valion-miniatura.webp",
+ "background": {
+  "src": "systems/marca-del-este/assets/maps/valion.webp",
+  "anchorX": 0,
+  "anchorY": 0,
+  "offsetX": -25.63,
+  "offsetY": -1.1,
+  "fit": "fill",
+  "scaleX": 1,
+  "scaleY": 1,
+  "rotation": 0,
+  "tint": "#ffffff",
+  "alphaThreshold": 0
+ },
+ "foreground": null,
+ "foregroundElevation": 20,
+ "fog": {
+  "exploration": false,
+  "overlay": null,
+  "colors": {
+   "explored": null,
+   "unexplored": null
+  }
+ },
+ "width": 11433,
+ "height": 7796,
+ "padding": 0,
+ "initial": {
+  "x": 5716,
+  "y": 3898,
+  "scale": 0.1
+ },
+ "backgroundColor": "#0b2a45",
+ "grid": {
+  "type": 4,
+  "size": 53.25,
+  "style": "solidLines",
+  "thickness": 1,
+  "color": "#000000",
+  "alpha": 0,
+  "distance": 20.78,
+  "units": "km"
+ },
+ "tokenVision": false,
+ "environment": {
+  "darknessLevel": 0,
+  "darknessLevelLock": false,
+  "globalLight": {
+   "enabled": true,
+   "alpha": 0.5,
+   "bright": false,
+   "color": null,
+   "coloration": 1,
+   "luminosity": 0,
+   "saturation": 0,
+   "contrast": 0,
+   "shadows": 0,
+   "darkness": {
+    "min": 0,
+    "max": 1
+   }
+  },
+  "cycle": false,
+  "base": {
+   "hue": 0,
+   "intensity": 0,
+   "luminosity": 0,
+   "saturation": 0,
+   "shadows": 0
+  },
+  "dark": {
+   "hue": 0.7138888888888889,
+   "intensity": 0,
+   "luminosity": -0.25,
+   "saturation": 0,
+   "shadows": 0
+  }
+ },
+ "drawings": [],
+ "tokens": [],
+ "lights": [],
+ "notes": [],
+ "sounds": [],
+ "regions": [],
+ "templates": [],
+ "tiles": [],
+ "walls": [],
+ "playlist": null,
+ "playlistSound": null,
+ "journal": null,
+ "journalEntryPage": null,
+ "weather": "",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!scenes!fbs1egQBM9B7f1MG"
+}

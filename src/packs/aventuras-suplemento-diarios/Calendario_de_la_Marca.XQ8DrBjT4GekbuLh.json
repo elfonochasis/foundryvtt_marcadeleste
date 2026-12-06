@@ -1,0 +1,50 @@
+{
+ "_id": "XQ8DrBjT4GekbuLh",
+ "name": "Calendario de la Marca",
+ "pages": [
+  {
+   "_id": "3vaX7S3perNjh9hl",
+   "name": "Los doce meses",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>El año de la Marca tiene <strong>12 meses de 30 días</strong> (360 días) y las semanas son de 7 días. Cada día lleva anotada la fase de la luna en el calendario impreso. Los meses, con su festividad o labor:</p><table><thead><tr><th>Mes</th><th>Nombre</th><th>Significado</th></tr></thead><tbody><tr><td>1</td><td>Sibitum</td><td>Trono de los Dioses</td></tr><tr><td>2</td><td>Elunum</td><td>Alumbrado de los Braseros</td></tr><tr><td>3</td><td>Magratum</td><td>El Arado y la Yunta</td></tr><tr><td>4</td><td>Sunumum</td><td>Ofrenda de las Primicias</td></tr><tr><td>5</td><td>Tirum</td><td>El Despertar</td></tr><tr><td>6</td><td>Elulum</td><td>Preparación del campo</td></tr><tr><td>7</td><td>Kinunum</td><td>Monte Sagrado</td></tr><tr><td>8</td><td>Tamhirum</td><td>Festival</td></tr><tr><td>9</td><td>Nabrum</td><td>Aparecen las nubes</td></tr><tr><td>10</td><td>Mamitum</td><td>Cosecha</td></tr><tr><td>11</td><td>Kissum</td><td>Madurez del Ternero</td></tr><tr><td>12</td><td>Eburum</td><td>Fiesta de Valion</td></tr></tbody></table><p>La hoja de calendario de los anexos deja el año en blanco para anotar el de la campaña.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XQ8DrBjT4GekbuLh.3vaX7S3perNjh9hl"
+  }
+ ],
+ "folder": null,
+ "sort": 300000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!XQ8DrBjT4GekbuLh"
+}

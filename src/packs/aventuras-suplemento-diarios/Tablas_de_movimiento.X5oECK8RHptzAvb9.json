@@ -1,0 +1,112 @@
+{
+ "_id": "X5oECK8RHptzAvb9",
+ "name": "Tablas de movimiento",
+ "pages": [
+  {
+   "_id": "chQ2YGfNdGfdx3XO",
+   "name": "Movimiento terrestre",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Distancia que se recorre por día según el terreno, en hexágonos medianos (Hp) y pequeños (H). Una celda «0,5» indica medio Hp por día.</p><table><thead><tr><th>Criatura o vehículo</th><th>Base Hp</th><th>Base H</th><th>Caminos Hp</th><th>Caminos H</th><th>Llanura Hp</th><th>Llanura H</th><th>Colina Hp</th><th>Colina H</th><th>Montaña Hp</th><th>Montaña H</th><th>Bosque Hp</th><th>Bosque H</th><th>Desierto Hp</th><th>Desierto H</th><th>Pantano Hp</th><th>Pantano H</th><th>Jungla Hp</th><th>Jungla H</th></tr></thead><tbody><tr><td>Elfo</td><td>1</td><td>4</td><td>2</td><td>6</td><td>1</td><td>4</td><td>1</td><td>3</td><td>1</td><td>2</td><td>1</td><td>3</td><td>1</td><td>3</td><td>1</td><td>2</td><td>0,5</td><td>1</td></tr><tr><td>Enano - Halfling</td><td>0,5</td><td>2</td><td>1</td><td>3</td><td>1</td><td>2</td><td>0,5</td><td>1</td><td>0,5</td><td>1</td><td>0,5</td><td>1</td><td>0,5</td><td>1</td><td>0,5</td><td>1</td><td>0,5</td><td>1</td></tr><tr><td>Humano</td><td>0,5</td><td>3</td><td>1</td><td>5</td><td>1</td><td>3</td><td>0,5</td><td>2</td><td>0,5</td><td>2</td><td>0,5</td><td>2</td><td>0,5</td><td>2</td><td>0,5</td><td>2</td><td>0,5</td><td>1</td></tr><tr><td>Burro</td><td>1</td><td>6</td><td>2</td><td>9</td><td>1</td><td>6</td><td>1</td><td>4</td><td>1</td><td>3</td><td>1</td><td>4</td><td>1</td><td>4</td><td>1</td><td>3</td><td>0,5</td><td>2</td></tr><tr><td>Caballo de monta</td><td>3</td><td>15</td><td>4</td><td>23</td><td>3</td><td>15</td><td>2</td><td>10</td><td>1</td><td>8</td><td>2</td><td>10</td><td>2</td><td>10</td><td>1</td><td>8</td><td>1</td><td>5</td></tr><tr><td>Caballo de guerra</td><td>1</td><td>9</td><td>2</td><td>13</td><td>1</td><td>9</td><td>1</td><td>6</td><td>1</td><td>4</td><td>1</td><td>6</td><td>1</td><td>6</td><td>1</td><td>4</td><td>0,5</td><td>3</td></tr><tr><td>Caballo percherón</td><td>1</td><td>8</td><td>1</td><td>11</td><td>1</td><td>8</td><td>1</td><td>5</td><td>0,5</td><td>4</td><td>1</td><td>5</td><td>1</td><td>5</td><td>0,5</td><td>4</td><td>0,5</td><td>3</td></tr><tr><td>Carro</td><td>1</td><td>6</td><td>1</td><td>8</td><td>1</td><td>6</td><td>0,5</td><td>4</td><td>0,5</td><td>3</td><td>0,5</td><td>4</td><td>0,5</td><td>4</td><td>0,5</td><td>3</td><td>0,5</td><td>2</td></tr><tr><td>Diligencia</td><td>1</td><td>6</td><td>1</td><td>9</td><td>1</td><td>6</td><td>0,5</td><td>4</td><td>0,5</td><td>3</td><td>0,5</td><td>4</td><td>0,5</td><td>4</td><td>0,5</td><td>3</td><td>0,5</td><td>2</td></tr></tbody></table><h3>Perderse y huir</h3><table><thead><tr><th>Terreno</th><th>% perder la dirección (1d100)</th><th>Modificador % de huida (1d100)</th></tr></thead><tbody><tr><td>Caminos</td><td>0%</td><td>—</td></tr><tr><td>Llanura</td><td>15%</td><td>—</td></tr><tr><td>Colina</td><td>20%</td><td>+5%</td></tr><tr><td>Montaña</td><td>25%</td><td>+10%</td></tr><tr><td>Bosque</td><td>30%</td><td>+15%</td></tr><tr><td>Desierto</td><td>50%</td><td>+5%</td></tr><tr><td>Pantano</td><td>50%</td><td>+20%</td></tr><tr><td>Jungla</td><td>50%</td><td>+25%</td></tr></tbody></table><p>Cuando el grupo cruza un hexágono de ese terreno tira 1d100: si saca el porcentaje o menos pierde la dirección. Para saber hacia dónde se desvía, usa la rosa de los vientos: <strong>1d8</strong> (desviación normal) o <strong>1d24</strong> (desviación fina).</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!X5oECK8RHptzAvb9.chQ2YGfNdGfdx3XO"
+  },
+  {
+   "_id": "He0IX1Crv3hKu4Dw",
+   "name": "Persecución",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Probabilidad de que el grupo que huye escape de sus perseguidores, según el tamaño del grupo que huye y el tamaño relativo del grupo perseguidor.</p><table><thead><tr><th>Tamaño del grupo que huye</th><th>Probabilidad base de huir</th><th>Perseguidor hasta un 25%</th><th>Perseguidor 26-75%</th><th>Perseguidor > 76%</th></tr></thead><tbody><tr><td>Hasta 4</td><td>50%</td><td>0</td><td>+20%</td><td>+40%</td></tr><tr><td>De 5 a 12</td><td>35%</td><td>0</td><td>+15%</td><td>+25%</td></tr><tr><td>De 13 a 24</td><td>25%</td><td>0</td><td>+10%</td><td>+25%</td></tr><tr><td>25 o más</td><td>10%</td><td>0</td><td>+15%</td><td>+25%</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!X5oECK8RHptzAvb9.He0IX1Crv3hKu4Dw"
+  },
+  {
+   "_id": "LLPTiAQvLFb3H9BJ",
+   "name": "Movimiento marítimo",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Hexágonos medianos (Hp) recorridos por día según el viento (1d12 para determinar las condiciones climatológicas).</p><table><thead><tr><th>Tipo de navío</th><th>Propulsión</th><th>Hp/día</th><th>Km/día</th><th>2-4 Normal</th><th>5 Sin viento</th><th>6 Poco viento</th><th>7 Brisa</th><th>8 Leve brisa</th><th>9 Leve viento</th><th>10 Viento</th><th>11 Ventisca</th><th>12 Huracanado</th></tr></thead><tbody><tr><td>Balsa</td><td>A remo</td><td>1</td><td>24</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td></tr><tr><td>Velero grande</td><td>A vela</td><td>5</td><td>120</td><td>5</td><td>2</td><td>2</td><td>3</td><td>3</td><td>7</td><td>8</td><td>10</td><td>15</td></tr><tr><td>Velero mercante</td><td>A vela</td><td>5</td><td>120</td><td>5</td><td>2</td><td>2</td><td>3</td><td>3</td><td>7</td><td>8</td><td>10</td><td>15</td></tr><tr><td>Velero pequeño</td><td>A vela</td><td>6</td><td>144</td><td>6</td><td>2</td><td>2</td><td>3</td><td>4</td><td>8</td><td>9</td><td>12</td><td>18</td></tr><tr><td>Bote de río</td><td>A remo</td><td>2</td><td>48</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>4</td><td>6</td></tr><tr><td>Bote de vela</td><td>A vela</td><td>5</td><td>120</td><td>5</td><td>2</td><td>2</td><td>3</td><td>3</td><td>7</td><td>8</td><td>10</td><td>15</td></tr><tr><td>Bote salvavidas</td><td>A remo</td><td>1</td><td>24</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td></tr><tr><td>Canoa</td><td>A remo</td><td>2</td><td>48</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>4</td><td>6</td></tr><tr><td>Drakkar</td><td>A vela</td><td>6</td><td>144</td><td>6</td><td>2</td><td>2</td><td>3</td><td>4</td><td>8</td><td>9</td><td>12</td><td>18</td></tr><tr><td>Drakkar</td><td>A remo</td><td>3</td><td>72</td><td>3</td><td>1</td><td>1</td><td>2</td><td>2</td><td>4</td><td>5</td><td>6</td><td>9</td></tr><tr><td>Galera de guerra</td><td>A vela</td><td>5</td><td>120</td><td>5</td><td>2</td><td>2</td><td>3</td><td>3</td><td>7</td><td>8</td><td>10</td><td>15</td></tr><tr><td>Galera de guerra</td><td>A remo</td><td>2</td><td>48</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td><td>3</td><td>3</td><td>4</td><td>6</td></tr><tr><td>Galera grande</td><td>A vela</td><td>5</td><td>120</td><td>5</td><td>2</td><td>2</td><td>3</td><td>3</td><td>7</td><td>8</td><td>10</td><td>15</td></tr><tr><td>Galera grande</td><td>A remo</td><td>3</td><td>72</td><td>3</td><td>1</td><td>1</td><td>2</td><td>2</td><td>4</td><td>5</td><td>6</td><td>9</td></tr><tr><td>Galera pequeña</td><td>A vela</td><td>6</td><td>144</td><td>6</td><td>2</td><td>2</td><td>3</td><td>4</td><td>8</td><td>9</td><td>12</td><td>18</td></tr><tr><td>Galera pequeña</td><td>A remo</td><td>3</td><td>72</td><td>3</td><td>1</td><td>1</td><td>2</td><td>2</td><td>4</td><td>5</td><td>6</td><td>9</td></tr></tbody></table><h3>Dirección e inundación</h3><table><thead><tr><th>Condición</th><th>2-4 Normal</th><th>5 Sin viento</th><th>6 Poco viento</th><th>7 Brisa</th><th>8 Leve brisa</th><th>9 Leve viento</th><th>10 Viento</th><th>11 Ventisca</th><th>12 Huracanado</th></tr></thead><tbody><tr><td>% perder la dirección (1d100)</td><td>5%</td><td>5%</td><td>10%</td><td>10%</td><td>15%</td><td>20%</td><td>35%</td><td>40%</td><td>50%</td></tr><tr><td>% de inundarse (1d100)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10%</td><td>15%</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!X5oECK8RHptzAvb9.LLPTiAQvLFb3H9BJ"
+  }
+ ],
+ "folder": null,
+ "sort": 200000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!X5oECK8RHptzAvb9"
+}
