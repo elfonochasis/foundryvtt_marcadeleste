@@ -31,6 +31,8 @@ export async function advanceTurn(n = 1) {
   }
 }
 export async function lightSource(name, turns) { const e = getExp(); e.light = turns; e.lightName = name; await setExp(e); }
+/** Enciende una antorcha o una linterna con la duración del manual (para macros). */
+export async function light(kind = "torch") { const X = tkEngine(); return lightSource(L(kind === "lantern" ? "MARCA.Tk.Lantern" : "MARCA.Tk.Torch"), kind === "lantern" ? X.lantern : X.torch); }
 
 /** Tirada de grupo: cada actor tira su salvación (Aventuras) o prueba (Crónicas) */
 export async function groupRoll(actors, kind, key, { secret = false } = {}) {

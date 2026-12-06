@@ -1,0 +1,21 @@
+{
+ "_id": "YJDq3VuUqAsYSUUZ",
+ "name": "Asignar bando",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/mystery-man.svg",
+ "scope": "global",
+ "command": "// Asignar bando (solo Director)\n// Marca los combatientes seleccionados como jugadores, enemigos u otros (la iniciativa se agrupa por bando).\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst r = await foundry.applications.api.DialogV2.prompt({ window: { title: \"Bando\" }, rejectClose: false, content: `<div class=\"form-group\"><label>Bando</label><select name=\"k\">${[\"pc\", \"foe\", \"other\"].map(k => `<option value=\"${k}\">${game.i18n.localize(\"MARCA.Side.\" + k)}</option>`).join(\"\")}</select></div>`, ok: { label: \"Asignar\", callback: (e, b) => b.form.elements.k.value } });\nif (r) await game.marca.assignSelected(r);",
+ "folder": "MhlTMrEwP3SEy1cv",
+ "sort": 1200000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!YJDq3VuUqAsYSUUZ"
+}

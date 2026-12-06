@@ -1,0 +1,21 @@
+{
+ "_id": "WjQy0GSLPBLCDE6k",
+ "name": "Tirada de salvación",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/shield.svg",
+ "scope": "global",
+ "command": "// Tirada de salvación\n// Elige una categoría de salvación y tira con cada personaje seleccionado.\nconst actores = () => { const s = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean); return s.length ? s : (game.user.character ? [game.user.character] : []); };\nconst una = () => { const a = actores()[0]; if (!a) ui.notifications.warn(\"Selecciona un token o asigna un personaje a tu usuario.\"); return a; };\nconst pedir = (titulo, contenido, leer) => foundry.applications.api.DialogV2.prompt({ window: { title: titulo }, rejectClose: false, content: contenido, ok: { label: \"Aceptar\", callback: (e, b) => leer(b.form.elements) } });\nconst claves = CONFIG.MARCA.saves;\nconst r = await pedir(\"Tirada de salvación\", `<div class=\"form-group\"><label>Salvación</label><select name=\"k\">${claves.map(k => `<option value=\"${k}\">${game.i18n.localize(\"MARCA.Saves.\" + k)}</option>`).join(\"\")}</select></div>`, f => f.k.value);\nif (r) for (const a of actores()) await game.marca.rollSave(a, r);",
+ "folder": "UWHPtoBwyhiPWCRF",
+ "sort": 100000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!WjQy0GSLPBLCDE6k"
+}

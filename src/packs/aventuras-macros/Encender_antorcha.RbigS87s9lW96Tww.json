@@ -1,0 +1,21 @@
+{
+ "_id": "RbigS87s9lW96Tww",
+ "name": "Encender antorcha",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/fire.svg",
+ "scope": "global",
+ "command": "// Encender antorcha (solo Director)\n// El grupo enciende una antorcha: se contarán sus turnos de duración.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.light(\"torch\");",
+ "folder": "ccWtSfpKer9lsHLH",
+ "sort": 2700000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!RbigS87s9lW96Tww"
+}

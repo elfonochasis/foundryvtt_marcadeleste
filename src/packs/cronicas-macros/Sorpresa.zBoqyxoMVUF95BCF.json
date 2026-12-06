@@ -1,0 +1,21 @@
+{
+ "_id": "zBoqyxoMVUF95BCF",
+ "name": "Sorpresa",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/daze.svg",
+ "scope": "global",
+ "command": "// Sorpresa (solo Director)\n// Tirada de sorpresa de los dos bandos.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.surprise();",
+ "folder": "R2MA19I9fRIJsW7g",
+ "sort": 600000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!zBoqyxoMVUF95BCF"
+}

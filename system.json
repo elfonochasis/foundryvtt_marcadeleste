@@ -133,6 +133,13 @@
       "system": "marca-del-este"
     },
     {
+      "name": "aventuras-macros",
+      "label": "Macros",
+      "type": "Macro",
+      "path": "packs/aventuras-macros",
+      "system": "marca-del-este"
+    },
+    {
       "name": "aventuras-objetos-magicos",
       "label": "Objetos mágicos",
       "type": "Item",
@@ -301,6 +308,13 @@
       "system": "marca-del-este"
     },
     {
+      "name": "cronicas-macros",
+      "label": "Macros",
+      "type": "Macro",
+      "path": "packs/cronicas-macros",
+      "system": "marca-del-este"
+    },
+    {
       "name": "cronicas-objetos-magicos",
       "label": "Objetos mágicos",
       "type": "Item",
@@ -371,6 +385,13 @@
       "system": "marca-del-este"
     },
     {
+      "name": "estelar-macros",
+      "label": "Macros",
+      "type": "Macro",
+      "path": "packs/estelar-macros",
+      "system": "marca-del-este"
+    },
+    {
       "name": "estelar-objetos-magicos",
       "label": "Objetos mágicos",
       "type": "Item",
@@ -411,6 +432,7 @@
         "aventuras-clases",
         "aventuras-conjuros",
         "aventuras-equipo",
+        "aventuras-macros",
         "aventuras-objetos-magicos",
         "aventuras-rasgos",
         "aventuras-suplemento-armaduras",
@@ -442,6 +464,7 @@
         "cronicas-conjuros",
         "cronicas-equipo",
         "cronicas-especies",
+        "cronicas-macros",
         "cronicas-objetos-magicos",
         "cronicas-rasgos",
         "cronicas-tablas",
@@ -459,6 +482,7 @@
         "estelar-clases",
         "estelar-conjuros",
         "estelar-equipo",
+        "estelar-macros",
         "estelar-objetos-magicos",
         "estelar-rasgos",
         "estelar-tablas",

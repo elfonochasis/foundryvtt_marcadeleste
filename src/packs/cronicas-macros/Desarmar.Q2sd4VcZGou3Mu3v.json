@@ -1,0 +1,21 @@
+{
+ "_id": "Q2sd4VcZGou3Mu3v",
+ "name": "Desarmar",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/net.svg",
+ "scope": "global",
+ "command": "// Desarmar\n// Maniobra de desarmar contra el objetivo marcado.\nconst actores = () => { const s = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean); return s.length ? s : (game.user.character ? [game.user.character] : []); };\nconst una = () => { const a = actores()[0]; if (!a) ui.notifications.warn(\"Selecciona un token o asigna un personaje a tu usuario.\"); return a; };\nconst pedir = (titulo, contenido, leer) => foundry.applications.api.DialogV2.prompt({ window: { title: titulo }, rejectClose: false, content: contenido, ok: { label: \"Aceptar\", callback: (e, b) => leer(b.form.elements) } });\nconst a = una(); if (a) await game.marca.disarm(a);",
+ "folder": "MhlTMrEwP3SEy1cv",
+ "sort": 1300000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!Q2sd4VcZGou3Mu3v"
+}

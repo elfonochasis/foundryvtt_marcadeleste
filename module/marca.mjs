@@ -11,7 +11,8 @@ import { MarcaCombat, registerCombatUI } from "./combat.mjs";
 import { infravisionRange, tokenSizeFor, RING_COLORS } from "./manual.mjs";
 import { registerSocket } from "./damage.mjs";
 import { markShift } from "./rules.mjs";
-import { openToolkit } from "./toolkit.mjs";
+import { openToolkit, advanceTurn, groupRoll, drawAndCreate, light } from "./toolkit.mjs";
+import { assignSelected } from "./combat.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 const ID = "marca-del-este";
 
@@ -51,7 +52,7 @@ Hooks.once("init", () => {
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
   CONFIG.Combat.documentClass = MarcaCombat;
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
-  game.marca = { ...macros, toolkit: openToolkit };
+  game.marca = { ...macros, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
   game.marca.help = macros.help;
   registerStatuses();
 

@@ -8,7 +8,7 @@ const SRC = path.join(ROOT, "src", "packs");
 const has = fs.existsSync(SRC);
 const load = pack => fs.readdirSync(path.join(SRC, pack)).map(f => JSON.parse(fs.readFileSync(path.join(SRC, pack, f), "utf8")));
 const allPacks = has ? fs.readdirSync(SRC) : [];
-const packs = allPacks.filter(p => !p.endsWith("-tablas") && !p.endsWith("-escenas") && !p.endsWith("-diarios"));
+const packs = allPacks.filter(p => !p.endsWith("-tablas") && !p.endsWith("-escenas") && !p.endsWith("-diarios") && !p.endsWith("-macros"));
 const exists = img => fs.existsSync(path.join(ROOT, img.replace(/^systems\/marca-del-este\//, "")));
 const FORMULA = /^[\d\s@\w.()+\-*,]+$/;
 
@@ -306,4 +306,28 @@ test("suplemento: escena de Valion con cuadrícula hexagonal y diarios del mundo
   const mov = pages.find(pg => pg.name === "Movimiento terrestre").text.content;
   assert.equal((mov.match(/<tr>/g) || []).length, 19, "9 criaturas + 8 terrenos + 2 cabeceras");
   assert.equal((pages.find(pg => pg.name === "Movimiento marítimo").text.content.match(/<tr>/g) || []).length, 17 + 3);
+});
+
+test("macros: scripts válidos, carpetas coherentes y solo usan la API que existe", { skip: !has }, async () => {
+  const src = fs.readFileSync(path.join(ROOT, "module/macros.mjs"), "utf8");
+  const api = new Set(["toolkit", "advanceTurn", "groupRoll", "drawAndCreate", "light", "assignSelected", "help"]);
+  for (const m of src.matchAll(/export (?:async )?function (\w+)|export const (\w+)/g)) api.add(m[1] ?? m[2]);
+  for (const m of src.matchAll(/export \{([^}]+)\}/g)) for (const n of m[1].split(",")) api.add(n.trim());
+  const AsyncFunction = Object.getPrototypeOf(async function () {}).constructor;
+  for (const pack of allPacks.filter(p => p.endsWith("-macros"))) {
+    const docs = load(pack), folders = docs.filter(d => d._key.startsWith("!folders!")), macros = docs.filter(d => d._key.startsWith("!macros!"));
+    assert.ok(macros.length >= 30, `${pack}: pocas macros`);
+    const fid = new Set(folders.map(f => f._id)), names = new Set();
+    for (const m of macros) {
+      assert.equal(m.type, "script"); assert.ok(fid.has(m.folder), `${m.name}: carpeta inexistente`);
+      assert.ok(!names.has(m.name), `${pack}: nombre repetido ${m.name}`); names.add(m.name);
+      assert.ok(m.img.startsWith("icons/svg/"), `${m.name}: icono`);
+      assert.doesNotThrow(() => new AsyncFunction(m.command), `${pack}/${m.name}: error de sintaxis`);
+      for (const call of m.command.matchAll(/game\.marca\.(\w+)/g)) assert.ok(api.has(call[1]), `${pack}/${m.name}: game.marca.${call[1]} no existe`);
+    }
+    for (const f of folders) assert.ok(macros.some(m => m.folder === f._id), `${pack}: carpeta vacía ${f.name}`);
+  }
+  const es = pack => load(pack).filter(d => d._key.startsWith("!macros!")).map(d => d.name);
+  assert.ok(es("estelar-macros").includes("Tirada de habilidad") && !es("aventuras-macros").includes("Tirada de habilidad"));
+  assert.ok(es("aventuras-macros").includes("Expulsar muertos vivientes") && !es("estelar-macros").includes("Expulsar muertos vivientes"));
 });

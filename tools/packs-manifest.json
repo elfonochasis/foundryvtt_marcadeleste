@@ -42,6 +42,13 @@
   "system": "marca-del-este"
  },
  {
+  "name": "aventuras-macros",
+  "label": "Macros",
+  "type": "Macro",
+  "path": "packs/aventuras-macros",
+  "system": "marca-del-este"
+ },
+ {
   "name": "aventuras-objetos-magicos",
   "label": "Objetos mágicos",
   "type": "Item",
@@ -210,6 +217,13 @@
   "system": "marca-del-este"
  },
  {
+  "name": "cronicas-macros",
+  "label": "Macros",
+  "type": "Macro",
+  "path": "packs/cronicas-macros",
+  "system": "marca-del-este"
+ },
+ {
   "name": "cronicas-objetos-magicos",
   "label": "Objetos mágicos",
   "type": "Item",
@@ -277,6 +291,13 @@
   "label": "Equipo",
   "type": "Item",
   "path": "packs/estelar-equipo",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "estelar-macros",
+  "label": "Macros",
+  "type": "Macro",
+  "path": "packs/estelar-macros",
   "system": "marca-del-este"
  },
  {

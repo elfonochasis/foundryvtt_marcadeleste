@@ -1,0 +1,21 @@
+{
+ "_id": "bTl7uG6bZmj2pUVQ",
+ "name": "Prueba de característica",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/d20.svg",
+ "scope": "global",
+ "command": "// Prueba de característica\n// Elige una característica y tira la prueba con cada personaje seleccionado.\nconst actores = () => { const s = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean); return s.length ? s : (game.user.character ? [game.user.character] : []); };\nconst una = () => { const a = actores()[0]; if (!a) ui.notifications.warn(\"Selecciona un token o asigna un personaje a tu usuario.\"); return a; };\nconst pedir = (titulo, contenido, leer) => foundry.applications.api.DialogV2.prompt({ window: { title: titulo }, rejectClose: false, content: contenido, ok: { label: \"Aceptar\", callback: (e, b) => leer(b.form.elements) } });\nconst claves = CONFIG.MARCA.abilities;\nconst r = await pedir(\"Prueba de característica\", `<div class=\"form-group\"><label>Característica</label><select name=\"k\">${claves.map(k => `<option value=\"${k}\">${game.i18n.localize(\"MARCA.Abilities.\" + k)}</option>`).join(\"\")}</select></div>`, f => f.k.value);\nif (r) for (const a of actores()) await game.marca.rollAbility(a, r);",
+ "folder": "UWHPtoBwyhiPWCRF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!bTl7uG6bZmj2pUVQ"
+}

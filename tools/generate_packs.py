@@ -495,7 +495,7 @@ for _g in ("aventuras", "cronicas"):
             _d["system"]["features"] = [{"name": re.sub(r"\s*\([^)]*\)\s*$", "", f["name"]), "description": f["system"]["description"], "level": f["system"]["level"]}
                                       for f in sorted(_by.get(_pre + _d["name"], []), key=lambda x: (x["system"]["level"], x["name"]))]
 
-LAB2={"suplemento-conjuros":"Suplemento: Conjuros","suplemento-poderes":"Suplemento: Poderes psiónicos","suplemento-rasgos":"Suplemento: Rasgos y habilidades","suplemento-maestria":"Suplemento: Maestría en armas","suplemento-clases":"Suplemento: Clases","suplemento-bestiario":"Suplemento: Bestiario","suplemento-armas":"Suplemento: Armas","suplemento-armaduras":"Suplemento: Armaduras","suplemento-equipo":"Suplemento: Equipo","suplemento-objetos-magicos":"Suplemento: Objetos mágicos","suplemento-tablas":"Suplemento: Tablas aleatorias","suplemento-escenas":"Suplemento: Escenas","suplemento-diarios":"Suplemento: Diarios","bestiario":"Bestiario","armas":"Armas","armaduras":"Armaduras","equipo":"Equipo","transporte":"Transporte y servicios","conjuros":"Conjuros","objetos-magicos":"Objetos mágicos","clases":"Clases","especies":"Especies","tablas":"Tablas aleatorias","rasgos":"Rasgos y habilidades"}
+LAB2={"suplemento-conjuros":"Suplemento: Conjuros","suplemento-poderes":"Suplemento: Poderes psiónicos","suplemento-rasgos":"Suplemento: Rasgos y habilidades","suplemento-maestria":"Suplemento: Maestría en armas","suplemento-clases":"Suplemento: Clases","suplemento-bestiario":"Suplemento: Bestiario","suplemento-armas":"Suplemento: Armas","suplemento-armaduras":"Suplemento: Armaduras","suplemento-equipo":"Suplemento: Equipo","suplemento-objetos-magicos":"Suplemento: Objetos mágicos","suplemento-tablas":"Suplemento: Tablas aleatorias","suplemento-escenas":"Suplemento: Escenas","suplemento-diarios":"Suplemento: Diarios","macros":"Macros","bestiario":"Bestiario","armas":"Armas","armaduras":"Armaduras","equipo":"Equipo","transporte":"Transporte y servicios","conjuros":"Conjuros","objetos-magicos":"Objetos mágicos","clases":"Clases","especies":"Especies","tablas":"Tablas aleatorias","rasgos":"Rasgos y habilidades"}
 # ================= TABLAS ALEATORIAS (RollTable) =================
 import tables_data
 tables = {}
@@ -551,6 +551,9 @@ suplemento_packs.build(globals())
 scenes = {}; journals = {}
 import suplemento_mapa
 suplemento_mapa.build(globals())
+macros = {}
+import macros_packs
+macros_packs.build(globals())
 
 if os.path.isdir(OUT): shutil.rmtree(OUT)
 for pack,docs in packs.items():
@@ -565,14 +568,14 @@ for pack,docs in tables.items():
     os.makedirs(os.path.join(OUT,pack))
     for doc in docs:
         json.dump(doc,open(os.path.join(OUT,pack,f"{doc['name'].replace('/','-').replace(' ','_').replace('(','').replace(')','').replace(':','').replace('%','')}.{doc['_id']}.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
-for _dd in (scenes, journals):
+for _dd in (scenes, journals, macros):
     for pack,docs in _dd.items():
         os.makedirs(os.path.join(OUT,pack))
         for doc in docs:
             json.dump(doc,open(os.path.join(OUT,pack,f"{doc['name'].replace('/','-').replace(' ','_').replace(':','')}.{doc['_id']}.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
-json.dump([{"name":k,"label":LAB2[k.split("-",1)[1]],"type":"Actor" if k in actors else "RollTable" if k in tables else "Scene" if k in scenes else "JournalEntry" if k in journals else "Item","path":f"packs/{k}","system":SYS} for k in sorted(list(packs)+list(actors)+list(tables)+list(scenes)+list(journals))],
+json.dump([{"name":k,"label":LAB2[k.split("-",1)[1]],"type":"Actor" if k in actors else "RollTable" if k in tables else "Scene" if k in scenes else "Macro" if k in macros else "JournalEntry" if k in journals else "Item","path":f"packs/{k}","system":SYS} for k in sorted(list(packs)+list(actors)+list(tables)+list(scenes)+list(journals)+list(macros))],
           open(os.path.join(ROOT,"tools","packs-manifest.json"),"w",encoding="utf-8"),ensure_ascii=False,indent=1)
-print({k:len(v) for k,v in {**packs,**actors,**tables,**scenes,**journals}.items()})
+print({k:len(v) for k,v in {**packs,**actors,**tables,**scenes,**journals,**macros}.items()})
 # system.json: lista de compendios y carpetas por juego (Foundry v13 «packFolders»)
 _sj = os.path.join(ROOT, "system.json"); _sys = json.load(open(_sj, encoding="utf-8"))
 _man = json.load(open(os.path.join(ROOT, "tools", "packs-manifest.json"), encoding="utf-8"))

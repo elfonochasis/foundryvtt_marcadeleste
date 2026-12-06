@@ -1,0 +1,21 @@
+{
+ "_id": "ahedG1z3WCUTPLh9",
+ "name": "Herramientas del Director",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/cowled.svg",
+ "scope": "global",
+ "command": "// Herramientas del Director (solo Director)\n// Abre el panel del Director: grupo, reparto de PX y tesoro, turnos de exploración, tiradas de grupo y generadores.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\ngame.marca.toolkit();",
+ "folder": "g65rYNeU73ohUtal",
+ "sort": 2400000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!ahedG1z3WCUTPLh9"
+}

@@ -1,0 +1,21 @@
+{
+ "_id": "PJ1rzhInFL5l1zUX",
+ "name": "Descanso del grupo",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/sleep.svg",
+ "scope": "global",
+ "command": "// Descanso del grupo (solo Director)\n// Todos los personajes de jugadores descansan: recuperan conjuros y usos.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nfor (const a of game.actors.filter(a => a.type === \"character\" && a.hasPlayerOwner)) await game.marca.applyRest(a, {});",
+ "folder": "g65rYNeU73ohUtal",
+ "sort": 2500000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!PJ1rzhInFL5l1zUX"
+}

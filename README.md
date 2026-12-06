@@ -29,11 +29,12 @@ Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del 
 10. [Herramientas del Director](#herramientas-del-director)
 11. [Diario del personaje](#diario-del-personaje)
 12. [La Marca Estelar](#la-marca-estelar)
-13. [Compendios](#compendios)
-14. [Ajustes](#ajustes)
-15. [Reglas no incluidas](#reglas-no-incluidas)
-16. [Desarrollo y publicación](#desarrollo-y-publicación)
-17. [Créditos](#créditos)
+13. [Macros](#macros)
+14. [Compendios](#compendios)
+15. [Ajustes](#ajustes)
+16. [Reglas no incluidas](#reglas-no-incluidas)
+17. [Desarrollo y publicación](#desarrollo-y-publicación)
+18. [Créditos](#créditos)
 
 ## Instalación
 En Foundry: **Sistemas de juego → Instalar sistema → URL del manifest**:
@@ -152,6 +153,19 @@ Con la variante *La Marca Estelar* la ficha cambia así (todo sale del manual):
 ![Ficha de Estelar](docs/img/estelar-ficha.png)
 ![Pestaña Habilidades de Estelar](docs/img/estelar-habilidades.png)
 
+## Macros
+Cada juego trae su compendio **Macros** (Aventuras, Crónicas y Estelar) con scripts listos para arrastrar a la barra de macros. Actúan sobre los tokens seleccionados o, si no hay ninguno, sobre tu personaje. Las marcadas «solo Director» avisan si las usa un jugador.
+
+| Carpeta | Macros |
+|---|---|
+| Tiradas | Prueba de característica, tirada de salvación, tirada de grupo (con opción secreta), tirada de habilidad (Estelar), iniciativa de los seleccionados (crea el combate y tira), reacción de encuentro, moral, distancia inicial y sorpresa |
+| Combate | Atacar con un arma, daño con un arma, lanzar un conjuro (o poder), daño o curación rápida (completo, mitad, no letal, curación), aplicar condición, asignar bando, desarmar, presa y expulsar muertos vivientes |
+| Personaje | Descansar, conceder PX (repartidos o por cabeza), subir de nivel, pagar, cobrar, nota de diario y recuperar puntos de poder (Estelar) |
+| Director | Herramientas del Director, descanso del grupo, resumen del grupo en el chat, turno de exploración, encender antorcha o linterna, avanzar el tiempo, tirar en una tabla del juego y tesoro (tirar y crear los objetos en un personaje) |
+| Ayuda | Ayuda del sistema |
+
+También puedes escribir tus propias macros con la API del sistema: `game.marca.rollAttack(actor, arma)`, `game.marca.rollSave(actor, clave)`, `game.marca.rest(actor)`, `game.marca.awardXP(actor, px)`, `game.marca.advanceTurn(n)`, `game.marca.light("torch")`, `game.marca.groupRoll(actores, "save", clave)`, etc.
+
 ## Compendios
 Todo el contenido se genera a partir de los manuales; cada juego solo ve los suyos y sus compendios están agrupados en una carpeta por juego (Aventuras, Crónicas, Estelar, y Clásicos cuando se activa).
 
@@ -168,6 +182,7 @@ Todo el contenido se genera a partir de los manuales; cada juego solo ve los suy
 | Transporte (Estelar: vehículos espaciales y su armamento) | 22 | 37 | 13 |
 | Objetos mágicos (Estelar: alienígenas) | 81 | 80 | 96 |
 | Tablas aleatorias | 28 | 33 | 6 |
+| Macros | 38 | 37 | 39 |
 
 ### Suplementos de Aventuras en la Marca del Este
 **Todo el contenido de los suplementos es opcional**: sus compendios están ocultos hasta que el Director activa el ajuste «Usar los suplementos (reglas opcionales)». Los suplementos tienen sus propios compendios, con el prefijo «Suplemento» y agrupados en la carpeta de Aventuras. Cada tipo de contenido está en un único compendio (todos los conjuros nuevos juntos, todas las criaturas nuevas juntos…) y solo contiene lo que **no** está ya en los compendios base.

@@ -1,0 +1,21 @@
+{
+ "_id": "Rp7bbCmVBwnKTjRm",
+ "name": "Iniciativa de los seleccionados",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/combat.svg",
+ "scope": "global",
+ "command": "// Iniciativa de los seleccionados (solo Director)\n// Añade los tokens seleccionados al combate (lo crea si no existe) y tira la iniciativa de todos.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst toks = canvas.tokens?.controlled ?? [];\nif (!toks.length) return ui.notifications.warn(\"Selecciona al menos un token.\");\nconst c = game.combat ?? await Combat.create({ scene: canvas.scene.id, active: true });\nconst hay = new Set(c.combatants.map(x => x.tokenId));\nconst nuevos = toks.filter(t => !hay.has(t.id)).map(t => ({ tokenId: t.id, sceneId: canvas.scene.id, actorId: t.actor?.id, hidden: t.document.hidden }));\nif (nuevos.length) await c.createEmbeddedDocuments(\"Combatant\", nuevos);\nawait c.rollAll();",
+ "folder": "UWHPtoBwyhiPWCRF",
+ "sort": 400000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!Rp7bbCmVBwnKTjRm"
+}

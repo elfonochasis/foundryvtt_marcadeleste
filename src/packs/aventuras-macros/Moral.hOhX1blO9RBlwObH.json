@@ -1,0 +1,21 @@
+{
+ "_id": "hOhX1blO9RBlwObH",
+ "name": "Moral",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/terror.svg",
+ "scope": "global",
+ "command": "// Moral (solo Director)\n// Chequeo de moral de monstruos (2d6 contra la Moral).\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.morale();",
+ "folder": "rjgCIF2hzuhY21we",
+ "sort": 500000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!hOhX1blO9RBlwObH"
+}

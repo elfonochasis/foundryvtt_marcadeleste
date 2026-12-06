@@ -1,0 +1,21 @@
+{
+ "_id": "eE9GMkrU3fX9telf",
+ "name": "Distancia inicial",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/target.svg",
+ "scope": "global",
+ "command": "// Distancia inicial (solo Director)\n// Distancia a la que se ven los dos bandos (2d6 × 3 m).\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.distance();",
+ "folder": "rjgCIF2hzuhY21we",
+ "sort": 600000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!eE9GMkrU3fX9telf"
+}

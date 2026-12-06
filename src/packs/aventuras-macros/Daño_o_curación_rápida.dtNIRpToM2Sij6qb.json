@@ -1,0 +1,21 @@
+{
+ "_id": "dtNIRpToM2Sij6qb",
+ "name": "Daño o curación rápida",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/heal.svg",
+ "scope": "global",
+ "command": "// Daño o curación rápida (solo Director)\n// Aplica daño, mitad de daño, daño no letal o curación a los tokens seleccionados.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst toks = (canvas.tokens?.controlled ?? []).filter(t => t.actor);\nif (!toks.length) return ui.notifications.warn(\"Selecciona al menos un token.\");\nconst r = await foundry.applications.api.DialogV2.prompt({ window: { title: \"Daño o curación\" }, rejectClose: false, content: `<div class=\"form-group\"><label>Cantidad</label><input type=\"number\" name=\"n\" value=\"1\" min=\"0\" autofocus></div><div class=\"form-group\"><label>Efecto</label><select name=\"k\"><option value=\"damage\">Daño</option><option value=\"half\">Mitad de daño</option><option value=\"nonlethal\">Daño no letal</option><option value=\"heal\">Curación</option></select></div>`,\n  ok: { label: \"Aplicar\", callback: (e, b) => ({ n: Number(b.form.elements.n.value), k: b.form.elements.k.value }) } });\nif (!r || !(r.n > 0)) return;\nfor (const t of toks) {\n  if (r.k === \"heal\") await t.actor.applyHealing(r.n);\n  else if (r.k === \"half\") await t.actor.applyDamage(Math.floor(r.n / 2));\n  else await t.actor.applyDamage(r.n, r.k === \"nonlethal\" ? { nonlethal: true } : {});\n}",
+ "folder": "SSyAjFDtKeONwiSS",
+ "sort": 1100000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!dtNIRpToM2Sij6qb"
+}

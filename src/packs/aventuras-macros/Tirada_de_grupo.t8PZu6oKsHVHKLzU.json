@@ -1,0 +1,21 @@
+{
+ "_id": "t8PZu6oKsHVHKLzU",
+ "name": "Tirada de grupo",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/dice-target.svg",
+ "scope": "global",
+ "command": "// Tirada de grupo (solo Director)\n// Todos los seleccionados (o el grupo de jugadores) tiran a la vez una salvación o prueba; resumen en el chat.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst osr = CONFIG.MARCA.variant.like === \"osr\", lista = osr ? CONFIG.MARCA.saves : CONFIG.MARCA.abilities, kind = osr ? \"save\" : \"check\";\nconst r = await foundry.applications.api.DialogV2.prompt({ window: { title: \"Tirada de grupo\" }, rejectClose: false, content: `<div class=\"form-group\"><label>Tirada</label><select name=\"k\">${lista.map(k => `<option value=\"${k}\">${game.i18n.localize((osr ? \"MARCA.Saves.\" : \"MARCA.Abilities.\") + k)}</option>`).join(\"\")}</select></div><div class=\"form-group\"><label>Secreta</label><input type=\"checkbox\" name=\"s\"></div>`,\n  ok: { label: \"Tirar\", callback: (e, b) => ({ k: b.form.elements.k.value, s: b.form.elements.s.checked }) } });\nif (!r) return;\nconst sel = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean);\nconst grupo = sel.length ? sel : game.actors.filter(a => a.type === \"character\" && a.hasPlayerOwner);\nawait game.marca.groupRoll(grupo, kind, r.k, { secret: r.s });",
+ "folder": "rjgCIF2hzuhY21we",
+ "sort": 200000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!t8PZu6oKsHVHKLzU"
+}

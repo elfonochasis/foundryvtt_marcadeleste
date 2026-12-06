@@ -1,0 +1,21 @@
+{
+ "_id": "cEsfnDLeaMGIcge3",
+ "name": "Ayuda del sistema",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/book.svg",
+ "scope": "global",
+ "command": "// Ayuda del sistema\n// Muestra en el chat la lista de macros y atajos del sistema.\ngame.marca.help();",
+ "folder": "Py0hR5dvAdNXJs27",
+ "sort": 3200000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!cEsfnDLeaMGIcge3"
+}

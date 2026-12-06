@@ -1,0 +1,21 @@
+{
+ "_id": "kgrLbvXBkjGfBygq",
+ "name": "Lanzar un conjuro",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/explosion.svg",
+ "scope": "global",
+ "command": "// Lanzar un conjuro\n// Elige un conjuro (o poder) de la hoja y lánzalo.\nconst actores = () => { const s = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean); return s.length ? s : (game.user.character ? [game.user.character] : []); };\nconst una = () => { const a = actores()[0]; if (!a) ui.notifications.warn(\"Selecciona un token o asigna un personaje a tu usuario.\"); return a; };\nconst pedir = (titulo, contenido, leer) => foundry.applications.api.DialogV2.prompt({ window: { title: titulo }, rejectClose: false, content: contenido, ok: { label: \"Aceptar\", callback: (e, b) => leer(b.form.elements) } });\nconst a = una(); if (!a) return;\nconst cs = a.items.filter(i => i.type === \"spell\").sort((x, y) => x.system.level - y.system.level || x.name.localeCompare(y.name, \"es\"));\nif (!cs.length) return ui.notifications.warn(`${a.name} no tiene conjuros.`);\nconst id = await pedir(\"Lanzar\", `<div class=\"form-group\"><label>Conjuro</label><select name=\"k\">${cs.map(s => `<option value=\"${s.id}\">${s.system.level ? \"Nv \" + s.system.level + \" · \" : \"\"}${s.name}${s.system.level ? ` (${Math.max(0, s.system.prepared - s.system.used)}/${s.system.prepared})` : \"\"}</option>`).join(\"\")}</select></div>`, f => f.k.value);\nif (id) await game.marca.castSpell(a, a.items.get(id));",
+ "folder": "wx6oihmuIpSsYomr",
+ "sort": 1100000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!kgrLbvXBkjGfBygq"
+}

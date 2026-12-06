@@ -1,0 +1,21 @@
+{
+ "_id": "FFK7p2aJgXVNDfXE",
+ "name": "Reacción de encuentro",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/aura.svg",
+ "scope": "global",
+ "command": "// Reacción de encuentro (solo Director)\n// Tirada de reacción de las criaturas que se encuentran (2d6).\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.reaction();",
+ "folder": "UWHPtoBwyhiPWCRF",
+ "sort": 500000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!FFK7p2aJgXVNDfXE"
+}

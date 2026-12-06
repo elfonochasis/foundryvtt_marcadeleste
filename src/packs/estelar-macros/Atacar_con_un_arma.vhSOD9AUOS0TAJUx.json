@@ -1,0 +1,21 @@
+{
+ "_id": "vhSOD9AUOS0TAJUx",
+ "name": "Atacar con un arma",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/sword.svg",
+ "scope": "global",
+ "command": "// Atacar con un arma\n// Elige un arma del personaje y tira el ataque (con la que lleve equipada si solo hay una).\nconst actores = () => { const s = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean); return s.length ? s : (game.user.character ? [game.user.character] : []); };\nconst una = () => { const a = actores()[0]; if (!a) ui.notifications.warn(\"Selecciona un token o asigna un personaje a tu usuario.\"); return a; };\nconst pedir = (titulo, contenido, leer) => foundry.applications.api.DialogV2.prompt({ window: { title: titulo }, rejectClose: false, content: contenido, ok: { label: \"Aceptar\", callback: (e, b) => leer(b.form.elements) } });\nconst a = una(); if (!a) return;\nconst armas = a.items.filter(i => i.type === \"weapon\");\nif (!armas.length) return ui.notifications.warn(`${a.name} no tiene armas.`);\nlet arma = armas.length === 1 ? armas[0] : armas.find(w => w.system.equipped && armas.filter(x => x.system.equipped).length === 1);\nif (!arma) { const id = await pedir(\"Atacar con…\", `<div class=\"form-group\"><label>Arma</label><select name=\"k\">${armas.map(w => `<option value=\"${w.id}\" ${w.system.equipped ? \"selected\" : \"\"}>${w.name}</option>`).join(\"\")}</select></div>`, f => f.k.value); if (!id) return; arma = a.items.get(id); }\nawait game.marca.rollAttack(a, arma);",
+ "folder": "wx6oihmuIpSsYomr",
+ "sort": 900000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!vhSOD9AUOS0TAJUx"
+}

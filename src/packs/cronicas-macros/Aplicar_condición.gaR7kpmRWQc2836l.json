@@ -1,0 +1,21 @@
+{
+ "_id": "gaR7kpmRWQc2836l",
+ "name": "Aplicar condición",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/paralysis.svg",
+ "scope": "global",
+ "command": "// Aplicar condición\n// Pone o quita una condición (paralizado, cegado, derribado…) a los tokens seleccionados.\nconst toks = (canvas.tokens?.controlled ?? []).filter(t => t.actor);\nif (!toks.length) return ui.notifications.warn(\"Selecciona al menos un token.\");\nconst lista = (Array.isArray(CONFIG.statusEffects) ? CONFIG.statusEffects : Object.values(CONFIG.statusEffects)).filter(s => s.id?.length);\nconst id = await foundry.applications.api.DialogV2.prompt({ window: { title: \"Condición\" }, rejectClose: false, content: `<div class=\"form-group\"><label>Condición</label><select name=\"k\">${lista.map(s => `<option value=\"${s.id}\">${game.i18n.localize(s.name ?? s.label ?? s.id)}</option>`).join(\"\")}</select></div>`, ok: { label: \"Alternar\", callback: (e, b) => b.form.elements.k.value } });\nif (id) for (const t of toks) await t.actor.toggleStatusEffect(id);",
+ "folder": "MhlTMrEwP3SEy1cv",
+ "sort": 1100000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!gaR7kpmRWQc2836l"
+}

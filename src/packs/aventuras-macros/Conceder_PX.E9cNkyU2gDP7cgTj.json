@@ -1,0 +1,21 @@
+{
+ "_id": "E9cNkyU2gDP7cgTj",
+ "name": "Conceder PX",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/upgrade.svg",
+ "scope": "global",
+ "command": "// Conceder PX (solo Director)\n// Reparte puntos de experiencia entre los personajes seleccionados (o el grupo).\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst sel = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean);\nconst grupo = sel.length ? sel : game.actors.filter(a => a.type === \"character\" && a.hasPlayerOwner);\nif (!grupo.length) return ui.notifications.warn(\"No hay personajes.\");\nconst r = await foundry.applications.api.DialogV2.prompt({ window: { title: `Conceder PX a ${grupo.length} personaje(s)` }, rejectClose: false, content: `<div class=\"form-group\"><label>PX</label><input type=\"number\" name=\"n\" value=\"0\" min=\"0\" autofocus></div><div class=\"form-group\"><label>Repartir entre todos</label><input type=\"checkbox\" name=\"d\" checked></div>`,\n  ok: { label: \"Conceder\", callback: (e, b) => ({ n: Number(b.form.elements.n.value), d: b.form.elements.d.checked }) } });\nif (!r || !(r.n > 0)) return;\nconst cada = r.d ? Math.floor(r.n / grupo.length) : r.n;\nfor (const a of grupo) await game.marca.awardXP(a, cada);",
+ "folder": "CPRBAvx4eUhRVoSc",
+ "sort": 1800000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!E9cNkyU2gDP7cgTj"
+}

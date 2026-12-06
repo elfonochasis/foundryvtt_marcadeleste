@@ -1,0 +1,21 @@
+{
+ "_id": "ykn06nrbogxrR7An",
+ "name": "Descansar",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/sleep.svg",
+ "scope": "global",
+ "command": "// Descansar\n// Descanso de los personajes seleccionados: recupera conjuros, usos de rasgos y, si lo eliges, PG.\nconst actores = () => { const s = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean); return s.length ? s : (game.user.character ? [game.user.character] : []); };\nconst una = () => { const a = actores()[0]; if (!a) ui.notifications.warn(\"Selecciona un token o asigna un personaje a tu usuario.\"); return a; };\nconst pedir = (titulo, contenido, leer) => foundry.applications.api.DialogV2.prompt({ window: { title: titulo }, rejectClose: false, content: contenido, ok: { label: \"Aceptar\", callback: (e, b) => leer(b.form.elements) } });\nfor (const a of actores()) await game.marca.rest(a);",
+ "folder": "jToxNJxWBgIc9kWf",
+ "sort": 1600000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!ykn06nrbogxrR7An"
+}
