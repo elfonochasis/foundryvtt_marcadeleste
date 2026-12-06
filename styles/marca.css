@@ -316,3 +316,10 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca ul.extras li .pp { display:inline-flex; align-items:center; gap:4px; white-space:nowrap; }
 .marca ul.extras li .pp input { width:44px; }
 .marca .ribbon > em b { color:var(--m-accent); font-weight:400; font-family:var(--m-font-title); }
+.marca input[type=search] { background:transparent; border:none; border-bottom:1px solid var(--m-line); border-radius:0; box-shadow:none; height:26px; padding:0 4px; width:100%; }
+.marca input[type=search]:focus { border-bottom-color:var(--m-accent); outline:none; box-shadow:none; }
+.marca label.line { display:flex; align-items:center; gap:10px; margin-bottom:6px; } .marca label.line input[type=text] { flex:1; }
+.marca .journal-search { margin:4px 0 8px; }
+.marca .journal-entry { margin-bottom:6px; } .marca .journal-entry textarea { width:100%; min-height:3.6em; resize:vertical; background:transparent; border:1px solid var(--m-line); border-radius:2px; padding:4px 6px; }
+.marca .feat-row small { color:var(--m-ink-soft); white-space:nowrap; }
+.marca .journal-entry .feat-row { grid-template-columns:auto 1fr 1fr auto; }
