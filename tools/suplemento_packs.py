@@ -24,19 +24,20 @@ ARMAS = [("Alabarda sable", 10, "1d8", 3, "", 0, 0), ("Arpón", 6, "1d8", 2, "6"
  # equipo ninja (Compendio, p. 45-46)
  ("Hankyu", 0, "1d6", 5, "", 0, 1), ("Kawanaga", 0, "1d3", 3, "", 0, 0), ("Kumade", 0, "1d8", 8, "", 0, 0), ("Kusari-gama", 0, "1d6", 5, "", 0, 0),
  ("Nekode", 0, "1d3", 3, "", 0, 0), ("Ninja-to", 0, "1d6", 1, "", 0, 0)]
-EXTRA_ARMA = {"Katana": "Daño 2d4 a una mano o 1d10 a dos manos. ", "Kris": "Daño 1d4 más veneno. ", "Hankyu": "Equipo ninja: no se compra ni se vende, lo fabrican los propios ninjas. ",
- "Kawanaga": "Equipo ninja: no se compra ni se vende. ", "Kumade": "Equipo ninja: no se compra ni se vende. ", "Kusari-gama": "Equipo ninja: no se compra ni se vende. ",
- "Nekode": "Equipo ninja: no se compra ni se vende. ", "Ninja-to": "Equipo ninja: no se compra ni se vende. ", "Espada khopesh": ""}
+EXTRA_ARMA = {"Hankyu": "Arco corto similar al occidental. Equipo ninja: no se compra ni se vende. ", "Kawanaga": "Cuerda atada a un gancho, usada originalmente para trepar y convertida por los ninjas en un arma dolorosa. Equipo ninja. ",
+ "Kumade": "Bastón de madera con un gancho en la punta, muy común en muelles y almacenes; sirve para trepar y para golpear. Equipo ninja. ", "Kusari-gama": "Pequeña hoz de combate con una cadena rematada en un peso. Equipo ninja. ",
+ "Nekode": "Pequeños guanteletes con pinchos metálicos que facilitan la escalada y valen como arma cuerpo a cuerpo. Equipo ninja. ", "Ninja-to": "Espada pequeña de hoja recta y calidad menor, arma preferida de los ninjas; muchas ocultan en la empuñadura un compartimento para veneno, polvos o mapas. Equipo ninja. ",
+ "Garfio": "Gancho de mano usado como arma. ", "Katana": "Daño 2d4 a una mano o 1d10 a dos manos. ", "Kris": "Daño 1d4 más veneno. ", "Espada khopesh": ""}
 ALIAS_ARMA = {"Boleadora": "Boleadoras", "Cuchillo de brecha": "Cuchillo de brecha", "Espada khopesh": "Khopesh", "Kukri losong": "Kukri Losong", "Hacha de asta": "Hacha de asta"}
 # descripciones del texto del manual (pp. 51-53); el nombre del arma encabeza cada párrafo
 def _desc_armas(base):
     import fitz
-    d = fitz.open(os.path.join(base, "compendium-de-reglas.pdf")); txt = " ".join(d[i].get_text() for i in (50, 51))
+    d = fitz.open(os.path.join(base, "compendium-de-reglas.pdf")); txt = " ".join(d[i].get_text() for i in (50, 51, 52, 53))
     txt = clean(txt); keys = [(ALIAS_ARMA.get(n, n), n) for n, *_ in ARMAS]
     keys += [(x, x) for x in ("Alabarda", "Ballesta de repetición", "Cerbatana", "Hocino", "Pica ligera", "Red", "Armas Orientales")]
     pos = []
     for k, _ in keys:
-        m = re.search(r"(?<![\w])" + re.escape(k) + r"[^:.]{0,25}:\s", txt)
+        m = re.search(r"(?<![\w])" + re.escape(k) + r"[^:.]{0,25}:\s", txt, re.I)
         if m: pos.append((m.start(), m.end(), k))
     pos.sort(); out = {}
     for i, (s, e, k) in enumerate(pos):
@@ -185,7 +186,10 @@ def bestiario(g, S, have, SRC, fuente):
         done.add(norm(name))
         cnt, faces, bon, hp = parse_dg(m.get("dg", ""))
         ca = _int(m.get("ca"), 9); mv = _int(m.get("mov"), 9) or 9; tsl = _int(m.get("salv"), cnt) or cnt
-        text = clean(m.get("text", "")); px = _num(m.get("px", "")) or 0
+        text = clean(m.get("text", "")); text = re.sub(r"(?<=\w)- (?=[a-záéíóúñ])", "", text)
+        mc = re.search(r"\w- (?=[A-Z0-9])", text)
+        if mc and name in ("Plagas y enjambres", "Basidiron", "Huargo"): text = text[:mc.start()].rstrip(" ,;") + "…"
+        px = _num(m.get("px", "")) or 0
         if not px:
             mm = re.search(r"Valor PX:\s*([\d.]+)", text)
             if mm: px = int(mm.group(1).replace(".", "")); text = text.replace(mm.group(0), "").strip()
