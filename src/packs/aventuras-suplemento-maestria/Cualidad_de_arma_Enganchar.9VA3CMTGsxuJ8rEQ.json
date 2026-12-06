@@ -1,0 +1,25 @@
+{
+ "_id": "9VA3CMTGsxuJ8rEQ",
+ "name": "Cualidad de arma: Enganchar",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Puede enganchar y arrastrar al enemigo en lugar de dañarlo: si acierta, el daño es el mínimo y la víctima hace una salvación contra parálisis (con la cifra de la tabla) para no ser enganchada ni caer.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9VA3CMTGsxuJ8rEQ"
+}

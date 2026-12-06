@@ -1,0 +1,25 @@
+{
+ "_id": "KPtC7AzeMDqeBmu1",
+ "name": "Maestría: Tridente",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Bonificadores, daño y cualidades por nivel de maestría.</p><table><tr><th>Nivel de maestría</th><th>Bonificador al ataque</th><th>Daño</th><th>Ensartar</th><th>Alcance</th></tr><tr><td>Sin entrenar</td><td>-</td><td>1d3</td><td>-</td><td>3 metros</td></tr><tr><td>Básico</td><td>-</td><td>1d6</td><td>-</td><td>3 metros</td></tr><tr><td>Entrenado</td><td>+2</td><td>1d6+2</td><td>4 DG</td><td>3 metros</td></tr><tr><td>Experto</td><td>+4</td><td>2d6</td><td>7 DG</td><td>5 metros</td></tr><tr><td>Maestro</td><td>+6</td><td>1d10+4</td><td>9 DG</td><td>7 metros</td></tr><tr><td>Gran Maestro</td><td>+8</td><td>1d12+4</td><td>14 DG</td><td>10 metros</td></tr></table><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KPtC7AzeMDqeBmu1"
+}

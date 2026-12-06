@@ -1,0 +1,25 @@
+{
+ "_id": "46viPesUW7OhWc6Q",
+ "name": "Cualidad de arma: Desviar",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El número de la tabla indica los golpes dirigidos contra el portador que puede desviar, evitando todo daño, con una salvación contra muerte por golpe. Debe decidirlo antes de la tirada de ataque del contrincante. Con dos armas no se acumulan.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!46viPesUW7OhWc6Q"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "AqW8atUdGXwZPGGP",
+ "name": "Cualidad de arma: Salvación por veneno",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Si el proyectil de la cerbatana está envenenado, el penalizador de la tabla se aplica a la salvación contra veneno de la víctima: el dardo inocula el veneno a gran profundidad.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AqW8atUdGXwZPGGP"
+}

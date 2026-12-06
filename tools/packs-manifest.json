@@ -98,6 +98,13 @@
   "system": "marca-del-este"
  },
  {
+  "name": "aventuras-suplemento-maestria",
+  "label": "Suplemento: Maestría en armas",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-maestria",
+  "system": "marca-del-este"
+ },
+ {
   "name": "aventuras-suplemento-objetos-magicos",
   "label": "Suplemento: Objetos mágicos",
   "type": "Item",

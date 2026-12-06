@@ -284,3 +284,10 @@ test("suplementos: poderes psiónicos, personajes de Xorandor, artefactos y tabl
   assert.ok(load("aventuras-suplemento-tablas").some(t => t.name.startsWith("Pociones")));
   assert.ok(load("aventuras-suplemento-clases").every(c => c.system.features.length > 0), "cada clase del suplemento lleva sus rasgos");
 });
+
+test("suplemento: maestría en armas con sus tablas por arma y las cualidades", { skip: !has }, () => {
+  const m = load("aventuras-suplemento-maestria");
+  assert.ok(m.length >= 55);
+  for (const n of ["Maestría: Espada larga", "Maestría: Katana", "Maestría: Lanza de justa", "Cualidad de arma: Atrapar", "Maestría en armas: opciones por nivel"]) assert.ok(m.some(d => d.name === n), n);
+  for (const d of m.filter(x => x.name.startsWith("Maestría: "))) assert.equal((d.system.description.match(/<tr>/g) || []).length, 7, `${d.name}: cabecera + 6 niveles`);
+});

@@ -1,0 +1,25 @@
+{
+ "_id": "aqGMnEi70jgaOQIr",
+ "name": "Cualidad de arma: Desmontar",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Contra un jinete en carga o al recibir una carga, gana la iniciativa y, si golpea, el enemigo recibe el doble de daño. Si está montado debe superar una tirada de Destreza para no ser desmontado.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aqGMnEi70jgaOQIr"
+}

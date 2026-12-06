@@ -146,6 +146,7 @@ def build(g):
     bestiario(g, S, have, SRC, fuente)
     clases(g, S)
     extra(g, S, have, SRC, fuente)
+    maestria(g, S, fuente)
 
 
 # ---------- BESTIARIO ----------
@@ -388,3 +389,42 @@ def npc_actor(g, S, have, m, src, fuente, npc=False):
         "attackBonus": 0, "movement": mv, "movementText": f"{mv} m", "saves": dict(zip(g["SK"], g["gsave"](min(tsl, 20)))), "saveText": sv or f"G{tsl}", "saveCat": "F", "morale": min(_int(m.get("moral"), 9) or 9, 12),
         "treasure": clean(m.get("tesoro", "")), "alignment": clean(m.get("al", "")), "xp": px or 1, "count": "", "size": "", "intelligence": "", "kind": ""}, ata, text, name,
         "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p>" + extra + fuente(src))
+
+
+# ---------- MAESTRÍA EN ARMAS (regla opcional del Compendio, cap. 5) ----------
+def _tabla(heads, rows):
+    h = "".join(f"<th>{x}</th>" for x in heads)
+    return f"<table><tr>{h}</tr>" + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows) + "</table>"
+ATRAP = [("Hasta nivel 1", "0", "Atrapado", "Atrapado", "Atrapado"), ("Más de 1 hasta 3", "+1", "Atrapado", "Atrapado", "Atrapado"), ("Más de 3 hasta 6", "+2", "Impedido", "Atrapado", "Atrapado"), ("Más de 6 hasta 9", "+3", "Impedido", "Impedido", "Atrapado"),
+         ("Más de 9 hasta 12", "+4", "Ralentizado", "Impedido", "Impedido"), ("Más de 12 hasta 16", "+5", "Ralentizado", "Ralentizado", "Impedido"), ("Más de 16 o superior", "+5", "Ralentizado", "Ralentizado", "Ralentizado")]
+NOQ = [("Hasta nivel 1", "0", "Noqueado", "Noqueado", "Noqueado"), ("Más de 1 hasta 3", "+1", "Noqueado", "Noqueado", "Noqueado"), ("Más de 3 hasta 6", "+2", "Aturdido", "Noqueado", "Noqueado"), ("Más de 6 hasta 9", "+3", "Aturdido", "Aturdido", "Noqueado"),
+       ("Más de 9 hasta 12", "+4", "Pierde la iniciativa", "Aturdido", "Aturdido"), ("Más de 12 hasta 16", "+5", "Pierde la iniciativa", "Pierde la iniciativa", "Aturdido"), ("Más de 16 o superior", "+6", "Pierde la iniciativa", "Pierde la iniciativa", "Pierde la iniciativa")]
+HEAD_T = ["Nivel o DG del oponente", "Bonificador a la salvación", "Sin entrenar / básico / entrenado", "Experto / maestro", "Gran maestro"]
+QUAL = [
+ ("Alcance a distancia", "El arma puede lanzarse a distancia contra enemigos u objetivos. Algunas armas que no se lanzan normalmente solo pueden hacerlo gracias a la creciente habilidad del aventurero."),
+ ("Atrapar", "Quien resulte afectado queda atrapado, impedido o ralentizado según sus DG o nivel frente a la maestría del usuario. Al ser golpeado por primera vez tiene derecho a una salvación contra muerte con la penalización indicada y puede repetirla cada asalto. Un oponente atrapado no puede moverse, lanzar conjuros ni atacar; solo funciona contra rivales de tamaño similar. El impedido se mueve a la mitad y el ralentizado pierde la iniciativa.", _tabla(HEAD_T, ATRAP)),
+ ("Aturdir", "Permite aturdir a un contrincante de tamaño similar o menor. El aturdido no puede conjurar, se mueve a un tercio, sufre +2 a su CA y −2 a sus salvaciones. Evita el efecto con una salvación contra muerte, repetible cada asalto."),
+ ("Bonificador a la armadura", "El portador obtiene el bonificador de la tabla del arma contra el número de ataques indicado (por ejemplo «−2 contra 3»: −2 a la CA contra 3 ataques). Debe decidir contra cuáles lo usa antes de la tirada de ataque. Con dos armas solo obtiene un bonificador, el más ventajoso."),
+ ("Cargar", "El arma duplica su daño si se ataca tras una carga de al menos 6 metros y el ataque tiene éxito."),
+ ("Desarmar", "En lugar de dañar, puede intentar desarmar al enemigo (declarándolo antes de tirar). Si impacta, la víctima hace una tirada de habilidad de Destreza con el penalizador de la tabla del arma o queda desarmada."),
+ ("Desmontar", "Contra un jinete en carga o al recibir una carga, gana la iniciativa y, si golpea, el enemigo recibe el doble de daño. Si está montado debe superar una tirada de Destreza para no ser desmontado."),
+ ("Desviar", "El número de la tabla indica los golpes dirigidos contra el portador que puede desviar, evitando todo daño, con una salvación contra muerte por golpe. Debe decidirlo antes de la tirada de ataque del contrincante. Con dos armas no se acumulan."),
+ ("Doble daño", "Si el dado natural iguala o supera la cifra indicada (antes de modificadores) y el ataque acierta, causa el doble de daño."),
+ ("Enganchar", "Puede enganchar y arrastrar al enemigo en lugar de dañarlo: si acierta, el daño es el mínimo y la víctima hace una salvación contra parálisis (con la cifra de la tabla) para no ser enganchada ni caer."),
+ ("Ensartar", "Si el oponente tiene DG o nivel iguales o menores a los de la tabla, el portador puede ensartarlo: suelta el arma, que queda clavada 1d4+4 asaltos causando 1d6 de daño por asalto. Si la víctima gasta un asalto en sacársela recibe doble daño pero se libra."),
+ ("Noquear", "El golpeado puede perder la iniciativa, quedar aturdido o noqueado según sus DG o nivel frente a la maestría del usuario. Hace una salvación contra muerte con penalización según esa maestría.", _tabla(HEAD_T, NOQ)),
+ ("Pérdida de iniciativa", "Si golpea, la víctima debe superar una salvación contra parálisis o perderá la iniciativa en su siguiente asalto."),
+ ("Salvación por veneno", "Si el proyectil de la cerbatana está envenenado, el penalizador de la tabla se aplica a la salvación contra veneno de la víctima: el dardo inocula el veneno a gran profundidad."),
+]
+def maestria(g, S, fuente):
+    add, p, A = g["add"], g["p"], g["A"]; P = S + "maestria"
+    def feat(n, html, lv=1): add(P, A, "feature", n, {"description": html + fuente("comp"), "source": "Regla opcional: maestría en armas", "level": lv}, seed=f"{P}:{n}")
+    feat("Maestría en armas: reglas", p("Regla opcional. Por defecto todo aventurero domina las armas con las que empieza; con esta opción comienza sin dominar ninguna y gasta <b>opciones en armas</b> según su clase y nivel, ya sea para aprender un arma a nivel básico o para subir el nivel de maestría de un arma que ya conoce. En el nivel 1 solo puede gastarlas en aprender armas a nivel básico. Cada opción se asocia a un tipo de arma concreto (espada corta, no «espadas»); si un arma admite dos usos, como una mano o dos manos, cada uso cuesta una opción."))
+    ops = [(1, 4, 2), (3, 5, 3), (6, 6, 4), (9, 7, 5), (11, 8, 6), (15, 9, 7), (19, 10, 7), (23, 11, 8), (27, 12, 8), (30, 13, 9), (33, 14, 9), (36, 15, 10)]
+    feat("Maestría en armas: opciones por nivel", p("Opciones en armas disponibles a partir de cada nivel.") + _tabla(["Nivel", "Guerreros", "Todas las demás clases"], ops))
+    feat("Maestría en armas: niveles de maestría", p("Opciones gastadas en un arma y nivel de maestría resultante.") + _tabla(["Opciones en el arma", "Nivel de maestría"], [(0, "Sin entrenar"), (1, "Básico"), (2, "Entrenado"), (3, "Experto"), (4, "Maestro"), (5, "Gran maestro")]))
+    feat("Maestría en armas: aprendizaje", p("Para avanzar de nivel con un arma se necesita un maestro. Tabla orientativa (el Narrador fija tiempo y coste; también puede pagarse con trabajos o aprenderse por magia, y algunas armas mágicas exigen cierta maestría).") + _tabla(["Nivel a conseguir", "Tiempo", "Coste"], [("Básico (nueva arma)", "1 semana aprox.", "100/150 mo"), ("Entrenado", "2 semanas aprox.", "250/300 mo"), ("Experto", "1 mes", "500/600 mo"), ("Maestro", "2 meses", "800/900 mo"), ("Gran maestro", "4 meses", "1.000/1.500 mo")]))
+    feat("Maestría en armas: arma sin entrenar", p("Un arma en la que no se ha gastado ni una opción, ni siquiera a nivel básico, solo causa la mitad del daño al golpear (se redondea hacia arriba). Las armas entrenadas dan más precisión y daño y, según el nivel, habilidades especiales marcadas con «A» (activa) en las tablas. Las armas del ninja se adaptan a discreción del Narrador tomando como ejemplo las de las tablas parecidas."))
+    for n, t, *tb in QUAL: feat(f"Cualidad de arma: {n}", p(t) + (tb[0] if tb else ""))
+    for t in J("suplemento_maestria.json"):
+        feat(f"Maestría: {t['title']}", p("Bonificadores, daño y cualidades por nivel de maestría.") + _tabla(["Nivel de maestría"] + t["heads"], t["rows"]))

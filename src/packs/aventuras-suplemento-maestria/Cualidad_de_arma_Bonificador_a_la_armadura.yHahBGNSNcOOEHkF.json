@@ -1,0 +1,25 @@
+{
+ "_id": "yHahBGNSNcOOEHkF",
+ "name": "Cualidad de arma: Bonificador a la armadura",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El portador obtiene el bonificador de la tabla del arma contra el número de ataques indicado (por ejemplo «−2 contra 3»: −2 a la CA contra 3 ataques). Debe decidir contra cuáles lo usa antes de la tirada de ataque. Con dos armas solo obtiene un bonificador, el más ventajoso.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yHahBGNSNcOOEHkF"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "BYBeyrlNKOX38va8",
+ "name": "Cualidad de arma: Noquear",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El golpeado puede perder la iniciativa, quedar aturdido o noqueado según sus DG o nivel frente a la maestría del usuario. Hace una salvación contra muerte con penalización según esa maestría.</p><table><tr><th>Nivel o DG del oponente</th><th>Bonificador a la salvación</th><th>Sin entrenar / básico / entrenado</th><th>Experto / maestro</th><th>Gran maestro</th></tr><tr><td>Hasta nivel 1</td><td>0</td><td>Noqueado</td><td>Noqueado</td><td>Noqueado</td></tr><tr><td>Más de 1 hasta 3</td><td>+1</td><td>Noqueado</td><td>Noqueado</td><td>Noqueado</td></tr><tr><td>Más de 3 hasta 6</td><td>+2</td><td>Aturdido</td><td>Noqueado</td><td>Noqueado</td></tr><tr><td>Más de 6 hasta 9</td><td>+3</td><td>Aturdido</td><td>Aturdido</td><td>Noqueado</td></tr><tr><td>Más de 9 hasta 12</td><td>+4</td><td>Pierde la iniciativa</td><td>Aturdido</td><td>Aturdido</td></tr><tr><td>Más de 12 hasta 16</td><td>+5</td><td>Pierde la iniciativa</td><td>Pierde la iniciativa</td><td>Aturdido</td></tr><tr><td>Más de 16 o superior</td><td>+6</td><td>Pierde la iniciativa</td><td>Pierde la iniciativa</td><td>Pierde la iniciativa</td></tr></table><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BYBeyrlNKOX38va8"
+}

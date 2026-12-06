@@ -1,0 +1,25 @@
+{
+ "_id": "NPKKlb8eFI931XsJ",
+ "name": "Maestría en armas: reglas",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Regla opcional. Por defecto todo aventurero domina las armas con las que empieza; con esta opción comienza sin dominar ninguna y gasta <b>opciones en armas</b> según su clase y nivel, ya sea para aprender un arma a nivel básico o para subir el nivel de maestría de un arma que ya conoce. En el nivel 1 solo puede gastarlas en aprender armas a nivel básico. Cada opción se asocia a un tipo de arma concreto (espada corta, no «espadas»); si un arma admite dos usos, como una mano o dos manos, cada uso cuesta una opción.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NPKKlb8eFI931XsJ"
+}

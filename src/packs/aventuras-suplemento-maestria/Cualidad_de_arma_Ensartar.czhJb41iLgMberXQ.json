@@ -1,0 +1,25 @@
+{
+ "_id": "czhJb41iLgMberXQ",
+ "name": "Cualidad de arma: Ensartar",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Si el oponente tiene DG o nivel iguales o menores a los de la tabla, el portador puede ensartarlo: suelta el arma, que queda clavada 1d4+4 asaltos causando 1d6 de daño por asalto. Si la víctima gasta un asalto en sacársela recibe doble daño pero se libra.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!czhJb41iLgMberXQ"
+}

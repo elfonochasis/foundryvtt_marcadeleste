@@ -1,0 +1,25 @@
+{
+ "_id": "IV2AuNUjz408wCVb",
+ "name": "Maestría en armas: aprendizaje",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Para avanzar de nivel con un arma se necesita un maestro. Tabla orientativa (el Narrador fija tiempo y coste; también puede pagarse con trabajos o aprenderse por magia, y algunas armas mágicas exigen cierta maestría).</p><table><tr><th>Nivel a conseguir</th><th>Tiempo</th><th>Coste</th></tr><tr><td>Básico (nueva arma)</td><td>1 semana aprox.</td><td>100/150 mo</td></tr><tr><td>Entrenado</td><td>2 semanas aprox.</td><td>250/300 mo</td></tr><tr><td>Experto</td><td>1 mes</td><td>500/600 mo</td></tr><tr><td>Maestro</td><td>2 meses</td><td>800/900 mo</td></tr><tr><td>Gran maestro</td><td>4 meses</td><td>1.000/1.500 mo</td></tr></table><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IV2AuNUjz408wCVb"
+}

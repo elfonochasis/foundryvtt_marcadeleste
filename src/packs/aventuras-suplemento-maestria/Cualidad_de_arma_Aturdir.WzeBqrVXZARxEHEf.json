@@ -1,0 +1,25 @@
+{
+ "_id": "WzeBqrVXZARxEHEf",
+ "name": "Cualidad de arma: Aturdir",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Permite aturdir a un contrincante de tamaño similar o menor. El aturdido no puede conjurar, se mueve a un tercio, sufre +2 a su CA y −2 a sus salvaciones. Evita el efecto con una salvación contra muerte, repetible cada asalto.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WzeBqrVXZARxEHEf"
+}

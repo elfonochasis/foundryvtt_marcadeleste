@@ -1,0 +1,25 @@
+{
+ "_id": "mHg7fkgmLzZqTnac",
+ "name": "Cualidad de arma: Atrapar",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Quien resulte afectado queda atrapado, impedido o ralentizado según sus DG o nivel frente a la maestría del usuario. Al ser golpeado por primera vez tiene derecho a una salvación contra muerte con la penalización indicada y puede repetirla cada asalto. Un oponente atrapado no puede moverse, lanzar conjuros ni atacar; solo funciona contra rivales de tamaño similar. El impedido se mueve a la mitad y el ralentizado pierde la iniciativa.</p><table><tr><th>Nivel o DG del oponente</th><th>Bonificador a la salvación</th><th>Sin entrenar / básico / entrenado</th><th>Experto / maestro</th><th>Gran maestro</th></tr><tr><td>Hasta nivel 1</td><td>0</td><td>Atrapado</td><td>Atrapado</td><td>Atrapado</td></tr><tr><td>Más de 1 hasta 3</td><td>+1</td><td>Atrapado</td><td>Atrapado</td><td>Atrapado</td></tr><tr><td>Más de 3 hasta 6</td><td>+2</td><td>Impedido</td><td>Atrapado</td><td>Atrapado</td></tr><tr><td>Más de 6 hasta 9</td><td>+3</td><td>Impedido</td><td>Impedido</td><td>Atrapado</td></tr><tr><td>Más de 9 hasta 12</td><td>+4</td><td>Ralentizado</td><td>Impedido</td><td>Impedido</td></tr><tr><td>Más de 12 hasta 16</td><td>+5</td><td>Ralentizado</td><td>Ralentizado</td><td>Impedido</td></tr><tr><td>Más de 16 o superior</td><td>+5</td><td>Ralentizado</td><td>Ralentizado</td><td>Ralentizado</td></tr></table><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mHg7fkgmLzZqTnac"
+}

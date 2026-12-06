@@ -1,0 +1,25 @@
+{
+ "_id": "b94VCpbPabYjbgYe",
+ "name": "Maestría en armas: niveles de maestría",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Opciones gastadas en un arma y nivel de maestría resultante.</p><table><tr><th>Opciones en el arma</th><th>Nivel de maestría</th></tr><tr><td>0</td><td>Sin entrenar</td></tr><tr><td>1</td><td>Básico</td></tr><tr><td>2</td><td>Entrenado</td></tr><tr><td>3</td><td>Experto</td></tr><tr><td>4</td><td>Maestro</td></tr><tr><td>5</td><td>Gran maestro</td></tr></table><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!b94VCpbPabYjbgYe"
+}

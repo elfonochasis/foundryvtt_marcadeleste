@@ -181,9 +181,10 @@ Los suplementos tienen sus propios compendios, con el prefijo «Suplemento» y a
 | Suplemento: Bestiario | 221 | Bestiario (BS1) con los cinco dracoliches, Xorandor (criaturas y 17 personajes con sus listas de hechizos y poderes), bestiario ampliado del Compendio y el fantasma mejorado |
 | Suplemento: Armas / Armaduras / Equipo | 35 / 4 / 16 | Armas no usuales y orientales, equipo ninja y tienda de Xorandor |
 | Suplemento: Objetos mágicos | 47 | Tomo de magia, Xorandor, artefactos del Compendio (Baraja de Nébula, Martillo de Moru…) y armas especiales de la Miscelánea |
+| Suplemento: Maestría en armas | 61 | Regla opcional del Compendio: opciones por nivel, niveles y coste de aprendizaje, las 14 cualidades de arma y las 42 tablas por arma (de «Alabarda» a «Red») |
 | Suplemento: Tablas aleatorias | 21 | Las 11 tablas de «Vestir el megadungeon» y las de la Miscelánea (pociones, objetos varios, armas y armaduras mágicas, gemas…) |
 
-Notas: el ninja y el tiefling no traen tabla de PX propia en el texto y usan la del ladrón; el místico (monje) usa las salvaciones del guerrero; el dracónido usa la progresión del guerrero (el suplemento no imprime sus PX). Las razas de ALMDE (suplemento no oficial) se ofrecen como rasgos de referencia; sus clases duales, tablas hasta nivel 36 y sistema de magia por puntos no están modeladas. La Guía de Marjalnegro es solo ambientación y no genera compendio.
+Notas: el ninja y el tiefling no traen tabla de PX propia en el texto y usan la del ladrón; el místico (monje) usa las salvaciones del guerrero; el dracónido usa la progresión del guerrero (el suplemento no imprime sus PX). Las razas de ALMDE (suplemento no oficial) se ofrecen como rasgos de referencia; sus clases duales, tablas hasta nivel 36 y sistema de magia por puntos no están modeladas. Las reglas de maestría en armas se ofrecen como fichas de consulta (tablas por arma y cualidades), no como automatización en el combate. La Guía de Marjalnegro es solo ambientación y no genera compendio.
 
 Las tablas incluyen objetos mágicos aleatorios (que enlazan con el compendio), gemas, joyas y objetos de arte, reacción de los monstruos, perder la dirección según el terreno, viento en el mar, maldiciones, dinero inicial y composición del tesoro (Crónicas) y las de conjuros descritas arriba. Las de Estelar son las descritas en su sección.
 

@@ -1,0 +1,2403 @@
+[
+ {
+  "title": "Alabarda",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Enganchar",
+   "Desviar",
+   "Desarmar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "0",
+    "-",
+    "0"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d10",
+    "-1 contra 1",
+    "-1",
+    "-",
+    "0"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10",
+    "-2 contra 1",
+    "-2",
+    "1",
+    "0"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12",
+    "-2 contra 2",
+    "-3",
+    "1",
+    "0"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d6+2",
+    "-3 contra 2",
+    "-4",
+    "2",
+    "0"
+   ]
+  ],
+  "page": 70
+ },
+ {
+  "title": "Alabarda de sable",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Enganchar",
+   "Desviar",
+   "Desarmar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "0",
+    "-",
+    "0"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d10",
+    "-1 contra 1",
+    "0",
+    "-",
+    "0"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10",
+    "-2 contra 1",
+    "-1",
+    "1",
+    "0"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12",
+    "-2 contra 2",
+    "-2",
+    "1",
+    "0"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d12+2",
+    "-3 contra 2",
+    "-3",
+    "2",
+    "0"
+   ]
+  ],
+  "page": 70
+ },
+ {
+  "title": "Asspiel, Espotón",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Enganchar",
+   "Desviar",
+   "Desarmar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "0",
+    "-",
+    "0"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d10",
+    "-1 contra 1",
+    "0",
+    "-",
+    "0"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10",
+    "-2 contra 1",
+    "-1",
+    "1",
+    "0"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12",
+    "-2 contra 2",
+    "-2",
+    "1",
+    "0"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d6+2",
+    "-3 contra 2",
+    "-4",
+    "-2",
+    "0"
+   ]
+  ],
+  "page": 70
+ },
+ {
+  "title": "Arco corto",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Pérdida de iniciativa",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "1d4",
+    "-",
+    "-",
+    "15 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "15 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "-1 contra 1",
+    "A",
+    "20 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6+4",
+    "-2 contra 1",
+    "A",
+    "25 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8+6",
+    "-2 contra 2",
+    "A",
+    "30 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d10+8",
+    "-2 contra 2",
+    "A",
+    "35 metros"
+   ]
+  ],
+  "page": 70
+ },
+ {
+  "title": "Arco largo",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Pérdida de iniciativa",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "1d4",
+    "-",
+    "-",
+    "20 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "20 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d8+1",
+    "-1 contra 1",
+    "A",
+    "30 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10+2",
+    "-2 contra 1",
+    "A",
+    "35 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "3d6",
+    "-2 contra 2",
+    "A",
+    "40 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "4d4+2",
+    "-2 contra 2",
+    "A",
+    "45 metros"
+   ]
+  ],
+  "page": 71
+ },
+ {
+  "title": "Ballesta ligera",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Aturdir",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "1d3",
+    "-",
+    "10 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "10 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "A",
+    "15 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d8",
+    "A",
+    "20 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d10",
+    "A",
+    "25 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12",
+    "A",
+    "30 metros"
+   ]
+  ],
+  "page": 71
+ },
+ {
+  "title": "Ballesta de mano",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Aturdir",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "1d3",
+    "-",
+    "5 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d4",
+    "-",
+    "5 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4+2",
+    "A",
+    "10 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6",
+    "A",
+    "15 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8",
+    "A",
+    "20 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d10",
+    "A",
+    "25 metros"
+   ]
+  ],
+  "page": 71
+ },
+ {
+  "title": "Ballesta de repetición",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Aturdir",
+   "Descarga adicional",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "1d4",
+    "-",
+    "-",
+    "10 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "-",
+    "10 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d12",
+    "A",
+    "-",
+    "15 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d12+2",
+    "A",
+    "1",
+    "20 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12+4",
+    "A",
+    "2",
+    "25 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+6",
+    "A",
+    "3",
+    "30 metros"
+   ]
+  ],
+  "page": 71
+ },
+ {
+  "title": "Ballesta pesada",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Aturdir",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "1d4",
+    "-",
+    "20 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "20 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d12",
+    "A",
+    "25 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d12+2",
+    "A",
+    "30 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12+4",
+    "A",
+    "35 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+6",
+    "A",
+    "40 metros"
+   ]
+  ],
+  "page": 72
+ },
+ {
+  "title": "Boleadoras",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Atrapar",
+   "Salvación contra atrapar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1",
+    "-",
+    "-",
+    "-",
+    "6 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d2",
+    "-",
+    "20",
+    "-",
+    "6 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d3",
+    "-1 contra 1",
+    "20",
+    "-1",
+    "8 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d3+1",
+    "-2 contra 2",
+    "19",
+    "-2",
+    "10 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d4+1",
+    "-3 contra 3",
+    "18",
+    "-3",
+    "12 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d4+2",
+    "-4 contra 3",
+    "17",
+    "-4",
+    "14 metros"
+   ]
+  ],
+  "page": 72
+ },
+ {
+  "title": "Bastón",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desviar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d3",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "-1 contra 2",
+    "1"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d8+2",
+    "-2 contra 3",
+    "2"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8+4",
+    "-3 contra 3",
+    "3"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d8+6",
+    "-4 contra 4",
+    "4"
+   ]
+  ],
+  "page": 72
+ },
+ {
+  "title": "Cachiporra",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Noquear"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d2",
+    "0"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4",
+    "-1"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d4+2",
+    "-2"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d4+4",
+    "-3"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d4+6",
+    "-4"
+   ]
+  ],
+  "page": 72
+ },
+ {
+  "title": "Cerbatana",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Salvación por veneno",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "-",
+    "0",
+    "3 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "-",
+    "0",
+    "3 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "-",
+    "-1",
+    "4 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "-",
+    "-2",
+    "6 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "-",
+    "-3",
+    "8 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "-",
+    "-4",
+    "10 metros"
+   ]
+  ],
+  "page": 73
+ },
+ {
+  "title": "Cestus",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d3"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4+1"
+   ],
+   [
+    "Experto",
+    "+4",
+    "2d4"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "2d4"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "3d4"
+   ]
+  ],
+  "page": 73
+ },
+ {
+  "title": "Cimitarra, Maquiahuitl",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desviar",
+   "Desarmar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d12",
+    "-2 contra 1",
+    "1",
+    "0",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d12+4",
+    "-2 contra 2",
+    "2",
+    "-1",
+    "2 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12+6",
+    "-3 contra 3",
+    "3",
+    "-2",
+    "3 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+8",
+    "-4 contra 3",
+    "4",
+    "-4",
+    "5 metros"
+   ]
+  ],
+  "page": 73
+ },
+ {
+  "title": "Corcesca",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Enganchar",
+   "Desviar",
+   "Desarmar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "0",
+    "-",
+    "0"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d10",
+    "-1 contra 1",
+    "-1",
+    "-",
+    "0"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10",
+    "-2 contra 1",
+    "-1",
+    "1",
+    "0"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12",
+    "-2 contra 2",
+    "-2",
+    "1",
+    "0"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d6+2",
+    "-3 contra 2",
+    "-3",
+    "2",
+    "0"
+   ]
+  ],
+  "page": 73
+ },
+ {
+  "title": "Cuchillo de brecha, Naginata",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desmontar",
+   "Desviar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "A",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d10",
+    "-1 contra 1",
+    "A",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10",
+    "-2 contra 1",
+    "A",
+    "1"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12",
+    "-2 contra 2",
+    "A",
+    "1"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+2",
+    "-3 contra 2",
+    "A",
+    "2"
+   ]
+  ],
+  "page": 74
+ },
+ {
+  "title": "Daga, Daga de plata, Kris",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Doble daño",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d2",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "3 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6",
+    "-1 contra 1",
+    "20",
+    "4 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d8",
+    "-2 contra 2",
+    "19",
+    "5 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8+2",
+    "-2 contra 2",
+    "18",
+    "6 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d8+4",
+    "-3 contra 2",
+    "17",
+    "7 metros"
+   ]
+  ],
+  "page": 74
+ },
+ {
+  "title": "Espada bastarda",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Desviar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8+1",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d8+2",
+    "1",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10+2",
+    "1",
+    "2 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12+6",
+    "2",
+    "2 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+10",
+    "3",
+    "3 metros"
+   ]
+  ],
+  "page": 74
+ },
+ {
+  "title": "Espada de dos manos, Dadao",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Aturdir",
+   "Desviar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d10",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+3",
+    "2d6",
+    "A",
+    "1"
+   ],
+   [
+    "Experto",
+    "+4",
+    "2d8+2",
+    "A",
+    "2"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "3d6+3",
+    "A",
+    "2"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "3d6+6",
+    "A",
+    "3"
+   ]
+  ],
+  "page": 74
+ },
+ {
+  "title": "Espada corta, Khopesh, Wakizashi, Kukri losong",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desviar",
+   "Desarmar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d3",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "-1 contra 1",
+    "1",
+    "-1",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6+4",
+    "-2 contra 2",
+    "2",
+    "-2",
+    "3 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d6+6",
+    "-2 contra 3",
+    "3",
+    "-4",
+    "5 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d6+8",
+    "-3 contra 3",
+    "3",
+    "-6",
+    "7 metros"
+   ]
+  ],
+  "page": 75
+ },
+ {
+  "title": "Espada larga",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desviar",
+   "Desarmar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d12",
+    "-2 contra 1",
+    "1",
+    "0",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "2d8",
+    "-2 contra 2",
+    "2",
+    "-1",
+    "2 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "2d8+4",
+    "-3 contra 3",
+    "2",
+    "-2",
+    "3 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d8+6",
+    "-4 contra 3",
+    "3",
+    "-4",
+    "5 metros"
+   ]
+  ],
+  "page": 75
+ },
+ {
+  "title": "Garrote",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desviar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d2",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+1",
+    "-1 contra 2",
+    "1",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6+3",
+    "-2 contra 2",
+    "1",
+    "3 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d6+5",
+    "-3 contra 3",
+    "2",
+    "3 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d6+6",
+    "-4 contra 4",
+    "2",
+    "5 metros"
+   ]
+  ],
+  "page": 75
+ },
+ {
+  "title": "Hacha de mano",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d3",
+    "3 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "3 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "4 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6+3",
+    "6 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d6+4",
+    "8 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d6+6",
+    "10 metros"
+   ]
+  ],
+  "page": 75
+ },
+ {
+  "title": "Hacha de asta o de petos",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desviar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d10",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d12",
+    "-1 contra 1",
+    "1"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d12+4",
+    "-2 contra 1",
+    "1"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12+6",
+    "-2 contra 2",
+    "2"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+8",
+    "-3 contra 2",
+    "2"
+   ]
+  ],
+  "page": 76
+ },
+ {
+  "title": "Hacha de combate o batalla",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Pérdida de iniciativa",
+   "Aturdir",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d8+2",
+    "A",
+    "-",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d8+4",
+    "A",
+    "-",
+    "2 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8+6",
+    "A",
+    "A",
+    "4 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d8+ 8",
+    "A",
+    "A",
+    "6 metros"
+   ]
+  ],
+  "page": 76
+ },
+ {
+  "title": "Katana",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Desviar",
+   "Desarmar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d10",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d12+2",
+    "-2 contra 1",
+    "1",
+    "0",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "2d8+2",
+    "-2 contra 2",
+    "2",
+    "-1",
+    "2 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "2d8+4",
+    "-3 contra 3",
+    "3",
+    "-2",
+    "3 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d8+6",
+    "-4 contra 3",
+    "3",
+    "-4",
+    "5 metros"
+   ]
+  ],
+  "page": 76
+ },
+ {
+  "title": "Lanza, Yari, Arpón",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Desmontar",
+   "Ensartar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "6 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "A",
+    "-",
+    "6 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "A",
+    "4 DG",
+    "6 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "2d4+2",
+    "A",
+    "7 DG",
+    "8 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "2d4+4",
+    "A",
+    "9 DG",
+    "10 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d4+ 6",
+    "A",
+    "14 DG",
+    "12 metros"
+   ]
+  ],
+  "page": 76
+ },
+ {
+  "title": "Lanza de justa",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Cargar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "A"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d10",
+    "A"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d10+3",
+    "A"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10+7",
+    "A"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8+10",
+    "A"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d6+12",
+    "A"
+   ]
+  ],
+  "page": 77
+ },
+ {
+  "title": "Látigo",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Atrapar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d2",
+    "20"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4",
+    "20"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d4+1",
+    "19"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d4+2",
+    "18"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d4+3",
+    "17"
+   ]
+  ],
+  "page": 77
+ },
+ {
+  "title": "Martillo ligero",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Aturdir",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d2",
+    "-",
+    "3 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d4",
+    "-",
+    "3 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4",
+    "A",
+    "3 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6",
+    "A",
+    "4 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8",
+    "A",
+    "6 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d10",
+    "A",
+    "8 metros"
+   ]
+  ],
+  "page": 77
+ },
+ {
+  "title": "Martillo pesado, Mangual",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d8+2",
+    "2 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8+4",
+    "4 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d10+5",
+    "6 metros"
+   ]
+  ],
+  "page": 77
+ },
+ {
+  "title": "Nunchaku",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Desviar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d4",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4",
+    "1"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6",
+    "1"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d6+2",
+    "2"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d6+4",
+    "3"
+   ]
+  ],
+  "page": 77
+ },
+ {
+  "title": "Maza, Lucero del Alba",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d3",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "2d4",
+    "-1 contra 1",
+    "-"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d8+2",
+    "-2 contra 2",
+    "3 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d10+2",
+    "-3 contra 3",
+    "4 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+2",
+    "-4 contra 3",
+    "6 metros"
+   ]
+  ],
+  "page": 77
+ },
+ {
+  "title": "Partesana, Pico de Grajo",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Enganchar",
+   "Desmontar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-",
+    "0",
+    "A"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d12+2",
+    "-2 contra 1",
+    "-1",
+    "A"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d12+4",
+    "-2 contra 2",
+    "-2",
+    "A"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "2d10",
+    "-3 contra 2",
+    "-3",
+    "A"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d12",
+    "-3 contra 3",
+    "-4",
+    "A"
+   ]
+  ],
+  "page": 78
+ },
+ {
+  "title": "Pica ligera",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura",
+   "Ensartar",
+   "Desmontar"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "-",
+    "A"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d10+2",
+    "-2 contra 1",
+    "4 DG",
+    "A"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10+4",
+    "-2 contra 2",
+    "7 DG",
+    "A"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d10+6",
+    "-3 contra 2",
+    "9 DG",
+    "A"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d10",
+    "-3 contra 3",
+    "—",
+    "A"
+   ]
+  ],
+  "page": 78
+ },
+ {
+  "title": "Martillo de Kondor, Kama",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Aturdir",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d2",
+    "-",
+    "3 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d4",
+    "-",
+    "3 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4",
+    "A",
+    "4 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6",
+    "A",
+    "6 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8",
+    "A",
+    "8 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d10",
+    "A",
+    "10 metros"
+   ]
+  ],
+  "page": 78
+ },
+ {
+  "title": "Sai",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Desviar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d4",
+    "-",
+    "4 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "4 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6",
+    "1",
+    "4 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6+2",
+    "2",
+    "6 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8+2",
+    "3",
+    "8 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d10+2",
+    "4",
+    "8 metros"
+   ]
+  ],
+  "page": 78
+ },
+ {
+  "title": "Shuriken",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Salvación por veneno",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-1",
+    "-",
+    "0",
+    "5 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d4",
+    "0",
+    "5 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d4",
+    "-1",
+    "6 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d6",
+    "-2",
+    "8 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d8",
+    "-3",
+    "10 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d10",
+    "-4",
+    "12 metros"
+   ]
+  ],
+  "page": 79
+ },
+ {
+  "title": "Tridente",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Ensartar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d3",
+    "-",
+    "3 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d6",
+    "-",
+    "3 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "1d6+2",
+    "4 DG",
+    "3 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "2d6",
+    "7 DG",
+    "5 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d10+4",
+    "9 DG",
+    "7 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "1d12+4",
+    "14 DG",
+    "10 metros"
+   ]
+  ],
+  "page": 79
+ },
+ {
+  "title": "Tetsubo",
+  "heads": [
+   "Bonificador al ataque",
+   "Daño",
+   "Bonificador a la armadura"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "1d6",
+    "-"
+   ],
+   [
+    "Básico",
+    "-",
+    "1d8",
+    "-"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "2d4",
+    "-1 contra 1"
+   ],
+   [
+    "Experto",
+    "+4",
+    "1d10+2",
+    "-2 contra 2"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "1d12+2",
+    "-3 contra 3"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "2d6+4",
+    "-4 contra 3"
+   ]
+  ],
+  "page": 79
+ },
+ {
+  "title": "Red",
+  "heads": [
+   "Bonificador al ataque",
+   "Bonificador a la armadura",
+   "Salvación contra atrapar",
+   "Alcance"
+  ],
+  "rows": [
+   [
+    "Sin entrenar",
+    "-",
+    "-",
+    "-",
+    "6 metros"
+   ],
+   [
+    "Básico",
+    "-",
+    "-",
+    "-",
+    "6 metros"
+   ],
+   [
+    "Entrenado",
+    "+2",
+    "-2 contra 1",
+    "-1",
+    "8 metros"
+   ],
+   [
+    "Experto",
+    "+4",
+    "-4 contra 2",
+    "-2",
+    "10 metros"
+   ],
+   [
+    "Maestro",
+    "+6",
+    "-6 contra 3",
+    "-4",
+    "12 metros"
+   ],
+   [
+    "Gran Maestro",
+    "+8",
+    "-8 contra 3",
+    "-6",
+    "14 metros"
+   ]
+  ],
+  "page": 79
+ }
+]

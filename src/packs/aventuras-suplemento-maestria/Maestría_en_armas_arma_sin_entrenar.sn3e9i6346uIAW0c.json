@@ -1,0 +1,25 @@
+{
+ "_id": "sn3e9i6346uIAW0c",
+ "name": "Maestría en armas: arma sin entrenar",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Un arma en la que no se ha gastado ni una opción, ni siquiera a nivel básico, solo causa la mitad del daño al golpear (se redondea hacia arriba). Las armas entrenadas dan más precisión y daño y, según el nivel, habilidades especiales marcadas con «A» (activa) en las tablas. Las armas del ninja se adaptan a discreción del Narrador tomando como ejemplo las de las tablas parecidas.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "source": "Regla opcional: maestría en armas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sn3e9i6346uIAW0c"
+}
