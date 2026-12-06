@@ -557,6 +557,8 @@
  "MARCA.Est.Power": "Poder psiónico",
  "MARCA.Est.PowerLevel": "Nivel de poder (coste en puntos de poder)",
  "MARCA.Est.NoPP": "{name} cuesta {cost} puntos de poder y solo quedan {have}.",
+ "MARCA.Settings.supplements.name": "Usar los suplementos (reglas opcionales)",
+ "MARCA.Settings.supplements.hint": "Muestra los compendios «Suplemento» (clases, conjuros, criaturas, maestría en armas…). Todas sus reglas son opcionales: actívalo solo si tu mesa las usa.",
  "MARCA.Settings.powerPoints.name": "Gastar puntos de poder",
  "MARCA.Settings.powerPoints.hint": "Al usar un poder psiónico se descuentan automáticamente tantos puntos de poder como el nivel con el que se lance."
 }

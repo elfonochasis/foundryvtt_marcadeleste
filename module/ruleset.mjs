@@ -19,6 +19,7 @@ export function registerRulesetHooks() {
     root.querySelectorAll("li[data-pack]").forEach(li => {
       const [pkg, name] = li.dataset.pack.split(/\.(.+)/);
       if (pkg === "marca-del-este" && PACK_RE.test(name) && !name.startsWith(`${cur()}-`)) li.style.display = "none";
+      if (pkg === "marca-del-este" && name.includes("-suplemento-") && !game.settings.get("marca-del-este", "supplements")) li.style.display = "none";   // los suplementos son reglas opcionales
     });
   });
   Hooks.on("preCreateActor", (actor, data) => {

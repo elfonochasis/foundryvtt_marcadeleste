@@ -170,7 +170,7 @@ Todo el contenido se genera a partir de los manuales; cada juego solo ve los suy
 | Tablas aleatorias | 28 | 33 | 6 |
 
 ### Suplementos de Aventuras en la Marca del Este
-Los suplementos tienen sus propios compendios, con el prefijo «Suplemento» y agrupados en la carpeta de Aventuras. Cada tipo de contenido está en un único compendio (todos los conjuros nuevos juntos, todas las criaturas nuevas juntos…) y solo contiene lo que **no** está ya en los compendios base.
+**Todo el contenido de los suplementos es opcional**: sus compendios están ocultos hasta que el Director activa el ajuste «Usar los suplementos (reglas opcionales)». Los suplementos tienen sus propios compendios, con el prefijo «Suplemento» y agrupados en la carpeta de Aventuras. Cada tipo de contenido está en un único compendio (todos los conjuros nuevos juntos, todas las criaturas nuevas juntos…) y solo contiene lo que **no** está ya en los compendios base.
 
 | Compendio | Elementos | Procedencia |
 |---|---|---|
@@ -214,6 +214,7 @@ Todos los automatismos son opcionales (Configuración → Ajustes del juego → 
 | Numerar monstruos duplicados | Añade un número a cada token repetido. |
 | Ajustes de token por defecto | Barra de PG, disposición, nombre, anillo y tamaño. |
 | Infravisión en los tokens | Visión en la oscuridad según el rasgo. |
+| Usar los suplementos (reglas opcionales) | Muestra los compendios «Suplemento» (desactivado por defecto). |
 | Recordatorio de monstruos errantes | Cada cuántos turnos recuerda tirar (0 = nunca). |
 
 ## Reglas no incluidas
