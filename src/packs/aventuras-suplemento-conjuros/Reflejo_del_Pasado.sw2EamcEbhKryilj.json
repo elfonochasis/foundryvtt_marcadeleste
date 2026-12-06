@@ -1,0 +1,34 @@
+{
+ "_id": "sw2EamcEbhKryilj",
+ "name": "Reflejo del Pasado",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo es en realidad una efímera abertura temporal que permite vislumbrar de manera pasiva un acontecimiento del pasado. Para que surta efecto el encantamiento, el lanzador debe proyectar o canalizar el poder divino mediante algún ob jeto que refleje la luz, como un espejo, una superficie metálica pulida, el agua límpida y cristalina de un estanque remansado o similar. Hecho esto, ya solo le bastará indicar el acontecimiento que quiera observar, siempre que conozca algunos detalles al respecto. Según el grado de conocimiento del evento en cues tión, el Narrador establecerá un porcentaje de éxito, que variará desde el 30% al 90%, o fijará según su criterio teniendo en cuenta la importancia y naturaleza del acontecimiento. El Na rrador también puede establecer que la escena sea nítida y con detalle, incluyendo sonidos, o bien se trate de una secuencia más difusa que apenas sea posible vislumbrar.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sw2EamcEbhKryilj"
+}

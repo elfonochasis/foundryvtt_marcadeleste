@@ -1,0 +1,218 @@
+{
+ "_id": "Huf6AzEvRHeGY9y8",
+ "name": "Athach",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 14,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 63,
+   "max": 63
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G14",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "",
+  "xp": 2500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Los athach son humanoides deformes de 5 metros de alto. Entre sus horribles características se encuentra un tercer brazo que les sale del pecho. Son bastante estúpidos y fácilmente irritables, viviendo en pequeñas comunidades, guareciéndose en cuevas y maltratándose los unos a los otros cuando no están cazando. Consumen todo tipo de carne, incluida la humana. Les encantan las gemas y joyas, y en cantidad suficiente es posible que las acepten a cambio de dejar tranquilos a los viajeros. Su método de ataque consiste en machacar a sus adversarios con troncos de árboles o grandes piedras, y morder con sus colmillos retorcidos. La víctima de su mordisco debe superar una tirada de salvación contra veneno con un penalizador de -4 o quedar indefensa durante 1d6 turnos.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 14; MV 18 metros; ATQ 3 clavas o piedras / 1 mordisco (2d12 / 2d12 / 2d12 / 2d10 + veneno); TS G14; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "2guEehHgJaIppzPT",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Huf6AzEvRHeGY9y8.2guEehHgJaIppzPT"
+  },
+  {
+   "_id": "Pztn4T54xRYocUNV",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Huf6AzEvRHeGY9y8.Pztn4T54xRYocUNV"
+  },
+  {
+   "_id": "iKf8SPNvHqOGqljA",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Huf6AzEvRHeGY9y8.iKf8SPNvHqOGqljA"
+  },
+  {
+   "_id": "r4aRbt4pMgQgIjJz",
+   "name": "+ veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Huf6AzEvRHeGY9y8.r4aRbt4pMgQgIjJz"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Athach",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Huf6AzEvRHeGY9y8"
+}

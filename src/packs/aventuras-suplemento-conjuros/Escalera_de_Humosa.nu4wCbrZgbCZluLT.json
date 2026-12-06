@@ -1,0 +1,34 @@
+{
+ "_id": "nu4wCbrZgbCZluLT",
+ "name": "Escalera de Humosa",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago es capaz de moldear el humo que se desprende de una hoguera de madera verde para formar una escalera uti lizable por criaturas físicas. De esta manera, el mago o elfo podrá conformar esta escala fantástica, capaz de alcanzar los 3 metros de altura por nivel del lanzador. Esta escalera no pesa prácticamente nada y no puede ser destruida, salvo por un conjuro de Disipar Magia. Tampoco precisa estar apoyada contra ninguna estructura, pues el hechicero puede empla zarla a voluntad en el ángulo elegido. La escalera solo podrá ser empleada por el mago y otra criatura adicional por nivel del lanzador, a elección del hechicero (solo aquellas personas elegidas por el mismo podrán hacer uso de ella).</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "1 metro",
+  "duration": "4 asaltos más 1 asalto por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nu4wCbrZgbCZluLT"
+}

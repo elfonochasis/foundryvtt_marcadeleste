@@ -1,0 +1,34 @@
+{
+ "_id": "mrgMcRd6UtNZy7X2",
+ "name": "Cuerpo Fluido de Zheng Bao",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el druida se encuentre frente a una masa de agua con siderable, ya sea el mar, un río o un lago, podrá convertirse en agua y fluir libremente a voluntad mientras dure el conjuro a su velocidad habitual. Todo su equipo e impedimenta será transformado igualmente, al igual que su compañero animal, si dispusiera de uno.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "1 turno/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mrgMcRd6UtNZy7X2"
+}

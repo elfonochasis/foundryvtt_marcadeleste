@@ -1,0 +1,34 @@
+{
+ "_id": "DGazWR0XYB9ot6Xx",
+ "name": "Decrepitud y Rejuvenecimiento de Isis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Por medio de este encantamiento, siempre que el lanzador logre tocar a una criatura podrá hacerla envejecer de manera súbita y extraordinaria. Todo individuo que no desee some terse de manera voluntaria a este hechizo tendrá derecho a una tirada de salvación contra conjuros para sortear sus no civos efectos. Si la víctima falla esta tirada, envejecerá un año por nivel del lanzador y deberá realizar una segunda tirada de salvación contra conjuros para sobrevivir al brutal cambio sin desfallecer. Si vuelve a fallar, perderá un punto en todas sus características, tiradas de salvación, tiradas de ataque y daño. Este conjuro es reversible, como Rejuvenecimiento. En este caso restaurará un año de edad por nivel del sacerdote.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 asalto",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DGazWR0XYB9ot6Xx"
+}

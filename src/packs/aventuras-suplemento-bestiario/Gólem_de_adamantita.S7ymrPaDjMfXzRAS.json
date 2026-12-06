@@ -1,0 +1,107 @@
+{
+ "_id": "S7ymrPaDjMfXzRAS",
+ "name": "Gólem de adamantita",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/golem-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 90,
+   "max": 90
+  },
+  "ac": {
+   "value": -4,
+   "alt": "23"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G20",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "6.000 mo",
+  "alignment": "neutral",
+  "xp": 6500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los gólems de adamantita son el constructo más avanzado que un mortal puede llegar a alcanzar. Dotados de una inteligencia tan capaz como la de un humano medio, de un cuerpo prácticamente indestructible y de una fuerza física atroz, constituyen una de las criaturas más peligrosas con las que puede cruzarse cualquier aventurero. Además de sus ya de por sí formidables capacidades físicas, un gólem de adamantita puede entrechocar sus brazos para producir una onda sísmica de enorme fuerza. Esta tiene forma de cono de 15 metros y produce 8d6 de daño y derribo a todos aquellos a los que alcance. Una tirada de salvación exitosa de aliento reducirá el daño a la mitad y evitará el derribo. Horror ganchudo</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -4; DG 20; MV 10 metros; ATQ 2 (4d6+5); TS G20; ML 12.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "vI17irzNVGQuMKy4",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d6+5",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!S7ymrPaDjMfXzRAS.vI17irzNVGQuMKy4"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gólem de adamantita",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!S7ymrPaDjMfXzRAS"
+}

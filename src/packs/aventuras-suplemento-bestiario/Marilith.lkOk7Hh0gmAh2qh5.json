@@ -1,0 +1,329 @@
+{
+ "_id": "lkOk7Hh0gmAh2qh5",
+ "name": "Marilith",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 22,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 99,
+   "max": 99
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G20",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 25250,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Los demonios marilith son terribles criaturas con cuerpo de mujer sobre una cola enorme segmentada de serpiente. Disponen de seis brazos con los que pueden golpear a sus contrincantes, pues generalmente portan una espada cimitarra en cada una de sus manos. Las marilith son guerreras letales, de impresionante pericia marcial y solamente pueden ser golpeadas por armas mágicas.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -2; DG 22; MV 18 metros; ATQ 7 con arma / 1 coletazo (2d8+8 / 2d8+8 / 2d8+8 / 2d8+8 / 2d8+8 / 2d8+8 / 2d8+8 y 2d8 para golpe de cola); TS G20; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "A4303jvxOrElcoQt",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lkOk7Hh0gmAh2qh5.A4303jvxOrElcoQt"
+  },
+  {
+   "_id": "skKMghXcORWEvDRh",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lkOk7Hh0gmAh2qh5.skKMghXcORWEvDRh"
+  },
+  {
+   "_id": "f6xm1hqw5r8acl82",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lkOk7Hh0gmAh2qh5.f6xm1hqw5r8acl82"
+  },
+  {
+   "_id": "MYMHZ87AA7F9bGtf",
+   "name": "Ataque 4",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lkOk7Hh0gmAh2qh5.MYMHZ87AA7F9bGtf"
+  },
+  {
+   "_id": "1UhaExcaYviDhCVC",
+   "name": "Ataque 5",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 5</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lkOk7Hh0gmAh2qh5.1UhaExcaYviDhCVC"
+  },
+  {
+   "_id": "N3gXRxFY7aS9cvvC",
+   "name": "Ataque 6",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lkOk7Hh0gmAh2qh5.N3gXRxFY7aS9cvvC"
+  },
+  {
+   "_id": "dpGS28uS7JuKRqd1",
+   "name": "Y para golpe de cola",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Y para golpe de cola</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 700000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lkOk7Hh0gmAh2qh5.dpGS28uS7JuKRqd1"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Marilith",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lkOk7Hh0gmAh2qh5"
+}

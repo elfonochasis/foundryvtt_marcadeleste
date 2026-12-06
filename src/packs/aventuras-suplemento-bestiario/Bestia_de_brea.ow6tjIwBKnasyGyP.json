@@ -1,0 +1,107 @@
+{
+ "_id": "ow6tjIwBKnasyGyP",
+ "name": "Bestia de brea",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 72,
+   "max": 72
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 800,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>No son pocos los que han confundido a estas criaturas con golems o constructos mágicos, pero nada más lejos de la realidad, pues las bestias de brea son seres más relacionados con los elementales de lo que pudiera parecer, de hecho podría considerarlos parientes de los elementales de tierra. Como tales, son peligrosos y ladinos, y podremos encontrarlos en pozos de brea o lugares volcánicos, también en desiertos. Las bestias de brea son bichos muy pegajosos, y hacen uso de esta cualidad, intentando atrapar a sus víctimas tras un ataque exitoso para sometelas con una presa (la víctima tendrá derecho a una tirada DES para evitar quedar atrapada y sufrir 1d8+2 puntos de daño adicionales por cada asalto que permanezca apresada). Además, cualquier golpe infligido a la criatura puede acabar con el arma adherida a la misma, teniendo el atacante que realizar una tirada de FUE para desprender el arma de la bestia de brea. Hay muchos tipos de bestias de brea, y según la procedencia y estructura de la brea, la misma es susceptible de arder, así que el fuego es un arma muy eficaz contra estas criaturas. Pero el fuego en realidad no las daña, sino que las consume, y mientras que esto sucede, proceso que puede tardar muchas horas en consumarse, las bestias de brea pueden coger fragmentos ardientes de sus propio cuerpo y lanzarlos contra sus contrincantes, produciendo mucho daño, ya que estas bolas se adhieren inflamadas a la piel, ropajes y armaduras, produciendo 1d12+2 de daño cada asalto. Así que, tal vez, no sea buena idea combatir con fuego a estos bichos, al fin y al cabo.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 2 (incorpóreo); DG 9d8 (72 pg); MV 9 metros; ATQ 2 golpetazos (Golpetazo 2d8); TS Guerrero nivel 9; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "CTPtVVkgyOyCHsFx",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ow6tjIwBKnasyGyP.CTPtVVkgyOyCHsFx"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bestia de brea",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ow6tjIwBKnasyGyP"
+}

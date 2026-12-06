@@ -1,0 +1,107 @@
+{
+ "_id": "YJJd8pUSFn0I4ksu",
+ "name": "Nixie",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 8,
+  "movementText": "8 metros, 60 metros volando",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 6,
+  "treasure": "",
+  "alignment": "",
+  "xp": 15,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Neutral  Emparentadas con las dríadas, las nixies son criaturas benignas acuáticas que habitan lagos, ríos, riachuelos y lagunas. Son seres pequeños, parecidos a elfos, de pieles verde azuladas. Generalmente suelen encontrarse varias nixies viviendo juntas, y pueden unir su poder para lanzar el hechizo de hechizar persona o retener persona sobre cualquier criatura que penetre en su territorio y amenace su entorno.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 1; MV 8 metros, 60 metros volando; ATQ 1 conjuro o arma (1d4 arma); TS EL1; ML 6.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "4MFUZWs1eAsKvXp5",
+   "name": "Arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!YJJd8pUSFn0I4ksu.4MFUZWs1eAsKvXp5"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Nixie",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!YJJd8pUSFn0I4ksu"
+}

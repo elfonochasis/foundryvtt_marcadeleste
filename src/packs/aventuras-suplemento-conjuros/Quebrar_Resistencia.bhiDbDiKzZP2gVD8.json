@@ -1,0 +1,34 @@
+{
+ "_id": "bhiDbDiKzZP2gVD8",
+ "name": "Quebrar Resistencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El afectado por este hechizo deberá tener éxito en una tirada de salvación contra conjuros o sufrirá un penalizador de -4 en todas las tiradas de este tipo y otro de 15% en su resistencia mágica (si la tuviere) hasta que finalice el sortilegio.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "1 asalto/2 niveles",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bhiDbDiKzZP2gVD8"
+}

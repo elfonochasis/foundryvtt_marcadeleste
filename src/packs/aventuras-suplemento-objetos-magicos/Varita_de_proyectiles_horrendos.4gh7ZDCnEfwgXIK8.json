@@ -1,0 +1,30 @@
+{
+ "_id": "4gh7ZDCnEfwgXIK8",
+ "name": "Varita de proyectiles horrendos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cada uso de esta varita permite al lanzador realizar el hechizo Proyectiles horrendos como si fuera un mago de nivel 10. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 45000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4gh7ZDCnEfwgXIK8"
+}

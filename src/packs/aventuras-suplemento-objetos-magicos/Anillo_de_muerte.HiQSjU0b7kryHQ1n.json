@@ -1,0 +1,30 @@
+{
+ "_id": "HiQSjU0b7kryHQ1n",
+ "name": "Anillo de muerte",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este anillo maldito genera un efecto de Desintegrar en aquel que se lo pone. Este efecto se dispara una vez cada 24 horas. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 10000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HiQSjU0b7kryHQ1n"
+}

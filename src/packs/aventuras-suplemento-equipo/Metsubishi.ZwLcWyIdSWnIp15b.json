@@ -1,0 +1,30 @@
+{
+ "_id": "ZwLcWyIdSWnIp15b",
+ "name": "Metsubishi",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Pequeño artilugio de madera para lanzar polvo o pimienta al rostro de un enemigo. Si la tirada de ataque tiene éxito, la víctima debe superar una salvación contra veneno o quedará aturdida e incapaz de actuar 1d4 asaltos. Equipo ninja.</p>",
+  "quantity": 1,
+  "weight": 3,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZwLcWyIdSWnIp15b"
+}

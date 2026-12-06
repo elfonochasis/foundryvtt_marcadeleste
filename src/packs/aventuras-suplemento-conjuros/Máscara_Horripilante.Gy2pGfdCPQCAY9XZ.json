@@ -1,0 +1,34 @@
+{
+ "_id": "Gy2pGfdCPQCAY9XZ",
+ "name": "Máscara Horripilante",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo per mite transformar la cara o rostro de una criatura humanoide según los deseos del conjurador y trocarla en un re medo monstruoso de rasgos horripi lantes que infunda terror y pavor en todos aquellos que contemplen esta faz abominable. De esta manera, toda criatura de 1 DG o menos deberá rea lizar una tirada de salvación contra conjuros o corre rá presa del miedo durante 1d4 asaltos. Además, la criatura cuyo rostro quede transformado de esta manera ganará la iniciativa en su combate, fruto de la impre sión perdurable e impacto que causa la visión de su terrible rostro a sus enemigos.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Gy2pGfdCPQCAY9XZ"
+}

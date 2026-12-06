@@ -1,0 +1,34 @@
+{
+ "_id": "3EMpcWJr3Jsdz8tv",
+ "name": "Alejar Alma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Para llevar a cabo este rezo, es necesario que el sacerdote tenga en su poder algo íntimamente ligado al objetivo, ya sea un cabello, un colgante muy querido o cualquier otro objeto personal. Este hechizo corta los lazos espirituales que unen el alma del objetivo con su esencia mortal y la aleja del plano manifiesto. En términos de juego, este hechizo impide que el afectado sea resucitado con los sortilegios habituales dedicados a tal fin, como Resucitar a los muertos, Reencarnación o Resurrección. Si el objetivo está vivo cuando se formula el hechizo, no notará nada especial, pero si muere, se aplicará su efecto. Si está muerto, su alma será empujada muy lejos del mundo de los mortales y nunca podrá volver. Este conjuro suele ser usado por las sacerdotisas dregolitas y por el Consejo de la Araña poco antes de llevar a cabo el asesinato de un enemigo especialmente poderoso, de modo que se aseguran de que dicho enemigo muera definitivamente. Solo hay un hechizo que pueda revertir los efectos de este: Deseo.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Objetivo, rango ilimitado",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3EMpcWJr3Jsdz8tv"
+}

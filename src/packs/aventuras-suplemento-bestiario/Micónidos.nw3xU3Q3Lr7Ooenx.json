@@ -1,0 +1,107 @@
+{
+ "_id": "nw3xU3Q3Lr7Ooenx",
+ "name": "Micónidos",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 7,
+  "movementText": "7 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "300 mo",
+  "alignment": "legal",
+  "xp": 75,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los micónidos son criaturas fungiformes dotadas de un tamaño y una silueta vagamente humanoides. Son eminentemente pacíficos, bondadosos, más dados a entenderse con sus semejantes y otras razas que a buscar el enfrentamiento con ellos. Gran parte de su éxito a la hora de sobrevivir en un entorno tan hostil como es la Suboscuridad reside en su capacidad para segregar un tipo especial de esporas que generan cambios en el estado emocional de quien las inhala. Hay tantos tipos de estas como sentimientos pueden ser entendidos por estas criaturas y, cuando alguien toma contacto con ellas, empatiza automáticamente con el micónido que las ha exhalado, entendiendo de inmediato las emociones que lo dominan. El impacto que otorga esta extraña forma de comunicación es tan fuerte en quien lo siente que las esporas han empezado a comercializarse como una droga con fines recreativos y medicinales. Gracias a los micónidos, hasta el elfo oscuro más retorcido puede llegar a sentir compasión, amor o miedo, lo cual resulta embriagador para según quién. Siempre que sea posible, los micónidos evitarán entrar en combate o conflicto con nadie, pero, si se les obliga, pueden llegar a ser enemigos formidables, en parte gracias a su pericia para hacer sentir miedo o confusión. Dos veces al día, cualquier micónido puede exhalar esporas que generen en quienes se hallen a diez metros o menos de su posición los mismos efectos que un hechizo de Confusión o de Causar miedo. Morlock</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6; DG 3+1; MV 7 metros; ATQ 1 (1d6+1); TS G3; ML 8.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "fgmFekS4RE0O33DN",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!nw3xU3Q3Lr7Ooenx.fgmFekS4RE0O33DN"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Micónidos",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!nw3xU3Q3Lr7Ooenx"
+}

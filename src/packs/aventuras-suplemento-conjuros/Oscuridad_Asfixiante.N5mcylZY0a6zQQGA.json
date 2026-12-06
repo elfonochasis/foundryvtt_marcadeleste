@@ -1,0 +1,34 @@
+{
+ "_id": "N5mcylZY0a6zQQGA",
+ "name": "Oscuridad Asfixiante",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta oración crea un globo de oscuridad de siete metros de diámetro que posee las mismas características que un hechizo de Oscuridad. Adicionalmente, el globo consume por completo el oxígeno de la zona en la que se lanza, haciendo que los que estén en su interior comiencen a ahogarse. A partir de ese momento, todos ellos se verán afectados por las reglas de ahogamiento y asfixia hasta que salgan de la zona de oscuridad. Estas reglas son las siguientes: todo personaje que, por cualquier circunstancia y de forma imprevista, se encuentre en un lugar lleno de humo u otra sustancia gaseosa similar o bajo el agua podrá aguantar la respiración tantos asaltos como la mitad de su puntuación en la característica de Constitución (CON). En cambio, si el jugador, de forma anticipada y premeditada, decide prepararse para esta situación, podrá contener la respiración la misma cantidad de asaltos que puntos tenga en su característica de Constitución (CON). Una vez que el aventurero agote sus asaltos de contener la respiración, comenzará a ahogarse, y toda acción que realice en esta tesitura se hará con un -5 de penalización, no pudiendo conjurar bajo ninguna circunstancia. Finalmente, el personaje caerá inconsciente durante 2d6 asaltos. En el caso de que en este intervalo de tiempo no se le asista con un conjuro de curación o aplicando la habilidad de Sanar, morirá irremediablemente.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros; globo de 7 metros de diámetro desde el lugar de impacto",
+  "duration": "1 asalto/2 niveles",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!N5mcylZY0a6zQQGA"
+}

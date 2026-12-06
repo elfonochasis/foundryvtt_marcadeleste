@@ -1,0 +1,34 @@
+{
+ "_id": "D2zCUfoPAugiVZnZ",
+ "name": "Unión Mental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo une la mente del sacerdote al de otra criatura, la cual debe aceptar el vínculo de manera voluntaria. Durante el tiempo de duración del sortilegio, el sacerdote comparte sus sentidos con el objetivo del hechizo, pudiendo ver, oír, oler, y saborear lo mismo que este, así como sentir el dolor, el placer, la vergüenza, el júbilo y cualquier otro sentimiento. En combate, este conjuro permite al sacerdote realizar cualquier tirada de salvación, ataque y daño en lugar de su objetivo, haciendo así que un sacerdote de alto nivel mejore, por ejemplo, el rendimiento de un soldado raso. Este rezo es comúnmente usado por las madres matronas y sacerdotisas para lanzarse al fragor de la batalla sin exponer su cuerpo físico. Cabe destacar que, para que la sacerdotisa realice las tiradas por el objetivo, este debe estar de acuerdo, pues no se trata tanto de una posesión como de un acuerdo de mutua colaboración.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque; el enlace dura hasta que uno de los dos afectados lo rechace",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!D2zCUfoPAugiVZnZ"
+}

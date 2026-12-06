@@ -1,0 +1,34 @@
+{
+ "_id": "VnoHspDEd7Lw3p9e",
+ "name": "Vial Venenoso de Baetan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Será necesario un vial de vidrio u otro material para tener éxi to cuando se conjure este poder de la naturaleza. Este conju ro permite transformar un poco de agua en cualquier veneno mundano que el druida conozca, como veneno de escorpión, de cobra o víbora. No es posible crear más de medio litro de veneno de esta forma.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VnoHspDEd7Lw3p9e"
+}

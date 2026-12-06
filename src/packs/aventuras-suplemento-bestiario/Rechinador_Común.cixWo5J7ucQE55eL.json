@@ -1,0 +1,107 @@
+{
+ "_id": "cixWo5J7ucQE55eL",
+ "name": "Rechinador Común",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 120,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: N/A Alineamiento: Caótico  Estas criaturas son parecidas a los perros, pero sus hocicos cuentan con muchos más dientes afilados, y una hirsuta mata de pelo a lo largo de su lomo. La coloración depende de su hábitat pero por lo general se mueve entre el gris, marrón y negro. Sus ojos muestran un destello asesino. La manada se comunica a un nivel muy rudimentario, usando una combinación de gruñidos, ladridos y lenguaje corporal. Los rechinadores cazan en manadas, siguiendo a un líder (+1 dado de golpe) que obtiene su posición mediante la lucha y el sometimiento del resto de los miembros. Cuando atacan, rodean a su presa y después se lanzan a la garganta. Su táctica consiste en desgastar al infortunado de turno hasta que está suficientemente debilitado. Entonces, todo el grupo se abalanza sobre él desde todas direcciones, derribándolo. La víctima sufre una penalización de +4 a la CA y los rechinadores infligen +2 puntos de daño en cada ataque. La única esperanza de escapar de una manada de estas bestias es trepar a algún lugar que no puedan alcanzar. Sin embargo, se sabe que en ocasiones hacen guardia pacientemente hasta que la presa muere deshidratada o intenta escapar, presa del pánico. Se alimentan únicamente de carne. Atacan prácticamente cualquier cosa que encuentren en la zona, desde conejos y pájaros hasta aventureros. Reciben su nombre de su habilidad para triturar hasta los huesos de sus víctimas, produciendo un sonido muy característico y aterrador. Las zonas controladas por estas criaturas se verán desprovistas de vida animal rápidamente, siendo sustituida por un silencio antinatural. Se necesita casi un año para que los animales vuelvan a asentarse en un área habitada por rechinadores, incluso después de que éstos la hayan abandonado.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6; DG 3; MV 15 metros; ATQ 1 Mordisco (1d6); TS G1; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "VeD41fkskt22SIc8",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!cixWo5J7ucQE55eL.VeD41fkskt22SIc8"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Rechinador Común",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!cixWo5J7ucQE55eL"
+}

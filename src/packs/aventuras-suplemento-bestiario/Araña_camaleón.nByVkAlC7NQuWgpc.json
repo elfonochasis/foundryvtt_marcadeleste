@@ -1,0 +1,107 @@
+{
+ "_id": "nByVkAlC7NQuWgpc",
+ "name": "Araña camaleón",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 28,
+   "max": 28
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 7,
+  "movementText": "7 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Llamadas también “muerdespaldas”, estas criaturas, del tamaño de una cabeza humana, poseen una capacidad extraordinaria: la de cambiar no solo el color de su cuerpo para adecuarse al de su entorno, sino también su temperatura corporal para hacerse invisibles para las criaturas dotadas de infravisión. Este camuflaje, unido a uno de los mordiscos venenosos más letales de la Tiniebla Profunda, la hacen una de las más peligrosas de la misma. Con todo, hay dos ocasiones en que la araña camaleón no puede usar sus extraordinarias habilidades: cuando está en combate o cuando está a punto de atacar a su víctima desde su posición de camuflaje. En términos de juego, cuando un personaje se encuentre cerca de una de estas criaturas, el máster deberá lanzar en secreto 1d6. Si obtiene un 1, el personaje se dará cuenta de la presencia de la criatura; si no, pasará desapercibida a su mirada. Si la criatura ya se halla en combate, no será necesaria ninguna tirada. En cuanto al veneno, cuando un personaje es mordido por esta criatura, tendrá que tener éxito en una tirada de salvación contra veneno o morirá en 1d4 horas. Araña acuática</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 6+1; MV 7 metros; ATQ 1 (1d6+veneno); TS G6; ML 7.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "a9baSUyDpsmZuwFA",
+   "name": "+veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!nByVkAlC7NQuWgpc.a9baSUyDpsmZuwFA"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Araña camaleón",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!nByVkAlC7NQuWgpc"
+}

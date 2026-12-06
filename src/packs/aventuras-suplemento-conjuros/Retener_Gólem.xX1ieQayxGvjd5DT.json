@@ -1,0 +1,34 @@
+{
+ "_id": "xX1ieQayxGvjd5DT",
+ "name": "Retener Gólem",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjurador es capaz de inmovilizar a un gólem, sin im portar el tipo que sea, incluso si está presente el creador del gólem dando órdenes a su creación. Este encantamiento revelará todos los gólems presentes en un área cuya exten sión dependerá del nivel del lanzador, incluyendo a aquellos constructos mágicos que aún no se hayan activado. Una vez revelados los gólems presentes, el mago podrá elegir a aquel afectado por el sortilegio, que se verá imposibilitado para mo verse o realizar cualquiera de sus ataques especiales y norma les. La única manera de librar al gólem de los efectos de este conjuro es matar al lanzador, ya que un hechizo de Disipar Magia no podrá romper el encantamiento.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xX1ieQayxGvjd5DT"
+}

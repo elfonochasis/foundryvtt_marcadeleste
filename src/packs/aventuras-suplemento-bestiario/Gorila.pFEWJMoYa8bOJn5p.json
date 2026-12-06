@@ -1,0 +1,144 @@
+{
+ "_id": "pFEWJMoYa8bOJn5p",
+ "name": "Gorila",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "",
+  "xp": 75,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: 200 mo Alineamiento: Neutral  Los gorilas son grandes primates, pacíficos per se pero muy territoriales. Cuando se les molesta en su entorno pueden llegar a ser muy peligrosos, dada su tremenda fuerza y furia descontrolada. Generalmente se les puede encontrar en grupos familiares con varios machos adultos, hembras y crías. Habitan en el interior de las junglas, en las montañas y ocasionalmente en cuevas poco profundas.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6; DG 4; MV 9 metros; ATQ 1 golpetazo / 1 mordisco (1d6 / 1d8); TS G4; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "9vgX58x5uvfnDLbt",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pFEWJMoYa8bOJn5p.9vgX58x5uvfnDLbt"
+  },
+  {
+   "_id": "qb4fYKcIWAUeRjRQ",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pFEWJMoYa8bOJn5p.qb4fYKcIWAUeRjRQ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gorila",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!pFEWJMoYa8bOJn5p"
+}

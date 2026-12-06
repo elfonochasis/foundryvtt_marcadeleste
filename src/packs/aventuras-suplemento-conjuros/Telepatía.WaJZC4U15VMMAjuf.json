@@ -1,0 +1,34 @@
+{
+ "_id": "WaJZC4U15VMMAjuf",
+ "name": "Telepatía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este potente hechizo, el lanzador podrá establecer un vínculo telepático con una criatura dentro del alcance del conjuro mientras duren los efectos del mismo. La criatura con la que desee enlazarse telepáticamente deberá poseer una In teligencia suficiente para que este encantamiento tenga éxito (no menos de 5). Una vez establecido el nexo, ambos indivi duos podrán comunicarse en silencio mentalmente incluso si no comparten la misma lengua. Usos sucesivos del conjuro (el sacerdote podría lanzarlo dos o tres veces consecutivas si dispone de hechizos del mismo nivel libres para utilizar), per mitirían establecer vínculos telepáticos paralelos y simultáneos.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "1 turno/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WaJZC4U15VMMAjuf"
+}

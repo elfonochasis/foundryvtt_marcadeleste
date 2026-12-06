@@ -1,0 +1,107 @@
+{
+ "_id": "wa6B1Rn00nKJ5oHx",
+ "name": "Cobrador",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 1750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los cobradores son constructos mágicos (igual que los gólems) creados por los poderes del Abismo. Aunque su origen se atribuye a Demogorgón, hoy día el secreto de su construcción es conocido por muchos señores demoníacos. Rara vez se les encuentra en el plano material, salvo cuando se hallan realizando una misión para sus amos. Como se puede deducir de su nombre, los cobradores son enviados a capturar, vivos o muertos, a quienes hayan ofendido de algún modo a los poderes del Abismo. La forma más común de un cobrador es la de una araña gigante cuyas patas frontales terminan en cuchillas. Tienen seis ojos: dos son para ver y los otros cuatro tienen poderes terroríficos. Dada su baja inteligencia, los cobradores son incapaces de comunicarse con los moradores del mundo físico. También se los construye con aspecto de escorpión, aunque sus poderes especiales no varían. Una vez que el cobrador tiene a su presa a la vista, es incansable en su persecución. El ataque principal que usa al principio de todo combate son 4 rayos mágicos que proyecta a través de sus ojos. Los efectos de cada rayo son: 1 - Un rayo de fuego, que causa daño equivalente a los puntos de golpe actuales del cobrador. 2 - Un rayo de frío, que causa daño equivalente a los puntos de golpe actuales del cobrador. 3 - Un rayo de relámpago, que causa daño equivalente a los puntos de golpe actuales del cobrador. En estos tres casos, una tirada de salvación exitosa contra aliento reducirá el daño a la mitad. 4 - Un rayo transmutador, que transforma al objetivo en un material inanimado si no se supera una salvación contra petrificación. Tira 1d4: 1-barro, 2-piedra, 3-oro, 4-plomo. Estos ataques mágicos se consideran lanzados por un mago de nivel 10. Hasta dos de estos ojos pueden ser utilizados en un asalto concreto, determinados aleatoriamente (de nuevo tira 1d4). Una vez que se ha utilizado, un ojo concreto necesita seis asaltos para recargarse. Los cobradores pueden atacar con sus cuatro cuchillas simultáneamente, infligiendo un daño considerable. Los rayos oculares no pueden ser empleados mientras ataca con las cuchillas. La táctica favorita del cobrador es emplear los dos primeros asaltos utilizando sus rayos, y entonces pasar al cuerpo a cuerpo con sus cuchillas mientras los rayos se recargan.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 10; MV 18 metros; ATQ 4 cuchillas / 4 rayos mágicos (3d6 cada cuchilla / especial); TS G10; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "iIHpmsDouUoAyqkb",
+   "name": "Cada cuchilla",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada cuchilla</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!wa6B1Rn00nKJ5oHx.iIHpmsDouUoAyqkb"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cobrador",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!wa6B1Rn00nKJ5oHx"
+}

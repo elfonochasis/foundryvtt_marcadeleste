@@ -1,0 +1,30 @@
+{
+ "_id": "sotEIh1LFNaU2x5E",
+ "name": "Cetro de alarma",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este cetro, cuyo cabezal tiene forma de un ojo cerrado, sirve como perfecto guardián. Su magia se activa una vez es clavado en una pared, en el suelo o en cualquier otra superficie sólida. Tras pronunciar la palabra de activación, el ojo se abre y empieza a moverse sin parar. A partir de ese momento y durante las siguientes nueve horas, el cetro “verá” todo lo que sucede a su alrededor en un radio de cincuenta metros. Si detecta algún peligro para el dueño del cetro o sus aliados, lanzará una alarma silenciosa que sonará como una campana en la mente del dueño, despertándolo. Cabe destacar que el cetro solo dará la alarma y que, aunque puede “señalar” con su mirada el lugar en el que percibe la amenaza, no puede hablar sobre ella ni sobre su naturaleza. La visión de este cetro se considera bajo los efectos de un hechizo de Visión verdadera. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 45000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sotEIh1LFNaU2x5E"
+}

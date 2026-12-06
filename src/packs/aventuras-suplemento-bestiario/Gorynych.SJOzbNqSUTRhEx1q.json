@@ -1,0 +1,255 @@
+{
+ "_id": "SJOzbNqSUTRhEx1q",
+ "name": "Gorynych",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 18 metros volando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El gorynych tiene un cuerpo ágil y flexible cubierto de pequeñas escamas azules-verdes, y también tiene alas. Posee 3 cabezas de lobo y multitud de colas, que en su parte inicial son gruesas, pero que se dividen hasta formar 12 colas finas con forma de látigo. No está demasiado versado en el habla en general, y no tiene idioma propio. Si existe alguna raza dominante en la región cercana a su guarida, tendrá un conocimiento muy básico de la lengua de dicha raza, pero hasta ahí llega. Si su guarida está en una zona deshabitada, no conocerá ninguna lengua, al no haber criaturas con las que conversar (y no habla consigo mismo). Aunque el gorynych no tiene arma de aliento, es un combatiente diestro. Primero intenta enmarañar a sus oponentes con sus colas, cada una de ellas haciendo un ataque separado. Entonces utiliza sus dos garras y tres ataques de mordisco sobre los oponentes atrapados. Las colas no causan daño, pero por cada cola que sujeta a una víctima de tamaño humano (las criaturas más pequeñas suelen ser ignoradas), obtiene un bonificador de +1 acumulativo al ataque contra ella. De esta forma, si enmaraña con dos de sus colas a un personaje, el gorynych puede atacar con un bono de +2 durante ese asalto, y si el personaje fracasa a la hora de eliminar las colas o escaparse de ellas, puede atacarle con más colas en el siguiente asalto con un bono de +2. Cada cola aguanta 2d6 de daño antes de ser seccionada y estos puntos de vida no se sustraen del total del monstruo; incluso si se le deja sin colas este monstruo continuará luchando si la victoria parece cercana. Cuando una víctima es apresada por primera vez, existe un 10% de probabilidad de que sea en una posición en la que no pueda atacar al gorynych (25% en las raras ocasiones en que ataca a una criatura más pequeña que un humano). También puede desgarrar a un oponente por la mitad, para ello debe impactar con al menos 2 mordiscos contra el mismo oponente en un solo asalto. Si lo consigue, inflige 2d6 puntos de daño adicionales. Tras ejecutar esta maniobra suelta a la presa, por lo que si quiere repetirla tendrá que volver a impactar de nuevo. Dado que tiene 6 orejas con la agudeza de sentidos de un dragón, es muy difícil sorprenderlo, incluso si está durmiendo; por ello recibe un bonificador de +2 a todas las tiradas de sorpresa. Como tiene más de una cabeza no puede ser atacado por la espalda, ya que siempre está mirando en todas direcciones.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 9; MV 9 metros, 18 metros volando; ATQ 2 garras / 3 mordiscos (1d8 / 1d8 / 1d12 / 1d12 / 1d12); TS G9; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "yVg40pnodFOeVWmD",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SJOzbNqSUTRhEx1q.yVg40pnodFOeVWmD"
+  },
+  {
+   "_id": "uoo0s63bTJY4SIYk",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SJOzbNqSUTRhEx1q.uoo0s63bTJY4SIYk"
+  },
+  {
+   "_id": "cOgRsS3BZNChhxDj",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SJOzbNqSUTRhEx1q.cOgRsS3BZNChhxDj"
+  },
+  {
+   "_id": "Vojjkyb6MhFkdPmh",
+   "name": "Ataque 4",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SJOzbNqSUTRhEx1q.Vojjkyb6MhFkdPmh"
+  },
+  {
+   "_id": "Q34Bjk5sDzMFwenn",
+   "name": "Ataque 5",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 5</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SJOzbNqSUTRhEx1q.Q34Bjk5sDzMFwenn"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gorynych",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!SJOzbNqSUTRhEx1q"
+}

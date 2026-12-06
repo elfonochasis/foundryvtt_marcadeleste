@@ -1,0 +1,34 @@
+{
+ "_id": "P0DQShWVIxdScUJE",
+ "name": "Aceite conservante de Buku",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los chamanes del Barambali crearon esta sustancia muchos siglos atrás con la idea de proteger sus armas de hierro de la humedad de la jungla. Basta embadurnar un objeto con este aceite para que conserve todas sus características, pues hará que permanezca impasible ante el paso del tiempo y el envejecimiento por causas naturales o inducidas mágicamente. Así pues, el cuero se mantendrá flexible, el hierro libre de óxido, la madera no se pudrirá y la piedra no se desmenuzará para convertirse en arena. Este aceite puede conservar un objeto durante cientos de años y es muy común encontrar tesoros ocultos de tiempos remotos en los cuales no pocos de sus objetos han sido conservados empleando alguna variante de este aceite extraordinario. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!P0DQShWVIxdScUJE"
+}

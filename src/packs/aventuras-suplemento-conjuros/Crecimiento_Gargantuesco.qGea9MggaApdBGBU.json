@@ -1,0 +1,34 @@
+{
+ "_id": "qGea9MggaApdBGBU",
+ "name": "Crecimiento Gargantuesco",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el mago lanza este encantamiento sobre sí mismo o una criatura tocada, crecerá de manera exponencial para con vertirse en un gigante terrible de poder colosal. Nada más co menzar a surtir efecto el sortilegio, la criatura afectada deberá realizar una tirada de salvación contra conjuros o perderá de manera permanente un punto de Constitución (recuperable con un conjuro de Restablecimiento o Deseo). A la par co menzará a crecer hasta una altura de 1 metro por nivel del lan zador, y del mismo modo la fuerza se incrementará, ganando un punto de Fuerza adicional por cada tres niveles que posea el mago que invocó este sortilegio (hasta un máximo de 25, añadiendo un +1 a las tiradas de ataque y daño por cada nivel de Fuerza superior a 18). También la armadura del gigante mejorará, hasta ganar un bonificador +4. Los puntos de gol pe se mantendrán intactos, así como la velocidad, aunque el gigante solo se podrá mover lentamente debido a su tamaño y peso desmesurados. Solo los ropajes del individuo afectado por el conjuro aumentarán a la par que su talla, incluyendo la armadura, pero no así los demás objetos, como armas y escu dos, equipo, etc. Un mago afectado por este conjuro no po drá lanzar más hechizos mientras permanezca en este estado. El conjuro es reversible, pudiendo reducir el tamaño del in dividuo hasta 15 centímetros por nivel del lanzador. En este caso el individuo podrá lanzar hechizos, pero los efectos del conjuro estarán limitados al tamaño actual del sujeto, siendo en muchos casos irrelevantes dadas las circunstancias, siem pre a discreción del Narrador, que dará respuesta a las mu chas variantes que pueden acontecer. También el equipo se verá reducido en tamaño, así como sus armas e impedimenta, que podrá emplear normalmente.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "2-8 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!qGea9MggaApdBGBU"
+}

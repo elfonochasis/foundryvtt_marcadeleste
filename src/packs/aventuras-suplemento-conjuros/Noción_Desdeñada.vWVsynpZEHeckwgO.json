@@ -1,0 +1,34 @@
+{
+ "_id": "vWVsynpZEHeckwgO",
+ "name": "Noción Desdeñada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Un clérigo podrá realizar una ofrenda a su deidad patrona (generalmente algunas monedas de oro o cualquier otro ob jeto de valor apropiado) para que esta le asista a la hora de resolver sus problemas, le ofrezca un indicio o pista de cómo proceder en una acción complicada, o bien un recordatorio de algo que pudiera haber pasado por alto o desdeñado y que resulta de alguna utilidad para solucionar las cuitas del sacerdote. La ayuda divina llegará a modo de consejo, aunque puede presentarse de manera críptica o como un destello de intuición a discreción del Narrador.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Lanzador",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vWVsynpZEHeckwgO"
+}

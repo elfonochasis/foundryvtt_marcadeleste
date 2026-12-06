@@ -1,0 +1,34 @@
+{
+ "_id": "BpimOavCajOlP7Lq",
+ "name": "Sin Descanso",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Un druida puede lanzarse este conjuro sobre sí mismo ex clusivamente. Mientras dure el encantamiento, el druida no precisará descansar, manteniéndose activo y fuerte, lleno de energía e inasequible al desaliento, y recuperará sus conjuros a la mañana siguiente como de costumbre.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "1 día/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BpimOavCajOlP7Lq"
+}

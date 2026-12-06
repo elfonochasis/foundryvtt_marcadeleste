@@ -1,0 +1,107 @@
+{
+ "_id": "oEz6YCLuyCsLl5th",
+ "name": "Oni",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 1500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los extranjeros que viajan por Endo suelen sorprenderse al descubrir que, de la ciudad más populosa a la aldea más humilde, todos los asentamientos del país tienen en sus accesos principales una gran roca con la siguiente inscripción: “¡Oni wa soto! ¡Fuku wa uchi!” (¡Marchen los espíritus malignos! ¡Entre la buena suerte!); su función es evitar que ningún Ojo 1 Hechizar persona (alcance 40 metros) Ojo 2 Hechizar monstruo (alcance 40 metros) Ojo 3 Dormir (alcance 80 metros) Ojo 4 Telequinesis (alcance 40 metros) Ojo 5 De la Carne a la Piedra (alcance 40 metros) Ojo 6 Desintegrar (alcance 20 metros) Ojo 7 Causar Miedo (alcance 40 metros) Ojo 8 Maldición (alcance 80 metros) Ojo 9 Causar Heridas Graves (alcance 20 metros) Ojo 10 Conjuro de Muerte (alcance 80 metros) Oni (demonio o espíritu maligno) entre a la ciudad. Estas criaturas son poderosos habitantes de otros planos que logran penetrar (no se sabe si voluntariamente o por accidente) en nuestra realidad. Una vez aquí, dedican todos sus esfuerzos a hacerse con el control de alguna aldea o incluso de una pequeña ciudad, rigiendo con puño de hierro sobre el destino de sus habitantes, en ocasiones ayudado por una legión de criaturas Bakemono. De apariencia humanoide, el Oni común se caracteriza por medir entre dos y tres metros, mostrar garras en lugar de manos y pies, y poseer un rostro levemente humano de enormes colmillos en la boca y dos grandes cuernos coronando su frente. No obstante, se habla de criaturas mucho más horribles, de mayor tamaño, con tres ojos e incluso varios brazos. Un Oni puede usar los siguientes hechizos: polimorfar (conjuro de nivel 4) tres veces al día, volar (conjuro de nivel 4) tres veces al día, invisibilidad (conjuro de nivel 2) dos veces al día y detectar magia (conjuro de nivel 1) cuan cuantas veces desee. Además, el Oni es capaz de lanzar una vez por combate su espeluznante carcajada, obligando a quien no supere una tirada de salvación contra sortilegios a soltar cualquier arma que sostenga y salir huyendo. Oso Todo aventurero debería ser consciente que los osos pueden llegar a ser poderosos rivales si uno se enfrenta a ellos. Son animales de una fuerza admirable capaces de tumbar de un golpe al guerrero más curtido. Si un oso logra alcanzar a su víctima con sus dos zarpas, se considera que el oso abraza a su enemigo y le causará 2d8 puntos de daño adicionales en el mismo asalto.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> Tesoro: 3.000 mo Alineamiento: Caótico</p><p><b>Ficha:</b> CA 4; DG 8; MV 9; ATQ 1 espada larga o 2 garras (1d8+2 o 1D4+2 cada garra); TS G8; ML 11.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "cbphcUa3kYI4OyBj",
+   "name": "O 1D4+2 cada garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>O 1D4+2 cada garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!oEz6YCLuyCsLl5th.cbphcUa3kYI4OyBj"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Oni",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!oEz6YCLuyCsLl5th"
+}

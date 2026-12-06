@@ -169,6 +169,20 @@ Todo el contenido se genera a partir de los manuales; cada juego solo ve los suy
 | Objetos mágicos (Estelar: alienígenas) | 81 | 80 | 96 |
 | Tablas aleatorias | 28 | 33 | 6 |
 
+### Suplementos de Aventuras en la Marca del Este
+Los suplementos oficiales tienen sus propios compendios, con el prefijo «Suplemento» y agrupados en la carpeta de Aventuras. Cada tipo de contenido está en un único compendio (todos los conjuros nuevos juntos, todas las criaturas nuevas juntos…), y solo contienen lo que **no** está ya en los compendios base.
+
+| Compendio | Elementos | Procedencia |
+|---|---|---|
+| Suplemento: Conjuros | 132 | Tomo de magia, La ciudad de Xorandor y los conjuros del Compendio de reglas ausentes del manual base |
+| Suplemento: Clases | 6 | Samurái, Ninja y Místico (monje) del Compendio de reglas; Místico psiónico (Manual de psiónica); Dracónido y Tiefling (Bestiario) |
+| Suplemento: Bestiario | 197 | Bestiario (BS1), La ciudad de Xorandor y el bestiario ampliado del Compendio de reglas |
+| Suplemento: Armas / Armaduras / Equipo | 35 / 4 / 16 | Armas no usuales y orientales, equipo ninja y tienda de Xorandor |
+| Suplemento: Objetos mágicos | 38 | Tomo de magia y La ciudad de Xorandor |
+| Suplemento: Tablas aleatorias | 11 | Las 11 tablas de «Vestir el megadungeon» (sonidos, olores, objetos, tesoros, trampas…) |
+
+Notas: el ninja y el tiefling no traen tabla de PX propia en el texto y usan la del ladrón; el místico (monje) usa las salvaciones del guerrero; el dracónido usa los PX de la tabla del guerrero (el suplemento no los imprime). Los poderes psiónicos del Manual de psiónica, las personalidades de Xorandor, las reglas de ALMDE y la Guía de Marjalnegro (solo ambientación) todavía no están como compendio.
+
 Las tablas incluyen objetos mágicos aleatorios (que enlazan con el compendio), gemas, joyas y objetos de arte, reacción de los monstruos, perder la dirección según el terreno, viento en el mar, maldiciones, dinero inicial y composición del tesoro (Crónicas) y las de conjuros descritas arriba. Las de Estelar son las descritas en su sección.
 
 ## Ajustes
@@ -210,5 +224,6 @@ Revisados los manuales, no existe regla para: conjuros a nivel superior, conjuro
 - Los iconos de interfaz se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/icons>` y `tools/icon_map.py`.
 
 ## Créditos
+- Suplementos oficiales de Aventuras en la Marca del Este: Tomo de magia, Manual de psiónica, Bestiario, La ciudad de Xorandor, Vestir el megadungeon y Compendio de reglas.
 - Basado en **Aventuras en la Marca del Este** (Caja Roja) y **Crónicas de la Marca**. Proyecto de aficionados, sin ánimo de lucro; no incluye los manuales.
 - Iconos de [game-icons.net](https://game-icons.net) (licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); autores en `icons/gi/CREDITS.md`).

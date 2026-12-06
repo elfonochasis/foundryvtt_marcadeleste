@@ -1,0 +1,34 @@
+{
+ "_id": "9Jt5Rtq1xJVArxEq",
+ "name": "Corrupción",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Si la víctima de este encantamiento falla la tirada de salvación contra conjuros, se verá invadida por una sensación de aba timiento mental, avaricia y codicia, que corromperá su moral y ética, y la convertirá en un ser despreciable y mezquino, dispuesto a tornarse en un servidor del mal, hambriento de poderes oscuros. Una vez pasados estos primeros efectos, la víctima deberá realizar una nueva tirada de salvación contra conjuros. Si falla, se sentirá atraída por la personalidad del conjurador, mostrándose propensa a servirle, ayudarle en sus propósitos o facilitarle su tarea. Este sortilegio es propio de nigromantes o magos malignos. No debería ser empleado por un mago de alineamiento bueno y en ningún caso por un elfo (aunque sí por un elfo oscuro).</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "2 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9Jt5Rtq1xJVArxEq"
+}

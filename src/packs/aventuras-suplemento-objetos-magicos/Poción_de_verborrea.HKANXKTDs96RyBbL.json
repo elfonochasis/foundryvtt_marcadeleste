@@ -1,0 +1,34 @@
+{
+ "_id": "HKANXKTDs96RyBbL",
+ "name": "Poción de verborrea",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Creada originalmente por los Trepanadores para sus sesiones de interrogatorio, esta poción fuerza al que la ingiere a hablar sin parar durante la siguiente hora y a hacerlo diciendo siempre la verdad. Durante este tiempo, sin embargo, la mente del afectado se desordena, haciendo que este hable de cualquier cosa, sin tener control sobre el tema, ni él ni sus interrogadores. En términos de juego, y solo si quieres reducir el efecto directo de la poción para hacerlo más flexible, aconsejamos asignar un valor porcentual al tema del que los interrogadores del sujeto quieren que hable y lanzar 1d100 para saber si el desdichado hablará sobre lo requerido o de otra cosa. Ejemplo: Un Del-Mith usa esta pócima para interrogar a un plebeyo sobre las posiciones defensivas de la casa a la que sirve. El máster asigna un 5% a la posibilidad de que, entre todos los temas de conversación, el plebeyo elija hablar de ese. Luego, el propio máster lanza 1d00. Si el resultado es 5 o menos, el afectado habla justo del alijo; si no, será de cualquier otra cosa. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 250,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HKANXKTDs96RyBbL"
+}

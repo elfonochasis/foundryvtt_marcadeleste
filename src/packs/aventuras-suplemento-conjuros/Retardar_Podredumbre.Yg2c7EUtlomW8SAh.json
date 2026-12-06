@@ -1,0 +1,34 @@
+{
+ "_id": "Yg2c7EUtlomW8SAh",
+ "name": "Retardar Podredumbre",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Por medio de este conjuro, un sacerdote es capaz de dilatar en el tiempo el proceso natural de putrefacción de alimentos de todo tipo (verduras, fruta, carne, cereales, legumbres, vino, bebidas, etc.). El lanzador podrá encantar así hasta 3 metros cúbicos de materia por nivel. La comida y bebida afectada por este encantamiento conservará todas sus propiedades natura les y nutritivas, así como su sabor.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 semana/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Yg2c7EUtlomW8SAh"
+}

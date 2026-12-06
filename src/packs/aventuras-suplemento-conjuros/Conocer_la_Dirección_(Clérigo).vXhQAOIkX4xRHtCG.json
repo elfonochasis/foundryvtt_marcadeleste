@@ -1,0 +1,34 @@
+{
+ "_id": "vXhQAOIkX4xRHtCG",
+ "name": "Conocer la Dirección (Clérigo)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo genera una brújula mental en su receptor que le hace saber dónde se encuentra en relación con cualquier localización que conozca. No solo indica donde están los puntos cardinales habituales, sino también la profundidad, cercanía o lejanía con respecto a las localizaciones, funcionando como un sonar continuo. Cabe destacar que esta brújula no indica cómo llegar a dichos lugares ni cómo hacerlo a localizaciones desconocidas.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 hora/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vXhQAOIkX4xRHtCG"
+}

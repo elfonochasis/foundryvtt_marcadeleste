@@ -1,0 +1,107 @@
+{
+ "_id": "aiehsjERwPOPmrJE",
+ "name": "Oscuridad viviente",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 81,
+   "max": 81
+  },
+  "ac": {
+   "value": 1,
+   "alt": "18"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 2000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las oscuridades vivientes son unas criaturas de difícil clasificación. Algunos piensan que son en realidad alguna clase de muerto viviente, no muy distinto a una sombra; y es cierto que tienen la capacidad de absorber la fuerza vital de una forma muy similar. Otros piensan que se trata de alguna clase de demonio, quizás sirvientes de Penumbra, e incluso algunos sabios mantienen que son una versión de infiltración de los shoggoths (seres arcaicos); y es cierto que pueden parecer criaturas sin una forma concreta, y son capaces de cambiar de tamaño, aunque no pueden emitir pseudópodos y su forma es mucho más definida de lo que se cree. Por último, hay quien piensa que se trata de una especie de ser artificial creado con tecnología tan avanzada que es indistinguible de la magia (tal vez obra de los rastilones); y es cierto que todos los intentos de adivinación lanzados sobre ellos muestran la misma imagen: una amplia sala con extraños aparatos llenos de luces que parpadean, y en medio de la sala una especie de silla de tamaño humanoide con un extraño casco que parece flotar sobre la silla. En realidad, las oscuridades vivientes son una creación de los mi-go, que idearon una manera de extraer todos los impulsos negativos de los espíritus. Cientos de criaturas fueron sometidas a este procedimiento, extrayendo la maldad que había en su interior y acumulándola en un lugar teóricamente seguro. Este resultó no ser tan seguro como pensaban sus creadores y la maldad acumulada en su interior se liberó, destruyendo todo a su paso, y liberando a estas criaturas por todo el universo conocido. Las oscuridades vivientes son capaces de crear una copia de sí mismas durante breves instantes, y más de un incauto que se creía preparado para enfrentarse con una oscuridad viviente ha caído al darse cuenta de que arrostrar a una siempre es enfrentarse a dos. Este monstruo puede usarse como un sirviente Penumbra, según necesites en tu campaña. Cada oscuridad viviente es una entidad de maldad hecha de sombra sólida. Existe para consumir vida, pero no son entidades que estén dominadas por hambre continua ni nada similar. Son capaces de viajar por el vacío estelar, así que se han desplazado a muchos planetas y más de uno ha sido consumido ya por ellas. El toque de una oscuridad viviente es terrible, ya que consume la esencia vital de su víctima, restando 2d6 puntos de vida, 2d6 años de vida y 1d6 de puntos de características aleatorias o a discreción del narrador. Estos monstruos, por si fuera poco, son muy resistentes a la magia, e ignoran un 25% de todo golpe físico dirigido hacia ellas.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 1 (armadura preternatural); DG 10d8 (81 pg); MV 9 metros; ATQ 1 golpetazo o arma (Golpetazo 3d6 más daño especial); TS Guerrero nivel 10; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "HVXSKlDHdt6HFYkr",
+   "name": "Golpetazo más daño especial",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo más daño especial</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!aiehsjERwPOPmrJE.HVXSKlDHdt6HFYkr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Oscuridad viviente",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!aiehsjERwPOPmrJE"
+}

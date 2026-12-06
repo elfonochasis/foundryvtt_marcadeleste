@@ -1,0 +1,144 @@
+{
+ "_id": "cTjsnFSxrfR0Blp9",
+ "name": "Chillador",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 15 metros trepando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 1750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Un chillador es una criatura grotesca con cara de cerdo y la piel cubierta de una fina capa de pelo color verde-marrón. Tiene dos patas y tres brazos, uno de los cuales surge de su espalda y es algo más largo que los demás. Todas sus extremidades terminan en garras. Además del estridente grito que le da su nombre, los chilladores tienen la capacidad de emitir una gran variedad de sonidos, imitando perfectamente los sonidos de animales heridos y de humanos o semihumanos, como gritos de terror o el llanto de un bebé. Dadas sus tácticas, estos seres habitan solo en zonas boscosas donde los árboles estén lo suficientemente cerca para permitirles maniobrar entre las ramas con facilidad. Hacen sus nidos en lo alto de los árboles empleando ramas y hojas. No les interesa el tesoro, pero el suelo bajo sus nidos suele estar cubierto con las pertenencias de sus víctimas. Los chilladores jóvenes pueden ser entrenados como guardianes si se les cuida desde pequeños. Un chillador sin entrenamiento vale unas 3.000 monedas de oro, uno entrenado puede llegar a valer hasta 10.000. Los que estén entrenados pueden aprender diversas órdenes y son muy leales. Estos monstruos son astutos y prefieren utilizar sus voces para atraer a sus presas hacia emboscadas. Su coloración hace difícil verlos entre las copas de los árboles, por lo que sus oponentes sufren un -2 a las tiradas de sorpresa. Contra aventureros sorprendidos obtiene un +2 al ataque y daño. Una vez que la víctima está a su alcance, la criatura puede abalanzarse sobre ella o arrastrarla a lo alto del árbol. La caída sobre la víctima requiere una tirada de ataque e inflige 5d4 puntos de daño. Cuando se encuentra en el suelo o usa sus patas traseras para colgarse de un árbol, este ser ataca con sus dientes y sus tres brazos. Si el tercer brazo impacta, el chillador agarra a la presa y la levanta en el aire. Si usa el brazo de la espalda para colgarse del árbol, prefiere atacar con su mordisco y los dos brazos delanteros. Si impacta con ambos brazos, abraza a su presa, y procede a morderla y golpearla con las patas traseras. El abrazo inflige 2d4 puntos de daño cada asalto que se mantenga. Una víctima agarrada o abrazada pierde el bonificador de Destreza a la CA, sufre un penalizador de -2 a las tiradas de ataque (salvo que ya portase un arma pequeña) y requiere una tirada de salvación contra parálisis para soltarse. El chillador es fuerte, pudiendo cargar hasta 250 kilos. Una vez que ha capturado a una víctima, suele trepar hasta lo alto de los árboles para después lanzarla al vacío. A la hora de elegir una presa para ejecutar este movimiento, dará preferencia a aquellos que le hayan hecho daño. Si su víctima consigue evadirse de su ataque inicial, el chillador se mantendrá en los árboles y la perseguirá con tenacidad. Sus cinco miembros le permiten trepar con gran rapidez a través del follaje. Estas criaturas pueden saltar hasta 9 metros en horizontal y 4’5 metros en vertical. Abandonará la persecución si se enfrenta a muchos enemigos o si estos son mucho más grandes que el propio chillador.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 10; MV 9 metros, 15 metros trepando; ATQ 1 mordisco / 3 garras (1d6 + 6 / 1d4 + 1 cada garra); TS EN10; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "bahhBpsOVnD04Ohj",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!cTjsnFSxrfR0Blp9.bahhBpsOVnD04Ohj"
+  },
+  {
+   "_id": "IQXZHSPWW7h85TDy",
+   "name": "Cada garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!cTjsnFSxrfR0Blp9.IQXZHSPWW7h85TDy"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Chillador",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!cTjsnFSxrfR0Blp9"
+}

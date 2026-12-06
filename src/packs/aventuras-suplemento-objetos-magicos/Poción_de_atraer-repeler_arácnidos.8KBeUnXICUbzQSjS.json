@@ -1,0 +1,34 @@
+{
+ "_id": "8KBeUnXICUbzQSjS",
+ "name": "Poción de atraer/repeler arácnidos",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>En el momento de comprar esta poción, debe elegirse con qué tipo de efecto se desea adquirir: si el de atraer a las criaturas o el de repelerlas. Cuando se abre, surge de la misma una vaharada de perfume y almizcle que atraerá o repelerá a los arácnidos que la sientan. La velocidad de expansión de dicha vaharada es de dos metros por segundo hasta un máximo de doscientos metros. El efecto sobre los animales que sean atraídos por la misma será el de un frenesí de gran violencia, un ansia de sangre irreprimible que les hará atacar a todo aquel que se halle en su camino hasta alcanzar el origen del olor (ya sea la propia botella, el pobre diablo que haya ingerido la sustancia o la criatura a la que hayan rociado con ella), momento en que lo destruirán con cualquier medio que tengan a su alcance. El efecto contrario generará en las criaturas un estado de pavor y pánico de gran fuerza que las hará huir lo más rápido posible. Esta sustancia (en su vertiente de atraer arácnidos) es utilizada como método de ejecución especialmente cruel por parte de algunas organizaciones xorandyri, como los Del-Mith, que hacen uso de ella para eliminar a los agentes que los han traicionado, o los asesinos de la Guardia Sombría, que lo emplean para matar a aquellos que intentan socavar los objetivos del príncipe Xorandar. La otra vertiente de esta poción es usada por aquellos que desean enfrentarse a los especímenes más peligrosos de las arañas que pueblan el Reino Subterráneo, o bien para capturarlas (forzándolas a huir hacia sus trampas) para luego venderlas o utilizarlas como mascotas. Unos aventureros especialmente avispados también pueden emplearla para rechazar a las arañas invocadas o a los compañeros animales de sus enemigos. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 500,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8KBeUnXICUbzQSjS"
+}

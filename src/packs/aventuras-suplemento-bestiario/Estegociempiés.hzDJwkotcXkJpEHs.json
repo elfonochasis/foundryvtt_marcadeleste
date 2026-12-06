@@ -1,0 +1,181 @@
+{
+ "_id": "hzDJwkotcXkJpEHs",
+ "name": "Estegociempiés",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/centipede.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Esta criatura se asemeja a un ciempiés gigante cubierto por placas quitinosas de hueso endurecido que recorren todo su cuerpo. Su parte trasera acaba en un gran aguijón, como el de un escorpión. Un estegociempiés típico mide 5’5 metros de largo. Su coloración varía entre el marrón y el verde, y se les puede encontrar en cualquier tipo de terreno. Se rumorea que los estegociempiés vienen de otra dimensión o plano, aunque hasta ahora no se ha encontrado ninguna evidencia que dé apoyo a esta teoría. Sea cual sea su origen, son temidos por los aventureros y otros moradores de dungeons por su mordisco y aguijonazo, ambos venenosos. El estegociempiés alza las placas de su lomo de forma instintiva cuando entra en combate. Su táctica es simple: morder y aguijonear a sus enemigos hasta la muerte. Las víctimas golpeadas por su mordisco o aguijón deben superar una salvación contra veneno o perecer. Las placas del estegociempiés le protegen de los ataques. Los personajes que ataquen su cabeza recibirán un ataque de cornada, que si impacta causará 2d8 puntos de daño. Nótese que hasta tres atacantes pueden ser objetivo de este ataque debido a los rápidos movimientos defensivos del estegociempiés.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 9; MV 15 metros; ATQ 1 mordisco / 1 aguijonazo / 1 cornada (Especial) (2d4 / 1d10+2 / 2d8); TS G4; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "3prk55asYx2hKQLY",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hzDJwkotcXkJpEHs.3prk55asYx2hKQLY"
+  },
+  {
+   "_id": "eGcreMJZ9zLcggUI",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hzDJwkotcXkJpEHs.eGcreMJZ9zLcggUI"
+  },
+  {
+   "_id": "aiy4URMbi7NiBLds",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hzDJwkotcXkJpEHs.aiy4URMbi7NiBLds"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Estegociempiés",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!hzDJwkotcXkJpEHs"
+}

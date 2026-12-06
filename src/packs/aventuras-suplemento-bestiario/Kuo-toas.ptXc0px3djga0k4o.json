@@ -1,0 +1,107 @@
+{
+ "_id": "ptXc0px3djga0k4o",
+ "name": "Kuo-toas",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros en tierra/20 metros en el agua",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "250 mo",
+  "alignment": "neutral",
+  "xp": 100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los kuo-toas son unas estúpidas y agresivas criaturas anfibias con cuerpo humanoide y cabeza de pez que tienen una curiosa capacidad: poseen unos poderes psiónicos latentes que les permiten hacer realidad aquello que desean con gran fervor. Esta extraordinaria habilidad se debe a que los kuo-toas llevan siglos buscando a los Durmientes en las zonas más profundas de los océanos y en la espectra profunda y esto les ha hecho impregnarse de las ondas psiónicas que estas deidades emiten al soñar. En términos de juego, un kuo-toa tiene la cualidad excepcional de lanzar Deseo limitado una vez al día, con una probabilidad de fallo del 50%. El máster deberá tener en cuenta, no obstante, que las mentes de estas criaturas son simples, con lo que el deseo que pidan no debería ser de una naturaleza muy desarrollada. Mantos</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 3+1; MV 10 metros en tierra/20 metros en el agua; ATQ 1 (1d6+1); TS G3; ML 7.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "QHkZAKYcltuh5CfF",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ptXc0px3djga0k4o.QHkZAKYcltuh5CfF"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Kuo-toas",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ptXc0px3djga0k4o"
+}

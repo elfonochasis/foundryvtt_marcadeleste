@@ -1,0 +1,34 @@
+{
+ "_id": "HoOByL22VuPofcnp",
+ "name": "Rabia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta oración insufla al creyente un furor asesino que lo convierte en un peligroso combatiente cuerpo a cuerpo. El sacerdote tendrá un +2 en las tiradas de ataque y daño y +5 PG y +2 en sus tiradas de salvación contra conjuros y efectos enajenadores basados en miedo. Sin embargo, sufrirá un penalizador de +2 a su CA y no podrá lanzar ningún hechizo ni realizar ninguna otra acción que no sea atacar al enemigo.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "1 asalto/nivel (hasta un máximo de diez asaltos)",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HoOByL22VuPofcnp"
+}

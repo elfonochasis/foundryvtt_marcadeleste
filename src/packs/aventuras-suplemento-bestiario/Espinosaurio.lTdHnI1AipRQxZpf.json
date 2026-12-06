@@ -1,0 +1,107 @@
+{
+ "_id": "lTdHnI1AipRQxZpf",
+ "name": "Espinosaurio",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 25,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 112,
+   "max": 112
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 45,
+  "movementText": "45",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 3000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El espinosaurio es, quizás, el más grande dinosaurio carnívoro existente en estas tierras, superando al enorme tiranosaurio. Sin lugar a dudas, es el rey de las junglas y ciénagas de Ziyarid, y todos se ocultan a su paso, pues es una bestia sin par cuyo rugido lleva el terror al corazón de los seres vivos.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> TS: Como un guerrero de nivel 12 Moral: 12 Alineamiento: Neutral</p><p><b>Ficha:</b> CA 3; DG 25; MV 45; ATQ 1 (Mordisco 3d12+5 / engulle con un crítico natural); TS ; ML .</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "eWTo9SfCEx2s5KWi",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d12+5",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lTdHnI1AipRQxZpf.eWTo9SfCEx2s5KWi"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Espinosaurio",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lTdHnI1AipRQxZpf"
+}

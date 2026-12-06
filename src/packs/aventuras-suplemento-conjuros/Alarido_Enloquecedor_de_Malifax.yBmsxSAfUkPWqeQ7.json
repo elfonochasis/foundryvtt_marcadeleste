@@ -1,0 +1,34 @@
+{
+ "_id": "yBmsxSAfUkPWqeQ7",
+ "name": "Alarido Enloquecedor de Malifax",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>al lanzador Un terrible chillido ensordecedor emana del conjurador enlo queciendo momentáneamente a todas las criaturas presentes en el área afectada. Este conjuro anula todo ataque basado en sonido, incluyendo el terrible y letal lamento de una banshee. El lanzador no podrá realizar otra acción y deberá mantener la boca abierta como si gritara desaforadamente para que el hechizo se mantenga activo. Dentro de la zona afectada, cual quier comunicación es imposible, y todos los presentes dentro del área sufrirán una penalización de -2 a sus tiradas de ataque y tiradas de salvación. Las ondas de sonido arcanas son tan potentes que son capaces de repeler ataques de armas de pro yectil no mágicas, como flechas y virotes. Cualquier criatura que intente aproximarse al lanzador deberá realizar una tirada de salvación contra conjuros. Toda criatura de 2 DG o menos que falle esta tirada quedará sumida en un estado catatónico durante 1d8 horas; si tiene más de 2 DG, pero menos DG que el nivel del lanzador, quedará confusa y aturdida, pudiendo de fenderse, pero no realizar ataques o conjurar.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros de radio, o un cono de 30 metros frente",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yBmsxSAfUkPWqeQ7"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "YDIV2Se2CQoRDDWR",
+ "name": "Intelección Nefanda de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago podrá elegir a una criatura dentro de un alcance máxi mo de 20 metros, lo que le permitirá descubrir y entender sus motivaciones, anhelos y deseos. Tras un tiempo prudencial de estudio del sujeto (varios días), el mago podrá trocar su consciencia, recuerdos y memoria a voluntad, incluso implan tar pensamientos de su propia cosecha y destruir o alterar a su capricho los recuerdos y memoria del sujeto. Este conjuro solo afecta a individuos inteligentes o semi-inteligentes do tados de consciencia, humanoides o semihumanoides. Otros seres inteligentes que no entren en esta clasificación podrán igualmente ser afectados, pero recibirán un bonificador +4 a su correspondiente tirada de salvación contra conjuros. En resumen, este conjuro permite borrar por completo la me moria de un sujeto, sumiéndolo en una amnesia permanente. También se puede implantar un recuerdo falso fabricado a voluntad o eliminar cualquier habilidad que posea, incluyen do habilidades de clase (como las habilidades de un ladrón; o las propias para lanzar conjuros de un mago o un clérigo, que habrá olvidado las complicadas oraciones que debe dirigir a sus dioses para ser gratificado con conjuros divinos; o la habi lidad para combatir de un guerrero o la propia de rastrear del explorador, etc.). Con la pérdida combinada de las habilida des aprendidas y la amnesia inducida, el afectado perderá sus niveles de personaje y se convertirá en un personaje de nivel 1 de la clase que decida escoger. Un uso malvado del conjuro permitiría al conjurador eliminar los recuerdos del individuo afectado e implantar una persona lidad nueva, cambiando incluso el alineamiento del personaje. Eso sí, la lengua común materna no puede ser eliminada. Debido a que estos procesos requieren tiempo, el ritual de lanzamiento de este conjuro es complicado y precisará varios días de estudio del sujeto para llevarlo a cabo. Obviamente, las variantes y complicaciones son muchas, y en ocasiones será necesario el concurso del Narrador para permitir según qué cosas.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "1 criatura",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YDIV2Se2CQoRDDWR"
+}

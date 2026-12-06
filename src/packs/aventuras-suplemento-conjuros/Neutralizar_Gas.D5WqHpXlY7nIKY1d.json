@@ -1,0 +1,34 @@
+{
+ "_id": "D5WqHpXlY7nIKY1d",
+ "name": "Neutralizar Gas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjuro de neutralizar gas permitirá al lanzador detener y disipar los efectos de cualquier conjuro o efecto natural que provoque la aparición y presencia persistente o dolosa de ga ses nocivos naturales (gases de hongos o plantas, animales, gases venenosos, ponzoñosos o enfermizos de charcas o pan tanos, lugares con materia en putrefacción, ataques de arma de aliento, etc.) o de origen arcano (provocado por conjuros como Nube Incendiaria, Nube Aniquiladora, etc.) en un área de 3 metros cúbicos por nivel del lanzador. El aire de la zona purificada gracias a este conjuro será perfectamente respira ble y saludable. Las criaturas gaseosas o elementales de aire no resultan afec tadas por este conjuro.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "50 metros",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!D5WqHpXlY7nIKY1d"
+}

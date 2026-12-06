@@ -1,0 +1,144 @@
+{
+ "_id": "6fS7Izo9l5RKdVOa",
+ "name": "Roc",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 18,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 81,
+   "max": 81
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 11,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros, 30 metros volando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 2125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los rocs son enormes aves de presa que moran en regiones montañosas cálidas y son conocidos por atrapar grandes animales (ganado, caballos, elefantes) para comérselos. Parecen grandes águilas, con un plumaje color marrón oscuro/dorado de la cabeza a la cola. En raras ocasiones se han visto ejemplares rojos, blancos o negros, estos avistamientos se consideran un mal presagio. Miden 18 metros del pico a la cola, con una envergadura de 36 metros. En combate esta criatura se lanza en picado sobre su presa, la aferra fuertemente con sus garras para después alzar el vuelo, transportándola hasta su nido. La mayoría de las veces (95%) solamente se lleva a su presa si consigue impactar con ambas garras. Si solo golpea con una, suelta a la presa y se prepara para hacer un nuevo picado. Cuando la presa ha sido asegurada, el roc vuela hasta su nido. Si la criatura se resiste, la golpea con su pico hasta que deja de moverse. Si esta criatura consigue capturar a un humano/humanoide/semihumano, hay un 65% de posibilidades de que el agarre impida a la víctima atacar al roc usando armas o conjuros. Este monstruo soltará a su presa si sufre daño equivalente a 1/4 de sus puntos de golpe, y puede coger a dos objetivos si estos se encuentran a 3 metros el uno del otro. Normalmente el roc vuela a una altura de 90 metros sobre el suelo, buscando presas con su agudo sentido de la vista. Cuando encuentra una adecuada, se lanza en picado silenciosamente. El sigilo de este primer ataque impone un penalizador de -5 a las tiradas de sorpresa de los oponentes. Su nido está compuesto de ramas y troncos. Los nidos suelen estar muy separados uno de otro, ya que no habría suficientes presas para satisfacer su apetito. Hay un 15% de posibilidades de encontrar huevos (1d4+1) en el nido. Cada huevo se puede vender por 2d6+100 monedas de oro a comerciantes especializados en artículos exóticos. Como es de esperar, los rocs defenderán sus huevos hasta la muerte, ganando un bonificador de +1 a las tiradas de ataque. Sus plumas se emplean en la manufactura de objetos mágicos relacionados con el vuelo, como las típicas escobas voladoras. En ocasiones son criados como monturas por comunidades de gigantes de las nubes o de la tormenta. Los gigantes de alineamiento legal no permiten a sus rocs que ataquen zonas civilizadas.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 18; MV 3 metros, 30 metros volando; ATQ 2 garras o 1 mordisco (3d6 / 3d6 o 4d6); TS G9; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Y3Y8z7Ir3PsozhMK",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!6fS7Izo9l5RKdVOa.Y3Y8z7Ir3PsozhMK"
+  },
+  {
+   "_id": "zn7fCSRB0Vcq6V88",
+   "name": "O",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>O</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!6fS7Izo9l5RKdVOa.zn7fCSRB0Vcq6V88"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Roc",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!6fS7Izo9l5RKdVOa"
+}

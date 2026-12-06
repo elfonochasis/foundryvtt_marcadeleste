@@ -1,0 +1,107 @@
+{
+ "_id": "clkdoYaZ3haF5ZSK",
+ "name": "Escarabajo víbora",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "N/A",
+  "alignment": "Neutral",
+  "xp": 38,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estos escarabajos son algo menores en tamaño que sus parientes, los escarabajos tigre. El caparazón de estos insectos es de color verde amarillento. Los escarabajos víbora pueden escupir veneno a sus víctimas, como una víbora escupidora, con un alcance de tres metros. Este veneno es corrosivo y puede producir quemaduras a su contrincante; si se falla la tirada de salvación de veneno, aparecen llagas pustulosas que penalizan con un -2 las tiradas de ataque de la víctima durante un día, hasta que sea sanado. Un crítico en la tirada de escupir veneno del escarabajo significará que se han alcanzado los ojos con el ataque y la víctima quedará cegada durante 1 día.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 2; MV 40 metros; ATQ 1 mordisco (1d6); TS G1; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "rAHoCwGzknXlRcZb",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!clkdoYaZ3haF5ZSK.rAHoCwGzknXlRcZb"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Escarabajo víbora",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!clkdoYaZ3haF5ZSK"
+}

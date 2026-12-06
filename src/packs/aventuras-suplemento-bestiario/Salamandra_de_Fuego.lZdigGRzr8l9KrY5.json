@@ -1,0 +1,144 @@
+{
+ "_id": "lZdigGRzr8l9KrY5",
+ "name": "Salamandra de Fuego",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Las salamandras de fuego son horrendas criaturas mitad humanas mitad saurios. Estas criaturas suelen vivir en complejos subterráneos, en grandes colonias organizadas. Son muy peligrosas y territoriales, y atacaran a cualquier criatura que ose penetrar sus dominios. Son inmunes a los ataques basados en fuego, además pueden lanzar un chorro de vapor ardiente por sus bocas que causa 3d6 puntos de daño a todo ser inmediatamente delante de la salamandra, hasta 6 metros de distancia.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 2; DG 8; MV 10 metros; ATQ 1 arma o golpetazo / 1 mordisco (1d6 golpetazo o daño del arma / 1d8); TS G8; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "QMXYfJiqrCQIjR89",
+   "name": "Golpetazo o daño del arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo o daño del arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lZdigGRzr8l9KrY5.QMXYfJiqrCQIjR89"
+  },
+  {
+   "_id": "coSlOCegj45pC7Ns",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lZdigGRzr8l9KrY5.coSlOCegj45pC7Ns"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Salamandra de Fuego",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lZdigGRzr8l9KrY5"
+}

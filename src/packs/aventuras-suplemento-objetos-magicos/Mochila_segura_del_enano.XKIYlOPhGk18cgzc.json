@@ -1,0 +1,30 @@
+{
+ "_id": "XKIYlOPhGk18cgzc",
+ "name": "Mochila segura del enano",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta mochila de cuero recio está imbuida por una poderosa magia que afecta a todo objeto que se coloque en su interior, incluyendo aquellos más frágiles como redomas, botellas de vino, viales de cristal, pócimas y libros. Cualquier objeto guardado en la mochila adquirirá una dureza increíble, sus puntos de golpe y resistencia se incrementarán de manera exponencial. La mochila es resistente al frío y al fuego, y totalmente impermeable. Una vez cerrada, solo se puede abrir con una palabra de mando. Por si fuera poco, cualquier objeto colocado en su interior reduce su peso a una tercera parte, así que se puede llegar a transportar en ella hasta cincuenta kilogramos de peso, que quedan en tan solo dieciséis kilos. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XKIYlOPhGk18cgzc"
+}

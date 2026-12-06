@@ -1,0 +1,107 @@
+{
+ "_id": "jgCdDrfmrFSjgaZm",
+ "name": "Gran Djinni",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 15,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 68,
+   "max": 68
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 60 metros volando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "",
+  "alignment": "",
+  "xp": 5000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Al igual que los djinni, los gran djinni son criaturas mágicas que habitan los desiertos y páramos del mundo, provenientes del plano elemental del aire. Aunque son criaturas del caos, por norma general son amistosos y buenos y no atacaran a nadie a no ser que resulten ofendidos. Aparecen como hombres de gran tamaño de piel azulada y tatuada, vestidos con ropajes exóticos de seda bordada en oro y plata. Los gran djinni, al contrario que sus primos los djinni normales, solo pueden ser golpeados por armas +2 o superior. De igual manera, y a voluntad, pueden transformarse en un torbellino de viento cálido del desierto que puede envolver a la víctima y causarle 3d12 puntos de golpe. Además, si la criatura envuelta en el torbellino tiene 5 dados de golpe o menos, debe superar una tirada de salvación contra muerte para no perecer en el acto abrasado y ahogado por la arena caliente. Los gran djinni también son enemigos mortales de los efreeti.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -2; DG 15; MV 10 metros, 60 metros volando; ATQ 2 puñetazos (3d10 por puñetazo); TS EL10; ML 11.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "SEVMPIsTd6czWaD9",
+   "name": "Por puñetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Por puñetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!jgCdDrfmrFSjgaZm.SEVMPIsTd6czWaD9"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gran Djinni",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!jgCdDrfmrFSjgaZm"
+}

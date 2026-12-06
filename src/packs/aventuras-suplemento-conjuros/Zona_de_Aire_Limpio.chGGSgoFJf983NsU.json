@@ -1,0 +1,34 @@
+{
+ "_id": "chGGSgoFJf983NsU",
+ "name": "Zona de Aire Limpio",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta oración limpia el aire de la zona afectada: elimina de la misma vapores perjudiciales, tanto naturales como mágicos, y la hace respirable.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Esfera con un diámetro de 12 metros",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!chGGSgoFJf983NsU"
+}

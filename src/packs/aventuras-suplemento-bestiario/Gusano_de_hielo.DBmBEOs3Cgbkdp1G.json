@@ -1,0 +1,107 @@
+{
+ "_id": "DBmBEOs3Cgbkdp1G",
+ "name": "Gusano de hielo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 99,
+   "max": 99
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 1500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los gusanos de hielo, gracias a los dioses, son criaturas muy raras de encontrar, pues habitan, que se sepa, unos pocos glaciares en la Marca de los Titanes o la isla de Boreal. Son enormes criaturas de cuerpos blindados recubiertos de placas oseas celestes o blancas de dureza increíble. Atacan con sus fuertes mandíbulas, siendo capaces de tragar a una presa entera con un 19-20 en 1d20. Y por si fuera poco, dos veces al día pueden lanzar un terrible ataque de aliento en forma de granizo que causa mucho daño (tirada de salvación para mitad de daño). Estos bichos son inmunes a todo ataque basado en frío o hielo, pero reciben el doble de daño de ataques de fuego.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0 (armadura natural); DG 12d8 (99 pg); MV 12 metros; ATQ 1 mordisco o arma de aliento (Mordisco 4d6, arma de aliento 4d12+6); TS Guerrero nivel 12; ML 11.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "8WZxeBwVwjWlJKz1",
+   "name": "Mordisco , arma de aliento",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco , arma de aliento</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!DBmBEOs3Cgbkdp1G.8WZxeBwVwjWlJKz1"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gusano de hielo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!DBmBEOs3Cgbkdp1G"
+}

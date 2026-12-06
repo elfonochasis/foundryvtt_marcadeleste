@@ -1,0 +1,34 @@
+{
+ "_id": "bNUVduWfjtF8SCkr",
+ "name": "Canción de Hielo y Fuego de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago puede crear sendas piedras mágicas flotantes, simila res a gemas preciosas del tamaño de un huevo de gallina, azul topacio y rojo rubí. A la orden del conjurador, la piedra flotante roja saldrá disparada volando hacia su objetivo designado para explotar en una bola de fuego causando 4d4 puntos de daño a todos los objetos y criaturas presentes en un área de 10 metros alrededor del punto de impacto. Una tirada de salvación contra conjuros exitosa restará la mitad de daño de la tirada. Inme diatamente después, el mago podrá dirigir la segunda gema, la azul, que estallará de igual manera, pero provocando una explosión de hielo y frío que causará 4d4 puntos de daño a toda criatura dentro de un área de 10 metros desde el punto de impacto. Toda criatura que haya fallado la primera tirada de salvación (de la piedra roja) no tendrá derecho a una segunda tirada para evitar los efectos de esta gema azul. Un personaje que fallara la primera tirada de salvación y se viera afectado por los dos ataques, fuego y hielo, sufrirá un daño adicional de 2d6 puntos de daño debido al estrés térmico. Además, cualquier material (incluyendo el equipo portado por una posible víctima del hechizo) sometido a esta brutal variación de temperatura podrá colapsar o resultar destruido, especialmente objetos de vidrio, madera y metal.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "Instantánea",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "4d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bNUVduWfjtF8SCkr"
+}

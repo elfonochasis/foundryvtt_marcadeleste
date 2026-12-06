@@ -1,0 +1,107 @@
+{
+ "_id": "hshebUfXBKG8oku8",
+ "name": "Balor",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 7
+  },
+  "hp": {
+   "value": 43,
+   "max": 43
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "6.000",
+  "alignment": "Caótico",
+  "xp": 1890,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>De entre el amplio espectro que presentan los demonios, los Balor son sin duda los más temibles de todos ellos. Son los señores del Averno. Los más fieros en el combate y a quienes rinden pleitesía los demás demonios inferiores por miedo a su furia. Su aspecto es estremecedor y cualquiera que se halle ante su presencia pavorosa deberá superar una tirada de salvación contra parálisis o estará tan aterrado por el miedo que quedará inmovilizado durante 1d4 asaltos. Son demonios gigantes, que suelen sobrepasar fácilmente los 3 metros de altura. Su piel es roja y negra surcada por múltiples marcas y runas mágicas. Suelen ir armados con una gran espada mágica en una mano y un látigo de fuego en la otra con el que azotar a sus huestes y castigar a sus enemigos. Siempre ocupan puestos de mando y suelen ser los encargados de dirigir grandes ejércitos de demonios. Tienen la capacidad de lanzar conjuros como si de un mago se tratara en base a sus dados de golpe. Por ejemplo, un Balor con ocho dados de golpe, como el aquí reflejado, lanzará conjuros como si fuera un mago de nivel 8. Balor mayor (opcional)</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> En vuelo: 50 metros Ataque: 1 (Espada o Látigo) Daño: 1d8+1 ó 1d6 + 3d6 por fuego Salvación: G10 Moral: 10 Valor del tesoro: 6.000 Alineamiento: Caótico</p><p><b>Ficha:</b> CA -2; DG 8+7; MV 20 metros; ATQ  (); TS ; ML .</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "IkIwNveO7e7Sj8qA",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hshebUfXBKG8oku8.IkIwNveO7e7Sj8qA"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Balor",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!hshebUfXBKG8oku8"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "HJk5psgqK2uknuF6",
+ "name": "Chorro Ígneo de Fistan",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago es capaz de proyectar un rayo de llamas anaranja das desde la palma de su mano hacia una criatura u objeto de su elección que sufrirá 3d6 de daño en el primer asalto y 3d6 de daño adicionales en el segundo asalto siempre que se mantenga dentro del alcance del conjuro. La víctima de este hechizo no tiene derecho a una tirada de salvación, aunque sí recibirá los beneficios de cualquier ventaja de la que dispu siera contra el fuego, como una resistencia natural o mágica a este elemento. Cualquier criatura aparte del objetivo del conjuro que se in terponga en la trayectoria del chorro ígneo tendrá derecho a una tirada de salvación contra conjuros para recibir la mitad del daño en caso de que la tirada sea exitosa.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "2 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "3d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HJk5psgqK2uknuF6"
+}

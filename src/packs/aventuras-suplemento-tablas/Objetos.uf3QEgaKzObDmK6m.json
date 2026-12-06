@@ -1,0 +1,881 @@
+{
+ "_id": "uf3QEgaKzObDmK6m",
+ "name": "Objetos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Habremos de lanzar 2d20 para determinar qué objeto encuentran nuestros héroes desperdigado por el suelo o las estancias, o bien el narrador escogerá aquel que considere conveniente: (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "YpvWY1lPYVO2oZJG",
+   "type": "text",
+   "name": "Un trozo de zaraza deshilachado, oliendo a sudor. En el mismo alguien ha dibujado un esquema, o una suerte de mapa usando sangre, quizás su propia sangre (el narrador debería improvisar un dibujo, o aprovechar la circunstancia para adelantar una pista o nota o similar que pueda ayudar a los jugadores).",
+   "text": "Un trozo de zaraza deshilachado, oliendo a sudor. En el mismo alguien ha dibujado un esquema, o una suerte de mapa usando sangre, quizás su propia sangre (el narrador debería improvisar un dibujo, o aprovechar la circunstancia para adelantar una pista o nota o similar que pueda ayudar a los jugadores).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.YpvWY1lPYVO2oZJG"
+  },
+  {
+   "_id": "ZR1hbzcgpKfAvMY6",
+   "type": "text",
+   "name": "Una daga enrobinada, sencilla, de empuñadura de madera requemada para resaltar los nudos leñosos.",
+   "text": "Una daga enrobinada, sencilla, de empuñadura de madera requemada para resaltar los nudos leñosos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.ZR1hbzcgpKfAvMY6"
+  },
+  {
+   "_id": "55QEWuGNc4sjCR6K",
+   "type": "text",
+   "name": "Una vasija de alabastro rota en cuatro o cinco pedazos. Debía contener algún líquido untoso que manchó la piedra. Cerca hay un manojo de llaves.",
+   "text": "Una vasija de alabastro rota en cuatro o cinco pedazos. Debía contener algún líquido untoso que manchó la piedra. Cerca hay un manojo de llaves.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.55QEWuGNc4sjCR6K"
+  },
+  {
+   "_id": "BVz4o2tK3qLxsIfc",
+   "type": "text",
+   "name": "Una muñeca de trapo con tres ojos pintados en la frente y una boca horrible llena de dientes serrados.",
+   "text": "Una muñeca de trapo con tres ojos pintados en la frente y una boca horrible llena de dientes serrados.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.BVz4o2tK3qLxsIfc"
+  },
+  {
+   "_id": "z7O8PZUXkCsXlBlO",
+   "type": "text",
+   "name": "Un tenedor de plata con uno de sus dientes doblado hacia dentro. Cerca hay un cofre grande con candado.",
+   "text": "Un tenedor de plata con uno de sus dientes doblado hacia dentro. Cerca hay un cofre grande con candado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.z7O8PZUXkCsXlBlO"
+  },
+  {
+   "_id": "t2E0wE80eEkX2t1g",
+   "type": "text",
+   "name": "Una mancha como de concho en el suelo, una suerte de sedimento, o restos de comida que alguien preparó directamente sobre el enlosado.",
+   "text": "Una mancha como de concho en el suelo, una suerte de sedimento, o restos de comida que alguien preparó directamente sobre el enlosado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.t2E0wE80eEkX2t1g"
+  },
+  {
+   "_id": "2tV0erMbQZ5cHKlD",
+   "type": "text",
+   "name": "Aquí hay un acúmulo detrítico de depósitos cerúleos y de cenizas (en realidad se trata de los restos de un pobre desgraciado que fue desintegrado).",
+   "text": "Aquí hay un acúmulo detrítico de depósitos cerúleos y de cenizas (en realidad se trata de los restos de un pobre desgraciado que fue desintegrado).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.2tV0erMbQZ5cHKlD"
+  },
+  {
+   "_id": "WMzfFSYJDxEUOWrW",
+   "type": "text",
+   "name": "Un pañuelo ceniciento que contiene una argamasa de diacitrón, o cidra confitada. Es comestible, y añadirá 1d4 puntos de golpe a aquel que lo ingiera.",
+   "text": "Un pañuelo ceniciento que contiene una argamasa de diacitrón, o cidra confitada. Es comestible, y añadirá 1d4 puntos de golpe a aquel que lo ingiera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.WMzfFSYJDxEUOWrW"
+  },
+  {
+   "_id": "bffHb7n1yHttfI4V",
+   "type": "text",
+   "name": "Varias deyecciones enormes restan por aquí, como excretadas por una bestia considerablemente grande. El olor es nauseabundo.",
+   "text": "Varias deyecciones enormes restan por aquí, como excretadas por una bestia considerablemente grande. El olor es nauseabundo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.bffHb7n1yHttfI4V"
+  },
+  {
+   "_id": "OqJHGj70gzpZM3da",
+   "type": "text",
+   "name": "Hay tirada una diadema de aro abierto hecha con madera y adornos ebúrneos. Serviría para recoger el pelo. Su valor ornamental no es elevado, costará como unas diez monedas de plata.",
+   "text": "Hay tirada una diadema de aro abierto hecha con madera y adornos ebúrneos. Serviría para recoger el pelo. Su valor ornamental no es elevado, costará como unas diez monedas de plata.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.OqJHGj70gzpZM3da"
+  },
+  {
+   "_id": "S9faF5x2MPEO2ere",
+   "type": "text",
+   "name": "Una bolsita que guarda varios diabolines de chocolate envueltos en papel de estraza con la siguiente sentencia en cada uno de ellos: Dulcería de Andober (un conocido comercio de Marvalar). El chocolate de los diabolines está un poco amargo, derretido y blando. Llevarán aquí su tiempo ya. Aunque todavía se pueden comer, pero provocarán una severa diarrea a la noche a los golosos incautos, vamos, que se irán por la pata abajo.",
+   "text": "Una bolsita que guarda varios diabolines de chocolate envueltos en papel de estraza con la siguiente sentencia en cada uno de ellos: Dulcería de Andober (un conocido comercio de Marvalar). El chocolate de los diabolines está un poco amargo, derretido y blando. Llevarán aquí su tiempo ya. Aunque todavía se pueden comer, pero provocarán una severa diarrea a la noche a los golosos incautos, vamos, que se irán por la pata abajo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.S9faF5x2MPEO2ere"
+  },
+  {
+   "_id": "bmTk9dmecM2iA4IH",
+   "type": "text",
+   "name": "Un pequeño gallardete mostrando a un brioso corcel sobre fondo de tules. Tal vez este adorno se mostrara en la punta de una lanza corta, o prendido en la armadura de un caballero o guerrero.",
+   "text": "Un pequeño gallardete mostrando a un brioso corcel sobre fondo de tules. Tal vez este adorno se mostrara en la punta de una lanza corta, o prendido en la armadura de un caballero o guerrero.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.bmTk9dmecM2iA4IH"
+  },
+  {
+   "_id": "9rVp4JYzmlR4i6Ru",
+   "type": "text",
+   "name": "Un escudo de madera policromada en mal estado. En el interior del mismo, sobre un forro de cuero abatanado, alguien ha grabado el nombre de Uter “El Peregrino”.",
+   "text": "Un escudo de madera policromada en mal estado. En el interior del mismo, sobre un forro de cuero abatanado, alguien ha grabado el nombre de Uter “El Peregrino”.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.9rVp4JYzmlR4i6Ru"
+  },
+  {
+   "_id": "OyoMTZsYiOHfnukn",
+   "type": "text",
+   "name": "Un pergamino enrollado y guardado en su estuche de cuero envejecido que, al arbitrio y buen juicio del narrador, puede contener un conjuro nuevo o clásico, o bien una nota manuscrita, o bien algún tipo de maldición que es desencadenada una vez se lee su contenido. Por ejemplo, podría tratarse de un pergamino maldito de desidia, que al leer provoca el sopor y aburrimiento en la víctima, no siendo la misma capaz de realizar ninguna tarea con pericia, quedando inhábil y haragán, rehuyendo el trabajo.",
+   "text": "Un pergamino enrollado y guardado en su estuche de cuero envejecido que, al arbitrio y buen juicio del narrador, puede contener un conjuro nuevo o clásico, o bien una nota manuscrita, o bien algún tipo de maldición que es desencadenada una vez se lee su contenido. Por ejemplo, podría tratarse de un pergamino maldito de desidia, que al leer provoca el sopor y aburrimiento en la víctima, no siendo la misma capaz de realizar ninguna tarea con pericia, quedando inhábil y haragán, rehuyendo el trabajo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.OyoMTZsYiOHfnukn"
+  },
+  {
+   "_id": "UIxinBREnUgUItZL",
+   "type": "text",
+   "name": "Una palanca en la pared, o muro. Nadie sabe qué hace, activa o desactiva la susodicha. Dejamos sus efectos también a discreción del señor narrador.",
+   "text": "Una palanca en la pared, o muro. Nadie sabe qué hace, activa o desactiva la susodicha. Dejamos sus efectos también a discreción del señor narrador.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.UIxinBREnUgUItZL"
+  },
+  {
+   "_id": "2kacQRqfPh5bjb3f",
+   "type": "text",
+   "name": "Una llave de bronce con la forma de un dragón y la inscripción grabada que dice: “Ábreme a un mundo ahíto de riquezas”. Qué cancela, o puerta, u objeto, baúl, lo que sea, abre esta llave tendrá que decidirlo el narrador. Tal vez no abra nada, al menos nada que esté en el megadungeon. Pero de seguro que los jugadores irán probándola sin descanso en todas las puertas y similares que encuentren. Así de ansiosos somos los aventureros.",
+   "text": "Una llave de bronce con la forma de un dragón y la inscripción grabada que dice: “Ábreme a un mundo ahíto de riquezas”. Qué cancela, o puerta, u objeto, baúl, lo que sea, abre esta llave tendrá que decidirlo el narrador. Tal vez no abra nada, al menos nada que esté en el megadungeon. Pero de seguro que los jugadores irán probándola sin descanso en todas las puertas y similares que encuentren. Así de ansiosos somos los aventureros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.2kacQRqfPh5bjb3f"
+  },
+  {
+   "_id": "tdsWsbZOcoDmU4Cz",
+   "type": "text",
+   "name": "Una silla sencilla de madera, con una pata rota, arrumbada contra la pared. Alguien ha grabado con un cuchillo o algo por el estilo el siguiente mensaje: “Aquí estuvo Ritli”.",
+   "text": "Una silla sencilla de madera, con una pata rota, arrumbada contra la pared. Alguien ha grabado con un cuchillo o algo por el estilo el siguiente mensaje: “Aquí estuvo Ritli”.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.tdsWsbZOcoDmU4Cz"
+  },
+  {
+   "_id": "k0RjL26k6FrsZpI1",
+   "type": "text",
+   "name": "El esqueleto de una estirge o similar.",
+   "text": "El esqueleto de una estirge o similar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.k0RjL26k6FrsZpI1"
+  },
+  {
+   "_id": "dGacactEqhZDbxWb",
+   "type": "text",
+   "name": "Una cajita de madera con incrustaciones de hueso de animal, en la tapa de la misma hay inscritos en hilo de oro las siguientes palabras: Hirtia, Hulia, Munatia, Norbana, Numonia, Porpeia y Servalia.",
+   "text": "Una cajita de madera con incrustaciones de hueso de animal, en la tapa de la misma hay inscritos en hilo de oro las siguientes palabras: Hirtia, Hulia, Munatia, Norbana, Numonia, Porpeia y Servalia.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.dGacactEqhZDbxWb"
+  },
+  {
+   "_id": "faQsMDi1ojtrz2ON",
+   "type": "text",
+   "name": "Una faltriquera de tafilete de color negro, compuesta con un cordón púrpura. La bolsa contiene estas monedas extrañas: un áureo de Castillo de Marjalnegro, un centén de platino de Vigdis II (muy raro, numismáticamente hablando), una Gran Dobla o Magna Dobla de Valion (de oro, valor elevado, acuñada en número muy reducido en Marvalar). También encontraremos en la bolsa un estátero de electrón de Palmira, dáricos de oro y rupayas de Nirmala, triples shekel de electrón élficos, octodracmas neferitas, arsinoes ungolitas. Y por último, una medalla conmemorativa, con la efigie de una gran paladín de Valion de nombre Angela.",
+   "text": "Una faltriquera de tafilete de color negro, compuesta con un cordón púrpura. La bolsa contiene estas monedas extrañas: un áureo de Castillo de Marjalnegro, un centén de platino de Vigdis II (muy raro, numismáticamente hablando), una Gran Dobla o Magna Dobla de Valion (de oro, valor elevado, acuñada en número muy reducido en Marvalar). También encontraremos en la bolsa un estátero de electrón de Palmira, dáricos de oro y rupayas de Nirmala, triples shekel de electrón élficos, octodracmas neferitas, arsinoes ungolitas. Y por último, una medalla conmemorativa, con la efigie de una gran paladín de Valion de nombre Angela.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    21,
+    21
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.faQsMDi1ojtrz2ON"
+  },
+  {
+   "_id": "7X3tZ5z2YzQarcur",
+   "type": "text",
+   "name": "Un tomo de saber en mal estado, en cuya portada de cuero endurecido puede leerse el siguiente título: Agronomía de plantas malévolas.",
+   "text": "Un tomo de saber en mal estado, en cuya portada de cuero endurecido puede leerse el siguiente título: Agronomía de plantas malévolas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    22,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.7X3tZ5z2YzQarcur"
+  },
+  {
+   "_id": "EMD2kdvz0inXJwsU",
+   "type": "text",
+   "name": "Una suerte de cirial o candelero de latón grabado con representaciones de ofidios enroscados. El objeto se presenta junto a la pared, cubierto por el polvo o la suciedad.",
+   "text": "Una suerte de cirial o candelero de latón grabado con representaciones de ofidios enroscados. El objeto se presenta junto a la pared, cubierto por el polvo o la suciedad.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    23,
+    23
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.EMD2kdvz0inXJwsU"
+  },
+  {
+   "_id": "z1cl5iasBDAtmjtM",
+   "type": "text",
+   "name": "Una cajita adornada con conchas de cirrípedos en cuyo interior no hay nada. O hay algo, a discreción del narrador, como una sortija mágica, o de coral, o unos pendientes, o un aro para la nariz. El recipiente muestra una cisura (que no fisura) en su tapadera.",
+   "text": "Una cajita adornada con conchas de cirrípedos en cuyo interior no hay nada. O hay algo, a discreción del narrador, como una sortija mágica, o de coral, o unos pendientes, o un aro para la nariz. El recipiente muestra una cisura (que no fisura) en su tapadera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    24,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.z1cl5iasBDAtmjtM"
+  },
+  {
+   "_id": "PwbFnVH9hvjqw6Y7",
+   "type": "text",
+   "name": "Una cítara adornada con motivos florales, cuyo travesaño se ha roto. Un lutier o lutero podría arreglar este insólito instrumento. Cuando se toque por vez primera, una vez restaurado, todo aquel que escuche su música se verá arrobado por una extraña sensación de confort quedando dormidos si no superan una tirada de salvación contra conjuros. Es un objeto mágico muy potente. El narrador podría sustituir este instrumento por cualquiera de sus gusto, por ejemplo: cuatros, laúdes, archilaúdes, balalaicas, tiorbas, arpas, mandolinas, clavecines, timples o ukeleles de las Islas Piratas.",
+   "text": "Una cítara adornada con motivos florales, cuyo travesaño se ha roto. Un lutier o lutero podría arreglar este insólito instrumento. Cuando se toque por vez primera, una vez restaurado, todo aquel que escuche su música se verá arrobado por una extraña sensación de confort quedando dormidos si no superan una tirada de salvación contra conjuros. Es un objeto mágico muy potente. El narrador podría sustituir este instrumento por cualquiera de sus gusto, por ejemplo: cuatros, laúdes, archilaúdes, balalaicas, tiorbas, arpas, mandolinas, clavecines, timples o ukeleles de las Islas Piratas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    25,
+    25
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.PwbFnVH9hvjqw6Y7"
+  },
+  {
+   "_id": "QsQ46Q4ChJTdJbnz",
+   "type": "text",
+   "name": "Una manta raída marinesca de color azul. La manta está ahíta de chinches y piojos. Dentro hay una estatuilla de un cuervo.",
+   "text": "Una manta raída marinesca de color azul. La manta está ahíta de chinches y piojos. Dentro hay una estatuilla de un cuervo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    26,
+    26
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.QsQ46Q4ChJTdJbnz"
+  },
+  {
+   "_id": "VGmxxmhq6CFOoSch",
+   "type": "text",
+   "name": "Un ágata del tamaño de la uña del dedo gordo de un enano. Este cuarzo lapídeo es de color ocre, con franjas negras como el ónice. Podría ser una piedra mágica.",
+   "text": "Un ágata del tamaño de la uña del dedo gordo de un enano. Este cuarzo lapídeo es de color ocre, con franjas negras como el ónice. Podría ser una piedra mágica.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    27,
+    27
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.VGmxxmhq6CFOoSch"
+  },
+  {
+   "_id": "rPKpygEHEFzmvPVh",
+   "type": "text",
+   "name": "Un aguamanos herrumbroso. En realidad puede ser un objeto mágico. El agua que se deposite en el mismo obtendrá un poder detersorio formidable, eliminando toda suciedad de las manos o pies del individuo expuesto al agua vertida desde su interior. Cualquier otro efecto podría ser considerado por el narrador.",
+   "text": "Un aguamanos herrumbroso. En realidad puede ser un objeto mágico. El agua que se deposite en el mismo obtendrá un poder detersorio formidable, eliminando toda suciedad de las manos o pies del individuo expuesto al agua vertida desde su interior. Cualquier otro efecto podría ser considerado por el narrador.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    28,
+    28
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.rPKpygEHEFzmvPVh"
+  },
+  {
+   "_id": "QTPXu6jwNGUosuuO",
+   "type": "text",
+   "name": "Dos cabos de cuerda ayustados por sus chicotes, formando una soga de nueve o diez metros de longitud en total. Si alguien la emplea sin probarla antes, la unión se mostrará endeble, con los resultados que podrán imaginar.",
+   "text": "Dos cabos de cuerda ayustados por sus chicotes, formando una soga de nueve o diez metros de longitud en total. Si alguien la emplea sin probarla antes, la unión se mostrará endeble, con los resultados que podrán imaginar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    29,
+    29
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.QTPXu6jwNGUosuuO"
+  },
+  {
+   "_id": "r3T1b66lvaRXmAGk",
+   "type": "text",
+   "name": "Una babucha de piel de cabra, maloliente y sudada.",
+   "text": "Una babucha de piel de cabra, maloliente y sudada.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    30,
+    30
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.r3T1b66lvaRXmAGk"
+  },
+  {
+   "_id": "azavX98F0YC352jb",
+   "type": "text",
+   "name": "Un bacín o bacinilla de peltre, en el interior de una banasta de mimbre.",
+   "text": "Un bacín o bacinilla de peltre, en el interior de una banasta de mimbre.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    31,
+    31
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.azavX98F0YC352jb"
+  },
+  {
+   "_id": "rc4gCWPI0bGlC01c",
+   "type": "text",
+   "name": "Un pescuño, o especie de cuña gruesa, como las empleadas para apretar las estevas en los arados.",
+   "text": "Un pescuño, o especie de cuña gruesa, como las empleadas para apretar las estevas en los arados.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    32,
+    32
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.rc4gCWPI0bGlC01c"
+  },
+  {
+   "_id": "dL4JFSG4hTWs4Wdp",
+   "type": "text",
+   "name": "Una perola o perol, con restos de comida pegados en sus paredes pringosas y grasosas.",
+   "text": "Una perola o perol, con restos de comida pegados en sus paredes pringosas y grasosas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    33,
+    33
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.dL4JFSG4hTWs4Wdp"
+  },
+  {
+   "_id": "Kv7BfWSgfhLAD7Ga",
+   "type": "text",
+   "name": "El esqueleto de un kobold con sus extremidades inferiores perniquebradas.",
+   "text": "El esqueleto de un kobold con sus extremidades inferiores perniquebradas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    34,
+    34
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.Kv7BfWSgfhLAD7Ga"
+  },
+  {
+   "_id": "gdRd1JXLH6Hgxghl",
+   "type": "text",
+   "name": "Una libretilla de papiro que versa sobre el antiguo arte de la ornitomancia.",
+   "text": "Una libretilla de papiro que versa sobre el antiguo arte de la ornitomancia.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    35,
+    35
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.gdRd1JXLH6Hgxghl"
+  },
+  {
+   "_id": "CQt8dhGbqWw7NBlp",
+   "type": "text",
+   "name": "Una oriflama ajada mostrando la faz de una medusa.",
+   "text": "Una oriflama ajada mostrando la faz de una medusa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    36,
+    36
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.CQt8dhGbqWw7NBlp"
+  },
+  {
+   "_id": "pGy2INAVKw2JBdgd",
+   "type": "text",
+   "name": "Una colonia de musgaños que viven en un agujero en la pared. Entran y salen del mismo, refugiándose en él cuando los aventureros se aproximan.",
+   "text": "Una colonia de musgaños que viven en un agujero en la pared. Entran y salen del mismo, refugiándose en él cuando los aventureros se aproximan.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    37,
+    37
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.pGy2INAVKw2JBdgd"
+  },
+  {
+   "_id": "d5iJo0A8UwsVNFXM",
+   "type": "text",
+   "name": "Una pelliza o gallaruza con capucha. Alguien se despojó de ella, pues es una prenda de abrigo pesada. Está en buen estado. Aunque tiene algunas machas de sangre reseca.",
+   "text": "Una pelliza o gallaruza con capucha. Alguien se despojó de ella, pues es una prenda de abrigo pesada. Está en buen estado. Aunque tiene algunas machas de sangre reseca.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    38,
+    38
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.d5iJo0A8UwsVNFXM"
+  },
+  {
+   "_id": "mynmXxVHmrEDbXN0",
+   "type": "text",
+   "name": "Un flauta que aparenta estropeada, porque al tocarla solo produce un sonido gemebundo. En realidad es un objeto que abre una puerta determinada, al ser tocada, a discreción del narrador.",
+   "text": "Un flauta que aparenta estropeada, porque al tocarla solo produce un sonido gemebundo. En realidad es un objeto que abre una puerta determinada, al ser tocada, a discreción del narrador.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    39,
+    39
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.mynmXxVHmrEDbXN0"
+  },
+  {
+   "_id": "UX9ChPLe8XeVlQDx",
+   "type": "text",
+   "name": "Una figurita de un niño gordo con la cara flemosa hecha en madera.",
+   "text": "Una figurita de un niño gordo con la cara flemosa hecha en madera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    40,
+    40
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uf3QEgaKzObDmK6m.UX9ChPLe8XeVlQDx"
+  }
+ ],
+ "formula": "2d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!uf3QEgaKzObDmK6m"
+}

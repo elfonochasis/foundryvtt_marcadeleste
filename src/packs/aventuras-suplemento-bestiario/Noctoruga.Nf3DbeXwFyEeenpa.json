@@ -1,0 +1,144 @@
+{
+ "_id": "Nf3DbeXwFyEeenpa",
+ "name": "Noctoruga",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 25,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 112,
+   "max": 112
+  },
+  "ac": {
+   "value": -4,
+   "alt": "23"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G25",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "N/A",
+  "alignment": "Caótico",
+  "xp": 18500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Su aspecto es similar al de un gusano púrpura, de unos 30 metros de largo y 3 - 4’5 de ancho, pero de color negro. Si se aproxima a su presa cavando a través de la roca, puede obtener sorpresa un 50% de las ocasiones, salvo que la víctima ya se haya enfrentado a una noctumbra, en cuyo caso reconocerá el aura gélida como un signo de aproximación del monstruo. La noctoruga puede engullir a su oponente si obtiene un 19 o 20 en una tirada de ataque. La criatura engullida pierde 1 nivel por asalto, debido a la pérdida de energía (sin tirada de salvación, no afecta a alguien protegido por un conjuro de protección contra el mal). Los mordiscos y aguijonazos infligen daño y requieren de la tirada de salvación contra veneno. El aguijón, además, tiene una pequeña probabilidad de matar a la víctima directamente (sin salvación, sin modificadores; tira 1d8, y con un 1 la víctima muere). Este monstruo tiene la habilidad de hacer encoger mágicamente a un oponente a una distancia máxima de 18 metros, una vez por asalto. El objetivo puede hacer una tirada de salvación contra conjuros para evitar el efecto: si la falla, queda reducido hasta medir 30 centímetros y la noctoruga obtiene un bonificador de +4 a las tiradas de ataque contra él (por lo que puede engullirle con un 15 o más en el dado). El encogimiento es permanente hasta ser disipado.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -4; DG 25; MV 12 metros; ATQ 1 mordisco/ 1 aguijón (ver descripción) (2d10/ 2d4); TS G25; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "KcLthIiRJuw8ZHsz",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Nf3DbeXwFyEeenpa.KcLthIiRJuw8ZHsz"
+  },
+  {
+   "_id": "Asva4EmLhHIrA3gD",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Nf3DbeXwFyEeenpa.Asva4EmLhHIrA3gD"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Noctoruga",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Nf3DbeXwFyEeenpa"
+}

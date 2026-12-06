@@ -1,0 +1,34 @@
+{
+ "_id": "TUfcfAgKo6fU2jnr",
+ "name": "Tentáculos Oscuros de Malifax",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando este conjuro surte efecto, el mago o elfo puede crear una serie de tentáculos oscuros de textura y aspecto gomo sos que brotarán del lugar elegido por el hechicero (bien una pared, el suelo, quizás el techo o incluso desde el agua) y ata carán a las criaturas que seleccione el mago. Cada uno de di chos tentáculos tendrá una longitud de unos tres metros y CA 4, así como tantos puntos de golpe como niveles posea el conjurador. Es más, quien lance el hechizo podrá convocar tantos tentáculos como niveles de lanzador posea. Una cria tura atacada por estos tentáculos deberá realizar una tirada de salvación contra conjuros. Si la tirada es exitosa, solo recibirá 1d4 puntos de daño y el tentáculo se disipará. Si por el con trario falla la tirada, el daño se verá incrementado a 1d8+1 y la víctima se verá envuelta y atrapada por el tentáculo, sufriendo 1d12+1 puntos de daño adicionales por cada asalto que per manezca atrapada hasta que el tentáculo sea destruido o cese la duración del encantamiento.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "1 metro",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TUfcfAgKo6fU2jnr"
+}

@@ -1,0 +1,181 @@
+{
+ "_id": "6y5y7oVdFW4lZwzS",
+ "name": "Horror ganchudo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 9 metros trepando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "neutral",
+  "xp": 200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El horror ganchudo es un monstruo bípedo subterráneo que parece un cruce de buitre, escarabajo y humanoide, con ganchos óseos en lugar de manos. Mide 2’5 m de alto y pesa ciento setenta y cinco kilos. Tiene un grueso exoesqueleto gris, como el de un insecto. Sus “brazos” terminan en garfios de 30 centímetros de largo y las patas traseras tienen 3 dedos acabados en garras afiladas. Su cabeza presenta forma de buitre, incluyendo el pico con forma de gancho. Además, sus ojos provistos de facetas han dado lugar a la teoría de que esta especie es un pariente lejano de la cucaracha o del grillo. Se comunican con una serie de “clicks” y “clacks” realizados con sus garras. En una cueva, este sonido espeluznante puede crear eco durante un largo trecho. Lo utilizan para estimar el tamaño de las cuevas y medir distancias, de manera similar a como lo hacen los murciélagos. Así, los horrores ganchudos tienen un oído muy fino y solo pueden ser sorprendidos con un resultado de 1 en 1d6, ya que conocen bien su territorio y tratarán de emboscar a los viajeros incautos o a otros habitantes de las profundidades. En cuanto al ataque, lo realizan agitando sus ganchos. Si ambos impactan en el mismo asalto, el picotazo golpea de forma automática sin tirada de ataque. Hasta que la víctima se libera de uno de los ganchos, infligen 2d6 puntos de daño cada asalto con el pico. Aunque su vista es muy pobre y quedan cegados con la luz brillante, esto no les afecta mucho, pues usan su oído para rastrear y localizar a sus presas. Dado que no emplean la vista en combate, no sufren penalizaciones por quedar cegados o luchar en plena oscuridad. Por otro lado, son escaladores naturales, ya que sus ganchos les dan un apoyo excelente sobre superficies rocosas. Pueden moverse a velocidad normal trepando por superficies en vertical que no sean lisas, pero su peso les impide colgarse del techo como otros insectos. Igualmente, el obstáculo que supone tener ganchos en lugar de manos hace que no puedan utilizar armas o herramientas. Construyen sus nidos en cavernas cuya entrada esté en una pared vertical, sabiendo que ciertas criaturas lo tendrán difícil para entrar. Viven en grupos separados por familias, en las que la hembra más anciana gobierna al grupo. Por su parte, el macho más anciano se ocupa de dirigir la caza y es considerado el jefe de guerra. Kuo-toas</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 2; DG 5; MV 9 metros, 9 metros trepando; ATQ 2 ganchos/1 picotazo (1d8/1d8/3d6); TS G5; ML 8.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ay8CCP8KJytXxnhb",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!6y5y7oVdFW4lZwzS.ay8CCP8KJytXxnhb"
+  },
+  {
+   "_id": "pDP1L28VOLsbs9cv",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!6y5y7oVdFW4lZwzS.pDP1L28VOLsbs9cv"
+  },
+  {
+   "_id": "Wdi8ER3wmkqseSpC",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!6y5y7oVdFW4lZwzS.Wdi8ER3wmkqseSpC"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Horror ganchudo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!6y5y7oVdFW4lZwzS"
+}

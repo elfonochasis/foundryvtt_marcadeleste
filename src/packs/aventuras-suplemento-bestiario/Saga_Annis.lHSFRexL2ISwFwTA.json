@@ -1,0 +1,181 @@
+{
+ "_id": "lHSFRexL2ISwFwTA",
+ "name": "Saga Annis",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros/ 12metros nadando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: N/A Alineamiento: Caótico o25 Son las más grandes y poderosas físicamente de entre las sagas. Miden entre 2 y 2’5 metros. Su piel es de color azul oscuro, mientras que su pelo, dientes y uñas suelen ser de un negro brillante. Los ojos de una annis son verdes o amarillos. Tienen infravisión y unos sentidos del olfato y oído muy agudos. Por ello es difícil sorprenderlas, solo con un 1 en 1d6. La annis ataca utilizando sus garras y dientes para causar terribles heridas. Si impacta con sus tres ataques en un solo asalto, agarra a su oponente. En el siguiente asalto todos los ataques se consideran impactos automáticos, a no ser que la víctima sea más fuerte (su fuerza es de 19), se la mate o la víctima utilice algún efecto mágico para escapar. La saga continuará desgarrando a su víctima hasta que muera. Además de estos ataques, una de estas criaturas puede generar un banco de niebla que cubre una extensión de 15 metro de largo por 6 de ancho y 6 de alto. Los seres dentro de esta zona no podrán ver nada que esté a más de un metro y medio. Puede generar este efecto hasta 3 veces al día, y lo suele emplear para confundir a sus oponentes o impedir los ataques de un enemigo superior. La niebla persiste durante una hora. Cuando cambian de forma puede parecerse a una humana alta, un ogro hembra o incluso una gigante pequeña. Su piel es dura como el hierro; por ello las armas de filo le causan un punto menos de daño al impactarle. Las armas romas (martillos, mazas) infligen un punto de daño adicional en cada golpe. Hablan su propia lengua, así como el ogro, los idiomas de gigantes malignos y algunas el común. Su esperanza de vida es de 500 años.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -2; DG 9; MV 12 metros/ 12metros nadando; ATQ 2 garras / 1 mordisco (2d8 / 2d8 / 1d10); TS EL7; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "QUGYnjVjOXkblOBD",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lHSFRexL2ISwFwTA.QUGYnjVjOXkblOBD"
+  },
+  {
+   "_id": "ti1U3DNM9LGTVhj1",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lHSFRexL2ISwFwTA.ti1U3DNM9LGTVhj1"
+  },
+  {
+   "_id": "fw3KHabnR7fiLs24",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lHSFRexL2ISwFwTA.fw3KHabnR7fiLs24"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Saga Annis",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lHSFRexL2ISwFwTA"
+}

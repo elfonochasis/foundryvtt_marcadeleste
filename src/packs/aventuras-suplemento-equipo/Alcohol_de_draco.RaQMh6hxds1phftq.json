@@ -1,0 +1,30 @@
+{
+ "_id": "RaQMh6hxds1phftq",
+ "name": "Alcohol de draco",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este tóxico ni es alcohol ni está hecho de dracos, lo que, en el retorcido sentido del humor de los xorandyri, quiere decir que no existe. Es un veneno incoloro, sin olor y sin sabor, que suele usarse mezclado con otro líquido (normalmente, una sustancia alcohólica) y que no deja rastro. Dos horas después de ser ingerido, el afectado tendrá los mismos síntomas que los de una fuerte intoxicación etílica y, una hora más tarde, morirá. Dado que no deja huella ni en el alcohol en que se diluye ni en el cuerpo del fallecido, se entiende que este veneno, realmente, no existe.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2000.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RaQMh6hxds1phftq"
+}

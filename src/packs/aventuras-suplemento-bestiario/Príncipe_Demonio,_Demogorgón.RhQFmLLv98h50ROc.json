@@ -1,0 +1,144 @@
+{
+ "_id": "RhQFmLLv98h50ROc",
+ "name": "Príncipe Demonio, Demogorgón",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 30,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 135,
+   "max": 135
+  },
+  "ac": {
+   "value": -6,
+   "alt": "25"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G25",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 25000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Demogorgón es un poderoso príncipe demonio del Inframundo, tan poderoso o más que el propio Orcus, con el que está enemistado. Este ser aparece como una bestia de cuerpo de dragón del que brotan dos enormes cuellos recios como columnas rematados con horribles cabezas de babuino infernal. De su parte trasera pende una enorme cola con un aguijón que es capaz de inocular un veneno letal, mientras que de su lomo se alzan amenazantes sendos tentáculos. Aunque, como Orcus, puede cambiar su aspecto ostensiblemente con los años, y escoger entre varios avatares reconocibles. Este demonio puede usar cualquier conjuro de clérigo o mago como si se tratase de un mago o clérigo de nivel 20. Además puede levitar a voluntad, cambiar de plano, teletransportarse o lanzar fuego por una de sus cabezas (tal cual un dragón rojo anciano) o una nube de gas venenoso por la otra (cubriendo un área de 50 metros cuadrados, cualquier criatura que falle la tirada de salvación morirá). Demogorgón normalmente atacará golpeando con sus dos tentáculos (2d12+4) o con su cola (2d8 + veneno). Puede utilizar su arma de aliento, ya sea la nube tóxica o el fuego, cada cuatro asaltos. Normalmente se le encontrará protegido por un considerable número de demonios de gran poder.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -6; DG 30; MV 9 metros; ATQ 2 golpetazos / 1 aguijón (2d12+4 / 2d8 + veneno); TS G25; ML -.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "LMFRX7K9zQhX54X2",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d12+4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!RhQFmLLv98h50ROc.LMFRX7K9zQhX54X2"
+  },
+  {
+   "_id": "R3jlsyFRVoqTu6Ub",
+   "name": "+ veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!RhQFmLLv98h50ROc.R3jlsyFRVoqTu6Ub"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Príncipe Demonio, Demogorgón",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!RhQFmLLv98h50ROc"
+}

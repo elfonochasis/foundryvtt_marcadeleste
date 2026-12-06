@@ -1,0 +1,37 @@
+{
+ "_id": "h2t1iBZR4FjX6NPg",
+ "name": "Arpón",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El arma tradicional de los balleneros del Mar de Dragón, aunque también lo emplean los corsarios de las Islas Piratas para sus asaltos y abordajes. Se trata de un arma enastada, rematada en lanza barbada, a la que generalmente se le acopla una maroma para atrapar a la presa.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 2,
+  "ve": 0,
+  "cost": 6,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": true,
+  "range": "6",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma arrojadiza"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!h2t1iBZR4FjX6NPg"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "vwfcykv0snP1k55x",
+ "name": "Gnomo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 10,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: 750 mo Alineamiento: Legal o neutral  Los gnomos son una raza humanoide relacionada con los enanos (aunque más pequeños que éstos). Miden no más de un metro y veinte centímetros de estatura y tienen una nariz grande y barbas espesas. Estos seres poseen infravisión, lo que les permite ver en la oscuridad hasta 30 metros. Suelen vivir en madrigueras en planicies o en comunidades subterráneas. Los gnomos son excelentes herreros y mineros. Aman el oro y las gemas y son conocidos por correr riesgos innecesarios para obtenerlos. También muestran predilección por todo tipo de maquinaria, y por las ballestas y los martillos de guerra como armas. Se llevan bien con los enanos, pero odian a los trasgos y a los kobolds, que les roban sus tesoros. Normalmente se lanzarán contra estos últimos en cuanto los vean. Por cada 20 gnomos, uno de ellos será un líder con 11 puntos de golpe que atacará como un monstruo de 2 dados de golpe. En una ciudad o villa de gnomos, habrá un jefe del clan con 1d6 guardaespaldas. El jefe del clan tiene 18 puntos de golpe, ataca como un monstruo de 4 dados de golpe y tiene un bonificador de +1 a las tiradas de daño. Los guardaespaldas tienen 10-13 puntos de golpe y atacan como monstruos con 3 dados de golpe. Mientras el jefe del clan o el líder sigan vivos, todos los gnomos a los que pueda ver tienen un valor de moral de 10 en lugar de 8. Gólem Los golems son creaciones monstruosas, a los que poderosos conjuradores dotan de vida y movilidad. A este tipo de constructos sólo le afectan las armas mágicas y los conjuros. Son inmunes a los conjuros de Dormir y Hechizar Monstruo, así como a los efectos de ataques basados en gases y otras sustancias tóxicas como venenos. La creación de un gólem es muy costosa tanto en tiempo como en recursos. Sólo los conjuradores más poderosos están capacitados para dotarlos de vida. Los aquí señalados son los más usuales, aunque pueden ser construidos de diferentes materiales. El Narrador tiene libertad para imaginar sus propias creaciones y dotarlas de poderes especiales.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 1; MV 6 metros; ATQ 1 arma (Causado por arma); TS EN1; ML 8 o 10 (ver texto).</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "fDcTPCHGG2YvtaTJ",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!vwfcykv0snP1k55x.fDcTPCHGG2YvtaTJ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gnomo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!vwfcykv0snP1k55x"
+}

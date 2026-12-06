@@ -1,0 +1,107 @@
+{
+ "_id": "Ur4z5FaCzzrfgsSe",
+ "name": "Botan Doro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 27,
+   "max": 27
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 820,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Una Botan Dōrō es una doncella joven que murió trágicamente sin conocer el amor (algo habitual en la estricta sociedad edonesa, que valora el honor y el deber por encima de los sentimientos), y cuyo cadáver vuelve de entre los muertos para encontrar la pasión que no disfrutó en vida. La fallecida suele elegir a un hombre apuesto que pernocte cerca de su lugar de reposo. Si la víctima no supera una tirada de salvación contra Sortilegios, recibe una visita nocturna de la Botan Dōrō, pero en lugar de contemplar un cuerpo decrépito y putrefacto verá en ella a la mujer más hermosa que jamás haya conocido. A partir de ese momento, la difunta visitará a su amado todas las noches, consumiendo con su romance anti natura la esencia de este al ritmo de 1d4 punto de Constitución por semana. Cuando el amante pierde su último punto de Constitución, ambos se unirán en la muerte y el espíritu de la doncella descansará en paz de forma definitiva. La Botan Dōrō prefiere mantener su romance en secreto pues, salvo su víctima, todos los demás la contemplarán como un cadáver. La única forma de salvar a la desdichada víctima de una de estas mujeres es si un clérigo la hace retroceder usando su poder de expulsar muertos vivientes o si se destruye su envoltorio físico, liberando así el alma atormentada de la doncella. En ese caso, la víctima recuperará 1 punto de Constitución a la semana. Al estar muertas, las Botan Dōrō son inmunes a dormir y hechizar persona.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> Tesoro: 2.000 mo Alineamiento: Caótico</p><p><b>Ficha:</b> CA 7; DG 6; MV 12; ATQ 2 garras (1d4 cada garra); TS L6; ML 11.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ckUJyDRhSMxzC2Fo",
+   "name": "Cada garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Ur4z5FaCzzrfgsSe.ckUJyDRhSMxzC2Fo"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Botan Doro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Ur4z5FaCzzrfgsSe"
+}

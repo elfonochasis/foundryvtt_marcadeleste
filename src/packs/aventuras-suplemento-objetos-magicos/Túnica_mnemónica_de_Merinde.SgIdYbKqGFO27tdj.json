@@ -1,0 +1,30 @@
+{
+ "_id": "SgIdYbKqGFO27tdj",
+ "name": "Túnica mnemónica de Merinde",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a esta prenda formidable un lanzador de conjuros tendrá la oportunidad de recuperar y volver a lanzar un conjuro recién empleado. El poder de la prenda solo permite recuperar conjuros de nivel 5 o inferior. La probabilidad de repetir el conjuro dependerá del nivel del mismo según estos porcentajes: nivel 1/50%, nivel 2/40%, nivel 3/30%, nivel 4/20% y nivel 5/10%. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SgIdYbKqGFO27tdj"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "X4TKE1tRJAnEVf1t",
+ "name": "Transferencia Vital",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Es este un sortilegio complicado de conjurar y que por su natu raleza conlleva no pocas dificultades. Básicamente, el hechicero que emplee este conjuro antiguo y peligroso podrá transferir la esencia vital de una criatura a un objeto especial, un receptá culo mágico o incluso a otra criatura. Una vez completado el hechizo, el cuerpo de la criatura cuya esencia vital se ha trans ferido quedará sumido en un sopor cataléptico durante una se mana. Pasado ese tiempo, el proceso de transferencia se habrá completado, una vez presente la sustancia vital primordial del sujeto en su nuevo recipiente, sea un objeto o un cuerpo ani mado. Así pues, la esencia vital del personaje, incluyendo sus recuerdos y consciencia, podrá ser introducida en un objeto especial, como un arma, un anillo o quizás un amuleto, y será capaz de comunicarse con el propietario del mismo. De esta manera también es posible acomodar la sustancia vital en un nuevo cuerpo, tal vez un hombre más joven y fuerte, aunque emplear este conjuro para dicho propósito es una acción evidentemente malvada, ya que la esencia vital del legítimo propietario del cuerpo es sustituida por la elegida por el conjurador. La criatura así afectada tendrá derecho a una tirada de salvación contra muerte con un penalizador de -4 a su tirada para detener los efectos funestos de este encan tamiento. Si no tiene éxito en su tirada, su alma se extinguirá y será sustituida por la del individuo elegido por el lanzador (incluyendo su propia esencia vital, ya que el hechicero puede usar este encantamiento para transferir su propia esencia). Como resulta obvio, este conjuro es necesario para crear ar mas o artefactos con ego, temporales o definitivos. El mago puede decidir concluir el hechizo en cualquier mo mento y devolver la esencia vital al cuerpo original, siempre que el mismo se haya conservado a salvo. Si en el trasiego de todo este proceso el cuerpo original se hubiera destruido, será imposible revertir los efectos del encantamiento.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "1 criatura",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!X4TKE1tRJAnEVf1t"
+}

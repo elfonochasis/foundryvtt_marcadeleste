@@ -1,0 +1,34 @@
+{
+ "_id": "xn8HUgmxXoDiu1H5",
+ "name": "Shinobi shōzoku",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>CA 7 [12]. Traje habitual de los ninjas: su color facilita el camuflaje, protege la identidad de quien lo viste y el grosor de la tela ofrece una mínima protección. Equipo ninja.</p>",
+  "quantity": 1,
+  "weight": 4,
+  "ve": 0,
+  "cost": 0,
+  "acBonus": 2,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xn8HUgmxXoDiu1H5"
+}

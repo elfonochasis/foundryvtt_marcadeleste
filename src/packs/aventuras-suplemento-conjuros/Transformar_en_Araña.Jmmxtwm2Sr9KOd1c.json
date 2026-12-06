@@ -1,0 +1,34 @@
+{
+ "_id": "Jmmxtwm2Sr9KOd1c",
+ "name": "Transformar en Araña",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador transforma a una criatura a la que pueda tocar en una de estas criaturas arácnidas a su elección: araña común, viuda negra, araña de fase o araña espada. Si la criatura no desea ser transformada, tendrá que realizar una tirada de salvación contra conjuros para evitarlo. Una vez modificado, el receptor tardará un asalto en asumir las funciones de su nuevo cuerpo y podrá actuar con él con normalidad, teniendo todas las capacidades que el arácnido en cuestión tiene de manera habitual: no quedar atrapado en telarañas, tejerlas, combatir, etc. En cuanto a su equipo, si el volumen del cuerpo de araña en que se ha transformado lo permite, este quedará integrado en su interior. En caso de que esto no sea posible, quedará en el suelo, a un metro de la araña recién creada. Si el receptor desea volver a su forma original antes de que termine el hechizo y el conjurador que lo ha formulado no quiere o está indispuesto, tendrá que invertir su asalto en realizar una nueva tirada de salvación contra conjuros, no pudiendo hacer nada durante dicho asalto.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 hora/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Jmmxtwm2Sr9KOd1c"
+}

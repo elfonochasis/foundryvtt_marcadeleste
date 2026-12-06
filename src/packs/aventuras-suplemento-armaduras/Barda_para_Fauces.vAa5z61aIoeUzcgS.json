@@ -1,0 +1,34 @@
+{
+ "_id": "vAa5z61aIoeUzcgS",
+ "name": "Barda para Fauces",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se trata de una armadura de batalla para las Fauces. Esta cubre el cráneo y el cuerpo de la bestia hasta la articulación de las patas. Se vende con cinchas y una sobrevesta. Proporciona a cualquier Fauce que la lleve una CA 5.</p>",
+  "quantity": 1,
+  "weight": 30,
+  "ve": 0,
+  "cost": 0,
+  "acBonus": 0,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vAa5z61aIoeUzcgS"
+}

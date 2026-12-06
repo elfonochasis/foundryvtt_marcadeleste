@@ -1,0 +1,107 @@
+{
+ "_id": "mOSX5JRplhOmfFSM",
+ "name": "Estegosaurio",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 30,
+  "movementText": "30",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 1100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Formidable dinosaurio acorazado, provisto de placas protectoras y espinas en su lomo y cola.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> TS: Como un guerrero de nivel 6 Moral: 7 Alineamiento: Neutral</p><p><b>Ficha:</b> CA 3; DG 11; MV 30; ATQ 1 (Mordisco 2d8, Golpe con cola 1d12+2); TS ; ML .</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "oa7AB31cffoftjP6",
+   "name": "Mordisco , Golpe con cola",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco , Golpe con cola</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!mOSX5JRplhOmfFSM.oa7AB31cffoftjP6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Estegosaurio",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!mOSX5JRplhOmfFSM"
+}

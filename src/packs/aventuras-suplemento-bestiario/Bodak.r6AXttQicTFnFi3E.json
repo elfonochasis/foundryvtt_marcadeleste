@@ -1,0 +1,107 @@
+{
+ "_id": "r6AXttQicTFnFi3E",
+ "name": "Bodak",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 9
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 1750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Un bodak es la manifestación física de la corrupción, una criatura condenada por las fuerzas demoníacas a un tormento eterno de pérdida. El aspecto de estos muertos vivientes es el de un humanoide de piel grisácea brillante y un cuerpo musculoso desprovisto de pelo y sin género aparente. Sus ojos son de color blanco lechoso, hundidos en sus facciones distorsionadas. Su rostro permanece fijo en una mueca de dolor. Su origen es un misterio, aunque existen diversas teorías. Algunos afirman que se crean cuando un individuo maligno vende su alma a cambio conocimientos prohibidos o secretos oscuros. Otros, que son mortales fallecidos en el Abismo y alzados por su energía corrupta. Existe una leyenda conocida por unos pocos, llamada “el bodak que regresó a su hogar”, que en esencia expresa la esperanza eterna de triunfar incluso contra las fuerzas más poderosas. En combate, los bodaks pueden portar armas o golpear a sus enemigos con sus puños desnudos. La mayoría de los enemigos sucumben a su horripilante mirada de muerte antes de que llegue al cuerpo a cuerpo. Las criaturas que miren al bodak a los ojos ven su propia imagen reflejada en el rostro retorcido del monstruo, un reflejo corrupto y maligno que obliga a la víctima a realizar una tirada de salvación contra muerte o fallecer de puro terror en 1d4 asaltos. Si la salvación tiene éxito, la víctima es inmune a la mirada de ese bodak durante 24 horas. Un conjuro de curar enfermedad, sanar o curar heridas críticas detendrá los efectos de la mirada si es lanzado antes de que la víctima muera. El cuerpo del bodak es muy resistente, otorgándole cierta inmunidad a la electricidad y resistencia al ácido y fuego (sufre la mitad de daño). Para golpearle, es necesaria un arma mágica o de hierro frío. Al ser un muerto viviente no es afectado por los conjuros de dormir, hechizar ni retener, siendo igualmente inmune al veneno. Tiene infravisión hasta 50 metros. Los bodaks tienen un ligero apego a sus vidas pasadas como mortales, lo que hace que de cuando en cuando se detengan en combate mientras reconsideran sus acciones. Existe un 5% de probabilidades por encuentro de que un bodak vea algo en un enemigo que le recuerde su vida mortal, no realizando ataques durante un asalto. Después de eso, retoma el combate pero sufre un penalizador de -2 a las tiradas de ataque contra dicho enemigo.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 9 + 9; MV 6 metros; ATQ 1 golpetazo o 1 arma (normalmente hacha) (2d4 o según arma (hacha 1d12)); TS G9; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "cB4QpTddcCSfeh5a",
+   "name": "O según arma hacha",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/hatchet.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>O según arma hacha</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!r6AXttQicTFnFi3E.cB4QpTddcCSfeh5a"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bodak",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!r6AXttQicTFnFi3E"
+}

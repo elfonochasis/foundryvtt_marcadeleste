@@ -1,0 +1,107 @@
+{
+ "_id": "vviU6hzA4wdS0cUN",
+ "name": "Morkoth",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros nadando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 850,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>De todas las criaturas de las profundidades, solo el kraken supera al morkoth en malicia y crueldad. También conocido como el espectro de las profundidades, este monstruo acecha en túneles esperando atraer a sus víctimas a una trampa de la que no puedan escapar. Las descripciones dadas por aquellos que los han visto varían considerablemente, por lo que no hay una certeza absoluta sobre su aspecto. Se dice que parecen peces inteligentes dotados de tentáculos en su parte inferior. Su color es oscuro, con algunos trazos plateados brillantes. En lugar de brazos tienen unas extrañas patas. Poseen además infravisión hasta una distancia de 30 metros y hablan su propia lengua. Esta criatura ataca a sus víctimas con sus mandíbulas. Vive en el centro de una guarida compuesta por varios estrechos (solo cabe una criatura de tamaño medio a la vez) túneles que conducen a una sala central. Cuando una víctima pasa por encima de la entrada de un túnel, se ve atraída por una pauta hipnótica, que le hace avanzar hasta la cámara central. Cuando la víctima entra en la cámara, se va aproximando al morkoth sin darse cuenta y debe superar una salvación contra conjuros con un penalizador de -4 o queda hechizada (como los conjuros de hechizar persona) tras lo cual es devorada. Si el monstruo no consigue que el hechizo tenga efecto antes de que su presa esté a 18 metros de él, el efecto hipnótico de los túneles desaparece. El morkoth es muy resistente a la magia. Refleja cualquier conjuro que se lance sobre él de vuelta al lanzador, incluyendo aquellos con un efecto de área. Si se lanza de forma simultánea un disipar magia, hay un 50% de posibilidades de que el monstruo no pueda reflejarlo, aunque sigue pudiendo realizar su tirada de salvación (cuando sea aplicable). Los morkoths son criaturas solitarias. En ocasiones forman alianzas con los kraken, ofreciéndoles sus servicios a cambio de esclavos. Si algún humanoide maligno acuático intenta hacer un trato con él, cooperará, pero lo más probable es que traicione a sus aliados en el momento más apropiado para él. Rara vez dejan sus túneles, trabajados a lo largo de los siglos para agrandar la cámara central. Cuando sea posible, construyen los túneles cerca de fuentes de agua caliente submarinas, de forma que el agua dentro de su guarida es más caliente que la del exterior. Para ellos las gemas, objetos mágicos y monedas no tienen ningún valor más allá de ser moneda de cambio en sus tratos.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 7; MV 18 metros nadando; ATQ 1 mordisco (1d10); TS L7; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "4YvsoSB0pf0lONna",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!vviU6hzA4wdS0cUN.4YvsoSB0pf0lONna"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Morkoth",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!vviU6hzA4wdS0cUN"
+}

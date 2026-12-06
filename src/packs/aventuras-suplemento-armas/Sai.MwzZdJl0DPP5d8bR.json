@@ -1,0 +1,37 @@
+{
+ "_id": "MwzZdJl0DPP5d8bR",
+ "name": "Sai",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Sai</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 1.5,
+  "ve": 0,
+  "cost": 8,
+  "damage": "1d6",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": true,
+  "range": "5",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma arrojadiza"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MwzZdJl0DPP5d8bR"
+}

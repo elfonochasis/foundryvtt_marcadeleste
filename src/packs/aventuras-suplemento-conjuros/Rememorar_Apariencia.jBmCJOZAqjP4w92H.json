@@ -1,0 +1,34 @@
+{
+ "_id": "jBmCJOZAqjP4w92H",
+ "name": "Rememorar Apariencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el conjurador toque la carcasa, cadáver, o incluso solo el esqueleto o unos pocos restos de una criatura feneci da, podrá rememorar la apariencia que tuviera en vida el ser de marras durante unos pocos segundos. Si el mago que lanza este sortilegio es de al menos nivel 7, podrá incluso revivir los últimos momentos de vida de la criatura; si el lanzador tiene nivel 9, podría tener éxito al rememorar el aspecto y aparien cia de la criatura, así como sus minutos finales, no ya tocando sus restos mortales, sino simplemente un objeto que poseyera en vida el sujeto.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jBmCJOZAqjP4w92H"
+}

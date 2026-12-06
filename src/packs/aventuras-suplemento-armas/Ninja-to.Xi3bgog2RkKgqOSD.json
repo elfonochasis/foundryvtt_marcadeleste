@@ -1,0 +1,37 @@
+{
+ "_id": "Xi3bgog2RkKgqOSD",
+ "name": "Ninja-to",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Equipo ninja: no se compra ni se vende. </p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 1,
+  "ve": 0,
+  "cost": 0,
+  "damage": "1d6",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Xi3bgog2RkKgqOSD"
+}

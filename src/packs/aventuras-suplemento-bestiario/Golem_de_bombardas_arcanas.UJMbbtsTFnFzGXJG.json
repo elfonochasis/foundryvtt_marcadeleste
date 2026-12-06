@@ -1,0 +1,144 @@
+{
+ "_id": "UJMbbtsTFnFzGXJG",
+ "name": "Golem de bombardas arcanas",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/golem-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 151,
+   "max": 151
+  },
+  "ac": {
+   "value": -3,
+   "alt": "22"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G15",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "160.000 mo, después de trabajar el mitral del que está compuesto el golem (sólo un enano de nivel 10 o superior puede llevar a cabo tal obra)",
+  "alignment": "Legal",
+  "xp": 6000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>De algo más de tres metros de altura, el golem de bombardas es una obra maestra, mezcla de la más fina artesanía y alta magia. Su cuerpo está hecho de una aleación de hierro frío y mitral, lo que hace que el valor de este coloso de metal alcance cotas inimaginables, además de conferirle una resistencia sin parangón, que lo colocan en una posición muy cercana a la indestructibilidad. El golem de bombardas posee sendas piernas bajas y anchas, que le confieren una gran estabilidad. Su cabeza es pequeña y su torso no alberga puntos débiles ni brecha alguna. A ambos lados del cuerpo, cuelgan dos brazos terminados en un orificio que mide cerca de dos cuartas de diámetro. Estos orificios son, como no podría ser de otra forma, dos bombardas de gran calibre, que además se alimentan mediante dos bolsas de contención implementadas en los brazos del constructo, por lo que su munición es virtualmente inagotable. Los golem de bombardas, al igual que sus homónimos, son constructos, creados ex profeso para custodiar algo, ya sea un lugar, un objeto o lo que su creador haya juzgado oportuno. Es por eso que esperan en un estado de semiconsciencia hasta que alguien ose poner en peligro aquello que guardan. El golem de bombardas puede detectar lo invisible y no puede ser afectado por conjuros que engañen a los sentidos. Igualmente, el golem de bombardas es inmune a venenos y a conjuros de sueño, hechizar, o cualquiera que altere su estado (como conjuros de parálisis o miedo). Este tipo de golem tiene sólo un punto débil, del que no hay forma de darse cuenta. Sólo los personajes más inteligentes e intrépidos pueden llevar a cabo la maniobra necesaria. Si uno de los cañones del golem de bombardas es obstruido por un objeto lo suficientemente grande y resistente (algún objeto invocado, una gran pieza de armadura, una roca, etc) y el ser intenta disparar, sufre automáticamente 8d6 puntos de daño y dicho cañón deja de ser útil. El golpetazo asociado a ese brazo baja de daño. Ambos cañones pueden ser destruidos de la misma forma, pues el golem de bombardas carece de la inteligencia necesaria para darse cuenta de que una argucia así está llevándose a cabo.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -3 (armadura de hierro colado); DG 20 (151 pg); MV 9 metros; ATQ 2 cañones (distancia) / 2 golpetazos (cuerpo a cuerpo) (8d6 / 3d8 + 8 (3d6 + 4 si el cañón ha sido des truido)); TS Guerrero nivel 15; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "9asuBeEghcuhF0FT",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "8d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!UJMbbtsTFnFzGXJG.9asuBeEghcuhF0FT"
+  },
+  {
+   "_id": "OX0dt1iFf5XuQZZC",
+   "name": "Si el cañón ha sido des truido",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Si el cañón ha sido des truido</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d8+8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!UJMbbtsTFnFzGXJG.OX0dt1iFf5XuQZZC"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Golem de bombardas arcanas",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!UJMbbtsTFnFzGXJG"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "1AlwQOGaVmT5xhUh",
+ "name": "Azer",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "Especial",
+  "alignment": "Neutral",
+  "xp": 135,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los azers son seres de tamaño medio nativos del plano elemental de fuego. Similar en proporción y apariencia a los enanos, los azers poseen cabello y barbas en llamas. Otra similitud con los enanos es el amor que demuestran a las gemas y metales preciosos. Estas criaturas emplean normalmente faldas de latón, bronce o cobre, y favorecen el uso de lanzas y martillos en combate. El cuerpo de un azer está intensamente caliente, así que los ataques de esta criatura causan 1d6 extra de daño debido al calor irradiado por su cuerpo. Las armas empuñadas por estos seres también conducen este calor y reciben la misma bonificación al daño. Los azers son inmunes a todo daño basado en el fuego, pero sufren el doble de daño de los ataques basados en frío.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0 (armadura natural); DG 4d8 (22 pg); MV 9 metros; ATQ 1 arma (generalmente lanzas o martillos) (1d6 más daño por fuego); TS Guerrero nivel 4; ML 10.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "jZcpepelA8mZ242h",
+   "name": "Más daño por fuego",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Más daño por fuego</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1AlwQOGaVmT5xhUh.jZcpepelA8mZ242h"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Azer",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!1AlwQOGaVmT5xhUh"
+}

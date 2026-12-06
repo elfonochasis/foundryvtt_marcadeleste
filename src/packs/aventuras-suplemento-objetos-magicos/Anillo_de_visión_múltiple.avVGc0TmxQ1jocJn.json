@@ -1,0 +1,30 @@
+{
+ "_id": "avVGc0TmxQ1jocJn",
+ "name": "Anillo de visión múltiple",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El portador de este anillo puede cambiar su tipo de visión en el tiempo que dura un parpadeo: es capaz de alternar con rapidez de la infravisión al espectro de la luz o al revés, evitando así las molestias y la ceguera temporal que generan estos cambios. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 6000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!avVGc0TmxQ1jocJn"
+}

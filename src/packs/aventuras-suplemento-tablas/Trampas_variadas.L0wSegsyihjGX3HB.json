@@ -1,0 +1,287 @@
+{
+ "_id": "L0wSegsyihjGX3HB",
+ "name": "Trampas variadas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Lanzaremos 1d12 para determinar cuál de estas trampas encuentran los personajes en sus aventuras en el interior del megadungeon. Esta tabla puede ser empleada para complementar las trampas ya presentes en el megadungeon o añadirlas en las salas vacías o niveles accesorios que el narrador tenga a bien crear. (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "YyNJQZWJhDspYiWh",
+   "type": "text",
+   "name": "Trampa de pozo. Esta es la sencilla y prototípica trampa de pozo, cuyo principal daño deviene de la caída que provoca por efecto de la gravedad. La profundidad de la misma puede variar, así como el contenido de su fondo o paredes. Bien puede ser un hueco de piedra redondeado, similar a un pozo de extracción de agua, o un foso cuadrado o rectangular. También puede estar provisto de estacas o cuchillas, o mantenerse anegado de agua, o incluso ácido. Y, cómo no, también podría vivir una criatura en el fondo del mismo, dependiendo si está inundado o no, como anguilas eléctricas, o un monstruo corrosivo, o incluso un cubo gelatinoso atrapado que ocupara todo el fondo de la oquedad. Las variaciones son infinitas…",
+   "text": "Trampa de pozo. Esta es la sencilla y prototípica trampa de pozo, cuyo principal daño deviene de la caída que provoca por efecto de la gravedad. La profundidad de la misma puede variar, así como el contenido de su fondo o paredes. Bien puede ser un hueco de piedra redondeado, similar a un pozo de extracción de agua, o un foso cuadrado o rectangular. También puede estar provisto de estacas o cuchillas, o mantenerse anegado de agua, o incluso ácido. Y, cómo no, también podría vivir una criatura en el fondo del mismo, dependiendo si está inundado o no, como anguilas eléctricas, o un monstruo corrosivo, o incluso un cubo gelatinoso atrapado que ocupara todo el fondo de la oquedad. Las variaciones son infinitas…",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.YyNJQZWJhDspYiWh"
+  },
+  {
+   "_id": "bxMq44dDbvJ3v1EZ",
+   "type": "text",
+   "name": "Trampa de cepo o de lazo. Esta trampa puede estar colocada en un baldosa o baldosín hueco, que cuando se pisa cede apresando el tobillo o rompiendo el mismo. Además puede complementarse con partes móviles que refuercen el apresamiento de la extremidad, o púas envenenadas. También se pueden implementar trampas de lazo, aunque estas son más propias de entornos salvajes, aunque su accionamiento es muy similar.",
+   "text": "Trampa de cepo o de lazo. Esta trampa puede estar colocada en un baldosa o baldosín hueco, que cuando se pisa cede apresando el tobillo o rompiendo el mismo. Además puede complementarse con partes móviles que refuercen el apresamiento de la extremidad, o púas envenenadas. También se pueden implementar trampas de lazo, aunque estas son más propias de entornos salvajes, aunque su accionamiento es muy similar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.bxMq44dDbvJ3v1EZ"
+  },
+  {
+   "_id": "zpPg5jgA1XVNuQhh",
+   "type": "text",
+   "name": "Trampa de aplastamiento. Otra clásica trampa muy recurrente. Hay variaciones básicas sobre el mismo principio. El funcionamiento es muy sencillo, y se basa en el derrumbe o caída de de una parte del techo sobre los personajes. Este colapso puede esta provocado por el accionamiento de una placa de presión. No solo una parte del techo puede venirse abajo, también muros y otros objetos decorativos, como pesadas estatuas de piedra o metal, etcétera.",
+   "text": "Trampa de aplastamiento. Otra clásica trampa muy recurrente. Hay variaciones básicas sobre el mismo principio. El funcionamiento es muy sencillo, y se basa en el derrumbe o caída de de una parte del techo sobre los personajes. Este colapso puede esta provocado por el accionamiento de una placa de presión. No solo una parte del techo puede venirse abajo, también muros y otros objetos decorativos, como pesadas estatuas de piedra o metal, etcétera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.zpPg5jgA1XVNuQhh"
+  },
+  {
+   "_id": "Vj85d5AbW7HKkhsI",
+   "type": "text",
+   "name": "Trampa de muros o techos móviles. Podría considerarse una variación de la trampa de aplastamiento, en propiedad. Como se pueden imaginar, funciona en un espacio relativamente confinado, en el cual, una vez los personajes activan la trampa, quedan atrapados mientras el techo o las paredes comienzan a desplazarse para despachurrar a todos los presentes.",
+   "text": "Trampa de muros o techos móviles. Podría considerarse una variación de la trampa de aplastamiento, en propiedad. Como se pueden imaginar, funciona en un espacio relativamente confinado, en el cual, una vez los personajes activan la trampa, quedan atrapados mientras el techo o las paredes comienzan a desplazarse para despachurrar a todos los presentes.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.Vj85d5AbW7HKkhsI"
+  },
+  {
+   "_id": "qcGbZisjZbRp9910",
+   "type": "text",
+   "name": "Trampa de alarma. Este es otro artefacto mecánico recurrente, colocado para delatar la presencia de los personajes, de seguro intrusos en un lugar no deseado. La trampa en sí puede funcionar de muchos modos diversos, bien una placa de presión que haga sonar una campana u otro elemento sonoro en otro lugar, o un cable oculto, etcétera.",
+   "text": "Trampa de alarma. Este es otro artefacto mecánico recurrente, colocado para delatar la presencia de los personajes, de seguro intrusos en un lugar no deseado. La trampa en sí puede funcionar de muchos modos diversos, bien una placa de presión que haga sonar una campana u otro elemento sonoro en otro lugar, o un cable oculto, etcétera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.qcGbZisjZbRp9910"
+  },
+  {
+   "_id": "j2SeZPP0UDxAsooD",
+   "type": "text",
+   "name": "Trampa de cuchillas. Trampa típica donde las haya, muy habitual y de funcionamiento sencillo. Al descargar sus efectos, una o varias cuchillas surgirán de suelo, muros o techo, pendulando sobre el corredor para alcanzar a todo aquel que se encuentre en su rango efectivo.",
+   "text": "Trampa de cuchillas. Trampa típica donde las haya, muy habitual y de funcionamiento sencillo. Al descargar sus efectos, una o varias cuchillas surgirán de suelo, muros o techo, pendulando sobre el corredor para alcanzar a todo aquel que se encuentre en su rango efectivo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.j2SeZPP0UDxAsooD"
+  },
+  {
+   "_id": "v8ehb04nXHRty2SU",
+   "type": "text",
+   "name": "Trampa de proyectiles. Tan habitual y recurrente como la trampa de cuchillas sería la de proyectiles. El funcionamiento es igualmente sencillo, pues al accionar la misma, uno o varios proyectiles (dardos, virotes, flechas, guijarros aguzados, cristales, etc.) saldrán despedidos a gran velocidad desde agujeros camuflados en paredes o techos para golpear a los incautos intrusos.",
+   "text": "Trampa de proyectiles. Tan habitual y recurrente como la trampa de cuchillas sería la de proyectiles. El funcionamiento es igualmente sencillo, pues al accionar la misma, uno o varios proyectiles (dardos, virotes, flechas, guijarros aguzados, cristales, etc.) saldrán despedidos a gran velocidad desde agujeros camuflados en paredes o techos para golpear a los incautos intrusos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.v8ehb04nXHRty2SU"
+  },
+  {
+   "_id": "gyVtxnwYSeueI7tH",
+   "type": "text",
+   "name": "Trampa deslizante. Una trampa insidiosa donde las haya, que al ser puesta en marcha lanza cualquier sustancia deslizante sobre el corredor o estancia para dificultar el paso de los personajes, que pueden perder el equilibrio o caer. Esta trampa se puede complementar de muy diversas y malévolas maneras, como por ejemplo en un trampa de corredor inclinado que acabe en un precipicio, o en los escalones de una escalera, etcétera.",
+   "text": "Trampa deslizante. Una trampa insidiosa donde las haya, que al ser puesta en marcha lanza cualquier sustancia deslizante sobre el corredor o estancia para dificultar el paso de los personajes, que pueden perder el equilibrio o caer. Esta trampa se puede complementar de muy diversas y malévolas maneras, como por ejemplo en un trampa de corredor inclinado que acabe en un precipicio, o en los escalones de una escalera, etcétera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.gyVtxnwYSeueI7tH"
+  },
+  {
+   "_id": "e9qL7a3VbNli3xLv",
+   "type": "text",
+   "name": "Trampa incendiaria. Otro artefacto temible. Al ser accionada, alguna sustancia inflamada se materializa en el tramo de corredor o habitación, incinerando a los presentes. Este efecto puede ser mágico (conjuro de bola de fuego), o bien por la precipitación de sustancias susceptibles de arder, como brea o aceite, etcétera.",
+   "text": "Trampa incendiaria. Otro artefacto temible. Al ser accionada, alguna sustancia inflamada se materializa en el tramo de corredor o habitación, incinerando a los presentes. Este efecto puede ser mágico (conjuro de bola de fuego), o bien por la precipitación de sustancias susceptibles de arder, como brea o aceite, etcétera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.e9qL7a3VbNli3xLv"
+  },
+  {
+   "_id": "06ya4FrsUVqUemSF",
+   "type": "text",
+   "name": "Trampa de gas venenoso. Similar a la trampa incendiaria, salvo que en lugar de una sustancia inflamable se descarga una toxina aérea, el polvo o gas, produciendo diversos efectos sobre sus víctimas.",
+   "text": "Trampa de gas venenoso. Similar a la trampa incendiaria, salvo que en lugar de una sustancia inflamable se descarga una toxina aérea, el polvo o gas, produciendo diversos efectos sobre sus víctimas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.06ya4FrsUVqUemSF"
+  },
+  {
+   "_id": "Bdrdu9hsElbH6NbY",
+   "type": "text",
+   "name": "Trampa con monstruo. Esta trampa es también bastante habitual. El funcionamiento es simple donde los haya, aunque puede complicarse mucho, según imaginemos situaciones variadas. Básicamente la trampa, una vez descargada, abre un habitáculo donde espera algún tipo de bestia, normalmente algo parecido a un golem, gárgola o similar.",
+   "text": "Trampa con monstruo. Esta trampa es también bastante habitual. El funcionamiento es simple donde los haya, aunque puede complicarse mucho, según imaginemos situaciones variadas. Básicamente la trampa, una vez descargada, abre un habitáculo donde espera algún tipo de bestia, normalmente algo parecido a un golem, gárgola o similar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.Bdrdu9hsElbH6NbY"
+  },
+  {
+   "_id": "azBYLNhLZeMsDfth",
+   "type": "text",
+   "name": "Trampa mágica de descarga de conjuros. Esta es otra trampa muy peligrosa, habitual en dungeons de nivel avanzado. La trampa en sí es muy sencilla, simplemente un hechizo cualquiera dentro de los disponibles cuyos efectos se descargan una vez la trampa es activada. Típicamente encontramos trampas mágicas del conjuro de bola de fuego, o manos ardientes o de sortilegios semejantes. Como decíamos, las posibilidades son muy variadas, tantas como conjuros disponibles. Notas",
+   "text": "Trampa mágica de descarga de conjuros. Esta es otra trampa muy peligrosa, habitual en dungeons de nivel avanzado. La trampa en sí es muy sencilla, simplemente un hechizo cualquiera dentro de los disponibles cuyos efectos se descargan una vez la trampa es activada. Típicamente encontramos trampas mágicas del conjuro de bola de fuego, o manos ardientes o de sortilegios semejantes. Como decíamos, las posibilidades son muy variadas, tantas como conjuros disponibles. Notas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!L0wSegsyihjGX3HB.azBYLNhLZeMsDfth"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!L0wSegsyihjGX3HB"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "wBn3roZt1KufI9Ev",
+ "name": "Forma de Águila",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago puede transformarse en un águila real de aspecto imponente (únicamente él). Retendrá su conciencia, pensa miento y sus propios puntos de golpe y características, pero no podrá hablar ni realizar otras acciones impropias de este animal. Así pues, podrá volar, tendrá la agudeza visual de esta soberbia ave rapaz y sus imponentes garras y pico, que podrá emplear para atacar a sus presas.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wBn3roZt1KufI9Ev"
+}

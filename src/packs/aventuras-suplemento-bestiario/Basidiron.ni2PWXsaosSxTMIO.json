@@ -1,0 +1,107 @@
+{
+ "_id": "ni2PWXsaosSxTMIO",
+ "name": "Basidiron",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 8,
+   "alt": "11"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "-",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Neutral",
+  "xp": 800,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los basidiron son hongos muy peculiares, y difíciles de encontrar, y podríamos dar gracias a los dioses por ello, ya que son criaturas muy peligrosas. Viven en dungeons y cuevas oscuras y húmedas, creciendo generalmente en el techo o las paredes. Se asemejan a conos membranosos oscuros, como paraguas invertidos, de cuyo interior sobresalen pedúnculos peludos. Estas criaturas son capaces de lanzar una nube tóxica que causa alucinaciones a todos aquellos dentro del radio de acción de la misma, generalmente en un área de seis metros cuadrados. Los efectos pueden ser muy diversos, tal y como recogemos en esta tabla: La víctima cree que se encuentra en una laguna o marjal y se está hundiendo en el fango, de manera que empieza a desves- 1 tirse frenéticamente La víctima cree que está siendo atacada por cientos de arañas pequeñas, así que empieza a asestar mandobles a diestro y 2 siniestro 3 La víctima cree que un objeto que porta en su mano es una serpiente, así que lo suelta y se aleja del mismo 4 La víctima cree que se ahoga, así que empieza a respirar pesadamente cogiéndose de la garganta y gritando 5 La víctima cree que ha sido envenenada, así que empieza a aullar de terror intentando provocarse el vómito La víctima cree que sus compañeros han contraído una enfermedad muy contagiosa, así que se aleja de los mismos des- 6 pavorido La víctima cree que está ardiendo, así que comienza a lanzarse todo tipo de líquidos encima para intentar apagar las llamas, 7 arrojándose al agua si hubiera posibilidad, como un río o similar en las proximidades La víctima cree que está infestado por sanguijuelas o similares, así que comienza a quitarse la ropa y su armadura para intentar eliminar 8 todos los bichos de su cuerpo, al tiempo que grita y danza alocadamente</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 8; DG 5d8 (36 pg); MV -; ATQ Ataque nube alucinatoria (Especial); TS Guerrero nivel 8; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "XWmLK0rvCYPQH7RO",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque nube alucinatoria</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Ataque nube alucinatoria"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ni2PWXsaosSxTMIO.XWmLK0rvCYPQH7RO"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Basidiron",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ni2PWXsaosSxTMIO"
+}

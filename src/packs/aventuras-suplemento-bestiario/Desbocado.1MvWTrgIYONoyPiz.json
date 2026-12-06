@@ -1,0 +1,144 @@
+{
+ "_id": "1MvWTrgIYONoyPiz",
+ "name": "Desbocado",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 14,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 65,
+   "max": 65
+  },
+  "ac": {
+   "value": -4,
+   "alt": "23"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G14",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 3750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los desbocados o so-ut son criaturas muy raras que solo viven para destruir el trabajo del hombre. No conocen el miedo y odian todo lo relacionado con el hombre, como las armas y las construcciones. Generalmente estas criaturas duermen profundamente durante el día, de tal manera que un aventurero podría pasar por encima suyo sin despertarlo. Es una criatura enorme de seis patas con escamas de color verde o gris cubriendo la totalidad de su cuerpo. Estas escamas son inusualmente resistentes y casi imposibles de atravesar. Las cuatro patas traseras son gruesas y redondeadas, mientras que las dos patas delanteras tienen garras largas y afiladas. El rostro parece sacado de una pesadilla, con grandes colmillos y ojos rojos brillantes. Su nariz es similar a un cuerno rudimentario, y las orejas son pequeñas y redondeadas. Su oído es muy pobre, pero lo compensa con su agudo olfato. El desbocado ataca solo de noche. Su carga causa miedo en todas las criaturas inteligentes. Se permite una tirada de salvación contra conjuros para evitar su efecto. Las criaturas de 6 más dados de golpe obtienen un bonificador de +2 a la tirada; y las de 9 dados de golpe son inmunes. Los que sucumben al miedo huyen durante 2d8 asaltos o hasta que pierden de vista al desbocado, lo que tarde más tiempo.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -4; DG 14 + 2; MV 18 metros; ATQ 2 garras o 1 mordisco (2d6 / 2d6 + especial o 3d6); TS G14; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "iAMU09NsNZaTd1nS",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1MvWTrgIYONoyPiz.iAMU09NsNZaTd1nS"
+  },
+  {
+   "_id": "IbhuvNdQgiAYTUvc",
+   "name": "+ especial o",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ especial o</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1MvWTrgIYONoyPiz.IbhuvNdQgiAYTUvc"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Desbocado",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!1MvWTrgIYONoyPiz"
+}

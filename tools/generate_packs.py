@@ -495,7 +495,7 @@ for _g in ("aventuras", "cronicas"):
             _d["system"]["features"] = [{"name": re.sub(r"\s*\([^)]*\)\s*$", "", f["name"]), "description": f["system"]["description"], "level": f["system"]["level"]}
                                       for f in sorted(_by.get(_pre + _d["name"], []), key=lambda x: (x["system"]["level"], x["name"]))]
 
-LAB2={"bestiario":"Bestiario","armas":"Armas","armaduras":"Armaduras","equipo":"Equipo","transporte":"Transporte y servicios","conjuros":"Conjuros","objetos-magicos":"Objetos mágicos","clases":"Clases","especies":"Especies","tablas":"Tablas aleatorias","rasgos":"Rasgos y habilidades"}
+LAB2={"suplemento-conjuros":"Suplemento: Conjuros","suplemento-clases":"Suplemento: Clases","suplemento-bestiario":"Suplemento: Bestiario","suplemento-armas":"Suplemento: Armas","suplemento-armaduras":"Suplemento: Armaduras","suplemento-equipo":"Suplemento: Equipo","suplemento-objetos-magicos":"Suplemento: Objetos mágicos","suplemento-tablas":"Suplemento: Tablas aleatorias","bestiario":"Bestiario","armas":"Armas","armaduras":"Armaduras","equipo":"Equipo","transporte":"Transporte y servicios","conjuros":"Conjuros","objetos-magicos":"Objetos mágicos","clases":"Clases","especies":"Especies","tablas":"Tablas aleatorias","rasgos":"Rasgos y habilidades"}
 # ================= TABLAS ALEATORIAS (RollTable) =================
 import tables_data
 tables = {}
@@ -545,6 +545,9 @@ for _n, _tr, _pa, _ac, _vm, _ca, _kg, _pe in estelar_tablas.VEHICULOS:
         + p("1 punto estructural equivale a 5 puntos de vida normales; a 0 PE el vehículo queda destruido."), "quantity": 1, "weight": 0, "ve": 0, "cost": "", "equipped": False, "acBonus": 0, "saveBonus": 0})
 for _n, _t in estelar_tablas.ARMAS_VEHICULO:
     add("estelar-transporte", "estelar", "equipment", _n, {"description": p(_t), "quantity": 1, "weight": 0, "ve": 0, "cost": "", "equipped": False, "acBonus": 0, "saveBonus": 0})
+
+import suplemento_packs
+suplemento_packs.build(globals())
 
 if os.path.isdir(OUT): shutil.rmtree(OUT)
 for pack,docs in packs.items():

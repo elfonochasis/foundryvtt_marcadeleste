@@ -1,0 +1,107 @@
+{
+ "_id": "dXfhe9hd0neitCB0",
+ "name": "Abeja gigante asesina",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 60,
+  "movementText": "60 metros volando",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Neutral  Estas abejas gigantes son parientes de la abeja común, que viven en lo más profundo de los bosques y en complejos subterráneos. Habitan en grandes colmenas, con docenas de individuos. Estas abejas tienen el tamaño de un gato montés y poseen una picadura mortal. Cualquier desgraciado golpeado por el aguijonazo de estas asesinas voladoras deberá realizar una tirada de salvación contra veneno o morirá en 1d4+1 asaltos. Afortunadamente, estas abejas pierden el aguijón con el primer ataque, exitoso o no, y se retirará después de este único ataque.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 3; MV 60 metros volando; ATQ 1 aguijonazo (una sola vez) (1d8 + veneno mortal); TS G3; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "hKR12NdrS1D0HVQi",
+   "name": "+ veneno mortal",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ veneno mortal</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!dXfhe9hd0neitCB0.hKR12NdrS1D0HVQi"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Abeja gigante asesina",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!dXfhe9hd0neitCB0"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "XRlVjT8M9QzELdBL",
+ "name": "La Llamada de la Naturaleza",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este es uno de los más potentes conjuros que un druida pue de emplear, ya que le permite convocar a una bestia, animal, aberración o monstruo de la naturaleza de hasta 20 DG que luche por él, o varias criaturas que en total sumen esos 20 DG, incluyendo gigantes, fatas, elementales, animales terri bles, bestias mágicas, etc. El Narrador deberá escoger qué ti pos de criaturas están presentes y son susceptibles de acudir según el entorno en el que se encuentre el druida. Será el Narrador el encargado de establecer el tiempo que la criatura permanezca a su lado.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Especial",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XRlVjT8M9QzELdBL"
+}

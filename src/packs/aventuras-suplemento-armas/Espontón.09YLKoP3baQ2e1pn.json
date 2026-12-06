@@ -1,0 +1,37 @@
+{
+ "_id": "09YLKoP3baQ2e1pn",
+ "name": "Espontón",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El espontón es un arma de asta, propia de los oficiales del ejército de Salmanasar, provista de una hoja ancha de doble filo y nervadura central. Hacha de Asta o Petos: Esta arma consta de una hoja de hacha colocada sobre un asta de madera para que pueda usarse a dos manos. Su cabeza suele ir armada de distintos petos (cuchillas, púas y mazas opuestas a la hoja, afiladas o sin afilar). Es una herramienta temible, empleada por muchos pueblos en Valion y Cirinea.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 3,
+  "ve": 0,
+  "cost": 8,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!09YLKoP3baQ2e1pn"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "9J2RG5B9NxRfHoCk",
+ "name": "Boleadora",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Las boleadoras son un arma a distancia empleada típicamente en Barambali. Este ingenio consta de dos o tres bolas de piedra o metal unidas por una cuerda o cable. Generalmente se lanzan a los pies o patas de la víctima a fin de atraparla. Los guerreros pantera del Barambali usan las boleadoras para inmovilizar animales y darles caza.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 1,
+  "ve": 0,
+  "cost": 5,
+  "damage": "1d4",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": true,
+  "range": "10",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma arrojadiza"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9J2RG5B9NxRfHoCk"
+}

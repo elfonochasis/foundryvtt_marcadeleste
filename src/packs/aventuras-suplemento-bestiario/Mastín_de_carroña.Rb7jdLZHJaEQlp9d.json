@@ -1,0 +1,107 @@
+{
+ "_id": "Rb7jdLZHJaEQlp9d",
+ "name": "Mastín de carroña",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 26,
+   "max": 26
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 275,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estos bichos, horribles de apariencia, tienen el cuerpo de un mastín, recubierto de pústulas y heridas abiertas, pútridas; y en lugar de cabeza poseen una especie de acúmulo asqueroso de gusanos bamboleantes, como si se tratase de miles de pequeños tentáculos. En verdad son una suerte de apéndices capaces de adherirse la piel de la criatura atacada para succionar su sangre. Pero estas criaturas hacen algo más que succionar la sangre, pues se alimentan de magia, atacando casi exclusivamente a los lanzadores de conjuros, especialmente magos. Con cada ataque con éxito, son capaces de borrar dos conjuros al azar de la lista de hechizos memorizados para el día. Además, ya que poseen la habilidad innata de detectar magia, pueden localizar a grandes distancias a los magos y clérigos, u otro tipo de lanzadores de conjuros, con excepción de los tiefling, a los que temen.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7 (armadura natural glutinosa o pe gajosa); DG 3d8 (26 pg); MV 9 metros; ATQ 1 mordisco (Golpetazo 1d6 más consunción de magia); TS Guerrero nivel 3; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "3cs5qB78UEqJ2RbJ",
+   "name": "Golpetazo más consunción de magia",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo más consunción de magia</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Rb7jdLZHJaEQlp9d.3cs5qB78UEqJ2RbJ"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Mastín de carroña",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Rb7jdLZHJaEQlp9d"
+}

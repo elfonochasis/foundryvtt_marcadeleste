@@ -1,0 +1,30 @@
+{
+ "_id": "LW8VOTxoQv9Cvkqh",
+ "name": "Ojos de muerte",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Tras su ingesta, este veneno provoca una fuerte sequedad en la boca y sabor amargo en cualquier bebida o comida que se tome. Es por estas características por las que es fácilmente detectable; por ello, suele administrarse por otras vías. Diez minutos después de ser afectado por esta sustancia, el intoxicado perderá el sentido de la vista durante veinticuatro horas, como si estuviese afectado por un hechizo de Ceguera. Debido a este efecto prolongado, suele intoxicarse con él a aquella víctima a la que más tarde se desea asesinar, o bien como forma de inhabilitar para el combate a un miembro</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 300.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LW8VOTxoQv9Cvkqh"
+}

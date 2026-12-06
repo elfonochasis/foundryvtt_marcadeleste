@@ -1,0 +1,30 @@
+{
+ "_id": "SCCku32L6uzs6f2h",
+ "name": "Látigo de serpientes",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Entregado solo a madres matronas y sumas sacerdotisas, este látigo +1 posee una característica singular: los extremos de sus colas tienen forma de cabezas de serpiente, las cuales sisean y muerden cuando se usa. Las cabezas de serpiente inoculan un veneno extremadamente doloroso al desdichado que sufre su mordisco. En términos de juego, cada golpe recibido que produzca daño en el objetivo exigirá una tirada exitosa de salvación contra veneno, que, de no ser superada, volverá loco de dolor al afectado, al que se considerará en estado paralizado. La víctima tiene derecho a una tirada de salvación cada asalto para librarse del efecto. Estos látigos pueden ser de cinco, siete o nueve colas, dependiendo del rango de la sacerdotisa. Los dos últimos tienen un factor de mejora de +2 y +3 respectivamente y hacen que la tirada de salvación contra su veneno tenga un penalizador de -1 y -2. Si el que empuña este arma no es una sacerdotisa de Dregol, el arma se volverá contra él, intentando morderle y negándose a atacar a nadie que no sea el que empuña el látigo de manera fraudulenta. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 200000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SCCku32L6uzs6f2h"
+}

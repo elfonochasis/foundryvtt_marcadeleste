@@ -1,0 +1,107 @@
+{
+ "_id": "XmKcu21Ye6PLCtqO",
+ "name": "Noctala",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 17,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 76,
+   "max": 76
+  },
+  "ac": {
+   "value": -8,
+   "alt": "27"
+  },
+  "ba": 11,
+  "attackBonus": 0,
+  "movement": 34,
+  "movementText": "34 metros /24 volando",
+  "saves": {
+   "veneno": 4,
+   "varitas": 4,
+   "paralisis": 5,
+   "aliento": 4,
+   "conjuros": 7
+  },
+  "saveText": "G17",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "N/A",
+  "alignment": "Caótico",
+  "xp": 7750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Parece un murciélago gigantesco, negro, de 15 metros de envergadura. Su ataque inicial suele ser un picado, y su elevada velocidad le otorga un 90% de posibilidades de sorprender a sus oponentes (a no ser que estos ya tengan experiencia con las noctumbras, como se ha explicado anteriormente). Cualquiera que sea golpeado por una noctala debe superar una salvación contra conjuros: si la falla, se convierte en un murciélago gigante (ver el hechizo de mago/elfo nivel 8 polimorfar objeto). Cualquiera transformado en murciélago se convierte en su siervo (como si estuviera bajo un efecto de hechizar persona) hasta que el efecto de polimorfar sea disipado. La noctala puede intentar golpear los objetos de una de sus víctimas en vez de causar daño físico. Utilizará este ataque si su víctima consigue dañarle o si sus defensas impiden a este monstruo impactar con sus ataques normales. Este ataque requiere de una tirada de ataque normal con un bonificador de +4; si consigue impactar, golpea al objeto. El efecto del ataque es el drenaje de un punto de bonificador mágico del objeto. No afecta a los objetos sin bonificador. Los objetivos más habituales suelen ser un escudo o arma que porte el defensor. Los puntos de bonificador perdidos pueden recuperarse con un conjuro de disipar el mal lanzado sobre el objeto, o mediante un quitar maldición lanzado por un conjurador de nivel 20 o superior.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -8; DG 17; MV 34 metros /24 volando; ATQ 1 mordisco (ver descripción) (1d6 +2); TS G17; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "tAz6m73aKWaZpbHj",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XmKcu21Ye6PLCtqO.tAz6m73aKWaZpbHj"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Noctala",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!XmKcu21Ye6PLCtqO"
+}

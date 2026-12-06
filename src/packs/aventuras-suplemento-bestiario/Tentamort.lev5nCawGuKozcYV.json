@@ -1,0 +1,144 @@
+{
+ "_id": "lev5nCawGuKozcYV",
+ "name": "Tentamort",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 1,
+  "movementText": "1 metro",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los tentamorts son depredadores de dungeon emparentados con los calamares. Su cuerpo/ cabeza es una esfera carnosa de 60 centímetros de diámetro, cubierta por una coraza quitinosa. Esta cabeza/cuerpo contiene todos los órganos vitales y los perceptivos (olfato, gusto y oído). En la parte inferior del cuerpo tiene entre 6 u 8 tentáculos cortos succionadores. Le sirven de pies y le permiten adherirse a cualquier superficie. Son su única manera de locomoción. Dos tentáculos más grandes le salen de la cabeza, de 3’5 metros de largo. No tienen ojos, pero todo su cuerpo es un órgano delicado que percibe el calor corporal. La respiración se realiza a través de 3 agujeros colocados justo por encima de los pies. Su piel es de color gris verde. El tentamort se arrastra a través de los corredores de los dungeons, utilizando su sentido del olfato para encontrar una intersección muy transitada (una puerta o algo parecido), y se pega al techo o a la pared, esperando a que pase una presa. Cualquier criatura que se acerque a 3 metros del monstruo será atacado por los dos tentáculos más grandes. Estos tienen 2 dados de golpe cada uno, mientras que la cabeza tiene 4, pero ataca como un monstruo de 4 dados de golpe. Cuando se reduce un tentáculo a 0 puntos de golpe, éste es seccionado. Se regeneran completamente en una semana. Cortar un tentáculo no afecta al otro. La única manera de matar a un tentamort es acabar con el cuerpo. Cada tentáculo puede golpear a un oponente y, además, cada uno tiene un ataque especial. Uno es un poderoso constrictor, agarrando a su presa si golpea a un enemigo con una tirada superior en 2 puntos al número requerido, o un 20 natural. Las víctimas apresadas no pueden usar armas, lanzar conjuros o mover los brazos. Pueden hacer una tirada de presa para soltarse con un penalizador de -2. Cada asalto subsiguiente el tentamort inflige automáticamente 1d6 puntos de daño por constricción. El otro tentáculo es mucho más letal. De la punta sale un apéndice óseo. Como el tentáculo anterior, agarra a su presa con un 20 o superando el número requerido para impactar en 2 puntos. Este tentáculo, sin embargo, no constriñe. En vez de eso, al asalto siguiente la aguja de hueso se clava en la víctima sin tirada de ataque. Durante los siguientes dos asaltos el tentamort inyecta un fluido tipo saliva dentro del cuerpo. Este fluido ablanda los músculos y órganos de la víctima para que después puedan ser absorbidos con la aguja de hueso. Si se corta el tentáculo mientras inyecta, se puede salvar a la víctima lanzándole un conjuro de curar enfermedad durante la siguiente hora. Las criaturas que reciban la inyección completa mueren automáticamente 3 asaltos después. Un conjuro de sanar negará el fluido, como también lo hará un regenerar seguido de un curar heridas. Si dos víctimas están al alcance, los tentáculos atacan simultáneamente. Si solo hay una presa, ambos atacan a la misma. Los tentamort responden a estímulos muy básicos. Se alejan rápidamente del fuego o del frío. A no ser que estén muy hambrientos, dejarán de atacar después de perder un tentáculo.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3 (tentáculos), 1 (cuerpo); DG 2 cada tentáculo, 4 el cuerpo; MV 1 metro; ATQ 1 tentáculo (1d6 / 1d6); TS G5; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "WkDghvBcWib8lQYL",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lev5nCawGuKozcYV.WkDghvBcWib8lQYL"
+  },
+  {
+   "_id": "TsJ3n5dK0mo0QDAe",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lev5nCawGuKozcYV.TsJ3n5dK0mo0QDAe"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Tentamort",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lev5nCawGuKozcYV"
+}

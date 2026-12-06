@@ -1,0 +1,107 @@
+{
+ "_id": "Eeqk8z30CXhDrM9I",
+ "name": "Catoblepas",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1250,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: 500 mo Alineamiento: Neutral  El catoblepas es una criatura de origen arcano muy extraña y extremadamente peligrosa. No obstante, es un ser pacífico que se alimenta de plantas venenosas en los pantanos y marjales donde vive. Su aspecto es de un hipopótamo dotado de un largo cuello de piel rugosa terminado en una pequeña cabeza parecida a la de un cerdo salvaje o jabalí. Su cola es también larga, terminada en una protuberancia de hueso muy dura que usa para golpear con saña a sus enemigos. Cualquier criatura en la que el catoblepas pose su mirada debe superar una tirada de salvación contra muerte para no fallecer al instante. Hay que hacer notar que la mirada del catoblepas no funciona del mismo modo que el ataque de mirada de una medusa o el basilisco, pues al contrario que éstos, al catoblepas le basta con fijar su mirada sin necesidad de cruzar la mirada en la víctima, de ahí la peligrosidad de esta contrario que éstos, al catoblepas le basta con fijar su mirada sin necesidad de cruzar la mirada en la víctima, de ahí la peligrosidad de esta criatura.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 7; MV 9 metros; ATQ 1 coletazo / 1 ataque de mirada (1d6 / especial); TS EX7; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "V69f8kwDBdX7mwbK",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Eeqk8z30CXhDrM9I.V69f8kwDBdX7mwbK"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Catoblepas",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Eeqk8z30CXhDrM9I"
+}

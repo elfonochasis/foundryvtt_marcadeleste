@@ -1,0 +1,30 @@
+{
+ "_id": "Wfz3hplSR5W99mKT",
+ "name": "Vora",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Droga creada a través de las esporas emocionales de los micónidos. Produce en el consumidor el mismo sentimiento que estuviese experimentando el micónido cuando las exhaló.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 150.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Wfz3hplSR5W99mKT"
+}

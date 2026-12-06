@@ -1,0 +1,218 @@
+{
+ "_id": "1DLwQS1TYUOW3zou",
+ "name": "Dracolisco",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 3
+  },
+  "hp": {
+   "value": 34,
+   "max": 34
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 15 metros volando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 1500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El dracolisco es el resultado de la unión entre un dragón negro y un basilisco. Se trata de un monstruo con aspecto de dragón, color marrón oscuro, que se mueve con relativa rapidez sobre sus 6 patas. De su hocico le sale un pequeño cuerno curvo, como el de un rinoceronte. Tiene dos alas con las que puede volar, pero solo durante cortos períodos de tiempo -un turno o dos como máximo. Este monstruo mide 4’5 metros y pesa 1.500 kilos. Pueden hablar una variante del idioma de los dragones. Su hábitat es similar al de su pariente dracónico. La variedad más común, la negra, mora en pantanos cálidos o bajo tierra. Nadie sabe cómo se originó la especie, pero se especula con la posibilidad de que haya un dracolisco por cada variedad de dragón. Hasta ahora todos los testimonios (pocos) hablan de la variedad basada en el dragón negro. Este horror puede atacar con las garras de sus patas delanteras y a mordiscos. Además, dispone de un arma de aliento similar a la de los dragones: un chorro de ácido de metro y medio de ancho y 15 de largo. El ácido inflige 4d6 de daño, la mitad si se supera una salvación contra arma de aliento. El dracolisco puede escupir hasta 3 veces al día. Sus ojos pueden petrificara cualquier oponente a 6 metros o menos del monstruo si le miran a los ojos y no superan una salvación contra petrificación. Dado que sus ojos están protegidos por una membrana, el monstruo solo se ve afectado por su propia mirada en un 10% de las ocasiones. Los oponentes en cuerpo a cuerpo que deseen luchar sin mirarle tendrán un penalizador de -4 a sus tiradas de ataque. Este ser obtendrá a su vez un bono de +2 a las tiradas de ataque contra estos oponentes. Estas criaturas son inmunes al elemento relacionado con su origen dracónico (en el caso del dracolisco negro, el ácido). Dragón De todas las criaturas existentes en el universo, los dragones son los más temidos y odiados. Incluso los guerreros más templados y los magos más sabios se echan a temblar ante la presencia de una gran sierpe. Ancianos como el mundo, los dragones pueden presentar una gran variedad de cromatismos y conductas, si bien comparten un pasado común que los caracteriza como criaturas singulares. Todos viven aislados del mundo de los hombres y raramente se relacionan con ellos salvo para salvaguardar sus tesoros, a los cuales son muy aficionados, o para defenderse en caso de necesidad. Poco les importan las disputas de las insignificantes criaturas que habitan más allá de sus dominios. Pasan la mayor parte del tiempo en un estado de semiletargo, adormecidos sobre inmensas pilas de monedas y objetos de gran valor, que atesoran con devoción y han recopilado a lo largo de siglos. Lejos de las convicciones que existen sobre los dragones, su mayor poder no es su temido aliento. Su principal y mayor arma reside en su sabiduría, pues los dragones pueden llegar a vivir cientos de años, lo cual les convierte en criaturas extremadamente inteligentes y suspicaces. Desconfían de cualquiera que se atreva a traspasar sus dominios, aunque se muestran receptivos a las adulaciones. No hay mejor defensa contra un dragón que insuflarle palabras de admiración que alimenten su orgullo. De una poderosa fortaleza física, los dragones son fieros luchadores cuando se les ofende o agrede. Sus terribles garras son capaces de descuartizar a fuertes guerreros de un solo zarpazo y su aliento puede acabar con ejércitos enteros. Con sus dos enormes alas, que son capaces de batir con fuerza, pueden recorrer largas distancias en muy poco tiempo y atacar a comunidades que han visto como sus hogares quedaban reducidos a cenizas en segundos tras el vuelo de un dragón.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 7 + 3; MV 9 metros, 15 metros volando; ATQ 2 garras / 1 mordisco / 1 arma de aliento (1d6 / 1d6 / 1d10 + 2 / 4d6); TS G7; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "DyiObBuBGjWmWQfx",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1DLwQS1TYUOW3zou.DyiObBuBGjWmWQfx"
+  },
+  {
+   "_id": "INBfpMfhxFMBMFT4",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1DLwQS1TYUOW3zou.INBfpMfhxFMBMFT4"
+  },
+  {
+   "_id": "t1kIbHhzxHFkTigZ",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1DLwQS1TYUOW3zou.t1kIbHhzxHFkTigZ"
+  },
+  {
+   "_id": "UnxRsx6CGkDlH3gh",
+   "name": "Ataque 4",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1DLwQS1TYUOW3zou.UnxRsx6CGkDlH3gh"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dracolisco",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!1DLwQS1TYUOW3zou"
+}

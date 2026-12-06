@@ -1,0 +1,107 @@
+{
+ "_id": "Ey2IEs46cxEwPobE",
+ "name": "Guardián de la Cripta",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Los guardianes de la cripta son muertos vivientes creados por malignos clérigos para guardar sus tumbas, criptas y dungeons. Estas criaturas se presentan de normal como esqueletos descarnados cubiertos con túnicas oscuras. Las cuencas vacías de sus ojos brillan con una luz roja intensa y una ola de frío gélido parece brotar de la criatura, helando la sangre en las venas de todo aquel que contemple con horror su figura. Los guardianes de cripta pueden atacar con armas o bien propinando un golpetazo a sus víctimas, que tendrá que tener éxito en una tirada de salvación contra conjuro para no perder 1d4 puntos de característica en FUE. Además, todo aquel que vea a la criatura, debe realizar una tirada de salvación contra miedo para no huir presa del pánico por 1d6 asaltos. Además, dos veces al día, la criatura puede golpear a un sujeto y teletransportarlo contra su voluntad y siempre que la víctima falle una tirada de salvación contra conjuros, por lo general al exterior del dungeon, fuera de la cripta, en la superficie (caso de ser un subterráneo), o a cualquier otro sitio a elección del Narrador.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 8; MV 9 metros; ATQ 1 + especial (1d10); TS G8; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "XaN10maZFlpAGPMj",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Ey2IEs46cxEwPobE.XaN10maZFlpAGPMj"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Guardián de la Cripta",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Ey2IEs46cxEwPobE"
+}

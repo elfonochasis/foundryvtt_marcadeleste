@@ -1,0 +1,30 @@
+{
+ "_id": "Qz5sgsOctjlARsQD",
+ "name": "Bastón del dolor",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Todas aquellas criaturas que se hallen a cincuenta metros o menos de este bastón no pueden curarse, ni por medios mágicos ni naturales. Además, todas aquellas heridas que generen efectos de sangrado no se cerrarán dentro de dicho rango de efecto. Adicionalmente, los venenos no podrán ser tratados ni se purgarán de manera natural del cuerpo en que se hallen. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 110000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Qz5sgsOctjlARsQD"
+}

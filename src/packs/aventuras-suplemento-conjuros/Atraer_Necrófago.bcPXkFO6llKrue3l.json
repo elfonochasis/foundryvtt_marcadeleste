@@ -1,0 +1,34 @@
+{
+ "_id": "bcPXkFO6llKrue3l",
+ "name": "Atraer Necrófago",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este es un conjuro maligno en esencia, solo apto por ende para nigromantes, magos malvados y caóticos. Si el hechicero tiene éxito en un complicado ritual de 2d12 horas de dura ción, podrá atraer a un necrófago (siempre que haya alguna de estas criaturas cerca, a criterio del Narrador), que se pon drá a las órdenes del mago como su sirviente, protegiéndole y sirviéndole como si de un familiar ayudante se tratase, siem pre que como contrapartida el lanzador sea capaz de pro porcionarle comida (carroña) en abundancia y una guarida segura y cómoda. El necrófago así convocado dispondrá de una inteligencia excepcional y al menos 10 PG. El vínculo que se establece entre ambos es mental, por lo que el mago es capaz de captar las emociones y sentimientos de la criatura, así como sus inquietudes. Del mismo modo, el monstruo puede recibir instrucciones sencillas de su amo. Si el necrófago se separa del conjurador una distancia superior a dos kilómetros, el hechizo quedará roto.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "2 kilómetros por nivel",
+  "duration": "Indefinida",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bcPXkFO6llKrue3l"
+}

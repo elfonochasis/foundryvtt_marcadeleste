@@ -1,0 +1,181 @@
+{
+ "_id": "t9BkEQVEf6ku2WqL",
+ "name": "Tembo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>/ 1d6 / 1d6 Salvación: EN5 Moral: 12 Alineamiento: Caótico  El tembo es una despreciable criatura, odiada y temida en todos los lugares. Este monstruo camina habitualmente a 4 patas como si fuera un felino. Su piel está cubierta por escamas de color marrón tostado. Sus cuatro miembros terminan en garras largas y afiladas, y enormes colmillos sobresalen por debajo de los labios carnosos de su morro cuadrado. Sus grandes orejas situadas a ambos lados de su cabeza le permiten captar los sonidos en cualquier dirección (pueden girar sin restricción). Los tembos hablan su propia lengua, y debido a su elevada inteligencia algunos aprenden los idiomas de los humanos y semihumanos. Hablan estas lenguas a base de gruñidos mientras babean, lo que puede ser tan desconcertante como los temas de los que deciden hablar. Les encanta el combate, y se lanzan al cuerpo a cuerpo en una danza furiosa de sangre y muerte. Saltan hacia una víctima y atacan con sus cuatro garras a la vez que propinan un mordisco. Las garras frontales tienen más fuerza que las traseras, por lo que causan mayor daño. Su ataque más devastador toma la forma de un temible mordisco. Si tiene éxito con este inflige daño y además la víctima debe superar una salvación contra veneno/muerte o perderá un nivel de experiencia. La tirada de salvación debe realizarse cada vez que un mordisco impacta. Cuando son atacados desde la distancia, el diestro tembo puede esquivar todo tipo de proyectiles con un resultado de 1 - 5 en 1d10. Su rapidez en la batalla es increíble, por ello, a la hora de calcular la iniciativa, esta criatura puede lanzar 2d6 y elegir el resultado más alto. Una vez por día puede cambiar la coloración de su piel para desparecer de la vista, incluso en medio de una refriega. Este efecto se trata igual que un conjuro de invisibilidad. Estas bestias son muy audaces, y siempre lucharán hasta la muerte en lugar de huir de la batalla. Los tembos suelen habitar en yermos desérticos en pequeñas manadas que poseen una organización social mínima. Cada miembro actúa según sus propios deseos, no comparte las presas y no se somete a ningún líder. El único rasgo de cohesión que muestran es que si un tembo es atacado, la manada entera corre a ayudarle. Los tembos prefieren alimentarse de criaturas jóvenes (por crueldad básicamente), engullendo animales recién nacidos de un tirón. Se sabe que para encontrar sus presas se han adentrado en comunidades élficas, capturando niños elfos, o bien en los subterráneos de los enanos para hacerse con sus carnosos vástagos, y también incluso en ciudades y pueblos de los hombres, para robar sus niños. Estos hechos los han convertido en objetos universales de miedo y odio. Incluso aquellas razas con una enemistad notoria como elfos y enanos han abandonado las armas momentáneamente para deshacerse de un grupo de tembos antes de que éstos pudieran darse un festín con sus hijos.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 5; MV 15 metros; ATQ 1 mordisco / 2 garras delanteras / 2 garras traseras (1d10 + drenaje de energía / 1d8 / 1d8); TS ; ML .</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "wK8buuhqPrb1b99X",
+   "name": "+ drenaje de energía",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ drenaje de energía</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!t9BkEQVEf6ku2WqL.wK8buuhqPrb1b99X"
+  },
+  {
+   "_id": "YSGc8YzroysDu9T5",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!t9BkEQVEf6ku2WqL.YSGc8YzroysDu9T5"
+  },
+  {
+   "_id": "NHB5CnAYqHxnyQTR",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!t9BkEQVEf6ku2WqL.NHB5CnAYqHxnyQTR"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Tembo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!t9BkEQVEf6ku2WqL"
+}

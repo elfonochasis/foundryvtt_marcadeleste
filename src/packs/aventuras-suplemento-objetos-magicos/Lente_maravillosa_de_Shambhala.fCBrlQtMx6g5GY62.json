@@ -1,0 +1,30 @@
+{
+ "_id": "fCBrlQtMx6g5GY62",
+ "name": "Lente maravillosa de Shambhala",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este es en verdad un artefacto singular y maravilloso, ya que, mediante esta lente engarzada en un aro de oro puro incrustado con runas arcanas de ambarinas y dotado de un mango ebúrneo labrado del diente de un dragón ancestral, podremos leer todo tipo de escritura arcana o divina, encriptada o borrosa por efecto del paso del tiempo. La lente también es capaz de traducir cualquier idioma o runa, incluso aquellos más antiguos u olvidados. La lente puede también disipar la magia de protección o alteración de cualquier texto, ya sea mágico o no. Hay muy pocas de estas lentes por el mundo, tan escasas que se pueden contar con los dedos de una mano. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fCBrlQtMx6g5GY62"
+}

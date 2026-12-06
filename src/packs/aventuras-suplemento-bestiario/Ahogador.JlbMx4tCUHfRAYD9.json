@@ -1,0 +1,107 @@
+{
+ "_id": "JlbMx4tCUHfRAYD9",
+ "name": "Ahogador",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 3 metros trepando",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 4,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El ahogador es un pequeño monstruo cruel que habita en cuevas y cavernas. Tiene la piel de color marrón oscuro o gris, poseyendo un aspecto más o menos humanoide. El torso y la cabeza son pequeños y compactos, pero los brazos y piernas son increíblemente largos y delgados. Los miembros de esta criatura son parecidos a tentáculos cartilaginosos sin huesos, con numerosas junturas. En sus dedos, el cartílago sobresale por debajo de la piel, siendo duro y afilado. Debido a la ausencia de huesos, sus andares son desgarbados y siempre anda encorvado. Los ahogadores tienen escasa inteligencia, aunque hablan una lengua primitiva conocida por su raza. El ahogador busca presas arrastrándose por las grietas, lechos secos de ríos subterráneos y respiraderos situados en los asentamientos tanto de los enanos como de otras razas subterráneas. Cuando encuentra un lugar apropiado por donde podrían pasar criaturas humanoides, permanece al acecho. Al localizar una presa, el ahogador estira uno de sus brazos y comienza a estrangularla. El impacto inicial causa un pequeño daño, pero en los asaltos subsiguientes inflige 1d8 puntos de daño por ahogamiento de forma automática. El agarre del ahogador solo puede ser roto matando o incapacitando a la criatura. Si la presa opone demasiada resistencia o el ahogador no consigue matarla en un máximo de 6 asaltos, la criatura huye rápidamente.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 3; MV 9 metros, 3 metros trepando; ATQ 1 tentáculo (1d4); TS M3; ML 4.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "BtkEVhB385VDMwSy",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!JlbMx4tCUHfRAYD9.BtkEVhB385VDMwSy"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ahogador",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!JlbMx4tCUHfRAYD9"
+}

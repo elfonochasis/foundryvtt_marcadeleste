@@ -1,0 +1,107 @@
+{
+ "_id": "gzHQ3cZ0XUotGqxn",
+ "name": "Súcubo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/slime.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "",
+  "xp": 9000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Los súcubos son, si cabe, las más sorprendentes criaturas demoníacas, pues destacan por su enorme belleza, que rivaliza con su malicia. Generalmente toman la forma de hermosas mujeres, dotadas de un atractivo sexual preternatural que les sirve para seducir a sus víctimas. Algunos poseen alas y vestigios de cuernos en sus cabezas. Estas criaturas solo pueden ser golpeadas por armas mágicas +2 o más poderosas. Además pueden lanzar conjuros como si fueran magos de nivel 10º.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 10; MV 9 metros; ATQ 1 golpetazo o arma (1d8 o arma); TS EL10; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "9GBx1V92EgV5lcOx",
+   "name": "O arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>O arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!gzHQ3cZ0XUotGqxn.9GBx1V92EgV5lcOx"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Súcubo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!gzHQ3cZ0XUotGqxn"
+}

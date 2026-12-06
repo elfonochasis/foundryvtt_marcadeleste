@@ -1,0 +1,107 @@
+{
+ "_id": "RIS8s2d2anZ6xR6Q",
+ "name": "Demonio guardián",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 56,
+   "max": 56
+  },
+  "ac": {
+   "value": -1,
+   "alt": "20"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Sus armas generalmente son mágicas y poderosas",
+  "alignment": "Caótico",
+  "xp": 800,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estas criaturas son convocadas por poderosos conjuradores para guardar tesoros o lugares de especial relevancia. Estos demonios van armados con todo tipo de armas mágicas, normalmente dagas o espadas cortas, además pueden lanzar algunos conjuros a voluntad, aquellos elegidos por el mago encargado de convocarles. Del mismo modo, son inmunes al ácido y todo tipo de venenos, y resistentes a la magia. No se les puede encantar y tampoco dormir por medios arcanos. Sólo pueden ser dañados por armas mágicas +1 o superior. Además, tienen un contacto telepático con el hechicero que los convocó.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -1 (armadura natural mágica); DG 8 (56 pg); MV 9 metros; ATQ 2 armas, conjuros de mago (1d6 +2); TS Elfo nivel 8; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "eTt6C1bw4YC0I5L6",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!RIS8s2d2anZ6xR6Q.eTt6C1bw4YC0I5L6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Demonio guardián",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!RIS8s2d2anZ6xR6Q"
+}

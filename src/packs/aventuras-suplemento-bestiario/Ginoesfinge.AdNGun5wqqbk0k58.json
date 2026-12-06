@@ -1,0 +1,144 @@
+{
+ "_id": "AdNGun5wqqbk0k58",
+ "name": "Ginoesfinge",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": -1,
+   "alt": "20"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros/ 24 metros volando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "N/A",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Es la contrapartida femenina de la androesfinge. No son tan poderosas como estas, pero sus conocimientos, sabiduría y astucia son mucho mayores. En combate emplean sus garras y hechizos (como mago de nivel 8, imponiendo un penalizador de -4 a las tiradas de salvación), pero normalmente prefieren negociar con sus oponentes. Solo ayudan a los extraños si hay pago de por medio. Aceptan gemas (sus preferidas), joyería, magia o saber (prosa, poesía, leyendas, acertijos, etc.) como pago por sus servicios, conocimientos o consejo. Si alguien rompe su acuerdo con una ginoesfinge, será atacado y devorado.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -1; DG 8; MV 15 metros/ 24 metros volando; ATQ 2 garras (2d4/ 2d4); TS G8; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "FH4P4s0aOXfoIIDC",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!AdNGun5wqqbk0k58.FH4P4s0aOXfoIIDC"
+  },
+  {
+   "_id": "ZKbQMe1UhoGsKhsY",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!AdNGun5wqqbk0k58.ZKbQMe1UhoGsKhsY"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ginoesfinge",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!AdNGun5wqqbk0k58"
+}

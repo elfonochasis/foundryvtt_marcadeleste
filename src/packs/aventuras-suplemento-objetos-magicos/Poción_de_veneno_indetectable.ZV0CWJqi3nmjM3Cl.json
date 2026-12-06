@@ -1,0 +1,34 @@
+{
+ "_id": "ZV0CWJqi3nmjM3Cl",
+ "name": "Poción de veneno indetectable",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/round-bottom-flask.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta insidiosa poción contiene un líquido transparente que enmascara las propiedades tóxicas de un veneno líquido o en polvo. Si dicho veneno es mezclado con esta poción al menos tres horas antes de administrarlo, aquel no podrá ser detectado por métodos convencionales (como un degustador o con Polvo detector de venenos), aunque podrá seguir siendo detectado a través de métodos mágicos, si los hubiere. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 500,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZV0CWJqi3nmjM3Cl"
+}

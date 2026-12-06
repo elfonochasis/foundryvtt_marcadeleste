@@ -1,0 +1,144 @@
+{
+ "_id": "7eUSltpqR3vZpdcd",
+ "name": "Orcinus",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 16,
+   "max": 16
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "Especial",
+  "alignment": "Legal",
+  "xp": 150,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los orcinus, también conocidos como odontocetos, son un pueblo marino humanoide que habita en zonas costeras y cuevas submarinas, acantilados y escolleras. No pocos son los que creen que el origen de este pueblo ancestral están en las orcas asesinas (tal vez un experimento mágico fallido o fruto de la evolución natural), dadas las semejanzas con estos cetáceos enormes, principalmente en los dibujos y tonalidades de su piel gomosa y ruda como la propia de las ballenas asesinas. Algo que comparten también ambas especies es la agresividad y territorialidad que muestran, y además es raro no encontrar ballenas asesinas u orcas cerca de los pueblos submarinos orcinus, pues ambas especies muestran una rara complicidad. Con todo, y siempre que uno no los incordie o agreda en su territorio, los orcinus se mostrarán tranquilos y poco dados a trifulcas, ocupados en sus quehaceres, cazando focas y leones marinos. Pero, ay de aquel que decida arrostrarlos, pues su furia y fuerza son legendarias. Pueden encontrarse orcinus podo todo Valion, especialmente en la costa sur cirinea, donde se dice se encuentran sus ciudades más populosas. Los orcinus pueden aprender magia, y veneran a sus propios dioses. Podemos encontrar orcinus clérigos o druidas, guerreros y exploradores, hembras o varones. Son seres inteligentes y hablan su propia lengua. Pueden comunicarse con todo tipo de cetáceos, y además pueden subsistir fuera del agua muchas horas sin apenas menoscabo, siempre que mantengan su piel hidratada.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3 (armadura natural); DG 3 (16 pg); MV 9 metros; ATQ 1 golpetazo/arma (1d6+2 / 1d8 lanza o tridente); TS Guerrero nivel 3; ML 9.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "YkQvaZAyuPP6Hg7o",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7eUSltpqR3vZpdcd.YkQvaZAyuPP6Hg7o"
+  },
+  {
+   "_id": "HMxKX3uGw1yqcn1o",
+   "name": "Lanza o tridente",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spears.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Lanza o tridente</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7eUSltpqR3vZpdcd.HMxKX3uGw1yqcn1o"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Orcinus",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!7eUSltpqR3vZpdcd"
+}

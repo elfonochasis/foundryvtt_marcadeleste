@@ -1,0 +1,30 @@
+{
+ "_id": "guwEcef9Iq74VShR",
+ "name": "Tinta de calor",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Fabricada exclusivamente en la ciudad de Zebestria, la tinta de calor es una mixtura mágica líquida que despide un leve calor durante siglos. Esto resulta especialmente útil para la escritura y lectura de libros, ya que permite a los usuarios de infravisión leer en la oscuridad, sin necesidad de pasar su mirada al espectro de la luz ni usar velas.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 1500.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!guwEcef9Iq74VShR"
+}

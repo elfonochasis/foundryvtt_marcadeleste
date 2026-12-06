@@ -1,0 +1,34 @@
+{
+ "_id": "FKHKLvtf2cHRP4Al",
+ "name": "Inspiración Divina de Selkis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Desde hace siglos, los sacerdotes neferitas han preguntado al dios Selkis sobre acontecimientos futuros, buscando el consejo de la divinidad para decidir el curso de acción adecuado. Selkis no siempre contesta, pues es de naturaleza taimada y gusta del engaño, dado que es a la par dios del conocimiento, del futuro y lo que está por venir. De esta manera, un clérigo que invoque este poder puede inquirir a su dios sobre la situación actual o los acontecimientos que pueden suceder en los próximos seis asaltos según el curso de acción que decidan acometer los juga dores. En definitiva, es una manera de pedir consejo al Narra dor, que será el encargado de encarnar al dios invocado. Como tal, el Narrador será justo con la información que proporcione, aunque podría presentarla de manera ornada, metafórica o fi dedignamente clara. Por supuesto, ha de evitarse ofrecer una respuesta que desequilibre sobremanera el curso de los aconte cimientos en favor de los jugadores, por lo que normalmente solo se utiliza como último recurso.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FKHKLvtf2cHRP4Al"
+}

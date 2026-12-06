@@ -1,0 +1,30 @@
+{
+ "_id": "8Fst06W1qDeTyhYf",
+ "name": "Capa de oso polar",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta capa, confeccionada con la piel de un oso polar salvaje de la Marca de los Titanes, protege del frío a su poseedor, además de ofrecerle una defensa activa contra todo ataque basado en el frío, reduciendo el daño recibido a la mitad. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8Fst06W1qDeTyhYf"
+}

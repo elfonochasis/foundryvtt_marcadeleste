@@ -1,0 +1,287 @@
+{
+ "_id": "88zkoTIZXCgkoe8w",
+ "name": "Portales fabulosos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Lanzaremos 1d12 para determinar cuál de estos portales encuentran nuestros héroes en alguno de los pasadizos dispersos por el megadungeon. El narrador se cuidará de emplear esta tabla con la morigeración requerida, pues algunos de los portales recogidos en la misma son en extremo poderosos. (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "4196u2vhbjXgYFTL",
+   "type": "text",
+   "name": "Portal de cambio de sexo de Nébula. Todo aquel que cruce este portal comenzará a sufrir una transformación en sus zonas erógenas que desembocará en un cambio de género. Así pues, el hombre trocará en mujer y la mujer en hombre. Este cambio vendrá parejo a una sensible variación en sus atributos de características. Así la mujer transformada en hombre incrementará su FUE en 1, y el hombre transformado en mujer perderá 1 en su puntuación de FUE. Las demás características pueden cambiar a discreción del narrador.",
+   "text": "Portal de cambio de sexo de Nébula. Todo aquel que cruce este portal comenzará a sufrir una transformación en sus zonas erógenas que desembocará en un cambio de género. Así pues, el hombre trocará en mujer y la mujer en hombre. Este cambio vendrá parejo a una sensible variación en sus atributos de características. Así la mujer transformada en hombre incrementará su FUE en 1, y el hombre transformado en mujer perderá 1 en su puntuación de FUE. Las demás características pueden cambiar a discreción del narrador.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.4196u2vhbjXgYFTL"
+  },
+  {
+   "_id": "zxO4Fr1gz66L8s69",
+   "type": "text",
+   "name": "Portal de cambio de alineamiento de Fistan. Todo aquel que cruce este portal verá su alineamiento cambiar ostensiblemente. De esta manera, aquel de alineamiento caótico será legal y viceversa.",
+   "text": "Portal de cambio de alineamiento de Fistan. Todo aquel que cruce este portal verá su alineamiento cambiar ostensiblemente. De esta manera, aquel de alineamiento caótico será legal y viceversa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.zxO4Fr1gz66L8s69"
+  },
+  {
+   "_id": "HSy4xD1OIVcchgoa",
+   "type": "text",
+   "name": "Portal de teletransportación involuntaria. Un individuo que cruce este portal se verá inmediatamente teletransportado a un ubicación aleatoria en el megadungeon, pudiendo cambiar de ubicación.",
+   "text": "Portal de teletransportación involuntaria. Un individuo que cruce este portal se verá inmediatamente teletransportado a un ubicación aleatoria en el megadungeon, pudiendo cambiar de ubicación.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.HSy4xD1OIVcchgoa"
+  },
+  {
+   "_id": "Mq8NXdS6RW6XgRDW",
+   "type": "text",
+   "name": "Portal de destrucción de pergaminos. Un personaje que atraviese este portal transportando cualquier tipo de pergamino, papiro o pasta de papel verá estos consumidos por un fuego mágico de color azul, incluyendo los pergaminos mágicos. Este efecto puede ser especialmente insidioso con el tema de los mapas. Así, el cartógrafo oficioso u oficial del grupo se verá de inmediato privado de sus mapas, siendo destruidos (siempre que cruce el portal). El narrador procederá a retirar el mapa o mapas que haya hecho del megadungeon hasta el momento para destruirlos.",
+   "text": "Portal de destrucción de pergaminos. Un personaje que atraviese este portal transportando cualquier tipo de pergamino, papiro o pasta de papel verá estos consumidos por un fuego mágico de color azul, incluyendo los pergaminos mágicos. Este efecto puede ser especialmente insidioso con el tema de los mapas. Así, el cartógrafo oficioso u oficial del grupo se verá de inmediato privado de sus mapas, siendo destruidos (siempre que cruce el portal). El narrador procederá a retirar el mapa o mapas que haya hecho del megadungeon hasta el momento para destruirlos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.Mq8NXdS6RW6XgRDW"
+  },
+  {
+   "_id": "iz4TYYemZL61ywhJ",
+   "type": "text",
+   "name": "Portal de pociones invertidas. Este portal revierte, inadvertidamente para el portador, los efectos de las pociones. Así pues, una poción de curar enfermedad provocará una enfermedad; o una poción de curar heridas graves causará el efecto contrario.",
+   "text": "Portal de pociones invertidas. Este portal revierte, inadvertidamente para el portador, los efectos de las pociones. Así pues, una poción de curar enfermedad provocará una enfermedad; o una poción de curar heridas graves causará el efecto contrario.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.iz4TYYemZL61ywhJ"
+  },
+  {
+   "_id": "Z9VvXhC0QRW76ysb",
+   "type": "text",
+   "name": "Portal de la carne a la piedra. Un aventurero que cruce este portal se verá transformado de repente en una estatua de piedra. Tendrá derecho a una tirada de salvación para evitar este efecto.",
+   "text": "Portal de la carne a la piedra. Un aventurero que cruce este portal se verá transformado de repente en una estatua de piedra. Tendrá derecho a una tirada de salvación para evitar este efecto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.Z9VvXhC0QRW76ysb"
+  },
+  {
+   "_id": "49hDiADdyAfR4DMz",
+   "type": "text",
+   "name": "Portal de clonar. Un personaje que cruce este portal será clonado de inmediato. Su clon aparecerá en un nivel aleatorio del megadungeon. Desde el momento de su aparición, su misión no será otra que la de encontrar a su alter ego y eliminarlo para sustituirlo. El clon estará ataviado con las mismas vestimentas y armado con armas análogas, aunque estas en ningún caso serán mágicas. El clon siempre poseerá el alineamiento inverso del ser copiado.",
+   "text": "Portal de clonar. Un personaje que cruce este portal será clonado de inmediato. Su clon aparecerá en un nivel aleatorio del megadungeon. Desde el momento de su aparición, su misión no será otra que la de encontrar a su alter ego y eliminarlo para sustituirlo. El clon estará ataviado con las mismas vestimentas y armado con armas análogas, aunque estas en ningún caso serán mágicas. El clon siempre poseerá el alineamiento inverso del ser copiado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.49hDiADdyAfR4DMz"
+  },
+  {
+   "_id": "j3AKhu02Kb9U4s78",
+   "type": "text",
+   "name": "Portal de muerte abrupta. El individuo que atraviese este portal cae muerto de inmediato si no supera una tirada de salvación contra muerte. El mismo individuo será transformado en uno de los siguientes muertos vivientes según la preceptiva tirada porcentual: 01-30 zombie, 31-50 necrófago, 51-70 necrario, 71-90 tumulario, 91-100 vampiro. El proceso de transformación en muerto viviente será progresivo. El muerto se levantará al cabo de unas horas, comenzando así su transformación. En la forma de necrario, tumulario o vampiro, el personaje recordará buena parte de sus vivencias, conservando su personalidad.",
+   "text": "Portal de muerte abrupta. El individuo que atraviese este portal cae muerto de inmediato si no supera una tirada de salvación contra muerte. El mismo individuo será transformado en uno de los siguientes muertos vivientes según la preceptiva tirada porcentual: 01-30 zombie, 31-50 necrófago, 51-70 necrario, 71-90 tumulario, 91-100 vampiro. El proceso de transformación en muerto viviente será progresivo. El muerto se levantará al cabo de unas horas, comenzando así su transformación. En la forma de necrario, tumulario o vampiro, el personaje recordará buena parte de sus vivencias, conservando su personalidad.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.j3AKhu02Kb9U4s78"
+  },
+  {
+   "_id": "S6Pc9GMt8QOhlxLr",
+   "type": "text",
+   "name": "Portal de convocar. Este umbral mágico provoca que, cuando alguien lo atraviesa, un monstruo es convocado en las inmediaciones. Cuantos más individuos crucen el portal, más monstruos serán convocados. Las bestias atraídas mágicamente las dejamos a criterio del narrador.",
+   "text": "Portal de convocar. Este umbral mágico provoca que, cuando alguien lo atraviesa, un monstruo es convocado en las inmediaciones. Cuantos más individuos crucen el portal, más monstruos serán convocados. Las bestias atraídas mágicamente las dejamos a criterio del narrador.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.S6Pc9GMt8QOhlxLr"
+  },
+  {
+   "_id": "BlYHk8fiFinsUJHi",
+   "type": "text",
+   "name": "Portal de envejecimiento o rejuvenecimiento. Este portal, aleatoriamente, puede provocar un envejecimiento prematuro o todo lo contrario en aquellos que lo franqueen. Por ejemplo, y siempre que el sujeto falle una tirada de salvación contra muerte, podrá rejuvenecer 2d20 años o viceversa. Los efectos de este conjuro pueden ser revertidos con un conjuro de quitar maldición.",
+   "text": "Portal de envejecimiento o rejuvenecimiento. Este portal, aleatoriamente, puede provocar un envejecimiento prematuro o todo lo contrario en aquellos que lo franqueen. Por ejemplo, y siempre que el sujeto falle una tirada de salvación contra muerte, podrá rejuvenecer 2d20 años o viceversa. Los efectos de este conjuro pueden ser revertidos con un conjuro de quitar maldición.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.BlYHk8fiFinsUJHi"
+  },
+  {
+   "_id": "R6JukshESttDRdsu",
+   "type": "text",
+   "name": "Portal de desintegración. Todo el que atraviese este portal quedará desintegrado si no pasa una tirada de salvación contra muerte.",
+   "text": "Portal de desintegración. Todo el que atraviese este portal quedará desintegrado si no pasa una tirada de salvación contra muerte.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.R6JukshESttDRdsu"
+  },
+  {
+   "_id": "wcwbvNYlJIkWEOEh",
+   "type": "text",
+   "name": "Portal de teletransportación lejana. El individuo es teletransportado a un lugar lejano, incluyendo otros planos de realidad. A continuación ofrecemos algunos ejemplos de lugares a los que ser teletransportado, pudiendo usar a su vez una tirada de 1d12 para determinar el destino: 1 El interior de la caverna de Shakabpa en las fronteras orientales de Losang. 2 La bodega de El Goblin de Alabastro en las Frondas de los Medianos. 3 En una de las mazmorras bajo el Castillo de Marjalnegro. 4 Algún lugar del cauce del Arroyosauce, cerca de las Colinas Azules, al sur de Robleda. 5 Una de las cámaras mortuorias de una pirámide en Neferu. 6 Cualquier lugar al azar en Vermigor, por ejemplo: en la ciudad de Stejaru, el oasis de Adadara o el oscuro y ominoso bosque de Glavan, al norte de Vasarov. 7 El territorio de una tribu salvaje de extrañas costumbres en lo profundo de las selvas del Barambali, como los mzali o los musamusa. 8 En una gruta frente a un catoblepas en el pantano de Badzar. 9 En una de las catacumbas de La Montaña del Cirineo. 10 En un arrabal oscuro de la ciudad de Xorandor. 11 En el altar sacrificial de Nguoi Rung, en la tierra de los Kamusi en Ziyarid. 12 En el planeta Rastilon.",
+   "text": "Portal de teletransportación lejana. El individuo es teletransportado a un lugar lejano, incluyendo otros planos de realidad. A continuación ofrecemos algunos ejemplos de lugares a los que ser teletransportado, pudiendo usar a su vez una tirada de 1d12 para determinar el destino: 1 El interior de la caverna de Shakabpa en las fronteras orientales de Losang. 2 La bodega de El Goblin de Alabastro en las Frondas de los Medianos. 3 En una de las mazmorras bajo el Castillo de Marjalnegro. 4 Algún lugar del cauce del Arroyosauce, cerca de las Colinas Azules, al sur de Robleda. 5 Una de las cámaras mortuorias de una pirámide en Neferu. 6 Cualquier lugar al azar en Vermigor, por ejemplo: en la ciudad de Stejaru, el oasis de Adadara o el oscuro y ominoso bosque de Glavan, al norte de Vasarov. 7 El territorio de una tribu salvaje de extrañas costumbres en lo profundo de las selvas del Barambali, como los mzali o los musamusa. 8 En una gruta frente a un catoblepas en el pantano de Badzar. 9 En una de las catacumbas de La Montaña del Cirineo. 10 En un arrabal oscuro de la ciudad de Xorandor. 11 En el altar sacrificial de Nguoi Rung, en la tierra de los Kamusi en Ziyarid. 12 En el planeta Rastilon.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!88zkoTIZXCgkoe8w.wcwbvNYlJIkWEOEh"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!88zkoTIZXCgkoe8w"
+}

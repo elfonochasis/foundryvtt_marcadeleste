@@ -1,0 +1,107 @@
+{
+ "_id": "bR8A7GBxP8ARTP2q",
+ "name": "Atrapasueños",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 60,
+  "movementText": "60 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "",
+  "alignment": "",
+  "xp": 2000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Neutral  Los atrapasueños son peligrosos monstruos oriundos del plano onírico que se alimentan de los sueños de las criaturas inteligentes del plano material. Estos seres solo son visibles en su plano, aunque en el mundo físico pueden ser detectados si se emplea el conjuro visión verdadera, que revelará su aspecto real: una especia de araña de patas finísimas que se desplazan levitando grácilmente. Un atrapasueños elegirá a su víctima cuando esta se halle descansando, sumida en un sueño profundo. La criatura abrazará al durmiente con sus invisibles patas y comenzará a alimentarse de sus sueños. Como resultado de este ataque, la víctima se levantará aturdida por la mañana, cansada, como si no hubiera dormido en absoluto, desorientada y confusa. En el caso de que se tratase de un mago, clérigo, elfo o druida, será incapaz de lanzar conjuros debido a la extrema fatiga. A la noche siguiente, el atrapasueños volverá a visitar al durmiente, con el mismo resultado, salvo que la víctima comenzará a sufrir episodios de amnesia. Este proceso se repetirá cada noche, hasta que, al cabo de 1d4+2 días, la víctima haya perdido cualquier recuerdo, experiencia o habilidad, como si de un niño se tratase, incluso será incapaz de hablar o comunicarse. Para revertir este proceso, será necesario viajar al plano onírico durante la noche para luchar contra el atrapasueños allí.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 2; DG 8; MV 60 metros; ATQ 1 golpetazo (2d8); TS E8; ML 11.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ODJGQyGXTxtObh31",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!bR8A7GBxP8ARTP2q.ODJGQyGXTxtObh31"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Atrapasueños",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!bR8A7GBxP8ARTP2q"
+}

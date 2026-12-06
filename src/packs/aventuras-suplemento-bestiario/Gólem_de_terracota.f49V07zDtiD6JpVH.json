@@ -1,0 +1,107 @@
+{
+ "_id": "f49V07zDtiD6JpVH",
+ "name": "Gólem de terracota",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/golem-head.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G11",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 3000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: Ninguno Alineamiento: Neutral  Estos seres son humanoides de aproximadamente 3 metros de altura, fabricados con terracota y arcilla, imbuidos de poderes mágicos. Un golpe de esta criatura que produzca daño solo podrá ser sanado por un clérigo de nivel 17º o mayor. Las armas de corte o filo son inefectivas contra estos monstruos, así que solo las armas contundentes, como mazas y martillos, provocarán daños al gólem de terracota. Solo los siguientes conjuros pueden provocarles daños: Desintegrar, que ralentiza a la criatura y le provoca 1d12 puntos de daño; terremoto, que provocará que el gólem se detenga causándole 5d10 puntos de golpe; mover la tierra, que hará que esta criatura se retire 15 metros hacia atrás, causándole 3d12 puntos de daño.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 11; MV 10 metros; ATQ 1 golpetazo (3d10); TS G11; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "WbhDEGuejLpoD8A4",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!f49V07zDtiD6JpVH.WbhDEGuejLpoD8A4"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gólem de terracota",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!f49V07zDtiD6JpVH"
+}

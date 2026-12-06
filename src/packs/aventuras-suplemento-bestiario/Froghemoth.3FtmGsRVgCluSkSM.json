@@ -1,0 +1,107 @@
+{
+ "_id": "3FtmGsRVgCluSkSM",
+ "name": "Froghemoth",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 16,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 72,
+   "max": 72
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 4,
+  "movementText": "4 metros, 8 metros nadando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 2950,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Este horror anfibio gigante vive exclusivamente en pantanos grandes o en formaciones de agua dulce estancada. Puede moverse por tierra firme, pero lo hace de forma torpe, con saltitos cortos. En su zona de caza es el depredador dominante. Solo criaturas muy poderosas (dragones o aventureros) tienen alguna posibilidad contra él. Quitando las muertes violentas, estos seres pueden vivir hasta 100 años. El cuerpo del froghemoth (5’5 metros de alto y 3 de ancho) es grisáceo en el vientre, oscureciéndose hasta convertirse en verde oscuro en el resto del cuerpo. Dos tentáculos nacen de cada lado del cuerpo, cada uno mede 4’5 metros o más, verdes en la parte superior y grises en la inferior. En la parte superior de la cabeza tiene tres ojos colocados en un apéndice retráctil. Sus ojos son color ámbar con unos toques de verde y pupilas verticales negras. Cuando está sumergido, sus tentáculos sobre la orilla y sus ojos observando al nivel del agua, parece una planta o crecimiento vegetal de algún tipo. Este ser prefiere acechar en un área pantanosa, o agazaparse entre la espesura para emboscar a sus presas. Utiliza la lengua si la presa está a unos 3 metros, mientras que los tentáculos serán empleados en presas más lejanas. Si la lengua golpea con un 19 o 20 natural, la víctima es arrastrada a las fauces del froghemoth y engullida; las criaturas de tamaño superior al de un humano son mordidas en vez de engullidas. La víctima engullida recibe 4d4 puntos de daño por asalto y queda inconsciente tras dos asaltos. Si es reducida a -10 puntos de vida, es digerida y desaparece por completo. Mientras esté consciente puede atacar a las entrañas con un arma corta no más grande que una daga. Si la lengua impacta con otro número en el d20, la presa puede hacer una tirada de sorpresa. Si no queda sorprendido, puede intentar agarrarse a un objeto (como un árbol o una cuerda), haciendo un ataque contra CA 10. Si no hay ningún objeto anclado al que agarrarse, la presa será atraída a las mandíbulas del froghemoth y mordida en el mismo asalto. Si la víctima consigue sujetarse, se ha de realizar una prueba de Fuerza enfrentada (Fuerza 19 para el froghemoth). Si esta criatura vence, la víctima acabará en las fauces del monstruo. Una vez que está en la boca, la presa recibe 5d10 de daño por asalto. Para continuar con el lengüetazo, vuelve a tirar Fuerza cada asalto hasta que el froghemoth muera, huya o se le corte la lengua. Cuando la lengua está expuesta, su CA es de 6 y puede ser seccionada si se le causan 16 puntos de daño. Cortar la lengua tiene un efecto negativo, y es que el froghemoth entrará en un frenesí destructor, infligiendo doble daño con sus tentáculos durante 1d4+1 asaltos, y después huirá para recuperarse si todavía existen oponentes. Esta criatura puede atacar hasta a 4 oponentes de tamaño humano con sus tentáculos. Cada tentáculo que impacte causa daño y apresa al objetivo, infligiendo daño por constricción cada asalto hasta que se corte el tentáculo o se termine la presa con una tirada estándar. Esta tirada de presa consumirá el turno completo del personaje que la realice. La CA de los tentáculos es de 2 y son cortados cuando reciben 22 puntos de daño. La CA general del monstruo es de 4. El fuego normal no le hace daño pero tiene un 20% de probabilidades de hacerle retroceder durante un asalto. El fuego mágico (como una bola de fuego) que haga al menos 10 puntos de daño le infligirá la mitad de daño. El relámpago causa 1 punto de daño por dado de daño y ralentiza (como el conjuro ralentizar) al froghemoth durante un asalto. Este monstruo perseguirá a las presas que huyan a tierra firme, pero solo durante 2 o 3 asaltos, después volverá a su guarida acuática. Los tentáculos y la lengua cortados volverán a crecer en 1d4+1 semanas. Los froghemoths inmaduros tienen forma de renacuajos. Sus estadísticas son: 2DG, CA 4, daño 2d4. Tienen 4 aletas (que se transforman en tentáculos) y dos colas (sus futuras patas). En aproximadamente meses alcanzará la madurez. Estos renacuajos no pueden ser entrenados, pero es posible capturar uno y transportarlo a un lugar donde pueda actuar como guardián involuntario.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4, tentáculos 2, lengua 6; DG 16; MV 4 metros, 8 metros nadando; ATQ 1 mordisco o 4 tentáculos (5d10 o 1d4 + 4 (cada tentáculo)); TS G8; ML 11.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "MWa8ZYtmwSuw4Lik",
+   "name": "O cada tentáculo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>O cada tentáculo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "5d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!3FtmGsRVgCluSkSM.MWa8ZYtmwSuw4Lik"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Froghemoth",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!3FtmGsRVgCluSkSM"
+}

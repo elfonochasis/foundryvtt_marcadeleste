@@ -1,0 +1,34 @@
+{
+ "_id": "fctBY5naNDQViCIj",
+ "name": "Alhaja Ígnea Solar de Dekán",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Para que este conjuro surta efecto es necesario canalizarlo a través de una piedra preciosa o semipreciosa de cierto va lor y tamaño no menor que una canica. Una vez convocadas las fuerzas divinas, mientras el per sonaje sostiene la piedra, notará que energías igno tas se arremolinan en su interior y alrededor de la misma y comienza a re fulgir con colores diver sos al tiempo se vuelve más caliente al tacto. En ese instante debe lanzarla hacia su objetivo o correrá el riesgo de abrasarse la mano al contacto con la piedra. El clérigo deberá realizar una tirada de ataque a distancia normal para acertar a su objetivo, con un bonificador +3 a su tirada; de he cho, la piedra así encantada será considerada como un arma +3 a efectos de afectar a criaturas con protecciones arcanas especiales. Si el ataque tiene éxito, la alhaja estallará despren diendo una potente descarga de energía solar que provocará 6d6 puntos de daño más 1d6 asaltos de ceguera temporal a todo aquel afectado. Una tirada de salvación contra conjuros limitará el daño a la mitad y la criatura no quedará cegada. Las criaturas muertas vivientes recibirán 12d6 puntos de daño y quedarán cegadas durante 2d6 asaltos, aunque verán limitado este daño si superan la correspondiente tirada de salvación. Si la alhaja falla el blanco, causará pese a ello 3d6 puntos de daño a toda criatura (6d6 a los no-muertos) dentro de un radio de 2 metros.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "Instantánea",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "6d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fctBY5naNDQViCIj"
+}

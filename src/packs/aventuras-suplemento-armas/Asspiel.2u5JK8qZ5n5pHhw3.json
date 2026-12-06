@@ -1,0 +1,37 @@
+{
+ "_id": "2u5JK8qZ5n5pHhw3",
+ "name": "Asspiel",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se trata de una lanza de hierro con una o dos guardas metálicas a modo de broquel. Está pensada para atravesar las armaduras más pesadas como si fuera un punzón. Es un arma de infantería para ser utilizada a pie contra un adversario fuertemente armado. El asspiel es de origen glasón, y es empleado en Dormunder de común. Allí se conoce también como Ojo de Tigernán o Tigernán a secas.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 3,
+  "ve": 0,
+  "cost": 15,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2u5JK8qZ5n5pHhw3"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "klxyclAGp5uF7AAz",
+ "name": "Noctámbulo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 21,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 94,
+   "max": 94
+  },
+  "ac": {
+   "value": -6,
+   "alt": "25"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 34,
+  "movementText": "34 metros /24 volando",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G21",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "N/A",
+  "alignment": "Caótico",
+  "xp": 12500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Tiene la apariencia de un gigante, pero completamente negro y sin portar objetos, llegando a medir 6 metros de altura. Ataca con dos golpetazos por asalto, que aparte de provocar daños considerables transmiten el veneno de las noctumbras. Cada golpe de estos seres tiene un 50% de posibilidades de aplastar el escudo o la armadura del defensor. Aplica este efecto primero a los escudos, y reduce las posibilidades en un 10% por cada punto de bonificador mágico. Por ejemplo, un escudo de +5 o superior nunca podrá ser destruido de esta forma, un escudo de +4 tiene un 10% de posibilidades, etc. No se permite tirada de salvación, y las armas en principio no son afectadas salvo que el monstruo las recoja. La criatura puede, sin embargo, destruir automáticamente cualquier objeto o arma mágica que capture (de un oponente caído, por ejemplo), aplastándolo entre sus manos. El noctámbulo tiene la capacidad de mirar a un oponente una vez por asalto, hasta una distancia de 18 metros. La víctima debe superar una tirada de salvación contra hechizos o quedar maldita, sufriendo un penalizador de -4 a las tiradas de ataque y tiradas de salvación hasta que la maldición sea eliminada. Un conjuro de disipar el mal cancelará la maldición, pero uno de quitar maldición solo funcionará si es lanzado por un conjurador de nivel 20 o superior.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -6; DG 21; MV 34 metros /24 volando; ATQ 2 golpetazos (ver descripción) (3d10/ 3d10); TS G21; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "VrHpgcyTqFnR3VOU",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!klxyclAGp5uF7AAz.VrHpgcyTqFnR3VOU"
+  },
+  {
+   "_id": "5pcfcGk6oX96JinG",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!klxyclAGp5uF7AAz.5pcfcGk6oX96JinG"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Noctámbulo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!klxyclAGp5uF7AAz"
+}

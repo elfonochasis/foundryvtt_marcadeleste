@@ -1,0 +1,34 @@
+{
+ "_id": "NMhNTqT93IlYESGW",
+ "name": "Manto Translúcido Guardián",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este hechizo, un manto de energía translúcida de color ambarino envuelve completamente al conjurador, pro tegiéndole contra ataques físicos y a distancia. Debido a ello, todo antagonista que ataque al mago deberá realizar una tira da de salvación contra conjuros con un penalizador de -4 (po drá añadir a su tirada cualquier bonificador positivo en el caso de que dispusiera de un arma mágica). Este manto defensivo arcano no protegerá contra conjuros, y mientras esté activo el mago no precisará mantener la concentración, lo que le permitirá lanzar otros hechizos si así lo deseara. También hay que hacer notar que, mientras dure este encantamiento, cual quier otra protección mágica que porte el hechicero dejará de surtir efecto (anillos o collares de protección o defensivos, amuletos, etc.).</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "1 turno/1 asalto por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NMhNTqT93IlYESGW"
+}

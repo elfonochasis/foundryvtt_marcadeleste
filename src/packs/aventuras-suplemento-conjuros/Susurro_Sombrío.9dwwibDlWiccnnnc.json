@@ -1,0 +1,34 @@
+{
+ "_id": "9dwwibDlWiccnnnc",
+ "name": "Susurro Sombrío",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjurador inocula en la mente del objetivo un pensamiento en bucle del que no es capaz de escapar, una suerte de pesadilla recurrente que le afecta estando despierto, lo que le produce graves dificultades para centrar su mente. A efectos prácticos, el objetivo de este hechizo deberá tener éxito en una tirada de salvación contra conjuros o tendrá un 50% de posibilidades de fallar el lanzamiento de cualquier sortilegio y un -2 en sus tiradas de ataque y tiradas de salvación.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Objetivo; 20 metros",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9dwwibDlWiccnnnc"
+}

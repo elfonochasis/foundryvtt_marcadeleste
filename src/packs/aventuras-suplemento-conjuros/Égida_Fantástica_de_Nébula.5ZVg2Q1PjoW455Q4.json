@@ -1,0 +1,34 @@
+{
+ "_id": "5ZVg2Q1PjoW455Q4",
+ "name": "Égida Fantástica de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cuando el mago o elfo lanza este conjuro, siempre sobre sí mismo, un halo verdoso de fuerza lo cubrirá por completo. Di cho halo es en realidad una égida defensiva capaz de absorber hasta 3d4 puntos de daño más 1 punto de daño adicional por nivel del lanzador, que permite restar daño de un único golpe o varios golpes hasta el límite de daño tolerado por el sortilegio. La duración máxima de este conjuro, aparte del límite de daño físico o mágico, es de 1 asalto por nivel del lanzador.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5ZVg2Q1PjoW455Q4"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "SAKyy7juwql7Xsc8",
+ "name": "Shulhus",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "2.500 mo",
+  "alignment": "caótico",
+  "xp": 1500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los shulhus son peligrosas criaturas de aspecto humanoide, pero con rostro de pulpo, que tienen el orgullo de no haber sido creados por Penumbra, sino por los Durmientes, hecho que no cesan de indicar siempre que pueden. Guardianes de los enloquecedores secretos de los dioses muertos, los shulhus están en Valion con una única finalidad: llevar a cabo los planes ocultos de sus creadores y asegurarse de que su voluntad sea cumplida. Es por eso por lo que son criaturas enigmáticas, crueles, muy inteligentes, ladinas y retorcidas, pues saben lo que los Durmientes tienen pensado hacer con el mundo cuando despierten y, por su actitud, parece que no va a ser bueno. Poseen grandes capacidades psiónicas: conocen todos los modos de combate, tanto de ataque como de defensa, y diez poderes cualesquiera escogidos de entre todas las disciplinas psiónicas, excepto la deífica. Puedes consultar dichos poderes en el manual de psiónica editado por esta misma casa. Además de estas facultades, los shulhus tienen un arma sutil, pero igualmente letal: en la base de sus largos tentáculos se halla una boca inusual, dotada de fuertes dientes y de una lengua dura con forma helicoidal. Cuando un shulhu ataca, aferra la cabeza de su víctima con sus tentáculos y dientes para después perforar el cráneo con la lengua y absorber el cerebro, alimento que adoran por encima de todos. En términos de juego, si un personaje recibe el golpe de un shulhu, deberá realizar una tirada de salvación contra parálisis. Si tiene éxito, no sucederá nada, pero, si falla, se considerará que está paralizado, atrapado por la presa tentacular del shulhu. En caso de que un personaje reciba un impacto de un shulhu estando paralizado, sus puntos de vida pasarán a ser cero, considerándose que ha logrado trepanar su cráneo y sorber su cerebro. Svirfneblin</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 8; MV 10 metros; ATQ 1 + especial (1d4); TS G8; ML 10.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "xS3iA7rRYVEUxv8G",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SAKyy7juwql7Xsc8.xS3iA7rRYVEUxv8G"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Shulhus",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!SAKyy7juwql7Xsc8"
+}

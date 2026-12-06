@@ -1,0 +1,34 @@
+{
+ "_id": "gKi5UbU1yUxeHzeG",
+ "name": "Festín de Cuervos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El clérigo puede encantar la comida preparada para un ban quete mediante este sortilegio, más propio de sacerdotes malignos que de aquellos de buen corazón. Los efectos del conjuro comenzarán a hacerse evidentes unos minutos des pués de que la comida haya sido degustada por los comen sales, momento en el que los mismos comenzarán a sentirse enfadados por cualquier nimiedad con sus compañeros de mesa, haciendo crecer la disensión y el desorden entre ellos. Pronto las palabras descorteses serán sustituidas por insultos procaces y aspavientos, hasta llegar al punto de producirse peleas y altercados entre los asistentes al banquete, desatán dose el caos. Una vez concluido el encantamiento, todos los presentes que hayan ingerido la comida despertarán como de un sueño y estarán aturdidos durante unos segundos antes de comenzar a comprender lo que ha sucedido, aunque ya se comportarán civilizadamente.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "5 turnos/+2 turnos por nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gKi5UbU1yUxeHzeG"
+}

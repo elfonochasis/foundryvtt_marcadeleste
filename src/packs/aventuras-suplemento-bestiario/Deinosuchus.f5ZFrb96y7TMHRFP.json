@@ -1,0 +1,107 @@
+{
+ "_id": "f5ZFrb96y7TMHRFP",
+ "name": "Deinosuchus",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 90,
+   "max": 90
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 metros en tierra / 50 metros nadando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 2750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Gigantesca criatura de aspecto similar a un cocodrilo. Tras el espinosaurio, sin duda, uno de los más temidos depredadores del Ziyarid.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> TS: Como un guerrero de nivel 9 Moral: 8 Alineamiento: Neutral</p><p><b>Ficha:</b> CA 3; DG 20; MV 20 metros en tierra / 50 metros nadando; ATQ 1 (Mordisco 4d12); TS ; ML .</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "QHUb3LydXmVaVAkR",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!f5ZFrb96y7TMHRFP.QHUb3LydXmVaVAkR"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Deinosuchus",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!f5ZFrb96y7TMHRFP"
+}

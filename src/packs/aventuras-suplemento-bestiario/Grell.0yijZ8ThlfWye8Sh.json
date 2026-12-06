@@ -1,0 +1,144 @@
+{
+ "_id": "0yijZ8ThlfWye8Sh",
+ "name": "Grell",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros volando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>La apariencia de esta horripilante criatura es temible: un cuerpo similar al de un cerebro gigante al descubierto de aproximadamente 1’5 metros de diámetro dotado de un pico en la parte frontal, debajo del cual se agitan 10 largos tentáculos (2 metros). La bestia “vuela” con una levitación natural, controlando el movimiento en horizontal con pequeñas flexiones de sus tentáculos. Son más comunes bajo tierra pero de manera ocasional se les puede ver en edificios abandonados o en ruinas. Son particularmente peligrosos, cayendo sobres sus víctimas desde arriba cuando las circunstancias lo permiten. Aprovechan las estancias grandes para ocultarse en el techo, de manera que los atacados reciben un penalizador de -3 a las tiradas de sorpresa. Los diez tentáculos atacarán en principio a la misma víctima, apresándola si impactan (para liberarse de un tentáculo es necesaria una prueba de presa). Cada uno causa un pequeño daño y tiene pequeñas espinas con las que inyecta un veneno; esto paraliza a la víctima durante 5d4 asaltos a menos que se supere una salvación contra parálisis con un bonificador de +4. Si alguno de los tentáculos consigue paralizar, cada asalto subsiguiente 2 tentáculos agarrarán el cuerpo de la presa mientras que los otros 8 atacan y el grell desgarra con su pico. Esto se realiza mientras este monstruo se va elevando. Ninguno de estos ataques (tras la paralización inicial) precisan de tirada de ataque - una vez que el grell apresa a su víctima, pocos son los que consiguen escapar con vida. Si se golpea a un tentáculo, éste quedará inservible (la criatura lo regenerará en 1-2 días) pero el daño no cuenta para el total de puntos de golpe del grell, solo se le puede dañar golpeando el cuerpo. Los tentáculos tienen la misma CA que el cuerpo, 4. También son capaces de emplear artilugios mágicos en combate: la lanza relámpago y la lanza de punta. La lanza de punta es una punta de metal afilada que se coloca en el extremo de un tentáculo y se sujeta por succión; el arma inflige 1d6 de daño si se usa para cortar, 2d6 si se usa para empalar. Las víctimas golpeadas por la lanza de punta deben hacer la tirada de salvación contra parálisis como si hubieran sido golpeadas por un tentáculo. La lanza relámpago tiene el aspecto de un rayo brillante, capaz de ejecutar descargas eléctricas sobrenaturales. Inflige 3d6 de daño eléctrico si impacta, aunque una tirada de salvación contra conjuros superada con éxito reduce el daño a la mitad. La lanza relámpago se crea con 26 cargas y puede ser utilizada una vez por asalto. Los grell usan diversas tácticas y estrategias en sus combates, y pueden atacar a más de un oponente cada asalto. Son lo suficientemente inteligentes para dirigir sus ataques de tentáculo de manera ventajosa. Utilizan su ataque de mordisco solo contra presas paralizadas. Los grell son inmunes al relámpago. Tienen una sociedad dividida en castas: Soldados: Forman los grupos de asalto. La mayor parte de la población de una colmena son soldados. Filósofos: Son los intermediarios entre los soldados y los patriarcas. Algunos lideran a los grell en combate, en proporción de 1 filósofo por cada 10 grell. Todos los filósofos tienen capacidades mágicas (como magos de nivel 2 a 5) y algunos llevan anillos mágicos de protección, otorgándoles una CA de 0. Patriarca: Cada colmena tiene un patriarca: una masa de carne enorme y sedentaria que dirige a los grell menores. Si se lleva a un patriarca a un barco, entierra sus tentáculos en él y lo anima, haciendo que incluso pueda volar a otros mundos.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 5; MV 12 metros volando; ATQ 10 tentáculos / 1 mordisco (1d4 + especial cada tentáculo / 1d6); TS G5; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "m5iATwEK9umEp8Un",
+   "name": "+ especial cada tentáculo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ especial cada tentáculo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0yijZ8ThlfWye8Sh.m5iATwEK9umEp8Un"
+  },
+  {
+   "_id": "iGalvZ8j6uXcJRhV",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0yijZ8ThlfWye8Sh.iGalvZ8j6uXcJRhV"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Grell",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!0yijZ8ThlfWye8Sh"
+}

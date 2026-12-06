@@ -1,0 +1,107 @@
+{
+ "_id": "n49iGz9zh0l0k6Pz",
+ "name": "Efreeti",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros, 80 metros volando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 4500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Los efreeti son criaturas oriundas del plano elemental del fuego que pueden encontrarse en lugares desérticos o en las inmediaciones de volcanes, ya que pueden viajar entre su plano natal y el material a voluntad. En realidad, son seres malévolos y peligrosos, egoístas y violentos, que encuentran placer produciendo daño a los seres humanos. Los efreeti pueden lanzar conjuros de clérigo como si dispusieran de 7 niveles de esta clase de personaje. De igual modo, pueden volverse invisibles a voluntad y crear un muro de fuego, como el conjuro de mago homónimo, una vez al día. También pueden convertirse en una columna de fuego y causar 1d8 puntos de daño por asalto a todos los objetos y criaturas que se encuentren a menos de dos metros de la criatura. Los efreeti son enemigos jurados de los djinni, y atacarán a estos nada más verlos. Elemental Los elementales son criaturas mágicas extraplanares pertenecientes a cada uno de los cuatro elementos primarios. Su aspecto es el de criaturas gigantescas compuestas íntegramente por el material del plano al que pertenecen y sólo las armas mágicas y los conjuros pueden causarles daño. Su mundo es el de los planos y en muy contadas ocasiones suelen interrelacionarse con el nuestro. La única manera de conseguirlo es a través de un portal mágico que comunique ambos planos de existencia, o por haber sido convocados por un poderoso mago. Si un conjurador trae a este plano a un elemental, lo controlará siempre y cuando no pierda la concentración. Puede dirigirlo a su antojo y el elemental lo obedecerá ciegamente, aunque si el conjurador perdiera la concentración, bien por haber recibido daño o por haber fallado una tirada de salvación, el elemental se volvería contra él como castigo por su osadía. Una vez perdida la concentración, no se puede volver a intentar controlar al elemental.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 10; MV 10 metros, 80 metros volando; ATQ 1 puñetazo o arma (2d8); TS C12; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "w0PgbzYqkDmNl65J",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!n49iGz9zh0l0k6Pz.w0PgbzYqkDmNl65J"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Efreeti",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!n49iGz9zh0l0k6Pz"
+}

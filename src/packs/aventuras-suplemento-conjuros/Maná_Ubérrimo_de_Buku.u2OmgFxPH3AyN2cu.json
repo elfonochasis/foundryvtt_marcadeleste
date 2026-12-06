@@ -1,0 +1,34 @@
+{
+ "_id": "u2OmgFxPH3AyN2cu",
+ "name": "Maná Ubérrimo de Buku",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Por medio de este hechizo es posible que nuestro sacerdote pueda multiplicar alimentos y bebidas. El clérigo podrá crear 25 decímetros cúbicos de bebida por nivel de lanzador, ya sea agua o grog, vino, leche, cerveza o aguamiel, etcétera; así como también todo tipo de alimentos, como carnes, panes, peces, legumbres, harinas, grano, aceite, verduras, frutas o huevos.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!u2OmgFxPH3AyN2cu"
+}

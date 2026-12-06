@@ -1,0 +1,107 @@
+{
+ "_id": "3zhif1uen52HurIV",
+ "name": "Gremlin",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 20,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  El gremlin es una pequeña e insidiosa criatura, curiosa como pocas, astuta como un lince, del tamaño de un niño humano de pocos años. Camina encorvado, tiene la piel verdosa rugosa y una cabezota con grandes orejas, ojos como platos y boca dentada que parece congelada en una risa sardónica. Estas criaturas habitan en subterráneos, dungeons y cavernas, aunque no es raro encontrarlos viviendo en el alcantarillado de grandes ciudades o sótanos, bodegas y almacenes de pueblos y ciudades. Generalmente, estos seres no atacan al ser humano, pero resultan muy molestos debido al aura de caos natural que emiten constantemente a su alrededor, hasta 5 metros de distancia. Esta aura provoca que todo aquel que realice una acción dentro de su área de efecto, ya sea lanzar un conjuro, chequear una habilidad, una tirada de salvación o combate o lo que sea, tenga una posibilidad del 25% de resultar fallida, con las consiguientes consecuencias negativas y, en ocasiones, humorísticas. Además, a estas criaturas les gusta gastar bromas, algunas de ellas muy pesadas, tanto a sus congéneres como a toda criatura que habite en sus alrededores, preferiblemente humanos adultos.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 1; MV 9 metros; ATQ 1 mordisco (1d4); TS G1; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "v5GzrfAQPpsW52Rr",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!3zhif1uen52HurIV.v5GzrfAQPpsW52Rr"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gremlin",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!3zhif1uen52HurIV"
+}

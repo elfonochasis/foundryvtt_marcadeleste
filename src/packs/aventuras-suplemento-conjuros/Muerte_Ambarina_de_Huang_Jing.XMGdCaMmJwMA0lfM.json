@@ -1,0 +1,34 @@
+{
+ "_id": "XMGdCaMmJwMA0lfM",
+ "name": "Muerte Ambarina de Huang Jing",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este fabuloso encantamiento habilita al conjurador para atra par a una criatura mediana o pequeña en una cápsula de ám bar natural (resina solidificada). La víctima tendrá derecho a una tirada de salvación contra petrificación para evitar los efectos. Si falla, quedará atrapada en el interior del ámbar, incapaz de moverse y respirar, hasta morir asfixiada.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros/1 metro por nivel",
+  "duration": "Instantánea",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XMGdCaMmJwMA0lfM"
+}

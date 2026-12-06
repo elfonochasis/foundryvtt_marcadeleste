@@ -1,0 +1,34 @@
+{
+ "_id": "1uxd2qpDZmSRHqkM",
+ "name": "Hipérbaton Temporal de Mao Lin",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se dice que este poderoso conjuro de orden divino provie ne del culto al dios oriental Mao Lin, venerado en Kang. Se trata de una evocación que verdaderamente puede trocar el devenir temporal, alterando sucesos mediante la inversión de su curso lógico. Una suerte de anástrofe que invirtiera el or den natural de los acontecimientos tal cual fueran palabras, en sentido metafórico. En realidad, este conjuro divino es simi lar al conjuro de mago de nivel 9 Detener el Tiempo, aunque funciona de manera diferente. Cuando se lanza el conjuro, toda materia (orgánica o inorgá nica) dentro de un área de un diámetro de diez metros que da en suspenso e inmóvil, deteniéndose el normal devenir temporal: las espadas en el aire, las dagas y flechas estáticas ancladas en el éter, las criaturas convertidas estatuas vivientes, incluso el agua queda detenida en su curso y los gases, inmó viles. Todo aquel que penetre en el área quedará en suspenso de igual modo, aunque cualquier criatura tendrá derecho a realizar una tirada de salvación contra conjuros para evitar dichos efectos. A continuación, aquellos que hayan fallado la susodicha tirada se verán impelidos a reproducir todas sus acciones a la inversa en 1-4 asaltos, a voluntad del lanzador. Por ejemplo, un ogro está atacando a los personajes cuando se lanza este hechizo y queda en suspenso e inmóvil junto a los aventureros. La criatura tiene derecho a una tirada de salvación; no tiene éxito, así que se ve obligada a revivir sus acciones realizadas en los cuatro últimos asaltos a la inversa empezando por el asalto más reciente. Así, el ogro camina ha cia atrás, retrocediendo después de golpear con fuerza el es cudo del guerrero, que había quedado destrozado, pero ahora vuelve a estar recompuesto, dado que el golpe no se produce al retroceder el ogro. Antes de atacar al guerrero y destruir su escudo, el ogro había arrojado un enorme pedrusco a otro de los aventureros. Al retroceder también esta acción en el tiem po, la piedra vuelve a la mano del ogro, deshaciendo el daño que había provocado al mago al acertarle, lo que le permite recuperar la concentración para lanzar el conjuro que estaba preparando, y así hasta cuatro asaltos hacia atrás. Al aplicar este poderoso conjuro se pueden dar muy diversas situaciones cuya resolución queda al arbitrio del Narrador, que con su proverbial justeza y sano juicio sabrá equilibrar toda situación.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "4 asaltos",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1uxd2qpDZmSRHqkM"
+}

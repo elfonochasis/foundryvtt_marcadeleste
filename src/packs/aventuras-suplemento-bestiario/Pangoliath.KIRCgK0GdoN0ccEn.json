@@ -1,0 +1,144 @@
+{
+ "_id": "KIRCgK0GdoN0ccEn",
+ "name": "Pangoliath",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 35,
+   "max": 35
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Ninguno, aun que sus robustas escamas pue den ser muy apreciadas para la fabricación de armaduras especiales utilizadas por al gunos druidas de las zonas donde habitan",
+  "alignment": "Neutral",
+  "xp": 600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El pangoliath es una hermosa criatura que habita en las más recónditas selvas de Ofir, así como algunas de las islas del Mar del Dragón. Esta criatura alcanza el tamaño de un oso grizzly, y podríamos decir que guarda ciertas semejanzas con él, empero posee tres pares de patas, dotadas de poderosas garras y, aunque su cabeza y mandíbulas sean menores que el animal con el que lo comparamos, compensa dicha carencia con una musculada cola, y una protuberancia osea en su hocico. Y si las similitudes son notorias, más lo es la diferencia, pues el cuerpo del pangoliath está totalmente cubierto de unas grandes escamas quitinosas, fuertes como una cota de malla recién forjada, amén de un duro pelaje de color ceniciento que recubre su piel escamada. Como un carro acorazado, el pangoliath camina por la selva totalmente ajeno a cuantos seres o enseres osen ponerse en su camino. Se ha visto a algunos de los mayores ejemplares caminando por el territorio selvático tumbando los árboles a su paso, en lugar de rodearlos, y se cree que podrían tener una gran utilidad en la creación de sendas y caminos transitables en este tipo de terreno. Hasta la fecha, nadie ha podido amaestrar a uno para demostrar esta teoría.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 6d8 (35 pg); MV 9 metros; ATQ 2 garras/coletazo (Golpetazo 1d8+2/1d6+2); TS Guerrero nivel 6; ML 8.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "K7KXt2Q11RAKeDqR",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!KIRCgK0GdoN0ccEn.K7KXt2Q11RAKeDqR"
+  },
+  {
+   "_id": "7Fem9EvGdk7fDmWs",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!KIRCgK0GdoN0ccEn.7Fem9EvGdk7fDmWs"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Pangoliath",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!KIRCgK0GdoN0ccEn"
+}

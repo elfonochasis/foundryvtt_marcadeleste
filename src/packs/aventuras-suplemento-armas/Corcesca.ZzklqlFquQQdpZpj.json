@@ -1,0 +1,37 @@
+{
+ "_id": "ZzklqlFquQQdpZpj",
+ "name": "Corcesca",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Arma enastada que consta de tres hojas afiladas preparadas en forma de tridente. La corcesca es una variación de la partesana. Esta arma se emplea en Salmanasar, y allí es considerada una variante del tridente, que es el arma preferida de los salmanaritas.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 3,
+  "ve": 0,
+  "cost": 8,
+  "damage": "1d8",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZzklqlFquQQdpZpj"
+}

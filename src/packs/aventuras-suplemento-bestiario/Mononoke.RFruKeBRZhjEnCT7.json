@@ -1,0 +1,107 @@
+{
+ "_id": "RFruKeBRZhjEnCT7",
+ "name": "Mononoke",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 250,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Cuentan los ancianos de Endo que, cuando la naturaleza se encuentra en peligro por culpa de los seres humanos o algún monstruo, aparece un Mononoke (espíritu) encargado de restablecer el equilibro natural. El Mononoke es un espíritu inmaterial, pero puede adoptar a voluntad dos formas: una es la del animal predominante en la región donde se materialice, mientras que la otra es la de un ser humano ataviado con una máscara con rasgos animales, una armadura de cuero, una katana y un arco largo. A pesar de ser un poderoso rival en combate, la principal arma de este espíritu de la naturaleza es su ingenio, pudiendo buscar aliados humanos con los que se comunica con marcado acento. Cuando pierde su último punto de golpe, un Mononoke tiene derecho a realizar una tirada de salvación contra Muerte. De superarla, logrará retornar a su forma inmaterial, recuperándose y volviendo a su misión pasados 2d4 días. A pesar de ser espíritus, no son muertos vivientes, por lo que son inmunes a los intentos de los clérigos por expulsarlos</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> Tesoro: No Alineamiento: Neutral</p><p><b>Ficha:</b> CA 4; DG 4; MV 12 metros; ATQ Katana o arco largo (1d8+1 o 1d8); TS G4; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "xHY2pWNd5t6A7xXx",
+   "name": "O",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>O</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!RFruKeBRZhjEnCT7.xHY2pWNd5t6A7xXx"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Mononoke",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!RFruKeBRZhjEnCT7"
+}

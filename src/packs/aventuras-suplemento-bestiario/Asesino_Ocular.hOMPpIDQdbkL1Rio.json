@@ -1,0 +1,107 @@
+{
+ "_id": "hOMPpIDQdbkL1Rio",
+ "name": "Asesino Ocular",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Esta criatura parece un cruce entre murciélago y serpiente. Su torso superior es el de un gran murciélago negro cubierto por un pelaje verde oscuro, mientras que el inferior es el de una serpiente de escamas verdes y amarillas. Al nacer tienen forma esférica y carecen de miembros, pero van tomando forma según crecen, alcanzando la madurez en un año. El asesino ocular medio alcanza una longitud de 2 metros. Sus alas de murciélago son inútiles, ya que el monstruo no puede volar. Los asesinos oculares son moradores subterráneos que odian la luz del sol, y sus ojos son como dos grandes círculos blancos desprovistos de párpados y pupilas. Habitan en lugares subterráneos oscuros, donde la luz no pueda tocar sus sensibles ojos; de hecho, ante la luz del sol huyen liberando a cualquier víctima que tuviesen apresada. Son malignos y se deleitan matando a otros, particularmente a aquellos que se acerquen demasiado a su guarida. Se comunican entre ellos con una serie de gruñidos y ruido bajos, aunque no puede considerarse un idioma. El comportamiento de esta criatura depende casi exclusivamente de la iluminación. Si la atacan criaturas que utilicen la infravisión o luz ambiental de baja intensidad, el asesino ocular atacará solo con su cola, agarrando a su víctima, y a partir de ese momento infligirá el daño de forma automática sin tirada de ataque. La víctima podrá liberarse con una tirada de salvación contra parálisis. Si el grupo que se aproxima porta linternas o antorchas, el asesino ocular puede utilizar su mirada mortal hasta una distancia de 15 metros. Sus ojos recogen toda la iluminación que puedan captar, amplificándola y proyectándola de vuelta al portador de la fuente de luz en forma de un poderoso y estrecho rayo de luz intensa. Para impactar a la víctima con este ataque el monstruo tira contra una CA de 10 y, si impacta, el objetivo debe superar una tirada contra muerte o fallecerá instantáneamente; las víctimas que superen la tirada de salvación reciben igualmente 3d6 de daño. La mirada puede ser reflejada, aunque no daña al asesino ocular. Este la recoge de nuevo en sus ojos, la amplifica aún más y vuelve a lanzarla contra otra víctima, la cual sufre un penalizador de -2 a la tirada de salvación. Afortunadamente para los aventureros, la mirada mortal solo puede ser utilizada una vez al día.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 4; MV 9 metros; ATQ 1 coletazo + especial (1d6); TS G4; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "0kd8Fz4b60ESZaY6",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hOMPpIDQdbkL1Rio.0kd8Fz4b60ESZaY6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Asesino Ocular",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!hOMPpIDQdbkL1Rio"
+}

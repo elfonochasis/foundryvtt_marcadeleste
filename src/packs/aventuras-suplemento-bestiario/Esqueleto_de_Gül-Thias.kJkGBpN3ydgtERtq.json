@@ -1,0 +1,144 @@
+{
+ "_id": "kJkGBpN3ydgtERtq",
+ "name": "Esqueleto de Gül-Thias",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 98,
+   "max": 98
+  },
+  "ac": {
+   "value": -1,
+   "alt": "20"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 1000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Se llama esqueleto de Gül-Thias a una extraña clase de muerto viviente que es creada a partir de otra criatura de la noche: un vampiro. El primer esqueleto de Gül-Thias fue el propio Gül-Thias, un vampiro, y la forma en que se creó, fruto de un accidente, es como se han pergeñado, ya de manera consciente, el resto de monstruosidades que llevan este nombre. Gül-Thias estaba en su guarida cuando un grupo de aventureros entró y le atacó. Aunque acabó con todos ellos, el último, un druida de nombre perdido en el tiempo, le clavó una estaca en su corazón con su último aliento. Pero no era una estaca normal, sino que se trataba de una estaca creada a partir de un treant, de una madera viva. Todos los sirvientes de Gül-Thias habían sufrido una muerte verdadera, y no había nadie que pudiese quitarle la estaca y terminar con su tormento. Y durante varias décadas permaneció solo en su cripta, sin nadie que le rescatase, pero no permaneció inmutable. De alguna forma, su sangre empezó a corromper la madera mágica de la estaca, que empezó a crecer por sus venas, a extenderse por el interior de su cuerpo, y un día la madera se acabó volviendo vampírica, alimentándose de la carne y la sangre de Gül-Thias, hasta que solo quedó de él un esqueleto unido por tendones hechos con la madera que había crecido dentro de él. Un tiempo después de que no le quedase carne en el cuerpo, poco a poco, Gül-Thias fue recuperando la movilidad. Su sed de sangre se había transformado en sed de carne de seres inteligentes, y su apariencia se había convertido en algo horrible. La estaca se clavó en su corazón mientras estaba cambiando de forma, y sus piernas se parecían más a las del esqueleto de un hombre lobo que a las de un humano. La estaca ya no sobresalía de su pecho, sino que se había introducido en su cuerpo, había formado una cáscara protectora alrededor de su corazón y la madera mágica había sustituido a su cuello y su columna vertebral, que se había vuelto extrañamente alargado. Con el tiempo, otros vampiros han intentado convertirse conscientemente en esqueletos de Gül-Thias, o, lo más habitual, han intentado convertir a otros vampiros menos poderosos para usarlos de carne de cañón. Estos intentos han tenido resultados muy distintos, cosa que puedes usar para crear tus propias variantes de esta criatura. El esqueleto de Gül-Thias conserva una considerable panoplia de los poderes que tenía como vampiro, pues aún se puede convertir en niebla a voluntad, dominar a otras criaturas, etcétera, aunque otras de sus capacidades han cambiado considerablemente, o directamente las ha perdido, a criterio del narrador.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -1 (armadura natural o armadura mágica); DG 12 (98 pg); MV 9 metros; ATQ Golpetazo, arma, mordisco (2d6 / 2d8 + 1 (espada larga)); TS Guerrero nivel 12; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Az4BiCFgynzUmX8h",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kJkGBpN3ydgtERtq.Az4BiCFgynzUmX8h"
+  },
+  {
+   "_id": "0YjtlxMLoflnKPHL",
+   "name": "Espada larga",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Espada larga</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kJkGBpN3ydgtERtq.0YjtlxMLoflnKPHL"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Esqueleto de Gül-Thias",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!kJkGBpN3ydgtERtq"
+}

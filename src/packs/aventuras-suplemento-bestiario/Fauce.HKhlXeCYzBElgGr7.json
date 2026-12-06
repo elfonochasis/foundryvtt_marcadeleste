@@ -1,0 +1,107 @@
+{
+ "_id": "HKhlXeCYzBElgGr7",
+ "name": "Fauce",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 3
+  },
+  "hp": {
+   "value": 21,
+   "max": 21
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 16,
+  "movementText": "16 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "a elección del Narrador",
+  "alignment": "neutral",
+  "xp": 250,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las Fauces son criaturas subterráneas cuyas características recuerdan a una mezcla entre un dinosaurio carnívoro y un lagarto. Ostentan dos fuertes patas traseras terminadas en afiladas garras que sustentan un cuerpo del tamaño de un caballo y que tienen en su planta unas fuertes ventosas que pueden retraer dentro de la piel cuando corren. Poseen también dos patas delanteras menos desarrolladas que las traseras, que siguen siéndoles útiles al estar igualmente equipadas con ventosas. Estas permiten al animal trepar a gran velocidad por las paredes de roca de la Suboscuridad, facilitando así sus labores de caza al poder atacar desde cualquier ángulo de los túneles y cavernas donde habitan. Su cabeza es ancha, con ojos de color ambarino o naranja y una boca llena de dientes afilados como navajas. Además, su color es tan variado como la cepa genética a la que pertenecen, yendo del negro al blanco, pasando por verdes, azules, rojos y todo el espectro de colores imaginables y sus combinaciones. En estado feral, las Fauces suelen vivir en grupos de entre cuatro y diez individuos. Poseen una inteligencia parecida a la de los lobos y pueden desarrollar técnicas de caza y protección de los miembros más importantes de su manada. Debido a su astucia y tamaño, las Fauces pueden ser adiestradas para servir como monturas de aquellos humanoides que habitan la Suboscuridad. Sin embargo, a día de hoy, solo los señores de las bestias de la ciudad elfa oscura de Kyal Nef han conseguido amaestrarlas para estos propósitos. Fomori</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 4+3; MV 16 metros; ATQ 2 (1d8+1); TS G4; ML 8.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "yqmmR0aUDPpijSIf",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HKhlXeCYzBElgGr7.yqmmR0aUDPpijSIf"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Fauce",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!HKhlXeCYzBElgGr7"
+}

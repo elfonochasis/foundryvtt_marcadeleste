@@ -1,0 +1,34 @@
+{
+ "_id": "ALXiYWnPnnqBJuyE",
+ "name": "Dominar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este rezo de dominio es especialmente apreciado por las sacerdotisas dregolitas. El conjurador selecciona un objetivo que pueda verlo y oírlo. Este deberá tener éxito en una tirada de salvación contra conjuros o caerá bajo el influjo de aquel. Mientras dure el hechizo, la víctima deberá moverse según le ordene el sacerdote, aunque puede negarse en caso de que esto lo obligue a hacer algo que acabaría con su vida (como ordenarle caminar sobre un abismo o un pozo de lava). Este movimiento forzoso se llevará a cabo antes de las acciones del dominado y lo hará el propio sacerdote, no pudiendo escoger la acción de correr o cualquier otra que impida al dominado realizar su acción. El afectado por este sortilegio puede repetir la tirada de salvación al final de cada asalto.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Objetivo",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ALXiYWnPnnqBJuyE"
+}

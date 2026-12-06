@@ -1,0 +1,107 @@
+{
+ "_id": "v8CE01Yop1x9CvzC",
+ "name": "Coco",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 35,
+   "max": 35
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros (levitando)",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Esta criatura es un muerto viviente, una suerte de aparición fantasmal que, desde tiempo inmemorial, ha servido a juglares y bardos, madres y abuelas, para asustar a los niños, en canciones populares y nanas de cuna. Conocido según el lugar como el coco, o el cuco, o incluso el hombre del saco, esta criatura malévola se sirve de sus habilidades maléficas para crear ilusiones horribles, sonidos funestos, o mover objetos a voluntad, apareciéndose en lugares oscuros y silenciosos, tomando el aspecto de individuos demacrados, con muecas horribles. Todo aquel que se encuentre con esta aparición debe realizar una tirada de salvación para no huir despavorido, como si estuviera bajo los efectos de un conjuro de miedo. Además ignora todo ataque que no se produzca con armas mágicas. El coco puede crear cualquier tipo de ilusión terrorífica a voluntad.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5 (incorpóreo); DG 6d8 (35 pg); MV 9 metros (levitando); ATQ 1 golpetazo (Golpetazo 1d6); TS Elfo nivel 5; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "TQDFT0ec0Ld8T7cT",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!v8CE01Yop1x9CvzC.TQDFT0ec0Ld8T7cT"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Coco",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!v8CE01Yop1x9CvzC"
+}

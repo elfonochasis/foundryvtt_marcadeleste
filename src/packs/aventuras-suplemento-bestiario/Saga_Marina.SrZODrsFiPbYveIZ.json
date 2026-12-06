@@ -1,0 +1,107 @@
+{
+ "_id": "SrZODrsFiPbYveIZ",
+ "name": "Saga Marina",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros/ 12 metros nadando",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "",
+  "xp": 65,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: N/A Alineamiento: Caótico  Las más odiosas de las sagas, habitan en zonas costeras en mares de agua caliente, y en algunas ocasiones en lagos. Les gustan las zonas con abundante vegetación marina. Pústulas, apéndices óseos y escamas verdes cubren su enfermiza piel amarilla. Sus ojos son siempre rojos con pupilas negras. Su pelo tiene el aspecto de algas y cae por todo su cuerpo, cubriéndolo. Odian la belleza, e intentan destruirla siempre que les es posible. Utilizan su cambio de forma para aparentar ser algo más agradable que su verdadero yo y atraer a sus víctimas a una distancia de 9 metros antes de revelar su verdadero aspecto. Este es tan horripilante que cualquiera que vea a una de ellas pierde la mitad de su fuerza durante 1d6 turnos si no supera una salvación contra conjuros. Puede además proyectar una mirada mortal hasta tres veces al día. Esta mirada afecta a una criatura a elección de la saga en un radio de 9 metros. Si la víctima falla una salvación contra veneno/muerte, tira 1d100 y aplica el siguiente efecto: 01-25 la víctima muere del susto 26-100 la víctima queda paralizada durante 3 días. Pocos son los que sobreviven a su mirada, ya que la saga devora rápidamente a las víctimas indefensas. Las sagas marinas siempre utilizan su mirada mortal como forma principal de ataque; pueden atacar cuerpo a cuerpo pero solo lo hacen cuando los números están de su parte. Al contrario que otras sagas, utilizan dagas, obteniendo un bonificador de +3 al ataque y +6 al daño (por su fuerza de ogro). Las sagas marinas hablan su propio idioma además del común y el de las annis y elfos marinos. Viven hasta 800 años.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 3; MV 12 metros/ 12 metros nadando; ATQ 1 daga (1d4 +6); TS EL3; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "VKSf4HrOByBn0vWg",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SrZODrsFiPbYveIZ.VKSf4HrOByBn0vWg"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Saga Marina",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!SrZODrsFiPbYveIZ"
+}

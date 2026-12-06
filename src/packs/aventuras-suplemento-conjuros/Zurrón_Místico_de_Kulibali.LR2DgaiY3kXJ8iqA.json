@@ -1,0 +1,34 @@
+{
+ "_id": "LR2DgaiY3kXJ8iqA",
+ "name": "Zurrón Místico de Kulibali",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El druida puede encantar un zurrón de tal manera que pue de llegar a guardar hasta diez kilos de alimento o cualquier materia orgánica y esta se conservará de manera perfecta, sin deteriorarse o descomponerse durante el tiempo que dure el hechizo. Además, el peso de todo lo que introduzca en este zurrón queda reducido a la mitad.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Una bolsa o bolsón apropiado",
+  "duration": "1 día/nivel del lanzador",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LR2DgaiY3kXJ8iqA"
+}

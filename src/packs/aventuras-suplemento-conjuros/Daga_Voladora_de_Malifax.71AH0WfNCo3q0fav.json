@@ -1,0 +1,34 @@
+{
+ "_id": "71AH0WfNCo3q0fav",
+ "name": "Daga Voladora de Malifax",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El hechicero podrá encantar una daga, cuchillo o arma similar para lanzarla con precisión hacia un objetivo dentro de su al cance y siempre en línea recta. Este efecto se resolverá como un ataque como si el mago dispusiera de dos niveles adiciona les. Además, el daño que produzca el arma se incrementará en 1d4 adicional, considerándose la daga o cuchillo así encantado como un arma mágica +1. Tras el primer ataque, el arma volve rá a las manos del conjurador, que podrá elegir otro destinata rio para un segundo ataque. Sin embargo, una criatura golpea da por el arma tiene derecho a realizar una tirada de Destreza para intentar atrapar la daga mágica, seguida de una tirada de Fuerza para romper el encantamiento. Si cualquiera de estas ti radas fallara, el arma regresará velozmente a la mano del mago.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros",
+  "duration": "2 asaltos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!71AH0WfNCo3q0fav"
+}

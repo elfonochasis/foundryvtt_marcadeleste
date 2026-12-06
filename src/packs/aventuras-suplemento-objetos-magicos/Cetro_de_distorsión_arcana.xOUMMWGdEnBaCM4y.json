@@ -1,0 +1,30 @@
+{
+ "_id": "xOUMMWGdEnBaCM4y",
+ "name": "Cetro de distorsión arcana",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Un cetro de distorsión arcana causa una fluctuación caótica en el devenir natural de las ondas arcanas, presentes en el éter. Cuando es activado a la orden del conjurador, este debe realizar una tirada porcentual para descubrir los efectos que provocará el objeto. Hay un 70% de posibilidades de que no ocurra nada, pero el 30% restante provocará que todo cetro, varita o vara en el área afectada (20 metros de radio) deje de funcionar durante 1d6 asaltos. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xOUMMWGdEnBaCM4y"
+}

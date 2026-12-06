@@ -1,0 +1,34 @@
+{
+ "_id": "fIFGvApBUWiH76C6",
+ "name": "Traslación Existencial",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>No podemos más que afirmar que el conjuro Traslación Exis tencial es uno de los más fabulosos poderes arcanos que un mago puede desencadenar. Gracias al mismo podremos tras ladar e intercambiar la entidad vital de dos criaturas presentes en el área de efecto. Es decir, permutar las almas, conscien cias, recuerdos, habilidades y demás entre dos cuerpos. Gra cias a ese conjuro, un mago anciano podría trasladar todo su ser de su decrépito y avejentado cuerpo al de un sano, joven y musculoso guerrero, quedando la fuerza vital del guerrero en el cuerpo del mago, y la propia del hechicero en el cuerpo del guerrero, aunque cada cuerpo conservará las características físicas y mentales previas a la traslación. Cada uno de los dos individuos afectados tiene derecho a una tirada de salvación contra conjuros con una penalización de -6, excepto que alguno de ellos quiera voluntariamente so meterse a este proceso, en cuyo caso no tendría que realizar la tirada. El conjuro tendrá éxito solo si las dos tiradas de salvación, si se produjesen, resultaran negativas. Solo un conjuro de Deseo podría revertir este proceso.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "2 criaturas en un área de 20 metros",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fIFGvApBUWiH76C6"
+}

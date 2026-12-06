@@ -1,0 +1,34 @@
+{
+ "_id": "ac6B4AuX4g0mQO8n",
+ "name": "Vivac Alígero de Nomolos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se trata de un hechizo clerical muy práctico, especialmente cuan do el grupo de aventureros se encuentre en campo abierto y deba improvisar un campamento. Una vez escogido un lugar para des cansar, el sacerdote podrá convocar el poder divino para que un grupo de sirvientes invisibles, empleando los materiales, elemen tos e impedimenta de los que disponga la partida de aventureros (o bien improvisando con materiales recolectados del entorno), limpien y alisen el terreno para que, a continuación, y de manera rápida y expeditiva, monten un cómodo campamento provisto de una fogata, varios refugios naturales de enramadas y maleza o tiendas de campaña (si las hubiere en el equipo transportado) con sus sacos de dormir o mantas. Los sirvientes conjurados tendrán en cuenta la disponibilidad de materiales en el entorno natural, que diferirán mucho de un de sierto a un bosque, por poner solo dos ejemplos. Además, estos sirvientes buscarán la fuente de agua más cercana, e incluso acu dirán a la misma para rellenar los odres (siempre que haya una fuente de agua relativamente próxima y de fácil acceso). El viva que así montado será tan efectivo empleando el entorno para ca muflarse en lo posible que no será fácil localizarlo; existe un 50% de posibilidades de que pase inadvertido para el viajero casual.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "15 metros",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ac6B4AuX4g0mQO8n"
+}

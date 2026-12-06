@@ -1,0 +1,107 @@
+{
+ "_id": "a5LLed7fZSNlsVOL",
+ "name": "Broza asesina",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>La broza asesina tiene el aspecto de un montón de vegetación en descomposición, pero en realidad se trata de una forma inteligente de planta con forma vagamente humanoide y un centro de control (su “cerebro”) en la zona del pecho. Se la puede encontrar en zonas de densa vegetación y lluvias abundantes, tales como pantanos, ciénagas y selvas tropicales, aunque también es posible encontrarlas en lugares húmedos y subterráneos. Esta criatura es solitaria por naturaleza y no suele compartir su territorio con otras brozas, aunque hay excepciones, por ejemplo en zonas donde haya una fuente de alimento abundante, como ruinas famosas o minas de oro abandonadas que reciban la frecuente visita de aventureros. En su entorno natural es muy silenciosa y pasa inadvertida, por lo que sus oponentes sufren un penalizador de -3 a las tiradas de sorpresa. La broza espera pacientemente oculta en el suelo (en agujeros o en el agua) y, cuando alguna criatura pasa cerca o sobre ella, ataca. Son excelentes nadadoras y se sabe que se han infiltrado en los campamentos de viajeros por la noche. Para atacar golpea con sus apéndices similares a brazos; una víctima impactada por los dos en el mismo asalto queda enmarañada en la materia vegetal, y comenzará a ahogarse por el limo que cubre el cuerpo de la broza. El ahogamiento será letal en 2d4 asaltos, aunque la víctima puede intentar escapar con una tirada de salvación contra muerte, quedando libre en el caso de que la broza muera. La vegetación que protege a la broza la hace inmune a las armas romas, y recibe solo la mitad del daño de armas cortantes y perforantes. La criatura también es inmune al fuego, y sufre la mitad o ningún daño del frío dependiendo de si supera la tirada de salvación (cuando sea aplicable). El relámpago hace que la broza crezca con cada ataque de este tipo, aumentando sus dados de golpe en 1 y su tamaño en 30 centímetros. Por la localización de su cerebro la broza asesina no puede ser destruida decapitándola, y si se le amputa uno de sus miembros se formará una nueva extremidad en un asalto. Cuando la broza pierde su último punto de golpe, se supone que se ha destruido suficiente cantidad de vegetación de su cuerpo, por lo que finalmente muere. Una broza herida solo necesita descansar en una zona de follaje húmedo para sanar, alzándose en perfecto estado en un plazo de 12 horas, probablemente con muy mal genio.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 8; MV 6 metros; ATQ 2 (2d8); TS G4; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Exo8AekltyKa46Xp",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!a5LLed7fZSNlsVOL.Exo8AekltyKa46Xp"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Broza asesina",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!a5LLed7fZSNlsVOL"
+}

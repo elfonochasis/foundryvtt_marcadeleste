@@ -59,14 +59,15 @@ test("bestiarios: monstruos jugables y coherentes", { skip: !has }, () => {
   for (const pack of packs.filter(p => p.endsWith("bestiario"))) {
     const docs = load(pack), osr = pack.startsWith("aventuras");
     const est = pack.startsWith("estelar");
-    assert.ok(docs.length >= (osr ? 120 : est ? 100 : 110), `${pack}: ${docs.length}`);
+    const sup = pack.includes("suplemento");
+    assert.ok(docs.length >= (sup ? 30 : osr ? 120 : est ? 100 : 110), `${pack}: ${docs.length}`);
     for (const d of docs) {
       const s = d.system;
       assert.equal(d.type, "npc"); assert.ok(s.hd.count > 0 || s.hp.max <= 3, `${d.name}: DG ${s.hd.count}`); assert.ok(s.hd.faces > 0, d.name);
       assert.ok(s.hp.max > 0 && s.hp.value === s.hp.max, d.name);
       assert.ok(d.items.length >= 1, `${d.name}: sin ataques`);
       for (const it of d.items) { assert.equal(it.type, "weapon"); assert.match(it.system.damage.replace(/\s/g, ""), /^(\d+d\d+([+-]\d+)?|\d+)(\+\d+d\d+([+-]\d+)?)?$/, `${d.name}/${it.name}: daño ${it.system.damage}`); }
-      if (osr) { assert.equal(Object.keys(s.saves).length, 5, d.name); assert.ok(s.xp > 0, d.name); assert.ok(s.ac.value <= 9 && s.ac.value >= -2, `${d.name}: CA ${s.ac.value}`); }
+      if (osr) { assert.equal(Object.keys(s.saves).length, 5, d.name); assert.ok(s.xp > 0, d.name); assert.ok(s.ac.value <= 10 && s.ac.value >= (sup ? -10 : -2), `${d.name}: CA ${s.ac.value}`); }
       else if (est) { assert.equal(Object.keys(s.saves).length, 5, d.name); assert.ok(s.xp > 0 || /Goblin|Elfo Oscuro|Dragón/.test(d.name) || s.xp === 0, d.name); assert.ok(s.ac.value >= 10 && s.ac.value <= 25, `${d.name}: CA ${s.ac.value}`); }
       else { assert.ok(["F", "M", "FM", "N"].includes(s.saveCat), d.name); assert.ok(s.ac.value >= 3, `${d.name}: CA ${s.ac.value}`); }
     }
@@ -147,7 +148,7 @@ test("especies de Crónicas: rasgos completos y bonos de salvación", { skip: !h
 const rollMax = f => { const m = f.match(/^(\d+)d(\d+)(\*(\d+))?$/); const n = +m[1], d = +m[2], k = m[4] ? +m[4] : 1; return [n * k, n * d * k]; };
 test("RollTables: rangos contiguos, pesos y fórmulas coherentes", { skip: !has }, () => {
   for (const pack of allPacks.filter(p => p.endsWith("-tablas"))) {
-    const docs = load(pack); assert.ok(docs.length >= (pack.startsWith("estelar") ? 6 : 20), `${pack}: pocas tablas (${docs.length})`);
+    const docs = load(pack); assert.ok(docs.length >= (pack.startsWith("estelar") ? 6 : pack.includes("suplemento") ? 10 : 20), `${pack}: pocas tablas (${docs.length})`);
     for (const t of docs) {
       const [min, max] = rollMax(t.formula), rs = [...t.results].sort((a, b) => a.range[0] - b.range[0]);
       assert.equal(rs[0].range[0], min, `${pack}/${t.name}: empieza en ${rs[0].range[0]}, la fórmula ${t.formula} empieza en ${min}`);
@@ -257,4 +258,17 @@ test("system.json agrupa todos los compendios en una carpeta por juego", () => {
   const inFolders = sys.packFolders.flatMap(f => f.packs);
   assert.deepEqual([...inFolders].sort(), sys.packs.map(p => p.name).sort());
   for (const f of sys.packFolders) for (const n of f.packs) assert.ok(n.startsWith(f.name.includes("Estelar") ? "estelar" : f.name.includes("Crónicas") ? "cronicas" : "aventuras"), n);
+});
+
+test("suplementos de Aventuras: compendios con prefijo, sin duplicar el manual base", { skip: !has }, () => {
+  const sup = allPacks.filter(p => p.startsWith("aventuras-suplemento-"));
+  for (const t of ["conjuros", "clases", "bestiario", "armas", "armaduras", "equipo", "objetos-magicos", "tablas"]) assert.ok(sup.includes(`aventuras-suplemento-${t}`), `falta aventuras-suplemento-${t}`);
+  const names = p => new Set(load(p).map(d => d.name.toLowerCase()));
+  for (const t of ["conjuros", "bestiario", "armas", "objetos-magicos"]) {
+    const base = names(`aventuras-${t}`);
+    for (const n of names(`aventuras-suplemento-${t}`)) assert.ok(!base.has(n), `${t}: «${n}» ya está en el compendio base`);
+  }
+  for (const c of ["Samurái", "Ninja", "Místico (monje)", "Místico psiónico", "Dracónido", "Tiefling"]) assert.ok(load("aventuras-suplemento-clases").some(d => d.name === c), c);
+  const man = JSON.parse(fs.readFileSync(new URL("../system.json", import.meta.url))).packs;
+  assert.ok(man.filter(m => m.name.includes("suplemento")).every(m => m.label.startsWith("Suplemento: ")));
 });

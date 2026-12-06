@@ -1,0 +1,30 @@
+{
+ "_id": "gI7o3EYruoL4hqBA",
+ "name": "Bastón de sopor",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este bastón con cabeza en forma de una boca bostezando debe considerarse un arma inteligente de alineamiento neutral. El arma en cuestión dice llamarse Aaaaaagh (el sonido onomatopéyico de un bostezo) y casi siempre está durmiendo. En las pocas ocasiones en las que está despierto, cuenta unas historias tan profundamente aburridas que hace que los que las oyen tengan ganas de dormir. Este arma puede lanzar el hechizo Dormir tres veces al día y el hechizo Símbolo (Sueño) una vez al día. El sopor que produce este bastón es tan profundo que aquellas criaturas que posean inmunidad al sueño mágico, tanto si es por una capacidad racial como si están inmunizadas por algún efecto mágico, son afectadas igualmente por sus hechizos. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 225000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gI7o3EYruoL4hqBA"
+}

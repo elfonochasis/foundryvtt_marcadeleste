@@ -1,0 +1,463 @@
+{
+ "_id": "5IDirp9Ff5lmzprc",
+ "name": "Olores",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Deberemos lanzar 1d20 para determinar qué tipo de olor perciben nuestros personajes, o bien el narrador escogerá aquel que considere conveniente: (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "8Aymw5lUhhys1NX8",
+   "type": "text",
+   "name": "Un olor penetrante y dulzón inunda el lugar, un aroma especiado a casia, balsamina, incienso y mirra.",
+   "text": "Un olor penetrante y dulzón inunda el lugar, un aroma especiado a casia, balsamina, incienso y mirra.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.8Aymw5lUhhys1NX8"
+  },
+  {
+   "_id": "jbClJtjYsKiFZaVD",
+   "type": "text",
+   "name": "El hedor a excrementos es muy intenso aquí, tanto que se os hace complicado respirar.",
+   "text": "El hedor a excrementos es muy intenso aquí, tanto que se os hace complicado respirar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.jbClJtjYsKiFZaVD"
+  },
+  {
+   "_id": "6DNqd46eNnI3tpuG",
+   "type": "text",
+   "name": "Una peste insoportable a descomposición domina toda esta zona. Pareciera que cientos de cadáveres estuvieran pudriéndose lentamente por doquier.",
+   "text": "Una peste insoportable a descomposición domina toda esta zona. Pareciera que cientos de cadáveres estuvieran pudriéndose lentamente por doquier.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.6DNqd46eNnI3tpuG"
+  },
+  {
+   "_id": "2mxaJidKFzaQsT5s",
+   "type": "text",
+   "name": "La fetidez aquí es muy notoria, el tufo agrio reconocible del sudor, la regurgitación y la saliva.",
+   "text": "La fetidez aquí es muy notoria, el tufo agrio reconocible del sudor, la regurgitación y la saliva.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.2mxaJidKFzaQsT5s"
+  },
+  {
+   "_id": "xbmk1QfigZC4BGxC",
+   "type": "text",
+   "name": "Hay aquí un olor intenso fungoso, terroso, con notas de cardamomo y clavo.",
+   "text": "Hay aquí un olor intenso fungoso, terroso, con notas de cardamomo y clavo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.xbmk1QfigZC4BGxC"
+  },
+  {
+   "_id": "yEB0n4KJXAxstb3Z",
+   "type": "text",
+   "name": "Por el pasadizo se desliza un agradable olor acre a tabaco.",
+   "text": "Por el pasadizo se desliza un agradable olor acre a tabaco.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.yEB0n4KJXAxstb3Z"
+  },
+  {
+   "_id": "tDWRqeLLwj7M9cO0",
+   "type": "text",
+   "name": "La estancia y los corredores aledaños están impregnados con un fragante aroma intenso floral, verdaderamente impropio en la mazmorra. Tal vez sea ocasionado por algún tipo de magia o similar.",
+   "text": "La estancia y los corredores aledaños están impregnados con un fragante aroma intenso floral, verdaderamente impropio en la mazmorra. Tal vez sea ocasionado por algún tipo de magia o similar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.tDWRqeLLwj7M9cO0"
+  },
+  {
+   "_id": "B1IuldrP2xJjGdgm",
+   "type": "text",
+   "name": "La atmósfera está cargada de electricidad aquí, como si hubiera sido objeto de una precipitación o sacudida arcana de energía, impregnando el aire y crispando el mismo con ozono salvaje.",
+   "text": "La atmósfera está cargada de electricidad aquí, como si hubiera sido objeto de una precipitación o sacudida arcana de energía, impregnando el aire y crispando el mismo con ozono salvaje.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.B1IuldrP2xJjGdgm"
+  },
+  {
+   "_id": "ngLV2TtgrPibZ0z9",
+   "type": "text",
+   "name": "Un olor a humedad abigarrado, con notas vegetales, os hace recordar al tufo propio de los cenagales.",
+   "text": "Un olor a humedad abigarrado, con notas vegetales, os hace recordar al tufo propio de los cenagales.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.ngLV2TtgrPibZ0z9"
+  },
+  {
+   "_id": "btmmwdueG9vjwUFn",
+   "type": "text",
+   "name": "Una fuerte tufarada de sangre, con su clásico y pegajoso olor metálico a cobre. Algo ha sangrado o sangra copiosamente cerca, muy cerca de vosotros.",
+   "text": "Una fuerte tufarada de sangre, con su clásico y pegajoso olor metálico a cobre. Algo ha sangrado o sangra copiosamente cerca, muy cerca de vosotros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.btmmwdueG9vjwUFn"
+  },
+  {
+   "_id": "mQO3mZWgjUyDyIox",
+   "type": "text",
+   "name": "Aquí huele a madera humedecida, a comida rancia y descompuesta, a leche agria y a cuero resudado.",
+   "text": "Aquí huele a madera humedecida, a comida rancia y descompuesta, a leche agria y a cuero resudado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.mQO3mZWgjUyDyIox"
+  },
+  {
+   "_id": "A4cdrHQQfOSgABth",
+   "type": "text",
+   "name": "Hay resina, o una suerte de légamo parecido, por doquier, supurando de las paredes y desprendiendo un aroma picante y sulfuroso que os provoca molestias en la nariz y os hace estornudar.",
+   "text": "Hay resina, o una suerte de légamo parecido, por doquier, supurando de las paredes y desprendiendo un aroma picante y sulfuroso que os provoca molestias en la nariz y os hace estornudar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.A4cdrHQQfOSgABth"
+  },
+  {
+   "_id": "qDgZjBKd2kgUbzu4",
+   "type": "text",
+   "name": "El olor a vino avinagrado, a grog alcohólico y a destilados. Hay manchas por doquier burdeos y negruzcas, como si alguien hubiera derramado estas bebidas ya hace algún tiempo, persistiendo a duras penas el aroma característico.",
+   "text": "El olor a vino avinagrado, a grog alcohólico y a destilados. Hay manchas por doquier burdeos y negruzcas, como si alguien hubiera derramado estas bebidas ya hace algún tiempo, persistiendo a duras penas el aroma característico.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.qDgZjBKd2kgUbzu4"
+  },
+  {
+   "_id": "hdZ4wCI7cHIeCia6",
+   "type": "text",
+   "name": "Un grato olor a guiso recién cocinado inunda la zona. Alguien anda cerca acampado, dando cuenta de suculentas viandas.",
+   "text": "Un grato olor a guiso recién cocinado inunda la zona. Alguien anda cerca acampado, dando cuenta de suculentas viandas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.hdZ4wCI7cHIeCia6"
+  },
+  {
+   "_id": "avT49ReB1E3GeJqP",
+   "type": "text",
+   "name": "Os llega a vosotros el aroma marcadamente salino del agua marina, las conchas en la arena y las algas resecas de los playazos. Es tan intenso que juraríais que podéis incluso escuchar el graznar de las gaviotas y los albatros. El puerto de Marvalar no debe andar lejos de donde os encontráis.",
+   "text": "Os llega a vosotros el aroma marcadamente salino del agua marina, las conchas en la arena y las algas resecas de los playazos. Es tan intenso que juraríais que podéis incluso escuchar el graznar de las gaviotas y los albatros. El puerto de Marvalar no debe andar lejos de donde os encontráis.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.avT49ReB1E3GeJqP"
+  },
+  {
+   "_id": "c7tG1PrIvkKDe8Ok",
+   "type": "text",
+   "name": "Un olor a cerrado, a humedad, a polvo y muerte domina este sector del megadungeon.",
+   "text": "Un olor a cerrado, a humedad, a polvo y muerte domina este sector del megadungeon.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.c7tG1PrIvkKDe8Ok"
+  },
+  {
+   "_id": "TlzkULxtmXjypMLl",
+   "type": "text",
+   "name": "Huele a aceite de fanal, a cera derretida, o tal vez a la combustión de antorchas. Alguien ha pasado por aquí no hace mucho sirviéndose de alguno de estos sistemas de iluminación.",
+   "text": "Huele a aceite de fanal, a cera derretida, o tal vez a la combustión de antorchas. Alguien ha pasado por aquí no hace mucho sirviéndose de alguno de estos sistemas de iluminación.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.TlzkULxtmXjypMLl"
+  },
+  {
+   "_id": "JfJFkHnTOBzWrMo7",
+   "type": "text",
+   "name": "Aquí huele a pelo mojado, tal y como apesta un perro bajo la lluvia.",
+   "text": "Aquí huele a pelo mojado, tal y como apesta un perro bajo la lluvia.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.JfJFkHnTOBzWrMo7"
+  },
+  {
+   "_id": "3Ff8gg7osO6KheFJ",
+   "type": "text",
+   "name": "Algo se está quemando en algún lugar no muy lejano, y el olor llega a vosotros. Huele a madera calcinada y a carne achicharrada.",
+   "text": "Algo se está quemando en algún lugar no muy lejano, y el olor llega a vosotros. Huele a madera calcinada y a carne achicharrada.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.3Ff8gg7osO6KheFJ"
+  },
+  {
+   "_id": "eMU6oHaa8RpOoiEm",
+   "type": "text",
+   "name": "Un miasma alquímico se puede percibir muy notoriamente en la zona. Notas de alcalí volátil, arropes de aminas y amidas y colorantes, tal vez alcoholes etílicos u otros disolventes o solventes.",
+   "text": "Un miasma alquímico se puede percibir muy notoriamente en la zona. Notas de alcalí volátil, arropes de aminas y amidas y colorantes, tal vez alcoholes etílicos u otros disolventes o solventes.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!5IDirp9Ff5lmzprc.eMU6oHaa8RpOoiEm"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!5IDirp9Ff5lmzprc"
+}

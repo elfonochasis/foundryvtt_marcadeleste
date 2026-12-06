@@ -1,0 +1,34 @@
+{
+ "_id": "BoZoe4S4tJJtJskt",
+ "name": "Apariencia de Zombi de Takhsi",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro, creado por el malvado y nefando nigromante Takhsi hace mucho tiempo, convierte a una criatura tocada, incluyendo al propio conjurador, en un zombi, o mejor dicho: en algo que parece un zombi, pero que no lo es realmente. De hecho, el aspecto será el propio de un zombi: piel macilenta y putrefacta pegada a los huesos cual pergamino; pero el indi viduo mantendrá plenamente la conciencia y podrá conjurar y atacar, aunque siempre perderá la iniciativa en cada asal to de combate. Mientras el conjuro esté activo, el personaje no sufrirá los efectos de ataques paralizantes, siendo inmune también a ataques que drenen niveles o energía; además igno rará los efectos negativos de los venenos y el dolor, aunque restará puntos de daño normalmente si los recibiera. A to dos los efectos, el individuo se convertirá en un zombi a ojos de un observador desavisado (a no ser que el personaje así transformado realice una acción impropia de un ser muerto viviente de la clase que trata de imitar) e incluso otros zombis lo tomarán como tal y no lo atacarán.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Criatura tocada",
+  "duration": "1 turno/1 asalto por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BoZoe4S4tJJtJskt"
+}

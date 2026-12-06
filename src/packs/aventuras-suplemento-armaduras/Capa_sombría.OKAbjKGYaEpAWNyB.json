@@ -1,0 +1,30 @@
+{
+ "_id": "OKAbjKGYaEpAWNyB",
+ "name": "Capa sombría",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Es esta una capa que incrementa las capacidades de Ocultarse y Moverse sigilosamente del que la lleva puesta en un 10%. Suelen ser de color negro o morado y se fabrican para poder llevarse sobre la espalda o de lado sobre un hombro. Aunque se trata de un objeto mágico estrictamente hablando, estas capas son tan comunes entre la población con cierto poder adquisitivo que hemos preferido indicarla aquí, como objeto de uso general. Las armas y armaduras de adamantita tendrán un coste tres veces superior a lo que se indica en el manual básico para su tipo en acero.</p>",
+  "quantity": 1,
+  "weight": 1,
+  "ve": 0,
+  "cost": 1000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!OKAbjKGYaEpAWNyB"
+}

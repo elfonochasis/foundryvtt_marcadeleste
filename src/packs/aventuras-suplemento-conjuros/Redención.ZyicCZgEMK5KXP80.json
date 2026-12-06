@@ -1,0 +1,34 @@
+{
+ "_id": "ZyicCZgEMK5KXP80",
+ "name": "Redención",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Con este conjuro, el clérigo puede redimir a la criatura objeto del conjuro de los actos que haya realizado en contra de su voluntad, como puede ser bajo un encantamiento de hechizar persona, y, de esta manera, restañar los cambios involuntarios de alineamiento y las consecuencias derivadas de los mismos. Este conjuro funcionará, a discreción del Narrador, para restaurar la clase de aventurero perdida a un paladín disoluto.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "Permanente",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZyicCZgEMK5KXP80"
+}

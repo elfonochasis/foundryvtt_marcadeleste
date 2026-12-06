@@ -1,0 +1,34 @@
+{
+ "_id": "I7Oxowhuev389WxB",
+ "name": "Horripilante Metamorfosis Necrofágica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este es un conjuro terrible, propio de la magia negra nigro mántica, y por lo tanto solo apropiado para conjuradores malvados. Si falla su tirada de salvación contra muerte, la cria tura tocada comenzará a transformarse en un necrófago, un terrible muerto viviente que se alimenta de la carne de cadá veres en descomposición. El proceso de transformación se iniciará en el punto en el que la víctima haya sido tocada por el nigromante. Tras el contacto, la piel alrededor de ese punto comenzará a morir, tornándose en un lienzo apergaminado, reseco y agrietado y adquiriendo una lividez cadavérica notable según los tejidos van muriendo, trasmutando el estado vital inicial de la criatu ra en un muerto viviente. Cada asalto desde el inicio de esta metamorfosis la víctima sufrirá 1d4 puntos de golpe hasta agotar los mismos, ya fenecido. Una vez haya expirado, el sujeto “revivirá” en 24 horas ya convertido en un necrófago de pleno derecho (ver las características de esta criatura en el manual básico de Aventuras en la Marca del Este). Solo un conjuro de Deseo Limitado, Deseo o Restablecimien to podrá anular los efectos de este hechizo. Disipar Magia o Quitar Maldición solo serán efectivos si se lanzan dentro de los tres primeros asaltos desde el momento en que la víctima fue tocada por el conjurador. También es efectivo amputar la extremidad afectada si la zona tocada por el hechicero es una pierna, una mano o un brazo de la víctima.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!I7Oxowhuev389WxB"
+}

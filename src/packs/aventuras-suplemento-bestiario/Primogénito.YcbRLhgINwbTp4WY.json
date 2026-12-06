@@ -1,0 +1,218 @@
+{
+ "_id": "YcbRLhgINwbTp4WY",
+ "name": "Primogénito",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 18,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 83,
+   "max": 83
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 11,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saves": {
+   "veneno": 4,
+   "varitas": 4,
+   "paralisis": 5,
+   "aliento": 4,
+   "conjuros": 7
+  },
+  "saveText": "G18",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 12150,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Aunque son muchas las ocasiones en las que los elfos oscuros se llaman a sí mismos “primogénitos”, en la práctica no lo son. Antes de que Penumbra lograse dominar por completo los dones de la creación de la vida, tuvo que experimentar con ellos. El resultado de estas pruebas son tentativas fallidas, criaturas a medio terminar que la diosa, en su crueldad, no se dignó a destruir. Estas desdichadas criaturas reciben el nombre de “primogénitos”, los cuales llaman a su madre con profunda desesperación mientras vagan por las dos capas de Espectra y el Palacio de las Sombras donde fueron creados. Dado que son ensayos erróneos, no podemos dar una descripción exacta de estas criaturas, pues cada una es diferente. Sí podemos asegurar que tendrán una vaga forma humanoide, dado que era la que la diosa buscaba para sus hijos. Dicha morfología estará dislocada, cubierta de apéndices innecesarios, mientras que otros serán no solo funcionales, sino también muy peligrosos. Como ejemplos de extremidades y deformaciones que pueden tener los primogénitos, presentamos estas ocho. Si quieres, cuando plantees un encuentro con ellos en tu aventura, puedes lanzar 3d8 para ver qué malformaciones tendrá el monstruo en cuestión: Malformaciones (1d8) Bicéfalo. Ambas cabezas se disputan el control del 1 cuerpo. Sus tiradas de salvación se harán sobre G12 en vez de sobre el G18 habitual. Tentáculos. Uno o más de los brazos se bifurcan en 2 tentáculos. +1 ataque que causa 1d8 de daño. Esqueleto externo. La piel de la criatura está 3 fuertemente endurecida por un armazón quitinoso. Su CA es -3. Piernas muy cortas. La criatura no puede correr y se 4 mueve a la mitad de sus posibilidades. Olor insoportable. El monstruo hiede con intensidad. 5 Los aventureros lo olerán a cincuenta metros de distancia en cualquier dirección. 6 Alas. Movimiento adicional. 20 metros volando. Capacidades mágicas. Puede lanzar tres hechizos al día escogidos entre estos: Acelerar, Bola de fuego, Descarga 7 flamígera, Invisibilidad, Infligir heridas graves, Desintegrar, Proyectil mágico. Arma de aliento. Una vez al día puede exhalar un cono de fuego o hielo de diez metros que causa tanto 8 daño como puntos de vida le queden. Una tirada de salvación de aliento exitosa reduce el daño a la mitad. Quaggoth</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 18+2; MV 15 metros; ATQ 4 (1d8/1d8/1d8/1d8); TS G18; ML 10.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "wg2r2RJLitIgFdJu",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!YcbRLhgINwbTp4WY.wg2r2RJLitIgFdJu"
+  },
+  {
+   "_id": "QjJq1ohZMCuivpDT",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!YcbRLhgINwbTp4WY.QjJq1ohZMCuivpDT"
+  },
+  {
+   "_id": "FcWrgm2nwSI3Tw2E",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!YcbRLhgINwbTp4WY.FcWrgm2nwSI3Tw2E"
+  },
+  {
+   "_id": "tXHxxxkwNnuvwfdn",
+   "name": "Ataque 4",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!YcbRLhgINwbTp4WY.tXHxxxkwNnuvwfdn"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Primogénito",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!YcbRLhgINwbTp4WY"
+}

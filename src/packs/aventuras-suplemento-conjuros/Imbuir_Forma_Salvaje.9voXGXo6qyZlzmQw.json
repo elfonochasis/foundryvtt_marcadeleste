@@ -1,0 +1,34 @@
+{
+ "_id": "9voXGXo6qyZlzmQw",
+ "name": "Imbuir Forma Salvaje",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al lanzar este sortilegio, el druida podrá imbuir de su poder natural de adoptar una forma animal a otra criatura de su elección, generalmente un compañero aventurero. Obvia mente, el druida deberá tener el nivel necesario para adquirir la capacidad de adoptar una forma de animal salvaje, pues de no ser así no podrá emplear el conjuro para transferir mo mentáneamente dicho poder a otro ser.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 hora/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9voXGXo6qyZlzmQw"
+}

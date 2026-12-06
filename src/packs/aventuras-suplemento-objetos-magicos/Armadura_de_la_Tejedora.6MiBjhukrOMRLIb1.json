@@ -1,0 +1,30 @@
+{
+ "_id": "6MiBjhukrOMRLIb1",
+ "name": "Armadura de la Tejedora",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se dice que esta mítica armadura fue llevada por Penumbra durante su guerra contra Valion y Aneirin. Se trata de una armadura de placas +4 que inmuniza al portador contra venenos naturales y mágicos, así como contra los golpes críticos. La suntuosidad de este objeto, forjado en metal negro, adornado con piedras preciosas moradas y rojas y acompañado por un yelmo en forma de corona espinada, lo hace deseable no solo para meros mortales. Por ello, es posible que quien la porte reciba el ataque de las criaturas más ambiciosas de los planos. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 550000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6MiBjhukrOMRLIb1"
+}

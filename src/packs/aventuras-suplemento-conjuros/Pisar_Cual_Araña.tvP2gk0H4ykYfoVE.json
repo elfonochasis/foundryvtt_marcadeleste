@@ -1,0 +1,34 @@
+{
+ "_id": "tvP2gk0H4ykYfoVE",
+ "name": "Pisar Cual Araña",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este rezo permite al usuario caminar sobre telarañas, ya sean mágicas o naturales, ignorando los efectos de apresamiento que habitualmente conllevan. Otros hechizos que produzcan efectos parecidos a este (es decir, un área en el que el movimiento se vea comprometido de alguna manera), como Grasa o Enredar, también son ignorados gracias a este conjuro.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tvP2gk0H4ykYfoVE"
+}

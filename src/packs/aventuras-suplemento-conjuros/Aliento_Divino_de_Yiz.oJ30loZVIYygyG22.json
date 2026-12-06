@@ -1,0 +1,34 @@
+{
+ "_id": "oJ30loZVIYygyG22",
+ "name": "Aliento Divino de Yiz",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se dice que la propia madre serpiente Yiz creó este poderoso conjuro para que sus sacerdotes sanaran a los habitantes de sus aldeas cuando la peste escarlata diezmó la región hace ya muchos siglos. Gracias a este poder, el clérigo es capaz de convocar una brisa beatífica sanadora capaz de eliminar los efectos de una enfermedad elegida por el propio sacerdote. El poder sanador es tal que este céfiro curativo se extiende por toda la población o aldea sanando a los enfermos (hasta un área de mil doscientos metros de diámetro), con una capa cidad purificadora capaz de desinfectar a su paso viviendas y moradas, eliminando toda traza de la plaga. No obstante, este conjuro tiene un reverso tenebroso, ya que puede emplearse como Aliento Hediondo de Yiz, capaz de, mediante análogo proceso, extender una plaga o enfermedad no mágica de la elección del conjurador por un área de simi lares proporciones. En este caso toda persona quedará infec tada por la enfermedad, y aquellos personajes no jugadores de relevancia que se encuentren en el área tendrán derecho a una tirada de salvación contra conjuros para no caer también víctimas de la plaga o peste.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Especial",
+  "duration": "1 hora/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oJ30loZVIYygyG22"
+}

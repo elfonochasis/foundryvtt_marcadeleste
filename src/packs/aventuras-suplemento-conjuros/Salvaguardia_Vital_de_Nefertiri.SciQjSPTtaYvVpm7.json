@@ -1,0 +1,34 @@
+{
+ "_id": "SciQjSPTtaYvVpm7",
+ "name": "Salvaguardia Vital de Nefertiri",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los efectos arcanos de este encantamiento protegen al re ceptor contra ataques drenadores de energía típicos de cria turas no-muertas (perdidas de nivel o características, enveje cimiento, etc.). La criatura protegida por la salvaguardia vital es capaz de anular los efectos de cinco ataques de drenaje de energía de su elección mientras el conjuro esté activo. Toda criatura no-muerta que lleve a cabo un ataque especial que sea anulado por el hechizo recibirá una descarga de energía arcana pura que le causará 4d6 puntos de daño.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Especial (1 turno/ nivel máximo)",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "4d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SciQjSPTtaYvVpm7"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "kY0Mqfp0mazaAMJ8",
+ "name": "Bunyip",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 22,
+   "max": 22
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros, 15 metros nadando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El bunyip es una bestia acuática, una extraña combinación de tiburón y foca cubierta por un espeso pelaje marrón y dotada de poderosas mandíbulas. En su espalda se puede ver una aleta similar a la de los tiburones. Mora en lagos, pantanos y ríos con poca corriente. No son criaturas de aguas profundas, ya que prefieren permanecer cerca de las riberas o costas donde sus presas son más comunes. Sus víctimas más habituales son todo tipo de criaturas de tamaño pequeño, pero no dudarán en devorar humanoides si se presenta la ocasión. Son territoriales, y atacan a los que entran en sus terrenos de caza. No se trata de criaturas malignas pero aun así son peligrosas. Dada su masa corporal y sus mandíbulas, un bunyip juguetón es perfectamente capaz de infligir terribles heridas a los nadadores e incluso puede volcar pequeñas barcas. Con su agudo olfato es capaz de detectar fácilmente a sus presas. Más aún, si percibe sangre en el agua puede entrar en una furia devoradora y comenzar a atacar a cualquier cosa que encuentre. Mientras se halle sumido en esta furia obtiene un bonificador de +2 a sus tiradas de ataque. Sin embargo, dado que no podrá defenderse apropiadamente, sufre un penalizador de 2 a la CA. Cuando se aproxima a su objetivo, su primera acción en combate es sacar la cabeza del agua y desatar un poderoso rugido que obliga a todos los personajes de nivel 4 o inferior a superar una tirada de salvación contra varitas mágicas con un penalizador de -2 o huir presa del pánico durante 2d4 asaltos. En cuerpo a cuerpo destroza a sus presas a base de mordiscos. Sus afilados dientes pueden seccionar miembros con facilidad. Si obtienen un 19 o 20 en la tirada de ataque, se considerará un impacto crítico y causará doble daño (o triple daño si se usa la regla opcional de críticos descrita en la Caja Roja). Los personajes muertos por el bunyip quedan tan horriblemente mutilados que es difícil revivirlos si para ello se requiere que el cadáver esté de una pieza.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 5; MV 3 metros, 15 metros nadando; ATQ 1 mordisco + especial (1d8 (ver descripción)); TS EN5; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "DdaoGSgUzRKbZ4Dn",
+   "name": "Ver descripción",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ver descripción</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kY0Mqfp0mazaAMJ8.DdaoGSgUzRKbZ4Dn"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bunyip",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!kY0Mqfp0mazaAMJ8"
+}

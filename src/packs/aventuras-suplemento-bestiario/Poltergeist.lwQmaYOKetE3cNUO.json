@@ -1,0 +1,107 @@
+{
+ "_id": "lwQmaYOKetE3cNUO",
+ "name": "Poltergeist",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 54,
+   "max": 54
+  },
+  "ac": {
+   "value": -1,
+   "alt": "20"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "",
+  "alignment": "",
+  "xp": 4750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Un poltergeist es el espíritu errante de un infante fallecido, y se mantiene siempre invisible, incluso cuando ataca. Este poderoso muerto viviente, es inmune a todos los conjuros, menos aquellos que específicamente estén destinados a los muerto vivientes; incluso puede hacer una tirada de salvación contra conjuros cuando la acción de expulsar muertos vivientes del clérigo de como resultado su expulsión o incluso su total eliminación. Además, no puede ser dañado por armas mágicas inferiores a +2. Esta criatura puede lanzar objetos a sus enemigos, y cualquiera que sea golpeado por uno de estos objetos y falle la tirada de salvación adecuada contra conjuros, envejecerá 10 años. Los poltergeist pueden viajar entre el plano astral y el material a voluntad e incluso pueden segregar tentáculos de ectoplasma para intentar arrastrar a sus víctimas al plano astral, cosa que conseguirán si tiene éxito en una tirada de ataque al formar uno de estos tentáculos y su víctima falla una tirada de salvación contra conjuros.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -1; DG 12; MV 20 metros; ATQ 1 arrojar objetos + especial (1d4); TS EL12; ML 11.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "iKLfksvhJuk5E091",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!lwQmaYOKetE3cNUO.iKLfksvhJuk5E091"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Poltergeist",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!lwQmaYOKetE3cNUO"
+}

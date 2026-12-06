@@ -1,0 +1,34 @@
+{
+ "_id": "MALE6U7hj3kjg5XL",
+ "name": "Discernir la Verdadera Forma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El druida puede descubrir la verdadera identidad y aspecto de una criatura gracias a este conjuro. Es posible que un mago se haya polimorfado para adquirir la forma de un animal, o que un clérigo haya adoptado otra apariencia, o bien que un com pañero druida hubiese cambiado su forma a la de un animal. Pues bien, mediante Discernir la Verdadera Forma el lanza dor podrá desvelar esta información poniendo en evidencia estos subterfugios.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "1 hora/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MALE6U7hj3kjg5XL"
+}

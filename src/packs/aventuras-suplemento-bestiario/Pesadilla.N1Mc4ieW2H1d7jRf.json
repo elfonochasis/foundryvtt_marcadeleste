@@ -1,0 +1,181 @@
+{
+ "_id": "N1Mc4ieW2H1d7jRf",
+ "name": "Pesadilla",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 6
+  },
+  "hp": {
+   "value": 33,
+   "max": 33
+  },
+  "ac": {
+   "value": -4,
+   "alt": "23"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros, 36 metros volando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 1350,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las pesadillas son las monturas malignas del Inframundo, sirviendo a diablos, demonios, sagas nocturnas, liches y muertos vivientes poderosos. Parecen grandes y musculosos caballos completamente negros. Tienen los ojos rojos, un hocico llameante y cascos que arden como ascuas. En lugar de pelo, tanto la crin como la cola son de fuego. Las pesadillas pueden comprender las órdenes de sus malignos jinetes. Se comunican entre ellos por empatía. Odian todo lo que está vivo. Atacarán a cualquier criatura que no sea oriunda del Inframundo. Tienen potentes colmillos con los que muerden. Sus cascos ardientes también son armas temibles, y prenderán cualquier combustible o sustancia inflamable. Durante el combate, la excitación y el fervor de la batalla harán que exhale una nube de humo tóxica y ardiente, que ciega y ahoga a todos aquellos en un radio de 3 metros del maligno corcel. Los afectados deben superar una salvación contra aliento de dragón o sufrir un penalizador de -2 a las tiradas de ataque, daño, CA y salvaciones. Su mera presencia mata instantáneamente a los animales pequeños (ratones, insectos, etc.) hasta una distancia de 9 metros, y paralizará a criaturas de 3 dados de golpe o menos hasta que superen una salvación contra parálisis. Una vez que lo consiguen ya no son afectados. Los lugares donde una pesadilla toca el suelo quedan malditos y secos, y las plantas se marchitan y mueren. Aunque no tiene alas, la pesadilla es capaz de desplazarse por el aire con una facilidad pasmosa. Pueden volar a través del plano astral y etéreo a voluntad. Pueden volverse invisibles (como el conjuro invisibilidad, pero afectando también a sus jinetes) tres veces al día. Se conoce la existencia de pesadillas mucho más grandes y feroces, conocidas con el nombre de Cauchemar .</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -4; DG 6 + 6; MV 15 metros, 36 metros volando; ATQ 2 cascos / 1 mordisco (1d6 + 4 / 1d6 + 4 / 1d12); TS G6; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "zZ04hw75CNmF9ft9",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!N1Mc4ieW2H1d7jRf.zZ04hw75CNmF9ft9"
+  },
+  {
+   "_id": "qfG8Rwx5fhIQSPNt",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!N1Mc4ieW2H1d7jRf.qfG8Rwx5fhIQSPNt"
+  },
+  {
+   "_id": "Qnk8ZenpKz4voQzs",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!N1Mc4ieW2H1d7jRf.Qnk8ZenpKz4voQzs"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Pesadilla",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!N1Mc4ieW2H1d7jRf"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "lSfyBYA2CLtuZ50B",
+ "name": "Estandarte de terror de Soltar",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se trata de un lienzo de tela encarnado festoneado con hilo de oro en cuyo interior se puede vislumbrar una calavera sonriente. El estandarte está unido a un asta de metal dorado con piezas de hueso y piedras semipreciosas incrustadas. Este artefacto irradia una poderosa aura mágica, y todo aquel enemigo que lo contemple deberá realizar una tirada de salvación contra conjuros para no huir despavorido presa del pánico durante 1d12 asaltos. Además, todo aquel que combata como aliado del poseedor del estandarte recibirá un bonificador +2 a sus tiradas de ataque y de salvación, mostrándose igualmente inmune a todo efecto de miedo provocado por conjuros o criaturas ultraterrenas. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!lSfyBYA2CLtuZ50B"
+}

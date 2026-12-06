@@ -1,0 +1,287 @@
+{
+ "_id": "0GNSG3kjli8zddcR",
+ "name": "Sales de baño o ungüentos con propiedades mágicas o extraordinarias",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Lanzaremos 1d12 para determinar cuál de estas sales o ungüentos encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon, en el interior de viales, frascas o recipientes similares: (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "DLVuyhLS848ATyFw",
+   "type": "text",
+   "name": "Pasta de pétalos de rosas negras de agavanzo y escaramujo de las ciénagas del Gran Pantano. Pudren el cerebro. El que se bañe en ellas morirá al cabo de unos días y se alzará como un zombi. Puede transmitir la enfermedad mordiendo.",
+   "text": "Pasta de pétalos de rosas negras de agavanzo y escaramujo de las ciénagas del Gran Pantano. Pudren el cerebro. El que se bañe en ellas morirá al cabo de unos días y se alzará como un zombi. Puede transmitir la enfermedad mordiendo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.DLVuyhLS848ATyFw"
+  },
+  {
+   "_id": "z3dnh6gtzAu2c2Gb",
+   "type": "text",
+   "name": "Afeite rojo de guano de huilota. Durante unas horas, la piel del que se bañe estará al rojo vivo, aunque él no note nada. Puede quemar tela o yesca solo agarrándola. El contacto con él hace daño.",
+   "text": "Afeite rojo de guano de huilota. Durante unas horas, la piel del que se bañe estará al rojo vivo, aunque él no note nada. Puede quemar tela o yesca solo agarrándola. El contacto con él hace daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.z3dnh6gtzAu2c2Gb"
+  },
+  {
+   "_id": "Gduu4wWgrujfOBIk",
+   "type": "text",
+   "name": "Jaboncillo rosa malbaratado de majoleto lampiño. Sirven como filtro de amor. Quien se bañe en ellas se enamorará de la primera persona que vea, sea o no de su preferencia.",
+   "text": "Jaboncillo rosa malbaratado de majoleto lampiño. Sirven como filtro de amor. Quien se bañe en ellas se enamorará de la primera persona que vea, sea o no de su preferencia.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.Gduu4wWgrujfOBIk"
+  },
+  {
+   "_id": "TnwkCDbdOirQ9w5K",
+   "type": "text",
+   "name": "Semilla pastosa de agaricáceo naranja. El agua tocada con esta salas adquiere poderes de detergentes tales que son capaces de curar cualquier dolor o padecimiento. La única pega es que la piel del sujeto toma un tono anaranjado que se mantiene durante días.",
+   "text": "Semilla pastosa de agaricáceo naranja. El agua tocada con esta salas adquiere poderes de detergentes tales que son capaces de curar cualquier dolor o padecimiento. La única pega es que la piel del sujeto toma un tono anaranjado que se mantiene durante días.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.TnwkCDbdOirQ9w5K"
+  },
+  {
+   "_id": "A7BOfZ48aJJy54av",
+   "type": "text",
+   "name": "Sales metílicas amarillas. Producen horribles pústulas purulentas que generan un dolor insoportable al reventar y rezumar.",
+   "text": "Sales metílicas amarillas. Producen horribles pústulas purulentas que generan un dolor insoportable al reventar y rezumar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.A7BOfZ48aJJy54av"
+  },
+  {
+   "_id": "1CwvhMLL6pS2Vhhx",
+   "type": "text",
+   "name": "Plasta marrón de neptunio. Hacen que aquel que se bañe en ellas desprenda temporalmente un aura fascinante que hará necesaria fuerza de voluntad para no prestarle atención. Puede causar mutaciones a largo plazo.",
+   "text": "Plasta marrón de neptunio. Hacen que aquel que se bañe en ellas desprenda temporalmente un aura fascinante que hará necesaria fuerza de voluntad para no prestarle atención. Puede causar mutaciones a largo plazo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.1CwvhMLL6pS2Vhhx"
+  },
+  {
+   "_id": "zxqoAF3wxYfqnfQC",
+   "type": "text",
+   "name": "Engrudo de tripas de oxiuro. Esta sustancia puede embadurnarse en armas. Si el filo de las mismas corta la piel produciendo sangrado, trasmite parásitos que viajan hasta el intestino grueso, en la zona alrededor del ano, provocando pequeñas hemorragias, prurito molesto al defecar y otros efectos que empeorarán progresivamente hasta provocar la muerte del huésped en pocas semanas.",
+   "text": "Engrudo de tripas de oxiuro. Esta sustancia puede embadurnarse en armas. Si el filo de las mismas corta la piel produciendo sangrado, trasmite parásitos que viajan hasta el intestino grueso, en la zona alrededor del ano, provocando pequeñas hemorragias, prurito molesto al defecar y otros efectos que empeorarán progresivamente hasta provocar la muerte del huésped en pocas semanas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.zxqoAF3wxYfqnfQC"
+  },
+  {
+   "_id": "FzbJOtVraHobrH2Z",
+   "type": "text",
+   "name": "Mazacote pastoso de bromeliácea celeste de levedad y pudibundez. Durante unas horas, quien se bañe en ellas se sentirá notablemente más ligero. No llegará a levitar, pero podrá dar grandes saltos. De la misma forma, será más fácil empujarlo o levantarlo. No obstante, sentirá una sensación extraña en su cuerpo, afectado por un exceso de pudor, y cierta afectación exagerada.",
+   "text": "Mazacote pastoso de bromeliácea celeste de levedad y pudibundez. Durante unas horas, quien se bañe en ellas se sentirá notablemente más ligero. No llegará a levitar, pero podrá dar grandes saltos. De la misma forma, será más fácil empujarlo o levantarlo. No obstante, sentirá una sensación extraña en su cuerpo, afectado por un exceso de pudor, y cierta afectación exagerada.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.FzbJOtVraHobrH2Z"
+  },
+  {
+   "_id": "2Taw8cLoSwMAsPsc",
+   "type": "text",
+   "name": "Tintura jabonosa azul oscura de quelenquelén. Aumentan sensiblemente las capacidades mágicas del que se bañe en ellas de forma temporal. Síntoma perceptible de esto que apuntamos es que se le abre un ojo en alguna parte del cuerpo al azar.",
+   "text": "Tintura jabonosa azul oscura de quelenquelén. Aumentan sensiblemente las capacidades mágicas del que se bañe en ellas de forma temporal. Síntoma perceptible de esto que apuntamos es que se le abre un ojo en alguna parte del cuerpo al azar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.2Taw8cLoSwMAsPsc"
+  },
+  {
+   "_id": "0PDNbPql7QXjIMyV",
+   "type": "text",
+   "name": "Champú violeta de poligalácea. Hacen que el que se lave la cabeza con este jabón caiga dormido y tenga sueños lúcidos en donde le son revelados secretos del pasado.",
+   "text": "Champú violeta de poligalácea. Hacen que el que se lave la cabeza con este jabón caiga dormido y tenga sueños lúcidos en donde le son revelados secretos del pasado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.0PDNbPql7QXjIMyV"
+  },
+  {
+   "_id": "DIzmL1qDauqgNYQt",
+   "type": "text",
+   "name": "Gel de sales grises remediavagos, hecho con corteza de fagácea. Generan un clon temporal de la persona que se bañe, tan grande como el espacio que haya libre en el agua hasta un máximo del doble de la persona. Pasadas unas horas, se deshace en una pasta maloliente.",
+   "text": "Gel de sales grises remediavagos, hecho con corteza de fagácea. Generan un clon temporal de la persona que se bañe, tan grande como el espacio que haya libre en el agua hasta un máximo del doble de la persona. Pasadas unas horas, se deshace en una pasta maloliente.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.DIzmL1qDauqgNYQt"
+  },
+  {
+   "_id": "eIY2U91F9kmutK1o",
+   "type": "text",
+   "name": "Loción blanca de escabeche de butomáceo. Durante unas horas, tornan la piel del que se bañe en ellas imposible de atravesar por golpes rápidos. Ni siquiera un tajo de espada funcionaría.",
+   "text": "Loción blanca de escabeche de butomáceo. Durante unas horas, tornan la piel del que se bañe en ellas imposible de atravesar por golpes rápidos. Ni siquiera un tajo de espada funcionaría.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!0GNSG3kjli8zddcR.eIY2U91F9kmutK1o"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!0GNSG3kjli8zddcR"
+}

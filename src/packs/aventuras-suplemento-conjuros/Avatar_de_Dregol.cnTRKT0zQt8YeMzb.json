@@ -1,0 +1,34 @@
+{
+ "_id": "cnTRKT0zQt8YeMzb",
+ "name": "Avatar de Dregol",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>La sacerdotisa implora a la diosa que le otorgue un enorme poder para aplastar a sus enemigos. Durante la duración del hechizo, la sacerdotisa se transforma en una criatura híbrida entre una araña gigante y su propia raza, que no se ve afectada por ninguna restricción de movimiento ni por conjuros enajenadores basados en miedo y control mental. Además, obtiene un +2 en todas sus tiradas de ataque y daño, +15 PG y +2 en todas las tiradas de salvación. Adicionalmente, en el primer asalto tras la transformación del conjurador, todos los enemigos que se hallen en el área y que puedan verlo deberán realizar una tirada de salvación contra conjuros o huirán despavoridos durante 1d6 asaltos.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cnTRKT0zQt8YeMzb"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "vk87wkn0gU7TOahy",
+ "name": "Arach",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 52,
+   "max": 52
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 1100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estas criaturas malignas son muy poco conocidas, pues apenas quedan unas colonias de las mismas dispersas por las tierras orientales de Valion. Su principal y más notoria característica es su constitución musculosa, alcanzando los casi dos metros y medio de envergadura, disponiendo de tres pares de brazos. Sus cabezas son angulosas, con ojos ladinos y grandes de color negro profundo. Sus potentes hombros están dotados de salientes óseos pronunciados. Visten ropajes elaborados, cuero repujado y metal bruñido. Además son muy inteligentes y portan armas, algunas de ellas mágicas. Pueden luchar con sus seis brazos a la vez, sólo empleando los puños o asiendo armas, generalmente espadas cortas o dagas, que suelen emponzoñar con el veneno que ellos mismos segregan en sus bocas (un mordisco de estas criaturas es muy venenoso). Y por si fuera poco, los arach pueden lanzar conjuros de manera innata como se si tratara de hechiceros o magos de nivel 6.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5 (armadura natural); DG 8d8 (52 pg); MV 9 metros; ATQ 6 golpetazos, o armas (espadas cortas o dagas) (Golpetazo 1d6, o daño del arma empleada); TS Guerrero nivel 8; ML 10.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "cKMOXYjVqtuCueKB",
+   "name": "Golpetazo , o daño del arma empleada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo , o daño del arma empleada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!vk87wkn0gU7TOahy.cKMOXYjVqtuCueKB"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Arach",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!vk87wkn0gU7TOahy"
+}

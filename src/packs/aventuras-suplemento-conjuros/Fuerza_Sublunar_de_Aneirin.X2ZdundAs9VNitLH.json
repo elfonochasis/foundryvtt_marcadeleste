@@ -1,0 +1,34 @@
+{
+ "_id": "X2ZdundAs9VNitLH",
+ "name": "Fuerza Sublunar de Aneirin",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se trata de un conjuro de extraordinario poder, que según se dice fue pergeñado en su día por la propia Aneirin, esposa de Valion, señora de todo lo que es y resta en el dominio su blunar de Espectra. El hechizo tiene el poder de restaurar la existencia de una criatura no-muerta, restituyendo su esencia vital primigenia y devolviendo así a la vida al individuo, sea ya una estantigua terrible, un vampiro de linaje, espectro, mo mia, liche o cualquier otra entidad muerta viviente de las exis tentes. La criatura tendrá derecho a una tirada de salvación contra muerte para evitar estos efectos, pero dicha tirada solo se efectuará a la mitad de sus DG (así, un vampiro de nivel 18 realizaría esta tirada de salvación como si su nivel efectivo fuera 9). Si falla esta tirada, la víctima del conjuro volverá a ser como era antes de morir (en caso de que falleciera por causas no naturales, con su nivel, clase de personaje y habilidades que poseyera antaño, pero con el equipo y armas que llevara actualmente en su condición de no-muerto), o tal como era diez años antes de morir si lo hizo por causas relativas a su edad. Debido a la conmoción que supone este encantamien to, la criatura afectada quedará aturdida durante 1d4 turnos.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "1 metro/nivel",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!X2ZdundAs9VNitLH"
+}

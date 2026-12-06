@@ -1,0 +1,34 @@
+{
+ "_id": "zQCobMKGtLDu5dmo",
+ "name": "Fuego Feérico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago conjura unas llamas fantasmales que dibujan el contorno de un objeto o criatura que pueda ver. Dichas llamas son visibles incluso a través de la oscuridad mágica y la invisibilidad y proporcionan un +1 a las tiradas de ataque contra el objeto o criatura perfilados.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Área de 5 m; distancia máxima de lanzamiento 15 m",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zQCobMKGtLDu5dmo"
+}

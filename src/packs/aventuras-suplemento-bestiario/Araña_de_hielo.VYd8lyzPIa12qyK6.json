@@ -1,0 +1,144 @@
+{
+ "_id": "VYd8lyzPIa12qyK6",
+ "name": "Araña de hielo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 32,
+   "max": 32
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1350,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Legal  Estas arañas son criaturas extraordinarias de origen mágico cuya anatomía está conformada por hielo. Son tan grandes como un león, inteligentes como un liche e implacables como un dragón. Muchos las consideran criaturas míticas, cuyo origen legendario las sitúa como sirvientas de los titanes, que las crearon como guardianas de sus guaridas y tesoros. Las arañas de hielo son inmunes a toda arma que no sea mágica y a todos los conjuros con componente de fuego, así como a todos los conjuros de nivel 1º y 2º, ya sean de clérigo, druida o mago. Aunque carecen de veneno, sus golpes son impresionantes, y los pueden combinar con la capacidad de lanzar a voluntad un conjuro por asalto, generalmente detectar invisibilidad, detectar magia, disipar magia y proyectil mágico.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 2; DG 7; MV 10 metros; ATQ 2 + especial (1d10 / 1d10 + especial); TS G7; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "H0JLwDZePl5mgUXM",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!VYd8lyzPIa12qyK6.H0JLwDZePl5mgUXM"
+  },
+  {
+   "_id": "l8FWWNdtlt7U9bcS",
+   "name": "+ especial",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ especial</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!VYd8lyzPIa12qyK6.l8FWWNdtlt7U9bcS"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Araña de hielo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!VYd8lyzPIa12qyK6"
+}

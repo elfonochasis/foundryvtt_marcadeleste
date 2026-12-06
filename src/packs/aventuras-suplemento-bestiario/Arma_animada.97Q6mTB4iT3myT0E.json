@@ -1,0 +1,107 @@
+{
+ "_id": "97Q6mTB4iT3myT0E",
+ "name": "Arma animada",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 39,
+   "max": 39
+  },
+  "ac": {
+   "value": 9,
+   "alt": "10"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "Ninguno",
+  "alignment": "Caótico",
+  "xp": 300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Es bien sabido por todo amante de la aventura, así como por los estudiosos de la cosa, que no hay nada que ofrezca mayor seguridad que llevar un arma de naturaleza mágica pendiendo del cinto. Pero a veces los encantamientos no salen como se quiere, o puede que sí. Hay muy pocas de estas armas repartidas por el mundo. Cuentan, además de su naturaleza mágica, con un alma que mora en ellas y las anima. Una espada de hoja curva podría estar habitada por un gran demonio, que espera a un dueño que la doblegue para estar dispuesto a servirle. Un espadón podría ser el hogar espiritual de un elemental de aire, que busca quien lo blanda con la fuerza necesaria. Una espada recta e inflexible podría ser la cárcel de un ser celestial, servidor de la ley, que espera a que alguien le demuestre que sus manos son capaces y sus objetivos altruistas. El combate con un arma animada es una prueba de capacidad y conocimiento, pues se manejan con gran soltura en el tipo de combate para el que fueron diseñadas. Un mandoble golpeará sin piedad, asestando bestiales golpes a su adversario, mientras que una daga podría portar veneno y atacar sibilinamente, evitando ser detectada. Cuando los PG de un arma animada quedan reducidos a 0, se entiende que el combatiente ha ganado el duelo y, por consiguiente, podrá optar a portar dicha arma, aunque habría que tener en cuenta los alineamientos de ambos y que estos fueran compatibles para que así fuera. Cada arma animada posee una CA relacionada con la cantidad de daño que pueda llegar a realizar, descrita en la siguiente tabla: 1d4 0/19 1d8 2/17 1d12 4/15 1d6 1/18 1d10 3/16 2d6 4/15 NOTA: Las armas animadas siempre tienen, además del hecho de estar animadas, otras características mágicas que habría que tener en cuenta, tanto en daño como en la habilidad para atacar (efectos como flamígera, +1, +2, etc).</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA Según tabla; DG 6d8 (39 pg); MV 9 metros; ATQ 1 según arma (Golpetazo, daño según tabla); TS Guerrero nivel 6; ML 12.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "FZ2OOfSkljeKeOu6",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 según arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 según arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!97Q6mTB4iT3myT0E.FZ2OOfSkljeKeOu6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Arma animada",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!97Q6mTB4iT3myT0E"
+}

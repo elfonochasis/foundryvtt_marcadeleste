@@ -1,0 +1,37 @@
+{
+ "_id": "u3hB9ryRgn0nApiV",
+ "name": "Shuriken",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Shuriken</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 0.5,
+  "ve": 0,
+  "cost": 1,
+  "damage": "1d4",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": true,
+  "range": "20",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Arma arrojadiza"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!u3hB9ryRgn0nApiV"
+}

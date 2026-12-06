@@ -1,0 +1,34 @@
+{
+ "_id": "NiFKcDjMqYAZotE8",
+ "name": "Ordalía Ardiente de la Verdad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este es un conjuro muy extraño y poderoso a su manera, poco conocido más allá de las arenas del Visirtán donde solo lo emplean unos pocos hechiceros. Cuando se lanza (y ha de ser siempre dirigido a un único individuo), la víctima de este cruel encantamiento, concretamente una parte de la misma a elección del Narrador, arderá cuando pronuncie una mentira durante un interrogatorio. Las llamas le provocarán 1d4 pun tos de daño en la primera mentira (tirada de salvación contra conjuros para reducir el daño a la mitad) y 1d6 en el segundo embuste y todas las patrañas que pueda proferir el interroga do hasta las 10 preguntas admitidas por el conjuro. Cualquier ataque que se produzca contra el mago mientas esté activo el hechizo, disipará el mismo de inmediato.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NiFKcDjMqYAZotE8"
+}

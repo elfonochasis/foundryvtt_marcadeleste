@@ -1,0 +1,30 @@
+{
+ "_id": "bGoYtI2uhHKG3vty",
+ "name": "Mina trampa dimensional",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Pocos objetos son tan nefandos y traicioneros como las minas trampa dimensionales. En un principio estos artefactos se fabrican con la forma de una figurilla o joya forjada con materiales preciosos, como el paladio, platino, oro o plata. No obstante, están imbuidos con un poder extraordinario que se activa cuando el objeto es sometido a algún efecto o disposición dimensional, como un conjuro de Truco de la Cuerda, Bolsillos Ocultos o Puerta Dimensional, o se combine con un objeto como un saco de Fistan, por ejemplo. En el momento en el que un personaje guarde uno de estos objetos en un saco de Fistan o lo lleve consigo cuando realice uno de los conjuros referidos, la mina estallará liberando un haz de energía primordial que rasgará el espacio-tiempo y lanzará al individuo y a todos aquellos en un radio de cinco metros a su alrededor al plano astral, sufriendo de paso 2d12 puntos de daño. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bGoYtI2uhHKG3vty"
+}

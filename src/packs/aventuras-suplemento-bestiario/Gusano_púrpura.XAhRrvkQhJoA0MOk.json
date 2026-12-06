@@ -1,0 +1,144 @@
+{
+ "_id": "XAhRrvkQhJoA0MOk",
+ "name": "Gusano púrpura",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 15,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 68,
+   "max": 68
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "",
+  "xp": 2700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: 4.000 mo Alineamiento: Neutral  Los gusanos púrpura son gigantescas criaturas cubiertas de baba de 30 metros de largo y 3 de diámetro. Estos monstruos cavan túneles bajo la tierra, apareciendo en la superficie para alimentarse de las criaturas que la habitan. Atacan mediante mordiscos y con el aguijón de sus colas. Si el ataque del mordisco supera en 4 o más el número requerido (o con un 20 en el dado), se puede tragar al objetivo si este es de tamaño humano o menor. La víctima tragada recibe 3d6 de daño en cada asalto posterior. Una víctima picada por el aguijón debe superar una tirada de salvación contra venenos o morirá. Si el encuentro con el gusano púrpura tiene lugar en uno de sus túneles subterráneos, no podrá usar uno de sus ataques debido a la falta de espacio. Si se aproxima a su víctima bajo tierra, la sorprenderá si saca un 1-2 en 1d6, sin embargo, tardará 1d4+1 turnos en conseguir sacar el aguijón de la tierra.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6; DG 15; MV 6 metros; ATQ 1 mordisco / 1 aguijonazo (2d8 / 1d8 + veneno); TS G8; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "dsfOhd7PEtBBOeF2",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XAhRrvkQhJoA0MOk.dsfOhd7PEtBBOeF2"
+  },
+  {
+   "_id": "5UNf5MaFNMRhEvuX",
+   "name": "+ veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XAhRrvkQhJoA0MOk.5UNf5MaFNMRhEvuX"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gusano púrpura",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!XAhRrvkQhJoA0MOk"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "FkCdPt2fwyRyrGBG",
+ "name": "Ballesta de mano",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Ga: 15m. Peso: 1 kg puede usarse tanto a distancia como cuerpo a cuerpo (se considera distancia corta). Dado que se sujeta a la muñeca, se puede combatir con otras armas incluso llevando la ballesta empuñada y cargada. Su tiempo de recarga es de un asalto. Daño: 1d4.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 40.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FkCdPt2fwyRyrGBG"
+}

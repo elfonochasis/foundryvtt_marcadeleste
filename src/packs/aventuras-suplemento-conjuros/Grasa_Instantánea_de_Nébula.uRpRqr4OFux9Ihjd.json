@@ -1,0 +1,34 @@
+{
+ "_id": "uRpRqr4OFux9Ihjd",
+ "name": "Grasa Instantánea de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez lanzado este sortilegio, el hechicero podrá proyectar una grasa resbaladiza, parecida a la manteca o grasa animal, en una zona determinada próxima al conjurador, que cubrirá un área de 1 metro cuadrado por nivel del lanzador. Cualquier criatura que transite por el área cubierta por esta grasa deberá realizar una tirada de salvación contra petrificación para no resbalarse y caer. También es posible usar dicho conjuro para afectar a deter minados objetos, como cuerdas, maromas, escalones, peldaños, artefactos físicos, mobiliario, herramientas, armas, etc.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "1 metro",
+  "duration": "Permanente",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!uRpRqr4OFux9Ihjd"
+}

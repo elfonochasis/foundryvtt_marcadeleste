@@ -1,0 +1,181 @@
+{
+ "_id": "7fj4HcK7wqLk92AB",
+ "name": "Gulguthidra",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 15,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 68,
+   "max": 68
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G15",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 2700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>La gulguthidra combina los peores atributos de los gulguthra (otyughs y neo-otyughs) y las hidras. Seis cabezas de hidra se agitan sobre la masa bamboleante que compone el cuerpo de este híbrido, que también posee los tentáculos característicos de los otyugh. La piel de la bestia es dura, casi como la piedra, y su coloración gris-marrón le ayuda a ocultarse en su terreno favorito: pantanos lóbregos o cavernas y dungeons. Tres patas gruesas como pilares le permiten desplazarse a una velocidad adecuada para que los tentáculos comprueben las cercanías en busca de comida. La gulguthidra huele a podrido. Estas criaturas son tan raras que se desconoce si tienen algún idioma propio o si se pueden comunicar con otras criaturas. Las gulguthidras siempre están a la caza y captura de comida, pasando sus tentáculos por el suelo, paredes o árboles, buscando algo que llevarse a la boca. Cuando la encuentran, los tentáculos alzan la comida hasta las cabezas de hidra. Si la “comida” se resiste, los tentáculos la golpean hasta que deja de moverse. Si la tirada de ataque del monstruo es 4 puntos superior al número necesario para impactar, la presa es agarrada. Se puede intentar escapar con una tirada de presa, empezando a partir del asalto siguiente al que se le agarró. La víctima es constreñida cada asalto, sufriendo 1d6+1 puntos de daño, y elevada hasta una de las cabezas de hidra para ser consumida. Una cabeza de hidra tiene un bonificador de +4 al intentar morder a una criatura apresada (este ataque se produce en el primer asalto tras el cual se agarró a la víctima). Hasta dos cabezas de hidra pueden morder a la vez al apresado. Las gulguthidras son los carroñeros definitivos. Criaturas solitarias por naturaleza, deambulan por su pantano o dominio subterráneo buscando comida para su enorme corpachón. Es un oponente feroz que rara vez necesita huir de un combate. Incluso si quisiera hacerlo, su baja tasa de movimiento no le ayudaría mucho. Su método de reproducción, si es que existe, es desconocido.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 15; MV 6 metros; ATQ 2 tentáculos / 6 mordiscos (2d6 / 2d6 / 1d8 + 4 cada mordisco); TS G15; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "yJXH4Vt0mvrhgrJ9",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7fj4HcK7wqLk92AB.yJXH4Vt0mvrhgrJ9"
+  },
+  {
+   "_id": "Tek7vsEe9IVzkxUL",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7fj4HcK7wqLk92AB.Tek7vsEe9IVzkxUL"
+  },
+  {
+   "_id": "Jdwkf066dTu6TYB7",
+   "name": "Cada mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7fj4HcK7wqLk92AB.Jdwkf066dTu6TYB7"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gulguthidra",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!7fj4HcK7wqLk92AB"
+}

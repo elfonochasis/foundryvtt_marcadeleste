@@ -1,0 +1,181 @@
+{
+ "_id": "iqWF3wKNvmILUKaX",
+ "name": "Bestia de pesadilla",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 15,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 68,
+   "max": 68
+  },
+  "ac": {
+   "value": -5,
+   "alt": "24"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros, 12 metros trepando",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G15",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 4800,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>De todas las criaturas que deambulan por el mundo, pocas son tan temidas o peligrosas como la bestia de pesadilla. Se caracteriza por su enorme tamaño (6 metros de alto) y peso (2 toneladas). Son criaturas cuadrúpedas, terminando cada una de sus patas en grandes garras que le permiten escalar relativamente bien a pesar de su tamaño. Su piel es extremadamente gruesa, asemejándose a la de un cocodrilo. La coloración de la piel varía entre el púrpura y el azul oscuro, sus ojos son como dos carbones ardientes, los dientes suficientemente largos como para partir un hombre por la mitad; dos pares de estos dientes sobresalen de su boca incluso cuando la tiene cerrada. La bestia de pesadilla tiene además dos grandes cuernos, uno a cada lado de la cabeza, que utiliza para desgarrar a sus víctimas. Por todo ello, esta criatura es un oponente formidable. La bestia de pesadilla crea una guarida que habita durante largos períodos de tiempo, pudiendo pasar hasta un año sin que salga. Transcurrido dicho período, vaga por el mundo hasta que encuentra otro lugar en el que hacer su nueva guarida. Suelen escoger lugares en los que haya ruinas de civilizaciones antiguas, que por alguna razón desconocida parecen atraerles. Todas las guaridas de las bestias están localizadas de tal modo que sea difícilmente accesible tanto por tierra como por aire. No obstante, pasan apenas unas 6 horas diarias en su refugio, saliendo para alimentarse, siendo omnívoras. Cuando duermen disponen de un sexto sentido que les avisa del peligro, por lo cual es muy difícil sorprenderlas (1 en 1d6, y pueden percibir a sus enemigos como si estuvieran despiertas). Se puede encontrar a las bestias de pesadilla en prácticamente cualquier terreno. Afortunadamente su número es reducido. Algunos historiadores piensan que en épocas pasadas hubo al menos cien de estos monstruos vagando por el mundo, aunque ahora se cree que deben quedar media docena. A pesar de su enorme tamaño, la bestia de pesadilla es bastante ágil, pudiendo acercarse a sus oponentes muy rápidamente. Su velocidad en tierra, combinada con su peso, le permite atravesar casi cualquier obstáculo, incluyendo muros de ciudades, árboles y pequeñas formaciones rocosas. Cuando se encuentra enzarzada en combate cuerpo a cuerpo, la bestia de pesadilla es absolutamente devastadora. Mientras ataca, se alza sobre sus patas traseras, pudiendo utilizar sus garras delanteras. En esta posición alcanza una altura de entre 10 y 12 metros. Cada asalto ejecuta 5 ataques: dos con sus garras, dos con sus cuernos y por último uno con sus enormes fauces. Además, tiene la capacidad especial para drenar la energía vital de sus víctimas. En vez de utilizar su secuencia normal de ataques, la bestia puede ejecutar un drenaje de energía sobre una víctima concreta, haciendo que pierda un nivel de experiencia si no supera una tirada de salvación contra muerte. Cuando utiliza este ataque, además, recupera el número de puntos de vida que la víctima pierde. Puede utilizar esta capacidad hasta 3 veces al día. La bestia de pesadilla tiene una pequeña resistencia a la magia (20%) y los conjuros lanzados por criaturas de 4 DG o menos solo le causan la mitad del daño. Además, puede lanzar uno de los siguientes hechizos por asalto como si fuera un mago de nivel 10, siendo inmune al efecto de sus propios conjuros: • Bola de fuego • Desintegrar • Disipar magia • Muro de fuego • Nube incendiaria • Nube aniquiladora • Rayo eléctrico Más temible aún es la habilidad por la cual recibe su nombre, su ataque de pesadilla, a través del cual puede entrar en los sueños de sus víctimas y alimentarse de su subconsciente. Puede utilizar este ataque en combate o fuera de él. Independientemente del momento en que lo use, las víctimas deben superar una tirada de salvación contra conjuros con un penalizador de -2 o sufrirán pesadillas terroríficas, en las que son acechados, cazados y devorados por la bestia. Estos sueños son tan vívidos que impiden el descanso del afectado. La víctima no recupera puntos de golpe y sufre de fatiga. La fatiga se traduce en un penalizador de -1 a todas las tiradas y una reducción del movimiento como si estuvieran sobrecargados. Estas penalizaciones duran 3 días o hasta que un conjuro de sanar sea lanzado sobre el afectado. El alcance del ataque varía, en combate llega hasta 15 metros y la bestia puede utilizarlo además de atacar con normalidad; fuera del combate puede afectar a cualquier individuo que duerma en un radio de 16 kilómetros de la bestia.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -5; DG 15; MV 12 metros, 12 metros trepando; ATQ 2 garras / 2 cornadas / 1 mordisco (2d6 cada garra / 2d10 cada cornada / 4d10); TS G15; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "KJOUZg08b7Ir5uKL",
+   "name": "Cada garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iqWF3wKNvmILUKaX.KJOUZg08b7Ir5uKL"
+  },
+  {
+   "_id": "GRr3yBWW4aqdH7cV",
+   "name": "Cada cornada",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/horn-internal.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada cornada</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iqWF3wKNvmILUKaX.GRr3yBWW4aqdH7cV"
+  },
+  {
+   "_id": "YELNGFN4AzlWbGAx",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iqWF3wKNvmILUKaX.YELNGFN4AzlWbGAx"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bestia de pesadilla",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!iqWF3wKNvmILUKaX"
+}

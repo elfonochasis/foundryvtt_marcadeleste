@@ -1,0 +1,34 @@
+{
+ "_id": "nZgVXNGFNfjaZyeb",
+ "name": "Custodia Eléctrica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El mago podrá dotar a un objeto metálico de una poderosa salvaguarda mágica capaz de producir una descarga eléctrica a todo aquel que toque un objeto así protegido sin pronunciar la consabida palabra de mando. Los objetos así protegidos brillarán con un aura azulada muy tenue y desprenderán un leve frío preternatural. Existe solo un 25% de posibilidades de detectar este fulgor a plena luz del día, y un 75% durante la noche o con poca iluminación. Cualquier incauto que toque el objeto encantado sin permiso y sin pronunciar la palabra de mando, recibirá una descarga de 2d10 puntos de daño por electricidad. Se permite una tirada de salvación contra conju ros para evadir la mitad del daño. Esta custodia desaparecerá a los 5 meses de su lanzamiento.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "2d10",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nZgVXNGFNfjaZyeb"
+}

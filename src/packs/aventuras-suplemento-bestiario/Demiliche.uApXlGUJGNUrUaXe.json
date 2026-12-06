@@ -1,0 +1,107 @@
+{
+ "_id": "uApXlGUJGNUrUaXe",
+ "name": "Demiliche",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": -6,
+   "alt": "25"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "Especial (ver descripción)",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 4800,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Demiliche es un término engañoso por el cual uno asume nos encontramos ante una criatura menos poderosa que el liche. Nada más lejos de la realidad, ya que se refiere al estado del liche. Solo una pequeña fracción del cuerpo del liche sigue existiendo - un montoncito de polvo, el cráneo y posiblemente algunos huesos. Un liche es un humano usuario de la magia o un clérigo de gran maldad que ha llevado a cabo el ritual necesario para preservar su fuerza vital tras la muerte. Al final, incluso la fuerza vital no muerta de este ser comienza a desvanecerse. Con el paso de los siglos la forma de liche se va descomponiendo, y su alma maligna viaja a través de extraños planos desconocidos incluso para el más docto de los sabios. Lo que queda del alma es un Demiliche. Este monstruo suele descansar apoyado encima de un altar o dentro de un arcón lleno de tesoros. Si se le molesta, el Demiliche se alza en el aire y forma una silueta humana con el polvo. Su actitud varía, por lo que tira 1d100 y consulta la siguiente tabla: 01-25 - Avanzará hacia los intrusos profiriendo amenazas; la forma humana se disipará en 3 asaltos si no se le perturba. 26-100 - La forma humana posee los poderes de un incorpóreo poderoso (pérdida de energía, inmunidades de muerto viviente, etc.). Atacará sin mediar palabra. Si se ataca a la forma, ésta recibirá los impactos como si sufriera daño real. La realidad, sin embargo, es bien distinta. Cualquier ataque físico realizado sobre la forma humana le otorgará un punto de golpe, y los conjuros ofensivos le darán un punto de golpe por cada nivel del conjuro, por ejemplo un hechizo de nivel 3 le dará 3 puntos. Si obtiene 50 puntos de golpe por este método, la nube de polvo se transformará en un fantasma controlado por su voluntad. Atacará nada más formarse. El Demiliche, su forma humana incorpórea y el posible fantasma no pueden ser expulsados por un clérigo. Solo se puede destruir a los dos últimos si se acaba con el Demiliche, ya que no tienen puntos de golpe reales, solo es una forma de controlar cuanto tiempo tardan en conseguir suficiente poder para poder atacar por su cuenta. Los puntos de golpe se disipan a razón de 1 por día hasta que desaparecen por completo. Si alguna criatura es lo suficientemente estúpida como para tocar el cráneo del Demiliche, se desatará un terrible ataque que parte con el cráneo que se alza en el aire. Este ser puede sentir cuál es el miembro del grupo más poderoso, normalmente elegirá a un mago sobre un combatiente (como un guerrero o explorador), al combatiente sobre el clérigo, y al clérigo sobre el ladrón. A estos efectos, un enano contará como combatiente, un elfo como mago y un halfling como ladrón. Una vez hecho esto, el cráneo desatará un potente aullido con un alcance de 6 metros. Todas las criaturas dentro del radio de efecto deben salvar contra conjuros o morirán instantáneamente. Cada Demiliche tiene entre 5 y 8 gemas colocadas en las cuencas de los ojos y en la mandíbula a modo de dientes. Cada una de estas gemas puede atraer el alma de un personaje y atraparla en su interior. Este monstruo puede utilizar una de estas gemas para drenar la fuerza vital de uno de los intrusos. El alma del intruso más poderoso (según el criterio explicado anteriormente) será atraída y absorbida. El cuerpo del personaje caerá al suelo y desaparecerá en un asalto. NO hay tirada de salvación contra este efecto, el ataque es irresistible (el Narrador podría permitir una salvación a su discreción). El cráneo entonces descenderá, satisfecho. Si es golpeado o tocado por segunda vez, volverá a alzarse, lanzará el aullido y drenará el alma del siguiente personaje más poderoso. Esta secuencia de ataque continuará mientras el cráneo siga intacto y continúe siendo molestado. Si se ocupan todas las gemas, entonces solo podrá ejecutar su ataque de aullido, pero ganará un ataque adicional en forma de maldición que podrá lanzar sobre los intrusos restantes. Estas maldiciones son muy poderosas, y podría incluir entre otros efectos: Ser golpeado siempre por los oponentes. No poder superar las tiradas de salvación. Perder todo el tesoro. La maldición puede eliminarse con un conjuro de quitar maldición, pero el Carisma del personaje maldito se reducirá de forma permanente en 1 punto. La recuperación de los puntos perdidos a través del incremento mágico de características sigue siendo una posibilidad. El cráneo del Demiliche debe ser destruido si se quiere acabar con él, y para ello solo se le puede dañar de las siguientes formas: • Un conjuro de confusión obligará al cráneo a descender sin ejecutar el ataque de aullido o robar un alma. • Un conjuro de golpear lanzado sobre el cráneo le infligirá 3d6 de daño. • Una palabra poderosa matar pronunciada por un mago en forma astral o etérea lo destruye completamente. • Un guerrero, explorador, paladín o enano equipado con una espada vorpalina (o con un encantamiento similar de afiladura) o espada +5 (+4 si es un paladín) le infligen daño completo. • Un disipar magia lanzado sobre el cráneo le causa 1d4+4 puntos de daño. • Una palabra sagrada pronunciada en su contra le inflige 5d6 puntos de daño. • Cualquier personaje equipado con un arma +4 o superior le inflige 1 punto de daño cada vez que consigue impactar. El cráneo resiste hasta 50 puntos de daño antes de ser destruido, y su clase de armadura es alta (-6). Si se destruye el cráneo, cada gema que contenga un alma debe realizar una salvación contra conjuros. Si la falla, se considera que el Demiliche ha consumido el alma antes de ser destruido. Si la supera, la gema contendrá el alma del personaje y podrá ser utilizada para devolverle la vida. Nótese que es necesario un cuerpo cercano, como uno creado por un conjuro de clonar, un simulacro o simplemente el cuerpo sin alma del personaje. El polvo del Demiliche y cualquier resto deben ser destruidos con agua bendita o la criatura se materializará de nuevo en 1d10 días. Demonio Los demonios son criaturas prodigiosas que habitan el Inframundo, son sirvientes de Penumbra, sus lugartenientes. Todos los demonios son inmunes a la magia por regla general. A continuación enumeramos algunos de los tipos de demonios más reconocidos e importantes que se puedan encontrar los jugadores.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -6; DG 10; MV Especial (ver descripción); ATQ Especial (ver descripción) (Especial (ver descripción)); TS Especial (ver descripción); ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Q82ugJC5roEUyByG",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Especial (ver descripción)</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Especial (ver descripción)"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!uApXlGUJGNUrUaXe.Q82ugJC5roEUyByG"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Demiliche",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!uApXlGUJGNUrUaXe"
+}

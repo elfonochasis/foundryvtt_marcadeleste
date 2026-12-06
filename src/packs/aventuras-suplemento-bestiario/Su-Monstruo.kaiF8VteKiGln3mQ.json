@@ -1,0 +1,255 @@
+{
+ "_id": "kaiF8VteKiGln3mQ",
+ "name": "Su-Monstruo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 5
+  },
+  "hp": {
+   "value": 28,
+   "max": 28
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 9 metros trepando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 400,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los su-monstruos parecen grandes monos grises, de entre 1’2 y 1’5 metros de alto. Poseen huesos recios y miembros musculosos, pero siempre parecen desnutridos porque se les marcan mucho las costillas y vértebras. Su larga cola prensil soporta con facilidad su peso. Manos y pies de la criatura son exactamente iguales, con 3 dedos largos y gruesos y un pulgar oponible, todos ellos provistos de garras. Como la cola, las manos y pies son fuertes y les permiten quedar colgados de un solo miembro durante varias horas. La mayor parte de su cuerpo está cubierto de un pelo corto gris y sucio. La cara y la cola son negros, mientras que las manos/pies son rojas (siempre parece que acaban de matar algo, lo cual no dista demasiado de la realidad). Sonríen con frecuencia, pero no como gesto amigable sino para amenazar enseñando los dientes. Los su-monstruos atacan con las 4 patas cuando les es posible (colgándose de la cola), desgarrando a su víctima con sus afiladas garras. También pueden morder con su boca perruna. Cazan en pequeños grupos (1d12 miembros). Sus terrenos favoritos de caza son los caminos transitados a través de la jungla o cavernas (donde sea que vivan). Buscan un lugar apropiado entre las ramas o el techo de la caverna para agazaparse y esperar. Cuando una víctima pasa por debajo, se descuelgan usando su cola como ancla. De esta forma pueden atacar con sus cuatro garras además del mordisco. Las víctimas de esta emboscada sufren un penalizador de -4 a las tiradas de sorpresa. Lo que los convierte en temibles es su proteccionismo tribal. La mitad de las veces (50% de posibilidades), la familia al completo tomará parte en la caza. Macho, hembra y dos crías. Si las crías son atacadas o amenazadas, las hembras lucharán como si estuvieran bajo los efectos de un conjuro de acelerar. Si las hembras son atacadas, es el macho el que recibe este beneficio. En ambos casos, el efecto dura cinco asaltos. Tienen poderes psíquicos que les permiten proyectar una descarga de energía psíquica una vez al día. Este ataque tiene forma de cono de 1’5 metros de ancho en su inicio, 18 de largo y 6 de ancho al final. Todos los objetivos dentro del cono deben superar una salvación contra varitas mágicas o quedarán aturdidos e incapaces de actuar durante 3d4 asaltos. De acuerdo a las leyendas, los su-monstruos fueron creados por un poderoso mago o clérigo/ druida maligno, que quiso proteger su bosque de posibles intrusos. Las criaturas componen una fuerza de ataque formidable, lo cual apoya esta teoría. Los sabios dicen que estas criaturas son un híbrido mágico de humano y mono. En cualquier caso, muchos magos y clérigos malignos emplean a los su-monstruos como guardianes en zonas boscosas o cavernas.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6; DG 5 + 5; MV 9 metros, 9 metros trepando; ATQ 4 garras / 1 mordisco (1d4/ 1d4 / 1d4 / 1d4 / 2d4); TS G5; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "VrRsWPmQj3wCizvL",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kaiF8VteKiGln3mQ.VrRsWPmQj3wCizvL"
+  },
+  {
+   "_id": "HXGsOrv9dvX46zXO",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kaiF8VteKiGln3mQ.HXGsOrv9dvX46zXO"
+  },
+  {
+   "_id": "Qws7A6vT7hVdporn",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kaiF8VteKiGln3mQ.Qws7A6vT7hVdporn"
+  },
+  {
+   "_id": "mjGkUiBvcrgL93mE",
+   "name": "Ataque 4",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kaiF8VteKiGln3mQ.mjGkUiBvcrgL93mE"
+  },
+  {
+   "_id": "aPR6cRranVhz28R0",
+   "name": "Ataque 5",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 5</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kaiF8VteKiGln3mQ.aPR6cRranVhz28R0"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Su-Monstruo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!kaiF8VteKiGln3mQ"
+}

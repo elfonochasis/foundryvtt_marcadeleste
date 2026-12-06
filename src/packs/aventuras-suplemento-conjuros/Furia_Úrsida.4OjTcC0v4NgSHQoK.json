@@ -1,0 +1,34 @@
+{
+ "_id": "4OjTcC0v4NgSHQoK",
+ "name": "Furia Úrsida",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro permite al druida adquirir de manera eventual la potencia y vigor físico de un oso terrible, así como su furia y carácter indómito. Aunque sufrirá un penalizador de -2 a la CA, a cambio ganará un bonificador +4 a Fuerza y Consti tución, añadiendo el total de puntos de golpe adicionales ga nados por el aumento de la Constitución a los que ya tuviese mientras dure el hechizo.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!4OjTcC0v4NgSHQoK"
+}

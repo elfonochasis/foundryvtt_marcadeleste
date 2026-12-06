@@ -1,0 +1,107 @@
+{
+ "_id": "X3iNPbHSDN7uwMm9",
+ "name": "Espumario",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 11,
+   "max": 11
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros, 15 metros nadando",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G2",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 35,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Garras traseras Daño: 2d8 / 1d8 / 1d8 / 1d6 / 1d6 Salvación: G2 Moral: 7 Alineamiento: Caótico  Los espumarios son una raza creada por los aboleth utilizando humanoides para servir como bestias de carga y guardaespaldas, pero no se parecen en nada a la criatura original de la que provienen. Tienen una cola muy similar a la de los aboleth y 4 extremidades muy poderosas, cada una de ellas termina en una garra retráctil provista de membrana, con dos dedos y un pulgar oponible. Su cuerpo está cubierto con una membrana transparente y legamosa de color gris y verde. Aunque no tienen orejas, no son sordos. En el agua pueden oír el doble de bien que un humano en el aire. Los ojos son muy similares a los de un aboleth - con un tono entre púrpura y rojo - pero más esféricos. Habiendo sido creados para funcionar bajo tierra, los espumarios tienen infravisión hasta 18 metros. En combate son muy peligrosos, pudiendo atacar hasta a 3 oponentes a la vez (aunque habitualmente eligen solo uno). A todos los efectos su fuerza es de 18, siendo las hembras ligeramente más poderosas que los machos. El agua es su elemento natural, y cuando están en ella pueden atacar con su mordisco y sus cuatro garras. En tierra su cuerpo se mueve con torpeza, por lo que sufre un penalizador de -2 a las tiradas de ataque y únicamente puede emplear su mordisco y brazos. Mientras haya un aboleth presente, lucharán hasta ser destruidos o se les ordene retirarse. Se les puede entrenar para usar armas, pero muy torpemente; si emplean un arma para combatir sufren un penalizador de -2 a sus tiradas de ataque. Sus mentes están acostumbradas al control mental, por ello no hacen tiradas de salvación contra el poder de hechizar persona de un aboleth. Contra conjuros de encantamiento/ hechizo tienen un penalizador de -4. Dado que son el resultado de al menos un milenio de experimentación por parte de sus amos, los espumarios pueden variar en aptitudes y aspecto visual. El perfil presentado aquí muestra al espécimen típico, pero el Narrador puede crear sus propias variaciones.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 2 + 2; MV 6 metros, 15 metros nadando; ATQ 1 mordisco / 2 garras delanteras / 2 (); TS ; ML .</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "wPg6gXLpLozd92I0",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 mordisco / 2 garras delanteras / 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 mordisco / 2 garras delanteras / 2"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!X3iNPbHSDN7uwMm9.wPg6gXLpLozd92I0"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Espumario",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!X3iNPbHSDN7uwMm9"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "pDfidCAnagQB5L6n",
+ "name": "Lignario Siempreardiente",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cualquier objeto de madera de tamaño adecuado suscepti ble de arder podrá ser objetivo de este encantamiento. Una vez lanzado el conjuro, el objeto lignario arderá presa de una llama inextinguible mientras persistan los efectos del conjuro, proveyendo de calor y energía en abundancia a los aventureros que se encuentren alrededor sin consumirse. La madera así afectada irradiará magia. También se puede emplear este efecto sobre un antorcha o luminaria similar para obtener los mismos resultados, pero incrementando con ello la luz natural de la misma y su radio de alcance, a discreción del Narrador.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 hora/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pDfidCAnagQB5L6n"
+}

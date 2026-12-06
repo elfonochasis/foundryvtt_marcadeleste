@@ -1,0 +1,144 @@
+{
+ "_id": "se1ZjihRNHH60gms",
+ "name": "Cildabrin",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros, 12 metros trepando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G11",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 2700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  El cildabrin es una araña-escorpión inteligente. Su cuerpo arácnido es negro y peludo, poseyendo sus ocho ojos un inquietante azul turquesa. Sus patas frontales terminan en pinzas como las de un escorpión, mientras que su cola cubierta de pelo termina en un peligroso aguijón. Es una criatura subterránea y por ello tiene infravisión hasta 36 metros. Puede comunicarse con arañas y escorpiones de todas las especies, y algunos pueden incluso articular palabras en común a base de chasquidos. Es un ser solitario salvo en el período de apareamiento, y por ello, si dos cildabrin son encontrados en la misma zona, es señal inequívoca de la existencia de un nido que contendrá entre 10 y 40 huevos grandes color púrpura, oculto en una zona oscura. En cuerpo a cuerpo, este monstruo ataca con sus pinzas y aguijón. Si una pinza golpea, la criatura impactada debe superar una tirada de salvación contra parálisis; si la tirada falla, la víctima sufre de forma automática 1d6+6 puntos de daño en cada asalto subsiguiente, pudiendo intentar escapar nuevamente. El aguijón puede alcanzar a cualquier criatura de tamaño humano o mayor que se enzarce con el cildabrin. El aguijón inyecta un veneno paralizante que tarda 2d12 asaltos en surtir efecto y dura 2d6 horas, aunque puede superarse con una tirada de salvación contra venenos. Estos seres también utilizan sus poderes mágicos cuando combaten, normalmente lanzan sus conjuros de telaraña antes de lanzarse al cuerpo a cuerpo, y de oscuridad, que les facilita la huida cuando las cosas se ponen feas. Pueden utilizar cada uno de estos hechizos 3 veces al día. Al mismo tiempo, los cildabrin son inmunes a los conjuros de telaraña y tienen buna resistencia natural a la magia (20%). Su dieta se compone de cualquier animal que puedan capturar. Una vez que la víctima ha sido apresada o muerta, el cildabrin se retira a su guarida para devorarla. Como no puede consumir materia inorgánica, objetos tales como armaduras, escudos y armas son apartados y pasan a formar parte de la pila de tesoros del monstruo. Estos seres saben apreciar los tesoros y generalmente dejan parte de sus pertenencias cerca de sus zonas de emboscada para atraer a las presas, aunque también pueden utilizarlo como moneda de cambio para proteger sus huevos o su vida.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 11; MV 15 metros, 12 metros trepando; ATQ 2 pinzas / 1 aguijón (1d12 + especial por cada pinza / 1d6 + Veneno); TS G11; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "IBpY8N3MMHQ0Tinr",
+   "name": "+ especial por cada pinza",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ especial por cada pinza</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!se1ZjihRNHH60gms.IBpY8N3MMHQ0Tinr"
+  },
+  {
+   "_id": "w8VNFiRzdrHwzhnt",
+   "name": "+ Veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ Veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!se1ZjihRNHH60gms.w8VNFiRzdrHwzhnt"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Cildabrin",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!se1ZjihRNHH60gms"
+}

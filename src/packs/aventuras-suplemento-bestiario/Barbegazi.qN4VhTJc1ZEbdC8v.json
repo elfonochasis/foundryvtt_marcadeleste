@@ -1,0 +1,107 @@
+{
+ "_id": "qN4VhTJc1ZEbdC8v",
+ "name": "Barbegazi",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 12,
+   "max": 12
+  },
+  "ac": {
+   "value": 8,
+   "alt": "11"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G2",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Neutral",
+  "xp": 60,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los barbegazi, también conocidos como gnomos de hielo, son una rama de esta especie adaptada para vivir en climas árticos muy fríos. Su piel es de un color cetrino, generalmente, y sus ojos abarcan todas las tonalidades de azul, desde el índigo oscuro hasta el vívido celeste. Son excelentes cazadores y rastreadores, muy resistentes al frío, y pueden caminar en la nieve sin ningún impedimento y con inusitada rapidez. Además, de manera innata, pueden lanzar una variación del conjuro de manos ardientes (manos gélidas), pero en lugar de despedir llamas desde las palmas, lanzan ahusadas esquirlas de hielo provocando 1d4+1 por nivel de la criatura. No pocos barbegazi desarrollan la capacidad de lanzar de manera innata algunos conjuros de druida.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 8; DG 2d8 (12 pg); MV 6 metros; ATQ 1 armas (Espada corta 1d6); TS Guerrero nivel 2; ML 8.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "OsmKSdB6Rf0t1uQa",
+   "name": "Espada corta",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/gladius.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Espada corta</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!qN4VhTJc1ZEbdC8v.OsmKSdB6Rf0t1uQa"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Barbegazi",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!qN4VhTJc1ZEbdC8v"
+}

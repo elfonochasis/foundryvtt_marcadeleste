@@ -1,0 +1,34 @@
+{
+ "_id": "tJZaaYea3eax03gq",
+ "name": "Guarda Espiritual",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A partir de que un clérigo lance este hechizo sobre un in dividuo, podrá saber cuándo se encuentra en peligro, inde pendientemente de la distancia que los separe, incluso si la criatura se encuentra en un plano de existencia diferente al propio del lanzador del sortilegio, aunque no sabrá el lugar exacto donde está el sujeto en cuestión.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Contacto",
+  "duration": "1 día/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tJZaaYea3eax03gq"
+}

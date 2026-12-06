@@ -1,0 +1,107 @@
+{
+ "_id": "mnCceo1k4ha4XiRw",
+ "name": "Naga Gorgona",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 3000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: N/A Alineamiento: Caótico  Las gorgonas son nagas malvadas, de escamas negras brillantes, que se solazan causando dolor a sus víctimas y haciendo el mal. Viven en dungeons y ruinas abandonadas, y resultan especialmente peligrosas por su capacidad para paralizar a sus víctimas con solo mirarlos (siempre que se falle la tirada de salvación contra parálisis). La víctima será incapaz de moverse hasta que la naga muera o se lance un conjuro de quitar maldición sobre la víctima. Durante este tiempo, la criatura paralizada será consciente de todo lo que pasa a su alrededor, incluso sentirá frío y calor, así como dolor. El mordisco de estos monstruos es venenoso y muy doloroso, cualquier criatura mordida por una de ellos deberá tener éxito en una tirada de salvación contra veneno para no morir inmediatamente. Adicionalmente, las gorgonas pueden lanzar conjuros como un mago de nivel 3º y clérigo de nivel 2º.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 9 o 10; MV 15 metros; ATQ 1 Mordisco o mirada (1d6); TS G9 o G10; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "0OvHKI8krjTRKWsU",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!mnCceo1k4ha4XiRw.0OvHKI8krjTRKWsU"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Naga Gorgona",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!mnCceo1k4ha4XiRw"
+}

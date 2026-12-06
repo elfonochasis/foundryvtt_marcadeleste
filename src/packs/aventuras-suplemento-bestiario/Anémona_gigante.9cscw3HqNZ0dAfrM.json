@@ -1,0 +1,107 @@
+{
+ "_id": "9cscw3HqNZ0dAfrM",
+ "name": "Anémona gigante",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/giant.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 73,
+   "max": 73
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G11",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Neutral",
+  "xp": 2300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estas enormes criaturas viven en los lechos coralinos, alimentándose gracias al poder de sus tentáculos urticantes paralizantes. Además, son capaces de lanzar una nube tóxica que causa 1d8 puntos de daños a toda criatura presente en un radio de seis metros durante 1d6 asaltos. Una víctima apresada por uno de los tentáculos de la anémona debe realizar una tirada de salvación para no quedar paralizada y ser engullida entera por la enorme criatura, comenzado a sufrir el proceso de digestión, provocando 1d12 puntos de daño por asalto.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4 (armadura natural); DG 11d8 (73 pg); MV 9 metros; ATQ 4 tentáculos (Tentáculo 1d8 más veneno); TS Guerrero nivel 11; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "y4uQArn6rJeFaEtO",
+   "name": "Tentáculo más veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Tentáculo más veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!9cscw3HqNZ0dAfrM.y4uQArn6rJeFaEtO"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Anémona gigante",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!9cscw3HqNZ0dAfrM"
+}

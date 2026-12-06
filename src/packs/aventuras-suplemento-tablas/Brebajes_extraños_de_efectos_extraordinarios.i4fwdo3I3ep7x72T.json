@@ -1,0 +1,287 @@
+{
+ "_id": "i4fwdo3I3ep7x72T",
+ "name": "Brebajes extraños de efectos extraordinarios",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Lanzaremos 1d12 para determinar cuál de estos brebajes encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon, en el interior de viales, frascas o recipientes similares: (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "6Obi571eBTLRfhl4",
+   "type": "text",
+   "name": "Concentrado de muerte. Tiene el efecto de un horrible rayo de la muerte.",
+   "text": "Concentrado de muerte. Tiene el efecto de un horrible rayo de la muerte.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.6Obi571eBTLRfhl4"
+  },
+  {
+   "_id": "suG4WEWU7yx1nxIB",
+   "type": "text",
+   "name": "Crecepelo maravilloso de Fistan. Funciona extremadamente bien.",
+   "text": "Crecepelo maravilloso de Fistan. Funciona extremadamente bien.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.suG4WEWU7yx1nxIB"
+  },
+  {
+   "_id": "CqQOL8nvbi0phnuo",
+   "type": "text",
+   "name": "Dos pociones mágicas malditas de invisibilidad. El personaje que la ingiera creerá que es invisible, así como todos los que estén a su alrededor. En realidad es todo fruto de una ilusión, y el aventurero es perfectamente visible.",
+   "text": "Dos pociones mágicas malditas de invisibilidad. El personaje que la ingiera creerá que es invisible, así como todos los que estén a su alrededor. En realidad es todo fruto de una ilusión, y el aventurero es perfectamente visible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.CqQOL8nvbi0phnuo"
+  },
+  {
+   "_id": "DX5f5efDw1BxXSFB",
+   "type": "text",
+   "name": "Poción que incrementa el poder de la parte sombría de la personalidad, produciendo posiblemente un cambio en el alineamiento del personaje. Sus efectos sólo pueden ser revertidos con un conjuro de redención.",
+   "text": "Poción que incrementa el poder de la parte sombría de la personalidad, produciendo posiblemente un cambio en el alineamiento del personaje. Sus efectos sólo pueden ser revertidos con un conjuro de redención.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.DX5f5efDw1BxXSFB"
+  },
+  {
+   "_id": "5kH8i2bKvOHO6Gdn",
+   "type": "text",
+   "name": "Poción de clonación extrema: pones tu sangre en ella, haces que otra criatura la beba, y tu clon saldrá de sus entrañas pasada una semana o así.",
+   "text": "Poción de clonación extrema: pones tu sangre en ella, haces que otra criatura la beba, y tu clon saldrá de sus entrañas pasada una semana o así.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.5kH8i2bKvOHO6Gdn"
+  },
+  {
+   "_id": "rkl0UN4mSbnRUQPj",
+   "type": "text",
+   "name": "Poción de eterna juventud: rejuveneces poco a poco, pero exponencialmente, llega un punto en el que rejuveneces un año cada hora hasta morir.",
+   "text": "Poción de eterna juventud: rejuveneces poco a poco, pero exponencialmente, llega un punto en el que rejuveneces un año cada hora hasta morir.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.rkl0UN4mSbnRUQPj"
+  },
+  {
+   "_id": "MB7Jy0e69N3RD2fS",
+   "type": "text",
+   "name": "Recuerdos líquidos encapsulados que pueden beberse para revivirlos en la memoria de manera harto lúcida, una suerte de grabación arcana del pasado.",
+   "text": "Recuerdos líquidos encapsulados que pueden beberse para revivirlos en la memoria de manera harto lúcida, una suerte de grabación arcana del pasado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.MB7Jy0e69N3RD2fS"
+  },
+  {
+   "_id": "qdcqo5snVS9N5ILI",
+   "type": "text",
+   "name": "Brebaje que materializa la próxima cosa con la que sueñes. Buena suerte.",
+   "text": "Brebaje que materializa la próxima cosa con la que sueñes. Buena suerte.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.qdcqo5snVS9N5ILI"
+  },
+  {
+   "_id": "7edfPmRSAYyarILv",
+   "type": "text",
+   "name": "Filtro de transcendencia: todas tus características aumentan en un punto, pero es una pócima maldita, y empiezas a transformarte en un ser incorporal, perdiendo tu masa (proceso que durará 1d4 semanas). Sólo un conjuro de quitar maldición podrá sanarte.",
+   "text": "Filtro de transcendencia: todas tus características aumentan en un punto, pero es una pócima maldita, y empiezas a transformarte en un ser incorporal, perdiendo tu masa (proceso que durará 1d4 semanas). Sólo un conjuro de quitar maldición podrá sanarte.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.7edfPmRSAYyarILv"
+  },
+  {
+   "_id": "ishfetXg9SrCfv9n",
+   "type": "text",
+   "name": "Concentrado de gigantismo. Una vez ingerido, tus extremidades comienzan a crecer de manera desaforada, convirtiéndote en unos días en una suerte de hombre elefante. Pierdes 3 puntos de DES y 3 en CAR, y ganas 2 en CON y 2 en FUE. Sus efectos sólo pueden ser revertidos con un conjuro de restablecimiento.",
+   "text": "Concentrado de gigantismo. Una vez ingerido, tus extremidades comienzan a crecer de manera desaforada, convirtiéndote en unos días en una suerte de hombre elefante. Pierdes 3 puntos de DES y 3 en CAR, y ganas 2 en CON y 2 en FUE. Sus efectos sólo pueden ser revertidos con un conjuro de restablecimiento.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.ishfetXg9SrCfv9n"
+  },
+  {
+   "_id": "FvwM1w6GYZcApPsW",
+   "type": "text",
+   "name": "Veneno sin efecto inmediato que, pasadas unas horas, se secreta con el sudor, haciendo así la piel del consumidor tóxica.",
+   "text": "Veneno sin efecto inmediato que, pasadas unas horas, se secreta con el sudor, haciendo así la piel del consumidor tóxica.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.FvwM1w6GYZcApPsW"
+  },
+  {
+   "_id": "SdbjuOxbdsJhi9ai",
+   "type": "text",
+   "name": "Maldición, era solo ácido extra fuerte con apariencia, olor y sabor de aguamiel. Produce la muerte del individuo en unas pocas horas, en una agonía terrorífica.",
+   "text": "Maldición, era solo ácido extra fuerte con apariencia, olor y sabor de aguamiel. Produce la muerte del individuo en unas pocas horas, en una agonía terrorífica.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!i4fwdo3I3ep7x72T.SdbjuOxbdsJhi9ai"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!i4fwdo3I3ep7x72T"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "Io1ZzUMLjhbv8cyD",
+ "name": "Bastón de Poder de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este es un poderoso conjuro cuya autoría se cree que per tenece a la propia diosa de la magia, Nébula. Mediante el mismo, el lanzador podrá encantar mágicamente una vara o bastón dotándolo de fabulosos poderes arcanos mientras el sortilegio continúe activo. Una vez lanzado, el bastón comen zará a brillar envuelto en un resplandor azulado y ganará los siguientes poderes: el arma golpeará con si se tratase de un bastón mágico +4, cualquier criatura que reciba un golpe con éxito del bastón deberá realizar una tirada de salvación contra conjuros para no quedar aturdida durante 1d6 asaltos (como si hubiera sido afectada por un hechizo de Confusión de nivel cuatro); además, el toque del bastón tiene la propiedad de trasmitir los efectos de un conjuro de Disipar Magia, lo que le permite anular temporalmente protecciones y armas mágicas que pueda portar el antagonista. Por si fuera poco, el bastón así encantado es capaz de drenar 1 punto de golpe de manera permanente a la víctima (solo recuperable con un conjuro de Deseo), siempre que esta falle una tirada de salvación contra muerte, más 1d8 puntos de daño normales. Por otro lado, si la criatura afectada por el ataque del bastón es un lanzador de conjuros y el ataque tiene éxito, perderá uno de sus sortilegios memorizados (elegido al azar) o una habilidad innata mágica durante dos asaltos. Por último, el bastón es capaz de absor ber la magia dirigida hacia él mismo sin que le afecte.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Io1ZzUMLjhbv8cyD"
+}

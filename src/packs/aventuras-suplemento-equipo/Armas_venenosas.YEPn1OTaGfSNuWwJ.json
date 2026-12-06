@@ -1,0 +1,30 @@
+{
+ "_id": "YEPn1OTaGfSNuWwJ",
+ "name": "Armas venenosas",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta categoría no se refiere a un arma en sí misma, sino a una familia de armas muy común en Xorandor. El uso de venenos es algo muy habitual en su sociedad, con lo que es fácil encontrar armas modificadas para que puedan ser impregnadas de estos con facilidad. Por ejemplo, una espada corta normal pasa a considerarse una espada corta venenosa cuando se forja con una acanaladura en su espiga que permite al espadachín impregnarla de veneno antes de entrar al combate. Sucede lo mismo con todas las demás armas. La dificultad de forjar este tipo de armas añade el coste de 25% que indicamos en la descripción. En cuanto al veneno en sí, cada dosis aplicada sobre el arma se “descarga” cuando esta golpea al primer objetivo susceptible de ser afectado por el veneno. Impregnar de veneno una de estas armas se considera una acción de movimiento. Coste: 25% más que el arma base. Daño: el del arma base.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YEPn1OTaGfSNuWwJ"
+}

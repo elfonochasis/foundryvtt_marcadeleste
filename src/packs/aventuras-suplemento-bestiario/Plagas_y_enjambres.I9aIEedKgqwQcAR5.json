@@ -1,0 +1,107 @@
+{
+ "_id": "I9aIEedKgqwQcAR5",
+ "name": "Plagas y enjambres",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 42,
+   "max": 42
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "-",
+  "alignment": "",
+  "xp": 600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Luchar contra un sólo enemigo de gran tamaño y poder tiene sus complicaciones, pero también te da la tranquilidad de saber lo que tienes que hacer en cada momento. Esquiva el fuego del dragón y hiérele en el vientre, esquiva las garras del oso y ataca a su cuello, evita el tajo certero del espadachín enemigo y trata de desarmarle lo más rápido posible… ¿pero cómo lucharías contra un centenar de enemigos de tamaño minúsculo? Muchos son los grandes combatientes y las grandes guerreras que han caído presa de un enjambre de avispas que se ha colado en su armadura, o porque la plaga de ratas del sótano de una mazmorra portaba una grave enfermedad. Las plagas y enjambres son difíciles de combatir, pues tu ataque no debe centrarse en un solo enemigo al que destruir, si no en un sinfín de ellos. Las plagas son fáciles de atacar, pero por contra, difíciles de mermar; así, cualquier plaga recibirá siempre la mitad de daño de cualquier daño físico o mágico que no sea capaz de herir en área, ya sea esta mayor o menor. Además, las plagas pueden tener diferentes tipos de efectos adicionales, según su naturaleza. Dichos efectos se recogen en la siguiente tabla, pero siéntete libre de añadir o inventar otros a tu elección: Veneno Si el objetivo no pasa una tirada de salvación contra venenos, recibe un -1 a todas sus accio- Avispas nes durante 1d8 asaltos, debido al dolor causado por las picaduras. Sucesivas inoculaciones de veneno pueden aumentar la penalización hasta un máximo de -5. Veneno Si el objetivo no pasa una tirada de salvación contra venenos, queda paralizado durante el Arañas turno siguiente. Veneno Si el objetivo no pasa una tirada de salvación contra venenos, sufrirá alucinaciones durante 1d6 horas. Dichas alucinaciones hacen que haya un 20% de probabilidad de fallo en cada ac- Hormigas de ción que quiera realizar y requiera tirada, así como cada vez que declare que intenta moverse Ekbom a su máximo de velocidad. Una tirada de salvación exitosa hace que el objetivo no tenga que volver a realizar dicha tirada durante una semana. Veneno Si el objetivo no pasa una tirada de salvación contra venenos, el objetivo duerme duran- Moscas del sueño te 1d4 horas. Una tirada de salvación exitosa hace que el objetivo no tenga que volver a realizar dicha tirada hasta pasada una semana. Enfermedad Si el objetivo no pasa una tirada de salvación contra enfermedad, el objetivo pasa a contraer la rabia. La enfermedad causa la muerte en 1d4 meses si no se trata con un hechizo de curar Ratas enfermedad. En el transcurso de la enfermedad, el sujeto será contagioso, además de ir sufriendo penalizadores a medida que la enfermedad avanza. Una tirada de salvación exitosa inmuniza al sujeto durante un mes.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6/13; DG 8d8 (42 pg); MV 9 metros; ATQ 2 mordiscos o picotazos (1d8+2 especial (ver tabla)); TS Guerrero nivel 8; ML 10.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "LcX4odoPCxqC3cet",
+   "name": "Especial ver tabla",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Especial ver tabla</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!I9aIEedKgqwQcAR5.LcX4odoPCxqC3cet"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Plagas y enjambres",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!I9aIEedKgqwQcAR5"
+}

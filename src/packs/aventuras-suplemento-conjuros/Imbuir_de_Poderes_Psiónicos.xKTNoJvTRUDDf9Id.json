@@ -1,0 +1,34 @@
+{
+ "_id": "xKTNoJvTRUDDf9Id",
+ "name": "Imbuir de Poderes Psiónicos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se rumorea que este extraño hechizo fue enseñado a los magos de Vauth´Yr por un grupo de shulhus que deseaban ganarse el favor de los xorandyri después de que estos volviesen de la superficie y reocupasen la ciudad. El lanzamiento de este hechizo exige del mago una preparación previa de, al menos, doce horas, distribuidas entre ayuno, meditación y recitación del conjuro. Una vez formulado, el hechizo abre la mente del conjurador y lo dota de poderes psiónicos durante 2d4 días. Durante este tiempo, el mago disfrutará de todas las ventajas y características propias de un Místico (como aparecen expresadas en la página 2 y siguientes del Manual de psiónica, editado por esta misma casa). Estos niveles temporales de Místico serán iguales al nivel de Mago del conjurador -6. Ejemplo: un Mago de nivel 20 que realice este hechizo obtendrá las capacidades de un Místico de nivel 14. Es importante tener en cuenta que el conjurador no perderá sus habilidades de Mago en favor de las del Místico, sino que tendrá las dos.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "2d4 días",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xKTNoJvTRUDDf9Id"
+}

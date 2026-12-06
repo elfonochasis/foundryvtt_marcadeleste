@@ -1,0 +1,30 @@
+{
+ "_id": "6DAq9dy2VBCyGb3x",
+ "name": "Ragar",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Llamado también “beso de matrona”, el Ragar es una bebida alcohólica extremadamente fuerte fabricada con Jebrass y veneno de araña. Resulta muy poco recomendable en grandes cantidades o en bebedores poco acostumbrados a bebidas fuertes.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 15.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6DAq9dy2VBCyGb3x"
+}

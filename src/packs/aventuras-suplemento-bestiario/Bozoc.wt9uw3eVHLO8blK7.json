@@ -1,0 +1,107 @@
+{
+ "_id": "wt9uw3eVHLO8blK7",
+ "name": "Bozoc",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 3
+  },
+  "hp": {
+   "value": 39,
+   "max": 39
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "3.500",
+  "alignment": "caótico",
+  "xp": 1150,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Fruto de la unión de un derro y un enano, los bozoc son criaturas de gran fuerza y resistencia que poseen un talento natural para hallar yacimientos de minerales valiosos y piedras preciosas. Debido a la enemistad de los derro con los enanos, los bozoc son raros. Habitualmente, son engendrados a través de uniones no consentidas por parte de los primeros sobre los segundos. Los pocos que hay, no obstante, son muy apreciados, casi hasta la adoración, por su capacidad para hallar riquezas. A causa de esta atención que roza lo religioso, los bozoc suelen ser prepotentes, crueles y soberbios, aun con los propios derro, y es muy difícil conseguir su aprecio, a menos que el interesado se humille completamente ante ellos. En cuanto a su aspecto físico, miden entre 1,80 y 2,50 metros y poseen largas piernas, brazos fuertes y anchos como troncos y orondas panzas que suelen llevar al aire. Su rostro, usualmente sonrosado, está profusamente cubierto de vello, exhibiendo barbas y melenas largas. Los pocos que los han visto indican que parecen “enanos gigantes”, dejando desconcertados a aquellos que oyen tal descripción. En combate, los bozoc hacen uso de su enorme fuerza física blandiendo armas a dos manos, buscando destruir rápidamente a sus adversarios con simple fuerza bruta. Su resistencia física les permite ignorar los primeros tres puntos de daño de cualquier fuente de daño físico. Chuul</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 8+3; MV 13 metros; ATQ 2 (2d6+4); TS G8; ML 9.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "9N61peg2Wm6zLGnw",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6+4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!wt9uw3eVHLO8blK7.9N61peg2Wm6zLGnw"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bozoc",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!wt9uw3eVHLO8blK7"
+}

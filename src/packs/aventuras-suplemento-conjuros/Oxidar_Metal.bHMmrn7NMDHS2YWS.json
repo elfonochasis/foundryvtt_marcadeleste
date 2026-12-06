@@ -1,0 +1,34 @@
+{
+ "_id": "bHMmrn7NMDHS2YWS",
+ "name": "Oxidar Metal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo, creado por los svirfneblin y refinado por los elfos oscuros, desgasta las armas y armaduras metálicas del objetivo contra el que va dirigido como si estas sufriesen una oxidación de varios años. En las armaduras, esto genera que su CA sufra un penalizador de +2 por cada cuatro niveles que posea el lanzador. En el caso de los escudos, estos sufrirán un penalizador de +1. Si se trata de armas, estas realizarán la mitad del daño. Es digno de mención el hecho de que estos penalizadores se aplicarán también sobre armas y armaduras mágicas, pero que, una vez pasado el efecto, todas recuperarán su estado anterior.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Objetivo; 20 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bHMmrn7NMDHS2YWS"
+}

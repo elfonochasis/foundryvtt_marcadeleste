@@ -1,0 +1,107 @@
+{
+ "_id": "svemzboFXMH91bTx",
+ "name": "Hraefn",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 47,
+   "max": 47
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 1000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Cuando en un campo de batalla alguien se comporta de manera especialmente deshonrosa, y pese a sus arteros métodos (o quizás debido a ellos) perece en el conflicto, puede que su comportamiento irrite a alguno de los dioses que contemplaban la batalla, y que este castigue al guerrero sin honor transformándole en un hraefn. Los hraefn son muertos vivientes con cara de esqueleto, pero con una enorme melena de plumas de cuervo. Su cuerpo es fibroso y su piel es a veces negra y a veces de un azul muy oscuro. Parecen llevar una capa atada al cuello, pero esta capa está compuesta de miles de plumas de cuervo y forma parte de su cuerpo, pudiendo transformarla en alas de cuervo para volar. A los hraefn les consume una insaciable hambre de almas, pero no de cualquier alma, sino que su ansia voraz solo se centra en personas que han traicionado a sus compañeros de armas. Los hraefn viajan buscando traidores y combatientes sin honor, y cuando detectan a uno lo persiguen sin cesar hasta que consiguen matar a su objetivo absorbiendo su alma. Todas las personas que mueren así quedan completamente consumidas, casi esqueléticas, y sus bocas están siempre llenas de plumas de cuervo. El ataque con éxito de un hraefn consume un nivel si no se supera la tirada de salvación contra muerte. Los hraefn pueden usarse de diversas formas en partida. Por un lado pueden emplearse como antagonista personal de algún jugador que traicione a alguien en combate (sea a los otros aventureros, o, lo más probable, a un grupo de ANJs, que pueden ser personajes de la trama o antiguos compañeros de armas). Pero el uso más común es usarlo como motor de una partida. Quizás los jugadores lleguen a un lugar donde están produciéndose extrañas muertes, fruto de un traición que los asesinados (y otros que aún no han muerto) cometieron hace unos cuantos años. O quizás haya algunos ANJs que han traicionado a los jugadores sin que estos lo sepan, y antes de que la traición sea desvelada empiezan a ser eliminados por un hraefn, y al investigar los jugadores las muertes de sus conocidos acaben desvelando que están muriendo por haberles traicionado. Lo que plantea la duda de si salvarlos o dejar que el hraefn consuma a los traidores.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3 (armadura natural); DG 7d8 (47 pg); MV 9 metros; ATQ 1 golpetazo o arma (Golpetazo 2d6, arma 1d8+4 (consunción de nivel)); TS Guerrero nivel 7; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "UNDR6tllCYD1W6c0",
+   "name": "Golpetazo , arma consunción de nivel",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo , arma consunción de nivel</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!svemzboFXMH91bTx.UNDR6tllCYD1W6c0"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Hraefn",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!svemzboFXMH91bTx"
+}

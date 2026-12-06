@@ -1,0 +1,30 @@
+{
+ "_id": "vF0qfQRGcR2xV77p",
+ "name": "Bastón de Kavadůz",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se trata de un bastón de aspecto macabro y mórbido, confeccionado con hueso (se dice que son los huesos de un viejo huecuva, otrora un poderoso sacerdote de Kavadůz. El bastón otorga un bonificador +2 si se usa como arma de combate, además puede almacenar diferentes conjuros que se recargan automáticamente un día después de haber sido lanzados. Los conjuros que pueden lanzarse a voluntad con este bastón impío son: Crear Muertos Vivientes, Fingir Muerte, Hablar con los Muertos, Retener Muertos Vivientes y Revivir a los Muertos. El bastón de Kavadůz puede ser empleado indistintamente por un mago o clérigo. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vF0qfQRGcR2xV77p"
+}

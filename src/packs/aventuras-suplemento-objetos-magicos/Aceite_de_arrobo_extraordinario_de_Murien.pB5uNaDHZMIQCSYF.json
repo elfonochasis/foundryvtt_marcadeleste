@@ -1,0 +1,34 @@
+{
+ "_id": "pB5uNaDHZMIQCSYF",
+ "name": "Aceite de arrobo extraordinario de Murien",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este aceite aromático arcano, dotado de una poderosa magia y fragancia fabulosa, causa un enamoramiento compulsivo e inmediato en todo aquel que se acerque a la criatura perfumada con la esencia de Murien. La víctima tendrá derecho a una tirada de salvación contra conjuros para no caer en un estado de atolondramiento enamoradizo y arrobo romántico que durará 2d4+1 turnos. La criatura presa de este hechizo de amor no actuará de manera suicida o estulta, pero atenderá todas las peticiones y sugerencias de la criatura amada de manera complaciente y voluntariosa. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pB5uNaDHZMIQCSYF"
+}

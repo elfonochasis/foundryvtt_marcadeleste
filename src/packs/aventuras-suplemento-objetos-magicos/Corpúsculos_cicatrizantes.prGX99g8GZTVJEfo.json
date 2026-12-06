@@ -1,0 +1,34 @@
+{
+ "_id": "prGX99g8GZTVJEfo",
+ "name": "Corpúsculos cicatrizantes",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este elemento arcano se presenta en forma de sustancia pulverulenta de color ambarino contenida en cápsulas vítreas selladas con cera o lacre. Una vez abierto el sello, es posible esparcir una pizca de este polvo sobre una herida abierta para calmar el dolor, detener la hemorragia y favorecer el cierre de la herida y su cicatrización (cura 1d6 puntos de daño). Cada uno de estos viales puede contener 1d12+8 pellizcos de esta sustancia sanadora. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!prGX99g8GZTVJEfo"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "j6T6TTOSbCUjsdsA",
+ "name": "Mago elfo oscuro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "a elección",
+  "alignment": "caótico",
+  "xp": 1500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Resistencia mágica: 57% Conjuros habituales Nivel 1: Escudo, Mirada secreta de Verena, Proyectil mágico. Nivel 2: Imagen reflejada, Proyectiles horrendos, Telaraña. Nivel 3: Acelerar, Bola de fuego. Nivel 4: Quebrar resistencia, Puerta dimensional. Los temidos magos duzari pasan décadas de su vida estudiando y practicando magia con una sola idea en mente: acaparar poder y convertirse en una imparable arma de destrucción. Sin embargo, en la realización de su arte hay un escollo importante: varias razas de la Suboscuridad, incluyendo la suya propia, han desarrollado resistencia mágica natural. Con todo, siglos de estudios otorgan a estos magos la capacidad de evitar parte de esta resiliencia, otorgando a sus conjuros una penetración mágica excepcional. En términos de juego, cuando un mago elfo oscuro realice un conjuro que sea susceptible de ser evitado gracias a la resistencia mágica del objetivo, esta debe ser penalizada en 25+ el nivel de lanzador de hechizos del mago. Sacerdotisa elfa oscura</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 8; MV 13 metros; ATQ 1 (según arma); TS Mag8; ML 9.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "7QIfgmi0SQHHgoXi",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!j6T6TTOSbCUjsdsA.7QIfgmi0SQHHgoXi"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Mago elfo oscuro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!j6T6TTOSbCUjsdsA"
+}

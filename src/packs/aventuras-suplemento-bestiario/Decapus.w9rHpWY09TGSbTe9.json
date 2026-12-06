@@ -1,0 +1,107 @@
+{
+ "_id": "w9rHpWY09TGSbTe9",
+ "name": "Decapus",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 25,
+  "movementText": "25 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Estas criaturas solitarias son seres muy peligrosos, que cuelgan de las ramas de los árboles, en lo más profundo de los bosques, esperando a sus presas para lanzarse sobre ellos. Los decapus son bolas de pelo grasiento, de color marrón oscuro o negro, de la que brotan 9 tentáculos peludos con los que atrapan a sus víctimas, asfixiándolas primero para luego devorarlas empleando los afilados dientes que brotan de sus enormes mandíbulas, que ocupan casi toda su cara. El aliento del decapus es si cabe más desagradable que su aspecto, de hecho, cualquier persona atrapada por este monstruo deberá superar una tirada de salvación contra veneno para no caer víctima de su fetidez, que le da un -2 en sus tiradas de ataque.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 4; MV 25 metros; ATQ 9 (1d6 cada tentáculo); TS G3; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "s2a7pOBvxh0wmK5s",
+   "name": "Cada tentáculo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada tentáculo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!w9rHpWY09TGSbTe9.s2a7pOBvxh0wmK5s"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Decapus",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!w9rHpWY09TGSbTe9"
+}

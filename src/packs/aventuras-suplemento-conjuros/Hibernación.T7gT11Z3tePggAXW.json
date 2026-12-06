@@ -1,0 +1,34 @@
+{
+ "_id": "T7gT11Z3tePggAXW",
+ "name": "Hibernación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Solo es posible realizar este encantamiento sobre una criatura que lo reciba de manera voluntaria. Una vez lanzado, el sujeto caerá sumido en un letargo profundo, en animación suspen dida, casi paralizadas sus funciones vitales. En este estado el tiempo parece detenerse para la criatura hibernada, que no será consciente de su paso. De hecho, cuando concluyan los efectos del conjuro, solo habrá transcurrido un día para la criatura, que apenas habrá envejecido, manteniéndose sus ha bilidades y conocimientos tal cual era otrora. La duración del tiempo de hibernación se escoge una vez es lanzado. También se pueden establecer algunas condiciones que pueden acortar el proceso y despertar al sujeto. Por ejemplo, que ocurra un acontecimiento determinado en un radio de cien kilómetros a la redonda. Cualquier ataque que se produzca contra el sujeto hibernado provocará su despertar inmediato.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "1 criatura incluyendo al propio lanzador",
+  "duration": "10 años/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!T7gT11Z3tePggAXW"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "HPDeKAm6qa0qf1gp",
+ "name": "Llamar a Una Agonatriz",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este poderoso hechizo comunica el plano de la realidad con el Palacio de las Sombras, solicitando la ayuda de una agonatriz, una demonio de gran poder al servicio personal de Dregol. Cuando muere una sacerdotisa, matrona o iantyri especialmente fiel, Dregol la recompensa transformándola en esta poderosa criatura, la cual puede ser invocada a través de este sortilegio para que ayude a su conjurador en combate. Cabe destacar que, si quien invoca a una arconte con este hechizo no profesa la fe de Dregol, la criatura se enfrentará inmediatamente al hechicero.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HPDeKAm6qa0qf1gp"
+}

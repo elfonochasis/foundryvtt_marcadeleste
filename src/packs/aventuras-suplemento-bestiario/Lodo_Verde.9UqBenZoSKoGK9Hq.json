@@ -1,0 +1,107 @@
+{
+ "_id": "9UqBenZoSKoGK9Hq",
+ "name": "Lodo Verde",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 9,
+   "max": 9
+  },
+  "ac": {
+   "value": 9,
+   "alt": "10"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 1,
+  "movementText": "1 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 30,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El lodo verde es una informe sustancia pegajosa que actúa por contacto con la piel. Su táctica consiste en arrastrarse por paredes o techos y caer sobre su infortunada víctima, adhiriéndose a su piel al tiempo que disuelve sus ropajes y cuero de manera instantánea. También suele camuflarse en el suelo y ser confundido con un inofensivo charco. Una vez que se incrusta en la piel, comienza a transformar a su víctima en lodo verde. No se puede raspar ni atacar con armas, y sólo el fuego puede hacerle daño – también el conjuro curar enfermedad-. Si no se quema a tiempo, la víctima entera se transforma en lodo verde transcurrido 1d4 asaltos después de adherirse a su piel.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> Valor del de tesoro: 500 mo Alineamiento: Neutral</p><p><b>Ficha:</b> CA Ninguna; DG 2; MV 1 metros; ATQ 1 toque (ver descripción); TS G3; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "EOew1MHjSCuTOREA",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 toque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 toque"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!9UqBenZoSKoGK9Hq.EOew1MHjSCuTOREA"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Lodo Verde",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!9UqBenZoSKoGK9Hq"
+}

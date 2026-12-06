@@ -1,0 +1,529 @@
+{
+ "_id": "Wg92ppQevckkuGeu",
+ "name": "Tesoros y objetos singulares",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Lanzaremos 2d12 para determinar cuál de estos tesoros u objetos encuentran los personajes en sus aventuras en el interior del megadungeon. Esta tabla puede ser empleada para complementar los tesoros descritos en el texto o bien detallar los mismos en nuevas estancias o encuentros ideados por el narrador, el cual deberá completar los poderes o cualidades de algunos de los mismos. (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "bUaqtZ8LexIxoN8r",
+   "type": "text",
+   "name": "El busto parlante de Garldistus. Conoce multitud de leyendas e historias antiguas, empero resulta a la postre insufrible, pues no para de parlotear día y noche.",
+   "text": "El busto parlante de Garldistus. Conoce multitud de leyendas e historias antiguas, empero resulta a la postre insufrible, pues no para de parlotear día y noche.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.bUaqtZ8LexIxoN8r"
+  },
+  {
+   "_id": "RdVtCBY9lD3kkOKm",
+   "type": "text",
+   "name": "El gabinete de las maravillas de Tileus, conocido como el navegante. Contiene una de las colecciones de cartas marinas más extensa en el mundo conocido.",
+   "text": "El gabinete de las maravillas de Tileus, conocido como el navegante. Contiene una de las colecciones de cartas marinas más extensa en el mundo conocido.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.RdVtCBY9lD3kkOKm"
+  },
+  {
+   "_id": "MAX6tiRTsf0yXswI",
+   "type": "text",
+   "name": "El enorme diamante perdido de la duquesa Stegarina de Olmeda. Quizás devolverlo sea una buena idea, y pueda conseguirse una recompensa aún mayor.",
+   "text": "El enorme diamante perdido de la duquesa Stegarina de Olmeda. Quizás devolverlo sea una buena idea, y pueda conseguirse una recompensa aún mayor.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.MAX6tiRTsf0yXswI"
+  },
+  {
+   "_id": "ehxdKokm8WYs3Rn7",
+   "type": "text",
+   "name": "Una de las serpientes doradas del Oráculo de Nrasis. Se enrosca alrededor del bastón del mago advirtiéndole de peligros cercanos.",
+   "text": "Una de las serpientes doradas del Oráculo de Nrasis. Se enrosca alrededor del bastón del mago advirtiéndole de peligros cercanos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.ehxdKokm8WYs3Rn7"
+  },
+  {
+   "_id": "OQzuZidGxgvjPkS2",
+   "type": "text",
+   "name": "La casa carreta rodante instantánea de Freglasis, el bardo donjuán, provista de todas las comodidades, incluyendo cocina, baño y hasta seis camas. Necesita al menos dos caballos para tirar de la misma.",
+   "text": "La casa carreta rodante instantánea de Freglasis, el bardo donjuán, provista de todas las comodidades, incluyendo cocina, baño y hasta seis camas. Necesita al menos dos caballos para tirar de la misma.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.OQzuZidGxgvjPkS2"
+  },
+  {
+   "_id": "t915IOyIo1UVWGYQ",
+   "type": "text",
+   "name": "La espada ancestral de la casa Jadolf, que presidía otrora su salón de banquetes sobre la chimenea.",
+   "text": "La espada ancestral de la casa Jadolf, que presidía otrora su salón de banquetes sobre la chimenea.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.t915IOyIo1UVWGYQ"
+  },
+  {
+   "_id": "OBLNhBZ21E2z8vt3",
+   "type": "text",
+   "name": "Las exóticas espadas orientales de lady Asmif, entrenadas en el amor y la muerte. Ambas espadas tienen ego, y no se soportan entre ellas.",
+   "text": "Las exóticas espadas orientales de lady Asmif, entrenadas en el amor y la muerte. Ambas espadas tienen ego, y no se soportan entre ellas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.OBLNhBZ21E2z8vt3"
+  },
+  {
+   "_id": "8rSMGEBC7p0sjvMr",
+   "type": "text",
+   "name": "Un sumergible tortuga de caparazón enjoyado de los estanques de Kal-Sturus. Cuando se pronuncia la palabra de mando y se lanza al agua, el pequeño objeto, apenas una figurita, se transforma en una suerte de batiscafo con la forma de una tortuga capaz de sumergirse y avanzar impulsada de forma autónoma por sus aletas. En su interior caben hasta cuatro tripulantes, que pueden ver el exterior a través de ojos de buey practicados en los mamparos del sumergible.",
+   "text": "Un sumergible tortuga de caparazón enjoyado de los estanques de Kal-Sturus. Cuando se pronuncia la palabra de mando y se lanza al agua, el pequeño objeto, apenas una figurita, se transforma en una suerte de batiscafo con la forma de una tortuga capaz de sumergirse y avanzar impulsada de forma autónoma por sus aletas. En su interior caben hasta cuatro tripulantes, que pueden ver el exterior a través de ojos de buey practicados en los mamparos del sumergible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.8rSMGEBC7p0sjvMr"
+  },
+  {
+   "_id": "HMtELhHbSooDEvgV",
+   "type": "text",
+   "name": "El lujoso collar de lady Maestzi, regalo de los mejores artesanos enanos por su ayuda en las guerras contra los tritones abisales.",
+   "text": "El lujoso collar de lady Maestzi, regalo de los mejores artesanos enanos por su ayuda en las guerras contra los tritones abisales.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.HMtELhHbSooDEvgV"
+  },
+  {
+   "_id": "3HuJtMYfmhgbrHaR",
+   "type": "text",
+   "name": "La enorme balanza de plata que sostenía la estatua de Legis en el más importante tribunal de la ciudad.",
+   "text": "La enorme balanza de plata que sostenía la estatua de Legis en el más importante tribunal de la ciudad.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.3HuJtMYfmhgbrHaR"
+  },
+  {
+   "_id": "CBEVKGtWWiJgiAOp",
+   "type": "text",
+   "name": "La mesa mística de Yzmarus, cubierta de glifos esotéricos y conjuros, especialmente diseñada para embalsamar, crear golems y objetos mágicos.",
+   "text": "La mesa mística de Yzmarus, cubierta de glifos esotéricos y conjuros, especialmente diseñada para embalsamar, crear golems y objetos mágicos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.CBEVKGtWWiJgiAOp"
+  },
+  {
+   "_id": "HtFvDWgb1BLCeg0r",
+   "type": "text",
+   "name": "Detector de monstruos. Es un colgante con una piedra redonda de cuarzo translúcido que emite destellos de colores diversos cuando un monstruo se aproxima. Por ejemplo, de color marrón cuando es un muerto viviente, de color verde cuando son trasgos, de color azul cuando se trata de bestias mágicas, etcétera.",
+   "text": "Detector de monstruos. Es un colgante con una piedra redonda de cuarzo translúcido que emite destellos de colores diversos cuando un monstruo se aproxima. Por ejemplo, de color marrón cuando es un muerto viviente, de color verde cuando son trasgos, de color azul cuando se trata de bestias mágicas, etcétera.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.HtFvDWgb1BLCeg0r"
+  },
+  {
+   "_id": "VM7feZwMI224OZXA",
+   "type": "text",
+   "name": "Una varita de rayos nigrománticos que convierte a sus víctimas en esqueletos, siempre que no superen una tirada de salvación contra muerte. Tiene cinco cargas.",
+   "text": "Una varita de rayos nigrománticos que convierte a sus víctimas en esqueletos, siempre que no superen una tirada de salvación contra muerte. Tiene cinco cargas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.VM7feZwMI224OZXA"
+  },
+  {
+   "_id": "XSiP5M6RGseGHTgE",
+   "type": "text",
+   "name": "Un cubo de hojalata mágico. Cualquier líquido depositado en el mismo es transformado en agua pura y cristalina.",
+   "text": "Un cubo de hojalata mágico. Cualquier líquido depositado en el mismo es transformado en agua pura y cristalina.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.XSiP5M6RGseGHTgE"
+  },
+  {
+   "_id": "JMQCDvF7ASRHAgDr",
+   "type": "text",
+   "name": "Supositorios de limo curativo (curan enfermedades y eliminan venenos, pero a la par pueden producir pequeñas mutaciones).",
+   "text": "Supositorios de limo curativo (curan enfermedades y eliminan venenos, pero a la par pueden producir pequeñas mutaciones).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.JMQCDvF7ASRHAgDr"
+  },
+  {
+   "_id": "gEgcMFdUtfAy1gCa",
+   "type": "text",
+   "name": "Alfombra mágica voladora de Uztum el Maldito.",
+   "text": "Alfombra mágica voladora de Uztum el Maldito.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.gEgcMFdUtfAy1gCa"
+  },
+  {
+   "_id": "43rszvZyRkuPqxjO",
+   "type": "text",
+   "name": "Agujero portátil de teletransporte. Sólo puede transportar a un individuo a un lugar previamente asignado.",
+   "text": "Agujero portátil de teletransporte. Sólo puede transportar a un individuo a un lugar previamente asignado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.43rszvZyRkuPqxjO"
+  },
+  {
+   "_id": "qerBbAR757EsjN6p",
+   "type": "text",
+   "name": "Un par de granadas gema rastilonas (ver La Furia de Rastilon para determinar su poder o que el narrador asigne el daño que provocan al estallar).",
+   "text": "Un par de granadas gema rastilonas (ver La Furia de Rastilon para determinar su poder o que el narrador asigne el daño que provocan al estallar).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.qerBbAR757EsjN6p"
+  },
+  {
+   "_id": "kn4us8rM2qrxwOxa",
+   "type": "text",
+   "name": "Diadema de armadura, otorgar un bonificador de 2 a la CA.",
+   "text": "Diadema de armadura, otorgar un bonificador de 2 a la CA.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.kn4us8rM2qrxwOxa"
+  },
+  {
+   "_id": "hNbakXUDwcviXNM8",
+   "type": "text",
+   "name": "Teseracto de contención. Si golpea a una criatura, quedará encerrada en su interior. Puede contener hasta diez criaturas de tamaño pequeño o mediano.",
+   "text": "Teseracto de contención. Si golpea a una criatura, quedará encerrada en su interior. Puede contener hasta diez criaturas de tamaño pequeño o mediano.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    21,
+    21
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.hNbakXUDwcviXNM8"
+  },
+  {
+   "_id": "kNeKbK3lSJhi3NB1",
+   "type": "text",
+   "name": "Una avispa mecánica voladora del tamaño de un gorrión que puede espiar, pues el mago que controle la misma podrá ver y escuchar a través de la misma. La avispa puede atacar con su aguijón una única vez, conectado a una capsula vítrea que es posible rellenar con la sustancia que escogerá el usuario.",
+   "text": "Una avispa mecánica voladora del tamaño de un gorrión que puede espiar, pues el mago que controle la misma podrá ver y escuchar a través de la misma. La avispa puede atacar con su aguijón una única vez, conectado a una capsula vítrea que es posible rellenar con la sustancia que escogerá el usuario.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    22,
+    22
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.kNeKbK3lSJhi3NB1"
+  },
+  {
+   "_id": "fGq9z71sZWXiFWVD",
+   "type": "text",
+   "name": "Corona de conjuración de Nébula, con estrellas por puntas. Otorga poderes mágicos a quien se la ponga y le permite lanzar un número limitado de conjuros.",
+   "text": "Corona de conjuración de Nébula, con estrellas por puntas. Otorga poderes mágicos a quien se la ponga y le permite lanzar un número limitado de conjuros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    23,
+    23
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.fGq9z71sZWXiFWVD"
+  },
+  {
+   "_id": "FZuDXgE6ASmmK9Gb",
+   "type": "text",
+   "name": "La espada mágica +3 Ignis, cuya hoja se cubre de fuego una vez es desenvainada.",
+   "text": "La espada mágica +3 Ignis, cuya hoja se cubre de fuego una vez es desenvainada.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    24,
+    24
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Wg92ppQevckkuGeu.FZuDXgE6ASmmK9Gb"
+  }
+ ],
+ "formula": "2d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Wg92ppQevckkuGeu"
+}

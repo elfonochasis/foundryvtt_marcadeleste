@@ -1,0 +1,287 @@
+{
+ "_id": "ff1Kn1JK9vq27G42",
+ "name": "Hierbas con propiedades mágicas o extraordinarias",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Lanzaremos 1d12 para determinar cuál de estas hierbas encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon, en el interior de viales, frascas, bolsas de cuero o recipientes similares: (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "gosyurWObINol6eL",
+   "type": "text",
+   "name": "Azufaifa de reposo. Sembrada sobre tumbas o cadáveres previene la no muerte.",
+   "text": "Azufaifa de reposo. Sembrada sobre tumbas o cadáveres previene la no muerte.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.gosyurWObINol6eL"
+  },
+  {
+   "_id": "bnFnil3tEGknxZRh",
+   "type": "text",
+   "name": "Col sabia papilionácea de guachipilín. Son extremadamente raras y deben ser abonadas con polvo de oro, pero sus hojas pueden cambiar de color (rojo sí, azul no) para contestar preguntas sencillas sobre el futuro. Sólo pueden ser plantadas en maceteros fabricados con arcilla extraída de las raíces del guanábano, un árbol de los anonáceos que sólo crece en las estribaciones septentrionales del Gran Pantano.",
+   "text": "Col sabia papilionácea de guachipilín. Son extremadamente raras y deben ser abonadas con polvo de oro, pero sus hojas pueden cambiar de color (rojo sí, azul no) para contestar preguntas sencillas sobre el futuro. Sólo pueden ser plantadas en maceteros fabricados con arcilla extraída de las raíces del guanábano, un árbol de los anonáceos que sólo crece en las estribaciones septentrionales del Gran Pantano.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.bnFnil3tEGknxZRh"
+  },
+  {
+   "_id": "zylwfMYV7E8Ya71n",
+   "type": "text",
+   "name": "Flores mimosáceas del tiempo, que devuelven la juventud si son sembradas en arena y regadas con la sangre del interesado.",
+   "text": "Flores mimosáceas del tiempo, que devuelven la juventud si son sembradas en arena y regadas con la sangre del interesado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.zylwfMYV7E8Ya71n"
+  },
+  {
+   "_id": "cSfGcIGuVwSmsjXE",
+   "type": "text",
+   "name": "Los cactus rosa de Azlamira. Cualquier contacto con ellos es afrodisíaco, incluso comida expuesta al humo que generan al arder.",
+   "text": "Los cactus rosa de Azlamira. Cualquier contacto con ellos es afrodisíaco, incluso comida expuesta al humo que generan al arder.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.cSfGcIGuVwSmsjXE"
+  },
+  {
+   "_id": "dGA1iaXSdKdWnkYM",
+   "type": "text",
+   "name": "Áloe etéreo balsamináceo de orobanca. Si se hace un unto con él y se frota el cuerpo con el afeite resultante, permite interactuar con fantasmas. Frotado en los ojos faculta ver a estas criaturas incorpóreas.",
+   "text": "Áloe etéreo balsamináceo de orobanca. Si se hace un unto con él y se frota el cuerpo con el afeite resultante, permite interactuar con fantasmas. Frotado en los ojos faculta ver a estas criaturas incorpóreas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.dGA1iaXSdKdWnkYM"
+  },
+  {
+   "_id": "EfeDqq4Cs06YcZFS",
+   "type": "text",
+   "name": "Madrefauna de huacatay. Te introduce en sueños en el cuerpo de un animal que haya derramado fluidos corporales sobre ella.",
+   "text": "Madrefauna de huacatay. Te introduce en sueños en el cuerpo de un animal que haya derramado fluidos corporales sobre ella.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.EfeDqq4Cs06YcZFS"
+  },
+  {
+   "_id": "BvQduO92bKYOYSSf",
+   "type": "text",
+   "name": "Granos de marojo de galanga. Si se calientan mucho, explotan de forma muy ruidosa y liberan polvo, de modo que son útiles para sembrar la confusión.",
+   "text": "Granos de marojo de galanga. Si se calientan mucho, explotan de forma muy ruidosa y liberan polvo, de modo que son útiles para sembrar la confusión.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.BvQduO92bKYOYSSf"
+  },
+  {
+   "_id": "Rvk3Hrx64UxlEg5B",
+   "type": "text",
+   "name": "Té de las memorias cruzadas. Si dos personas beben de la misma taza de esta infusión, intercambian recuerdos de las últimas 24 horas.",
+   "text": "Té de las memorias cruzadas. Si dos personas beben de la misma taza de esta infusión, intercambian recuerdos de las últimas 24 horas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.Rvk3Hrx64UxlEg5B"
+  },
+  {
+   "_id": "4af9sZf6YXCgkDhZ",
+   "type": "text",
+   "name": "Un musgo de oronja amarilla que, fumado, permite comunicarse mentalmente con otros que estén haciendo lo mismo en una distancia de unos veinte o treinta metros.",
+   "text": "Un musgo de oronja amarilla que, fumado, permite comunicarse mentalmente con otros que estén haciendo lo mismo en una distancia de unos veinte o treinta metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.4af9sZf6YXCgkDhZ"
+  },
+  {
+   "_id": "7QFV8pOBEmo20HSv",
+   "type": "text",
+   "name": "Las muchas variedades de las ortigas filipéndulas de corazón laceolado, mezcladas con incienso de arrebol, generan vapores que atraen o alejan a determinados tipos de criatura.",
+   "text": "Las muchas variedades de las ortigas filipéndulas de corazón laceolado, mezcladas con incienso de arrebol, generan vapores que atraen o alejan a determinados tipos de criatura.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.7QFV8pOBEmo20HSv"
+  },
+  {
+   "_id": "PnhGwCajSbhTgP2q",
+   "type": "text",
+   "name": "Raíz quenopodiácea de los relámpagos. Sabe increíblemente dulce, produciendo placer y excitación erógena, sanando totalmente heridas graves, pero masticarla es una ofensa para los mismos dioses.",
+   "text": "Raíz quenopodiácea de los relámpagos. Sabe increíblemente dulce, produciendo placer y excitación erógena, sanando totalmente heridas graves, pero masticarla es una ofensa para los mismos dioses.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.PnhGwCajSbhTgP2q"
+  },
+  {
+   "_id": "dKfTCU1RKTEQgSIs",
+   "type": "text",
+   "name": "Hierba espumosa nictitante de las Frondas de los Medianos. Aplicada sobre una herida, crea una membrana espumosa que coadyuva a cicatrizar y desinfectar las mismas.",
+   "text": "Hierba espumosa nictitante de las Frondas de los Medianos. Aplicada sobre una herida, crea una membrana espumosa que coadyuva a cicatrizar y desinfectar las mismas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!ff1Kn1JK9vq27G42.dKfTCU1RKTEQgSIs"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!ff1Kn1JK9vq27G42"
+}

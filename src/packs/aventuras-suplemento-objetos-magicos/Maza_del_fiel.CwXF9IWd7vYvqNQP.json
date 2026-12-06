@@ -1,0 +1,30 @@
+{
+ "_id": "CwXF9IWd7vYvqNQP",
+ "name": "Maza del fiel",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>También llamada “daño del hereje”, esta maza mágica +1 pasa a ser +3 cuando se usa para atacar a una criatura con un alineamiento diferente al del portador. Esta maza solo puede ser empuñada por criaturas caóticas. Si alguien de otro alineamiento lo hace, sufrirá los mismos efectos que un hechizo de Retener persona. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 225000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CwXF9IWd7vYvqNQP"
+}

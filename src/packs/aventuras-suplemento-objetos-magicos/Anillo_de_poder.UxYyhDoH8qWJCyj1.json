@@ -1,0 +1,30 @@
+{
+ "_id": "UxYyhDoH8qWJCyj1",
+ "name": "Anillo de poder",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este anillo mágico permite incrementar considerablemente una de las características de su portador, según el tipo de fabricación y materiales empleados en la confección del mismo. Así, un anillo vigorizante de oro incrementa la Fuerza en un +4, mientras un anillo de plata lo hará con la Constitución. Del mismo modo, un anillo fabricado en platino hará ganar un +4 a la Destreza. Estos anillos son excepcionalmente raros y muy complicados de encontrar. Son objetos de gran poder y hay muy pocos diseminados por el mundo. De hecho, cada uno de ellos tiene un nombre, generalmente el de la persona para la que fue forjado. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!UxYyhDoH8qWJCyj1"
+}

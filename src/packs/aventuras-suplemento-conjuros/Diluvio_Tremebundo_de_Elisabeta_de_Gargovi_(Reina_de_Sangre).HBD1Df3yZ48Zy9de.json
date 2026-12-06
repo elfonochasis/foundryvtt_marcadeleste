@@ -1,0 +1,34 @@
+{
+ "_id": "HBD1Df3yZ48Zy9de",
+ "name": "Diluvio Tremebundo de Elisabeta de Gargovi (Reina de Sangre)",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez convocado este arcano de poder, sobre el hechice ro, en el cielo, comienzan a formarse oscuros nubarrones tormentosos de aspecto amenazante. Durante los primeros diez minutos, la borrasca irá cerrándose, las nubes negruzcas como la pez crecerán hasta abotargarse, momento en el que comenzará a llover de manera torrencial, con gran aparato eléctrico, truenos y relámpagos. El mago o elfo podrá escoger la naturaleza de la lluvia según su nivel, consultando la tabla que se proporciona a continuación: Nivel del Tipo de lluvia mago/elfo 1-2 Agua lodosa oscura de olor pútrido. 3-4 Agua y cenizas que tiñen de negro todo alrededor. 5-6 Agua y sangre caliente hedionda. 7-8 Sapos y ranas. 9-10 Murciélagos muertos, ratas y roedores. 11-12 Serpientes 13+ Arañas Solo la mitad de las criaturas incluidas en el diluvio, según el caso, sobrevivirán al impacto con el suelo. Hay una 35% de posibilidades de que las ratas propaguen enfermedades infec ciosas a elección del Narrador. Las serpientes son venenosas y pueden atacar, así como las arañas, que serán del tamaño de tarántulas venenosas, con un 25% de posibilidades de que alguna sea gigante.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "1 kilómetro y medio de diámetro",
+  "duration": "1 hora/1 turno por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HBD1Df3yZ48Zy9de"
+}

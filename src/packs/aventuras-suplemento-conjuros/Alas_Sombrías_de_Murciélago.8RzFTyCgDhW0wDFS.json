@@ -1,0 +1,34 @@
+{
+ "_id": "8RzFTyCgDhW0wDFS",
+ "name": "Alas Sombrías de Murciélago",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Por medio de este encantamiento, el conjurador puede hacer brotar de sus hombros sendas alas de murciélago, correosas y oscuras. Cada una de estas alas tendrá una envergadura de cuatro metros. Pueden emplearse para volar, aunque algo torpemente (la potencia y envergadura de estas alas es tal que puede trans portar a otra persona con él o equipo pesado de hasta el doble de su peso), o mitigar una caída, incluso planear; también puede golpear con ellas en vuelo a otra criatura que vuele cerca, cau sándole 2d4 puntos de daño. Finalmente, el conjurador podrá cubrirse con las alas para protegerse de ataques de proyectil o físicos, lo que le proporciona CA 4, además de que son capaces de absorber gran cantidad de puntos de golpe, casi ilimitados.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto por nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "2d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8RzFTyCgDhW0wDFS"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "7MzfXF06Xq3g6JJE",
+ "name": "Príncipe Demonio, Orcus",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 30,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 135,
+   "max": 135
+  },
+  "ac": {
+   "value": -8,
+   "alt": "27"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 30 metros volando",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G25",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 25000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Orcus es uno de los Príncipes Demonio del Inframundo, junto a Demogorgón. Es una de las criaturas más poderosas que existen, solo superado en malicia y poder por la mismísima Sombra. Este ser puede adoptar muchas formas, avatares horribles de su poder. Siglos atrás se le representaba como una criatura abotargada, enorme, con cabeza de carnero brutal, torso bestial y patas de toro rematadas en pezuñas terribles. De su espalda brotaban dos alas coriáceas parecidas a las de un murciélago. Hoy su fisonomía parece haber cambiado, creciendo en altura y perdiendo en robustez, aunque no en fuerza. Su cabeza es ahora más pavorosa, con dos enormes cuernos retorcidos y sus patas más largas y estilizadas, rematadas en terribles garras afiladas desproporcionadas. Sus alas han crecido en tamaño y vigor. Orcus atacará normalmente con su espada cetro, famosa por su poder, ya que cualquier criatura que sea golpeada por este artefacto malvado deberá realizar una tirada de salvación contra muerte para no perecer de inmediato. También puede golpear con su cola, que provoca 2d6 de daño e inocula un veneno mortal si se falla la tirada de salvación. Este demonio es capaz de lanzar cualquier conjuro de mago o clérigo, y puede volar a voluntad, cambiar de plano o teletransportarse, todo ello como si se tratase de un mago o clérigo de nivel 20. Orcus tiene una resistencia a la magia del 40% y solo le hace daño armas +3 o superior. Normalmente se le encontrará protegido por un considerable número de muertos vivientes de demonios de gran poder.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -8; DG 30; MV 9 metros, 30 metros volando; ATQ 2 golpetazos / 1 coletazo (2d8+6 / 2d6 + veneno); TS G25; ML -.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "kKIuIeXaTrKnETxS",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7MzfXF06Xq3g6JJE.kKIuIeXaTrKnETxS"
+  },
+  {
+   "_id": "kUVwlPN30LbIdJuk",
+   "name": "+ veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!7MzfXF06Xq3g6JJE.kUVwlPN30LbIdJuk"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Príncipe Demonio, Orcus",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!7MzfXF06Xq3g6JJE"
+}

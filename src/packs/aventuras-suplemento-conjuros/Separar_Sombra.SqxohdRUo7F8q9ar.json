@@ -1,0 +1,34 @@
+{
+ "_id": "SqxohdRUo7F8q9ar",
+ "name": "Separar Sombra",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este insidioso sortilegio es usado por los hechiceros duzari para espiar a posibles víctimas. La sombra del conjurador se desprende de su silueta y viaja por el plano negativo de la oscuridad hasta que se solapa con la sombra de aquella persona a la que el mago nombre. Durante el tiempo que dura el hechizo y tras concentrarse durante un minuto, el hechicero puede trasladar su conciencia a su sombra desplazada y escuchar las conversaciones que lleve a cabo su objetivo. Mientras se halle en este estado, el mago se considerará paralizado y no podrá oír nada desde su cuerpo real, tal y como si se encontrara bajo un hechizo de Dormir. Volver de nuevo a su conciencia exigirá otro minuto de tiempo. En cuanto a la sombra, esta puede destruirse con un hechizo de Disipar magia y ser descubierta con un conjuro de Visión verdadera o con cualquier otro que permita ver a través de las ilusiones. En este último caso, aquellos que la contemplen podrán deducir la identidad del propietario de la sombra si están familiarizados con él. La sombra del hechicero volverá de nuevo a su propietario una vez que el hechizo expire o sea destruida.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "24 horas o hasta que la sombra sea destruida",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SqxohdRUo7F8q9ar"
+}

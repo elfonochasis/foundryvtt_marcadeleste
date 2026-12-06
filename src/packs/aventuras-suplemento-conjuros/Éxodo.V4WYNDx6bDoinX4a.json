@@ -1,0 +1,34 @@
+{
+ "_id": "V4WYNDx6bDoinX4a",
+ "name": "Éxodo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se trata de un potente, pero peligroso, conjuro divino, me diante el cual el clérigo es capaz de plegar el espacio-tiempo y abrir un pórtico o portal fabuloso que conecte dos lugares por lejanos que estén. Podría parecer en principio que el efec to es similar al conjuro Teleportar, pero en realidad funciona de manera muy diferente, principalmente porque el portal evocado mediante un hechizo de Éxodo es bidireccional e implica un viaje dimensional temporal que puede tener resul tados negativos para todo aquel que atraviese el umbral que conecta las localizaciones distantes. Cuando un sacerdote lanza este conjuro, un portal redondeado rasga la realidad cerca del lanzador. A través de esta ventana cir cular puede verse el lugar de destino. Cualquier sujeto cerca del portal abierto en el área de destino podrá ver el lugar de origen e incluso al clérigo próximo al umbral. El portal es bidireccional, y cualquier individuo puede cruzar de un lado al otro mientras permanezca abierta esta ventana espacio-temporal. Eso sí, cual quier criatura que cruce este nexo espacial corre el riesgo de en vejecer súbitamente, dependiendo del grado de conocimiento que el sacerdote tenga sobre el lugar elegido como destino. Para establecer los posibles efectos usa la siguiente tabla: Grado de conocimiento Posibilidad de de la localización de Envejecimiento envejecimiento destino Lugar muy familiar 2% 1 año Lugar conocido 5% 2 años Visto un puñado de 10% 1d4 años veces Visto en una ocasión 15% 1d6 años Nunca visitado 20% 1d10 años Este envejecimiento puede reponerse únicamente con un conjuro de Deseo o Restablecimiento.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "2 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!V4WYNDx6bDoinX4a"
+}

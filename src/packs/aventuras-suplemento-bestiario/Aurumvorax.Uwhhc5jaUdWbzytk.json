@@ -1,0 +1,107 @@
+{
+ "_id": "Uwhhc5jaUdWbzytk",
+ "name": "Aurumvorax",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 54,
+   "max": 54
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 3 metros excavando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 2125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: Ver descripción Alineamiento: Neutral  A pesar de tener el tamaño de un tejón grande, el aurumvorax, o “glotón dorado”, es una criatura extremadamente peligrosa. El animal está cubierto por una gruesa piel dorada y sus ojos son pequeños y plateados con pupilas doradas. Tiene 8 poderosas patas que terminan en garras de cobre. Los hombros del aurumvorax son musculosos, mientras que sus grandes mandíbulas están repletas de dientes cobrizos. La criatura pesa unos 250 kilos gracias a su increíble densidad, que le proporciona una gran protección natural. Ello, combinado con su velocidad, poder y agresividad pura lo convierten en un ser increíblemente peligroso. Suele tener su morada en bosques, colinas y en la falda de las montañas. Elige un lugar apropiado y cava una madriguera con sus potentes garras, incluso en la roca. Dados sus inusuales hábitos alimenticios, procuran hacer sus madrigueras en lugares que contengan vetas de oro o se encuentren cerca de una. La habilidad para consumir y digerir oro y otros minerales dota a la criatura de la densidad apropiada en piel y huesos, necesaria para protegerse. Se trata de una criatura solitaria que guarda celosamente su territorio, incluso de otros de su misma especie. Solo se reúnen durante la época de apareamiento, una vez cada 8 años. Un aurumvorax cargará contra cualquier criatura que entre en su territorio, imponiendo un penalizador de -3 a las tiradas de sorpresa de sus oponentes si ataca desde su guarida. La hembra de la especie obtiene un bonificador de +2 a las tiradas de ataque cuando defiende a sus crías. El aurumvorax muerde a su presa hasta que impacte, cerrando sus enormes mandíbulas sobre la víctima e infligiendo 2d4 puntos de daño. Después del impacto, mantendrá las mandíbulas cerradas, causando el mismo daño en asaltos posteriores sin necesidad de tirar para impactar. Solo la muerte hará que libere a su presa. Además, una vez fijado a su presa, el glotón dorado la desgarra con 2d4 de sus patas, causando 2d4 puntos de daño con cada golpe adicional. Un oponente apresado no recibe el bonificador por Destreza a la CA. Gracias la increíble densidad de sus huesos y piel, el aurumvorax solo recibe la mitad de daño de las armas romas. Es inmune a los efectos de pequeños fuegos normales y sufre solo la mitad de daño de aquellos de origen mágico. Ni los venenos ni los gases tienen efecto sobre esta robusta criatura. Si se mata a un aurumvorax sin dañar excesivamente la piel con cortes y tajos, esta se puede convertir en una prenda de increíble resistencia y belleza valorada en 15.000 - 20.000 piezas de oro. Esta prenda protegerá a aquel que la lleve puesta, la CA específica depende del tamaño del aurumvorax. Una prenda de CA 2 pesa 25 kilos, una de CA 3 pesa 20, y una de CA 4, 15. También otorga un bonificador de +4 a las tiradas de salvación contra fuegos normales y un +2 contra fuegos mágicos. Si se incinera el cuerpo del aurumvorax en una forja, quedarán entre 75 - 100 kilos de oro. Este proceso es muy complicado y suele tardar entre una y dos semanas. La piel puede retirarse antes de quemar la criatura; si se deja, añade 1d10+10 kilos de oro adicionales. Los dientes y garras del aurumvorax también son muy apreciados como elemento decorativo, y pueden venderse a razón de 2 piezas de oro por unidad.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 12; MV 9 metros, 3 metros excavando; ATQ 1 + especial (2d4); TS G12; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "dSfrq8gHo59mQlD3",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Uwhhc5jaUdWbzytk.dSfrq8gHo59mQlD3"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Aurumvorax",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Uwhhc5jaUdWbzytk"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "Cl7TA3b7R2hMijPi",
+ "name": "Vigorizar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjuro Vigorizar permite reforzar los hechizos de cura ción de otro sacerdote o clérigo presente, o incluso un drui da. Es decir, cuando otro clérigo compañero está lanzando cualquier conjuro de curación, como Curar Heridas Leves o Curar Heridas Graves, el lanzador podrá a su vez usar este encantamiento para, mientras impone las manos al otro sa cerdote que se dispone a curar, canalizar su fuerza divina y fortalecer sus conjuros de curación doblando así la cantidad de daño sanado. Así pues, si un conjuro de Curar Heridas Graves puede llegar a sanar 2d8+2 puntos de daño, gracias a Vigorizar podrá llegar a 4d8+4.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "Especial",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "2d8+2",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Cl7TA3b7R2hMijPi"
+}

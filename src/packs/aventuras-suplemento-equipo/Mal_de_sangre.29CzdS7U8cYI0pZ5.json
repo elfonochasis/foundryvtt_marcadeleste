@@ -1,0 +1,30 @@
+{
+ "_id": "29CzdS7U8cYI0pZ5",
+ "name": "Mal de sangre",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Especialmente útil contra magos, esta sustancia produce el mismo efecto que el hechizo Rabia durante 1d8 asaltos.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 300.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!29CzdS7U8cYI0pZ5"
+}

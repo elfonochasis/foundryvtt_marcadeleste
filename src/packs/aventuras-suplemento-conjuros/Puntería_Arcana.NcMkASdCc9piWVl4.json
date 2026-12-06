@@ -1,0 +1,34 @@
+{
+ "_id": "NcMkASdCc9piWVl4",
+ "name": "Puntería Arcana",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este sortilegio, el mago es capaz de aumentar su propia puntería o la de una criatura cercana dentro del al cance del conjuro de cara al empleo de dicha habilidad en el uso de armas de proyectil, como arcos, ballestas, hondas o, simplemente, lanzar un objeto a distancia, ya sea una piedra o un jarrón. De esta manera, la criatura afectada recibirá una bonificación a su tirada de ataque de +2. Este conjuro es reversible, también puede utilizarse para im poner un penalizador de -2 a la víctima del sortilegio en sus tiradas a distancia.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!NcMkASdCc9piWVl4"
+}

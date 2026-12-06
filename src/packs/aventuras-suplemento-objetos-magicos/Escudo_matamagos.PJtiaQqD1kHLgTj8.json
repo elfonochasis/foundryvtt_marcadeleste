@@ -1,0 +1,30 @@
+{
+ "_id": "PJtiaQqD1kHLgTj8",
+ "name": "Escudo matamagos",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este escudo +1 puede reflejar contra su lanzador un hechizo de nivel 1 a 3 una vez al día. Para que esta cualidad se dispare, el poseedor debe llevarlo embrazado y pronunciar la palabra de mando. Además, otorga un +1 a las tiradas de salvación contra conjuros. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 75000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PJtiaQqD1kHLgTj8"
+}

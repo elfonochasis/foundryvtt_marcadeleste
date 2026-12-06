@@ -1,0 +1,34 @@
+{
+ "_id": "7ecc3aggjFSTA2tO",
+ "name": "Salto de Fe",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Salto de Fe es uno de los hechizos divinos más utilizados, ya que permite al lanzador apelar a su divinidad predilecta para reclamar su ayuda de cara a una tarea ardua que quiera acome ter. De esta manera podrá contar con el auxilio divino siem pre que haya sido fiel a sus enseñanzas y credo. Esta ayuda le proporcionará un bonificador +3 a una tirada en particular, o bien un +15% de incremento en una tirada porcentual.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Una criatura",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7ecc3aggjFSTA2tO"
+}

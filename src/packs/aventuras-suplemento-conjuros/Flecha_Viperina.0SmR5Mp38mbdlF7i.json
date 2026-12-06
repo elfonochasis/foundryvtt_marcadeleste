@@ -1,0 +1,34 @@
+{
+ "_id": "0SmR5Mp38mbdlF7i",
+ "name": "Flecha Viperina",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjurador puede mutar una flecha normal en un proyectil encantado mágico que se transformará en una serpiente al golpear a su víctima, provocando 3d4 puntos de daño, más 1d6 puntos de daño adicional por veneno. Obviamente, este proyectil mágico viperino ha de ser lanzado mediante un arco y tener éxito en una tirada de ataque a distancia.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "3d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0SmR5Mp38mbdlF7i"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "XoRHiAY5ukdzlliv",
+ "name": "Incrementar Peso",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro divino proporciona el poder de incrementar sustancialmente el peso de un objeto de tamaño mediano no superior a un cofre grande de menos de dos metros de largo. Una vez lanzado, el peso del objeto encantado se duplicará (1d4+1 veces el peso de la persona que intente desplazarlo) siendo casi imposible de mover excepto para el propio cléri go, que ignorará el aumento de peso del objeto en cuestión.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "1 objeto tocado",
+  "duration": "1 día/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XoRHiAY5ukdzlliv"
+}

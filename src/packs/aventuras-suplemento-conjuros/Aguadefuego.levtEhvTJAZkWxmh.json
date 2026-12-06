@@ -1,0 +1,34 @@
+{
+ "_id": "levtEhvTJAZkWxmh",
+ "name": "Aguadefuego",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El lanzador puede transformar una cantidad de agua deter minada (1 litro por nivel del lanzador) en una sustancia infla mable más ligera y volátil que el agua, algo parecido al alcohol etílico. De esta manera, podrá emplear esta sustancia para provocar o alimentar fuegos, como si se tratara de alcohol etílico inflamable. Cualquier criatura afectada por las llamas provocadas por esta sustancia al arder sufrirá 1d12+1 puntos de daño por fuego.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d12+1",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!levtEhvTJAZkWxmh"
+}

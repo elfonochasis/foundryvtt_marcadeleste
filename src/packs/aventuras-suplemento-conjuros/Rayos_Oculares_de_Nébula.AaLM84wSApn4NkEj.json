@@ -1,0 +1,34 @@
+{
+ "_id": "AaLM84wSApn4NkEj",
+ "name": "Rayos Oculares de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/lightning-branches.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este potente conjuro tiene dos efectos. El primero se desa tará nada más ser lanzado, provocando que los ojos del he chicero brillen súbitamente con un color rojizo muy intenso. Todas las criaturas con menos de 4 DG que contemplen la escena deberán realizar una tirada de moral para no huir pre sas del pánico. Al asalto siguiente, el mago podrá descargar desde sus ojos sendos rayos de energía dirigidos a un objetivo dentro del alcance (20 metros para un mago de noveno nivel, más un metro adicional por nivel del lanzador). Este ataque causa 1d8 puntos de daño mágico por nivel del lanzador, has ta un máximo de 15d8 (una tirada de salvación contra con juros puede reducir el daño a la mitad). En sucesivos asaltos podrá elegir otras víctimas dentro de su alcance hasta agotar la fuerza del potente encantamiento.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Especial",
+  "duration": "1 asalto cada tres niveles",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!AaLM84wSApn4NkEj"
+}

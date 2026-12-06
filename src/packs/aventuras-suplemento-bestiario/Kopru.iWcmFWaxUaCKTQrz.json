@@ -1,0 +1,218 @@
+{
+ "_id": "iWcmFWaxUaCKTQrz",
+ "name": "Kopru",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 4
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros, 15 metros nadando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 1400,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los kopru son una raza anfibia degenerada a los que les encanta hacer sus guaridas en lugares húmedos y cálidos, normalmente en cavernas submarinas. A pesar de tener una gran inteligencia y poder, su civilización está en declive desde hace generaciones. Es una criatura de tamaño humano con el torso humanoide, una cabeza mezcla de pez y pulpo con grandes ojos y una boca rodeada de tentáculos. Sus dos brazos terminan en garras con membrana y la parte inferior del cuerpo se divide en 3 colas prensiles, cada una acabada en un garfio. Su piel es de color verde oliva o marrón. En combate el kopru ataca utilizando su mordisco y garras. También puede utilizar sus colas; las tres atacan como una sola y clavan sus garfios en el cuerpo de la víctima. En el asalto siguiente, después de golpear a un oponente, la criatura acerca a la víctima y comienza sala constreñirla. En ese asalto y en los siguientes el aplastamiento causa de forma automática 3d6 de daño, aunque el kopru puede decidir sujetar a la víctima sin causar daño. Mientras la víctima siga agarrada el ataque de mordisco del kopru impactará automáticamente. La criatura rara vez emplea sus garras contra una víctima sujeta, dado que las necesita para estabilizarse o atacar a otros enemigos. Si ataca con las garras al oponente apresado obtiene un bonificador de +4 a la tirada de ataque. El personaje sujeto no puede utilizar armas y precisa de una prueba exitosa de presa para liberarse. En tierra este monstruo es muy torpe: no puede atacar con las garras y solo puede golpear con la cola a oponentes que se encuentren a su espalda. En lugar de atacar físicamente, el kopru puede lanzar un conjuro similar a un hechizar persona. El monstruo puede dirigir este ataque hacia cualquier oponente en un radio de 9 metros. Si la víctima del ataque no supera una salvación contra varita queda completamente bajo el control del kopru, obedeciendo todas y cada una de sus órdenes mentales. Si se supera la salvación, ningún kopru puede intentar hechizar al personaje durante ese encuentro. Este hechizo especial es un tanto diferente del conjuro homónimo, ya que la víctima actúa con normalidad en el día a día, pero obedece al kopru inmediatamente cuando éste se lo ordena. El kopru recibe acceso completo a la mente de la víctima, pudiendo consultar sus conocimientos y recuerdos. Una vez que la criatura ha establecido el control, la distancia no rompe el efecto. El efecto mágico permanece hasta ser disipado con un disipar magia o un deseo, o cuando la criatura que lo lanzó muere. A efectos de disipar magia, considera al kopru como un lanzador de nivel 9. Dada su afinidad con la magia, los kopru obtienen un bonificador de +2 a las tiradas de salvación contra efectos mágicos.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 8 + 4; MV 3 metros, 15 metros nadando; ATQ 2 garras / 1 mordisco / 1 coletazo (1d4 / 1d4 / 1d4 / 3d4); TS G9; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "XhqFG3MhMjsO4qNH",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iWcmFWaxUaCKTQrz.XhqFG3MhMjsO4qNH"
+  },
+  {
+   "_id": "1j3gLEcK2Z36lfqp",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iWcmFWaxUaCKTQrz.1j3gLEcK2Z36lfqp"
+  },
+  {
+   "_id": "TzItpaoFAA5CisxQ",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iWcmFWaxUaCKTQrz.TzItpaoFAA5CisxQ"
+  },
+  {
+   "_id": "J7pnQtcd0WaClVh8",
+   "name": "Ataque 4",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iWcmFWaxUaCKTQrz.J7pnQtcd0WaClVh8"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Kopru",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!iWcmFWaxUaCKTQrz"
+}

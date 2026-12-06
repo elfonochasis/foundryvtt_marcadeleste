@@ -1,0 +1,34 @@
+{
+ "_id": "Ag7WiIxa5Q9AqCQ7",
+ "name": "Exterminar Bichos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este encantamiento, el hechicero podrá exterminar todas las diminutas y pequeñas sabandijas presentes dentro del alcance y área afectadas, según el nivel del lanzador. Así, los magos de niveles bajos podrán eliminar bichos como moscas, mosquitos, gusanos, ratones, escarabajos, arañas pequeñas, ratas, etcétera, de menos de 3 puntos de golpe. Mientras que los conjuradores de mayor nivel (superior a nivel 6), podrán exterminar expeditivamente alima ñas más grandes, tales como serpientes normales, estirges, arañas grandes (no arañas gigantes), escolopendras grandes, etc.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "1 metro cuadrado/nivel",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Ag7WiIxa5Q9AqCQ7"
+}

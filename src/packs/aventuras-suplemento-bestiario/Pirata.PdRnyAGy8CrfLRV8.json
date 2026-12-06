@@ -1,0 +1,107 @@
+{
+ "_id": "PdRnyAGy8CrfLRV8",
+ "name": "Pirata",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 9,
+   "alt": "10"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "",
+  "xp": 10,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  Se pueden encontrar bucaneros en ríos, mares, grandes lagos y océanos. Viven a base de asaltar localidades costeras y capturar embarcaciones de todo tipo, vendiendo el botín posteriormente. La mayoría, son guerreros neutrales. Los piratas son hombres de mar que saquean otras naves, asaltan localidades costeras y comercian con esclavos de manera ilegal. Son conocidos por sus actos malvados y por actuar de manera cruel con sus prisioneros. También se atacan unos a otros si con ello pueden sacar algún beneficio. La mayoría son guerreros caóticos. El número de bucaneros o piratas que pueden encontrarse depende del tipo y cantidad de navíos que naveguen. Elige un tipo de navío que concuerde con el tipo de masa de agua. Los bucaneros y piratas se organizan como se indica en las siguientes tablas: Organización de tropas de bucaneros y piratas Porcentaje de hombres equipados Armas y armaduras Bucaneros Piratas Armadura de cuero, espada 60% 50% Armadura de cuero, espada, ballesta 30% 35% Cota de mallas, espada (más ballestas, en el caso de los bucaneros) 10% 15% Por cada 30 bucaneros hay un líder guerrero de nivel 4. Por cada 50 piratas o 1 navío, hay un capitán guerrero de nivel 5. Por cada 100 piratas o 1 flota, hay un comandante guerrero de nivel 8. Por cada flota de 300 o más piratas, hay un señor de los piratas guerrero de nivel 11 y un 75% de probabilidades de que le acompañe un mago de nivel 9 o 10. Los bucaneros o piratas pueden llevar el tesoro con ellos o tener mapas que muestran dónde está enterrado. El valor de tesoro es el total de todo el grupo de bucaneros o flota pirata, y puede ser dividido como se desee. Los piratas pueden tener (25% de probabilidades) 1d3 prisioneros a la espera del pago de un rescate. Ciudades costeras bien defendidas suelen servir como guarida para piratas y bucaneros. Estos son lugares peligrosos y sin ley, llenos de posibles aventuras.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA Variable; DG 1; MV 12 metros; ATQ 1 arma (Causado por arma); TS G1; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "JMikNVLwQAVwfpZc",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!PdRnyAGy8CrfLRV8.JMikNVLwQAVwfpZc"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Pirata",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!PdRnyAGy8CrfLRV8"
+}

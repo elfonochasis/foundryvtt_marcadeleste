@@ -1,0 +1,34 @@
+{
+ "_id": "5kRczongHBJQKAeE",
+ "name": "Mirada Petrificadora",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>zador por encima de 14 Este es en verdad un poderoso hechizo capaz de tornar en pie dra a cualquier enemigo, de forma similar al poder de la mirada petrificadora de un basilisco. Una vez el encantamiento esté ac tivo, el objetivo de este hechizo podrá convertir en piedra a un antagonista cada asalto, y a la par lanzar otros conjuros, comba tir normalmente o llevar a cabo otras acciones. Cualquier cria tura en la que pose su mirada el usuario de Mirada Petrificadora que se encuentre dentro de un alcance de 20 metros deberá realizar una tirada de salvación contra conjuros para no quedar paralizada y convertida en una estatua de piedra. Este ataque es tan potente que puede afectar a criaturas etéreas e invisibles. Por otro lado, hay que tener mucho cuidado con este hechi zo, porque el propio lanzador puede verse afectado por el conjuro si su mirada es reflejada en un espejo u otra superfi cie similar. De igual modo, un contrincante puede continuar combatiendo contra el mago siempre que vende sus ojos o los oculte de alguna manera. Un antagonista que luche con los ojos vendados sufrirá un penalizador de -2 a todas sus tiradas de ataque y a su CA.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 7,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros/nivel",
+  "duration": "7 asaltos/ más 1 asalto adicional por nivel del lan",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5kRczongHBJQKAeE"
+}

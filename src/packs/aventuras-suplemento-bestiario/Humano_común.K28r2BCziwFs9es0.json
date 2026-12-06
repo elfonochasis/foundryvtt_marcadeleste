@@ -1,0 +1,107 @@
+{
+ "_id": "K28r2BCziwFs9es0",
+ "name": "Humano común",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": -7
+  },
+  "hp": {
+   "value": 1,
+   "max": 1
+  },
+  "ac": {
+   "value": 9,
+   "alt": "10"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 6,
+  "treasure": "",
+  "alignment": "",
+  "xp": 10,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Cualquiera -440 Humano normal es como se define a una persona que no busca aventuras, por lo que no tiene clase de personaje. El Narrador debe elegir los puntos de golpe de un humano normal, de acuerdo a su edad, salud y profesión (1-7 puntos de golpe). Por ejemplo, un herrero tendría 7 puntos de golpe, mientras que un niño o un hambriento vagabundo tendrían solo 1. La mayoría de las personas son humanos normales y no tienen ningún papel en las aventuras. Alguna gente normal, debido a su profesión o condición social, pueden ser de ayuda en algunas aventuras.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 9; DG 1 - 7; MV 12 metros; ATQ 1 arma (Causado por arma); TS Humano; ML 6.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "Roz9ncQm8whNkLIL",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!K28r2BCziwFs9es0.Roz9ncQm8whNkLIL"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Humano común",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!K28r2BCziwFs9es0"
+}

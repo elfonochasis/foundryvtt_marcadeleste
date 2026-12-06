@@ -1,0 +1,144 @@
+{
+ "_id": "8fa3GzZSZApcw9Pi",
+ "name": "Saga Cetrina",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros/ 12metros nadando",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: N/A Alineamiento: Caótico  Estas odiosas criaturas viven en bosques densos y pantanos. Como su nombre indica, su color de piel es de un verde enfermizo. El color del pelo varía desde el negro al verde oliva, y sus ojos son ámbar o anaranjados. Su piel, a pesar de su aspecto, es dura y áspera como la corteza de un árbol. Debido a su coloración y su capacidad para moverse en absoluto silencio, las sagas cetrinas imponen un penalizador de -5 a las tiradas de sorpresa de sus oponentes mientras están en un bosque o pantano. Tienen infravisión y una vista, olfato y oído superiores. Solo se les sorprende con un 1 en 1d6. Garras de piedra les crecen en sus dedos alargados, las que usan para desgarrar a sus presas. Su fuerza es similar a la de un ogro, por lo que sus tiradas de ataque tienen un bonificador de +3 y un +6 al daño. Pueden lanzar los siguientes conjuros, a voluntad una vez por asalto (como un mago de nivel 9): invisibilidad, respirar bajo el agua, fuerza fantasmal. Para atraer a sus víctimas, las sagas cetrinas utilizan una habilidad de imitación de sonidos, creando voces de un varón o mujer, joven o maduro, humano o semihumano. Las llamadas de socorro y los llantos componen el grueso de sus engaños. También pueden imitar a la mayoría de animales. Las sagas cetrinas hablan su propio idioma (un dialecto del de las sagas annis) así como todos los de las razas semihumanas y el común. Son las más longevas de las sagas, pues pueden vivir hasta 1.000 años.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -2; DG 9; MV 12 metros/ 12metros nadando; ATQ 2 garras (1d4 + 6 / 1d4 + 6); TS EL9; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "clHeFFBerrGe8f73",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8fa3GzZSZApcw9Pi.clHeFFBerrGe8f73"
+  },
+  {
+   "_id": "7R0h5eRcggGPiW2G",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8fa3GzZSZApcw9Pi.7R0h5eRcggGPiW2G"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Saga Cetrina",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!8fa3GzZSZApcw9Pi"
+}

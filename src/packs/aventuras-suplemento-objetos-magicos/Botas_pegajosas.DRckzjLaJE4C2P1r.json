@@ -1,0 +1,30 @@
+{
+ "_id": "DRckzjLaJE4C2P1r",
+ "name": "Botas pegajosas",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Estas botas se consideran un objeto maldito. Aquel que las lleve puestas sufrirá el efecto de un conjuro Ralentizar hasta que logre quitárselas. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 250,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DRckzjLaJE4C2P1r"
+}

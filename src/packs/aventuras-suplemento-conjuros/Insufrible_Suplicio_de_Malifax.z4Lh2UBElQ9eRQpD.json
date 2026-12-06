@@ -1,0 +1,34 @@
+{
+ "_id": "z4Lh2UBElQ9eRQpD",
+ "name": "Insufrible Suplicio de Malifax",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjurador elige a un individuo como su víctima para su frir los devastadores efectos de este conjuro. Siempre que se encuentre dentro del área efectiva del sortilegio, el antago nista seleccionado será víctima de dolores incapacitantes tan agudos que resultarán poco menos que insoportables has ta llegar a sufrir convulsiones entre violentos espasmos. La pobre víctima deberá realizar una tirada de salvación contra muerte cada asalto que el conjuro permanezca activo; si falla una sola, morirá sin remisión. No obstante, si consigue sobre vivir tras superar todas las tiradas y tiene la mala fortuna de volver a sufrir los efectos del conjuro, deberá hacer sus tiradas de salvación contra conjuros en lugar de contra muerte.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros +1 metro/nivel",
+  "duration": "3d6 asaltos/1 asalto por nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!z4Lh2UBElQ9eRQpD"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "TV8FgPdpz053DgOH",
+ "name": "Salki",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/equipment/backpack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Denominada también “piedra de desorden” o “piedra zumbadora”, esta sustancia sólida pero legamosa facilita a su portador protección contra los poderes psiónicos.</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 200.0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TV8FgPdpz053DgOH"
+}

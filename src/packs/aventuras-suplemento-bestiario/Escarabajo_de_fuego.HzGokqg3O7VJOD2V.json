@@ -1,0 +1,107 @@
+{
+ "_id": "HzGokqg3O7VJOD2V",
+ "name": "Escarabajo de fuego",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 40,
+  "movementText": "40 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "N/A",
+  "alignment": "Neutral",
+  "xp": 15,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los escarabajos de fuego son insectos tan grandes como perros molosos que viven en madrigueras bajo tierra en zonas boscosas y subterráneos y mazmorras. Poseen unas glándulas especiales que producen luz de color anaranjado. Estas glándulas están dispuestas en su cabeza y abdomen. Una vez muerto, si se extraen adecuadamente, pueden seguir produciendo luz, algo menos potente que la de una antorcha normal, durante 1d6 horas.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 1+2; MV 40 metros; ATQ 1 mordisco (2d4); TS G1; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ivefOMgAZfMbnCBd",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!HzGokqg3O7VJOD2V.ivefOMgAZfMbnCBd"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Escarabajo de fuego",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!HzGokqg3O7VJOD2V"
+}

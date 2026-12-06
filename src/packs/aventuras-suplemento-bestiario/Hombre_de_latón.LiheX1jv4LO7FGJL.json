@@ -1,0 +1,107 @@
+{
+ "_id": "LiheX1jv4LO7FGJL",
+ "name": "Hombre de latón",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 81,
+   "max": 81
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 2000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los hombres de latón son poderosos constructos mágicos fabricados por hechiceros nirmalíes. Miden más de dos metros y pueden llegar a pesar unos 700 kilos. Es por ello que se mueven pesadamente, pero pueden realizar movimientos inusitadamente rápidos para su envergadura y peso. Generalmente portan armas típicas de la región, como un tridente o trishûla o una lanza ceremonial, llamada vela en Nirmala. Los hombres de latón sólo reciben daño de armas mágicas +1 o superiores, siendo inmunes a casi todos los conjuros. Sin embargo, conjuros eléctricos puede ralentizar su movimiento, mientras que los hechizos basados en fuego lo regeneran y curan. Además, cada 1d4 asaltos pueden lanzar un ataque de aliente de latón incandescente en un cono de seis metros de largo causando 6d6 puntos de daño.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4 (armadura de latón); DG 10d8 (81 pg); MV 9 metros; ATQ 1 golpetazo o arma (Golpetazo 3d6, arma 3d6); TS Guerrero nivel 10; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "U1k5S5eaTdjoXXow",
+   "name": "Golpetazo , arma",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo , arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!LiheX1jv4LO7FGJL.U1k5S5eaTdjoXXow"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Hombre de latón",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!LiheX1jv4LO7FGJL"
+}

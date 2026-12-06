@@ -1,0 +1,37 @@
+{
+ "_id": "JhV8fx5VPdeXEVwV",
+ "name": "Cestus",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El cestus es un arma antigua originaria de Reino Bosque, conformada por una banda de acero o cuero endurecido provisto de tachones romos o afilados de metal que se coloca sobre el puño para golpear a los contrincantes. Esta arma no puede usarse en combinación con otras armas que deban asirse con la mano dispuesta con el cestus. Es una arma muy apreciada por los místicos de Valion en Reino Bosque.</p><p><em>Fuente: Compendio de reglas.</em></p>",
+  "quantity": 1,
+  "weight": 1,
+  "ve": 0,
+  "cost": 5,
+  "damage": "1d4",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": true,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!JhV8fx5VPdeXEVwV"
+}

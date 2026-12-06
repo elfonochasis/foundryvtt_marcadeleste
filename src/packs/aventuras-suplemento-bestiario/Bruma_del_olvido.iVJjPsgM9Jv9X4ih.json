@@ -1,0 +1,107 @@
+{
+ "_id": "iVJjPsgM9Jv9X4ih",
+ "name": "Bruma del olvido",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 7,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 42,
+   "max": 42
+  },
+  "ac": {
+   "value": 9,
+   "alt": "10"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros (levitando)",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Especial",
+  "alignment": "Caótico",
+  "xp": 800,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Se trata en realidad de una manifestación fantasmal que puede tomar muchas formas, típicamente la de un humano embozado de rasgos cadavéricos. Evidentemente nos topamos ante un muerto viviente. La bruma del olvido puede encontrarse en cementerios, lugares solitarios o páramos escenarios de batallas y grandes escabechinas. La criatura puede generar a voluntad una niebla densa y fría que no puede ser disipada de ningún modo. Además, toda víctima golpeada por la bruma del olvido deberá realizar una tirada de salvación contra conjuros para no olvidar de forma permanente todo lo ocurrido en las últimas 24 horas. Estas apariciones son inmunes a todos los ataques que se produzcan con armas no mágicas, y tienen una resistencia a la magia del 35%.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA ; DG 7d8 (42 pg); MV 9 metros (levitando); ATQ 1 golpetazo (Golpetazo 1d12); TS Elfo nivel 7; ML -.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "dy7bggKrDK20ho9j",
+   "name": "Golpetazo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpetazo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!iVJjPsgM9Jv9X4ih.dy7bggKrDK20ho9j"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Bruma del olvido",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!iVJjPsgM9Jv9X4ih"
+}

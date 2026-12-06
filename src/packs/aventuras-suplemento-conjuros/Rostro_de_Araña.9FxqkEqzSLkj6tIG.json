@@ -1,0 +1,34 @@
+{
+ "_id": "9FxqkEqzSLkj6tIG",
+ "name": "Rostro de Araña",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El rostro del conjurador cambia al de una araña: seis ojos en vez de dos, quelíceros en vez de labios y un fuerte pelaje en todo el rostro. Mientras dure el conjuro, el afectado obtiene un ataque de mordisco que causa 1d6 de daño e inocula un fuerte veneno al que sufre el ataque si este no logra tener éxito en una tirada de salvación contra venenos. Este matará al infectado en 1d10 horas. Si el infectado es un elfo oscuro, este tardará 1d6 días en morir en vez del tiempo habitual. Adicionalmente a esto, ninguna araña atacará al afectado por el conjuro a menos que este lo haga antes. Si el animal ya estaba atacando al afectado cuando este recibe el rostro de araña, cambiará de objetivo o se alejará del mismo y no volverá a atacarlo (excepto si este la ataca antes, como hemos especificado).</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9FxqkEqzSLkj6tIG"
+}

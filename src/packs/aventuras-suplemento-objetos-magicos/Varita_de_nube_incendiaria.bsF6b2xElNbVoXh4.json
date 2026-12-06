@@ -1,0 +1,30 @@
+{
+ "_id": "bsF6b2xElNbVoXh4",
+ "name": "Varita de nube incendiaria",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cada uso de esta varita permite lanzar el hechizo Nube incendiaria. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 175000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bsF6b2xElNbVoXh4"
+}

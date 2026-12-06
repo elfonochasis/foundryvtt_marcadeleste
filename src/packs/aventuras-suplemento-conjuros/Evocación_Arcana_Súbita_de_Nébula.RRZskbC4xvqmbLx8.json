@@ -1,0 +1,34 @@
+{
+ "_id": "RRZskbC4xvqmbLx8",
+ "name": "Evocación Arcana Súbita de Nébula",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este potente sortilegio per mite al lanzador acumular cuatro conjuros adicionales de nivel 7 o inferior para emplearlos a voluntad una vez haya lanzado este encan tamiento. Acumular estos conjuros adicionales costará al mago 1d6 puntos de daño por cada uno de los hechi zos así reservados, puntos que no se podrán recuperar mientras los hechizos per manezcan acumulados. Si se dirige un conjuro de Disipar Magia sobre el lan zador con un sortilegio de Evocación Arcana Súbita de Nébula activo, el encan tamiento menos poderoso de los acumulados se activará de manera involuntaria, apli cándose los efectos consecuentes a discreción del Narrador.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 8,
+  "school": "",
+  "castingTime": "",
+  "range": "El lanzador",
+  "duration": "Especial",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RRZskbC4xvqmbLx8"
+}

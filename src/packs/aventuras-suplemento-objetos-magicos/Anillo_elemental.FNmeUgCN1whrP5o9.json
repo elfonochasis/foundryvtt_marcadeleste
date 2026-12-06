@@ -1,0 +1,30 @@
+{
+ "_id": "FNmeUgCN1whrP5o9",
+ "name": "Anillo elemental",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este objeto extraordinario permite a su portador convertirse una vez al día en un elemental (ver bestiario en el manual básico de Aventuras en la Marca del Este) con tantos DG como niveles posea el portador del anillo. El Narrador decidirá el tipo de elemental en el que es posible transformarse según las características del anillo. (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FNmeUgCN1whrP5o9"
+}

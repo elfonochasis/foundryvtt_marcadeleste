@@ -1,0 +1,463 @@
+{
+ "_id": "IjUJRx3yrwYugQNC",
+ "name": "Tabla de inconveniencias menores en el megadungeon",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Lanzaremos 1d20 para determinar cuál de estas inconveniencias sufren nuestros aventureros. (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "peBfG3ZePuwXhoxx",
+   "type": "text",
+   "name": "Alguien tiene que ir a hacer sus necesidades de manera perentoria (vamos, lo popularmente conocido como irse de vareta).",
+   "text": "Alguien tiene que ir a hacer sus necesidades de manera perentoria (vamos, lo popularmente conocido como irse de vareta).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.peBfG3ZePuwXhoxx"
+  },
+  {
+   "_id": "AUUH1lXMFYK34Kab",
+   "type": "text",
+   "name": "Los piojos anidan en el pelo del personaje.",
+   "text": "Los piojos anidan en el pelo del personaje.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.AUUH1lXMFYK34Kab"
+  },
+  {
+   "_id": "QYevXoG691pltQMs",
+   "type": "text",
+   "name": "Tropiezas y te doblas un tobillo. Caminas con dificultad.",
+   "text": "Tropiezas y te doblas un tobillo. Caminas con dificultad.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.QYevXoG691pltQMs"
+  },
+  {
+   "_id": "xB80W0xJYLEJqfSJ",
+   "type": "text",
+   "name": "Se te mete un guijarro en la bota, o la suela de la misma se desgarra y rompe.",
+   "text": "Se te mete un guijarro en la bota, o la suela de la misma se desgarra y rompe.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.xB80W0xJYLEJqfSJ"
+  },
+  {
+   "_id": "FiESi0SPDPSbctb6",
+   "type": "text",
+   "name": "Tus raciones de comida se han echado a perder.",
+   "text": "Tus raciones de comida se han echado a perder.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.FiESi0SPDPSbctb6"
+  },
+  {
+   "_id": "nnIhvkTcxmgKAsVd",
+   "type": "text",
+   "name": "Vas a beber del odre y este se raja perdiendo parte de su contenido.",
+   "text": "Vas a beber del odre y este se raja perdiendo parte de su contenido.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.nnIhvkTcxmgKAsVd"
+  },
+  {
+   "_id": "cN28rVIXEF236Jhj",
+   "type": "text",
+   "name": "Se te rompe un asa de la mochila y tienes que intentar remendarla.",
+   "text": "Se te rompe un asa de la mochila y tienes que intentar remendarla.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.cN28rVIXEF236Jhj"
+  },
+  {
+   "_id": "Zv7ORzoXxjG3pZUp",
+   "type": "text",
+   "name": "Te has dejado olvidado un objeto menor en el pueblo/campamento base.",
+   "text": "Te has dejado olvidado un objeto menor en el pueblo/campamento base.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.Zv7ORzoXxjG3pZUp"
+  },
+  {
+   "_id": "9LetHdU75CJI0JkF",
+   "type": "text",
+   "name": "Das un paso en falso y te cortas con algo. Con suerte no contraerás ninguna enfermedad o infección.",
+   "text": "Das un paso en falso y te cortas con algo. Con suerte no contraerás ninguna enfermedad o infección.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.9LetHdU75CJI0JkF"
+  },
+  {
+   "_id": "l5iG9T3Z1weRyamP",
+   "type": "text",
+   "name": "Aspiras vapores nocivos y quedas ligeramente mareado durante 2d6 minutos. Sufres un penalizador de -2 a todas tus tiradas.",
+   "text": "Aspiras vapores nocivos y quedas ligeramente mareado durante 2d6 minutos. Sufres un penalizador de -2 a todas tus tiradas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.l5iG9T3Z1weRyamP"
+  },
+  {
+   "_id": "lnK4H8vwengiYkhP",
+   "type": "text",
+   "name": "Pones la mano en una pared para mantener el equilibrio y está asquerosa y pegajosa.",
+   "text": "Pones la mano en una pared para mantener el equilibrio y está asquerosa y pegajosa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.lnK4H8vwengiYkhP"
+  },
+  {
+   "_id": "OD6NMnKAUPsgcViE",
+   "type": "text",
+   "name": "Metes el pie en un charco que no parecía tan profundo. Bienvenido al infierno de los calcetines mojados.",
+   "text": "Metes el pie en un charco que no parecía tan profundo. Bienvenido al infierno de los calcetines mojados.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.OD6NMnKAUPsgcViE"
+  },
+  {
+   "_id": "5NecUAoEP3sUjaSr",
+   "type": "text",
+   "name": "Tienes un ataque de hipo que resulta muy molesto y que dura 2d4 minutos.",
+   "text": "Tienes un ataque de hipo que resulta muy molesto y que dura 2d4 minutos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.5NecUAoEP3sUjaSr"
+  },
+  {
+   "_id": "MeXD2V6xHabRhZkM",
+   "type": "text",
+   "name": "No puedes descansar durante la noche debido al insomnio. No recuperas tus puntos de vida normalmente.",
+   "text": "No puedes descansar durante la noche debido al insomnio. No recuperas tus puntos de vida normalmente.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.MeXD2V6xHabRhZkM"
+  },
+  {
+   "_id": "BefasPHuVmyEOdDh",
+   "type": "text",
+   "name": "Sufres una indisposición, vomitas todo lo que hayas ingerido en las últimas doce horas.",
+   "text": "Sufres una indisposición, vomitas todo lo que hayas ingerido en las últimas doce horas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.BefasPHuVmyEOdDh"
+  },
+  {
+   "_id": "LYmMhOroNhb3oII4",
+   "type": "text",
+   "name": "Te acatarras, tienes fiebre y te encuentras muy mal. Pierdes 1 de CON y FUE eventualmente y sufres un penalizador a todas tus tiradas de -2 durante 1d4+1 días.",
+   "text": "Te acatarras, tienes fiebre y te encuentras muy mal. Pierdes 1 de CON y FUE eventualmente y sufres un penalizador a todas tus tiradas de -2 durante 1d4+1 días.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.LYmMhOroNhb3oII4"
+  },
+  {
+   "_id": "lccEGZGgtnUN2p3q",
+   "type": "text",
+   "name": "Tropiezas y te caes, sufriendo 1d4 puntos de daño al golpearte con parte de tu equipo. Hay un 25% de posibilidades de que rompas cualquier objeto delicado que transportes.",
+   "text": "Tropiezas y te caes, sufriendo 1d4 puntos de daño al golpearte con parte de tu equipo. Hay un 25% de posibilidades de que rompas cualquier objeto delicado que transportes.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.lccEGZGgtnUN2p3q"
+  },
+  {
+   "_id": "MjCzqnayHD1XAZ5b",
+   "type": "text",
+   "name": "Enfermáis al comer o beber algo en mal estado. Perdéis 1d4 puntos de golpe y recibís un penalizador de -1 a todas vuestras tiradas durante 1d4 días.",
+   "text": "Enfermáis al comer o beber algo en mal estado. Perdéis 1d4 puntos de golpe y recibís un penalizador de -1 a todas vuestras tiradas durante 1d4 días.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.MjCzqnayHD1XAZ5b"
+  },
+  {
+   "_id": "09sj8M9cgDDMhhb2",
+   "type": "text",
+   "name": "Se te engancha una de tus prendas rasgando la misma.",
+   "text": "Se te engancha una de tus prendas rasgando la misma.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.09sj8M9cgDDMhhb2"
+  },
+  {
+   "_id": "ll8oQcQ8KmsqVS1I",
+   "type": "text",
+   "name": "Resultas infectado con una enfermedad peligrosa, a elección del narrador, típicamente fiebres tifoideas, malaria o paludismo, cólera, brucelosis (conocidas como fiebres de Marvalar), tuberculosis, meningitis, lepra, viruela, sarampión, peste, hepatitis, sífilis o cualquier otra enfermedad, mágica o natural, que el narrador tenga a bien inventar.",
+   "text": "Resultas infectado con una enfermedad peligrosa, a elección del narrador, típicamente fiebres tifoideas, malaria o paludismo, cólera, brucelosis (conocidas como fiebres de Marvalar), tuberculosis, meningitis, lepra, viruela, sarampión, peste, hepatitis, sífilis o cualquier otra enfermedad, mágica o natural, que el narrador tenga a bien inventar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!IjUJRx3yrwYugQNC.ll8oQcQ8KmsqVS1I"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!IjUJRx3yrwYugQNC"
+}

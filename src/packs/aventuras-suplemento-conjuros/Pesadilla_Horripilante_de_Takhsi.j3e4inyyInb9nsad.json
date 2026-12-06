@@ -1,0 +1,34 @@
+{
+ "_id": "j3e4inyyInb9nsad",
+ "name": "Pesadilla Horripilante de Takhsi",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una víctima designada por el conjurador sufrirá durante su sueño horribles pesadillas que lo conminarán finalmente a despertar y continuar la noche en un estado de duermeve la inquieto que no le dejará descansar adecuadamente, por lo que tampoco podrá regenerar puntos de golpe o recupe rar conjuros en el caso de los usuarios de la magia. Además, como no habrá descansado, perderá 1 punto de cada carac terística y también todas las tiradas de iniciativa que realice.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "1 hora/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!j3e4inyyInb9nsad"
+}

@@ -1,0 +1,463 @@
+{
+ "_id": "3eBzg5Di1AXLI4Ea",
+ "name": "Sonidos",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Deberemos lanzar 1d20 para determinar qué tipo de sonido escuchan los aventureros, o bien el narrador escogerá aquel que considere conveniente: (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "aoqjgEke0fNQsGZA",
+   "type": "text",
+   "name": "El ulular del viento en el corredor.",
+   "text": "El ulular del viento en el corredor.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.aoqjgEke0fNQsGZA"
+  },
+  {
+   "_id": "U6pZTVSjafijS5CH",
+   "type": "text",
+   "name": "Un gemido entrecortado y lejano.",
+   "text": "Un gemido entrecortado y lejano.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.U6pZTVSjafijS5CH"
+  },
+  {
+   "_id": "g9cTMbJSFmJBeiNl",
+   "type": "text",
+   "name": "El llanto de una mujer, o bien el lloriqueo desconsolado de un infante.",
+   "text": "El llanto de una mujer, o bien el lloriqueo desconsolado de un infante.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.g9cTMbJSFmJBeiNl"
+  },
+  {
+   "_id": "NBdbm2bUAtbtos1L",
+   "type": "text",
+   "name": "Lucha de batalla, el sonoro entrechocar del metal y la madera, acompañado de gritos y lamentos.",
+   "text": "Lucha de batalla, el sonoro entrechocar del metal y la madera, acompañado de gritos y lamentos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.NBdbm2bUAtbtos1L"
+  },
+  {
+   "_id": "guKW8If122eNrhSK",
+   "type": "text",
+   "name": "Unos pies que se arrastran pesadamente, golpeando de manera acompasada la piedra.",
+   "text": "Unos pies que se arrastran pesadamente, golpeando de manera acompasada la piedra.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.guKW8If122eNrhSK"
+  },
+  {
+   "_id": "5DhHvM84lCIkpzFf",
+   "type": "text",
+   "name": "Algo o alguien rascando la pared metódicamente, como si el sonido procediera del otro lado del muro, o tal vez arriba o abajo.",
+   "text": "Algo o alguien rascando la pared metódicamente, como si el sonido procediera del otro lado del muro, o tal vez arriba o abajo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.5DhHvM84lCIkpzFf"
+  },
+  {
+   "_id": "agf7wMthVjFX7lcN",
+   "type": "text",
+   "name": "El característico sonido del agua filtrándose por algún lugar, escuchándose muy nítidamente el goteo constante.",
+   "text": "El característico sonido del agua filtrándose por algún lugar, escuchándose muy nítidamente el goteo constante.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.agf7wMthVjFX7lcN"
+  },
+  {
+   "_id": "3loo2mzfShcKDR9x",
+   "type": "text",
+   "name": "Una salmodia lúgubre, como un canto fúnebre, que brota por entre las rendijas de la piedra arrastrado suavemente por la corriente de aire subterránea.",
+   "text": "Una salmodia lúgubre, como un canto fúnebre, que brota por entre las rendijas de la piedra arrastrado suavemente por la corriente de aire subterránea.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.3loo2mzfShcKDR9x"
+  },
+  {
+   "_id": "g6mFMjDfNxst7A1N",
+   "type": "text",
+   "name": "Un silbido agudo y desagradable que proviene de la lejanía.",
+   "text": "Un silbido agudo y desagradable que proviene de la lejanía.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.g6mFMjDfNxst7A1N"
+  },
+  {
+   "_id": "wvPH42UzckLxRzTH",
+   "type": "text",
+   "name": "Un cuchicheo apenas audible, amortiguado por las estructuras circundantes, como si dos personajes parlotearan entre sí en algún lugar próximo.",
+   "text": "Un cuchicheo apenas audible, amortiguado por las estructuras circundantes, como si dos personajes parlotearan entre sí en algún lugar próximo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.wvPH42UzckLxRzTH"
+  },
+  {
+   "_id": "mzqp1tfFN3Pty5ma",
+   "type": "text",
+   "name": "El tañido de una campana o artefacto similar que proviene de muy abajo, tal vez de un nivel inferior.",
+   "text": "El tañido de una campana o artefacto similar que proviene de muy abajo, tal vez de un nivel inferior.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.mzqp1tfFN3Pty5ma"
+  },
+  {
+   "_id": "4hz0BdNRlO35GfSd",
+   "type": "text",
+   "name": "Se puede escuchar muy nítidamente el metálico golpeo de un martillo contra el yunque, o tal vez sea producido por otra cosa de sonido similar, quién sabe.",
+   "text": "Se puede escuchar muy nítidamente el metálico golpeo de un martillo contra el yunque, o tal vez sea producido por otra cosa de sonido similar, quién sabe.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.4hz0BdNRlO35GfSd"
+  },
+  {
+   "_id": "EfoaqthZotyvZDMY",
+   "type": "text",
+   "name": "En la oscuridad, frente a vosotros, atruena el gruñido de una bestia terrible.",
+   "text": "En la oscuridad, frente a vosotros, atruena el gruñido de una bestia terrible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.EfoaqthZotyvZDMY"
+  },
+  {
+   "_id": "v2QiTManadX2McEJ",
+   "type": "text",
+   "name": "Se escucha el estrépito de docenas de criaturas que marchan apelotonadas machacando con sus botas el suelo, tal vez por encima de vosotros, en otro nivel.",
+   "text": "Se escucha el estrépito de docenas de criaturas que marchan apelotonadas machacando con sus botas el suelo, tal vez por encima de vosotros, en otro nivel.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.v2QiTManadX2McEJ"
+  },
+  {
+   "_id": "ezBZFAU281j5dBLN",
+   "type": "text",
+   "name": "La barahúnda de cientos de alas batir, tal vez murciélagos en la oscuridad, u otras criaturas aladas aún más insidiosas.",
+   "text": "La barahúnda de cientos de alas batir, tal vez murciélagos en la oscuridad, u otras criaturas aladas aún más insidiosas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.ezBZFAU281j5dBLN"
+  },
+  {
+   "_id": "gTuzwKgpZq4FGpJG",
+   "type": "text",
+   "name": "De repente llega hasta vosotros una batahola tremenda, el ruido estremecedor de cadenas entrechocando.",
+   "text": "De repente llega hasta vosotros una batahola tremenda, el ruido estremecedor de cadenas entrechocando.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.gTuzwKgpZq4FGpJG"
+  },
+  {
+   "_id": "BbAMGSL0lNzL98Ib",
+   "type": "text",
+   "name": "Los muros cercanos, incluso techo y suelo, vibran sincronizados al estruendo que provoca una suerte de mecanismo que debe haberse puesto en funcionamiento en algún rincón aledaño.",
+   "text": "Los muros cercanos, incluso techo y suelo, vibran sincronizados al estruendo que provoca una suerte de mecanismo que debe haberse puesto en funcionamiento en algún rincón aledaño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.BbAMGSL0lNzL98Ib"
+  },
+  {
+   "_id": "t3HZLY4K9MX7wyP2",
+   "type": "text",
+   "name": "Una carcajada malévola resuena con alborozo, inundando los corredores y pasadizos alrededor.",
+   "text": "Una carcajada malévola resuena con alborozo, inundando los corredores y pasadizos alrededor.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.t3HZLY4K9MX7wyP2"
+  },
+  {
+   "_id": "Fqy3E9LLSXDbQsdp",
+   "type": "text",
+   "name": "Se escucha un gorgoteo plácido y quedo, como si algo húmedo, sibilante, gomoso y espumoso avanzara reptando por el suelo.",
+   "text": "Se escucha un gorgoteo plácido y quedo, como si algo húmedo, sibilante, gomoso y espumoso avanzara reptando por el suelo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.Fqy3E9LLSXDbQsdp"
+  },
+  {
+   "_id": "AN2PUlLJEBEFLpJb",
+   "type": "text",
+   "name": "Algo grande avanza por los pasadizos, tal vez demasiado grande, pues su piel correosa rasga y raspa la roca produciendo un chirrido desagradable.",
+   "text": "Algo grande avanza por los pasadizos, tal vez demasiado grande, pues su piel correosa rasga y raspa la roca produciendo un chirrido desagradable.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!3eBzg5Di1AXLI4Ea.AN2PUlLJEBEFLpJb"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!3eBzg5Di1AXLI4Ea"
+}

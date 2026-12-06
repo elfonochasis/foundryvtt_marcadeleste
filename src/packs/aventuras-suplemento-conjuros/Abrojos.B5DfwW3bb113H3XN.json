@@ -1,0 +1,34 @@
+{
+ "_id": "B5DfwW3bb113H3XN",
+ "name": "Abrojos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este encantamiento permite al clérigo sembrar una zona de te rreno con abrojos (un abrojo es un objeto generalmente fabrica do en hierro formado por cuatro o más púas ahusadas, dispues tas en tetraedro, de tal manera que una de sus afiladas puntas siempre queda dirigida hacia arriba, mientras las restantes con forman la base sobre la que se asienta este sencillo pero efectivo artefacto de guerra). El conjuro esparce cientos de estos objetos sobre el terreno, lo que supone una grave amenaza para todo aquel que transite por la zona afectada, especialmente las montu ras (caballos, camellos, burros, etc.), así como personas a pie. Los jinetes que penetren al trote o al galope en un área afectada por el hechizo tienen un 65% de posibilidades de que su montura pise uno de estos abrojos, causando al caballo 1d6 puntos de daño, y tendrán un 45% de posibilidades de que el animal caiga al suelo. Si esto ocurre, la caída causará al animal 1d6 puntos de daño adicionales y además su jinete caerá al suelo a su vez, pudiendo sufrir daño a discreción del Narrador. Los individuos a pie o a caballo que penetren en la zona sembrada con abrojos sin ser conscientes del peligro, tendrán un 35% de posibilidades de pisar uno de los abrojos, sufriendo 1d6 puntos de daño.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "20 metros cuadrados/nivel",
+  "duration": "1 turno/nivel",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "1d6",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!B5DfwW3bb113H3XN"
+}

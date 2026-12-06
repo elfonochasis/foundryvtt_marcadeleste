@@ -1,0 +1,107 @@
+{
+ "_id": "CGtxMmNKPBAejJal",
+ "name": "Saboath",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 11,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 50,
+   "max": 50
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros, 12 metros nadando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 2700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los saboath son un tipo especial de gólem creado por los aboleth. Son criaturas hechas de agua, y es muy difícil distinguirlos a simple vista de los elementales de agua. Para su construcción se emplea la mucosidad que generan los aboleth para poder respirar, y se les anima atando un espíritu del plano elemental del agua a su forma física. Siempre se les encuentra en el agua o en tierra a no más de 18 metros de una formación acuosa. Atacan golpeando con unos pseudópodos que forman desde su cuerpo acuoso. El gólem engulle a su objetivo si supera en 4 puntos la dificultad para impactar o si obtiene un 20 natural en el dado. La víctima engullida sufre de manera automática 2d10 puntos de daño por ahogamiento menos 1 punto de daño por cada dos puntos de Constitución que tenga por encima de 12 (daño mínimo 2). Un objetivo protegido por un conjuro de respirar bajo el agua no sufre este daño, aunque seguirá dentro del cuerpo del saboath. Las criaturas engullidas pueden ser objetivos de los ataques cuerpo a cuerpo del monstruo, aunque lo más habitual es que ataque a otros objetivos. Puede engullir hasta cuatro criaturas de tamaño medio. Una vez por turno puede crear un efecto de muro de hielo, habitualmente en el aire, de forma que caiga sobre los enemigos infligiendo 3d10 puntos de daño a cada uno. Como el resto de los gólems, son inmunes a la magia con la excepción de los conjuros que generen efectos de fuego, contra los que realizan sus tiradas de salvación con un penalizador de -2. También comparte con el resto de los gólems su dependencia de las órdenes de su amo. Si se le ataca, devolverá el ataque. Es capaz de hacer tácticas en combate y normalmente empleará su muro de hielo en el primer asalto antes de lanzarse al cuerpo a cuerpo. Saga Las sagas son criaturas mágicas que se dedican a extender el caos y la destrucción, a través de su magia y matando a todo ser que encuentran. Su aspecto es el de humanas viejas y retorcidas, con un pelo largo y sucio, y los rostros marchitos. Su piel manchada está cubierta de pústulas y verrugas, sus bocas llenas de dientes ennegrecidos y un aliento pestilente. A pesar de su condición, poseen una fuerza sobrehumana y pueden aplastar fácilmente a criaturas menores, como los goblins, con una mano. De forma similar, a pesar de sus cuerpos decrépitos, corren rápidamente, superando con facilidad obstáculos tales como troncos o rocas. De sus dedos largos y huesudos surgen garras férreas. Emplean estas garras para desgarrar a sus oponentes en combate. Su indumentaria es muy parecida a la de una campesina, pero habitualmente está más rasgada y sucia. Todas las sagas poseen una resistencia natural a la magia: 20% annis, 35% cetrina, 50% marina, 65% nocturna. Las capacidades combativas de cada saga varían con cada tipo (ver los detalles más abajo), pero todas ellas poseen los siguientes rasgos: Una fuerza descomunal, resistencia a la magia y la aptitud mágica de cambiar de forma. Estas criaturas usan esta habilidad para atraer a sus víctimas, adoptando la apariencia de jóvenes humanas o semihumanas hermosas, ancianas desvalidas o, de forma ocasional, orcos y goblins. La saga revela su verdadero aspecto y ataca cuando un adversario débil se le acerca. Contra oponentes bien armados o protegidos, mantienen su disfraz y esperan pacientemente al momento adecuado para atacar, cuando sean más vulnerables. Este engaño puede incluir persuasión verbal, llevar a la víctima hacia una trampa, etc. El punto débil de las sagas es su arrogancia. Tienen un notable desdeño por las habilidades mentales de humanos y semihumanos, y un personaje avispado podría percatarse de su engaño a través de una conversación. Usualmente viven solas o en grupos de tres. Siempre eligen lugares apartados del mundo civilizado. En ocasiones coexisten con ogros o gigantes malignos. Los primeros actúan como sus sirvientes o guardias, los gigantes sin embargo son tratados con respeto (por razones obvias) y cooperan con ellas para llevar a cabo actos de gran maldad contra el mundo exterior. Aunque individualmente son poderosas, las sagas lo son mucho más cuando forman un aquelarre. El aquelarre está compuesto por tres de estas criaturas, de cualquier combinación. Adquieren poderes especiales que por sí mismas no tienen, estos incluyen lanzar poderosas maldiciones, polimorfar, controlar el clima, animar a los muertos (en esqueletos o zombis), escudriñar a sus objetivos, enviar temibles sueños (es decir, penetrar en el plano onírico y alterar los sueños de sus víctimas), predecir el futuro o aprisionar a sus contrincantes en jaulas de fuerza. El aquelarre nunca lanza estos conjuros en combate, sino que los emplean para llevar a cabo sus planes. Existe un 80% de probabilidades de que el aquelarre esté protegido por una mezcla de 1d8 ogros y 1d4 gigantes malignos. Uno o dos de estos ogros son polimorfados y enviados al mundo exterior para recabar información. Se equipa a los esbirros con un artefacto conocido con el nombre de ojo de saga, que permite al aquelarre ver a través de él por un vínculo mágico. Su forma real es la de un ojo arrancado, pero para un observador normal parece una gema de poco valor. Se suelen colocar en medallones o colgantes. Destruir el ojo de saga causa 1d10 puntos de daño a las 3 sagas del aquelarre, y una de ellas queda ciega durante 24 horas. Las sagas tienen un apetito voraz y son capaces de devorar criaturas de tamaño humano en tan solo 10 asaltos. Prefieren la carne humana, pero se conforman con la de orco o semihumano cuando no hay otra opción. Esta destrucción sin sentido les ha granjeado poderosos enemigos. Aparte de la humanidad, tanto gigantes buenos como dragones benignos las cazan, matándolas siempre que les es posible. Ellas se reproducen rápidamente, utilizando su capacidad de cambio de forma para seducir a los hombres y siempre tienen hijas.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 11; MV 6 metros, 12 metros nadando; ATQ 1 golpetazo (2d10); TS G6; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "xbpRxrI7N7clcmoS",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!CGtxMmNKPBAejJal.xbpRxrI7N7clcmoS"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Saboath",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!CGtxMmNKPBAejJal"
+}

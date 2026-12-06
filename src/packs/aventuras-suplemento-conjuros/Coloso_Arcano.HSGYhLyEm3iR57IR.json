@@ -1,0 +1,34 @@
+{
+ "_id": "HSGYhLyEm3iR57IR",
+ "name": "Coloso Arcano",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante este encantamiento el lanzador podrá convocar dentro del alcance del conjuro un coloso de aspecto metáli co líquido de unos 30 metros de altura con la apariencia de un humanoide sin rasgos reconocibles excepto una boca, por la que podrá proferir en un volumen brutal y con un tono de voz ronco y profundo aquellas frases que pueda idear el conjurador. Mientras el coloso esté activo, todos los conjuros lanzados contra el hechicero serán absorbidos por el metal líquido arcano del coloso. Este titán mágico podrá combatir con sus puños hasta un alcance de 20 metros, pudiendo reali zar dos ataques por asalto con un bonificador +4 que causa rán 8d8 puntos de daño. El coloso puede atrapar en su puño a un antagonista del tamaño adecuado, provocando además 4d12 puntos de daño por aplastamiento.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 9,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "8d8",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HSGYhLyEm3iR57IR"
+}

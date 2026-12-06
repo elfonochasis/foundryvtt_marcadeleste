@@ -1,0 +1,144 @@
+{
+ "_id": "MPCS0P1ZS9ozT8U1",
+ "name": "Dracoescorpión",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 43,
+   "max": 43
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "Sus placas quitinosas, extremadamente duras y resistentes al fuego, pueden ser empleadas para confeccionar armaduras.",
+  "alignment": "Neutral",
+  "xp": 700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los dracoescorpiones son una suerte de amalgama extraña entre los dracos comunes voladores y los escorpiones gigantes de Visirtán. Son criaturas temibles, pues sus aguijones están ahítos de uno de los más poderosos y letales venenos de todo Valion. Una picadura de estas monstruosidades equivale a una pronta y dolorosa muerte, si se falla la preceptiva tirada de salvación contra veneno. La toxina actúa muy rápidamente, paralizando a la víctima de inmediato para después morir sin remisión en 1d4 asaltos. Por si fuera poco, estás criaturas son especialmente resistentes al fuego, pues están habituadas a morar en desiertos muy calurosos y áridos, típicamente en Neferu y Visirtán. Además, su sangre es ácida, así que cualquier herida que se les provoque abierta tiene un 45% de posibilidades de alcanzar a aquel que la haya causado, dañando al mismo con 1d6+3 puntos de daño por ácido.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 2 (armadura quitinosa); DG 6 (43 pg); MV 9 metros; ATQ 2 pinzas, aguijón (2d6 pinzas / 1d8 + 2 (veneno)); TS Guerrero nivel 6; ML 10.</p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "a6zAJsKFMJpmaU1y",
+   "name": "Pinzas",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Pinzas</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!MPCS0P1ZS9ozT8U1.a6zAJsKFMJpmaU1y"
+  },
+  {
+   "_id": "dVRjYIgcJgVNgai6",
+   "name": "Veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!MPCS0P1ZS9ozT8U1.dVRjYIgcJgVNgai6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dracoescorpión",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!MPCS0P1ZS9ozT8U1"
+}

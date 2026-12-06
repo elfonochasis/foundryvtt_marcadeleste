@@ -1,0 +1,107 @@
+{
+ "_id": "8cVeXCxOVF2Ps0bS",
+ "name": "Perro del Inframundo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 30,
+  "movementText": "30 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Caótico  – 1.200 Penumbra, dios de la oscuridad y la maldad, señor del Inframundo, creó estos mastines terribles en las mazmorras de Espectra, su fortaleza negra. Son como lobos demoníacos, capaces de escupir fuego sobre sus enemigos. Su aliento de fuego, con un alcance de 15 metros, causa 1d6 puntos de daño por cada dado de golpe que atesore la bestia, hasta un máximo de 7. Pueden utilizar este ataque de dos a tres veces al día. Una tirada de salvación contra arma de aliento efectiva reducirá el daño a la mitad. Los perros de Penumbra, como también son conocidos, pueden detectar a seres invisibles con un 75% de posibilidades en una tirada de 1d100 porcentual.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 3 a 7; MV 30 metros; ATQ 1 mordisco o aliento de fuego (1d6 para el mordisco.); TS G3 a G7; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "VfGc5IxNaoW1BmRa",
+   "name": "Para el mordisco.",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Para el mordisco.</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8cVeXCxOVF2Ps0bS.VfGc5IxNaoW1BmRa"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Perro del Inframundo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!8cVeXCxOVF2Ps0bS"
+}

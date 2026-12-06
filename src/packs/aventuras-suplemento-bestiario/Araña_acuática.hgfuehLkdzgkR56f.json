@@ -1,0 +1,107 @@
+{
+ "_id": "hgfuehLkdzgkR56f",
+ "name": "Araña acuática",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 7,
+  "movementText": "7 metros en tierra/15 en el agua",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G8",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 1050,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Aunque la Suboscuridad no es prolífica en cuanto a superficies y remansos de agua, los pocos que hay no se libran de la presencia de arañas. Llamadas también “arañas buceadoras”, estas extrañas criaturas, del tamaño de un cocodrilo, tejen redes impermeables que les permiten crear bolsas de oxígeno y nidos bajo el agua. De manera natural pueden “aguantar la respiración” hasta treinta minutos. Sus patas son más gruesas que las de sus congéneres de tierra, estando las cuatro primeras bifurcadas y dotadas de una suave membrana que les permiten impulsarse con gran facilidad por medios acuosos. Su alimento es habitualmente terrestre, pues poseen unas mandíbulas muy fuertes que les facilitan sujetar a sus víctimas con firmeza. Cuando cazan, se colocan en la orilla del agua en la que viven y esperan a que su presa se acerque a beber, aprovechando la baja temperatura del agua para enmascarar la suya propia. En cuanto la presa está cerca, la araña salta del agua e intenta matarla con sus mandíbulas. Si no consigue eliminarla de un bocado, intenta mantener la presa para arrastrar su comida y ahogarla. En términos de juego, cuando una araña acuática ataque, si logra aplicar algún daño, su presa deberá tener éxito en una tirada de FUE -2. Si falla, la araña acuática lo tendrá apresado y lo encaminará hacia el agua con intención de sumergirlo y asfixiarlo. Azer</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 8; MV 7 metros en tierra/15 en el agua; ATQ 2 (2d8+2); TS G8; ML 8.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "xSbKitWYiVT0AV0i",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d8+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hgfuehLkdzgkR56f.xSbKitWYiVT0AV0i"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Araña acuática",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!hgfuehLkdzgkR56f"
+}

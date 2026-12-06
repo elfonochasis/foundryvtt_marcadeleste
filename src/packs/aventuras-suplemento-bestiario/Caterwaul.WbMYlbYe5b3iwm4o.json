@@ -1,0 +1,144 @@
+{
+ "_id": "WbMYlbYe5b3iwm4o",
+ "name": "Caterwaul",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 20,
+   "max": 20
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros o 24 metros (ver descripción)",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "",
+  "xp": 200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: Ver descripción Alineamiento: Neutral  Los Caterwaul son implacables depredadores felinos de pelaje corto color azul oscuro, ojos amarillentos y larga cola prensil. La cara tiene una apariencia casi élfica, con orejas puntiagudas y ojos almendrados. El Caterwaul es una criatura eminentemente solitaria, abandonando a sus progenitores tras tan solo tres meses después de su nacimiento. Su esperanza de vida suele rondar los 5 años. Durante su vida se apareará un máximo de 3 veces. Se les puede encontrar en montañas bajas, especialmente aquellas con una espesa vegetación. Como la mayoría de los felinos, el Caterwaul odia el agua, aunque puede nadar si es necesario. Su dieta se compone exclusivamente de carne, habitualmente de grandes roedores, pero presas más grandes no son infrecuentes. Después de matar algo, el Caterwaul se dará un atracón y no volverá a cazar hasta que transcurran diez días. Sin embargo, defenderá su territorio constantemente contra posibles intrusos. Este monstruo no es carroñero, y no terminará sus propias presas si tienen más de un día desde su muerte. Su método favorito de ataque consiste en esconderse en un árbol o entre las rocas cercanas un sendero y saltar sobre sus víctimas, persiguiéndolas solo si consideran que pueden cazar a su víctima con facilidad. Los Caterwaul son capaces de moverse a gran velocidad sobre sus patas traseras (18 metros), o pasar a cuatro patas para alcanzar una velocidad aún mayor (24 metros). Su método de ataque incluye dos garrazos y un mordisco. Además, si impacta con una tirada natural de 18 o más con ambas garras, puede desgarrar dos veces con sus patas traseras causando 1d6 puntos de daño con cada una. Una vez por turno, este ser puede lanzar un chillido agudo además de realizar sus ataques cuerpo a cuerpo. Este chillido inflige 1d8 puntos de daño a todas las criaturas en un radio de 18 metros salvo si estas superan una tirada de salvación contra arma de aliento, en cuyo caso no sufren daño alguno. Estas criaturas suelen utilizar este ataque en el primer asalto de combate. Además, una vez por turno, el Caterwaul puede generar un efecto de acelerar, ganando un bonificador de 4 a su CA y doblando sus ataques y tasa de movimiento; en el asalto en que se genera este efecto no puede usar sus ataques ni el chillido. La aceleración dura 7 asaltos. Diferentes especímenes pueden mostrar diferentes grados de agilidad. Si se desea representar esto en el juego, tira en la tabla que encontrarás en la página anterior y aplica sus efectos mientras el caterwaul está acelerado. El caterwaul puede trepar por prácticamente cualquier superficie (95% en escalar muros), moverse en silencio (85%), y esconderse en las sombras (75%). Durante su vida no se alejará más de 13 kilómetros de su guarida. Esta tendrá un olor penetrante, dado que el caterwaul la habrá marcado para mantener alejadas a otras criaturas. La cola prensil no le sirve de mucho en combate, pero la criatura la utiliza para transportar la comida, sirviéndole también a modo de mano para apartar las ramas y los arbustos que le bloqueen la línea de visión mientras está acechando. Como la mayoría de los gatos, su cola es también un elegante indicador de las emociones de la criatura. Los caterwaul no tienen enemigos naturales y solo cazan para alimentarse, luchando para defender su territorio. Sus garras pueden ser utilizadas en la creación de espadas afiladas mágicamente. Su pelaje es muy apreciado por su color poco habitual, pero ha de ser tratado con cuidado para eliminar el olor del caterwaul. Corresponde al Narrador decidir cuánto dinero se puede obtener por estas partes del animal dependiendo de la región y la demanda. Grado de Aceleración Resultado en d100 Bonificador a la CA* Ataques adicionales por asalto** 01-42 0 (CA 6) +1 43-73 -1 (CA 5) +1 74-92 -2 (CA 4) +2 93-100 Tira de nuevo en la tabla siguiente 01-40 -3 (CA 3) +2 41-67 -4 (CA 2) +3 68-85 -5 (CA 1) +3 86-96 -6 (CA 0) +4 97-100 -7 (CA -1) +4 * Este bonificador se aplica también a las tiradas de salvación que impliquen esquiva como por ejemplo una bola de fuego o un rayo eléctrico. ** Siempre deberá haber más ataques de garra que de mordisco</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6 (ver descripción); DG 4 + 2; MV 18 metros o 24 metros (ver descripción); ATQ 1 mordisco / 2 garras (1d8 / 1d4 cada garra); TS H4; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "78eXm6GIM8XHoc2g",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!WbMYlbYe5b3iwm4o.78eXm6GIM8XHoc2g"
+  },
+  {
+   "_id": "5KcE0HC7ahUOS0Jl",
+   "name": "Cada garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!WbMYlbYe5b3iwm4o.5KcE0HC7ahUOS0Jl"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Caterwaul",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!WbMYlbYe5b3iwm4o"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "pXCopwUx9LxkimD0",
+ "name": "Tortura",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este hechizo provoca en el objetivo un intenso dolor que le impide llevar a cabo sus acciones. Deberá tener éxito en una tirada de salvación contra parálisis en cada asalto o sufrir sus consecuencias: • Su movimiento se verá reducido a la mitad; • Penalizador de -1 en todas las tiradas de ataque y daño, • 75% de posibilidades de fallar el lanzamiento de hechizos. Por desgracia para el afectado, no hay forma de librarse del conjuro por completo. Solo se pueden paliar sus efectos teniendo éxito en las tiradas de salvación de cada asalto.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "Objetivo a 40 metros o menos",
+  "duration": "1 asalto/2 niveles hasta un máximo de 5",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pXCopwUx9LxkimD0"
+}

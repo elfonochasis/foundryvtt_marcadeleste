@@ -1,0 +1,34 @@
+{
+ "_id": "ID9QkbV0YfJ9fC2a",
+ "name": "Golpe Viperino",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjuro transforma uno de los brazos del druida en una víbora, capaz de atacar a sus oponentes con su ataque de mordisco e inocular un potente veneno. La víbora ataca con las características propias del druida e inflige 1d4 puntos de daño más 1d6 de daño por veneno. La víctima tendrá que hacer una tirada de salvación contra venenos para no perder 1d6 puntos de Constitución temporales, con la consiguiente pérdida añadida de los puntos de golpe asociados.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ID9QkbV0YfJ9fC2a"
+}

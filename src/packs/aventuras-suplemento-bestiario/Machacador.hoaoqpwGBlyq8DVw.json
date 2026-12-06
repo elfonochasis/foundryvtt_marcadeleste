@@ -1,0 +1,107 @@
+{
+ "_id": "hoaoqpwGBlyq8DVw",
+ "name": "Machacador",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros, 12 metros nadando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 1200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Este pez con forma de gusano se mueve lentamente por los arrecifes de coral, machacándolo y devorándolo con sus poderosas mandíbulas (similares a las de una lamprea). Son muy territoriales, y si se sienten amenazados atacarán con ferocidad inusitada. Cuando se irritan, extienden una hilera de espinas venenosas en su lomo. Intentan golpear con ellas a aquellos que les amenace. Este ataque puede realizarse una vez por asalto. Aquel que resulte impactado recibe 2d6 puntos de daño y debe superar una tirada de salvación contra veneno o morirá. La carne del machacador es particularmente sabrosa, y se considera un manjar exótico en muchos puertos. La preparación del pescado para su consumo es un proceso delicado, ya que sus glándulas venenosas se extienden por todo su cuerpo. Si se come estando mal preparado, se sufren los efectos del veneno indicados anteriormente.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 8; MV 6 metros, 12 metros nadando; ATQ 1 mordisco (5d4); TS G4; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "bbF1LGdNgQjVliBj",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "5d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!hoaoqpwGBlyq8DVw.bbF1LGdNgQjVliBj"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Machacador",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!hoaoqpwGBlyq8DVw"
+}

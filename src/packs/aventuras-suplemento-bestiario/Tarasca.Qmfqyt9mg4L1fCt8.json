@@ -1,0 +1,292 @@
+{
+ "_id": "Qmfqyt9mg4L1fCt8",
+ "name": "Tarasca",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 70,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 315,
+   "max": 315
+  },
+  "ac": {
+   "value": -3,
+   "alt": "22"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 metros, 15 metros embestida",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G14",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 15500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>La legendaria tarasca, ya que afortunadamente solo hay conocimiento de la existencia de una, es el monstruo nativo del plano material más temido. La criatura es bípeda y escamosa, con dos cuernos en su cabeza, una cola enorme y un caparazón durísimo. Esta criatura es una máquina de matar y cuando está activa devora todo en kilómetros a la redonda, incluyendo animales y vegetación. Ataca como un monstruo de 28 dados de golpe, golpeando una CA de 0 con un -5. Su rutina de ataque incluye las dos garras delanteras, un barrido con la cola, un mordisco (que cercena miembros con una tirada natural de 18 o más) y cornadas. Una vez cada turno, la habitualmente lenta tarasca puede acelerar su paso con una tasa de movimiento de 15 metros, haciendo que los ataques de cornada causen doble daño y pisoteando todo bajo sus garras infligiendo 4d10 puntos de daño aplastante. La mera visión de este monstruo hace que las criaturas de menos de 3 dados de golpe queden paralizadas por el miedo (sin tirada de salvación) hasta que dejen de verla. Criaturas de 3 o más dados de golpe huyen presas del pánico, aunque aquellos de 7 o más dados de golpe que superen una tirada de salvación contra parálisis no se verán afectados (aunque la mayoría de las veces eligen echar a correr). El caparazón de la tarasca es excepcionalmente duro y reflectante. Rayos y descargas como conos de frío e incluso proyectiles mágicos son inútiles contra él. Su capacidad para reflectar es tal que en ocasiones estos ataques son devueltos al lanzador (1 en 1d6). También es inmune al calor y al fuego, y regenera los puntos de golpe perdidos a razón de 1 punto por asalto. Solo las armas mágicas tienen alguna posibilidad de provocar daño. Por fortuna, la tarasca solo está activa durante cortos períodos de tiempo. Habitualmente el monstruo aparece para alimentarse durante una semana o dos, saqueando todo lo que encuentra a su paso en kilómetros y kilómetros. Tras hartarse busca una guarida subterránea y duerme durante 5d4 años antes de despertar de nuevo. Una vez cada década, el monstruo está particularmente activo, y permanece despierto durante varios meses. Tras este período, su sueño dura 6d4 años (salvo que se le moleste). Derrotar a la tarasca parece una hazaña imposible. Solo si se la reduce a -30 puntos de golpe y se lanza un conjuro de deseo permanecerá muerta. Si no, incluso el más minúsculo pedazo de la criatura puede regenerar al monstruo completamente. Las leyendas dicen que se pueden obtener grandes tesoros del caparazón. La porción superior, si se trata con ácido y se calienta en una forja, dará como resultado la obtención de un gran número de gemas (10d10 diamantes de 1.000 monedas de oro cada uno). El vientre, mezclado con la sangre de la criatura y mitral, se dice produce un metal que puede ser forjado por un maestro herrero enano en 1d4 escudos +5. Se requieren 2 años para crear cada escudo, y no es probable que los enanos lo hagan gratis. Nota: Los puntos de experiencia que otorga esta criatura son orientativos. Para un desafío así lo más adecuado es que el Narrador establezca la recompensa de acuerdo a su criterio y los objetivos de la campaña.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -3; DG 70; MV 9 metros, 15 metros embestida; ATQ 2 garras / 1 coletazo / 1 mordisco / 2 cuernos (1d12 / 1d12 / 2d12 / 5d10 / 1d10 / 1d10); TS G14; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "0jT24Wghd8SmnHvG",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Qmfqyt9mg4L1fCt8.0jT24Wghd8SmnHvG"
+  },
+  {
+   "_id": "jL6aZPdFveOVg7XV",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Qmfqyt9mg4L1fCt8.jL6aZPdFveOVg7XV"
+  },
+  {
+   "_id": "1mWQxJmmHFU9OaPk",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d12",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Qmfqyt9mg4L1fCt8.1mWQxJmmHFU9OaPk"
+  },
+  {
+   "_id": "A03nW6oD1QX712J2",
+   "name": "Ataque 4",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 4</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "5d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Qmfqyt9mg4L1fCt8.A03nW6oD1QX712J2"
+  },
+  {
+   "_id": "4B1rgv6eI6DunAb5",
+   "name": "Ataque 5",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 5</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 500000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Qmfqyt9mg4L1fCt8.4B1rgv6eI6DunAb5"
+  },
+  {
+   "_id": "tRBsxeaOGxtO5THc",
+   "name": "Ataque 6",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 6</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 600000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Qmfqyt9mg4L1fCt8.tRBsxeaOGxtO5THc"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Tarasca",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Qmfqyt9mg4L1fCt8"
+}

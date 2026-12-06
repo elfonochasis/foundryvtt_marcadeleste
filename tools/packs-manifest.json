@@ -56,6 +56,62 @@
   "system": "marca-del-este"
  },
  {
+  "name": "aventuras-suplemento-armaduras",
+  "label": "Suplemento: Armaduras",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-armaduras",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-armas",
+  "label": "Suplemento: Armas",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-armas",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-bestiario",
+  "label": "Suplemento: Bestiario",
+  "type": "Actor",
+  "path": "packs/aventuras-suplemento-bestiario",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-clases",
+  "label": "Suplemento: Clases",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-clases",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-conjuros",
+  "label": "Suplemento: Conjuros",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-conjuros",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-equipo",
+  "label": "Suplemento: Equipo",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-equipo",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-objetos-magicos",
+  "label": "Suplemento: Objetos mágicos",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-objetos-magicos",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-tablas",
+  "label": "Suplemento: Tablas aleatorias",
+  "type": "RollTable",
+  "path": "packs/aventuras-suplemento-tablas",
+  "system": "marca-del-este"
+ },
+ {
   "name": "aventuras-tablas",
   "label": "Tablas aleatorias",
   "type": "RollTable",

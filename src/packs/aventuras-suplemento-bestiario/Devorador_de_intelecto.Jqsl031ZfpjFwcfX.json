@@ -1,0 +1,107 @@
+{
+ "_id": "Jqsl031ZfpjFwcfX",
+ "name": "Devorador de intelecto",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "ninguno",
+  "alignment": "neutral",
+  "xp": 100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Estas criaturas poseen la forma y las dimensiones de un cerebro humanoide, excepto por el hecho de que están dotados de cuatro patas terminadas en garras que les permiten desplazarse y atacar. Su habilidad más destacable es devorar el cerebro de sus enemigos cuando estos están inermes y ocupar su lugar dentro del cráneo para manejar su cuerpo a voluntad. Estas retorcidas criaturas tuvieron un momento de gran auge en la Suboscuridad hace siglos, cuando su amenaza era poco conocida, logrando hacerse con el control de varios individuos de gran importancia para las civilizaciones más avanzadas del Reino Subterráneo. Para purgarlos, dichas civilizaciones formaron un grupo especial de psiónicos llamado la Orden del Cráneo Blanco, aunque, debido a sus actividades, pronto comenzó a llamárseles “los Trepanadores”. Estos, armados con poderes de adivinación, acabaron eliminando su amenaza. Ahora no son ni una sombra de lo que eran, pero los Devoradores no dejan de ser una seria amenaza para aquellos que se cruzan en su camino. En combate, el devorador de intelecto posee dos ataques especiales: • Destruir inteligencia: el devorador elige a un enemigo que se encuentre a tres metros o menos y lanza una onda psíquica contra él. El oponente deberá realizar una tirada de salvación de Sortilegios, varas y báculos. En caso de fallar, perderá 2d4 puntos de INT. Si este llega a cero, el personaje morirá. • Devorar cerebro: Este terrible ataque permite al devorador destruir el cerebro de su víctima, entrar en su cráneo y manejar su cuerpo a voluntad. Para llevar a cabo esta maniobra, el devorador debe acercarse a menos de medio metro de una criatura incapacitada. El devorador gasta su asalto completo en intentar destruir la mente de la víctima a través de sus capacidades psíquicas. Para evitarlo, el personaje atacado podrá realizar una tirada de salvación de INT, usando como número el valor habitual que suele tener en esta característica (es decir, sin modificar). Si falla, se considerará que el personaje ha muerto, ya que el devorador habrá conseguido hacerse con su mente y cuerpo. Dragón sombrío</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6; DG 3; MV 3 metros; ATQ 1 o Especial (1d6); TS G3; ML 12.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "nWf08VBGAXayEfpx",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Jqsl031ZfpjFwcfX.nWf08VBGAXayEfpx"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Devorador de intelecto",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Jqsl031ZfpjFwcfX"
+}

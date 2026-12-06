@@ -1,0 +1,107 @@
+{
+ "_id": "W2wgcfUu9UlC7qDk",
+ "name": "Noble",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": -8
+  },
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Cualquiera -560 Noble es un término general que define a cualquier miembro de una clase social aristocrática y adinerada. Sin embargo, no se aplica a la familia de un rey o reina (llamados Realeza). Aquellos que se encuentren viajando normalmente serán guerreros, portando una armadura de placas de buena calidad y un escudo. Cada guerrero noble va siempre acompañado de un escudero (sirviente guerrero de nivel 2), y puede llevar también hasta 12 sirvientes a elección del Narrador. Los guerreros nobles pueden estar escoltando a otros nobles no Organización de las caravanas Guerreros Mercaderes Carretas Nivel Nivel 2-3 Nivel 4-5 Animales adicionales 1-12 1-12 1-12 1-12 guerreros que viajan hacia algún dominio lejano. El Narrador puede crear títulos para los nobles de acuerdo a la ambientación.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 2; DG 3 - 8; MV 6 metros; ATQ 1 arma (Causado por arma); TS G3 - 8; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "FYtybvAypRfBUHGl",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1 arma</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1 arma"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!W2wgcfUu9UlC7qDk.FYtybvAypRfBUHGl"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Noble",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!W2wgcfUu9UlC7qDk"
+}

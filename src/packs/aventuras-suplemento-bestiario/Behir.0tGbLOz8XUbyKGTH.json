@@ -1,0 +1,181 @@
+{
+ "_id": "0tGbLOz8XUbyKGTH",
+ "name": "Behir",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/sea-serpent.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 12,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 54,
+   "max": 54
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros, 7 metros trepando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G12",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 2125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: Ver descripción Alineamiento: Caótico  Un behir es una criatura reptiliana con forma de serpiente y doce patas que le permiten desplazarse a una velocidad considerable tanto por tierra como trepando, pudiendo también plegar sus patas para desplazarse reptando, como si de una víbora se tratara. La cabeza tiene una forma similar a la de un cocodrilo y su coloración varía entre el azul y el morado, con bandas de marrón o gris, siendo el vientre azul claro. Hacen sus madrigueras en las cavernas de las colinas y sienten una especial animadversión por los dragones, por lo que nunca se les encontrará cohabitando un mismo territorio. Si un dragón entra en el territorio del behir, este hará lo imposible por echarlo, pero si no lo consigue acabará por buscar un nuevo hogar. Los behir nunca entran voluntariamente en el territorio de un dragón. La criatura ataca mordiendo con sus fauces y enroscando su cuerpo alrededor de su víctima para constreñirla. Si el ataque de constricción tiene éxito, la víctima sufrirá 6 ataques de garra en el siguiente asalto. El behir también puede descargar un relámpago de 6 metros de largo desde sus fauces una vez cada 10 asaltos, causando 24 puntos de daño, que pueden reducirse a la mitad si se supera una tirada de salvación contra aliento. Si obtiene un 20 en una tirada de ataque de mordisco, engullirá a su presa como lo hacen las serpientes. La criatura engullida pierde 1/6 de sus puntos de golpe cada asalto, hasta que muere en el sexto asalto. Se puede intentar escapar de las entrañas del behir atacándole con armas de filo, recibiendo una penalización de -4 y teniendo la criatura una CA 7. Cada asalto que la víctima permanezca dentro la debilita, sufriendo un penalizador acumulativo de -1 a sus tiradas de daño. El behir tarda 12 turnos en digerir el cuerpo, llegado ese punto la víctima se disuelve por completo y no puede ser resucitada. Los restos de un behir son muy útiles como componente para fabricar pergaminos, los cuernos pueden ser utilizados para obtener la tinta necesaria para inscribir un pergamino de rayo eléctrico, las garras pueden servir al mismo propósito en el caso de un clérigo, y la inscripción de un conjuro de neutralizar veneno y el corazón de behir son los ingredientes más comunes para elaborar la tinta de un pergamino de protección contra el veneno; el precio dependerá del criterio del Narrador y de la existencia de una demanda, generalmente por parte de magos y clérigos. Las escamas de la criaturas son muy valoradas por su dureza y color, y algunos herreros pueden llegar a pagar hasta 500 monedas de oro por ellas para crear una armadura de escamas azul increíblemente ornada. La tendencia del behir a tragarse enteras a sus presas puede hacer que en un 10% de las ocasiones se encuentren algunos objetos de valor en las entrañas del monstruo: 1d100 Tesoro 01-60 Gemas 61-90 Joyas variadas 91-100 Pequeño objeto mágico</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 12; MV 15 metros, 7 metros trepando; ATQ 1 mordisco / 1 constricción / 6 garras (2d4 / 1d4 + 1 / 1d6 cada garra); TS G12; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "mQpAtPECWklNeTZ5",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0tGbLOz8XUbyKGTH.mQpAtPECWklNeTZ5"
+  },
+  {
+   "_id": "gp6E81IvPZRkDO9s",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0tGbLOz8XUbyKGTH.gp6E81IvPZRkDO9s"
+  },
+  {
+   "_id": "eXzutchZolSK7hJu",
+   "name": "Cada garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!0tGbLOz8XUbyKGTH.eXzutchZolSK7hJu"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Behir",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!0tGbLOz8XUbyKGTH"
+}

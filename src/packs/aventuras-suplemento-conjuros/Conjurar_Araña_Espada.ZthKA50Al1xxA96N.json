@@ -1,0 +1,34 @@
+{
+ "_id": "ZthKA50Al1xxA96N",
+ "name": "Conjurar Araña Espada",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El conjurador invoca a una araña espada que seguirá todas sus órdenes, excepto aquellas que le produzcan daño o atenten contra sus instintos más primordiales de autoprotección, como “tírate a la lava” o “arráncate las patas”.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "Ocho horas o hasta la muerte de la criatura",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZthKA50Al1xxA96N"
+}

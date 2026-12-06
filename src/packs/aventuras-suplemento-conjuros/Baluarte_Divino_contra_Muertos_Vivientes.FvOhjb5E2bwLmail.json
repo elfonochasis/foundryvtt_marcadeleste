@@ -1,0 +1,34 @@
+{
+ "_id": "FvOhjb5E2bwLmail",
+ "name": "Baluarte Divino contra Muertos Vivientes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El sacerdote podrá invocar el poder de su patrón divino para que cree una barrera invisible en torno al clérigo que resulte infranqueable para todo tipo de criaturas no-muertas. El área recluida a salvo de los muertos vivientes poseerá las carac terísticas de un cubo de 1,5 metros de lado por nivel del lanzador, hasta un máximo de 20 metros. Toda criatura no-muerta que intente atravesar el área se verá sometida a un intento de expulsión automáti co como si el sacerdote que lo lanzó fuera de un nivel superior. Así pues, si el clérigo que estableció el baluarte es de nivel 10, la barre ra expulsará a criaturas como si se tratase de un clérigo de nivel 11.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 5,
+  "school": "",
+  "castingTime": "",
+  "range": "Especial",
+  "duration": "1 turno/1 asalto por nivel del lanzador",
+  "save": "",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FvOhjb5E2bwLmail"
+}

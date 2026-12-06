@@ -1,0 +1,34 @@
+{
+ "_id": "GWjQ1B5FdhzwOZey",
+ "name": "Chorro de Arena",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Por mediación de este poder, el druida puede proyectar un chorro de arena de su mano que surge con tal fuerza y de ma nera tan súbita que es capaz de derribar a un oponente. Todas las criaturas dentro del área de efecto reciben 1d4 puntos de daño por nivel del lanzador, hasta un máximo de 15d4. Este chorro de arena es capaz de enterrar a un individuo mediano o extinguir fuegos naturales.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 4,
+  "school": "",
+  "castingTime": "",
+  "range": "3 metros/1 metro por nivel del lanzador",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "divine",
+  "classes": "Druida",
+  "formula": "(min(@details.level, 15))d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GWjQ1B5FdhzwOZey"
+}

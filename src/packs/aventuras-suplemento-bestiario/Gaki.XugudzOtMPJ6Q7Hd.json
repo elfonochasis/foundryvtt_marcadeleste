@@ -1,0 +1,144 @@
+{
+ "_id": "XugudzOtMPJ6Q7Hd",
+ "name": "Gaki",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 14,
+   "max": 14
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Es bien sabido que aquellos que se obsesionan con sus riquezas materiales no son capaces de abandonarlas una vez fallecen, regresando de entre los muertos para recuperar e incluso aumentar los tesoros que poseyeron en vida. En Endo, a estos desdichados se les conoce como Gaki (espectros codiciosos). De lejos, un Gaki parece un ser humano desaliñado vestido con harapos, pero al acercarse todo rasgo de humanidad se disipa: sus ojos están hundidos en las cuencas, su piel reseca y rasgada parece un pergamino viejo y sus torpes movimientos son un insulto a la vida. Su objetivo es recuperar sus posesiones de manos de sus nuevos propietarios, cuya carne y sangre consume para saciar su hambre eterna. Pasado un tiempo, sus antiguas riquezas le parecerán pocas y querrá incrementar su tesoro y atacará a otras personas. Un Gaki puede usar el conjuro invisibilidad (conjuro de nivel 2) tres veces al día y puede regenerar 1 puntos de golpe por asalto. Al ser un muerto viviente, es inmune a Dormir y Hechizar persona.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Datos del manual:</b> Tesoro: 3.000 mo Alineamiento: Caótico</p><p><b>Ficha:</b> CA 6; DG 3; MV 12; ATQ 2 garras y 1 mordisco (1d4 por garra / 1d4); TS G3; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "MeV0k57ua65nrFyq",
+   "name": "Por garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Por garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XugudzOtMPJ6Q7Hd.MeV0k57ua65nrFyq"
+  },
+  {
+   "_id": "NmBphgY3jmB4ag9j",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!XugudzOtMPJ6Q7Hd.NmBphgY3jmB4ag9j"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gaki",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!XugudzOtMPJ6Q7Hd"
+}

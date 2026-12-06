@@ -1,0 +1,107 @@
+{
+ "_id": "eChQZIA19WR2jpf3",
+ "name": "Derro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 20,
+   "max": 20
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 7,
+  "movementText": "7 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "1.100",
+  "alignment": "caótico",
+  "xp": 175,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los derro son criaturas subterráneas con una complexión parecida a la de un enano, pero más delgados. Están dotados de una piel grisácea, aunque existen tonalidades verdosas, moradas y azules, y grandes ojos blancos con ausencia de iris y pupila. Poseen cabellos y barbas largos, también de color blanco, que suelen llevar desaseados y enmarañados. Son criaturas maliciosas, cobardes y crueles, especialmente con sus semejantes. Por tanto, no dudan en matar, robar, violar o cometer cualquier otro crimen atroz que se les ocurra a sus mentes podridas con tal de sentirse reconfortados y regodeados en su crapulencia. En combate, suelen formar grupos de batalla bien cohesionados y entrenados, pero, en cuanto sus adversarios demuestran tener verdaderas agallas o ser al menos igual de buenos que ellos, el valor de estos empieza a flaquear, pensando más en cómo escapar del combate que en ganarlo. Devorador de intelecto</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 4+2; MV 7 metros; ATQ 1 (1d6+2); TS G4; ML 7.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "mZDBMnNGNJhMNeRo",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+2",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!eChQZIA19WR2jpf3.mZDBMnNGNJhMNeRo"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Derro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!eChQZIA19WR2jpf3"
+}

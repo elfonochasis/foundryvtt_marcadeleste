@@ -1,0 +1,34 @@
+{
+ "_id": "edePEF5CMPLamh36",
+ "name": "Beso Letal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este conjuro es muy apreciado por aquellas sacerdotisas que gustan de acabar con sus amantes tras seducirlos. Tras formular la oración, los labios del creyente se cubren de una fina capa de veneno invisible. Este se inoculará a la primera criatura a la cual roce con los mismos durante, al menos, un asalto entero (entre seis y diez segundos). Pasado este, la víctima deberá tener éxito en una tirada de salvación contra veneno o muerte o caerá muerto en 1d8 asaltos. Además, este rezo también puede usarse para impregnar un arma de filo, simplemente besando o lamiendo la hoja, momento en que el tóxico pasará a la misma. Una vez que el arma alcance un objetivo válido para el veneno, este se inoculará en la criatura alcanzada (que tendrá derecho a la tirada de salvación) y la hoja pasará a considerarse descargada de su efecto.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "Cuatro horas o hasta que se descargue el hechizo",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!edePEF5CMPLamh36"
+}

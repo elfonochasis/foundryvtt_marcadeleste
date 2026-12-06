@@ -1,0 +1,107 @@
+{
+ "_id": "yY5b8IrQ6XW8u3sd",
+ "name": "Peritón",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros, 21 metros volando",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 175,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>En las zonas altas de montaña y colinas rocosas de la mayoría de lugares habita un monstruo de vista aguda conocido como peritón. Inteligente, paciente y malévolo, vigila y espera a sus presas para arrancarles el corazón. El peritón se parece a un águila gigante color verde oscuro, excepto que su cabeza es la de un ciervo negro o azul y sus ojos brillan con un tono anaranjado. Las plumas de la pechera de un macho son azul claro, mientras que las de las hembras son color castaño. Su rasgo más desconcertante es su sombra: la que proyectan es la de un humano adulto, no la suya. Su lenguaje es una colección de rugidos y graznidos, y habitualmente suena como si el peritón estuviera herido o furioso. Algunas criaturas con un olfato agudo aseguran que estos seres huelen a humano. Otros sin embargo se ven atenazados por un miedo irracional cuando captan su olor por primera vez. Este monstruo tiene solo un interés secundario en las presas como comida. Su interés principal con respecto a humanos y criaturas humanoides es el corazón, el cual devoran con sumo placer (y es necesario para la reproducción de la especie). Tras consumirlo, su sombra cambia a la de su forma real. Las hembras se vuelven fértiles durante 3d6 horas. Su precisión en combate es impresionante, y por ello recibe un bonificador de +2 a las tiradas de ataque. Ataca con su afilada cornamenta, ya que sus garras son demasiado débiles para el combate cuerpo a cuerpo. Cuando un peritón elige un objetivo, se enzarza en un duelo que habitualmente termina con la muerte de uno de los dos. Nunca cambiará de objetivo durante el combate, sin importar la situación táctica. En contadas ocasiones la criatura puede ser ahuyentada, pero continuará acechando a su presa, y volverá a atacarla en un momento posterior. Los peritones son inmunes a todas las armas que no posean al menos un bonificador mágico de +1. Algunos de estas criaturas eligen hacer picados contra su presa. Durante este ataque, el peritón asciende varios metros en el aire para después caer sobre su objetivo a gran velocidad, ataque que se ejecuta con un bonificador adicional de +2. Si tiene éxito, causa doble daño. Esta es una maniobra extrema que solo intentará si el combate le va mal, o si cree que tiene posibilidades de conseguir sorpresa total contra el enemigo. Otra táctica común es apresar a un objetivo de tamaño humano y alzar el vuelo. El peritón asciende tan rápidamente que la mayoría de objetivos no tiene tiempo para reaccionar hasta que están al menos a 30 metros sobre el suelo, y se enfrentan a una caída de 10d6 si escapan del agarre del monstruo. Los peritones anidan en cavernas en lo alto de las montañas o colinas. En ocasiones mantienen vivos a humanos y criaturas humanoides hasta que son necesarios para alimentarse o reproducirse. Los huevos de peritón se pueden vender por 10d12 monedas de oro cada uno.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 4; MV 12 metros, 21 metros volando; ATQ 1 mordisco (4d4); TS G4; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "R4eJxSVl5RaSLRcE",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "4d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!yY5b8IrQ6XW8u3sd.R4eJxSVl5RaSLRcE"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Peritón",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!yY5b8IrQ6XW8u3sd"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "ap5aSjqH0wu5YGHK",
+ "name": "Saco de huesos de Penumbra",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/knapsack.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A simple vista se trata de una mundana bolsa envejecida de terciopelo negro cubierta de parches de cuero encarnado ennegrecidos y runas de color ocre cosidas con hilo desteñido. En el interior se encuentra un montón de huesos pequeños redondeados y pulidos. Pero esta apariencia no debe llevar a engaño, porque el poder que irradia esta bolsa es muy considerable. De hecho, solo puede ser empleada por clérigos malignos, ya que permite usar los trozos de hueso de su interior para crear esqueletos. Tan solo hay que coger un puñado de huesecillos y dispersarlos por el terreno circundante, como si de sembrar grano en un campo de cultivo se tratase. Tras un par de asaltos, en cada lugar donde cayó uno de los huesos, ya sea tierra o solado, emergerá, como por ensalmo, un esqueleto dotado de un escudo redondo y una espada corta o lanza, que se pondrá a las órdenes del lanzador. Es posible convocar así hasta 12 esqueletos cada día, mientras duren los huesecillos del saco (cada bolsa tiene 2d12 piezas). (Tomo de magia (SP1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ap5aSjqH0wu5YGHK"
+}

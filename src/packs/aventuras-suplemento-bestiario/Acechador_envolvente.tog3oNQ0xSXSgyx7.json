@@ -1,0 +1,107 @@
+{
+ "_id": "tog3oNQ0xSXSgyx7",
+ "name": "Acechador envolvente",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 45,
+   "max": 45
+  },
+  "ac": {
+   "value": 6,
+   "alt": "13"
+  },
+  "ba": 6,
+  "attackBonus": 0,
+  "movement": 30,
+  "movementText": "30 metros volando",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "",
+  "xp": 1700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: A discreción del Narrador Alineamiento: Neutral  Estos horribles seres viven en grutas, cavernas y dungeons, desde donde acechan a sus presas, colgando del techo, esperando para dejarse caer sobre sus víctimas volando y envolverlas para ahogarlas y devorarlas. Estas criaturas son parecidas en su anatomía a enormes manta rayas que dispusieran de dientes en sus membranas, como si se tratasen de grandes sombrillas dentadas que pudieran cerrarse sobres sus incautas víctimas. Los acechadores sorprenden con 1-4 en 1d6, descendiendo con rapidez sobre su objetivo y causándole 1d6 puntos de daño. La criatura envuelta tardará 1d4+1 asaltos en morir asfixiada. Toda víctima en esta tesitura puede intentar liberarse de este abrazo mortal usando pequeñas armas cortantes o punzantes desde el interior de la bolsa del acechador, como dagas, cuchillos o espadas cortas. Al no tener espacio para maniobrar, es imposible emplear armas contundes o de mayor tamaño.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 6; DG 10; MV 30 metros volando; ATQ 1 (1d6); TS G10; ML 12.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "h9u2zGeHkWkaWU5V",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!tog3oNQ0xSXSgyx7.h9u2zGeHkWkaWU5V"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Acechador envolvente",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!tog3oNQ0xSXSgyx7"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "TI6DKJaCPLo0ewdC",
+ "name": "Proyectiles Horrendos",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/bolt-spell-cast.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El hechicero conjura en su mano una serie de esferas de oscuridad mágica sólida que pueden ser usadas como arma. Este sortilegio genera una esfera por nivel hasta un máximo de diez esferas que solo pueden ser lanzadas por el mago. Cada una de ellas causa 1d6+2 de daño, el cual se considera mágico. A efectos del combate, el mago se considera competente con esta arma y lanza las esferas con un bonificador de +2 en su tirada de ataque. La distancia máxima a la que pueden ser lanzadas es igual al doble de la INT del mago expresada en metros.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "Personal",
+  "duration": "Hasta que se usen todas las cargas",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d6+2",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!TI6DKJaCPLo0ewdC"
+}

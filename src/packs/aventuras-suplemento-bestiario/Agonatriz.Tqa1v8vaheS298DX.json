@@ -1,0 +1,181 @@
+{
+ "_id": "Tqa1v8vaheS298DX",
+ "name": "Agonatriz",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 90,
+   "max": 90
+  },
+  "ac": {
+   "value": -3,
+   "alt": "22"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 metros",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G20",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 25000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Resistencia mágica: 67%  Cuando Dregol opina que una sacerdotisa le ha servido especialmente bien y esta muere, la diosa la recompensa llevando su espíritu consigo al Palacio de las Sombras. Allí, Penumbra la convierte en una agonatriz, un poderoso demonio que la sirve como guardián del palacio, como confidente y como enlace entre ella y sus hijos. El aspecto habitual de una agonatriz es el de un humo espeso que posee la silueta de la sacerdotisa que fue en vida, acompañada de unos ojos rojos ardientes. El demonio goza de la misma inteligencia, personalidad y recuerdos que tuvo cuando estaba viva, pero con un poder muy superior. Entre sus capacidades especiales se encuentran una fuerte resistencia mágica, la lectura del pensamiento, la visión a través de cualquier ilusión y la posibilidad de lanzar el hechizo Dominar a voluntad. Además, debido a su fuerte conexión con Dregol, saben si alguien tiene el favor de la diosa o no en todo momento, e incluso pueden consultar a esta aquellas cosas que la propia agonatriz desconoce. Invocar a estas criaturas es peligroso incluso para las sacerdotisas de más alto nivel, pues no dudan en castigar a cualquiera que las llame para asuntos que puedan entenderse como absurdos, domésticos o que, simplemente, carezcan de su interés. Sin embargo, esto no es impedimento para aquellos que desean saber exactamente los deseos de la diosa o para los que quieran preguntar algo relacionado con la antigua vida de la agonatriz. No han sido pocas las hijas que han invocado al demonio de su madre para que les responda alguna cuestión capital sobre su casa. Arañas Reunir en esta obra los centenares de especies de arañas que pueblan cada rincón del Reino Subterráneo es imposible y, aun dejando atrás a las más insignificantes y fijando nuestra atención solo en las más peligrosas, nos quedarían decenas pendientes de describir. Es por eso por lo que reseñamos unas pocas: las más célebres por su fiereza o por sus sobresalientes cualidades. Sin embargo, conminamos al lector a crear nuevas especies que sean de su agrado, y a usar otras arañas ya reseñadas en esta casa, como la Aranea, la Araña Astral (sitas en la página 192 del Manual avanzado de la Marca del Este) o cualquiera de las del manual básico u otros módulos. Araña espada</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -3; DG 20; MV 13 metros; ATQ 3 (2d6+6/2d6+6/2d6+6); TS G20; ML 12.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "d3qo9RkYovvwe4oh",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Tqa1v8vaheS298DX.d3qo9RkYovvwe4oh"
+  },
+  {
+   "_id": "eSvdgPy2s70v0kBh",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Tqa1v8vaheS298DX.eSvdgPy2s70v0kBh"
+  },
+  {
+   "_id": "cDhIKeJ0GY0EQArn",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "2d6+6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Tqa1v8vaheS298DX.cDhIKeJ0GY0EQArn"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Agonatriz",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Tqa1v8vaheS298DX"
+}

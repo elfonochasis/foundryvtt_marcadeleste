@@ -1,0 +1,107 @@
+{
+ "_id": "RIwoc58VVlcJruY5",
+ "name": "Caballero de la muerte",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 3700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>El caballero de la muerte es un muerto viviente resultante de la corrupción por las fuerzas del mal de un paladín o un guerrero legal. Su origen se atribuye a Penumbra. El caballero de la muerte es un esqueleto, su rostro una calavera ennegrecida (a veces envuelta en llamas) cubierta por jirones de carne putrefacta con dos pequeños puntos de luz roja a modo de ojos. Su armadura es negra, como abrasada por las llamas del averno. No se conoce ninguna criatura que no se estremezca al ver su semblante. La voz del caballero es un eco congelador, como proveniente de una caverna sin fondo. Habla en la lengua (o lenguas) que conocía en vida. El caballero de la muerte conserva los conocimientos del combate que poseía en su vida pasada. Dado que no se preocupa por su propia seguridad y odia intensamente a todas las criaturas vivas, es un oponente extremadamente peligroso. Aun así, el caballero conserva ciertos rasgos del orgullo que tuvo como combatiente del bien, luchando de forma honorable: nunca embosca a sus oponentes ni ataca a un enemigo que no tenga su arma preparada. La rendición le es completamente desconocida, y solo parlamentará si detecta que su oponente tiene información crucial para él o sus objetivos. La fuerza de un caballero de la muerte siempre es excepcional (20). Ataca normalmente utilizando una espada; en un 80% de las ocasiones se trata de un arma mágica. Cuando sea así, se consulta la siguiente tabla: Tirada 1d6 Espada del caballero de la muerte espada +2 espada +3 espada +4 4-6 espada con encantamiento El caballero de la muerte vestirá la armadura que llevaba en su anterior vida, pero independientemente de la calidad de ésta, su CA siempre será de 0. Los puntos de golpe de un caballero de la muerte se determinan tirando dados de 10 y no de 8. Cabalgará sobre una pesadilla, a la cual puede invocar desde los planos inferiores una vez cada 10 años. El caballero dispone además de un amplio repertorio de capacidades mágicas que emplea como un mago de nivel 20: • Posee un aura de miedo en un radio de 1’5 metros (como el conjuro causar miedo). • A voluntad, puede lanzar detectar magia y detectar lo invisible. • 2 veces al día puede lanzar disipar magia. • 1 vez al día puede lanzar una bola de fuego de 20d6 de daño. • 1 vez al día puede lanzar poderosa palabra de muerte. • Puede abrir un portal al Inframundo (75% de probabilidades) e invocar un demonio de los siguientes tipos: 01-20 demonio tipo I (vrock) 21-45 demonio tipo II (hezrou) 46-70 demonio tipo III (glabrezu) 71-90 demonio tipo IV (nalfeshnee) 91-100 demonio tipo VI (balor) Su poder impío le permite controlar a los muertos vivientes de menor categoría que él. No se le puede expulsar (pero sí es afectado por una palabra sagrada) y tiene una resistencia mágica del 75%; peor aún, si en la tirada de d100 se obtiene un 11 o número inferior, el conjuro es devuelto al lanzador.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 0; DG 9; MV 12 metros; ATQ 1 (según arma); TS G9; ML 10.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "I7OkTCrTpmTzaKri",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "1"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!RIwoc58VVlcJruY5.I7OkTCrTpmTzaKri"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Caballero de la muerte",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!RIwoc58VVlcJruY5"
+}

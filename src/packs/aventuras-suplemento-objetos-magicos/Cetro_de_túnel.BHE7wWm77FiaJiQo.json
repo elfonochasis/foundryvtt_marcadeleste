@@ -1,0 +1,30 @@
+{
+ "_id": "BHE7wWm77FiaJiQo",
+ "name": "Cetro de túnel",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este instrumento con cabeza en forma de piedra irregular es muy apreciado en tiempos de guerra. Inicialmente creado por los svirfneblin, este artefacto construye un espacio en forma de túnel de veinte metros de largo, por dos de alto y dos y medio de ancho, desintegrando la materia pétrea que halle a su paso. Este túnel artificial tarda un segundo en aparecer una vez su dueño pronuncia la palabra de mando y solo se generará sobre roca o minerales. Si en su camino encuentra un material diferente o trabajado (como un muro de adamantita o un escudo de hierro), su magia se detendrá justo en ese punto. El túnel siempre será en línea recta, no pudiendo generarse con una sola carga uno en forma de “codo” o “T”. Es importante señalar que, una vez generado el túnel, este seguirá las leyes físicas naturales. En consecuencia, si, por ejemplo, se crea un túnel justo bajo un depósito de lava, esta lo inundará y, muy probablemente, matará a los que se hallen en su camino o, si se usa para abrir un hueco en una muralla defensiva, puede que esta acabe derrumbándose debido a la pérdida de masa en su estructura. Evidentemente, este cetro tiene excelentes aplicaciones durante un conflicto armado, pues facilita romper las defensas de una ciudad con facilidad o crear túneles secundarios que antes no estaban ahí para permitir a un ejército avanzar más rápido o atacar a sus enemigos desde un ángulo inesperado. Por lo tanto, rogamos al máster hacer un uso mesurado de este objeto. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 300000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BHE7wWm77FiaJiQo"
+}

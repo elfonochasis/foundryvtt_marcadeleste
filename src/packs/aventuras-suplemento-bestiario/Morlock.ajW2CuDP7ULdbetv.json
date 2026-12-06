@@ -1,0 +1,107 @@
+{
+ "_id": "ajW2CuDP7ULdbetv",
+ "name": "Morlock",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 8,
+   "alt": "11"
+  },
+  "ba": 0,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 5,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor de tesoro: a elección del Narrador Alineamiento: caótico  Los morlocks son temidos y odiados por igual en Valion. Son una especie degenerada de humanoides que se han adaptado a vivir bajo tierra desde tiempos antiguos. Poco a poco, han ido evolucionando para sobrevivir en este medio, desarrollando una poderosa infravisión con un alcance de 30 metros. Su piel azulada está cubierta por una gruesa capa de pelo albino y sus ojos negros, de forma circular, han crecido desproporcionadamente en sus cabezotas. Generalmente, se agrupan en colonias que viven en grandes cavernas. Su relativa inteligencia les ha permitido adaptar cierta tecnología al medio y no es raro que construyan rudimentarias edificaciones e instalaciones hipogeas. Suelen emplear armas de mano para defenderse; típicamente, lanzas, mazas y espadas cortas. Son enemigos mortales de gnomos, trogloditas y enanos. Rara vez se aventuran durante el día a salir a la superficie y, en tal caso, dada su especial adaptación a la oscuridad, sufren un penalizador -2 a sus tiradas de ataque a plena luz del día. Por el contrario, es habitual que los morlocks salgan de noche y ataquen poblados cercanos, preferiblemente humanos, para matar y raptar a sus víctimas, que arrastran de vuelta a sus cavernas para devorar su carne. Pueden encontrarse colonias morlock por todo el mundo de la Marca, especialmente en las Tierras Nómadas. De igual modo, en Ziyarid hay grandes colonias subterráneas que conviven con los elfos oscuros, pues son aliados naturales y colaboran en sus maléficos planes. Nemuth</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 8; DG 1; MV 10 metros; ATQ 1 puñetazo o arma (1d4 o daño del arma específica); TS G1; ML 9.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "eoEdEtxwOwNBlv5t",
+   "name": "O daño del arma específica",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>O daño del arma específica</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ajW2CuDP7ULdbetv.eoEdEtxwOwNBlv5t"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Morlock",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ajW2CuDP7ULdbetv"
+}

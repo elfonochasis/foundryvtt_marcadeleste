@@ -1,0 +1,34 @@
+{
+ "_id": "zDZ2IhmNHma8Mihe",
+ "name": "Puño Pétreo de Karkemish",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Al lanzar este sortilegio, el conjurador puede transformar en piedra uno de sus puños, o bien el de otra criatura de su elección. La mano, aun convertida en piedra, mantendrá su flexibilidad, pudiendo asir o manipular objetos, aplastar o desmenuzar como si la Fuerza del hechicero fuera de 18, apli cando los consabidos modificadores. Si se usara la mano para golpear a puñetazos, provocará un daño de 1d8+1.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 1,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d8+1",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zDZ2IhmNHma8Mihe"
+}

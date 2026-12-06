@@ -1,0 +1,181 @@
+{
+ "_id": "F80htE2Hdmtgji3A",
+ "name": "Aquerena",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 8,
+   "alt": "11"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 850,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Las aquerenas son enormes pájaros de presa incapaces de volar, de cuerpo recio, con cuatro poderosas patas y una cabeza crestada. Las cuatro patas de la criatura miden aproximadamente el doble que un humano medio. Estas criaturas poseen una capa de piel muy resistente, por lo que su cuerpo tiene el doble de puntos de golpe de lo que se indican sus DG; por el contrario, sus piernas son muy delgadas, y solo tienen la mitad de puntos de golpe de lo que indiquen sus DG. En combate, las aquerenas se lanzan a la carga desgarrando a sus enemigos y machacándolos con su pico serrado. Esta criatura es capaz de exhalar una nube de humo negro tóxico que se extenderá en un radio de 3 metros; todas las criaturas dentro de la nube (a excepción de las aquerenas) sufrirán 2d6 puntos de daño automáticamente y deberán superar una salvación contra veneno o sufrir ceguera y sordera durante 3 horas. Además, poseen una infravisión con un alcance de 20 metros y una resistencia innata a la magia de un 35%. Arañas Gigantes Las arañas aguardan pacientes tejiendo redes con las que atrapar a sus víctimas. La mayoría de ellas son venenosas y su picadura puede ser letal. Suelen habitar lugares sombríos y oscuros donde es más fácil caer presa de sus pegajosas telarañas. No les agrada el fuego ni la luz intensa.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 8 cuerpo / -1 patas; DG 8 (ver descripción); MV 15 metros; ATQ 2 garras / 1 picotazo (1d8 / 1d8 / 1d10); TS G6; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "EU8F3eabOkCLRv6y",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!F80htE2Hdmtgji3A.EU8F3eabOkCLRv6y"
+  },
+  {
+   "_id": "gP3caB7zMPvUoJO5",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!F80htE2Hdmtgji3A.gP3caB7zMPvUoJO5"
+  },
+  {
+   "_id": "Hq5uE1DGsH68JmFV",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!F80htE2Hdmtgji3A.Hq5uE1DGsH68JmFV"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Aquerena",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!F80htE2Hdmtgji3A"
+}

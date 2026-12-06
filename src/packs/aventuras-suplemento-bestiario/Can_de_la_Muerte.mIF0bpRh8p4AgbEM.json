@@ -1,0 +1,107 @@
+{
+ "_id": "mIF0bpRh8p4AgbEM",
+ "name": "Can de la Muerte",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 2,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 10,
+   "max": 10
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 7,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 35,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Los canes de la muerte son sabuesos negros de dos cabezas, las cuales atacan de manera independiente. Habitualmente cazan en manada en desiertos o en zonas bajo tierra. Estos crueles sabuesos, que habitualmente atacan a los humanos o semihumanos nada más verlos (85% de posibilidades), se dice que son descendientes del propio Cerbero, y sus penetrantes aullidos dobles parecen apoyar dicha teoría. Atacan mordiendo a sus presas. Su mordisco transmite una enfermedad de putrefacción que matará al objetivo en 4d6 días a no ser que supere una tirada salvación contra veneno. El conjuro curar enfermedad es uno de los pocos remedios eficaces contra la infección. Al atacar suelen intentar morder las piernas de su víctima, y con un resultado de 19 o 20 en la tirada de ataque hará que una víctima de tamaño humano o menor sea derribada, quedando tumbada en el suelo. La víctima sufrirá un penalizador de -4 a las tiradas de ataque hasta que logre ponerse en pie (lo que podrá hacer en un asalto si no es derribado de nuevo).</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 7; DG 2 + 1; MV 12 metros; ATQ 2 (1d10 cada mordisco); TS G1; ML 7.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "tralQAuDSIjv1enC",
+   "name": "Cada mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!mIF0bpRh8p4AgbEM.tralQAuDSIjv1enC"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Can de la Muerte",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!mIF0bpRh8p4AgbEM"
+}

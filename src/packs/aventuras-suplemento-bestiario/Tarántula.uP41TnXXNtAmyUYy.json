@@ -1,0 +1,107 @@
+{
+ "_id": "uP41TnXXNtAmyUYy",
+ "name": "Tarántula",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1.100 mo",
+  "alignment": "Neutral",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Al igual que la viuda negra, la tarántula puede alcanzar los 2 metros de altura, lo que la convierte en una peligrosa criatura. Su naturaleza es mágica y su picadura no mata, en lugar de ello, las víctimas que reciban su veneno caerán presa de unos terribles espasmos musculares que los dejarán incapacitado de inmediato. Esta especie de frenesí es mágico y contagioso. Quienes contemplen a una víctima de este extraño veneno deberán, a su vez, superar una tirada de salvación contra conjuros o caerán presa del mismo frenesí. El efecto de la picadura dura de 2d6 asaltos y quienes estén presos de este conjuro sufrirán un penalizador -4 en sus tiradas de ataque. Al tiempo que quienes les ataquen a ellos obtendrán +4 en sus tiradas de ataque. Tras 5 asaltos en estado de frenesí, quedarán inmovilizados.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 4; MV 12 metros; ATQ 1 picadura (1d8 + Veneno); TS G1; ML 8.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "oXqU8gct14NTVv0R",
+   "name": "+ Veneno",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>+ Veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!uP41TnXXNtAmyUYy.oXqU8gct14NTVv0R"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Tarántula",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!uP41TnXXNtAmyUYy"
+}

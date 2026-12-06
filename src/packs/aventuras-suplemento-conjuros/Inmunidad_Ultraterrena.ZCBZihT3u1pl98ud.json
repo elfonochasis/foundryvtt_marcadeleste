@@ -1,0 +1,34 @@
+{
+ "_id": "ZCBZihT3u1pl98ud",
+ "name": "Inmunidad Ultraterrena",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este potente conjuro permite al receptor ganar inmunidad ante determinados y peligrosos ataques especiales asociados a criaturas preternaturales no-muertas. Por ejemplo, un per sonaje bajo los efectos de este hechizo se mostrará impávido ante los ataques que drenan energía o puntos de característi ca, u otras habilidades ofensivas de estas criaturas ultraterre nas basadas en el miedo o en el envejecimiento, incluso los ataques especiales mortales de algunas criaturas de la noche específicas. De igual manera anulará propiedades especiales de estos antagonistas, como la invisibilidad, sus auras sacrí legas y similares, permitiendo al receptor del encantamiento golpear a los muertos vivientes e incluso causarles daño con armas normales no mágicas. El conjuro no negará las facultades mágicas inherentes de al gunas criaturas no-muertas, como la capacidad de volar o la propia de lanzar conjuros (es más, los conjuros lanzados por estos enemigos podrán afectar normalmente a nuestro per sonaje, incluso si se encuentra bajo los efectos del conjuro).</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 6,
+  "school": "",
+  "castingTime": "",
+  "range": "Toque",
+  "duration": "1 asalto/nivel",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZCBZihT3u1pl98ud"
+}

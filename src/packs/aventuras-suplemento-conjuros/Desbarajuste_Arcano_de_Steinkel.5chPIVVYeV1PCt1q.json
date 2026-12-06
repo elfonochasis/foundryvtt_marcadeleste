@@ -1,0 +1,34 @@
+{
+ "_id": "5chPIVVYeV1PCt1q",
+ "name": "Desbarajuste Arcano de Steinkel",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/divine/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>El propio Steinkel, clérigo de renombre en la Marca, conoci do por su singular belleza y bonhomía (aunque no son pocos los que lo tienen por un personaje malencarado y taciturno), creó este singular encantamiento hace ya tiempo. Desbara juste Arcano de Steinkel crea confusión en la mente de un hechicero antagonista (sí, solo puede ser lanzado contra un mago), provocando que en lugar del conjuro que este tuvie ra preparado, se ejecute un hechizo al azar elegido entre los disponibles para el mago, del mismo nivel o inferior, que tu viera memorizados para ese día. Por ejemplo, un mago que ría lanzar un conjuro de Bola de Fuego y se ve afectado por Desbarajuste Arcano de Steinkel. Esto hace que el Narrador tenga que elegir al azar otro sortilegio de la lista de hechizos memorizados para ese día por el hechicero y que no haya em pleado antes, como su conjuro de Clarividencia. El mago afectado tendrá derecho a una tirada de salvación contra conjuros para evitar los efectos de este encantamiento insidioso pergeñado por el fabuloso y nunca superado Steinkel.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 3,
+  "school": "",
+  "castingTime": "",
+  "range": "40 metros/10 nivel",
+  "duration": "Especial",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "divine",
+  "classes": "Clérigo",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5chPIVVYeV1PCt1q"
+}

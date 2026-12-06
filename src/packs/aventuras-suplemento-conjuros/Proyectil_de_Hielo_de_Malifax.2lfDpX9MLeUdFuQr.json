@@ -1,0 +1,34 @@
+{
+ "_id": "2lfDpX9MLeUdFuQr",
+ "name": "Proyectil de Hielo de Malifax",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/bolt-spell-cast.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gracias a este conjuro ofensivo, el mago es capaz de conju rar un proyectil de hielo sólido del tamaño aproximado de un virote de ballesta para lanzarlo a su voluntad contra un objetivo dentro de su radio de alcance. No obstante, el lanza dor deberá tener éxito en una tirada de ataque a distancia. Si tiene éxito, logrará impactar, causando 2d4 puntos de daño. El dardo de hielo explotará al golpear a su víctima, y además de provocar el daño, creará una zona de frío glacial alrededor del punto de impacto en un radio de 2 metros, causando a las criaturas cercanas 1d4 puntos de daño adicionales por frío.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "30 metros",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "2d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2lfDpX9MLeUdFuQr"
+}

@@ -1,0 +1,30 @@
+{
+ "_id": "vlYAZpEjG8GjeV3S",
+ "name": "Varita de destrucción",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/crystal-wand.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cada uso de la varita permite al lanzador infligir 3D6 PG a una criatura seleccionada a la que haya conseguido tocar con un ataque normal. (La ciudad de Xorandor (XR1))</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 22000,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!vlYAZpEjG8GjeV3S"
+}

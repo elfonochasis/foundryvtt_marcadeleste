@@ -1,0 +1,1073 @@
+{
+ "vestir": [
+  {
+   "n": 1,
+   "name": "Sonidos",
+   "formula": "1d20",
+   "desc": "Deberemos lanzar 1d20 para determinar qué tipo de sonido escuchan los aventureros, o bien el narrador escogerá aquel que considere conveniente:",
+   "rows": [
+    [
+     1,
+     1,
+     "El ulular del viento en el corredor."
+    ],
+    [
+     2,
+     2,
+     "Un gemido entrecortado y lejano."
+    ],
+    [
+     3,
+     3,
+     "El llanto de una mujer, o bien el lloriqueo desconsolado de un infante."
+    ],
+    [
+     4,
+     4,
+     "Lucha de batalla, el sonoro entrechocar del metal y la madera, acompañado de gritos y lamentos."
+    ],
+    [
+     5,
+     5,
+     "Unos pies que se arrastran pesadamente, golpeando de manera acompasada la piedra."
+    ],
+    [
+     6,
+     6,
+     "Algo o alguien rascando la pared metódicamente, como si el sonido procediera del otro lado del muro, o tal vez arriba o abajo."
+    ],
+    [
+     7,
+     7,
+     "El característico sonido del agua filtrándose por algún lugar, escuchándose muy nítidamente el goteo constante."
+    ],
+    [
+     8,
+     8,
+     "Una salmodia lúgubre, como un canto fúnebre, que brota por entre las rendijas de la piedra arrastrado suavemente por la corriente de aire subterránea."
+    ],
+    [
+     9,
+     9,
+     "Un silbido agudo y desagradable que proviene de la lejanía."
+    ],
+    [
+     10,
+     10,
+     "Un cuchicheo apenas audible, amortiguado por las estructuras circundantes, como si dos personajes parlotearan entre sí en algún lugar próximo."
+    ],
+    [
+     11,
+     11,
+     "El tañido de una campana o artefacto similar que proviene de muy abajo, tal vez de un nivel inferior."
+    ],
+    [
+     12,
+     12,
+     "Se puede escuchar muy nítidamente el metálico golpeo de un martillo contra el yunque, o tal vez sea producido por otra cosa de sonido similar, quién sabe."
+    ],
+    [
+     13,
+     13,
+     "En la oscuridad, frente a vosotros, atruena el gruñido de una bestia terrible."
+    ],
+    [
+     14,
+     14,
+     "Se escucha el estrépito de docenas de criaturas que marchan apelotonadas machacando con sus botas el suelo, tal vez por encima de vosotros, en otro nivel."
+    ],
+    [
+     15,
+     15,
+     "La barahúnda de cientos de alas batir, tal vez murciélagos en la oscuridad, u otras criaturas aladas aún más insidiosas."
+    ],
+    [
+     16,
+     16,
+     "De repente llega hasta vosotros una batahola tremenda, el ruido estremecedor de cadenas entrechocando."
+    ],
+    [
+     17,
+     17,
+     "Los muros cercanos, incluso techo y suelo, vibran sincronizados al estruendo que provoca una suerte de mecanismo que debe haberse puesto en funcionamiento en algún rincón aledaño."
+    ],
+    [
+     18,
+     18,
+     "Una carcajada malévola resuena con alborozo, inundando los corredores y pasadizos alrededor."
+    ],
+    [
+     19,
+     19,
+     "Se escucha un gorgoteo plácido y quedo, como si algo húmedo, sibilante, gomoso y espumoso avanzara reptando por el suelo."
+    ],
+    [
+     20,
+     20,
+     "Algo grande avanza por los pasadizos, tal vez demasiado grande, pues su piel correosa rasga y raspa la roca produciendo un chirrido desagradable."
+    ]
+   ],
+   "title": "Sonidos"
+  },
+  {
+   "n": 2,
+   "name": "Olores",
+   "formula": "1d20",
+   "desc": "Deberemos lanzar 1d20 para determinar qué tipo de olor perciben nuestros personajes, o bien el narrador escogerá aquel que considere conveniente:",
+   "rows": [
+    [
+     1,
+     1,
+     "Un olor penetrante y dulzón inunda el lugar, un aroma especiado a casia, balsamina, incienso y mirra."
+    ],
+    [
+     2,
+     2,
+     "El hedor a excrementos es muy intenso aquí, tanto que se os hace complicado respirar."
+    ],
+    [
+     3,
+     3,
+     "Una peste insoportable a descomposición domina toda esta zona. Pareciera que cientos de cadáveres estuvieran pudriéndose lentamente por doquier."
+    ],
+    [
+     4,
+     4,
+     "La fetidez aquí es muy notoria, el tufo agrio reconocible del sudor, la regurgitación y la saliva."
+    ],
+    [
+     5,
+     5,
+     "Hay aquí un olor intenso fungoso, terroso, con notas de cardamomo y clavo."
+    ],
+    [
+     6,
+     6,
+     "Por el pasadizo se desliza un agradable olor acre a tabaco."
+    ],
+    [
+     7,
+     7,
+     "La estancia y los corredores aledaños están impregnados con un fragante aroma intenso floral, verdaderamente impropio en la mazmorra. Tal vez sea ocasionado por algún tipo de magia o similar."
+    ],
+    [
+     8,
+     8,
+     "La atmósfera está cargada de electricidad aquí, como si hubiera sido objeto de una precipitación o sacudida arcana de energía, impregnando el aire y crispando el mismo con ozono salvaje."
+    ],
+    [
+     9,
+     9,
+     "Un olor a humedad abigarrado, con notas vegetales, os hace recordar al tufo propio de los cenagales."
+    ],
+    [
+     10,
+     10,
+     "Una fuerte tufarada de sangre, con su clásico y pegajoso olor metálico a cobre. Algo ha sangrado o sangra copiosamente cerca, muy cerca de vosotros."
+    ],
+    [
+     11,
+     11,
+     "Aquí huele a madera humedecida, a comida rancia y descompuesta, a leche agria y a cuero resudado."
+    ],
+    [
+     12,
+     12,
+     "Hay resina, o una suerte de légamo parecido, por doquier, supurando de las paredes y desprendiendo un aroma picante y sulfuroso que os provoca molestias en la nariz y os hace estornudar."
+    ],
+    [
+     13,
+     13,
+     "El olor a vino avinagrado, a grog alcohólico y a destilados. Hay manchas por doquier burdeos y negruzcas, como si alguien hubiera derramado estas bebidas ya hace algún tiempo, persistiendo a duras penas el aroma característico."
+    ],
+    [
+     14,
+     14,
+     "Un grato olor a guiso recién cocinado inunda la zona. Alguien anda cerca acampado, dando cuenta de suculentas viandas."
+    ],
+    [
+     15,
+     15,
+     "Os llega a vosotros el aroma marcadamente salino del agua marina, las conchas en la arena y las algas resecas de los playazos. Es tan intenso que juraríais que podéis incluso escuchar el graznar de las gaviotas y los albatros. El puerto de Marvalar no debe andar lejos de donde os encontráis."
+    ],
+    [
+     16,
+     16,
+     "Un olor a cerrado, a humedad, a polvo y muerte domina este sector del megadungeon."
+    ],
+    [
+     17,
+     17,
+     "Huele a aceite de fanal, a cera derretida, o tal vez a la combustión de antorchas. Alguien ha pasado por aquí no hace mucho sirviéndose de alguno de estos sistemas de iluminación."
+    ],
+    [
+     18,
+     18,
+     "Aquí huele a pelo mojado, tal y como apesta un perro bajo la lluvia."
+    ],
+    [
+     19,
+     19,
+     "Algo se está quemando en algún lugar no muy lejano, y el olor llega a vosotros. Huele a madera calcinada y a carne achicharrada."
+    ],
+    [
+     20,
+     20,
+     "Un miasma alquímico se puede percibir muy notoriamente en la zona. Notas de alcalí volátil, arropes de aminas y amidas y colorantes, tal vez alcoholes etílicos u otros disolventes o solventes."
+    ]
+   ],
+   "title": "Olores"
+  },
+  {
+   "n": 3,
+   "name": "Objetos",
+   "formula": "2d20",
+   "desc": "Habremos de lanzar 2d20 para determinar qué objeto encuentran nuestros héroes desperdigado por el suelo o las estancias, o bien el narrador escogerá aquel que considere conveniente:",
+   "rows": [
+    [
+     2,
+     2,
+     "Un trozo de zaraza deshilachado, oliendo a sudor. En el mismo alguien ha dibujado un esquema, o una suerte de mapa usando sangre, quizás su propia sangre (el narrador debería improvisar un dibujo, o aprovechar la circunstancia para adelantar una pista o nota o similar que pueda ayudar a los jugadores)."
+    ],
+    [
+     3,
+     3,
+     "Una daga enrobinada, sencilla, de empuñadura de madera requemada para resaltar los nudos leñosos."
+    ],
+    [
+     4,
+     4,
+     "Una vasija de alabastro rota en cuatro o cinco pedazos. Debía contener algún líquido untoso que manchó la piedra. Cerca hay un manojo de llaves."
+    ],
+    [
+     5,
+     5,
+     "Una muñeca de trapo con tres ojos pintados en la frente y una boca horrible llena de dientes serrados."
+    ],
+    [
+     6,
+     6,
+     "Un tenedor de plata con uno de sus dientes doblado hacia dentro. Cerca hay un cofre grande con candado."
+    ],
+    [
+     7,
+     7,
+     "Una mancha como de concho en el suelo, una suerte de sedimento, o restos de comida que alguien preparó directamente sobre el enlosado."
+    ],
+    [
+     8,
+     8,
+     "Aquí hay un acúmulo detrítico de depósitos cerúleos y de cenizas (en realidad se trata de los restos de un pobre desgraciado que fue desintegrado)."
+    ],
+    [
+     9,
+     9,
+     "Un pañuelo ceniciento que contiene una argamasa de diacitrón, o cidra confitada. Es comestible, y añadirá 1d4 puntos de golpe a aquel que lo ingiera."
+    ],
+    [
+     10,
+     10,
+     "Varias deyecciones enormes restan por aquí, como excretadas por una bestia considerablemente grande. El olor es nauseabundo."
+    ],
+    [
+     11,
+     11,
+     "Hay tirada una diadema de aro abierto hecha con madera y adornos ebúrneos. Serviría para recoger el pelo. Su valor ornamental no es elevado, costará como unas diez monedas de plata."
+    ],
+    [
+     12,
+     12,
+     "Una bolsita que guarda varios diabolines de chocolate envueltos en papel de estraza con la siguiente sentencia en cada uno de ellos: Dulcería de Andober (un conocido comercio de Marvalar). El chocolate de los diabolines está un poco amargo, derretido y blando. Llevarán aquí su tiempo ya. Aunque todavía se pueden comer, pero provocarán una severa diarrea a la noche a los golosos incautos, vamos, que se irán por la pata abajo."
+    ],
+    [
+     13,
+     13,
+     "Un pequeño gallardete mostrando a un brioso corcel sobre fondo de tules. Tal vez este adorno se mostrara en la punta de una lanza corta, o prendido en la armadura de un caballero o guerrero."
+    ],
+    [
+     14,
+     14,
+     "Un escudo de madera policromada en mal estado. En el interior del mismo, sobre un forro de cuero abatanado, alguien ha grabado el nombre de Uter “El Peregrino”."
+    ],
+    [
+     15,
+     15,
+     "Un pergamino enrollado y guardado en su estuche de cuero envejecido que, al arbitrio y buen juicio del narrador, puede contener un conjuro nuevo o clásico, o bien una nota manuscrita, o bien algún tipo de maldición que es desencadenada una vez se lee su contenido. Por ejemplo, podría tratarse de un pergamino maldito de desidia, que al leer provoca el sopor y aburrimiento en la víctima, no siendo la misma capaz de realizar ninguna tarea con pericia, quedando inhábil y haragán, rehuyendo el trabajo."
+    ],
+    [
+     16,
+     16,
+     "Una palanca en la pared, o muro. Nadie sabe qué hace, activa o desactiva la susodicha. Dejamos sus efectos también a discreción del señor narrador."
+    ],
+    [
+     17,
+     17,
+     "Una llave de bronce con la forma de un dragón y la inscripción grabada que dice: “Ábreme a un mundo ahíto de riquezas”. Qué cancela, o puerta, u objeto, baúl, lo que sea, abre esta llave tendrá que decidirlo el narrador. Tal vez no abra nada, al menos nada que esté en el megadungeon. Pero de seguro que los jugadores irán probándola sin descanso en todas las puertas y similares que encuentren. Así de ansiosos somos los aventureros."
+    ],
+    [
+     18,
+     18,
+     "Una silla sencilla de madera, con una pata rota, arrumbada contra la pared. Alguien ha grabado con un cuchillo o algo por el estilo el siguiente mensaje: “Aquí estuvo Ritli”."
+    ],
+    [
+     19,
+     19,
+     "El esqueleto de una estirge o similar."
+    ],
+    [
+     20,
+     20,
+     "Una cajita de madera con incrustaciones de hueso de animal, en la tapa de la misma hay inscritos en hilo de oro las siguientes palabras: Hirtia, Hulia, Munatia, Norbana, Numonia, Porpeia y Servalia."
+    ],
+    [
+     21,
+     21,
+     "Una faltriquera de tafilete de color negro, compuesta con un cordón púrpura. La bolsa contiene estas monedas extrañas: un áureo de Castillo de Marjalnegro, un centén de platino de Vigdis II (muy raro, numismáticamente hablando), una Gran Dobla o Magna Dobla de Valion (de oro, valor elevado, acuñada en número muy reducido en Marvalar). También encontraremos en la bolsa un estátero de electrón de Palmira, dáricos de oro y rupayas de Nirmala, triples shekel de electrón élficos, octodracmas neferitas, arsinoes ungolitas. Y por último, una medalla conmemorativa, con la efigie de una gran paladín de Valion de nombre Angela."
+    ],
+    [
+     22,
+     22,
+     "Un tomo de saber en mal estado, en cuya portada de cuero endurecido puede leerse el siguiente título: Agronomía de plantas malévolas."
+    ],
+    [
+     23,
+     23,
+     "Una suerte de cirial o candelero de latón grabado con representaciones de ofidios enroscados. El objeto se presenta junto a la pared, cubierto por el polvo o la suciedad."
+    ],
+    [
+     24,
+     24,
+     "Una cajita adornada con conchas de cirrípedos en cuyo interior no hay nada. O hay algo, a discreción del narrador, como una sortija mágica, o de coral, o unos pendientes, o un aro para la nariz. El recipiente muestra una cisura (que no fisura) en su tapadera."
+    ],
+    [
+     25,
+     25,
+     "Una cítara adornada con motivos florales, cuyo travesaño se ha roto. Un lutier o lutero podría arreglar este insólito instrumento. Cuando se toque por vez primera, una vez restaurado, todo aquel que escuche su música se verá arrobado por una extraña sensación de confort quedando dormidos si no superan una tirada de salvación contra conjuros. Es un objeto mágico muy potente. El narrador podría sustituir este instrumento por cualquiera de sus gusto, por ejemplo: cuatros, laúdes, archilaúdes, balalaicas, tiorbas, arpas, mandolinas, clavecines, timples o ukeleles de las Islas Piratas."
+    ],
+    [
+     26,
+     26,
+     "Una manta raída marinesca de color azul. La manta está ahíta de chinches y piojos. Dentro hay una estatuilla de un cuervo."
+    ],
+    [
+     27,
+     27,
+     "Un ágata del tamaño de la uña del dedo gordo de un enano. Este cuarzo lapídeo es de color ocre, con franjas negras como el ónice. Podría ser una piedra mágica."
+    ],
+    [
+     28,
+     28,
+     "Un aguamanos herrumbroso. En realidad puede ser un objeto mágico. El agua que se deposite en el mismo obtendrá un poder detersorio formidable, eliminando toda suciedad de las manos o pies del individuo expuesto al agua vertida desde su interior. Cualquier otro efecto podría ser considerado por el narrador."
+    ],
+    [
+     29,
+     29,
+     "Dos cabos de cuerda ayustados por sus chicotes, formando una soga de nueve o diez metros de longitud en total. Si alguien la emplea sin probarla antes, la unión se mostrará endeble, con los resultados que podrán imaginar."
+    ],
+    [
+     30,
+     30,
+     "Una babucha de piel de cabra, maloliente y sudada."
+    ],
+    [
+     31,
+     31,
+     "Un bacín o bacinilla de peltre, en el interior de una banasta de mimbre."
+    ],
+    [
+     32,
+     32,
+     "Un pescuño, o especie de cuña gruesa, como las empleadas para apretar las estevas en los arados."
+    ],
+    [
+     33,
+     33,
+     "Una perola o perol, con restos de comida pegados en sus paredes pringosas y grasosas."
+    ],
+    [
+     34,
+     34,
+     "El esqueleto de un kobold con sus extremidades inferiores perniquebradas."
+    ],
+    [
+     35,
+     35,
+     "Una libretilla de papiro que versa sobre el antiguo arte de la ornitomancia."
+    ],
+    [
+     36,
+     36,
+     "Una oriflama ajada mostrando la faz de una medusa."
+    ],
+    [
+     37,
+     37,
+     "Una colonia de musgaños que viven en un agujero en la pared. Entran y salen del mismo, refugiándose en él cuando los aventureros se aproximan."
+    ],
+    [
+     38,
+     38,
+     "Una pelliza o gallaruza con capucha. Alguien se despojó de ella, pues es una prenda de abrigo pesada. Está en buen estado. Aunque tiene algunas machas de sangre reseca."
+    ],
+    [
+     39,
+     39,
+     "Un flauta que aparenta estropeada, porque al tocarla solo produce un sonido gemebundo. En realidad es un objeto que abre una puerta determinada, al ser tocada, a discreción del narrador."
+    ],
+    [
+     40,
+     40,
+     "Una figurita de un niño gordo con la cara flemosa hecha en madera."
+    ]
+   ],
+   "title": "Objetos"
+  },
+  {
+   "n": 4,
+   "name": "Reliquias y relicarios",
+   "formula": "1d12",
+   "desc": "Habremos de lanzar 1d12 para determinar cuál de estas reliquias encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon:",
+   "rows": [
+    [
+     1,
+     1,
+     "Leche materna de una sacerdotisa de la orden de Murien, procedente de Dormunder, conservada en múltiples viales enjoyados. Tiene poderes curativos, puede otorgar fuerza sobrehumana a los puros de corazón."
+    ],
+    [
+     2,
+     2,
+     "Una baldosa con sangre de un avatar de Ozorak arrancada del templo donde estaba originalmente y transportada en un relicario con siete velos. Si esta baldosa, indestructible, es colocada en el suelo de una casa, la misma se torna inexpugnable para todo aquel que no sea formalmente invitado por el dueño."
+    ],
+    [
+     3,
+     3,
+     "Un gran edículo portátil con los restos entreverados de numerosos reyes brujos de Aaxi (un viejo reino desaparecido hace milenios que existía en la frontera entre Neferu y Barambali), saqueados de sus cámaras reales. Su poder concentrado crea un vórtice que potencia la magia a su alrededor."
+    ],
+    [
+     4,
+     4,
+     "La cabeza momificada de la vampiresa Filisabet de Gärgovi (Vermigor), colocada en una urna vítrea de cristales de cuarzo citrino. Su presencia aleja a los vampiros, pero es muy importante que no le dé la luz del mediodía. Cuando un vampiro está cerca, los ojos de la cabeza se abren, iluminados desde el interior por una luz roja tenebrosa."
+    ],
+    [
+     5,
+     5,
+     "Recortes de uñas del sumo profeta nirmalí Shuma, guardados en una caja ornada. Se dice que aquel que los posea es el legítimo señor del reino del templo fortaleza de Agetta (a las afueras de Madhur) y podrá acceder a su sala del tesoro, sellada herméticamente desde tiempo inmemorial."
+    ],
+    [
+     6,
+     6,
+     "Anillo nupcial hecho del prepucio calcificado de san Goberto de Kavaduz, prior de la orden y fundador de la capilla homónima siglos atrás. Su simple contacto causa orgasmos extáticos en mujeres. Se conserva en un tubo de cristal ornado."
+    ],
+    [
+     7,
+     7,
+     "La mano momificada de san Cleosio de Valaz. Cada vez que se le pide un deseo, baja uno de sus dedos y retuerce los deseos egoístas para convertirlos en lecciones morales para aquel que lo pidió. En toda su historia solo se le han pedido dos deseos."
+    ],
+    [
+     8,
+     8,
+     "Los huesos de la virtuosa Giberta, la cabra que alimentó al profeta Sodias en su momento de mayor necesidad. Además de ser santificada por ello, sus huesos, guardados en un altar portátil con una estatua de la cabra, protegen de los elementos a todo aquel que ore cerca de ellos."
+    ],
+    [
+     9,
+     9,
+     "El garrote con el que dieron muerte al bienaventurado Teolosio mártir. Se dice que en manos de un verdadero creyente de Valion es un arma que puede atravesar incluso protecciones impenetrables."
+    ],
+    [
+     10,
+     10,
+     "El dedo índice momificado del Primer Emperador del Imperio Refulgente, reconocible porque es imposible quitarle su anillo imperial. Se guarda en un gran relicario confeccionado con espuma de mar, estuco ebúrneo, madreperla y oro. Aquel que posee el dedo es inmune a todo veneno, enfermedad, decaimiento, pérdida de puntos de características y niveles."
+    ],
+    [
+     11,
+     11,
+     "La túnica de monje de Cucufato de Salmanasar. Estos hábitos raídos protegen del frío extremo, de las enfermedades y venenos, manteniendo caliente y seco al individuo que los porte. Pero, a la par, induce al propietario a un estado de bienaventuranza, contención, frugalidad y humildad, despojándose de todo objeto de valor que porte, incluso armas."
+    ],
+    [
+     12,
+     12,
+     "La cabellera rubia e increíblemente fuerte y larga de santa Moasia, trenzada en una cuerda de veinte metros de longitud y guardada en una caja enjoyada."
+    ]
+   ],
+   "title": "Reliquias y relicarios"
+  },
+  {
+   "n": 5,
+   "name": "Hierbas con propiedades mágicas o extraordinarias",
+   "formula": "1d12",
+   "desc": "Lanzaremos 1d12 para determinar cuál de estas hierbas encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon, en el interior de viales, frascas, bolsas de cuero o recipientes similares:",
+   "rows": [
+    [
+     1,
+     1,
+     "Azufaifa de reposo. Sembrada sobre tumbas o cadáveres previene la no muerte."
+    ],
+    [
+     2,
+     2,
+     "Col sabia papilionácea de guachipilín. Son extremadamente raras y deben ser abonadas con polvo de oro, pero sus hojas pueden cambiar de color (rojo sí, azul no) para contestar preguntas sencillas sobre el futuro. Sólo pueden ser plantadas en maceteros fabricados con arcilla extraída de las raíces del guanábano, un árbol de los anonáceos que sólo crece en las estribaciones septentrionales del Gran Pantano."
+    ],
+    [
+     3,
+     3,
+     "Flores mimosáceas del tiempo, que devuelven la juventud si son sembradas en arena y regadas con la sangre del interesado."
+    ],
+    [
+     4,
+     4,
+     "Los cactus rosa de Azlamira. Cualquier contacto con ellos es afrodisíaco, incluso comida expuesta al humo que generan al arder."
+    ],
+    [
+     5,
+     5,
+     "Áloe etéreo balsamináceo de orobanca. Si se hace un unto con él y se frota el cuerpo con el afeite resultante, permite interactuar con fantasmas. Frotado en los ojos faculta ver a estas criaturas incorpóreas."
+    ],
+    [
+     6,
+     6,
+     "Madrefauna de huacatay. Te introduce en sueños en el cuerpo de un animal que haya derramado fluidos corporales sobre ella."
+    ],
+    [
+     7,
+     7,
+     "Granos de marojo de galanga. Si se calientan mucho, explotan de forma muy ruidosa y liberan polvo, de modo que son útiles para sembrar la confusión."
+    ],
+    [
+     8,
+     8,
+     "Té de las memorias cruzadas. Si dos personas beben de la misma taza de esta infusión, intercambian recuerdos de las últimas 24 horas."
+    ],
+    [
+     9,
+     9,
+     "Un musgo de oronja amarilla que, fumado, permite comunicarse mentalmente con otros que estén haciendo lo mismo en una distancia de unos veinte o treinta metros."
+    ],
+    [
+     10,
+     10,
+     "Las muchas variedades de las ortigas filipéndulas de corazón laceolado, mezcladas con incienso de arrebol, generan vapores que atraen o alejan a determinados tipos de criatura."
+    ],
+    [
+     11,
+     11,
+     "Raíz quenopodiácea de los relámpagos. Sabe increíblemente dulce, produciendo placer y excitación erógena, sanando totalmente heridas graves, pero masticarla es una ofensa para los mismos dioses."
+    ],
+    [
+     12,
+     12,
+     "Hierba espumosa nictitante de las Frondas de los Medianos. Aplicada sobre una herida, crea una membrana espumosa que coadyuva a cicatrizar y desinfectar las mismas."
+    ]
+   ],
+   "title": "Hierbas mágicas o extraordinarias"
+  },
+  {
+   "n": 6,
+   "name": "Sales de baño o ungüentos con propiedades  mágicas o extraordinarias",
+   "formula": "1d12",
+   "desc": "Lanzaremos 1d12 para determinar cuál de estas sales o ungüentos encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon, en el interior de viales, frascas o recipientes similares:",
+   "rows": [
+    [
+     1,
+     1,
+     "Pasta de pétalos de rosas negras de agavanzo y escaramujo de las ciénagas del Gran Pantano. Pudren el cerebro. El que se bañe en ellas morirá al cabo de unos días y se alzará como un zombi. Puede transmitir la enfermedad mordiendo."
+    ],
+    [
+     2,
+     2,
+     "Afeite rojo de guano de huilota. Durante unas horas, la piel del que se bañe estará al rojo vivo, aunque él no note nada. Puede quemar tela o yesca solo agarrándola. El contacto con él hace daño."
+    ],
+    [
+     3,
+     3,
+     "Jaboncillo rosa malbaratado de majoleto lampiño. Sirven como filtro de amor. Quien se bañe en ellas se enamorará de la primera persona que vea, sea o no de su preferencia."
+    ],
+    [
+     4,
+     4,
+     "Semilla pastosa de agaricáceo naranja. El agua tocada con esta salas adquiere poderes de detergentes tales que son capaces de curar cualquier dolor o padecimiento. La única pega es que la piel del sujeto toma un tono anaranjado que se mantiene durante días."
+    ],
+    [
+     5,
+     5,
+     "Sales metílicas amarillas. Producen horribles pústulas purulentas que generan un dolor insoportable al reventar y rezumar."
+    ],
+    [
+     6,
+     6,
+     "Plasta marrón de neptunio. Hacen que aquel que se bañe en ellas desprenda temporalmente un aura fascinante que hará necesaria fuerza de voluntad para no prestarle atención. Puede causar mutaciones a largo plazo."
+    ],
+    [
+     7,
+     7,
+     "Engrudo de tripas de oxiuro. Esta sustancia puede embadurnarse en armas. Si el filo de las mismas corta la piel produciendo sangrado, trasmite parásitos que viajan hasta el intestino grueso, en la zona alrededor del ano, provocando pequeñas hemorragias, prurito molesto al defecar y otros efectos que empeorarán progresivamente hasta provocar la muerte del huésped en pocas semanas."
+    ],
+    [
+     8,
+     8,
+     "Mazacote pastoso de bromeliácea celeste de levedad y pudibundez. Durante unas horas, quien se bañe en ellas se sentirá notablemente más ligero. No llegará a levitar, pero podrá dar grandes saltos. De la misma forma, será más fácil empujarlo o levantarlo. No obstante, sentirá una sensación extraña en su cuerpo, afectado por un exceso de pudor, y cierta afectación exagerada."
+    ],
+    [
+     9,
+     9,
+     "Tintura jabonosa azul oscura de quelenquelén. Aumentan sensiblemente las capacidades mágicas del que se bañe en ellas de forma temporal. Síntoma perceptible de esto que apuntamos es que se le abre un ojo en alguna parte del cuerpo al azar."
+    ],
+    [
+     10,
+     10,
+     "Champú violeta de poligalácea. Hacen que el que se lave la cabeza con este jabón caiga dormido y tenga sueños lúcidos en donde le son revelados secretos del pasado."
+    ],
+    [
+     11,
+     11,
+     "Gel de sales grises remediavagos, hecho con corteza de fagácea. Generan un clon temporal de la persona que se bañe, tan grande como el espacio que haya libre en el agua hasta un máximo del doble de la persona. Pasadas unas horas, se deshace en una pasta maloliente."
+    ],
+    [
+     12,
+     12,
+     "Loción blanca de escabeche de butomáceo. Durante unas horas, tornan la piel del que se bañe en ellas imposible de atravesar por golpes rápidos. Ni siquiera un tajo de espada funcionaría."
+    ]
+   ],
+   "title": "Sales de baño o ungüentos mágicos o extraordinarios"
+  },
+  {
+   "n": 7,
+   "name": "Tabla de inconveniencias menores en el megadungeon",
+   "formula": "1d20",
+   "desc": "Lanzaremos 1d20 para determinar cuál de estas inconveniencias sufren nuestros aventureros.",
+   "rows": [
+    [
+     1,
+     1,
+     "Alguien tiene que ir a hacer sus necesidades de manera perentoria (vamos, lo popularmente conocido como irse de vareta)."
+    ],
+    [
+     2,
+     2,
+     "Los piojos anidan en el pelo del personaje."
+    ],
+    [
+     3,
+     3,
+     "Tropiezas y te doblas un tobillo. Caminas con dificultad."
+    ],
+    [
+     4,
+     4,
+     "Se te mete un guijarro en la bota, o la suela de la misma se desgarra y rompe."
+    ],
+    [
+     5,
+     5,
+     "Tus raciones de comida se han echado a perder."
+    ],
+    [
+     6,
+     6,
+     "Vas a beber del odre y este se raja perdiendo parte de su contenido."
+    ],
+    [
+     7,
+     7,
+     "Se te rompe un asa de la mochila y tienes que intentar remendarla."
+    ],
+    [
+     8,
+     8,
+     "Te has dejado olvidado un objeto menor en el pueblo/campamento base."
+    ],
+    [
+     9,
+     9,
+     "Das un paso en falso y te cortas con algo. Con suerte no contraerás ninguna enfermedad o infección."
+    ],
+    [
+     10,
+     10,
+     "Aspiras vapores nocivos y quedas ligeramente mareado durante 2d6 minutos. Sufres un penalizador de -2 a todas tus tiradas."
+    ],
+    [
+     11,
+     11,
+     "Pones la mano en una pared para mantener el equilibrio y está asquerosa y pegajosa."
+    ],
+    [
+     12,
+     12,
+     "Metes el pie en un charco que no parecía tan profundo. Bienvenido al infierno de los calcetines mojados."
+    ],
+    [
+     13,
+     13,
+     "Tienes un ataque de hipo que resulta muy molesto y que dura 2d4 minutos."
+    ],
+    [
+     14,
+     14,
+     "No puedes descansar durante la noche debido al insomnio. No recuperas tus puntos de vida normalmente."
+    ],
+    [
+     15,
+     15,
+     "Sufres una indisposición, vomitas todo lo que hayas ingerido en las últimas doce horas."
+    ],
+    [
+     16,
+     16,
+     "Te acatarras, tienes fiebre y te encuentras muy mal. Pierdes 1 de CON y FUE eventualmente y sufres un penalizador a todas tus tiradas de -2 durante 1d4+1 días."
+    ],
+    [
+     17,
+     17,
+     "Tropiezas y te caes, sufriendo 1d4 puntos de daño al golpearte con parte de tu equipo. Hay un 25% de posibilidades de que rompas cualquier objeto delicado que transportes."
+    ],
+    [
+     18,
+     18,
+     "Enfermáis al comer o beber algo en mal estado. Perdéis 1d4 puntos de golpe y recibís un penalizador de -1 a todas vuestras tiradas durante 1d4 días."
+    ],
+    [
+     19,
+     19,
+     "Se te engancha una de tus prendas rasgando la misma."
+    ],
+    [
+     20,
+     20,
+     "Resultas infectado con una enfermedad peligrosa, a elección del narrador, típicamente fiebres tifoideas, malaria o paludismo, cólera, brucelosis (conocidas como fiebres de Marvalar), tuberculosis, meningitis, lepra, viruela, sarampión, peste, hepatitis, sífilis o cualquier otra enfermedad, mágica o natural, que el narrador tenga a bien inventar."
+    ]
+   ],
+   "title": "Inconveniencias menores"
+  },
+  {
+   "n": 8,
+   "name": "Brebajes extraños de efectos extraordinarios",
+   "formula": "1d12",
+   "desc": "Lanzaremos 1d12 para determinar cuál de estos brebajes encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon, en el interior de viales, frascas o recipientes similares:",
+   "rows": [
+    [
+     1,
+     1,
+     "Concentrado de muerte. Tiene el efecto de un horrible rayo de la muerte."
+    ],
+    [
+     2,
+     2,
+     "Crecepelo maravilloso de Fistan. Funciona extremadamente bien."
+    ],
+    [
+     3,
+     3,
+     "Dos pociones mágicas malditas de invisibilidad. El personaje que la ingiera creerá que es invisible, así como todos los que estén a su alrededor. En realidad es todo fruto de una ilusión, y el aventurero es perfectamente visible."
+    ],
+    [
+     4,
+     4,
+     "Poción que incrementa el poder de la parte sombría de la personalidad, produciendo posiblemente un cambio en el alineamiento del personaje. Sus efectos sólo pueden ser revertidos con un conjuro de redención."
+    ],
+    [
+     5,
+     5,
+     "Poción de clonación extrema: pones tu sangre en ella, haces que otra criatura la beba, y tu clon saldrá de sus entrañas pasada una semana o así."
+    ],
+    [
+     6,
+     6,
+     "Poción de eterna juventud: rejuveneces poco a poco, pero exponencialmente, llega un punto en el que rejuveneces un año cada hora hasta morir."
+    ],
+    [
+     7,
+     7,
+     "Recuerdos líquidos encapsulados que pueden beberse para revivirlos en la memoria de manera harto lúcida, una suerte de grabación arcana del pasado."
+    ],
+    [
+     8,
+     8,
+     "Brebaje que materializa la próxima cosa con la que sueñes. Buena suerte."
+    ],
+    [
+     9,
+     9,
+     "Filtro de transcendencia: todas tus características aumentan en un punto, pero es una pócima maldita, y empiezas a transformarte en un ser incorporal, perdiendo tu masa (proceso que durará 1d4 semanas). Sólo un conjuro de quitar maldición podrá sanarte."
+    ],
+    [
+     10,
+     10,
+     "Concentrado de gigantismo. Una vez ingerido, tus extremidades comienzan a crecer de manera desaforada, convirtiéndote en unos días en una suerte de hombre elefante. Pierdes 3 puntos de DES y 3 en CAR, y ganas 2 en CON y 2 en FUE. Sus efectos sólo pueden ser revertidos con un conjuro de restablecimiento."
+    ],
+    [
+     11,
+     11,
+     "Veneno sin efecto inmediato que, pasadas unas horas, se secreta con el sudor, haciendo así la piel del consumidor tóxica."
+    ],
+    [
+     12,
+     12,
+     "Maldición, era solo ácido extra fuerte con apariencia, olor y sabor de aguamiel. Produce la muerte del individuo en unas pocas horas, en una agonía terrorífica."
+    ]
+   ],
+   "title": "Brebajes extraños"
+  },
+  {
+   "n": 9,
+   "name": "Portales fabulosos",
+   "formula": "1d12",
+   "desc": "Lanzaremos 1d12 para determinar cuál de estos portales encuentran nuestros héroes en alguno de los pasadizos dispersos por el megadungeon. El narrador se cuidará de emplear esta tabla con la morigeración requerida, pues algunos de los portales recogidos en la misma son en extremo poderosos.",
+   "rows": [
+    [
+     1,
+     1,
+     "Portal de cambio de sexo de Nébula. Todo aquel que cruce este portal comenzará a sufrir una transformación en sus zonas erógenas que desembocará en un cambio de género. Así pues, el hombre trocará en mujer y la mujer en hombre. Este cambio vendrá parejo a una sensible variación en sus atributos de características. Así la mujer transformada en hombre incrementará su FUE en 1, y el hombre transformado en mujer perderá 1 en su puntuación de FUE. Las demás características pueden cambiar a discreción del narrador."
+    ],
+    [
+     2,
+     2,
+     "Portal de cambio de alineamiento de Fistan. Todo aquel que cruce este portal verá su alineamiento cambiar ostensiblemente. De esta manera, aquel de alineamiento caótico será legal y viceversa."
+    ],
+    [
+     3,
+     3,
+     "Portal de teletransportación involuntaria. Un individuo que cruce este portal se verá inmediatamente teletransportado a un ubicación aleatoria en el megadungeon, pudiendo cambiar de ubicación."
+    ],
+    [
+     4,
+     4,
+     "Portal de destrucción de pergaminos. Un personaje que atraviese este portal transportando cualquier tipo de pergamino, papiro o pasta de papel verá estos consumidos por un fuego mágico de color azul, incluyendo los pergaminos mágicos. Este efecto puede ser especialmente insidioso con el tema de los mapas. Así, el cartógrafo oficioso u oficial del grupo se verá de inmediato privado de sus mapas, siendo destruidos (siempre que cruce el portal). El narrador procederá a retirar el mapa o mapas que haya hecho del megadungeon hasta el momento para destruirlos."
+    ],
+    [
+     5,
+     5,
+     "Portal de pociones invertidas. Este portal revierte, inadvertidamente para el portador, los efectos de las pociones. Así pues, una poción de curar enfermedad provocará una enfermedad; o una poción de curar heridas graves causará el efecto contrario."
+    ],
+    [
+     6,
+     6,
+     "Portal de la carne a la piedra. Un aventurero que cruce este portal se verá transformado de repente en una estatua de piedra. Tendrá derecho a una tirada de salvación para evitar este efecto."
+    ],
+    [
+     7,
+     7,
+     "Portal de clonar. Un personaje que cruce este portal será clonado de inmediato. Su clon aparecerá en un nivel aleatorio del megadungeon. Desde el momento de su aparición, su misión no será otra que la de encontrar a su alter ego y eliminarlo para sustituirlo. El clon estará ataviado con las mismas vestimentas y armado con armas análogas, aunque estas en ningún caso serán mágicas. El clon siempre poseerá el alineamiento inverso del ser copiado."
+    ],
+    [
+     8,
+     8,
+     "Portal de muerte abrupta. El individuo que atraviese este portal cae muerto de inmediato si no supera una tirada de salvación contra muerte. El mismo individuo será transformado en uno de los siguientes muertos vivientes según la preceptiva tirada porcentual: 01-30 zombie, 31-50 necrófago, 51-70 necrario, 71-90 tumulario, 91-100 vampiro. El proceso de transformación en muerto viviente será progresivo. El muerto se levantará al cabo de unas horas, comenzando así su transformación. En la forma de necrario, tumulario o vampiro, el personaje recordará buena parte de sus vivencias, conservando su personalidad."
+    ],
+    [
+     9,
+     9,
+     "Portal de convocar. Este umbral mágico provoca que, cuando alguien lo atraviesa, un monstruo es convocado en las inmediaciones. Cuantos más individuos crucen el portal, más monstruos serán convocados. Las bestias atraídas mágicamente las dejamos a criterio del narrador."
+    ],
+    [
+     10,
+     10,
+     "Portal de envejecimiento o rejuvenecimiento. Este portal, aleatoriamente, puede provocar un envejecimiento prematuro o todo lo contrario en aquellos que lo franqueen. Por ejemplo, y siempre que el sujeto falle una tirada de salvación contra muerte, podrá rejuvenecer 2d20 años o viceversa. Los efectos de este conjuro pueden ser revertidos con un conjuro de quitar maldición."
+    ],
+    [
+     11,
+     11,
+     "Portal de desintegración. Todo el que atraviese este portal quedará desintegrado si no pasa una tirada de salvación contra muerte."
+    ],
+    [
+     12,
+     12,
+     "Portal de teletransportación lejana. El individuo es teletransportado a un lugar lejano, incluyendo otros planos de realidad. A continuación ofrecemos algunos ejemplos de lugares a los que ser teletransportado, pudiendo usar a su vez una tirada de 1d12 para determinar el destino: 1 El interior de la caverna de Shakabpa en las fronteras orientales de Losang. 2 La bodega de El Goblin de Alabastro en las Frondas de los Medianos. 3 En una de las mazmorras bajo el Castillo de Marjalnegro. 4 Algún lugar del cauce del Arroyosauce, cerca de las Colinas Azules, al sur de Robleda. 5 Una de las cámaras mortuorias de una pirámide en Neferu. 6 Cualquier lugar al azar en Vermigor, por ejemplo: en la ciudad de Stejaru, el oasis de Adadara o el oscuro y ominoso bosque de Glavan, al norte de Vasarov. 7 El territorio de una tribu salvaje de extrañas costumbres en lo profundo de las selvas del Barambali, como los mzali o los musamusa. 8 En una gruta frente a un catoblepas en el pantano de Badzar. 9 En una de las catacumbas de La Montaña del Cirineo. 10 En un arrabal oscuro de la ciudad de Xorandor. 11 En el altar sacrificial de Nguoi Rung, en la tierra de los Kamusi en Ziyarid. 12 En el planeta Rastilon."
+    ]
+   ],
+   "title": "Portales fabulosos"
+  },
+  {
+   "n": 10,
+   "name": "Tesoros y objetos singulares",
+   "formula": "2d12",
+   "desc": "Lanzaremos 2d12 para determinar cuál de estos tesoros u objetos encuentran los personajes en sus aventuras en el interior del megadungeon. Esta tabla puede ser empleada para complementar los tesoros descritos en el texto o bien detallar los mismos en nuevas estancias o encuentros ideados por el narrador, el cual deberá completar los poderes o cualidades de algunos de los mismos.",
+   "rows": [
+    [
+     2,
+     2,
+     "El busto parlante de Garldistus. Conoce multitud de leyendas e historias antiguas, empero resulta a la postre insufrible, pues no para de parlotear día y noche."
+    ],
+    [
+     3,
+     3,
+     "El gabinete de las maravillas de Tileus, conocido como el navegante. Contiene una de las colecciones de cartas marinas más extensa en el mundo conocido."
+    ],
+    [
+     4,
+     4,
+     "El enorme diamante perdido de la duquesa Stegarina de Olmeda. Quizás devolverlo sea una buena idea, y pueda conseguirse una recompensa aún mayor."
+    ],
+    [
+     5,
+     5,
+     "Una de las serpientes doradas del Oráculo de Nrasis. Se enrosca alrededor del bastón del mago advirtiéndole de peligros cercanos."
+    ],
+    [
+     6,
+     6,
+     "La casa carreta rodante instantánea de Freglasis, el bardo donjuán, provista de todas las comodidades, incluyendo cocina, baño y hasta seis camas. Necesita al menos dos caballos para tirar de la misma."
+    ],
+    [
+     7,
+     7,
+     "La espada ancestral de la casa Jadolf, que presidía otrora su salón de banquetes sobre la chimenea."
+    ],
+    [
+     8,
+     8,
+     "Las exóticas espadas orientales de lady Asmif, entrenadas en el amor y la muerte. Ambas espadas tienen ego, y no se soportan entre ellas."
+    ],
+    [
+     9,
+     9,
+     "Un sumergible tortuga de caparazón enjoyado de los estanques de Kal-Sturus. Cuando se pronuncia la palabra de mando y se lanza al agua, el pequeño objeto, apenas una figurita, se transforma en una suerte de batiscafo con la forma de una tortuga capaz de sumergirse y avanzar impulsada de forma autónoma por sus aletas. En su interior caben hasta cuatro tripulantes, que pueden ver el exterior a través de ojos de buey practicados en los mamparos del sumergible."
+    ],
+    [
+     10,
+     10,
+     "El lujoso collar de lady Maestzi, regalo de los mejores artesanos enanos por su ayuda en las guerras contra los tritones abisales."
+    ],
+    [
+     11,
+     11,
+     "La enorme balanza de plata que sostenía la estatua de Legis en el más importante tribunal de la ciudad."
+    ],
+    [
+     12,
+     12,
+     "La mesa mística de Yzmarus, cubierta de glifos esotéricos y conjuros, especialmente diseñada para embalsamar, crear golems y objetos mágicos."
+    ],
+    [
+     13,
+     13,
+     "Detector de monstruos. Es un colgante con una piedra redonda de cuarzo translúcido que emite destellos de colores diversos cuando un monstruo se aproxima. Por ejemplo, de color marrón cuando es un muerto viviente, de color verde cuando son trasgos, de color azul cuando se trata de bestias mágicas, etcétera."
+    ],
+    [
+     14,
+     14,
+     "Una varita de rayos nigrománticos que convierte a sus víctimas en esqueletos, siempre que no superen una tirada de salvación contra muerte. Tiene cinco cargas."
+    ],
+    [
+     15,
+     15,
+     "Un cubo de hojalata mágico. Cualquier líquido depositado en el mismo es transformado en agua pura y cristalina."
+    ],
+    [
+     16,
+     16,
+     "Supositorios de limo curativo (curan enfermedades y eliminan venenos, pero a la par pueden producir pequeñas mutaciones)."
+    ],
+    [
+     17,
+     17,
+     "Alfombra mágica voladora de Uztum el Maldito."
+    ],
+    [
+     18,
+     18,
+     "Agujero portátil de teletransporte. Sólo puede transportar a un individuo a un lugar previamente asignado."
+    ],
+    [
+     19,
+     19,
+     "Un par de granadas gema rastilonas (ver La Furia de Rastilon para determinar su poder o que el narrador asigne el daño que provocan al estallar)."
+    ],
+    [
+     20,
+     20,
+     "Diadema de armadura, otorgar un bonificador de 2 a la CA."
+    ],
+    [
+     21,
+     21,
+     "Teseracto de contención. Si golpea a una criatura, quedará encerrada en su interior. Puede contener hasta diez criaturas de tamaño pequeño o mediano."
+    ],
+    [
+     22,
+     22,
+     "Una avispa mecánica voladora del tamaño de un gorrión que puede espiar, pues el mago que controle la misma podrá ver y escuchar a través de la misma. La avispa puede atacar con su aguijón una única vez, conectado a una capsula vítrea que es posible rellenar con la sustancia que escogerá el usuario."
+    ],
+    [
+     23,
+     23,
+     "Corona de conjuración de Nébula, con estrellas por puntas. Otorga poderes mágicos a quien se la ponga y le permite lanzar un número limitado de conjuros."
+    ],
+    [
+     24,
+     24,
+     "La espada mágica +3 Ignis, cuya hoja se cubre de fuego una vez es desenvainada."
+    ]
+   ],
+   "title": "Tesoros y objetos singulares"
+  },
+  {
+   "n": 11,
+   "name": "Trampas variadas",
+   "formula": "1d12",
+   "desc": "Lanzaremos 1d12 para determinar cuál de estas trampas encuentran los personajes en sus aventuras en el interior del megadungeon. Esta tabla puede ser empleada para complementar las trampas ya presentes en el megadungeon o añadirlas en las salas vacías o niveles accesorios que el narrador tenga a bien crear.",
+   "rows": [
+    [
+     1,
+     1,
+     "Trampa de pozo. Esta es la sencilla y prototípica trampa de pozo, cuyo principal daño deviene de la caída que provoca por efecto de la gravedad. La profundidad de la misma puede variar, así como el contenido de su fondo o paredes. Bien puede ser un hueco de piedra redondeado, similar a un pozo de extracción de agua, o un foso cuadrado o rectangular. También puede estar provisto de estacas o cuchillas, o mantenerse anegado de agua, o incluso ácido. Y, cómo no, también podría vivir una criatura en el fondo del mismo, dependiendo si está inundado o no, como anguilas eléctricas, o un monstruo corrosivo, o incluso un cubo gelatinoso atrapado que ocupara todo el fondo de la oquedad. Las variaciones son infinitas…"
+    ],
+    [
+     2,
+     2,
+     "Trampa de cepo o de lazo. Esta trampa puede estar colocada en un baldosa o baldosín hueco, que cuando se pisa cede apresando el tobillo o rompiendo el mismo. Además puede complementarse con partes móviles que refuercen el apresamiento de la extremidad, o púas envenenadas. También se pueden implementar trampas de lazo, aunque estas son más propias de entornos salvajes, aunque su accionamiento es muy similar."
+    ],
+    [
+     3,
+     3,
+     "Trampa de aplastamiento. Otra clásica trampa muy recurrente. Hay variaciones básicas sobre el mismo principio. El funcionamiento es muy sencillo, y se basa en el derrumbe o caída de de una parte del techo sobre los personajes. Este colapso puede esta provocado por el accionamiento de una placa de presión. No solo una parte del techo puede venirse abajo, también muros y otros objetos decorativos, como pesadas estatuas de piedra o metal, etcétera."
+    ],
+    [
+     4,
+     4,
+     "Trampa de muros o techos móviles. Podría considerarse una variación de la trampa de aplastamiento, en propiedad. Como se pueden imaginar, funciona en un espacio relativamente confinado, en el cual, una vez los personajes activan la trampa, quedan atrapados mientras el techo o las paredes comienzan a desplazarse para despachurrar a todos los presentes."
+    ],
+    [
+     5,
+     5,
+     "Trampa de alarma. Este es otro artefacto mecánico recurrente, colocado para delatar la presencia de los personajes, de seguro intrusos en un lugar no deseado. La trampa en sí puede funcionar de muchos modos diversos, bien una placa de presión que haga sonar una campana u otro elemento sonoro en otro lugar, o un cable oculto, etcétera."
+    ],
+    [
+     6,
+     6,
+     "Trampa de cuchillas. Trampa típica donde las haya, muy habitual y de funcionamiento sencillo. Al descargar sus efectos, una o varias cuchillas surgirán de suelo, muros o techo, pendulando sobre el corredor para alcanzar a todo aquel que se encuentre en su rango efectivo."
+    ],
+    [
+     7,
+     7,
+     "Trampa de proyectiles. Tan habitual y recurrente como la trampa de cuchillas sería la de proyectiles. El funcionamiento es igualmente sencillo, pues al accionar la misma, uno o varios proyectiles (dardos, virotes, flechas, guijarros aguzados, cristales, etc.) saldrán despedidos a gran velocidad desde agujeros camuflados en paredes o techos para golpear a los incautos intrusos."
+    ],
+    [
+     8,
+     8,
+     "Trampa deslizante. Una trampa insidiosa donde las haya, que al ser puesta en marcha lanza cualquier sustancia deslizante sobre el corredor o estancia para dificultar el paso de los personajes, que pueden perder el equilibrio o caer. Esta trampa se puede complementar de muy diversas y malévolas maneras, como por ejemplo en un trampa de corredor inclinado que acabe en un precipicio, o en los escalones de una escalera, etcétera."
+    ],
+    [
+     9,
+     9,
+     "Trampa incendiaria. Otro artefacto temible. Al ser accionada, alguna sustancia inflamada se materializa en el tramo de corredor o habitación, incinerando a los presentes. Este efecto puede ser mágico (conjuro de bola de fuego), o bien por la precipitación de sustancias susceptibles de arder, como brea o aceite, etcétera."
+    ],
+    [
+     10,
+     10,
+     "Trampa de gas venenoso. Similar a la trampa incendiaria, salvo que en lugar de una sustancia inflamable se descarga una toxina aérea, el polvo o gas, produciendo diversos efectos sobre sus víctimas."
+    ],
+    [
+     11,
+     11,
+     "Trampa con monstruo. Esta trampa es también bastante habitual. El funcionamiento es simple donde los haya, aunque puede complicarse mucho, según imaginemos situaciones variadas. Básicamente la trampa, una vez descargada, abre un habitáculo donde espera algún tipo de bestia, normalmente algo parecido a un golem, gárgola o similar."
+    ],
+    [
+     12,
+     12,
+     "Trampa mágica de descarga de conjuros. Esta es otra trampa muy peligrosa, habitual en dungeons de nivel avanzado. La trampa en sí es muy sencilla, simplemente un hechizo cualquiera dentro de los disponibles cuyos efectos se descargan una vez la trampa es activada. Típicamente encontramos trampas mágicas del conjuro de bola de fuego, o manos ardientes o de sortilegios semejantes. Como decíamos, las posibilidades son muy variadas, tantas como conjuros disponibles. Notas"
+    ]
+   ],
+   "title": "trampas variadas"
+  }
+ ]
+}

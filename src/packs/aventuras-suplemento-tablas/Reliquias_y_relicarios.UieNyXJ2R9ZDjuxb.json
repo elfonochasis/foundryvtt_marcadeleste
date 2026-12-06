@@ -1,0 +1,287 @@
+{
+ "_id": "UieNyXJ2R9ZDjuxb",
+ "name": "Reliquias y relicarios",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Habremos de lanzar 1d12 para determinar cuál de estas reliquias encuentran nuestros héroes en alguno de los tesoros dispersos por el megadungeon: (Vestir el megadungeon)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "Gpb231ZeVwYmUXPC",
+   "type": "text",
+   "name": "Leche materna de una sacerdotisa de la orden de Murien, procedente de Dormunder, conservada en múltiples viales enjoyados. Tiene poderes curativos, puede otorgar fuerza sobrehumana a los puros de corazón.",
+   "text": "Leche materna de una sacerdotisa de la orden de Murien, procedente de Dormunder, conservada en múltiples viales enjoyados. Tiene poderes curativos, puede otorgar fuerza sobrehumana a los puros de corazón.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.Gpb231ZeVwYmUXPC"
+  },
+  {
+   "_id": "acertefl4EMI507F",
+   "type": "text",
+   "name": "Una baldosa con sangre de un avatar de Ozorak arrancada del templo donde estaba originalmente y transportada en un relicario con siete velos. Si esta baldosa, indestructible, es colocada en el suelo de una casa, la misma se torna inexpugnable para todo aquel que no sea formalmente invitado por el dueño.",
+   "text": "Una baldosa con sangre de un avatar de Ozorak arrancada del templo donde estaba originalmente y transportada en un relicario con siete velos. Si esta baldosa, indestructible, es colocada en el suelo de una casa, la misma se torna inexpugnable para todo aquel que no sea formalmente invitado por el dueño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.acertefl4EMI507F"
+  },
+  {
+   "_id": "sKeWSUJSiLN5UTqd",
+   "type": "text",
+   "name": "Un gran edículo portátil con los restos entreverados de numerosos reyes brujos de Aaxi (un viejo reino desaparecido hace milenios que existía en la frontera entre Neferu y Barambali), saqueados de sus cámaras reales. Su poder concentrado crea un vórtice que potencia la magia a su alrededor.",
+   "text": "Un gran edículo portátil con los restos entreverados de numerosos reyes brujos de Aaxi (un viejo reino desaparecido hace milenios que existía en la frontera entre Neferu y Barambali), saqueados de sus cámaras reales. Su poder concentrado crea un vórtice que potencia la magia a su alrededor.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.sKeWSUJSiLN5UTqd"
+  },
+  {
+   "_id": "x9pnvP0tzRZRYDpC",
+   "type": "text",
+   "name": "La cabeza momificada de la vampiresa Filisabet de Gärgovi (Vermigor), colocada en una urna vítrea de cristales de cuarzo citrino. Su presencia aleja a los vampiros, pero es muy importante que no le dé la luz del mediodía. Cuando un vampiro está cerca, los ojos de la cabeza se abren, iluminados desde el interior por una luz roja tenebrosa.",
+   "text": "La cabeza momificada de la vampiresa Filisabet de Gärgovi (Vermigor), colocada en una urna vítrea de cristales de cuarzo citrino. Su presencia aleja a los vampiros, pero es muy importante que no le dé la luz del mediodía. Cuando un vampiro está cerca, los ojos de la cabeza se abren, iluminados desde el interior por una luz roja tenebrosa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.x9pnvP0tzRZRYDpC"
+  },
+  {
+   "_id": "wvmDRKlBaWldI06j",
+   "type": "text",
+   "name": "Recortes de uñas del sumo profeta nirmalí Shuma, guardados en una caja ornada. Se dice que aquel que los posea es el legítimo señor del reino del templo fortaleza de Agetta (a las afueras de Madhur) y podrá acceder a su sala del tesoro, sellada herméticamente desde tiempo inmemorial.",
+   "text": "Recortes de uñas del sumo profeta nirmalí Shuma, guardados en una caja ornada. Se dice que aquel que los posea es el legítimo señor del reino del templo fortaleza de Agetta (a las afueras de Madhur) y podrá acceder a su sala del tesoro, sellada herméticamente desde tiempo inmemorial.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.wvmDRKlBaWldI06j"
+  },
+  {
+   "_id": "hanQLEWakhRqBDbu",
+   "type": "text",
+   "name": "Anillo nupcial hecho del prepucio calcificado de san Goberto de Kavaduz, prior de la orden y fundador de la capilla homónima siglos atrás. Su simple contacto causa orgasmos extáticos en mujeres. Se conserva en un tubo de cristal ornado.",
+   "text": "Anillo nupcial hecho del prepucio calcificado de san Goberto de Kavaduz, prior de la orden y fundador de la capilla homónima siglos atrás. Su simple contacto causa orgasmos extáticos en mujeres. Se conserva en un tubo de cristal ornado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.hanQLEWakhRqBDbu"
+  },
+  {
+   "_id": "mPBZoqbF1nFQdVOu",
+   "type": "text",
+   "name": "La mano momificada de san Cleosio de Valaz. Cada vez que se le pide un deseo, baja uno de sus dedos y retuerce los deseos egoístas para convertirlos en lecciones morales para aquel que lo pidió. En toda su historia solo se le han pedido dos deseos.",
+   "text": "La mano momificada de san Cleosio de Valaz. Cada vez que se le pide un deseo, baja uno de sus dedos y retuerce los deseos egoístas para convertirlos en lecciones morales para aquel que lo pidió. En toda su historia solo se le han pedido dos deseos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.mPBZoqbF1nFQdVOu"
+  },
+  {
+   "_id": "TGHJLtSQKIKL2ZDs",
+   "type": "text",
+   "name": "Los huesos de la virtuosa Giberta, la cabra que alimentó al profeta Sodias en su momento de mayor necesidad. Además de ser santificada por ello, sus huesos, guardados en un altar portátil con una estatua de la cabra, protegen de los elementos a todo aquel que ore cerca de ellos.",
+   "text": "Los huesos de la virtuosa Giberta, la cabra que alimentó al profeta Sodias en su momento de mayor necesidad. Además de ser santificada por ello, sus huesos, guardados en un altar portátil con una estatua de la cabra, protegen de los elementos a todo aquel que ore cerca de ellos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.TGHJLtSQKIKL2ZDs"
+  },
+  {
+   "_id": "gUTZR3urA5jZSVu0",
+   "type": "text",
+   "name": "El garrote con el que dieron muerte al bienaventurado Teolosio mártir. Se dice que en manos de un verdadero creyente de Valion es un arma que puede atravesar incluso protecciones impenetrables.",
+   "text": "El garrote con el que dieron muerte al bienaventurado Teolosio mártir. Se dice que en manos de un verdadero creyente de Valion es un arma que puede atravesar incluso protecciones impenetrables.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.gUTZR3urA5jZSVu0"
+  },
+  {
+   "_id": "HWFaPTZSvAFbd8Zd",
+   "type": "text",
+   "name": "El dedo índice momificado del Primer Emperador del Imperio Refulgente, reconocible porque es imposible quitarle su anillo imperial. Se guarda en un gran relicario confeccionado con espuma de mar, estuco ebúrneo, madreperla y oro. Aquel que posee el dedo es inmune a todo veneno, enfermedad, decaimiento, pérdida de puntos de características y niveles.",
+   "text": "El dedo índice momificado del Primer Emperador del Imperio Refulgente, reconocible porque es imposible quitarle su anillo imperial. Se guarda en un gran relicario confeccionado con espuma de mar, estuco ebúrneo, madreperla y oro. Aquel que posee el dedo es inmune a todo veneno, enfermedad, decaimiento, pérdida de puntos de características y niveles.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.HWFaPTZSvAFbd8Zd"
+  },
+  {
+   "_id": "vcsJ5c4BYXnY3ICF",
+   "type": "text",
+   "name": "La túnica de monje de Cucufato de Salmanasar. Estos hábitos raídos protegen del frío extremo, de las enfermedades y venenos, manteniendo caliente y seco al individuo que los porte. Pero, a la par, induce al propietario a un estado de bienaventuranza, contención, frugalidad y humildad, despojándose de todo objeto de valor que porte, incluso armas.",
+   "text": "La túnica de monje de Cucufato de Salmanasar. Estos hábitos raídos protegen del frío extremo, de las enfermedades y venenos, manteniendo caliente y seco al individuo que los porte. Pero, a la par, induce al propietario a un estado de bienaventuranza, contención, frugalidad y humildad, despojándose de todo objeto de valor que porte, incluso armas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.vcsJ5c4BYXnY3ICF"
+  },
+  {
+   "_id": "qswMuvgzCJxy5GNK",
+   "type": "text",
+   "name": "La cabellera rubia e increíblemente fuerte y larga de santa Moasia, trenzada en una cuerda de veinte metros de longitud y guardada en una caja enjoyada.",
+   "text": "La cabellera rubia e increíblemente fuerte y larga de santa Moasia, trenzada en una cuerda de veinte metros de longitud y guardada en una caja enjoyada.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!UieNyXJ2R9ZDjuxb.qswMuvgzCJxy5GNK"
+  }
+ ],
+ "formula": "1d12",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!UieNyXJ2R9ZDjuxb"
+}

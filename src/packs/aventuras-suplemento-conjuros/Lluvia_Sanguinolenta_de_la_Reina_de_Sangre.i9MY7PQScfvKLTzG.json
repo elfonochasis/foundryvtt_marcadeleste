@@ -1,0 +1,34 @@
+{
+ "_id": "i9MY7PQScfvKLTzG",
+ "name": "Lluvia Sanguinolenta de la Reina de Sangre",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este es un conjuro cuyo origen se fía en Vermigor, y es emplea do únicamente por nigromantes o magos malvados. Cuando se lanza este encantamiento impío, sobre la cabeza del conju rador se arremolinan nubarrones oscuros como el alma de un vampiro, que poco después comienzan arrojar una lluvia de sangre preñada de energía negativa. Cuando las gotas de esta sangre entren en contacto con la piel desnuda de cualquier criatura, comenzarán a drenar su energía vital. Las gotas per manecen sobre la piel de la víctima durante apenas unos se gundos, agrietándose a continuación, como si se secaran súbi tamente, para después transformarse en polvo y desaparecer en una nube pulverulenta, arrastrada por las rachas de viento. Toda criatura afectada sufrirá1d4 puntos de daño durante cada asalto que permanezca bajo la lluvia. Cada dos asaltos bajo la lluvia sanguinolenta, cada víctima sufrirá adicional mente 1 punto de daño a su Constitución siempre que no supere una tirada de salvación contra veneno o muerte.</p><p><em>Fuente: Tomo de magia (SP1).</em></p>",
+  "level": 2,
+  "school": "",
+  "castingTime": "",
+  "range": "10 metros/nivel",
+  "duration": "1 asalto/nivel",
+  "save": "TS contra conjuros (ver texto)",
+  "type": "arcane",
+  "classes": "Mago, Elfo",
+  "formula": "1d4",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!i9MY7PQScfvKLTzG"
+}

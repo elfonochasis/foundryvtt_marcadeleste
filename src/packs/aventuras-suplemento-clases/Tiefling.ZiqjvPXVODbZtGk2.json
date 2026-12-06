@@ -1,0 +1,364 @@
+{
+ "_id": "ZiqjvPXVODbZtGk2",
+ "name": "Tiefling",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Requisitos:</b> DES 12, INT 14. <b>Dado de golpe:</b> 1d4. <b>Nivel máximo:</b> 10. Híbrido de ser infernal y humano. Ataca como el ladrón y salva como el mago. No usa armaduras ni escudos; cualquier arma.</p><p>Infravisión 20 m; +4 a las salvaciones contra fuego, frío y electricidad; abisal como idioma adicional. Usa las habilidades de ladrón a un nivel inferior (mínimo 1). Lanza conjuros como un mago y conoce automáticamente un hechizo por nivel de personaje; no puede aprender otros.</p><p><em>El suplemento no imprime tabla de PX del tiefling: se usa la del ladrón.</em></p><p><em>Fuente: Bestiario (BS1), p. 28.</em></p>",
+  "hitDie": 4,
+  "primaryAbility": "des",
+  "requirements": {
+   "fue": 0,
+   "des": 12,
+   "con": 0,
+   "int": 14,
+   "sab": 0,
+   "car": 0
+  },
+  "casting": "arcane",
+  "armorText": "Ninguna",
+  "weaponText": "Cualquiera",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 10,
+  "hpFixedFrom": 0,
+  "hpFixed": 0,
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 2,
+    "xp": 1200,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 3,
+    "xp": 2500,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 4,
+    "xp": 5000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 5,
+    "xp": 10000,
+    "ba": 2,
+    "thac0": 17,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 6,
+    "xp": 20000,
+    "ba": 2,
+    "thac0": 17,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 7,
+    "xp": 40000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 8,
+    "xp": 80000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 9,
+    "xp": 160000,
+    "ba": 4,
+    "thac0": 15,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 10,
+    "xp": 280000,
+    "ba": 4,
+    "thac0": 15,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 11,
+    "xp": 400000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 12,
+    "xp": 520000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 13,
+    "xp": 640000,
+    "ba": 6,
+    "thac0": 13,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 14,
+    "xp": 760000,
+    "ba": 6,
+    "thac0": 13,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 15,
+    "xp": 880000,
+    "ba": 7,
+    "thac0": 12,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 16,
+    "xp": 1000000,
+    "ba": 7,
+    "thac0": 12,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 17,
+    "xp": 1100000,
+    "ba": 8,
+    "thac0": 11,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 18,
+    "xp": 1250000,
+    "ba": 8,
+    "thac0": 11,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 19,
+    "xp": 1350000,
+    "ba": 9,
+    "thac0": 10,
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 20,
+    "xp": 1500000,
+    "ba": 9,
+    "thac0": 10,
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   }
+  ],
+  "secondary": false
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZiqjvPXVODbZtGk2"
+}

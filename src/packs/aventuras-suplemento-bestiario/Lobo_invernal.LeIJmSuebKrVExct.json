@@ -1,0 +1,107 @@
+{
+ "_id": "LeIJmSuebKrVExct",
+ "name": "Lobo invernal",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 27,
+   "max": 27
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "",
+  "alignment": "",
+  "xp": 500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Valor del de tesoro: Ninguno Alineamiento: Caótico  Estos seres son grandes lobos con una inteligencia casi humana. Son muy bellos, con un pelaje reluciente color blanco o plateado y los ojos color azul pálido o plateado. Su hábitat natural son las montañas, zonas árticas o cualquier yermo nevado. Son capaces de comunicarse con otros lobos y en ocasiones lideran manadas. También pueden comunicarse con criaturas inteligentes hablando una versión simple del idioma común. Con frecuencia son utilizados como compañeros de caza por los gigantes de la escarcha. Pueden exhalar un chorro de frío de sus pulmones una vez cada 10 asaltos, causando 6d4 puntos de daño de frío a todos los objetivos a 3 metros delante de él. Una salvación contra arma de aliento exitosa reduce el daño a la mitad. Los ataques de frío no les causan daño, sin embargo los de fuego infligen 1 punto de daño adicional por cada dado de daño. Una piel de lobo invernal en buenas condiciones puede llegar a valer 5.000 monedas de oro en el mercado libre.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5; DG 6; MV 18 metros; ATQ 1 mordedura (3d4); TS G6; ML 9.</p><p><em>Fuente: Compendio de reglas.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "6BD9pds5PwksLUZB",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!LeIJmSuebKrVExct.6BD9pds5PwksLUZB"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Lobo invernal",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!LeIJmSuebKrVExct"
+}

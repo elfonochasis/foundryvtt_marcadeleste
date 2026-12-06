@@ -1,0 +1,107 @@
+{
+ "_id": "BnuOn08ey3wwd2YB",
+ "name": "Duergar",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 24,
+   "max": 24
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 7,
+  "movementText": "7 metros",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "1.600",
+  "alignment": "caótico",
+  "xp": 250,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Cuando Penumbra perdió la guerra ante Valion, la raza de los enanos se dividió en dos: aquellos que deseaban quedarse cerca de la superficie y aquellos que querían volver a la Suboscuridad con su madre. Aunque inicialmente esta división fue pacífica, el reparto de los objetos mágicos creados por los enanos durante siglos en la Suboscuridad cambió pronto este hecho. Varios de los objetos mágicos más poderosos fueron creados no por un solo artesano, sino por un grupo, algunos de cuyos componentes deseaban quedarse en la superficie y otros irse. Las decisiones de quién se quedaba con qué frustraron a ambas partes primero y las enfrentaron después, llegando a producirse una nueva guerra entre los enanos de la superficie y los que deseaban seguir a Penumbra, ahora llamados “duergars”. Aunque los duergars perdieron esta guerra, empujándolos al borde de la extinción, aún quedan varios miles distribuidos por la Suboscuridad. Los duergars presentan el mismo aspecto que un enano, excepto por el hecho de que tienen la piel de color gris o negra y cabellos y barbas blancos. Su constante necesidad de esconderse y la continua exposición a los efluvios psíquicos de la Suboscuridad les ha hecho desarrollar una extraordinaria capacidad: pueden lanzar el hechizo Invisibilidad una vez al día. Elfos oscuros Sin duda alguna, son los dueños nominales de la Suboscuridad. Los elfos oscuros tienen grabado en lo más profundo de su ser la esencia de la elegancia, la crueldad, el refinamiento, el odio, la inteligencia y la inquina que toda criatura profundamente malvada posee. Orgullosos hijos de Penumbra, a la que adoran bajo el nombre de Dregol, llevan siglos maniobrando para hacerse con el control de toda la Suboscuridad y lanzar todas las fuerzas de esta contra la superficie, lugar que odian y aman a partes iguales y que todos, en su fuero interno, creen que les pertenece. Los malvados elfos oscuros son el epítome de la astucia y, por ello, son profundamente temidos tanto en la superficie, donde su presencia inspira un tremendo pavor, como en la Suboscuridad, donde son vistos con un respeto más cercano al miedo que a otra cosa. Debido a que el acento de esta obra está puesto en ellos, entregamos diversos perfiles de estas criaturas. Adicionalmente a las características indicadas en sus perfiles, todos los elfos oscuros tienen la capacidad innata de lanzar una vez al día los hechizos Fuego feérico y Oscuridad. Elfo oscuro</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 5+1; MV 7 metros; ATQ 1 (1d8+1); TS G5; ML 8.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "T73DAX7MxQ19njnW",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!BnuOn08ey3wwd2YB.T73DAX7MxQ19njnW"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Duergar",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!BnuOn08ey3wwd2YB"
+}
