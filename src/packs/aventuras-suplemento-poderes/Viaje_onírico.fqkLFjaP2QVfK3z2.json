@@ -1,0 +1,34 @@
+{
+ "_id": "fqkLFjaP2QVfK3z2",
+ "name": "Viaje onírico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicoteleportación. <b>Coste en PFP: 1.</b> Alcance: 150 metros/nivel del psiónico. Duración: 1 hora/nivel del psiónico. Área: Personal.</p><p>Este poder permite viajar por el plano onírico. Al contrario que en el viaje astral, en el viaje onírico el psiónico entra en el plano de los sueños con su propio cuerpo, sin dejar nada atrás. Una vez dentro del plano onírico puede acceder a la mente de criaturas capaces de soñar, penetrando en sus propios sueños, algo que es inherentemente peligroso. Para usar esta competencia el lanzador tiene que estar durmiendo. Una vez dormido, pergeña un sueño que implica un viaje desde su posición actual al lugar que desea alcanzar. El psiónico puede llevar consigo criaturas adicionales, pero éstas deben estar dormidas también y en contacto físico con el lanzador. Se puede llevar a una persona por cada tres niveles de místico del lanzador. Una vez dentro del plano onírico, las personas acompañantes no necesitan ya estar con contacto físico con el psiónico, aunque volverán al plano material una vez el místico despierte, siempre que se hayan mantenido dentro de los 150 metros de alcance del poder. Si un acompañante se separa más allá de esos 150 metros o se pierde, cuando el psiónico despierte el acompañante se quedará extraviado en el plano onírico incapaz de retornar al plano material, durmiendo hasta morir, a no ser que el místico u otra persona decidan usar el poder para volver en su búsqueda y rescatarlo.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "150 metros/nivel del psiónico",
+  "duration": "1 hora/nivel del psiónico",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fqkLFjaP2QVfK3z2"
+}

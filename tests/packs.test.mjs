@@ -262,7 +262,7 @@ test("system.json agrupa todos los compendios en una carpeta por juego", () => {
 
 test("suplementos de Aventuras: compendios con prefijo, sin duplicar el manual base", { skip: !has }, () => {
   const sup = allPacks.filter(p => p.startsWith("aventuras-suplemento-"));
-  for (const t of ["conjuros", "clases", "bestiario", "armas", "armaduras", "equipo", "objetos-magicos", "tablas"]) assert.ok(sup.includes(`aventuras-suplemento-${t}`), `falta aventuras-suplemento-${t}`);
+  for (const t of ["conjuros", "clases", "bestiario", "armas", "armaduras", "equipo", "objetos-magicos", "tablas", "poderes", "rasgos"]) assert.ok(sup.includes(`aventuras-suplemento-${t}`), `falta aventuras-suplemento-${t}`);
   const names = p => new Set(load(p).map(d => d.name.toLowerCase()));
   for (const t of ["conjuros", "bestiario", "armas", "objetos-magicos"]) {
     const base = names(`aventuras-${t}`);
@@ -271,4 +271,16 @@ test("suplementos de Aventuras: compendios con prefijo, sin duplicar el manual b
   for (const c of ["Samurái", "Ninja", "Místico (monje)", "Místico psiónico", "Dracónido", "Tiefling"]) assert.ok(load("aventuras-suplemento-clases").some(d => d.name === c), c);
   const man = JSON.parse(fs.readFileSync(new URL("../system.json", import.meta.url))).packs;
   assert.ok(man.filter(m => m.name.includes("suplemento")).every(m => m.label.startsWith("Suplemento: ")));
+});
+
+test("suplementos: poderes psiónicos, personajes de Xorandor, artefactos y tablas de la Miscelánea", { skip: !has }, () => {
+  const pw = load("aventuras-suplemento-poderes");
+  assert.ok(pw.length >= 100); for (const d of pw) { assert.equal(d.system.type, "psi"); assert.ok(d.system.description.length > 60, d.name); }
+  for (const n of ["Teleportación", "Golpe mental", "Mente en blanco", "Trance de combate"]) assert.ok(pw.some(d => d.name === n), n);
+  const bs = load("aventuras-suplemento-bestiario");
+  for (const n of ["Basira", "Príncipe Xorandar", "Dracoliche rojo", "Fantasma mejorado", "Xorn"]) assert.ok(bs.some(d => d.name === n), n);
+  const mg = load("aventuras-suplemento-objetos-magicos").map(d => d.name);
+  for (const n of ["Baraja de Nébula", "Martillo de Moru", "Hoja vorpal"]) assert.ok(mg.includes(n), n);
+  assert.ok(load("aventuras-suplemento-tablas").some(t => t.name.startsWith("Pociones")));
+  assert.ok(load("aventuras-suplemento-clases").every(c => c.system.features.length > 0), "cada clase del suplemento lleva sus rasgos");
 });

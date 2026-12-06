@@ -1,0 +1,181 @@
+{
+ "_id": "1O9uWHPk8Zm4JsyW",
+ "name": "Nelenal",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 17,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 78,
+   "max": 78
+  },
+  "ac": {
+   "value": -4,
+   "alt": "23"
+  },
+  "ba": 11,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 4,
+   "paralisis": 5,
+   "aliento": 4,
+   "conjuros": 7
+  },
+  "saveText": "Cle17",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 15750,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Hechizos</p><p>Nivel 1: Curar heridas leves (2), Luz, Pisar cual araña, Protección</p><p>contra el mal (2), Quitar miedo (2).</p><p>Nivel 2: Dominar (2), Retener persona (3), Silencio (2).</p><p>Nivel 3: Curar enfermedad, Disipar magia, Hablar con los muertos</p><p>(2), Localizar objeto, Oscuridad permanente.</p><p>Nivel 4: Causar heridas graves, Detectar mentiras, Neutralizar veneno, Protección contra el mal en grupo, Ramas en serpientes.</p><p>Nivel 5: Alejar alma, Causar heridas críticas, Golpe flamígero, Plaga</p><p>de insectos.</p><p>Nivel 6: Barrera de cuchillas, Perder el camino, Dañar (2).</p><p>Nivel 7: Restablecimiento (2).</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Prestigio:</b> 10</p><p><b>Resistencia a la magia:</b> 75%</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "mbhQB8aNLbPeukaa",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+5",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1O9uWHPk8Zm4JsyW.mbhQB8aNLbPeukaa"
+  },
+  {
+   "_id": "hEpOpCmw3PoxeloX",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+5",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1O9uWHPk8Zm4JsyW.hEpOpCmw3PoxeloX"
+  },
+  {
+   "_id": "ukPtHFPMI2mJb1pL",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+5",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1O9uWHPk8Zm4JsyW.ukPtHFPMI2mJb1pL"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Nelenal",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!1O9uWHPk8Zm4JsyW"
+}

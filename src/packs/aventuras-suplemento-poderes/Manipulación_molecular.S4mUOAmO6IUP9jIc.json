@@ -1,0 +1,34 @@
+{
+ "_id": "S4mUOAmO6IUP9jIc",
+ "name": "Manipulación molecular",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicokinética. <b>Coste en PFP: 3.</b> Alcance: 10 metros. Duración: Permanente. Área: Especial.</p><p>Permite al psiónico alterar la composición molecular de la materia de un objeto tornándolo quebradizo y débil. El objeto así manipulado no presenta modificaciones, pero se romperá si se utiliza normalmente. Sin embargo, si un objeto afectado por este poder es tratado con delicadeza, solo tendrá una posibilidad entre seis de romperse por cada asalto de uso. A mayor nivel del psiónico, mayor será el objeto que podrá manipular con esta maestría, usando esta tabla como referencia: Nivel del psiónico Objeto equivalente a manipular Cordeles y similares Cuerdas ligeras, cordelería de cuero, cordeles gruesos y similares Cuerdas pesadas, cintas de cuero, cables finos Cables gruesos, tablas de madera normales Cadenas finas de hierro, tablas de madera gruesas Barras de hierro finas, cadenas no muy gruesas de acero, tablas de madera de gran grosor Grilletes, cadenas de acero, tablas de maderas reforzada Barras de hierro, puertas de madera gruesas y similares Barras de hierro, barras de acero finas, puertas de madera muy gruesas Muros de piedra (una porción equivalente al tamaño de un humano normal) Cota de mallas mágica, daga mágica Hacha mágica, maza mágica Escudo mágico Armadura de placas mágica, espada mágica</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "10 metros",
+  "duration": "Permanente",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!S4mUOAmO6IUP9jIc"
+}

@@ -1,0 +1,463 @@
+{
+ "_id": "SLPegQy57aZQnqSC",
+ "name": "Objetos varios: vestimentas y protección",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Objeto mágico vario al azar (categoría de vestimentas). (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "TzjbwD6mvxmI4caF",
+   "type": "text",
+   "name": "Botas de Velocidad: Doblan el movimiento (3 turnos/día).",
+   "text": "Botas de Velocidad: Doblan el movimiento (3 turnos/día).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.TzjbwD6mvxmI4caF"
+  },
+  {
+   "_id": "b5JF5u9KXPVP5bx6",
+   "type": "text",
+   "name": "Botas de Elfo: Sigilo casi infalible (90%).",
+   "text": "Botas de Elfo: Sigilo casi infalible (90%).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.b5JF5u9KXPVP5bx6"
+  },
+  {
+   "_id": "28VCHAbME5fflTFO",
+   "type": "text",
+   "name": "Capa de Invisibilidad: Como el hechizo.",
+   "text": "Capa de Invisibilidad: Como el hechizo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.28VCHAbME5fflTFO"
+  },
+  {
+   "_id": "sbjIWgPwdSkMr4nF",
+   "type": "text",
+   "name": "Capa de Desplazamiento: -2 al ser atacado.",
+   "text": "Capa de Desplazamiento: -2 al ser atacado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.sbjIWgPwdSkMr4nF"
+  },
+  {
+   "_id": "cWENIdDddME5auF5",
+   "type": "text",
+   "name": "Guanteletes de Fuerza: Fuerza 18 o +3 al daño.",
+   "text": "Guanteletes de Fuerza: Fuerza 18 o +3 al daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.cWENIdDddME5auF5"
+  },
+  {
+   "_id": "880lauBDpN3PhZmY",
+   "type": "text",
+   "name": "Cinto de Enano: Visión en la oscuridad y +1 a Constitución.",
+   "text": "Cinto de Enano: Visión en la oscuridad y +1 a Constitución.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.880lauBDpN3PhZmY"
+  },
+  {
+   "_id": "Zi3LdUyPkl5Bu67y",
+   "type": "text",
+   "name": "Gorra de Disfraz: Cambia tu forma física.",
+   "text": "Gorra de Disfraz: Cambia tu forma física.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.Zi3LdUyPkl5Bu67y"
+  },
+  {
+   "_id": "pBbe69K4atfZblvP",
+   "type": "text",
+   "name": "Manto de Resistencia: +1 a todas las Salvaciones.",
+   "text": "Manto de Resistencia: +1 a todas las Salvaciones.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.pBbe69K4atfZblvP"
+  },
+  {
+   "_id": "1UiQyAmnaEhv8d4O",
+   "type": "text",
+   "name": "Brazales de Defensa: Fijan CA en 6 o dan +2.",
+   "text": "Brazales de Defensa: Fijan CA en 6 o dan +2.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.1UiQyAmnaEhv8d4O"
+  },
+  {
+   "_id": "0diZClEWzMLVUfcu",
+   "type": "text",
+   "name": "Botas de Levitación: Subir/bajar a voluntad.",
+   "text": "Botas de Levitación: Subir/bajar a voluntad.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.0diZClEWzMLVUfcu"
+  },
+  {
+   "_id": "LnfYSmMZ0OL3yxlu",
+   "type": "text",
+   "name": "Guantes de Destreza: +1 a Destreza y robar bolsillos.",
+   "text": "Guantes de Destreza: +1 a Destreza y robar bolsillos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.LnfYSmMZ0OL3yxlu"
+  },
+  {
+   "_id": "rkYTz2NM1X0XrEWg",
+   "type": "text",
+   "name": "Yelmo de Comprensión: Leer cualquier idioma.",
+   "text": "Yelmo de Comprensión: Leer cualquier idioma.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.rkYTz2NM1X0XrEWg"
+  },
+  {
+   "_id": "T4TWxCflb50RMfG8",
+   "type": "text",
+   "name": "Zapatillas de Telaraña: Caminar por paredes/techos.",
+   "text": "Zapatillas de Telaraña: Caminar por paredes/techos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.T4TWxCflb50RMfG8"
+  },
+  {
+   "_id": "TVtVw9vxM98O7pSv",
+   "type": "text",
+   "name": "Manto de la Rata: Transformarse en rata (1/día).",
+   "text": "Manto de la Rata: Transformarse en rata (1/día).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.TVtVw9vxM98O7pSv"
+  },
+  {
+   "_id": "1wxXaGm5QXqPcvuP",
+   "type": "text",
+   "name": "Botas de Siete Leguas: Gran salto de hasta 10 metros.",
+   "text": "Botas de Siete Leguas: Gran salto de hasta 10 metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.1wxXaGm5QXqPcvuP"
+  },
+  {
+   "_id": "f9HpE7vyq0EmAJLp",
+   "type": "text",
+   "name": "Túnica de Colores: Ciega a enemigos cercanos (1/día).",
+   "text": "Túnica de Colores: Ciega a enemigos cercanos (1/día).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.f9HpE7vyq0EmAJLp"
+  },
+  {
+   "_id": "ckF33C5TIiKPvAdO",
+   "type": "text",
+   "name": "Capa de la Mantarraya: Respirar y nadar bajo el agua.",
+   "text": "Capa de la Mantarraya: Respirar y nadar bajo el agua.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.ckF33C5TIiKPvAdO"
+  },
+  {
+   "_id": "PRW2tg1Ic4DeGGdH",
+   "type": "text",
+   "name": "Yelmo de Telepatía: Leer mentes a 20 metros.",
+   "text": "Yelmo de Telepatía: Leer mentes a 20 metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.PRW2tg1Ic4DeGGdH"
+  },
+  {
+   "_id": "6C1DeAngss1I6n3z",
+   "type": "text",
+   "name": "Brazales de Tiro: +2 al ataque con arcos.",
+   "text": "Brazales de Tiro: +2 al ataque con arcos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.6C1DeAngss1I6n3z"
+  },
+  {
+   "_id": "A4nBcQv5hK5O1kTe",
+   "type": "text",
+   "name": "Sombrero de Sabio: +2 a chequeos de conocimiento.",
+   "text": "Sombrero de Sabio: +2 a chequeos de conocimiento.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!SLPegQy57aZQnqSC.A4nBcQv5hK5O1kTe"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!SLPegQy57aZQnqSC"
+}

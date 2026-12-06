@@ -1,0 +1,34 @@
+{
+ "_id": "x2A53qqiUD7IhMgI",
+ "name": "Barrera inercial",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicokinética. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: 1 turno. Área: 3 metros diámetro.</p><p>Este poder crea una barrera de energía psiónica elástica alrededor del lanzador que se mueve con él, protegiendo a todos los que se encuentren dentro del área de diversos efectos, según se refiere a continuación: • Reduce el daño de proyectiles (incluyendo aquellos de naturaleza mágica) en un rango equivalente al nivel del psiónico (la barrera inercial de un psiónico de nivel seis reducirá el daño de los proyectiles en seis puntos). • Aporta un bonificador +1 por cada dos niveles del psiónico para todas las tiradas de salvación contra armas de aliento o similares (por ejemplo, gases venenosos). • Reduce el daño por fuego o caída a la mitad. • Aporta un 5% de posibilidades por nivel del lanzador de que determinados tipos de ataque (frascos de aceite, escupitajos de ácido, haces de rayos o similares) sean reflectados, repelidos o rebotados. • Evita el movimiento de criaturas al interior del área protegida excepto aquellas seleccionadas por el lanzador.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 turno",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!x2A53qqiUD7IhMgI"
+}

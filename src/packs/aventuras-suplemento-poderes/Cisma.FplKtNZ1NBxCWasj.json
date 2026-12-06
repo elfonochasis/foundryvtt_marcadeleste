@@ -1,0 +1,34 @@
+{
+ "_id": "FplKtNZ1NBxCWasj",
+ "name": "Cisma",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Metapsiónica. <b>Coste en PFP: 5.</b> Alcance: 0 (solo el psiónico). Duración: 1 turno. Área: Personal.</p><p>Permite al psiónico dividir su mente en dos partes separadas independientes la una de la otra y totalmente autónomas. La mente escindida no controla las funciones físicas del sujeto, pero puede usar poderes psiónicos como si dispusiera de seis niveles menos que el psiónico que haya lanzado el cisma, aunque ambas mentes emplean la misma fuente de PFP, la propia del místico. Empezando por el primer asalto una vez activo el poder, el psiónico puede realizar una acción física y otra mental en el mismo asalto, o dos acciones mentales en el mismo asalto, incluyendo aquellas que requieran concentración. Estas dos mentes se comunican entre sí vía telepática, así que si el místico sufre algún ataque mental que requiera una tirada de salvación tendrá derecho a una segunda tirada de salvación si fallara la primera para la segunda mente. Si las dos tiradas de salvación fallaran, cisma llega a su fin y el psiónico sufrirá las consecuencias del ataque. Si fallara solo una de las tiradas, cisma también se cancelaría, pero el místico no sufriría las consecuencias del ataque.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Maestría)",
+  "castingTime": "5 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 turno",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FplKtNZ1NBxCWasj"
+}

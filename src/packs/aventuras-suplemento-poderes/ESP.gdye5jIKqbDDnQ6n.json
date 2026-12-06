@@ -1,0 +1,34 @@
+{
+ "_id": "gdye5jIKqbDDnQ6n",
+ "name": "ESP",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Telepatía. <b>Coste en PFP: 1.</b> Alcance: 20 metros. Duración: 6 turnos. Área: 1 corredor de 3 metros.</p><p>Habilita al psiónico para «conectarse» con la mente desprotegida de cualquier individuo dentro del corredor de proyección de ESP para así descubrir qué están pensando dichos sujetos. Los pensamientos de todos estos individuos serán comprendidos independientemente del lenguaje que hablen. Las criaturas no inteligentes también se pueden ver afectadas por el ESP, pero en lugar de ideas concretas, lo que percibe el psiónico se puede materializar en forma de imágenes o emociones crudas muy simples, a discreción del Narrador.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "20 metros",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!gdye5jIKqbDDnQ6n"
+}

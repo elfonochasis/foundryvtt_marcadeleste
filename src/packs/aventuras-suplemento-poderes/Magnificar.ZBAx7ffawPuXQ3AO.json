@@ -1,0 +1,34 @@
+{
+ "_id": "ZBAx7ffawPuXQ3AO",
+ "name": "Magnificar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: 0 (solo el psiónico). Duración: 1 turno. Área: Personal.</p><p>Cuando se combina este poder con otra habilidad psiónica, el lanzador puede magnificar o amplificar el efecto de la segunda (por ejemplo, consiguiendo doblar su duración, o duplicar el daño que provoca). Adicionalmente al gasto de PFP para lanzar magnificar, se debe añadir el coste en PFP de la otra habilidad amplificada. La habilidad doblada y magnificar deben lanzarse durante el primer asalto, pero la duración de ambas serán la propia de la habilidad magnificada. El uso de magnificar no requiere concentración, pero sí para emplear el poder amplificado, si así lo requiriese.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 turno",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZBAx7ffawPuXQ3AO"
+}

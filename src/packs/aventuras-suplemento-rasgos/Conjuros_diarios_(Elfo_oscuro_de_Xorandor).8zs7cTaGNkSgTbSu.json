@@ -1,0 +1,25 @@
+{
+ "_id": "8zs7cTaGNkSgTbSu",
+ "name": "Conjuros diarios (Elfo oscuro de Xorandor)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Pueden lanzar Oscuridad y Fuego feérico una vez al día sin que les afecten el intelecto ni la armadura. Opcional (nobles): Levitar una vez al día.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "source": "Raza: Elfo oscuro de Xorandor",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8zs7cTaGNkSgTbSu"
+}

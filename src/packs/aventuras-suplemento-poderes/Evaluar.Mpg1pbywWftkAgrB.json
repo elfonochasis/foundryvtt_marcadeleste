@@ -1,0 +1,34 @@
+{
+ "_id": "Mpg1pbywWftkAgrB",
+ "name": "Evaluar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: 0 (solo el psiónico). Duración: 1-3 turnos. Área: Personal.</p><p>Permite al lanzador evaluar el grado de éxito que tendrá un determinado curso de acción que se pretenda acometer, así como las posibles consecuencias del mismo o resultados. Esta habilidad no permite ver el futuro, pero sí evaluar y considerar las posibilidades. El lapso temporal para emplear este poder depende del criterio del Narrador, pero estará entre uno y tres turnos de juego, dependiendo de la dificultad de la acción propuesta, los diferentes elementos intervinientes y demás circunstancias que puedan dificultar el pronóstico. El Narrador debe proveer al místico con un porcentaje aproximado del grado de éxito para con la acción propuesta, así como cualquier otra información adicional o detalle que desee aportar. Esta habilidad solo puede usarse una vez a la semana. Si los jugadores abusan en demasía de la misma, el Narrador podría restringir su uso a una vez al mes o cada quincena.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1-3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Mpg1pbywWftkAgrB"
+}

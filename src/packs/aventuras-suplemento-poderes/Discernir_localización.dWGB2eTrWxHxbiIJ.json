@@ -1,0 +1,34 @@
+{
+ "_id": "dWGB2eTrWxHxbiIJ",
+ "name": "Discernir localización",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Presciencia. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: Instantáneo. Área: Personal.</p><p>Este es un poder obviamente muy útil para los psiónicos que empleen poderes de psicoteleportación, pues esta competen cia les ofrece alguna información sobre el lugar en el que se encuentran. Es decir, es como si al preguntar «¿Dónde estoy?», el lanzador recibiera una respuesta del tipo: «estás a unas doce leguas al sur de Castillo Marjalnegro», «esta es la casa del mago Fistan» o similar. Hay un 80% de posibilidades de obtener información adicional a criterio del Narrador, más 1% por ciento por nivel del lanzador hasta un máximo del 99%.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dWGB2eTrWxHxbiIJ"
+}

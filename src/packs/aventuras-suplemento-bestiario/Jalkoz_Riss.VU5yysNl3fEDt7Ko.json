@@ -1,0 +1,107 @@
+{
+ "_id": "VU5yysNl3fEDt7Ko",
+ "name": "Jalkoz Riss",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 15,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 68,
+   "max": 68
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "Mag15",
+  "saveCat": "F",
+  "morale": 9,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 8500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Hechizos</p><p>Nivel 1: Detectar magia, Escudo, Mirada secreta de Verena, Proyectil</p><p>mágico (2).</p><p>Nivel 2: Imagen reflejada, Invisibilidad, Levitar, Proyectiles horrendos.</p><p>Nivel 3: Acelerar, Bola de fuego, Disipar magia, Rostro de araña.</p><p>Nivel 4: Confusión, Muro de fuego, Ojo arcano, Quebrar resistencia.</p><p>Nivel 5: Invocar elemental, Nube aniquiladora, Susurro sombrío, Teleportar.</p><p>Nivel 6: Desintegrar, Merodeador invisible, Proyectar imagen.</p><p>Nivel 7: Estatua, Simulacro.</p><p>Nivel 8: Nube incendiaria.</p><p>Estilo de magia xorandyr: toda la resistencia mágica que posea el objetivo de uno de los hechizos de este personaje y que</p><p>quiera librarse de sus efectos se reduce en 25 + el nivel del</p><p>personaje (en este caso, 40%).</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Prestigio:</b> 10</p><p><b>Resistencia a la magia:</b> 75%</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "f4ViwKnb6IJNQxer",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!VU5yysNl3fEDt7Ko.f4ViwKnb6IJNQxer"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Jalkoz Riss",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!VU5yysNl3fEDt7Ko"
+}

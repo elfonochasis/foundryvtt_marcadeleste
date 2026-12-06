@@ -1,0 +1,34 @@
+{
+ "_id": "GNMfa1nkt5BijOxL",
+ "name": "Barrera psíquica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Modo de defensa</b> de Combate psiónico. <b>Coste en PFP: 2.</b> Alcance: 0 (solo el psiónico). Duración: 1 asalto. Área: 1 individuo.</p><p>Al lanzar barrera psíquica el psiónico crea un muro formado por pensamientos reiterativos o mantras que protegen la psique, exponiendo la misma solo por breves momentos. Esta defensa proporciona una bonificación +3 a las tiradas de salvación contra todo ataque de área, reduciendo además a la mitad el daño producido por un modo de ataque.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Combate psiónico (Modo de defensa)",
+  "castingTime": "2 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!GNMfa1nkt5BijOxL"
+}

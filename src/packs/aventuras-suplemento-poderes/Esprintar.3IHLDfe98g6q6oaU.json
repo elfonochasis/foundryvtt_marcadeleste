@@ -1,0 +1,34 @@
+{
+ "_id": "3IHLDfe98g6q6oaU",
+ "name": "Esprintar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicoteleportación. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: 2 turnos. Área: Personal.</p><p>Por medio de esta competencia psiónica el lanzador puede incrementar considerablemente su velocidad en 3 metros/asalto (10 metros/turno) por cada nivel psiónico que tenga. Además, puede saltar hacia arriba o hacia abajo durante un único asalto 1,5 metros por nivel de místico + 3 metros adicionales.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "2 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3IHLDfe98g6q6oaU"
+}

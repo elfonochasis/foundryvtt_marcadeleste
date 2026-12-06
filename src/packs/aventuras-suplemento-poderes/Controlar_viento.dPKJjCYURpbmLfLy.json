@@ -1,0 +1,34 @@
+{
+ "_id": "dPKJjCYURpbmLfLy",
+ "name": "Controlar viento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicokinética. <b>Coste en PFP: 1.</b> Alcance: 350 metros. Duración: Concentración*. Área: 750 metros cuadrados.</p><p>Este poder habilita al místico para controlar los vientos en un área dada, siendo capaz de incrementar o reducir la velocidad en ± 10 km/h cada dos niveles de psiónico. También podrán rotar la dirección desde donde sopla el viento añadiendo o restando 15º grados, por cada nivel de lanzador que posea, hasta un máximo de 90º. Los efectos de este poder se mantendrán mientras el psiónico sea capaz de mantener su concentración. Velocidad del viento Efectos 40 km/h Evita o interrumpe el vuelo de objetos del tamaño de un hombre o menor. 50 km/h Daños leves a embarcaciones y edificios. Evita que las criaturas vuelen, exceptuando a las de gran tamaño, como un dragón adulto. 90 km/h Evita que toda criatura vuele, provoca daños de importancia en viviendas de madera y navíos, derriba árboles y cosas de similar tamaño. 120 km/h Equivalente a tornados.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "350 metros",
+  "duration": "Concentración*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dPKJjCYURpbmLfLy"
+}

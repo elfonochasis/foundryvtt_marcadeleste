@@ -1,0 +1,34 @@
+{
+ "_id": "fl0jqFfjWXnAITw8",
+ "name": "Proyección astral",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicoteleportación. <b>Coste en PFP: 1.</b> Alcance: Especial. Duración: Especial. Área: Personal.</p><p>Por medio de esta competencia el psiónico crea un alter ego astral de sí mismo que es inmediatamente enviado al plano astral, pudiendo viajar por el mismo a voluntad. Desde el plano astral, puede introducirse en otros planos, así como llegar a cualquier punto del plano material. El cuerpo del psiónico permanece en animación suspendida durante este viaje. El viajero astral está unido al cuerpo por el casi indestructible cordón plateado. Si este cordón se rompiera, el psiónico morirá, así como su proyección astral. Si el viajero astral alcanza otro plano que no sea el plano material, un cuerpo físico momentáneo se formará para acoger su proyección astral. Sin embargo, si el viajero llega a otro punto de su plano de origen, podrá recorrerlo exclusivamente como una emanación ectoplásmica etérea, sin poder interactuar físicamente, ni lanzar conjuros ni poderes psiónicos. Cuando un segundo cuerpo físico se forma en otro plano de existencia, el cordón plateado se mantendrá unido al cuerpo físico. Si esta emanación física resultara dañada y por ende muriera, el cordón volverá a replegarse a su origen despertando al místico de su animación suspendida. La velocidad a la que el psiónico se puede mover por el plano astral depende de su nivel con arreglo a la siguiente tabla: Nivel del psiónico Índice de movimiento 50 metros asalto 100 metros por asalto 150 metros por asalto 250 metros por asalto 500 metros por asalto 1 kilómetro por asalto 3 kilómetros por asalto 5 kilómetros por asalto +1 nivel Dobla el índice del nivel anterior</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "Especial",
+  "duration": "Especial",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fl0jqFfjWXnAITw8"
+}

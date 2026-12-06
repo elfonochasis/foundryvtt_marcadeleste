@@ -1,0 +1,25 @@
+{
+ "_id": "W3tglcQmemBGlvMm",
+ "name": "Clases semihumanas (opcional)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Elfo: explorador, clérigo, guerrero, ladrón y mago. Elfo oscuro: clérigo, asesino, ladrón, guerrero y mago. Semielfo: explorador, druida, bardo, clérigo, ladrón, guerrero y mago. Semiorco: clérigo, asesino y ladrón. Halfling: ladrón, explorador y clérigo. Gnomo: clérigo, ladrón, guerrero y mago. Enano: clérigo, guerrero y ladrón. Estas clases no obtienen los ataques extra de su clase natural por altos PX.</p><p><em>Fuente: Miscelánea de reglas del Compendio.</em></p>",
+  "source": "Regla opcional",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!W3tglcQmemBGlvMm"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "nmzuXjBGdphKlc0c",
+ "name": "Exceder los límites de nivel (opcional)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los semihumanos con puntuaciones primarias muy altas superan el nivel máximo racial. Con varios requisitos primarios se usa el más bajo. Niveles adicionales: 14-15 de puntuación, +1; 16-17, +2; 18, +3. Ejemplo: un semielfo ladrón (máximo 15) con Destreza 17 puede llegar a nivel 17.</p><p><em>Fuente: Miscelánea de reglas del Compendio.</em></p>",
+  "source": "Regla opcional",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nmzuXjBGdphKlc0c"
+}

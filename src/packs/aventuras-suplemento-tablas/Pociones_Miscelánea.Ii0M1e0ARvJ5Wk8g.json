@@ -1,0 +1,463 @@
+{
+ "_id": "Ii0M1e0ARvJ5Wk8g",
+ "name": "Pociones (Miscelánea)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Poción al azar. Cada entrada incluye su efecto principal. (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "uoVP8PQ8juxH8FgR",
+   "type": "text",
+   "name": "Curación Ligera Recupera 1d6+1 Puntos de Golpe.",
+   "text": "Curación Ligera Recupera 1d6+1 Puntos de Golpe.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.uoVP8PQ8juxH8FgR"
+  },
+  {
+   "_id": "rzTsb0TWoYAcfcuz",
+   "type": "text",
+   "name": "Curación Grave Recupera 2d6+2 Puntos de Golpe.",
+   "text": "Curación Grave Recupera 2d6+2 Puntos de Golpe.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.rzTsb0TWoYAcfcuz"
+  },
+  {
+   "_id": "9jXYVlRZeXEkxcob",
+   "type": "text",
+   "name": "Antídoto Universal Cura cualquier veneno o efecto tóxico.",
+   "text": "Antídoto Universal Cura cualquier veneno o efecto tóxico.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.9jXYVlRZeXEkxcob"
+  },
+  {
+   "_id": "4XCHteKeEDx6lgOb",
+   "type": "text",
+   "name": "Invisibilidad El sujeto desaparece (hasta que ataque).",
+   "text": "Invisibilidad El sujeto desaparece (hasta que ataque).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.4XCHteKeEDx6lgOb"
+  },
+  {
+   "_id": "pEJYqNhUIEUDyusg",
+   "type": "text",
+   "name": "Fuerza de Gigante +2 al daño y permite derribar muros.",
+   "text": "Fuerza de Gigante +2 al daño y permite derribar muros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.pEJYqNhUIEUDyusg"
+  },
+  {
+   "_id": "jOmOpWy7q1QDEg93",
+   "type": "text",
+   "name": "Velocidad 2 ataques por asalto y doble movimiento.",
+   "text": "Velocidad 2 ataques por asalto y doble movimiento.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.jOmOpWy7q1QDEg93"
+  },
+  {
+   "_id": "ChAfFECyjtPdTvD1",
+   "type": "text",
+   "name": "Vuelo Permite volar a 12m/asalto (6 turnos).",
+   "text": "Vuelo Permite volar a 12m/asalto (6 turnos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.ChAfFECyjtPdTvD1"
+  },
+  {
+   "_id": "VfyNodBQUSgZSutW",
+   "type": "text",
+   "name": "Respiración Acuática Respirar bajo el agua durante 1 hora.",
+   "text": "Respiración Acuática Respirar bajo el agua durante 1 hora.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.VfyNodBQUSgZSutW"
+  },
+  {
+   "_id": "j2LWF5JolgNY2hNE",
+   "type": "text",
+   "name": "Forma Gaseosa Se vuelve vapor; inmune a armas normales.",
+   "text": "Forma Gaseosa Se vuelve vapor; inmune a armas normales.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.j2LWF5JolgNY2hNE"
+  },
+  {
+   "_id": "BLbKecuF6QbPOw6o",
+   "type": "text",
+   "name": "Heroísmo +2 a ataques y salvaciones (Guerreros).",
+   "text": "Heroísmo +2 a ataques y salvaciones (Guerreros).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.BLbKecuF6QbPOw6o"
+  },
+  {
+   "_id": "5SqqYRM8bxCmmyP6",
+   "type": "text",
+   "name": "Resistencia al Fuego Inmune al fuego normal y calor extremo.",
+   "text": "Resistencia al Fuego Inmune al fuego normal y calor extremo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.5SqqYRM8bxCmmyP6"
+  },
+  {
+   "_id": "3wfti81SeygPmHzF",
+   "type": "text",
+   "name": "Levitación Flotar verticalmente a voluntad.",
+   "text": "Levitación Flotar verticalmente a voluntad.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.3wfti81SeygPmHzF"
+  },
+  {
+   "_id": "Lm78TKHa1xXqAf9l",
+   "type": "text",
+   "name": "Control de Personas Hechiza a un humanoide si falla su TS.",
+   "text": "Control de Personas Hechiza a un humanoide si falla su TS.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.Lm78TKHa1xXqAf9l"
+  },
+  {
+   "_id": "DTZHJKuxxa7p6vOu",
+   "type": "text",
+   "name": "Lectura de Mentes Oír pensamientos cercanos (6 turnos).",
+   "text": "Lectura de Mentes Oír pensamientos cercanos (6 turnos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.DTZHJKuxxa7p6vOu"
+  },
+  {
+   "_id": "lkJ6PnAMkSTx8t1P",
+   "type": "text",
+   "name": "Polimorfismo Cambia de forma a otro ser vivo.",
+   "text": "Polimorfismo Cambia de forma a otro ser vivo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.lkJ6PnAMkSTx8t1P"
+  },
+  {
+   "_id": "DjaPVsqd3arZIp8T",
+   "type": "text",
+   "name": "Piel de Piedra La CA del sujeto pasa a ser 2.",
+   "text": "Piel de Piedra La CA del sujeto pasa a ser 2.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.DjaPVsqd3arZIp8T"
+  },
+  {
+   "_id": "wLI31S0uCzeql3ph",
+   "type": "text",
+   "name": "Visión Nocturna Infravisión de 30m en oscuridad total.",
+   "text": "Visión Nocturna Infravisión de 30m en oscuridad total.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.wLI31S0uCzeql3ph"
+  },
+  {
+   "_id": "XhidZMbQ5rdmieKV",
+   "type": "text",
+   "name": "Sangre de Troll Regenera 1 PG por asalto (10 asaltos).",
+   "text": "Sangre de Troll Regenera 1 PG por asalto (10 asaltos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.XhidZMbQ5rdmieKV"
+  },
+  {
+   "_id": "ldJO4b0T2wx3Fih6",
+   "type": "text",
+   "name": "Aceite de Afilado +1 al ataque/daño del arma (1 combate).",
+   "text": "Aceite de Afilado +1 al ataque/daño del arma (1 combate).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.ldJO4b0T2wx3Fih6"
+  },
+  {
+   "_id": "oydpiAZxoQraS7Ye",
+   "type": "text",
+   "name": "Veneno Mortal (Maldita) TS contra veneno o muerte.",
+   "text": "Veneno Mortal (Maldita) TS contra veneno o muerte.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Ii0M1e0ARvJ5Wk8g.oydpiAZxoQraS7Ye"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Ii0M1e0ARvJ5Wk8g"
+}

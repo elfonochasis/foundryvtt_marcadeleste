@@ -1,0 +1,107 @@
+{
+ "_id": "NOU4HsdeSm6MDcgH",
+ "name": "Jesker Xor`Adar",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 13,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 58,
+   "max": 58
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "Lad13",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 4200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>La espada que Jesker lleva encima siempre está emponzoñada</p><p>con un tipo de veneno. Puedes elegir el veneno o tirar al azar.</p><p>Tiene las mismas habilidades y puede apuñalar como un ladrón de su nivel.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Prestigio:</b> 6</p><p><b>Resistencia a la magia:</b> 75%</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "pn1wu3pmj6ux4qkF",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Veneno</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": "Veneno"
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!NOU4HsdeSm6MDcgH.pn1wu3pmj6ux4qkF"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Jesker Xor`Adar",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!NOU4HsdeSm6MDcgH"
+}

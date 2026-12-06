@@ -1,0 +1,1242 @@
+[
+ {
+  "name": "Afinidad animal",
+  "disc": "Psicometabólica",
+  "kind": "Maestría",
+  "range": "0",
+  "dur": "6 turnos",
+  "area": "Personal",
+  "text": "Este poder o habilidad establece un vínculo psicometabólico de afinidad con una especie animal, elegida al azar una vez el personaje conozca esta disciplina. De esta manera, el lanzador puede arrogarse una característica del animal en cuestión, como su CA (clase de armadura), su movimiento o ataque y daño, o cualquier otra característica específica de la criatura. El místico sufre una transformación física adecuada a la habilidad o característica asimilada (por ejemplo, le crecerán alas, agallas o bien garras, etcétera). Deberemos lanzar 1d20 para establecer la afinidad animal cuando empleemos este poder por vez primera. Mono Caballo Oso León Jabalí Pantera Toro Rinoceronte Cocodrilo Escorpión gigante Lobo Serpiente gigante Águila gigante Tiburón Elefante Ciervo Halcón gigante Tigre Grifo Araña gigante",
+  "cost": null
+ },
+ {
+  "name": "Control de energía",
+  "disc": "Psicometabólica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "Ver descripción",
+  "area": "Personal",
+  "text": "Habilita al psiónico para canalizar energías dirigidas a él y disiparlas o desviarlas (por ejemplo, un ataque de aliento, un cono de hielo o una bola de fuego). El psiónico puede disipar un dado de daño por cada nivel que posea, momento en el que concluye este poder.",
+  "cost": null
+ },
+ {
+  "name": "Curación completa",
+  "disc": "Psicometabólica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "Especial*",
+  "area": "Personal",
+  "text": "Gracias a este poder el psiónico puede sanarse completamente, restañando sus heridas y curando cualquier enfermedad no mágica. Para conseguir esto, debe entrar en trance durante veinticuatro horas (lapso en el que no recuperará PFP alguno). Tras el trance, despierta totalmente curado, pero tremendamente exhausto, debiendo descansar normalmente durante ocho horas para recuperar sus PFP. Este trance es tan profundo que el psiónico debe recibir al menos cinco puntos de golpe para despertar del mismo. Si se rompe el trance, el místico no sanará, pero perderá sus PFP invertidos.",
+  "cost": null
+ },
+ {
+  "name": "Drenaje vital",
+  "disc": "Psicometabólica",
+  "kind": "Maestría",
+  "range": "Toque",
+  "dur": "Ver descripción",
+  "area": "Personal",
+  "text": "Esta habilidad permite recuperar PG absorbiendo los mismos de otra criatura. El psiónico absorbe PG al ritmo de 1d6 por asalto. Si el individuo se resiste a este efecto, el lanzador tiene que realizar una tirada de ataque. Si tiene éxito, solo puede absorber PG durante un asalto y la víctima tiene derecho a una tirada de salvación psiónica. Los PFP necesarios para activar este poder deben gastarse antes de comprobar si surte efecto el mismo.",
+  "cost": null
+ },
+ {
+  "name": "Eterealidad",
+  "disc": "Psicometabólica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 turnos",
+  "area": "Personal + especiales",
+  "text": "Permite alterar la masa tangible del propio cuerpo para adquirir un estado etéreo, incluyendo veinticinco kilos de peso en equipo que lleve el portador por cada nivel. El psiónico puede cambiar de estado a voluntad (etéreo-sólido) mientras duren los efectos de este poder.",
+  "cost": null
+ },
+ {
+  "name": "Forma sombría",
+  "disc": "Psicometabólica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 turnos",
+  "area": "Personal + especial",
+  "text": "Este poder permite al psiónico transformar su cuerpo en una sombra viviente, incluyendo veinticinco kilos de peso en equipo que lleve por cada nivel. En esta forma, puede moverse por la penumbra y la sombras a la mitad de su índice normal de movimiento, aunque no puede moverse atravesando zonas bien iluminadas. Tampoco puede causar daño mientras se encuentre transformado en sombra ni interactuar con objetos sólidos. Una criatura transformada así en sombras es solo detectable por medios psiónicos o por un conjuro de visión verdadera.",
+  "cost": null
+ },
+ {
+  "name": "Metamorfosis",
+  "disc": "Psicometabólica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "Nivel del psiónico + 2 turnos",
+  "area": "Personal",
+  "text": "El psiónico puede alterar su forma para asimilar la propia de cualquier objeto o criatura de su masa aproximada (un animal, árbol o un armario, por poner unos pocos ejemplos). El psiónico mantiene sus PG y ataca normalmente con arreglo a su nivel, aunque adquiere la CA de su nueva forma. Usar este poder se cobra su precio, pues el psiónico, una vez recupere su forma normal, debe tener éxito en una tirada de salvación contra parálisis o caerá inconsciente durante 2d6 turnos.",
+  "cost": null
+ },
+ {
+  "name": "Absorción empática",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "Toque",
+  "dur": "Instantáneo",
+  "area": "1 individuo",
+  "text": "Este poder permite absorber un veneno o toxina, o bien una enfermedad (incluyendo enfermedades de índole mágica), del cuerpo de un individuo a elección del psiónico. Una vez absorbida, el místico debe realizar la tirada de salvación pertinente para no sufrir los efectos del veneno o enfermedad que ha asimilado.",
+  "cost": null
+ },
+ {
+  "name": "Arma corpórea",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "El psiónico es capaz de transformar una parte de su cuerpo en un arma o fortalecer su fisonomía endureciendo el cuerpo. Los bonificadores a la CA y al daño se extraen de la siguiente tabla, dependiendo del nivel del psiónico. Nivel del personaje Bonificador a la CA Daño 1d4 1d6 1d8 2d4 2d6 3d4 2d8 3d6 3d8 3d10 3d12 -1 3d12+1 -1 3d12+2 -2 3d12+3 +1 nivel Se mantiene en -2 +1 punto de daño",
+  "cost": null
+ },
+ {
+  "name": "Animación suspendida",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "Especial*",
+  "area": "Personal",
+  "text": "El psiónico es capaz de suspender sus funciones vitales entrando en una suerte de estado de estasis programado. Por cada nivel que posea, podrá permanecer una semana en este estado. Durante este tiempo el psiónico en animación suspendida no necesita aire para respirar y puede resistir temperaturas bajas de hasta 2 grados. El místico precisa una larga hora de meditación sin interrupciones para entrar en este estado, tiempo en el que no puede recuperar PFP. El psiónico elige el lapso temporal durante el que permanecerá en animación suspendida, despertando puntualmente al término del tiempo seleccionado; aunque no podrá volver a emplear este poder hasta un día después de despertar.",
+  "cost": null
+ },
+ {
+  "name": "Capacidad camaleónica",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 turnos",
+  "area": "Personal",
+  "text": "Gracias a esta singular capacidad psiónica, el místico o la criatura con poderes psiónicos puede cambiar el tono de su piel, así como la tonalidad del equipo que porte para adaptarse y mimetizarse con el entorno. Este poder ocurre independientemente del místico una vez activado, cambiando automáticamente sin su control para adecuarse al entorno cambiante. Esta capacidad proporciona una mejora para pasar desapercibido con arreglo a la siguiente tabla: Índice de movimiento Posibilidad de pasar desapercibido Parado 15% por nivel (máximo 99%) ¼ movimiento normal 10% por nivel (máximo 99%) ½ movimiento normal 5% por nivel (máximo 99%) Movimiento normal 2% por nivel (máximo 99%)",
+  "cost": null
+ },
+ {
+  "name": "Expansión",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "El psiónico puede expandir su cuerpo incrementando su talla, acompañando este incremento con un aumento de su fuerza y masa según la tabla que ofrecemos a continuación: Nivel Altura máxima Bonificador ataque Tirar piedras distancia/daño 1-2 2,5 metros +2 3 metros/1d6 3-4 3 metros +3 6 metros/2d4 5-6 3,5 metros +3 15 metros/2d6 7-8 4 metros +4 30 metros/2d8 9-10 4,5 metros +5 45 metros/3d6 11-12 5 metros +6 60 metros/3d8 13-14 5,5 metros +7 60 metros/2d10 15-16 6 metros +8 60metros/4d6 17+ 6,5 metros +9 60 metros/4d8 Los bonificadores adicionales adquiridos se suman a los normales que le proporcionen sus características.",
+  "cost": null
+ },
+ {
+  "name": "Metacontrol corporal",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 turnos",
+  "area": "Personal",
+  "text": "Este poder permite modular el cuerpo para aclimatarse a las condiciones físicas adversas (calor extremo, frío extremo, planos exteriores o entornos subacuáticos). El místico deberá elegir previamente a cuáles de estas condiciones adversas desea adaptarse. Esta habilidad le permite resistir adecuadamente, incluyendo la capacidad para respirar y moverse bajo las aguas. No obstante, este poder no le otorga inmunidad contra ataques de frío o calor, por ejemplo. Metacontrol corporal permite resistir las inclemencias meteorológicas de un clima ártico, pero no evita el daño producido por un conjuro de cono de frío.",
+  "cost": null
+ },
+ {
+  "name": "Metaequilibrio corporal",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Por medio de esta habilidad el psiónico puede cambiar su densidad física para adaptarse a las circunstancias. Por ejemplo, es posible modificar la densidad y peso para caminar sobre las aguas o arenas movedizas, o caer como una pluma.",
+  "cost": null
+ },
+ {
+  "name": "Metasanación",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "Toque",
+  "dur": "Permanente",
+  "area": "1 individuos",
+  "text": "Tras establecer un contacto de toque con otra criatura, el psiónico puede sanar hasta 1 PG por nivel +1 PG adicional (por ejemplo, a nivel siete el místico podrá sanar 7 PG +1). Si es de nivel 5 o superior, puede emplear este poder para sanar una enfermedad no mágica. Dado el estrés físico que supone para cualquier criatura someterse a este poder, únicamente puede recibirse el beneficio de la metasanación una vez al día para un mismo individuo.",
+  "cost": null
+ },
+ {
+  "name": "Modulación de adrenalina",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "Permite al psiónico descargar su adrenalina a voluntad, incrementando sus características físicas básicas. Esto otorga 1d6 de puntos adicionales que puede repartir entre sus características de FUE, DES y CON. Todos los bonificadores adquiridos se mantienen mientras el poder siga activo.",
+  "cost": null
+ },
+ {
+  "name": "Reducción",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "Permite al psiónico reducir su masa, aunque también implica la pérdida de parte de sus aptitudes físicas y características, especialmente su FUE (los bonificadores para golpear y al daño se pierden). Al reducir su tamaño, podrá escabullirse, esconderse en sitios pequeños y pasar desapercibido más fácilmente. Usaremos la siguiente tabla: Nivel Altura mínima Peso/reducción del daño Índice de movimiento Bonificación a la CA 1-2 -10% 10% Normal 3-4 -20% 20% Normal 5-6 -30% 30% Normal 7-8 -40% 40% 75% -1 9-10 -50% 50% 75% -1 11-12 -60% 60% 50% -2 13-14 -70% 70% 50% -2 15-16 -80% 80% 25% -3 17+ -90% 90% 25% -3 Cualquier posible bonificación para golpear a criaturas más grandes será compensada por la reducción de FUE y la consabida perdida de los bonificadores para golpear.",
+  "cost": null
+ },
+ {
+  "name": "Retroalimentación fisiológica",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "Gracias a esta habilidad el psiónico es capaz de ajustar el flujo de sangre reduciendo el sangrado de sus heridas o endureciendo su piel. Mientras se mantenga activo este poder, gana una reducción de la CA de 3 y resta 2 puntos de golpe por cada ataque recibido.",
+  "cost": null
+ },
+ {
+  "name": "Sustento",
+  "disc": "Psicometabólica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 día",
+  "area": "Personal",
+  "text": "Mediante este poder, el psiónico puede suprimir las necesidades fisiológicas de su cuerpo, eliminando la necesidad de beber y alimentarse durante una jornada, así como dormir. Para activar esta habilidad, debe meditar durante una hora entera, lapso de tiempo durante el que no puede recuperar PFP. El número de días continuados que puede usar esta habilidad se limita a dos jornadas por nivel del lanzador (es decir, un místico de nivel tres podría emplear el poder sustento durante seis días consecutivos).",
+  "cost": null
+ },
+ {
+  "name": "Adivinación psiónica",
+  "disc": "Presciencia",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "Leer descripción*",
+  "area": "Personal",
+  "text": "Este poder aporta información sobre la situación actual de una localización determinada que conozca el psiónico. Bien puede ser un claro de un bosque que acaba de dejar atrás, su hogar a muchas leguas de distancia, una taberna conocida, un castillo o fortaleza, etcétera. Los detalles que le permite discernir pueden referirse a la fauna y la flora del lugar, a las personas o criaturas que pasan o están en un lugar determinado, a los acontecimientos que están teniendo lugar allí, etcétera. El total de asaltos que un místico puede emplear esta habilidad equivale a su nivel, y cuantos más asaltos se gasten escrutando una localización, más detalles puede captar sobre la misma, a discreción del Narrador.",
+  "cost": null
+ },
+ {
+  "name": "Detección de impronta psíquica",
+  "disc": "Presciencia",
+  "kind": "Maestría",
+  "range": "20 metros",
+  "dur": "Leer descripción*",
+  "area": "Personal",
+  "text": "Algunos actos, acontecimientos, eventos o actividades, según su naturaleza, dejan un impacto o impronta psíquica en un lugar. Por ejemplo, un psiónico puede percibir si un lugar fue un campo de batalla o el lugar donde se cometió un asesinato especialmente salvaje, pues es capaz de captar lo que ocurrió en el lugar al detectar el sufrimiento psíquico que allí se produjo y que impregna la localización. También las circunstancias positivas dejan su residuo en un lugar, como nacimientos o alumbramientos, reencuentros, relaciones amorosas o de exaltación afectiva o emocional, etcétera. El número de eventos que el psiónico puede revelar sobre un lugar está limitado a un evento por cada dos niveles del lanzador, pero solo se le revela un evento por asalto, del más reciente al más lejano en el tiempo. El psiónico debe estar presente en el lugar para emplear este poder, y además debe estar concentrado durante toda la duración del poder.",
+  "cost": null
+ },
+ {
+  "name": "Discernir aura",
+  "disc": "Presciencia",
+  "kind": "Maestría",
+  "range": "40 metros",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "El psiónico es capaz de «leer» el aura de una criatura, averiguando así su alineamiento, poder (nivel), habilidades mágicas o innatas, etcétera. El psiónico es capaz de leer dos auras a un tiempo (siempre que las dos criaturas estén dentro del alcance de este poder y en la línea de visión del psiónico), pero solo puede discernir una parte de la información por asalto (por ejemplo, en un mismo asalto podría conocer el alineamiento de dos criaturas). Por normal general, el psiónico podrá emplear este poder sin que las criaturas se percaten de ello, pero algunos individuos que se encuentren cerca del psiónico (seis metros o menos), pueden darse cuenta a discreción del Narrador de que el psiónico está mirándolos fijamente de manera bastante rara, lo que puede llevar a hacerles desconfiar o creer que está ocurriendo algo fuera de lo normal.",
+  "cost": null
+ },
+ {
+  "name": "Hipercognición",
+  "disc": "Presciencia",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "El psiónico podrá hacer una deducción rápida y certera sobre un individuo, objeto o lugar solo con disponer de pequeñas pruebas o indicios, incluso recuerdos. Esto puede incluir la respuesta a un acertijo, encontrar la salida de un laberinto, resolver un problema mental o matemático, recordar leyendas y mitos sobre un objeto o lugar, o las debilidades de un monstruo o individuo. No se permite tirada de salvación psiónica contra este poder.",
+  "cost": null
+ },
+ {
+  "name": "Metacognición",
+  "disc": "Presciencia",
+  "kind": "Maestría",
+  "range": "10 metros",
+  "dur": "Instantáneo",
+  "area": "Personal",
+  "text": "Este poder permite conocer en detalle las aptitudes y características de una criatura concreta, que tendrá derecho a una tirada de salvación psiónica para evitar los efectos de esta habilidad. Si esta tirada es exitosa, solo consumirá 1 PFP y el psiónico podrá saber exclusivamente el alineamiento del individuo o el nivel de experiencia. No obstante, si la tirada de salvación es fallida, el psiónico conocerá todas las habilidades del sujeto, como sus poderes, conjuros memorizados, nivel, alineamiento, dados de golpe, tipos de ataque y daño, etcétera.",
+  "cost": null
+ },
+ {
+  "name": "Precognición",
+  "disc": "Presciencia",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno*",
+  "area": "Personal",
+  "text": "Gracias a este poder el psiónico puede averiguar el resultado de una acción que vaya a acometer. solo es aplicable a acciones que vayan a resolverse en un lapso temporal futuro de apenas unas horas. Hay una posibilidad de base del 50% (más 5% por nivel del lanzador hasta un máximo del 95%) de que pueda discernir cuál va a ser el resultado del curso de acción emprendido. Si el intento de adivinación es positivo, el Narrador lanza en secreto 1d20 (el resultado de la tirada le indica la cantidad de detalles que puede proporcionar al místico sobre el futuro). Si el intento falla, el psiónico únicamente ve retazos de escenas futuras sin conexión aparente y emplazadas en su mente de manera deslavazada e incoherente. El uso de este poder requiere un turno completo de concentración total para que funcione.",
+  "cost": null
+ },
+ {
+  "name": "Visión verdadera psiónica",
+  "disc": "Presciencia",
+  "kind": "Maestría",
+  "range": "40 metros",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Permite al lanzador ver todo en un radio de veinte metros a su alrededor, incluyendo todo aquello invisible, etéreo u oculto, como puertas secretas y trampas. Además, permite discernir si individuos o criaturas han sido polimorfadas o están disfrazadas u ocultas por medios mágicos, así como averiguar si hay ilusiones mágicas activas o de cualquier otro tipo. También permite discernir el alineamiento de una criatura y sus poderes, incluyendo su nivel.",
+  "cost": null
+ },
+ {
+  "name": "Clariaudiencia",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "3 turnos",
+  "area": "Especial",
+  "text": "Gracias a este poder el lanzador puede escuchar a través del oído de otra criatura en el radio de alcance de esta habilidad, aunque no esté dentro de su rango de visión (por ejemplo, el individuo puede estar dentro del rango de alcance, esos veinte metros, pero detrás de una puerta o en otra habitación, o en el piso de abajo o arriba).",
+  "cost": null
+ },
+ {
+  "name": "Clarividencia",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "3 turnos",
+  "area": "Especial",
+  "text": "Gracias a este poder el lanzador puede ver a través de los ojos de otra criatura en el radio de alcance de esta habilidad, aunque no esté dentro de su rango de visión (por ejemplo, el individuo puede estar dentro del rango de alcance, esos veinte metros, pero detrás de una puerta o en otra habitación, o en el piso de abajo o arriba).",
+  "cost": null
+ },
+ {
+  "name": "Detección del peligro",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "3 metros/nivel",
+  "dur": "6 turnos",
+  "area": "Personal",
+  "text": "Esta competencia permite anticiparse a situaciones potencialmente peligrosas. El psiónico sentirá un leve cosquilleo recorrer todo su cuerpo cuando un peligro aceche en las proximidades (vamos, algo parecido al sentido arácnido de Spiderman).",
+  "cost": null
+ },
+ {
+  "name": "Detectar el bien/mal",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "Habilita al psiónico para discernir las auras de los individuos presentes dentro del área de efecto y dilucidar si son malvados o benignos. La fiabilidad de este poder dependerá del nivel del psiónico; así, un psiónico de nivel 1 tendrá un 20% de acertar en la lectura del aura, subiendo un 20% adicional por nivel, hasta un máximo del 100% (por ejemplo, un psiónico de nivel 4 tendrá un 80% de fiabilidad al detectar el aura malvada o beatífica de un individuo).",
+  "cost": null
+ },
+ {
+  "name": "Detectar espíritus",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "Usando esta competencia se puede detectar la presencia de espíritus, espectros y fantasmas de todo tipo. El psiónico también puede averiguar si una localización está embrujada o habitada por espectros incluso si los mismos no están presentes en un momento determinado.",
+  "cost": null
+ },
+ {
+  "name": "Detectar magia",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "Detectar magia permite discernir cuando un objeto, individuo o lugar es mágico. Adicionalmente, hay un 5% acumulativo según el nivel del psiónico de que pueda averiguar qué tipo de magia es la propia del objeto, criatura o lugar escrutado.",
+  "cost": null
+ },
+ {
+  "name": "Detectar veneno",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "10 metros",
+  "dur": "6 turnos",
+  "area": "Personal",
+  "text": "Este poder permite detectar veneno en criaturas, objetos, bebidas o comida, incluso trampas o personas que hayan sido envenenadas.",
+  "cost": null
+ },
+ {
+  "name": "Discernir dirección",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "12 turnos",
+  "area": "Personal",
+  "text": "Este poder habilita al lanzador para saber en qué dirección está el norte y así ser capaz de orientarse.",
+  "cost": null
+ },
+ {
+  "name": "Discernir localización",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "Instantáneo",
+  "area": "Personal",
+  "text": "Este es un poder obviamente muy útil para los psiónicos que empleen poderes de psicoteleportación, pues esta competen cia les ofrece alguna información sobre el lugar en el que se encuentran. Es decir, es como si al preguntar «¿Dónde estoy?», el lanzador recibiera una respuesta del tipo: «estás a unas doce leguas al sur de Castillo Marjalnegro», «esta es la casa del mago Fistan» o similar. Hay un 80% de posibilidades de obtener información adicional a criterio del Narrador, más 1% por ciento por nivel del lanzador hasta un máximo del 99%.",
+  "cost": null
+ },
+ {
+  "name": "Escrutar objeto",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "Toque",
+  "dur": "Leer descripción*",
+  "area": "1 objeto",
+  "text": "Todo objeto puede poseer alguna traza o residuo psíquico de su anterior propietario o derivado de los usos que se le dieran, es como una suerte de aura que el psiónico puede escrutar para averiguar cosas sobre el objeto o artefacto en cuestión. La cantidad de información y detalles que puede obtener dependerán del tiempo que emplee en analizar el objeto y su nivel de psiónico, con arreglo a la siguiente tabla: Nivel de psiónico Historia del objeto Cantidad de detalles 1 semana Detalles vagos sobre su uso. 1 mes Detalles vagos sobre su usuario. 6 meses Detalles sobre su uso. 1 año Detalles sobre su último usuario. 2 años Detalles vagos sobre su historia de uso. 5 años Detalles vagos sobre todos sus usuarios. 10 años Detalles sobre su historia de uso. 50 años Detalles sobre todos sus usuarios. 100 años Detalles vagos sobre el origen del objeto. 1.000 años Detalles sobre el origen del objeto. 5.000 años Otros detalles a criterio del Narrador. 10.000 años Otros detalles a criterio del Narrador. 25.000 años Otros detalles a criterio del Narrador. 14+ Desde su origen Otros detalles a criterio del Narrador.",
+  "cost": null
+ },
+ {
+  "name": "Infravisión",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "12 turnos",
+  "area": "Personal",
+  "text": "Proporciona el don de la infravisión y, por tanto, el lanzador es capaz de ver en la oscuridad mientras dure este poder.",
+  "cost": null
+ },
+ {
+  "name": "Visión en 360o",
+  "disc": "Presciencia",
+  "kind": "Competencia",
+  "range": "Como la visión normal del psiónico",
+  "dur": "3 turnos",
+  "area": "Personal",
+  "text": "Permite al psiónico ver simultáneamente en todas direcciones, con su alcance normal de visión, aunque el místico sufre una penalización de -4 en sus tiradas de salvación contra ataques de mirada, como el de una medusa o basilisco.",
+  "cost": null
+ },
+ {
+  "name": "Crear objeto",
+  "disc": "Psicokinética",
+  "kind": "Maestría",
+  "range": "20 metros",
+  "dur": "1 turno/2 niveles de psiónico",
+  "area": "Leer descripción",
+  "text": "El psiónico es capaz de crear un único objeto de la nada. Este objeto solo puede ser relativamente mundano, con un «valor aparente» no superior a las cien monedas de oro por nivel del psiónico y puede pesar cinco kilos por nivel del lanzador y ocupar un área de un metro cúbico por nivel del lanzador. Si alguien emplea un detectar magia sobre él podrá discernir que es mágico. El objeto se disipará una vez se extinga la duración del poder.",
+  "cost": null
+ },
+ {
+  "name": "Desintegrar",
+  "disc": "Psicokinética",
+  "kind": "Maestría",
+  "range": "30 metros",
+  "dur": "Instantáneo",
+  "area": "1 objetivo",
+  "text": "Gracias a esta maestría letal el psiónico es capaz de descomponer las moléculas de su objetivo y desintegrar al mismo, incluyendo criaturas y objetos. Este poder únicamente funciona contra un objeto o individuo o un área que no exceda los dos metros cúbicos de masa. La porción afectada por el poder queda desintegrada, aunque esta maestría no puede afectar a objetos de naturaleza mágica. Criaturas vivientes, tales como humanoides, humanos e incluso muertos vivientes, deben realizar una tirada de salvación contra muerte para no resultar desintegrados y perecer en el acto (criaturas grandes verán desintegrada una porción equivalente a esos dos metros cúbicos, suficiente para matar a muchas criaturas de considerable tamaño debido a la pérdida masiva de sangre). La tirada de salvación se verá modificada según el nivel del psiónico con arreglo a la siguiente tabla: Nivel del psiónico Tirada de salvación de muerte 1-3 +3 4-6 +2 7-9 +1 10-12 13-15 -1 16-18 -2 19+ -3",
+  "cost": null
+ },
+ {
+  "name": "Detonar",
+  "disc": "Psicokinética",
+  "kind": "Maestría",
+  "range": "60 metros",
+  "dur": "Instantáneo",
+  "area": "1 objetivo",
+  "text": "Este poder permite al psiónico captar las energías presentes en el éter para conformar una esfera de energía y hacerla detonar a voluntad. Esta explosión energética no afectará a muertos vivientes incorpóreos o corpóreos dotados de libre albedrío. Este poder causa 1d6 puntos de daño por nivel del lanzador. El daño causado por los dados debe repartirse entre todas las criaturas presentes en un radio de tres metros del lugar elegido para la detonación de la esfera de energía; no es necesaria una tirada de ataque. Las criaturas afectadas tienen derecho a una tirada de salvación psiónica que, si resulta exitosa, reducirá a la mitad el daño sufrido.",
+  "cost": null
+ },
+ {
+  "name": "Manipulación molecular",
+  "disc": "Psicokinética",
+  "kind": "Maestría",
+  "range": "10 metros",
+  "dur": "Permanente",
+  "area": "Especial",
+  "text": "Permite al psiónico alterar la composición molecular de la materia de un objeto tornándolo quebradizo y débil. El objeto así manipulado no presenta modificaciones, pero se romperá si se utiliza normalmente. Sin embargo, si un objeto afectado por este poder es tratado con delicadeza, solo tendrá una posibilidad entre seis de romperse por cada asalto de uso. A mayor nivel del psiónico, mayor será el objeto que podrá manipular con esta maestría, usando esta tabla como referencia: Nivel del psiónico Objeto equivalente a manipular Cordeles y similares Cuerdas ligeras, cordelería de cuero, cordeles gruesos y similares Cuerdas pesadas, cintas de cuero, cables finos Cables gruesos, tablas de madera normales Cadenas finas de hierro, tablas de madera gruesas Barras de hierro finas, cadenas no muy gruesas de acero, tablas de madera de gran grosor Grilletes, cadenas de acero, tablas de maderas reforzada Barras de hierro, puertas de madera gruesas y similares Barras de hierro, barras de acero finas, puertas de madera muy gruesas Muros de piedra (una porción equivalente al tamaño de un humano normal) Cota de mallas mágica, daga mágica Hacha mágica, maza mágica Escudo mágico Armadura de placas mágica, espada mágica",
+  "cost": null
+ },
+ {
+  "name": "Reajuste molecular",
+  "disc": "Psicokinética",
+  "kind": "Maestría",
+  "range": "Toque",
+  "dur": "Permanente",
+  "area": "Especial",
+  "text": "Este poder permite reajustar las moléculas metálicas, transfiriendo las mismas entre compuestos metálicos diversos. El tipo de metal que el lanzador puede manipular depende de su nivel de psiónico (ver tabla). De esta manera, es posible transformar un objeto de un metal específico en otro metal a elección del psiónico. La cantidad de material que puede alterar de esta manera equivale a un kilogramo por nivel del lanzador. Este proceso tiene una duración de casi una hora, tiempo durante el cual el psiónico debe mantener la concentración. Dada la extenuante y laboriosa labor mental que requiere este reajuste molecular, no es posible emplear este poder más de una vez al mes. Nivel del psiónico Metales susceptibles de reajuste 1-3 Oro, plomo y otros metales «blandos» 4-6 Cobre, plata, zinc y aleaciones similares 7-9 Hierro 10-12 Aleaciones de hierro Mitral y similares 14+ Aleaciones metales imbuidos mágicamente",
+  "cost": null
+ },
+ {
+  "name": "Proyectar fuerza",
+  "disc": "Psicokinética",
+  "kind": "Maestría",
+  "range": "100 metros",
+  "dur": "Instantáneo",
+  "area": "Especial (1 objetivo)",
+  "text": "Gracias a esta habilidad el lanzador puede empujar, desplazar o violentar de alguna manera a un objetivo de su elección dentro del alcance previsto. Cuando emplea el poder ofensivamente, causa 1d6 puntos de daño por cada dos niveles del lanzador. Una tirada de salvación contra varitas reduce el daño a la mitad. Este poder puede usarse para abrir puertas, descargar trampas, empujar objetos, etcétera.",
+  "cost": null
+ },
+ {
+  "name": "Telekinesis",
+  "disc": "Psicokinética",
+  "kind": "Maestría",
+  "range": "40 metros",
+  "dur": "2 asaltos/nivel del lanzador*",
+  "area": "Especial",
+  "text": "Mediante este poder, el lanzador puede desplazar objetos sin necesidad de tocarlos. Puede mover dos kilos de peso por nivel del psiónico durante dos asaltos por nivel hasta una distancia máxima de cuarenta metros. El objeto en movimiento debe quedar siempre dentro de su rango de visión para no interrumpir el efecto del poder. Criaturas pequeñas que muestren resistencia a la telekinesis no tienen derecho a una tirada de salvación.",
+  "cost": null
+ },
+ {
+  "name": "Agitación molecular",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "40 metros",
+  "dur": "1 asalto/nivel del lanzador (requiere concentración)",
+  "area": "1 objeto (0,5 kilos por nivel del lanzador)",
+  "text": "Gracias a esta disciplina, el héroe es capaz de agitar y alterar las moléculas que integran un objeto determinado, generando calor en el proceso debido a la «fricción» molecular. Por cada asalto acumulado, más materiales se verán afectados por este proceso, según la tabla siguiente: Material Asaltos Efectos (daño) Papel, paja, heno, papiros o pergamino Fuego (1 punto de daño por asalto acumulado) Piel Ampollas (1d4 daño) Piel endurecida Quemaduras (1d6 daño) Agua/vino Hierve (una cantidad pequeña, a discreción del Narrador) Madera o ropajes Empieza a ennegrecerse y deteriorarse Madera, ropajes pesados similares Comienza a arder (1d4 por asalto) Metal Se ennegrece y calienta (1d6 por asalto) Metal Se torna blando y pierde su forma (1d8 por asalto)",
+  "cost": null
+ },
+ {
+  "name": "Animar objeto",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "60 metros",
+  "dur": "Concentración*",
+  "area": "1 objeto",
+  "text": "El psiónico es capaz de animar un objeto inerte (por ejemplo, provocar que una silla «camine», que una mesa salte, etcétera). Todo objeto dotado de «vida» de esta manera emitirá ruidos al moverse o actuar (crujidos, chasquidos, restallidos, etcétera), dependiendo de su naturaleza (madera, roca, etcétera). El objeto podrá moverse un máximo de veinte metros por asalto. La masa total que el psiónico puede animar no superará los quince kilos por nivel del lanzador. El tipo de material que puede afectar se regirá por la siguiente tabla: Nivel del psiónico Material Papel/tejidos Madera Arcilla Cuero Huesos y marfil Rocas y piedras Metales «blandos» Metales duros Vidrio, cristal, gemas",
+  "cost": null
+ },
+ {
+  "name": "Animar sombra",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "40 metros",
+  "dur": "2 turnos",
+  "area": "10 metros cuadrados",
+  "text": "Gracias a esta singular habilidad el psiónico puede manipular las sombras proyectadas por cualquier objeto o criatura para que parezcan que tienen vida propia e independiente, pudiendo incluso desgajarse o separarse del objeto o individuo que las genera. La sombra únicamente podrá desplazarse por superficies anexas y siempre mantendrá su forma en dos dimensiones. Esta sombra así generada no puede atacar, pero puede emplearse para distraer y molestar, así como romper la concentración de otros psiónicos.",
+  "cost": null
+ },
+ {
+  "name": "Barrera inercial",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "3 metros diámetro",
+  "text": "Este poder crea una barrera de energía psiónica elástica alrededor del lanzador que se mueve con él, protegiendo a todos los que se encuentren dentro del área de diversos efectos, según se refiere a continuación: • Reduce el daño de proyectiles (incluyendo aquellos de naturaleza mágica) en un rango equivalente al nivel del psiónico (la barrera inercial de un psiónico de nivel seis reducirá el daño de los proyectiles en seis puntos). • Aporta un bonificador +1 por cada dos niveles del psiónico para todas las tiradas de salvación contra armas de aliento o similares (por ejemplo, gases venenosos). • Reduce el daño por fuego o caída a la mitad. • Aporta un 5% de posibilidades por nivel del lanzador de que determinados tipos de ataque (frascos de aceite, escupitajos de ácido, haces de rayos o similares) sean reflectados, repelidos o rebotados. • Evita el movimiento de criaturas al interior del área protegida excepto aquellas seleccionadas por el lanzador.",
+  "cost": null
+ },
+ {
+  "name": "Controlar cuerpo",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "60 metros",
+  "dur": "Leer descripción",
+  "area": "1 individuo",
+  "text": "Esta competencia permite al psiónico controlar el cuerpo de un individuo, manejando el mismo como si de una marioneta se tratara. El uso de este poder requiere concentración y tiene una duración máxima de un asalto por nivel del psiónico, o hasta que este pierda la concentración. La víctima tiene derecho a una tirada de salvación psiónica por cada asalto. Si el objeto se desplazara más allá del alcance del poder, quedaría disipado de manera inmediata. Si el psiónico, mientras controla el cuerpo de su objetivo, conminara a este a realizar contra sí mismo algún acto violento (como clavarse una daga, dañarse de alguna manera o ponerse en peligro), la víctima tendría derecho a una tirada de salvación con un bonificador +2, además de que todas las tiradas de salvación subsiguientes se realizarían con un bonificador +1 durante 3d6 asaltos, incluso si este poder es lanzado contra la misma criatura por un psiónico diferente.",
+  "cost": null
+ },
+ {
+  "name": "Controlar luz",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "60 metros",
+  "dur": "2 turnos",
+  "area": "40 metros cuadrados",
+  "text": "Habilita al psiónico para alterar la luz presente en un área, aunque no será capaz de crearla de la nada. Por lo tanto, esta competencia permite hacer lo siguiente: • Alterar las sombras, reduciendo o aumentando las mismas, y alterando de este modo en un +20% o -20% el uso de la habilidad de ladrón de ocultarse en las sombras. • Aumentar la intensidad de la luz de manera que puede deslumbrar causando una penalización de -2 en la tirada de ataque. • Atenuar la intensidad de una fuente de luz hasta prácticamente reducirla a penumbras. • Incrementar o reducir el tamaño de una sombra hasta acrecentarla un 200% o reducirla al 50%.",
+  "cost": null
+ },
+ {
+  "name": "Controlar llamas",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "40 metros",
+  "dur": "2 turnos",
+  "area": "10 metros cuadrados",
+  "text": "Mediante esta competencia el psiónico puede aumentar un 100 % o decrecer un 50% la intensidad de la llama de un fuego de su elección. También permite aumentar la intensidad calórica del mismo doblando el daño o reduciendo el daño por calor a la mitad. Este poder no le permite controlar (ni aumentar ni reducir) fuegos de índole arcana, como una bola de fuego o aquellos procedentes de manos ardientes. Este poder también otorga la posibilidad de desplazar el fuego, como si el lanzador fuera capaz de animar las llamas, haciendo que adopten una forma de su elección (las llamas pueden tomar la silueta de un ser humano, una criatura monstruosa, etcétera). Este fuego así animado puede desplazarse treinta metros por asalto. No obstante, si el fuego es apartado de su combustible, solo arderá durante un asalto más antes de extinguirse.",
+  "cost": null
+ },
+ {
+  "name": "Controlar sonido",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "70 metros",
+  "dur": "2 turnos",
+  "area": "Leer descripción",
+  "text": "Gracias a esta competencia psiónica el lanzador puede alterar la naturaleza de un sonido, modificar el mismo, atenuar o acrecentar su intensidad. Por ejemplo, el sonido de un hombre hablando podría ser modificado para asemejarse al graznido de un cuervo o el relinchar de un caballo. Así mismo podría modificar el tono e incluso cambiar el timbre y el sentido de las palabras, sustituyendo un determinado vocablo por otro. Además, se puede emplear este poder para crear otros efectos de sonido, por ejemplo, incrementar el sonido de un hombre al caminar para que pareciera que en lugar de un individuo son varias docenas o incluso centenares de ellos. Como decíamos, se puede amplificar o modular un sonido determinado, con un 15% base de que el sonido nuevo generado no termine de encajar y resulte sospechoso. Este porcentaje se verá reducido en 1% por nivel del lanzador.",
+  "cost": null
+ },
+ {
+  "name": "Controlar temperatura",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "60 metros",
+  "dur": "2 asaltos/nivel del lanzador*",
+  "area": "10 metros cuadrados",
+  "text": "El lanzador es capaz de controlar la temperatura en un área determinada, pudiendo hacer descender o aumentar la misma en una horquilla de ± 5 grados por nivel del psiónico. El daño por temperaturas extremas (siempre que se falle una tirada de salvación de armas de aliento) se establece con arreglo a la siguiente tabla: Temperatura Daño/ tiempo Modificador a la tirada de salvación Por encima de 55 grados celsius 1d6/asalto -4 si se porta armadura de metal 54 a 43 grados celsius 1d6/minuto -2 si se porta armadura de metal 42 a 35 grados celsius 1d6/turno -1 si se porta armadura de metal 34 a 4 grados celsius Ningún daño - 3 a -17 grados celsius 1d6 hora -1 si se porta armadura de metal* -18 a -28 grados celsius 1d6 turno -2 si se porta armadura de metal* -29 a -40 grados celsius 1d6 minuto -3 si se porta armadura de metal* Por debajo de -41 1d6 asalto -4 si se porta armadura de metal* * Inmune al daño, o el Narrador reducirá el mismo según su criterio, si se viste ropa o equipo adecuado.",
+  "cost": null
+ },
+ {
+  "name": "Controlar viento",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "350 metros",
+  "dur": "Concentración*",
+  "area": "750 metros cuadrados",
+  "text": "Este poder habilita al místico para controlar los vientos en un área dada, siendo capaz de incrementar o reducir la velocidad en ± 10 km/h cada dos niveles de psiónico. También podrán rotar la dirección desde donde sopla el viento añadiendo o restando 15º grados, por cada nivel de lanzador que posea, hasta un máximo de 90º. Los efectos de este poder se mantendrán mientras el psiónico sea capaz de mantener su concentración. Velocidad del viento Efectos 40 km/h Evita o interrumpe el vuelo de objetos del tamaño de un hombre o menor. 50 km/h Daños leves a embarcaciones y edificios. Evita que las criaturas vuelen, exceptuando a las de gran tamaño, como un dragón adulto. 90 km/h Evita que toda criatura vuele, provoca daños de importancia en viviendas de madera y navíos, derriba árboles y cosas de similar tamaño. 120 km/h Equivalente a tornados.",
+  "cost": null
+ },
+ {
+  "name": "Disipar invisibilidad",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "Leer descripción",
+  "dur": "Instantánea",
+  "area": "40 metros de radio",
+  "text": "Este poder desencadena una potente onda psiónica que disipa de forma instantánea cualquier efecto que provoque la invisibilidad momentánea de objetos y criaturas (conjuros o similares). Aquellos que usen invisibilidad psiónica tendrán derecho a una tirada de salvación psiónica.",
+  "cost": null
+ },
+ {
+  "name": "Levitar",
+  "disc": "Psicokinética",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno/nivel del lanzador",
+  "area": "Personal",
+  "text": "El psiónico es capaz de hacer levitar su cuerpo verticalmente a una velocidad de 6 metros por asalto. El lanzador puede transportar su carga habitual. Si estuviera sobrecargado, el índice de ascenso se reducirá a la mitad. Esta habilidad solo puede usarse sobre el propio psiónico.",
+  "cost": null
+ },
+ {
+  "name": "Armadura mental",
+  "disc": "Telepatía",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 día",
+  "area": "Personal",
+  "text": "Gracias a esta habilidad psiónica, el lanzador puede establecer una defensa contra determinados ataques de índole psiónica, como ataques de dominación o control, adivinación, sugestión, confusión, sueño, miedo y similares, posesiones de cualquier tipo o influencia telepática inducida por otros psiónicos, como dominación, empatía, hipnosis o telepatía. Además, esta armadura otorga un bonificador +1 por nivel del lanzador para todas las tiradas de salvación psiónicas o convencionales para ataques de los tipos listados anteriormente, ya tengan un origen psiónico o arcano. Adicionalmente, hay un 10% de posibilidades por nivel del lanzador por encima de nivel 10 de encontrar un amuleto u objeto similar que forme parte de un intento de posesión lanzado sobre el psiónico. Esta habilidad no funciona contra modos de ataques psiónicos. Puede usarse durante una proyección astral o en combinación con un modo de defensa psiónico, aunque no puede emplearse en combinación con otra habilidad psiónica.",
+  "cost": null
+ },
+ {
+  "name": "Dominación de grupo",
+  "disc": "Telepatía",
+  "kind": "Maestría",
+  "range": "10 metros",
+  "dur": "1 asalto/nivel del lanzador (requiere concentración)*",
+  "area": "4 individuos",
+  "text": "Este poder es similar a dominación, aunque permite controlar a un grupo de hasta cuatro individuos. El místico solo puede dominar a individuos cuyos dados de golpe sean iguales o inferiores a su nivel de lanzador. Durante el contacto inicial, las víctimas de este poder tienen derecho a una tirada de salvación psiónica. Si el objetivo de esta maestría es obligado a realizar una tarea que va en contra de su naturaleza o que le causará daño, el control sobre dicha criatura cesa de inmediato. La duración del poder puede verse alterada por la inteligencia de la criatura dominada, según la siguiente tabla: Inteligencia Modificador 13-15 -1 asalto 16-17 -2 asaltos -3 asaltos 19+ -4 asaltos",
+  "cost": null
+ },
+ {
+  "name": "Don de lenguas",
+  "disc": "Telepatía",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 turnos",
+  "area": "Hasta donde se escuche la voz",
+  "text": "El psiónico puede hablar o entender cualquier lengua, incluyendo el habla de monstruos, dialectos, lenguas olvidadas, etcétera.",
+  "cost": null
+ },
+ {
+  "name": "Enlace mental",
+  "disc": "Telepatía",
+  "kind": "Maestría",
+  "range": "Ilimitado",
+  "dur": "Concentración",
+  "area": "1 individuo",
+  "text": "Permite al místico establecer un vínculo mental con una criatura inteligente (5 de INT o más), habilitándoles para comunicarse sin articular palabra, mentalmente. Esta comunicación es bidireccional, pero al contrario que otros poderes similares, no permite leer la mente de la criatura enlazada, simplemente los mensajes que esta quiera hacer llegar. Esta comunicación funciona independiente de los idiomas que conozcan. La distancia entre ambas criaturas puede afectar a la hora de contactar, introduciendo una posibilidad de fallo, siguiendo la siguiente tabla como referencia: Distancia Posibilidad de fallo A la vista 0% 1 kilómetro 5% menos un 1% por nivel del lanzador 10 kilómetros 10% menos un 2% por nivel del lanzador 100 kilómetros 30% menos un 3% por nivel del lanzador 1.000 kilómetros 50 % menos un 4% por nivel del lanzador 10.000 kilómetros 70% menos un 5% por nivel del lanzador 100.000 kilómetros 90% menos un 6% por nivel del lanzador",
+  "cost": null
+ },
+ {
+  "name": "Lobotomización",
+  "disc": "Telepatía",
+  "kind": "Maestría",
+  "range": "Toque",
+  "dur": "Permanente",
+  "area": "1 individuo",
+  "text": "Se trata de un singular modo de ataque mental que afecta a una porción del cerebro de la víctima lobotomizando a la misma de manera temporal. Este ataque no destruye el cerebro del objetivo, simplemente sella una parte de éste, tornándola inaccesible. El psiónico debe realizar primero una tirada de ataque con éxito. La víctima tiene derecho a una tirada de salvación psiónica. Si la falla, el ataque será considerado exitoso, tornando inaccesible una parte del cerebro de la víctima, y por tanto cualesquiera informaciones allí almacenadas. Además, la INT y SAB del objetivo se reducen en -1. Esto puede afectar al número de lenguas que habla el sujeto afectado, así como el número de conjuros memorizados. Esta pérdida de memoria es permanente a no ser que se lance sobre la víctima un cirugía psíquica. Este poder se puede acumular, hasta un máximo de pérdida de INT y SAB de -3 para cada característica.",
+  "cost": null
+ },
+ {
+  "name": "Sonda psiónica",
+  "disc": "Telepatía",
+  "kind": "Maestría",
+  "range": "3 metros",
+  "dur": "1 asalto/nivel psiónico*",
+  "area": "1 individuo",
+  "text": "Similar a ESP, este poder, no obstante, permite enviar una «sonda» psíquica que habilita al lanzador para explorar en profundidad el subconsciente del individuo afectado permitiéndole acceder a los recuerdos y emociones más profundas y soterradas de la víctima, siempre que esta falle su correspondiente tirada de salvación psiónica. Normalmente el psiónico encontrará respuesta a una pregunta formulada cada asalto. Sin embargo, si la pregunta o requerimiento es demasiado complejo, el Narrador podría exigir dos o tres asaltos para responder. La víctima necesita estar consciente para que este poder surta efecto. Además, el místico requiere concentración para llevar a cabo esta tarea, de principio a fin.",
+  "cost": null
+ },
+ {
+  "name": "Trocar personalidad",
+  "disc": "Telepatía",
+  "kind": "Maestría",
+  "range": "Toque",
+  "dur": "Especial",
+  "area": "1 individuo",
+  "text": "Con este poder el psiónico puede intercambiar la mente con otro individuo. Básicamente, puede poner su mente, todo su conocimiento, en el cuerpo de otra persona y viceversa. Este cambio es permanente hasta que el místico decida emplear de nuevo este poder para revertir la situación. Los cuerpos intercambiados conservan sus habilidades y potencialidades físicas, así como sus características básicas de FUE, DES, CAR y CON, y cualesquiera bonificaciones y poderes inherentes. Como imaginarán, las habilidades mentales, INT y SAB, serán las propias del psiónico, trocadas en el nuevo cuerpo. Este cambio requiere un turno para completarse y supone un desgaste mental y físico tremendo para los individuos afectados. Al finalizar el turno cada sujeto debe realizar una tirada de salvación contra parálisis para no caer en coma en 1d100 días.",
+  "cost": null
+ },
+ {
+  "name": "Amplificar fobia",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "40 metros",
+  "dur": "Concentración*",
+  "area": "1 individuo",
+  "text": "Amplificar fobia, como su nombre indica, permite alterar la percepción de un individuo a elección del lanzador y descubrir aquello que más tema u odia para amplificar este temor de manera irracional. La víctima podría llegar a creer que el objeto de su fobia está presente incluso sin estarlo. El objetivo dedicará todos sus esfuerzos para escapar de la zona o eliminar la fuente, aunque ficticia, de su pavor inducido. El efecto se prolongará mientras el psiónico sea capaz de mantener la concentración y el sujeto se encuentre dentro del área de efecto. La víctima tiene derecho a una tirada de salvación psiónica para anular los efectos.",
+  "cost": null
+ },
+ {
+  "name": "Detección de vida",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 turnos",
+  "area": "60 metros de radio",
+  "text": "Este poder permite detectar criaturas vivas dentro del área de efecto. Ofrece al psiónico una idea aproximada del número total de criaturas presentes en la zona afectada, así como una idea de su capacidad intelectual o nivel de INT y de su tamaño relativo; aunque detección de vida no permitirá detectar el tipo concreto de criatura al que se enfrenta.",
+  "cost": null
+ },
+ {
+  "name": "Disrupción sináptica",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto/nivel psiónico",
+  "area": "1,5 metros por nivel",
+  "text": "El uso de este poder interfiere con cualquier energía psiónica presente en el área. El psiónico que emplee esta habilidad no podrá usar otro poder mientras dure este (incluyendo modos de defensa psiónica). Cualquier místico que intente poner en marcha una habilidad o modo de combate psiónico dentro del área de la disrupción sináptica debe realizar una tirada de salvación con un penalizador de -1 por nivel del lanzador de la disrupción, de lo contrario verá su habilidad o poder cancelado con la consiguiente pérdida de puntos PFP. La exposición prolongada a un área de disrupción sináptica por más de cinco asaltos causa en todos los presentes, ya sean criaturas psiónicas o no, un dolor de cabeza intenso que torna a los sujetos afectados en seres irritables y distraídos por una duración equivalente a un turno por nivel del lanzador.",
+  "cost": null
+ },
+ {
+  "name": "Dominación",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "10 metros",
+  "dur": "Leer descripción (requiere concentración)*",
+  "area": "1 individuo",
+  "text": "Permite al psiónico dominar mentalmente a otro individuo obligándolo a realizar acciones a su voluntad. El místico solo podrá dominar a individuos cuyos dados de golpe sean iguales o inferiores a su nivel de lanzador. Durante el contacto inicial, las víctimas de este poder tienen derecho a una tirada de salvación psiónica. Si el objetivo es obligado a realizar una tarea que va en contra de su naturaleza o que le causará daño, el control sobre dicha criatura cesa de inmediato. La duración del poder puede verse alterada por la inteligencia de la criatura dominada, según la siguiente tabla: Inteligencia Modificador 13-15 -1 asalto 16-17 -2 asaltos -3 asaltos 19+ -4 asaltos",
+  "cost": null
+ },
+ {
+  "name": "Empatía",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "3 turnos",
+  "area": "1 corredor de 3 metros",
+  "text": "Permite al psiónico captar las emociones y deseos de los individuos dentro del área de efecto de este poder, en la dirección encarada por el lanzador en cada momento, siempre que las psiques de todos los sujetos presentes no estén protegidas por algún conjuro o poder psiónico. Entre las emociones que se pueden captar figuran odio, antipatía o simpatía, perdida, confusión, tristeza, ira, miedo, incertidumbre, fatiga, hambre y sed, desconfianza, dolor, etcétera.",
+  "cost": null
+ },
+ {
+  "name": "ESP",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "20 metros",
+  "dur": "6 turnos",
+  "area": "1 corredor de 3 metros",
+  "text": "Habilita al psiónico para «conectarse» con la mente desprotegida de cualquier individuo dentro del corredor de proyección de ESP para así descubrir qué están pensando dichos sujetos. Los pensamientos de todos estos individuos serán comprendidos independientemente del lenguaje que hablen. Las criaturas no inteligentes también se pueden ver afectadas por el ESP, pero en lugar de ideas concretas, lo que percibe el psiónico se puede materializar en forma de imágenes o emociones crudas muy simples, a discreción del Narrador.",
+  "cost": null
+ },
+ {
+  "name": "Hipnosis",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "10 metros",
+  "dur": "Especial",
+  "area": "1 criatura/nivel psiónico",
+  "text": "Gracias a este poder el psiónico puede inducir a un trance hipnótico a un número determinado de criaturas. solo criaturas con una INT de 7-17 se verán afectadas, aunque las criaturas con INT 13-17 tendrán derecho a una tirada de salvación psiónica.",
+  "cost": null
+ },
+ {
+  "name": "Invisibilidad",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "60 metros",
+  "dur": "Instantáneo",
+  "area": "1 criatura/nivel psiónico",
+  "text": "Similar al conjuro estándar de invisibilidad, salvo que el psiónico debe contactar con cada una de las criaturas en el área para engañar su mente y tornarse invisible. Cada uno de los sujetos tendrá derecho a una tirada de salvación psiónica para evitar este efecto.",
+  "cost": null
+ },
+ {
+  "name": "Ocultar pensamientos",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Protege al psiónico de cualquier habilidad, poder o conjuro que trate de leer sus pensamientos, proporcionando un bonificador +2 a todas sus tiradas de salvación.",
+  "cost": null
+ },
+ {
+  "name": "Penetración de identidad",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "Rango de visión",
+  "dur": "Instantáneo",
+  "area": "1 individuo",
+  "text": "Por medio de esta habilidad psiónica el lanzador podrá ver más allá de disfraces, conjuros de polimorfar, forma gaseosa y efectos derivados o similares, reconociendo la verdadera identidad del personaje camuflado. La víctima tiene derecho a una tirada de salvación psiónica.",
+  "cost": null
+ },
+ {
+  "name": "Proyección teleempática",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "3 metros/nivel del psiónico",
+  "dur": "1 turno",
+  "area": "Corredor de 3 metros de ancho",
+  "text": "Permite al psiónico trasmitir una emoción a una criatura dentro del corredor afectado, según la dirección en la que estemos mirando, siempre que nuestro objetivo no tenga la mente protegida por algún poder o habilidad psiónica. Esta competencia no puede alterar radicalmente las emociones de la víctima, simplemente potencia una ya presente, o instila una emoción de forma leve (amor, atracción, amistad, confianza y similares). La criatura tendrá derecho a una tirada de salvación psiónica.",
+  "cost": null
+ },
+ {
+  "name": "Telepatía animal",
+  "disc": "Telepatía",
+  "kind": "Competencia",
+  "range": "40 metros",
+  "dur": "3 turnos",
+  "area": "1 criatura",
+  "text": "Permite crear un canal de comunicación mental entre un animal y el psiónico. La habilidad para trasmitir información de animales poco inteligentes será muy limitada, como podremos imaginar. Esta habilidad no torna a las bestias en seres más inteligentes, ni obedientes, ni puede usarse para modificar su conducta o influir en sus acciones, pues simplemente mejora sustancialmente la posibilidad de comunicarse entre el lanzador y la criatura. Nivel del psiónico Tipo de animal que podremos contactar Mamíferos Aves Reptiles Anfibios Peces Invertebrados Animales monstruosos Plantas inteligentes Hongos y cienos inteligentes",
+  "cost": null
+ },
+ {
+  "name": "Convocar criatura de los planos",
+  "disc": "Psicoteleportación",
+  "kind": "Maestría",
+  "range": "200 metros",
+  "dur": "Especial*",
+  "area": "3 metros de radio",
+  "text": "Permite al psiónico viajar con la mente a un plano determinado y enlazar con una criatura del mismo para teleportarla a su realidad de inmediato. El número de asaltos que debe estar concentrado para convocar a una criatura dependerá de su plano de origen y aparecerá en cualquier lugar elegido dentro del radio de 200 metros establecido por el psiónico (aunque hay una posibilidad de falla del 15%, apareciendo la criatura a unos diez metros o menos del lanzador, con una reducción de -1% por cada nivel del místico). El coste de convocar a una criatura del plano etéreo, astral u onírico será de 3 PFP. Convocar a una criatura de los planos interiores (planos elementales y Vermigor) costará 6 PFP. Convocar a una criatura de los planos exteriores (Celestial e Inframundo) costará 9 PFP. Obviamente, la criatura convocada puede o no obedecer al lanzador según su naturaleza y origen; además hay una posibilidad de que el poder no termine de funcionar, con arreglo a la siguiente tabla (los PFP se perderán aunque resulte en fallo): Plano de origen Coste PFP Concentración requerida Posibilidad base de fallo Etéreo 1 asalto 25% Astral y onírico 2 asaltos 50% Planos interiores y Vermigor 3 asaltos 75% Planos exteriores 5 asaltos 100% Dadas las características de este poder, la criatura aparece desorientada, sufriendo una penalización de -2 puntos en sus tiradas de iniciativa, tiradas de combate y tiradas de salvación durante 2d4 asaltos. Al contrario que la convocación arcana, este tipo de convocación psiónica no permite un control automático de la criatura enlazada, ni manda de vuelta a la criatura así convocada una vez los efectos del poder terminen. El psiónico debe, por tanto, razonar con la criatura o convencerla de otro modo, incluyendo la aplicación de otros poderes psiónicos o medios arcanos. La criatura convocada no será consciente de quién la ha convocado, pero centrará su rabia en el grupo de aventureros o extraños más cercano a su punto de aparición. Para mandarla de vuelta a su plano, el psiónico podrá usar el reverso de este conjuro, desterrar criatura planaria, gastando los PFP equivalentes.",
+  "cost": null
+ },
+ {
+  "name": "Destierro",
+  "disc": "Psicoteleportación",
+  "kind": "Maestría",
+  "range": "3 metros",
+  "dur": "1 turno/nivel del lanzador",
+  "area": "3 metros de radio",
+  "text": "Si falla la tirada de salvación psiónica, la criatura afectada desaparece, siendo confinada en un espacio extradimensional. Este bolsillo dimensional es un lugar inocuo e inofensivo, carente de ningún detalle salvo el éter traslucido. Mientras la criatura persiste aquí confinada no sufrirá daño alguno. Cuando reaparezca, lo hará en el mismo lugar desde el que se desvaneció. Si dicho lugar está ocupado, lo hará en el lugar libre más próximo. La criatura regresará una vez expire el poder. El psiónico solo puede desterrar sujetos cuyos DG sean equivalentes o menores a su nivel de lanzador.",
+  "cost": null
+ },
+ {
+  "name": "Paseo astral",
+  "disc": "Psicoteleportación",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 hora",
+  "area": "Especial",
+  "text": "Al contrario que otros poderes o conjuros que permiten el viaje astral, en este poder psiónico no se viaja por el plano astral con una proyección ectoplásmica o astral de uno mismo (enlazada con el cuerpo físico por el conocido como «cordón plateado»), sino con el propio cuerpo, sin el riesgo de morir a resultas de una rotura del dichoso «cordón». Además, viajar por el plano astral es bastante rápido (10 metros por minuto por cada punto de INT que posea el lanzador). Este poder permite llevar un acompañante voluntario por cada 5 niveles de psiónico que atesore el lanzador.",
+  "cost": null
+ },
+ {
+  "name": "Paseo dimensional",
+  "disc": "Psicoteleportación",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno/nivel del lanzador",
+  "area": "Personal",
+  "text": "Esta habilidad permite al lanzador recorrer grandes distancias (100 kilómetros a la hora) gracias a la capacidad para moverse entre las diferentes realidades dimensionales. No obstante, hay una probabilidad de perderse en una dimensión, incrementando el tiempo de viaje y la distancia recorrida. Este factor podremos ponderarlo según la siguiente tabla, con la correspondiente tirada de 1d10: Nivel psiónico Ajuste de tiempo (resultado 1d10) 2-3 4-5 6-7 8-9 +150% +100% +50% +25% +10% +/-0% 2-4 +100% +50% +25% +10% +/-0% +/-0% 5-7 +50% +25 +10% +/-0% +/-0% -10% 8 o más +25% +/- 10% +/-0% +/-0% -10% -50%",
+  "cost": null
+ },
+ {
+  "name": "Puerta dimensional",
+  "disc": "Psicoteleportación",
+  "kind": "Maestría",
+  "range": "3 metros",
+  "dur": "1 asalto/nivel del lanzador",
+  "area": "Especial",
+  "text": "El psiónico es capaz de crear una abertura o túnel dimensional del tamaño de un ser humano. Esta entrada no puede crearse más allá de tres metros del lanzador, y la salida debe encontrarse en algún lugar que no exceda los 100 metros de distancia. Cualquier criatura, ya sea amiga o enemiga, puede internarse en este túnel dimensional mientras la abertura permanezca expedita. El psiónico puede cerrar este túnel cuando lo desee. Una vez que se ha establecido este corredor dimensional, no es posible alterar su recorrido.",
+  "cost": null
+ },
+ {
+  "name": "Teleportar otro",
+  "disc": "Psicoteleportación",
+  "kind": "Maestría",
+  "range": "10 metros",
+  "dur": "Instantáneo",
+  "area": "Individual + especial",
+  "text": "Permite teleportar a cualquier criatura que se encuentre dentro del área de diez metros alrededor del lanzador. Si el sujeto es amistoso y desea ser teleportado, lo será de manera inmediata. Si se muestra reacio o se niega a ser teleportado, tendrá derecho a una tirada de salvación psiónica.",
+  "cost": null
+ },
+ {
+  "name": "Teleportación",
+  "disc": "Psicoteleportación",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "Instantáneo",
+  "area": "Individual + especial",
+  "text": "Este poder transporta de inmediato al psiónico junto a toda su impedimenta a un lugar que conozca, por lejano que esté (el nivel de conocimiento del lugar al que quiera teleportarse es también relevante). Para comprobar el resultado, es necesario verificar el éxito lanzando 1d100 a cuyo resultado restaremos el nivel del lanzador, con arreglo a la siguiente tabla: Conocimiento del lugar Éxito Muy alto Muy bajo Muy familiar 01-95 96-99 Estudiado con detenimiento 01-80 81-90 91-00 Conocimiento casual 01-50 51-75 76-00 Visto una única vez 01-20 21-60 61-00 Apenas visto unos segundos 02-55 56-00 Llegar con éxito supone alcanzar el lugar deseado a nivel del suelo. Llegar muy alto implica que ha arribado al lugar por encima de lo previsto (1d10x3 metros), sufriendo 1d6 de daño por cada tres metros de caída. Si llega muy bajo, el psiónico se ha teleportado bajo tierra, muriendo de manera instantánea.",
+  "cost": null
+ },
+ {
+  "name": "Ancla espacio-temporal",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto/nivel del psiónico",
+  "area": "3 metros de radio",
+  "text": "Protege al psiónico, así como a todos dentro del área del poder, de cualquier tipo de efecto no deseado de teleportación. Ninguna criatura puede teleportarse al interior de dicha área, ni ningún objeto o individuo que no desee ser desplazado o teleportado podrá serlo mientras se mantenga cerca del lanzador.",
+  "cost": null
+ },
+ {
+  "name": "Caída de gato",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "Especial",
+  "area": "Personal",
+  "text": "Permite al psiónico ajustar su posición mientras cae para reducir el daño al impactar, facilitando que aterrice sobre sus pies y reduciendo el daño en tres metros por cada nivel del místico. El poder de esta competencia se extingue una vez amortiguada una única caída.",
+  "cost": null
+ },
+ {
+  "name": "Entrar en fase",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Mientras dure este poder, el psiónico puede cambiar de fase entre el plano material y el etéreo. Una vez en fase, el místico es inmune a todos los ataques físicos en el plano material, no así a ataques en el plano etéreo. Como el cambio de fase es instantáneo, mientras dure el poder, el psiónico puede atacar físicamente en el plano material para, al momento, volver a entrar en fase y resultar inmune a los contragolpes de su enemigo.",
+  "cost": null
+ },
+ {
+  "name": "Esprintar",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "2 turnos",
+  "area": "Personal",
+  "text": "Por medio de esta competencia psiónica el lanzador puede incrementar considerablemente su velocidad en 3 metros/asalto (10 metros/turno) por cada nivel psiónico que tenga. Además, puede saltar hacia arriba o hacia abajo durante un único asalto 1,5 metros por nivel de místico + 3 metros adicionales.",
+  "cost": null
+ },
+ {
+  "name": "Intercambio dimensional",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "1,5 metros por nivel + 1,5 metros adicionales",
+  "dur": "Instantáneo",
+  "area": "Leer descripción",
+  "text": "Gracias a la capacidad del místico para moverse dimensionalmente, puede intercambiar su posición con la de un aliado que esté dentro del área de efecto de este poder, o la de dos aliados, con todo su equipo. Los afectados por este poder deben acceder al intercambio, de lo contrario el poder falla. Solo pueden intercambiarse criaturas que no superen el tamaño de un ogro.",
+  "cost": null
+ },
+ {
+  "name": "Parpadeo",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "Leer descripción",
+  "dur": "Instantáneo",
+  "area": "Personal",
+  "text": "Habilita al místico para realizar transiciones rápidas entre el plano material y el plano etéreo (con todo su equipo), permitiéndole a su vez reaparecer a una distancia de 1,5 metros por nivel de donde se encontrara. Al contrario que otras habilidades psiónicas el uso de parpadeo permite al psiónico realizar ataques físicos en el mismo asalto, no así emplear otras habilidades psiónicas o conjuros, etcétera.",
+  "cost": null
+ },
+ {
+  "name": "Proyección astral",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "Especial",
+  "dur": "Especial",
+  "area": "Personal",
+  "text": "Por medio de esta competencia el psiónico crea un alter ego astral de sí mismo que es inmediatamente enviado al plano astral, pudiendo viajar por el mismo a voluntad. Desde el plano astral, puede introducirse en otros planos, así como llegar a cualquier punto del plano material. El cuerpo del psiónico permanece en animación suspendida durante este viaje. El viajero astral está unido al cuerpo por el casi indestructible cordón plateado. Si este cordón se rompiera, el psiónico morirá, así como su proyección astral. Si el viajero astral alcanza otro plano que no sea el plano material, un cuerpo físico momentáneo se formará para acoger su proyección astral. Sin embargo, si el viajero llega a otro punto de su plano de origen, podrá recorrerlo exclusivamente como una emanación ectoplásmica etérea, sin poder interactuar físicamente, ni lanzar conjuros ni poderes psiónicos. Cuando un segundo cuerpo físico se forma en otro plano de existencia, el cordón plateado se mantendrá unido al cuerpo físico. Si esta emanación física resultara dañada y por ende muriera, el cordón volverá a replegarse a su origen despertando al místico de su animación suspendida. La velocidad a la que el psiónico se puede mover por el plano astral depende de su nivel con arreglo a la siguiente tabla: Nivel del psiónico Índice de movimiento 50 metros asalto 100 metros por asalto 150 metros por asalto 250 metros por asalto 500 metros por asalto 1 kilómetro por asalto 3 kilómetros por asalto 5 kilómetros por asalto +1 nivel Dobla el índice del nivel anterior",
+  "cost": null
+ },
+ {
+  "name": "Salto temporal",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto/nivel del psiónico",
+  "area": "Personal",
+  "text": "Permite al lanzador saltar adelante en el tiempo un número de asaltos equivalentes a su nivel. El psiónico llega a la misma posición, con su misma postura y orientación. Si el espacio estuviera ocupado por una criatura u objeto, el lanzador llegaría a la posición hábil más próxima aledaña.",
+  "cost": null
+ },
+ {
+  "name": "Teleportar objeto",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "En nuestra línea de visión",
+  "dur": "Instantáneo",
+  "area": "2 kilos/nivel del psiónico",
+  "text": "Con este poder el místico puede teleportar a su mano cualquier objeto que esté viendo y cuyo peso no exceda de sus capacidades y las propias de esta competencia psiónica. Si el objeto está en posesión de un individuo o criatura que se muestra reacia a perderlo, ésta tendrá derecho a una tirada de salvación contra varitas para resistir este efecto.",
+  "cost": null
+ },
+ {
+  "name": "Traslación dimensional",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "Toque",
+  "dur": "Instantáneo",
+  "area": "Leer descripción",
+  "text": "Gracias a este poder el psiónico puede trasladarse de manera instantánea a un lugar físico dentro del campo visual, junto a todo su equipo y una persona o criatura que esté tocando y todo su equipo. Si esta persona o criatura desea ser trasladada voluntariamente, no es necesario realizar tirada alguna. Pero si, por el contrario, no desea acompañar al lanzador, tendrá derecho a una tirada de salvación psiónica, y previamente el místico tiene que realizar una tirada de ataque exitosa para lograr tocarla. No es posible trasladarse al interior de un objeto sólido, solamente a un lugar despejado dentro del campo de visión. El tamaño de la criatura que el lanzador puede trasladar dimensionalmente con él depende de su nivel psiónico con arreglo a la siguiente tabla: Nivel psiónico Tamaño criatura Cantidad de peso transportado en kilos Tamaño de un halfling Tamaño de un halfling Tamaño de un enano Tamaño d un humano 3 metros de altura 4 metros de altura 6 metros altura 9 metros de altura 12 metros de altura 15 metros de altura +1 nivel Más de 30 metros + de 300 kilos",
+  "cost": null
+ },
+ {
+  "name": "Toque disipador",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "Toque",
+  "dur": "Instantáneo",
+  "area": "1 individuo u objeto",
+  "text": "Transporta una porción de un individuo o criatura, o un objeto o porción del mismo, a un hueco dimensional, una suerte de «limbo astral». Afectar a una porción de una criatura causa a esta 1d6 por nivel del místico de daño. Los objetos normales no tienen derecho a tirada de salvación, mientras que los objetos mágicos son inmunes a este poder. Las criaturas vivas tienen derecho a una tirada de salvación contra parálisis para reducir a la mitad el daño. Es necesario, también, tener éxito en una tirada de ataque para tocar al individuo en la parte que se quiere disipar. Un conjuro de restablecimiento, regenerar, deseo limitado o deseo, cura los efectos de esta competencia.",
+  "cost": null
+ },
+ {
+  "name": "Viaje onírico",
+  "disc": "Psicoteleportación",
+  "kind": "Competencia",
+  "range": "150 metros/nivel del psiónico",
+  "dur": "1 hora/nivel del psiónico",
+  "area": "Personal",
+  "text": "Este poder permite viajar por el plano onírico. Al contrario que en el viaje astral, en el viaje onírico el psiónico entra en el plano de los sueños con su propio cuerpo, sin dejar nada atrás. Una vez dentro del plano onírico puede acceder a la mente de criaturas capaces de soñar, penetrando en sus propios sueños, algo que es inherentemente peligroso. Para usar esta competencia el lanzador tiene que estar durmiendo. Una vez dormido, pergeña un sueño que implica un viaje desde su posición actual al lugar que desea alcanzar. El psiónico puede llevar consigo criaturas adicionales, pero éstas deben estar dormidas también y en contacto físico con el lanzador. Se puede llevar a una persona por cada tres niveles de místico del lanzador. Una vez dentro del plano onírico, las personas acompañantes no necesitan ya estar con contacto físico con el psiónico, aunque volverán al plano material una vez el místico despierte, siempre que se hayan mantenido dentro de los 150 metros de alcance del poder. Si un acompañante se separa más allá de esos 150 metros o se pierde, cuando el psiónico despierte el acompañante se quedará extraviado en el plano onírico incapaz de retornar al plano material, durmiendo hasta morir, a no ser que el místico u otra persona decidan usar el poder para volver en su búsqueda y rescatarlo.",
+  "cost": null
+ },
+ {
+  "name": "Cisma",
+  "disc": "Metapsiónica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Permite al psiónico dividir su mente en dos partes separadas independientes la una de la otra y totalmente autónomas. La mente escindida no controla las funciones físicas del sujeto, pero puede usar poderes psiónicos como si dispusiera de seis niveles menos que el psiónico que haya lanzado el cisma, aunque ambas mentes emplean la misma fuente de PFP, la propia del místico. Empezando por el primer asalto una vez activo el poder, el psiónico puede realizar una acción física y otra mental en el mismo asalto, o dos acciones mentales en el mismo asalto, incluyendo aquellas que requieran concentración. Estas dos mentes se comunican entre sí vía telepática, así que si el místico sufre algún ataque mental que requiera una tirada de salvación tendrá derecho a una segunda tirada de salvación si fallara la primera para la segunda mente. Si las dos tiradas de salvación fallaran, cisma llega a su fin y el psiónico sufrirá las consecuencias del ataque. Si fallara solo una de las tiradas, cisma también se cancelaría, pero el místico no sufriría las consecuencias del ataque.",
+  "cost": null
+ },
+ {
+  "name": "Clon psíquico",
+  "disc": "Metapsiónica",
+  "kind": "Maestría",
+  "range": "20 metros",
+  "dur": "1 asalto/nivel del psiónico*",
+  "area": "Especial",
+  "text": "Este poder permite crear un clon que emana del cuerpo del místico, formándose delante del mismo. Dicho clon parece idéntico al psiónico, pero su naturaleza es incorpórea. Es po sible enviar a este clon en cualquier dirección en un radio de hasta veinte metros en derredor, pudiendo incluso volar o atravesar paredes. El clon lleva consigo la capacidad de ver y oír natural del psiónico, así como su psique, lo que habilita al clon para emplear determinados poderes psiónicos. Al carecer de substancia dada su naturaleza, el clon es inmune a ataques físicos y daño, pero es susceptible a sufrir ataques psiónicos y daño psiónico. Por otro lado, al «donar» su sentido de la vista y el oído a su clon, el místico debe quedar inmóvil, ciego y sordo, solo pudiendo oler, saborear o servirse del tacto para reconocer el entorno, manteniéndose en esta situación hasta que el clon retorne a él (una posición de clara desventaja que torna al psiónico en un objetivo desprotegido).",
+  "cost": null
+ },
+ {
+  "name": "Imbuir poder",
+  "disc": "Metapsiónica",
+  "kind": "Maestría",
+  "range": "Toque",
+  "dur": "Leer descripción",
+  "area": "1 objeto",
+  "text": "El psiónico puede dotar de cierto nivel de inteligencia e incluso poderes psiónicos a determinados objetos. Tal y como sucede con la elaboración de objetos mágicos, imbuir de habilidades psiónicas a un objeto es una ardua tarea que requiere tiempo y mucho esfuerzo y que puede resultar a la postre infructuoso. La creación de estos objetos está sujeta a las siguientes condiciones: 1. En primer lugar, el místico debe procurarse un objeto de excepcional calidad que nunca se haya empleado antes y con un coste de al menos tres veces de un objeto similar. 2. Este objeto debe ser preparado para recibir los poderes psiónicos. Este proceso dura 1d4 días y requiere el gasto de 5 PFP por día. 3. El siguiente paso requiere que el objeto se «sintonice» con una de las disciplinas psiónicas. Esta fase precisa de 3d6 días y el gasto de 5 PFP cada jornada. Un objeto únicamente puede ser sintonizado en una única disciplina psiónica, exceptuando la disciplina de la metapsiónica. 4. Una vez el objeto queda sintonizado, se puede comenzar a imbuir el mismo con poderes psiónicos que provengan de la disciplina seleccionada y que estén en conocimiento del psiónico. Cada habilidad instilada en el objeto requiere 1d4 días con un coste de 5 PFP por día. 5. Finalmente, cuando el místico haya completado el proceso de imbuir los poderes en el objeto, este debe ser «sellado». Esto requiere un día y 5 PFP adicionales. La posibilidad de que este proceso resulte fallido es de 10% como base más 5% adicional por cada poder imbuido en el objeto. Esta tirada se realiza cuando el proceso se haya terminado. Atributos del objeto imbuido: Los objetos dotados de poderes psiónicos mediante este proceso tendrán tantos PFP como PFP se hayan gastado en cada uno de los poderes imbuidos en el mismo. La Inteligencia (INT) del objeto es la propia del psiónico menos 1d6 (con un mínimo de INT de 9). El alineamiento del objeto es el mismo que el del místico. Finalmente, el objeto tiene una cantidad de ego equivalente a dos puntos por cada competencia imbuida y tres puntos por cada maestría. Asimismo, dispone de una personalidad propia. Un objeto imbuido precisa de un «descanso» de unas ocho horas, al menos, para recuperar sus PFP consumidos.",
+  "cost": null
+ },
+ {
+  "name": "Retrospección",
+  "disc": "Metapsiónica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno*",
+  "area": "Personal",
+  "text": "Permite a tres o más místicos converger en un estado de febril actividad mental cooperativa que les posibilita sintonizar con el universo de memorias colectivas del pasado para conocer un suceso o acontecimiento pretérito determinado o información específica. Cada psiónico que participe en esta convergencia retrospectiva debe gasta PFP para formar parte de la misma. Requiere todo un turno alcanzar el estado de sintonización mental colectiva para iniciar el proceso de retrospección, así como la concentración total de todos los participantes. Si cualquiera de los participantes es molestado durante el ritual, se cancelará de inmediato resultando en un fiasco. Una vez completado el proceso con éxito, el grado de información obtenida depende del total de niveles de los psiónicos participantes más el resultado de una tirada de 1d20 con arreglo a la siguiente tabla: Total de niveles psiónicos + 1d20 Cantidad y detalle de la información recibida 30 o menos El intento falla por completo 31-40 Información fragmentaria o vaga 41-50 Información incompleta o vaga 51-69 Información completa pero no específica 70+ Información completa y específica",
+  "cost": null
+ },
+ {
+  "name": "Sanación psiónica",
+  "disc": "Metapsiónica",
+  "kind": "Maestría",
+  "range": "Toque",
+  "dur": "1 turno*",
+  "area": "1 individuo",
+  "text": "Permite al psiónico sanar o restañar las habilidades psiónicas maltrechas o el daño mental recibido de muy diversas maneras. Cada una de las aplicaciones de este poder que listaremos a continuación requiere un turno completo para llevarla a cabo y la consunción de 5 PFP. • Eliminar compulsiones y encantamientos: Permite al místico eliminar cualquier efecto psiónico instantáneo o permanente presente en el sujeto a tratar causado por un poder psiónico. Esta aplicación no elimina los efectos de una maldición u otros efectos similares inducidos por los poderes arcanos o mágicos habituales. • Eliminar penalizaciones psiónicas a las habilidades o características: Permite eliminar cualquier tipo de penalización a las características o habilidades propias del personaje que hayan sido inducidas por un poder psiónico externo, restañando los puntos perdidos a su nivel original. • Eliminar alteraciones de la personalidad o psíquicas: Gracias a este poder es posible descartar cualquier poder psiónico externo que esté afectando negativamente las capacidades psíquicas o la personalidad de la víctima. Así mismo sana la locura o confusión inducida por medios psiónicos u otros trastornos similares, como un posible cambio de alineamiento. • Desencadenar poderes psiónicos salvajes: Podremos inducir el desencadenamiento de ciertos poderes psiónicos salvajes reprimidos o desconocidos en sujetos o individuos no psiónicos (ver el apéndice sobre poderes psiónicos salvajes). • Restaurar niveles: Permite al místico restaurar niveles perdidos, puntos de golpe y experiencia debidos a ataques de drenaje de energía, pero no los sufridos a consecuencia de la muerte del individuo. • Recuperar la memoria y habilidades psiónicas: Por último, el místico podrá recuperar los recuerdos y la memoria perdida debido al uso de poderes psiónicos agresivos.",
+  "cost": null
+ },
+ {
+  "name": "Seccionar",
+  "disc": "Metapsiónica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto por nivel + 1 asalto*",
+  "area": "Personal",
+  "text": "Permite al místico emplear dos poderes psiónicos a la vez que requieran concentración y que no podrían usarse al unísono en condiciones normales. Durante el primer asalto el psiónico se concentra en «seccionar» su mente para preparar los dos poderes. Una vez creada esta separación mental, el efecto de la misma durará tantos asaltos como niveles del psiónico. Al activar este poder, el lanzador puede emplear dos habilidades psiónicas a la par que requieran concentración, como si fueran utilizadas cada una por un psiónico diferente. No obstante, y como es lógico, los PFP se restarán del total disponible para el personaje por cada una de las habilidades empleadas en tándem. No obstante, el coste de usar seccionar es de 5 PFP, más el coste de cada uno de los poderes utilizados.",
+  "cost": null
+ },
+ {
+  "name": "Ultrablast",
+  "disc": "Metapsiónica",
+  "kind": "Maestría",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 asaltos*",
+  "area": "3 metros/nivel del lanzador",
+  "text": "Este poder crea una bestial ola de energía psiónica alrededor del lanzador que golpea a sus contrincantes dañando sus mentes. Desencadenar dicha ola de poder mental requiere tres asaltos durante los cuales el lanzador no puede emplear ningún otro poder (incluyendo modos de defensa). La ola se produce en el tercer asalto y afecta a todos aquellos dentro del radio de acción, que deben realizar una tirada de salvación psiónica para no quedar aturdidos y caer inconscientes durante 2d6 turnos. Las criaturas o monstruos dotados o imbuidos de poderes psiónicos tienen derecho a una segunda tirada de salvación, pero si la fallan perderán sus poderes momentáneamente durante el tiempo que considere el Narrador o bien solo podrán recuperarlos mediante sanación psiónica. El lanzador no se ve afectado por el poder de esta onda u ola de poder psiónico, pero hay una posibilidad entre seis de que tras su uso quede sumido en un coma durante 1d10 días.",
+  "cost": null
+ },
+ {
+  "name": "Alterar aura",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "Toque",
+  "dur": "Leer descripción",
+  "area": "1 individuo",
+  "text": "Permite al psiónico afectar a un individuo dispuesto de dos maneras diversas a su elección. Por una parte, el místico puede alterar el aura del sujeto, camuflando su alineamiento y nivel, con una duración de un turno por nivel de psiónico. Por otro lado, puede eliminar del mismo cualquier efecto nocivo que esté afectando el aura del individuo, incluyendo maldiciones y efectos arcanos similares, también encantamientos de nivel seis o menor, otorgando al receptor una segunda tirada de salvación con un bonificador de +2.",
+  "cost": null
+ },
+ {
+  "name": "Canibalizar",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "Leer descripción",
+  "area": "Personal",
+  "text": "Este singular poder habilita al psiónico para trocar uno de sus puntos de CON en 10 PFP (los PFP requeridos para poder lanzar este poder deben gastarse antes de obtener los PFP adicionales). Cualquier reducción devenida por la merma de puntos de CON se anota en la ficha de personaje. Recuperar un punto de CON canibalizado de esta manera requiere una semana de reposo absoluto.",
+  "cost": null
+ },
+ {
+  "name": "Convergencia",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "10 metros",
+  "dur": "Especial",
+  "area": "3 metros de radio",
+  "text": "Permite a varios místicos unir sus mentes para conformar una unión mental más poderosa. No hay límite para el número de místicos que pueden converger, pero obviamente todos ellos deben poseer esta competencia. Una vez conectados, todos los PFP de los psiónicos participantes se suman a una bolsa común única que podrá ser empleada por cualquiera de los místicos del grupo. Adicionalmente, cualquier habilidad psiónica conocida por alguno de los psiónicos pasa a ser del conocimiento general del resto, pudiendo emplearla aún si conocerla previamente. Cada psiónico del grupo podrá usar sus habilidades psiónicas de manera normal. Cualquier modo de defensa empleado por uno de los participantes de convergencia se aplica también al resto de individuos. Si se produjera un ataque psiónico, se aplica la penalización de ataque más ventajosa disponible, basándose en los modos de defensa activos en el grupo, aplicándose entonces a las tiradas de salvación y tiradas de daño de acuerdo con las reglas de combate psiónico que se enumeran más adelante en este libro. Si algún ataque psiónico resultara exitoso, sus efectos los sufrirán todos los integrantes de convergencia. Por ejemplo, si un ataque con éxito resta 7 PFP, cada miembro participante deberá restarse 7 PFP. Por último, si un participante decide abandonar convergencia recibe una parte alícuota de los PFP restantes, redondeando hacia abajo. Por ejemplo, un psiónico que abandone convergencia de cuatro psiónicos con una bolsa unitaria de 45 PFP recibirá 11 PFP. Ningún psiónico que abandone convergencia puede recibir más PFP de los que normalmente puede disponer como máximo.",
+  "cost": null
+ },
+ {
+  "name": "Drenaje psíquico",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "10 metros",
+  "dur": "Especial",
+  "area": "Hasta seis mentes",
+  "text": "Este poder habilita al místico para «drenar» o absorber la energía psíquica de hasta seis individuos (en la forma de puntos de INT y SAB) para incrementar sus PFP. Los «huéspedes», aquellos sujetos cuyas mentes van a sufrir el drenaje psíquico, deben estar dormidos. El psiónico establece contacto con uno de los huéspedes sumiéndolo en un trance que durará 1d6+3 horas. Despertar a un huésped de su trance es complicado y requiere algo de tiempo. Nada más despertar, el huésped se mostrará mareado y aturdido, estado que perdurará durante una hora adicional. Mientras el huésped esté dormido, el místico puede drenar tantos puntos de INT o SAB como quiera, obteniendo 5 PFP por cada punto absorbido, aunque debe gastarlos en una horquilla temporal de tres turnos o los perderá. Un huésped solo será dañado por el drenaje de puntos si el mismo supera la mitad de sus puntos de INT o SAB, según el resultado obtenido en 1d20 empleando la tabla a continuación: Tirada Efecto en el huésped 1-10 Amnesia durante 1d6 semanas. 11-15 Amnesia durante 2d6 semanas. 16-17 Amnesia permanente. INT reducida a 4, en coma durante 1d6 días. Tirada de salvación contra parálisis para salir del coma o morir. INT reducida a 3, en coma durante 1d12 días. Tirada de salvación contra parálisis cada día para salir del coma o morir. Tirada de salvación contra muerte para no morir.",
+  "cost": null
+ },
+ {
+  "name": "Estasis",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "Leer descripción",
+  "dur": "1 asalto por nivel",
+  "area": "3 metros de radio por cada tres niveles",
+  "text": "Este fabuloso poder crea una burbuja de estasis psíquica alrededor del místico donde el tiempo se ralentiza y toda energía queda anulada. Este globo de energía aparece como una suerte de burbuja traslúcida de un color azul apagado. Muestra cierta resistencia al tacto, pero los objetos sólidos pueden atravesarla. Cualquier energía mágica (bolas de fuego, conos de hielo, rayos relampagueantes, etcétera) dentro del área de estasis queda anulada o se extingue súbitamente. Además, el tiempo trascurre relativamente mucho más lento dentro de la burbuja (por cada hora transcurrida en el exterior del campo de estasis, en el interior del mismo solo habrá pasado un minuto). El movimiento de los objetos e individuos dentro del campo se reduce a la mitad. Las armas a distancia tampoco tienen ningún efecto, ya que al perder su fuerza debido a la ralentización del tiempo en el interior del campo de estasis rebotan contra el cuerpo de sus enemigos. Una vez creada la burbuja, esta se moverá con el místico. De todos modos, el místico puede transferir la burbuja a cualquier objeto o individuo que desee, siempre que pueda tocarlo, pudiendo así abandonar el campo de estasis por su cuenta para realizar otras acciones.",
+  "cost": null
+ },
+ {
+  "name": "Evaluar",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1-3 turnos",
+  "area": "Personal",
+  "text": "Permite al lanzador evaluar el grado de éxito que tendrá un determinado curso de acción que se pretenda acometer, así como las posibles consecuencias del mismo o resultados. Esta habilidad no permite ver el futuro, pero sí evaluar y considerar las posibilidades. El lapso temporal para emplear este poder depende del criterio del Narrador, pero estará entre uno y tres turnos de juego, dependiendo de la dificultad de la acción propuesta, los diferentes elementos intervinientes y demás circunstancias que puedan dificultar el pronóstico. El Narrador debe proveer al místico con un porcentaje aproximado del grado de éxito para con la acción propuesta, así como cualquier otra información adicional o detalle que desee aportar. Esta habilidad solo puede usarse una vez a la semana. Si los jugadores abusan en demasía de la misma, el Narrador podría restringir su uso a una vez al mes o cada quincena.",
+  "cost": null
+ },
+ {
+  "name": "Incrementar alcance",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Mediante esta habilidad el psiónico puede incrementar el alcance de cualquier poder doblando su rango listado, no así su poder o daño. Aunque no puede doblar el rango de todo alcance que esté listado como 0 (solo el psiónico) o personal.",
+  "cost": null
+ },
+ {
+  "name": "Magnificar",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Cuando se combina este poder con otra habilidad psiónica, el lanzador puede magnificar o amplificar el efecto de la segunda (por ejemplo, consiguiendo doblar su duración, o duplicar el daño que provoca). Adicionalmente al gasto de PFP para lanzar magnificar, se debe añadir el coste en PFP de la otra habilidad amplificada. La habilidad doblada y magnificar deben lanzarse durante el primer asalto, pero la duración de ambas serán la propia de la habilidad magnificada. El uso de magnificar no requiere concentración, pero sí para emplear el poder amplificado, si así lo requiriese.",
+  "cost": null
+ },
+ {
+  "name": "Mejora",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 turno",
+  "area": "Personal",
+  "text": "Gracias a este efecto el lanzador puede enfocar su energía psiónica a un poder determinado. El efecto comenzará en el asalto siguiente a su lanzamiento, momento en el que el poder elegido para ser mejorado podrá ser empleado como si el lanzador fuera un místico con dos niveles más a todos los efectos y con una duración de un turno de juego.",
+  "cost": null
+ },
+ {
+  "name": "Receptáculo",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "Toque",
+  "dur": "Leer descripción",
+  "area": "1 objeto",
+  "text": "Esta poderosa habilidad permite al psiónico almacenar PFP en un objeto para su uso posterior, que llamaremos receptáculo o filacteria. Cuando el místico decida retirar estos PFP acumulados en ningún caso podrá sobrepasar su límite de PFP según su nivel de místico. Generalmente el objeto elegido para servir de receptáculo para almacenar estos PFP es una joya, que puede llevarse en colgante o de cualquier otra forma. Aunque el místico es libre de idear sus propias filacterias. Si el receptáculo fuera una gema, por cada 100 monedas de oro de coste de la misma podrá almacenar 1 PFP, así una gema de 500 mo podrá guardar hasta 5 PFP. Si el receptáculo fuera un objeto distinto de una gema o piedra preciosa, el máximo de PFP que puede almacenar es la mitad del total de PFP que posea el místico según su nivel cuando esta habilidad sea empleada para crear la filacteria. Retirar los PFP para su uso inmediato es un acto automático.",
+  "cost": null
+ },
+ {
+  "name": "Sentidos psiónicos",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "3 turnos",
+  "area": "80 metros de radio",
+  "text": "Permite al místico aguzar sus sentidos para detectar la presencia de actividad psiónica en una zona determinada por el área de efecto de esta habilidad. Este poder ofrecerá al lanzador información sobre el lugar, así como sobre la posible existencia de poderes o habilidades psiónicas mientras se encuentre activo. De todos modos, la habilidad no revelará exactamente el poder en uso concreto, ni las habilidades psiónicas específicas de una criatura dotada de poderes presente en el área.",
+  "cost": null
+ },
+ {
+  "name": "Trance de combate",
+  "disc": "Metapsiónica",
+  "kind": "Competencia",
+  "range": "0 (solo el psiónico)",
+  "dur": "Especial",
+  "area": "Personal",
+  "text": "Cuando el psiónico usa esta habilidad, se sume en un trance que maximiza su concentración y poder mental, preparándose para emplear todo su potencia y poderes, incluyendo modos de defensa y ataque. Entrar en trance requiere un asalto. Una vez en el mismo, todas sus habilidades, incluyendo modos de ataque y defensa, ganan un bonificador +2 psiónico. No obstante, mientras se encuentre en este estado, cualquier ataque físico contra su persona será un éxito automático, produciendo daño máximo y despertando al psiónico de su trance. Este estado de trance es algo liviano, así que un simple manotazo o empujón, o un ataque a distancia, logrará despertar al psiónico. Mientras el psiónico no sea «despertado» podrá seguir empleando el bonificador +2 durante el tiempo que desee.",
+  "cost": null
+ },
+ {
+  "name": "Explosión psiónica",
+  "disc": "Combate psiónico",
+  "kind": "Modo de ataque",
+  "range": "20 metros",
+  "dur": "Instantáneo",
+  "area": "Leer descripción",
+  "text": "Una explosión psiónica causa una violenta ondulación del aire cargada de energía psicokinética que golpea las mentes de todas las criaturas dentro del alcance efectivo: un cono de 20 metros de largo que mide unos dos metros de ancho en su base y unos seis en su extremo. Cada criatura afectada en el área de efecto recibe un número de puntos de golpe de daño igual a 1 punto por cada 2 niveles psiónicos del atacante más 1d6 puntos, y además resultará aturdido por 1 asalto por cada 2 niveles psiónicos del atacante más 1d6 asaltos.",
+  "cost": "Coste en PFP: 5"
+ },
+ {
+  "name": "Golpe mental",
+  "disc": "Combate psiónico",
+  "kind": "Modo de ataque",
+  "range": "20 metros",
+  "dur": "Instantáneo",
+  "area": "1 individuo",
+  "text": "Un golpe mental provoca una súbita alteración de las vías sinápticas de su objetivo (creando un borrón de información sensorial). Criaturas afectadas que marren en su tirada de salvación quedarán confundidas y atolondradas por una duración de 1 asalto cada 2 niveles psiónicos del atacante más 1d6 asaltos. Las víctimas deben además realizar una tirada en 1d4 para determinar los efectos adicionales que sufren: 1d4 Efecto La víctima ataca a un miembro de su propio grupo. El objetivo no realiza ninguna acción. Actúa normalmente (elige sus propias acciones). Ataca a la criatura más próxima.",
+  "cost": "Coste en PFP: 3"
+ },
+ {
+  "name": "Instigación del subconsciente",
+  "disc": "Combate psiónico",
+  "kind": "Modo de ataque",
+  "range": "50 metros",
+  "dur": "Instantáneo",
+  "area": "3 metros de radio alrededor del objetivo",
+  "text": "Este poder busca desatar los impulsos, miedos y anhelos inconscientes de la víctima para enfrentarlos a sus propios ideales y ego. Las criaturas afectadas que fallen su tirada de salvación deben lanzar 1d4 reaccionando de la siguiente manera según el resultado: 1d4 Efecto El individuo se muestra temeroso y acobardado y huye a una distancia segura. El sujeto se enfurece repentinamente y ataca a la criatura más cercana con +1 de bonificación a la moral y las tiradas de salvación, así como a las tiradas de ataque y daño. La víctima está desesperada, suelta el arma y se rinde. El objetivo está aturdido y atontado, es incapaz de pensar o actuar por sí mismo, lanzar hechizos o habilidades psiónicas.",
+  "cost": "Coste en PFP: 4"
+ },
+ {
+  "name": "Látigo del ego",
+  "disc": "Combate psiónico",
+  "kind": "Modo de ataque",
+  "range": "30 metros",
+  "dur": "Instantáneo",
+  "area": "1 individuo",
+  "text": "Este modo de ataque afecta de igual modo al ego de la víctima, instilando en ella sentimientos de inferioridad e inutilidad, restando así poder a su voluntad para resistir. Las criaturas afectadas que fallen sus tiradas de salvación permanecerán inactivas (como aturdidas) durante 1 asalto por cada 2 niveles psiónicos del atacante más 1d6 asaltos.",
+  "cost": "Coste en PFP: 3"
+ },
+ {
+  "name": "Ruina psíquica",
+  "disc": "Combate psiónico",
+  "kind": "Modo de ataque",
+  "range": "30 metros",
+  "dur": "Instantáneo",
+  "area": "1 individuo",
+  "text": "Este modo de ataque golpea brutalmente la misma esencia mental del objetivo. Las criaturas afectadas reciben varios puntos de daño igual a 1 punto por nivel psiónico del atacante más 2d6 puntos adicionales. Modos de defensa psiónicos",
+  "cost": "Coste en PFP: 5"
+ },
+ {
+  "name": "Barrera psíquica",
+  "disc": "Combate psiónico",
+  "kind": "Modo de defensa",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto",
+  "area": "1 individuo",
+  "text": "Al lanzar barrera psíquica el psiónico crea un muro formado por pensamientos reiterativos o mantras que protegen la psique, exponiendo la misma solo por breves momentos. Esta defensa proporciona una bonificación +3 a las tiradas de salvación contra todo ataque de área, reduciendo además a la mitad el daño producido por un modo de ataque.",
+  "cost": "Coste en PFP: 2"
+ },
+ {
+  "name": "Escudo mental",
+  "disc": "Combate psiónico",
+  "kind": "Modo de defensa",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto",
+  "area": "1 individuo",
+  "text": "Este poder defensivo envuelve la mente en una suerte de ensoñación. Esta habilidad mística proporciona una bonificación de +1 a las tiradas de salvación contra todos los modos de ataque y reduce a la mitad el efecto de cualquier modo de ataque que cause emoción, efectos de aturdimiento o confusión.",
+  "cost": "Coste en PFP: 2"
+ },
+ {
+  "name": "Fortaleza del intelecto",
+  "disc": "Combate psiónico",
+  "kind": "Modo de defensa",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto",
+  "area": "Área de 3 metros de radio",
+  "text": "Gracias a este efectivo modo de defensa, creamos una esfera de fuerza telequinética reluciente alrededor del místico que protege a éste y todo aquel dentro del área afectada. Dicha protección reduce a la mitad los efectos de cualquier modo de ataque psiónico.",
+  "cost": "Coste en PFP: 4"
+ },
+ {
+  "name": "Mente en blanco",
+  "disc": "Combate psiónico",
+  "kind": "Modo de defensa",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto",
+  "area": "1 individuo",
+  "text": "Este modo de defensa amortigua la actividad neuronal de la mente, tornando los pensamientos del místico más difíciles de detectar. Además, proporciona una bonificación de +2 contra los modos de ataque que causan alteraciones del comportamiento (emoción, aturdimiento, confusión) y reduce a su vez el efecto de los ataques de área. A diferencia de todos los demás modos, mente en blanco no cuesta ningún PFP.",
+  "cost": "Coste en PFP: 0"
+ },
+ {
+  "name": "Torre de la voluntad férrea",
+  "disc": "Combate psiónico",
+  "kind": "Modo de defensa",
+  "range": "0 (solo el psiónico)",
+  "dur": "1 asalto",
+  "area": "Área de 1,5 metros de",
+  "text": "radio Este modo de defensa crea un poderoso campo de fuerza alrededor del psiónico y todo aquel lo suficientemente cerca de él que proporciona una bonificación +3 a las tiradas de salvación contra todos los modos de ataque psiónico. De este modo, la protección se extiende a todas las mentes dentro del radio de efecto. Objetos mágicos que afectan al combate psiónico Los siguientes objetos mágicos dotan a sus usuarios con habilidades psíquicas que pueden afectar al desarrollo de un combate psiónico.",
+  "cost": "Coste en PFP: 5"
+ }
+]

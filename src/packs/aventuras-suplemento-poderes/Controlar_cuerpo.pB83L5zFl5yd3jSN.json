@@ -1,0 +1,34 @@
+{
+ "_id": "pB83L5zFl5yd3jSN",
+ "name": "Controlar cuerpo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicokinética. <b>Coste en PFP: 1.</b> Alcance: 60 metros. Duración: Leer descripción. Área: 1 individuo.</p><p>Esta competencia permite al psiónico controlar el cuerpo de un individuo, manejando el mismo como si de una marioneta se tratara. El uso de este poder requiere concentración y tiene una duración máxima de un asalto por nivel del psiónico, o hasta que este pierda la concentración. La víctima tiene derecho a una tirada de salvación psiónica por cada asalto. Si el objeto se desplazara más allá del alcance del poder, quedaría disipado de manera inmediata. Si el psiónico, mientras controla el cuerpo de su objetivo, conminara a este a realizar contra sí mismo algún acto violento (como clavarse una daga, dañarse de alguna manera o ponerse en peligro), la víctima tendría derecho a una tirada de salvación con un bonificador +2, además de que todas las tiradas de salvación subsiguientes se realizarían con un bonificador +1 durante 3d6 asaltos, incluso si este poder es lanzado contra la misma criatura por un psiónico diferente.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "60 metros",
+  "duration": "Leer descripción",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pB83L5zFl5yd3jSN"
+}

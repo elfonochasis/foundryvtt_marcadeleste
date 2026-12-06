@@ -1,0 +1,34 @@
+{
+ "_id": "17nU7WC1J6ONaOX1",
+ "name": "Estasis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: Leer descripción. Duración: 1 asalto por nivel. Área: 3 metros de radio por cada tres niveles.</p><p>Este fabuloso poder crea una burbuja de estasis psíquica alrededor del místico donde el tiempo se ralentiza y toda energía queda anulada. Este globo de energía aparece como una suerte de burbuja traslúcida de un color azul apagado. Muestra cierta resistencia al tacto, pero los objetos sólidos pueden atravesarla. Cualquier energía mágica (bolas de fuego, conos de hielo, rayos relampagueantes, etcétera) dentro del área de estasis queda anulada o se extingue súbitamente. Además, el tiempo trascurre relativamente mucho más lento dentro de la burbuja (por cada hora transcurrida en el exterior del campo de estasis, en el interior del mismo solo habrá pasado un minuto). El movimiento de los objetos e individuos dentro del campo se reduce a la mitad. Las armas a distancia tampoco tienen ningún efecto, ya que al perder su fuerza debido a la ralentización del tiempo en el interior del campo de estasis rebotan contra el cuerpo de sus enemigos. Una vez creada la burbuja, esta se moverá con el místico. De todos modos, el místico puede transferir la burbuja a cualquier objeto o individuo que desee, siempre que pueda tocarlo, pudiendo así abandonar el campo de estasis por su cuenta para realizar otras acciones.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "Leer descripción",
+  "duration": "1 asalto por nivel",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!17nU7WC1J6ONaOX1"
+}

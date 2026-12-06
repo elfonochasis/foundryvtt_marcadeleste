@@ -1,0 +1,34 @@
+{
+ "_id": "nVoR1JI6hx987o6p",
+ "name": "Teleportar objeto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicoteleportación. <b>Coste en PFP: 1.</b> Alcance: En nuestra línea de visión. Duración: Instantáneo. Área: 2 kilos/nivel del psiónico.</p><p>Con este poder el místico puede teleportar a su mano cualquier objeto que esté viendo y cuyo peso no exceda de sus capacidades y las propias de esta competencia psiónica. Si el objeto está en posesión de un individuo o criatura que se muestra reacia a perderlo, ésta tendrá derecho a una tirada de salvación contra varitas para resistir este efecto.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "En nuestra línea de visión",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nVoR1JI6hx987o6p"
+}

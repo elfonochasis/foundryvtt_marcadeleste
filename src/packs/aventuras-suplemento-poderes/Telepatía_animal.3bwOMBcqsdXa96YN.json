@@ -1,0 +1,34 @@
+{
+ "_id": "3bwOMBcqsdXa96YN",
+ "name": "Telepatía animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Telepatía. <b>Coste en PFP: 1.</b> Alcance: 40 metros. Duración: 3 turnos. Área: 1 criatura.</p><p>Permite crear un canal de comunicación mental entre un animal y el psiónico. La habilidad para trasmitir información de animales poco inteligentes será muy limitada, como podremos imaginar. Esta habilidad no torna a las bestias en seres más inteligentes, ni obedientes, ni puede usarse para modificar su conducta o influir en sus acciones, pues simplemente mejora sustancialmente la posibilidad de comunicarse entre el lanzador y la criatura. Nivel del psiónico Tipo de animal que podremos contactar Mamíferos Aves Reptiles Anfibios Peces Invertebrados Animales monstruosos Plantas inteligentes Hongos y cienos inteligentes</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "40 metros",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3bwOMBcqsdXa96YN"
+}

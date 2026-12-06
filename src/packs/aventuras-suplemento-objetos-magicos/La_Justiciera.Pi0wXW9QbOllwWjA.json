@@ -1,0 +1,30 @@
+{
+ "_id": "Pi0wXW9QbOllwWjA",
+ "name": "La Justiciera",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Espada larga o mandoble, arma definitiva del paladín; en manos de cualquier otra clase es solo una espada +1. Bonificador +2 al ataque y al daño, +5 si la empuña un paladín. Aura de 3 metros con resistencia mágica del 50 % (o +5 a las salvaciones contra magia). El paladín puede usar Disipar magia a voluntad con nivel de lanzador igual a su nivel. (Miscelánea de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Pi0wXW9QbOllwWjA"
+}

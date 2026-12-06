@@ -1,0 +1,34 @@
+{
+ "_id": "1oJ1bM215DDfDi7w",
+ "name": "Crear objeto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicokinética. <b>Coste en PFP: 3.</b> Alcance: 20 metros. Duración: 1 turno/2 niveles de psiónico. Área: Leer descripción.</p><p>El psiónico es capaz de crear un único objeto de la nada. Este objeto solo puede ser relativamente mundano, con un «valor aparente» no superior a las cien monedas de oro por nivel del psiónico y puede pesar cinco kilos por nivel del lanzador y ocupar un área de un metro cúbico por nivel del lanzador. Si alguien emplea un detectar magia sobre él podrá discernir que es mágico. El objeto se disipará una vez se extinga la duración del poder.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "20 metros",
+  "duration": "1 turno/2 niveles de psiónico",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1oJ1bM215DDfDi7w"
+}

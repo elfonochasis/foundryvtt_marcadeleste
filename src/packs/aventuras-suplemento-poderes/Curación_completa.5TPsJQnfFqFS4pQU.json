@@ -1,0 +1,34 @@
+{
+ "_id": "5TPsJQnfFqFS4pQU",
+ "name": "Curación completa",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicometabólica. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: Especial*. Área: Personal.</p><p>Gracias a este poder el psiónico puede sanarse completamente, restañando sus heridas y curando cualquier enfermedad no mágica. Para conseguir esto, debe entrar en trance durante veinticuatro horas (lapso en el que no recuperará PFP alguno). Tras el trance, despierta totalmente curado, pero tremendamente exhausto, debiendo descansar normalmente durante ocho horas para recuperar sus PFP. Este trance es tan profundo que el psiónico debe recibir al menos cinco puntos de golpe para despertar del mismo. Si se rompe el trance, el místico no sanará, pero perderá sus PFP invertidos.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Especial*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5TPsJQnfFqFS4pQU"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "sMEHIYwmr63hDf8s",
+ "name": "Escudo mental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-shield.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Modo de defensa</b> de Combate psiónico. <b>Coste en PFP: 2.</b> Alcance: 0 (solo el psiónico). Duración: 1 asalto. Área: 1 individuo.</p><p>Este poder defensivo envuelve la mente en una suerte de ensoñación. Esta habilidad mística proporciona una bonificación de +1 a las tiradas de salvación contra todos los modos de ataque y reduce a la mitad el efecto de cualquier modo de ataque que cause emoción, efectos de aturdimiento o confusión.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Combate psiónico (Modo de defensa)",
+  "castingTime": "2 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!sMEHIYwmr63hDf8s"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "IkWTtmdgvfrYygPX",
+ "name": "Explosión psiónica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Modo de ataque</b> de Combate psiónico. <b>Coste en PFP: 5.</b> Alcance: 20 metros. Duración: Instantáneo. Área: Leer descripción.</p><p>Una explosión psiónica causa una violenta ondulación del aire cargada de energía psicokinética que golpea las mentes de todas las criaturas dentro del alcance efectivo: un cono de 20 metros de largo que mide unos dos metros de ancho en su base y unos seis en su extremo. Cada criatura afectada en el área de efecto recibe un número de puntos de golpe de daño igual a 1 punto por cada 2 niveles psiónicos del atacante más 1d6 puntos, y además resultará aturdido por 1 asalto por cada 2 niveles psiónicos del atacante más 1d6 asaltos.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Combate psiónico (Modo de ataque)",
+  "castingTime": "5 PFP",
+  "range": "20 metros",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IkWTtmdgvfrYygPX"
+}

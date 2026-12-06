@@ -1,0 +1,34 @@
+{
+ "_id": "O7qOzoDve2P7aOSr",
+ "name": "Intercambio dimensional",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicoteleportación. <b>Coste en PFP: 1.</b> Alcance: 1,5 metros por nivel + 1,5 metros adicionales. Duración: Instantáneo. Área: Leer descripción.</p><p>Gracias a la capacidad del místico para moverse dimensionalmente, puede intercambiar su posición con la de un aliado que esté dentro del área de efecto de este poder, o la de dos aliados, con todo su equipo. Los afectados por este poder deben acceder al intercambio, de lo contrario el poder falla. Solo pueden intercambiarse criaturas que no superen el tamaño de un ogro.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "1,5 metros por nivel + 1,5 metros adicionales",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!O7qOzoDve2P7aOSr"
+}

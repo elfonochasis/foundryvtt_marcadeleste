@@ -1,0 +1,25 @@
+{
+ "_id": "7wjKasCSX5KNJUa8",
+ "name": "Puntos de fuerza psiónica (Místico psiónico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Reserva de 5 PFP por nivel (5 a nivel 1, 100 a nivel 20), que se recupera con ocho horas de descanso o meditación. Coste: maestría 3 PFP y competencia 1 PFP (metapsiónica 5 y 2). El total de PFP en uso a la vez no puede superar el nivel +3.</p>",
+  "source": "Clase: Místico psiónico",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7wjKasCSX5KNJUa8"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "s9iA3TpDIQQa85ky",
+ "name": "Caída de gato",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicoteleportación. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: Especial. Área: Personal.</p><p>Permite al psiónico ajustar su posición mientras cae para reducir el daño al impactar, facilitando que aterrice sobre sus pies y reduciendo el daño en tres metros por cada nivel del místico. El poder de esta competencia se extingue una vez amortiguada una única caída.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Especial",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!s9iA3TpDIQQa85ky"
+}

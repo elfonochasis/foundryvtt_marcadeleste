@@ -1,0 +1,34 @@
+{
+ "_id": "7NTzGivXjDX7SGa2",
+ "name": "Mente en blanco",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Modo de defensa</b> de Combate psiónico. <b>Coste en PFP: 0.</b> Alcance: 0 (solo el psiónico). Duración: 1 asalto. Área: 1 individuo.</p><p>Este modo de defensa amortigua la actividad neuronal de la mente, tornando los pensamientos del místico más difíciles de detectar. Además, proporciona una bonificación de +2 contra los modos de ataque que causan alteraciones del comportamiento (emoción, aturdimiento, confusión) y reduce a su vez el efecto de los ataques de área. A diferencia de todos los demás modos, mente en blanco no cuesta ningún PFP.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Combate psiónico (Modo de defensa)",
+  "castingTime": "0 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 asalto",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7NTzGivXjDX7SGa2"
+}

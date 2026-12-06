@@ -1,0 +1,218 @@
+{
+ "_id": "F0ut1fY4MydpQtSy",
+ "name": "Dracoliche azul",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 20,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 90,
+   "max": 90
+  },
+  "ac": {
+   "value": -4,
+   "alt": "23"
+  },
+  "ba": 13,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 a pie / 50 volando / 20 nadando",
+  "saves": {
+   "veneno": 3,
+   "varitas": 3,
+   "paralisis": 4,
+   "aliento": 4,
+   "conjuros": 6
+  },
+  "saveText": "G20",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "120.000",
+  "alignment": "Caótico",
+  "xp": 30000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Aliento eléctrico (20d8), inmune a la electricidad, resistencia a conjuros. Conjuros: 4 de nivel 1, 4 de nivel 2, 4 de nivel 3 y 4 de nivel 4.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA. Dragón anciano convertido en liche; inmune a venenos, críticos, sueño y efectos de muerte.</em></p><p><em>Fuente: Bestiario (BS1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "kbKu1fA2NmYtbjwv",
+   "name": "Garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d4+1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!F0ut1fY4MydpQtSy.kbKu1fA2NmYtbjwv"
+  },
+  {
+   "_id": "33Aykdl8Ijz30J8t",
+   "name": "Garra",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/claw-slashes.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Garra</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d4+1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!F0ut1fY4MydpQtSy.33Aykdl8Ijz30J8t"
+  },
+  {
+   "_id": "MtsyLEs7R5kcZWtR",
+   "name": "Cola",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/spiked-tail.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cola</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d12+1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!F0ut1fY4MydpQtSy.MtsyLEs7R5kcZWtR"
+  },
+  {
+   "_id": "XoXCFhIwS6KobQaL",
+   "name": "Mordisco",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fangs.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Mordisco</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6+1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 400000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!F0ut1fY4MydpQtSy.XoXCFhIwS6KobQaL"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Dracoliche azul",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!F0ut1fY4MydpQtSy"
+}

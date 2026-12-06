@@ -1,0 +1,133 @@
+{
+ "_id": "uA8PaGkKneziICUa",
+ "name": "Gemas y joyas: valor rápido (Miscelánea)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Valor de un objeto valioso al azar. (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "nrw8RjKBV9CDm7aD",
+   "type": "text",
+   "name": "10 po (gemas semipreciosas)",
+   "text": "10 po (gemas semipreciosas)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    1,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uA8PaGkKneziICUa.nrw8RjKBV9CDm7aD"
+  },
+  {
+   "_id": "48gHQAl3oocF7zje",
+   "type": "text",
+   "name": "50 po (lapislázuli, ágata)",
+   "text": "50 po (lapislázuli, ágata)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 25,
+   "range": [
+    21,
+    45
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uA8PaGkKneziICUa.48gHQAl3oocF7zje"
+  },
+  {
+   "_id": "XU48u4fDKPvZfeoB",
+   "type": "text",
+   "name": "100 po (ámbar, amatista)",
+   "text": "100 po (ámbar, amatista)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 30,
+   "range": [
+    46,
+    75
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uA8PaGkKneziICUa.XU48u4fDKPvZfeoB"
+  },
+  {
+   "_id": "HFSyHAf3lh6wx2YH",
+   "type": "text",
+   "name": "500 po (perla, topacio)",
+   "text": "500 po (perla, topacio)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    76,
+    95
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uA8PaGkKneziICUa.HFSyHAf3lh6wx2YH"
+  },
+  {
+   "_id": "xKWoKi4OUrGRLjqg",
+   "type": "text",
+   "name": "1.000 po (diamante, rubí)",
+   "text": "1.000 po (diamante, rubí)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 5,
+   "range": [
+    96,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!uA8PaGkKneziICUa.xKWoKi4OUrGRLjqg"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!uA8PaGkKneziICUa"
+}

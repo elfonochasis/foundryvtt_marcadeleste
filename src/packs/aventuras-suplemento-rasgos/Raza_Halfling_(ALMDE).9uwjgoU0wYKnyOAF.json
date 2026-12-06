@@ -1,0 +1,25 @@
+{
+ "_id": "9uwjgoU0wYKnyOAF",
+ "name": "Raza: Halfling (ALMDE)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Requisitos:</b> Destreza 9 o más y Constitución 9 o más.. <b>Armadura:</b> Por Clase. <b>Armas:</b> Por Clase. Además, los halflings están limitados a armas pequeñas y medianas cuerpo a cuerpo/arrojadas, arcos cortos y ballestas. <b>Habilidades:</b> -2 CA contra monstruos de tamaños mayor a humano, +1 a la iniciativa debido a su tamaño, +1 a las tiradas de ataque con armas de proyectiles, 1-4 en 1D6 de posibilidades de esconderse quieto en bosques o en construcciones interiores tenuemente iluminadas. <b>Idiomas:</b> Volor. Nivel máximo 36 (suplemento no oficial ALMDE, que separa raza y clase).</p>",
+  "source": "Suplemento de reglas ALMDE (no oficial)",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!9uwjgoU0wYKnyOAF"
+}

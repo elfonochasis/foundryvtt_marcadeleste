@@ -1,0 +1,181 @@
+{
+ "_id": "kVSWV757XScPUpN0",
+ "name": "Vekari Soro",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 17,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 76,
+   "max": 76
+  },
+  "ac": {
+   "value": -3,
+   "alt": "22"
+  },
+  "ba": 11,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 4,
+   "paralisis": 5,
+   "aliento": 4,
+   "conjuros": 7
+  },
+  "saveText": "Cle17",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 20550,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Hechizos</p><p>Nivel 1: Detectar el bien (2), Detectar magia (2), Protección contra el</p><p>mal (2), Voluntad de Dregol (2).</p><p>Nivel 2: Bendecir, Causar miedo, Conocer alineamiento (2), Dominar,</p><p>Retener persona (2).</p><p>Nivel 3: Contagiar enfermedad, Disipar magia, Hablar con los muertos (2), Localizar objeto, Oscuridad asfixiante.</p><p>Nivel 4: Detectar mentiras (3), Tortura (2).</p><p>Nivel 5: Alejar alma, Causar heridas críticas, Misión, Visión verdadera.</p><p>Nivel 6: Barrera de cuchillas, Beso letal (2), Perder el camino.</p><p>Nivel 7: Necrosis (2).</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Prestigio:</b> 9</p><p><b>Resistencia a la magia:</b> 75%</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "FFJRJdhqpmzcljHl",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+3",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kVSWV757XScPUpN0.FFJRJdhqpmzcljHl"
+  },
+  {
+   "_id": "3J8qEopb1LSlDJ26",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+3",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kVSWV757XScPUpN0.3J8qEopb1LSlDJ26"
+  },
+  {
+   "_id": "JDlImG1SrQNveZZw",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+3",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!kVSWV757XScPUpN0.JDlImG1SrQNveZZw"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Vekari Soro",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!kVSWV757XScPUpN0"
+}

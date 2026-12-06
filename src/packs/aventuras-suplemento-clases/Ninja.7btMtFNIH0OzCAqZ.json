@@ -346,7 +346,39 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Asesinar",
+    "description": "<p>Si sorprende a la víctima (moverse en silencio y esconderse en las sombras): +4 al ataque y daño ×2.</p>",
+    "level": 1
+   },
+   {
+    "name": "Caer",
+    "description": "<p>Cada nivel resta 2 metros a la altura de la caída.</p>",
+    "level": 1
+   },
+   {
+    "name": "Equipo ninja",
+    "description": "<p>Solo con armaduras y armas ninja puede emplear sus habilidades especiales y poderes de Chi. Ese equipo no se compra ni se vende.</p>",
+    "level": 1
+   },
+   {
+    "name": "Escapar",
+    "description": "<p>Tirada de habilidad por Destreza para librarse de ataduras o cadenas.</p>",
+    "level": 1
+   },
+   {
+    "name": "Maestro del disfraz",
+    "description": "<p>95 % base de éxito al disfrazarse, −5 % si finge ser de otra raza o sexo; ajuste por INT + SAB de la víctima (+1 % por punto bajo 20, −1 % por punto sobre 24).</p>",
+    "level": 1
+   },
+   {
+    "name": "Atravesar paredes",
+    "description": "<p>A nivel 12 puede atravesar 30 cm de pared por nivel con máxima concentración; si falla queda aturdido 1d4 asaltos. Solo si no usó otro poder de Chi ese día.</p>",
+    "level": 12
+   }
+  ]
  },
  "effects": [],
  "folder": null,

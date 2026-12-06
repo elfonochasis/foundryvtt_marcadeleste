@@ -1,0 +1,25 @@
+{
+ "_id": "a0rZY0AWuTbwhYDC",
+ "name": "Atravesar paredes (Ninja)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A nivel 12 puede atravesar 30 cm de pared por nivel con máxima concentración; si falla queda aturdido 1d4 asaltos. Solo si no usó otro poder de Chi ese día.</p>",
+  "source": "Clase: Ninja",
+  "level": 12
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!a0rZY0AWuTbwhYDC"
+}

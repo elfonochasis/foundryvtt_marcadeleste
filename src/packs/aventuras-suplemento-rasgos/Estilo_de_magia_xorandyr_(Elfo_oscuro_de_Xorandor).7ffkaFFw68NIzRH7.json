@@ -1,0 +1,25 @@
+{
+ "_id": "7ffkaFFw68NIzRH7",
+ "name": "Estilo de magia xorandyr (Elfo oscuro de Xorandor)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Los magos elfos oscuros reducen la resistencia mágica del objetivo de sus hechizos en 25 + su nivel.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "source": "Raza: Elfo oscuro de Xorandor",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7ffkaFFw68NIzRH7"
+}

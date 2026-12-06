@@ -1,0 +1,25 @@
+{
+ "_id": "fEjbJet3uDLNCaY3",
+ "name": "Inmunidad a los venenos naturales (Elfo oscuro de Xorandor)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Inmunes a los venenos de origen natural salvo los mágicos o especialmente virulentos (los de la obra les afectan con normalidad).</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "source": "Raza: Elfo oscuro de Xorandor",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fEjbJet3uDLNCaY3"
+}

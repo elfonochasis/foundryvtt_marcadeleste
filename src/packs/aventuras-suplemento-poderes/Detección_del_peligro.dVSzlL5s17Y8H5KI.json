@@ -1,0 +1,34 @@
+{
+ "_id": "dVSzlL5s17Y8H5KI",
+ "name": "Detección del peligro",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Presciencia. <b>Coste en PFP: 1.</b> Alcance: 3 metros/nivel. Duración: 6 turnos. Área: Personal.</p><p>Esta competencia permite anticiparse a situaciones potencialmente peligrosas. El psiónico sentirá un leve cosquilleo recorrer todo su cuerpo cuando un peligro aceche en las proximidades (vamos, algo parecido al sentido arácnido de Spiderman).</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "3 metros/nivel",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dVSzlL5s17Y8H5KI"
+}

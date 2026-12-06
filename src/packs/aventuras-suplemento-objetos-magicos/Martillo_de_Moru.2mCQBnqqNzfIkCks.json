@@ -1,0 +1,30 @@
+{
+ "_id": "2mCQBnqqNzfIkCks",
+ "name": "Martillo de Moru",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta maravillosa reliquia únicamente puede ser usada por un enano de naturaleza bondadosa y para alcanzar un fin concreto. El martillo le concede al enano los siguientes poderes: +5 al ataque y daño, +2 a la CA y curar heridas serias una vez al día. (Artefacto, Compendio de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2mCQBnqqNzfIkCks"
+}

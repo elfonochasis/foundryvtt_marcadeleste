@@ -1,0 +1,25 @@
+{
+ "_id": "T7iVKMhfWWBAW5PL",
+ "name": "Asesinar (Ninja)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Si sorprende a la víctima (moverse en silencio y esconderse en las sombras): +4 al ataque y daño ×2.</p>",
+  "source": "Clase: Ninja",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!T7iVKMhfWWBAW5PL"
+}

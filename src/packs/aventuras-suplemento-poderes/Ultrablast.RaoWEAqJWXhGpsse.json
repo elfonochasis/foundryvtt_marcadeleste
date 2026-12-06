@@ -1,0 +1,34 @@
+{
+ "_id": "RaoWEAqJWXhGpsse",
+ "name": "Ultrablast",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Metapsiónica. <b>Coste en PFP: 5.</b> Alcance: 0 (solo el psiónico). Duración: 3 asaltos*. Área: 3 metros/nivel del lanzador.</p><p>Este poder crea una bestial ola de energía psiónica alrededor del lanzador que golpea a sus contrincantes dañando sus mentes. Desencadenar dicha ola de poder mental requiere tres asaltos durante los cuales el lanzador no puede emplear ningún otro poder (incluyendo modos de defensa). La ola se produce en el tercer asalto y afecta a todos aquellos dentro del radio de acción, que deben realizar una tirada de salvación psiónica para no quedar aturdidos y caer inconscientes durante 2d6 turnos. Las criaturas o monstruos dotados o imbuidos de poderes psiónicos tienen derecho a una segunda tirada de salvación, pero si la fallan perderán sus poderes momentáneamente durante el tiempo que considere el Narrador o bien solo podrán recuperarlos mediante sanación psiónica. El lanzador no se ve afectado por el poder de esta onda u ola de poder psiónico, pero hay una posibilidad entre seis de que tras su uso quede sumido en un coma durante 1d10 días.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Maestría)",
+  "castingTime": "5 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "3 asaltos*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!RaoWEAqJWXhGpsse"
+}

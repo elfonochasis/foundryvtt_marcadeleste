@@ -346,7 +346,29 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Habilidades de ladrón",
+    "description": "<p>Usa las habilidades de ladrón a un nivel inferior (mínimo 1).</p>",
+    "level": 1
+   },
+   {
+    "name": "Infravisión",
+    "description": "<p>20 metros.</p>",
+    "level": 1
+   },
+   {
+    "name": "Magia innata",
+    "description": "<p>Conoce automáticamente un hechizo de mago por nivel de personaje; no puede aprender otros de ninguna manera.</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia infernal",
+    "description": "<p>+4 a las salvaciones contra fuego, frío y electricidad.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

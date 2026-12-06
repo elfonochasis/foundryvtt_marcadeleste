@@ -1,0 +1,34 @@
+{
+ "_id": "nrpUgGSEhiJ8UH4S",
+ "name": "Reajuste molecular",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicokinética. <b>Coste en PFP: 3.</b> Alcance: Toque. Duración: Permanente. Área: Especial.</p><p>Este poder permite reajustar las moléculas metálicas, transfiriendo las mismas entre compuestos metálicos diversos. El tipo de metal que el lanzador puede manipular depende de su nivel de psiónico (ver tabla). De esta manera, es posible transformar un objeto de un metal específico en otro metal a elección del psiónico. La cantidad de material que puede alterar de esta manera equivale a un kilogramo por nivel del lanzador. Este proceso tiene una duración de casi una hora, tiempo durante el cual el psiónico debe mantener la concentración. Dada la extenuante y laboriosa labor mental que requiere este reajuste molecular, no es posible emplear este poder más de una vez al mes. Nivel del psiónico Metales susceptibles de reajuste 1-3 Oro, plomo y otros metales «blandos» 4-6 Cobre, plata, zinc y aleaciones similares 7-9 Hierro 10-12 Aleaciones de hierro Mitral y similares 14+ Aleaciones metales imbuidos mágicamente</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nrpUgGSEhiJ8UH4S"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "BB7hjLN6XIMq50ts",
+ "name": "Clon psíquico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Metapsiónica. <b>Coste en PFP: 5.</b> Alcance: 20 metros. Duración: 1 asalto/nivel del psiónico*. Área: Especial.</p><p>Este poder permite crear un clon que emana del cuerpo del místico, formándose delante del mismo. Dicho clon parece idéntico al psiónico, pero su naturaleza es incorpórea. Es po sible enviar a este clon en cualquier dirección en un radio de hasta veinte metros en derredor, pudiendo incluso volar o atravesar paredes. El clon lleva consigo la capacidad de ver y oír natural del psiónico, así como su psique, lo que habilita al clon para emplear determinados poderes psiónicos. Al carecer de substancia dada su naturaleza, el clon es inmune a ataques físicos y daño, pero es susceptible a sufrir ataques psiónicos y daño psiónico. Por otro lado, al «donar» su sentido de la vista y el oído a su clon, el místico debe quedar inmóvil, ciego y sordo, solo pudiendo oler, saborear o servirse del tacto para reconocer el entorno, manteniéndose en esta situación hasta que el clon retorne a él (una posición de clara desventaja que torna al psiónico en un objetivo desprotegido).</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Maestría)",
+  "castingTime": "5 PFP",
+  "range": "20 metros",
+  "duration": "1 asalto/nivel del psiónico*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BB7hjLN6XIMq50ts"
+}

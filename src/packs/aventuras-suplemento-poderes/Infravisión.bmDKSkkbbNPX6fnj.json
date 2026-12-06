@@ -1,0 +1,34 @@
+{
+ "_id": "bmDKSkkbbNPX6fnj",
+ "name": "Infravisión",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Presciencia. <b>Coste en PFP: 1.</b> Alcance: 20 metros. Duración: 12 turnos. Área: Personal.</p><p>Proporciona el don de la infravisión y, por tanto, el lanzador es capaz de ver en la oscuridad mientras dure este poder.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "20 metros",
+  "duration": "12 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!bmDKSkkbbNPX6fnj"
+}

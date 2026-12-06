@@ -1,0 +1,25 @@
+{
+ "_id": "eBDJOavHf4UfHibZ",
+ "name": "Combate psiónico (Místico psiónico)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Cinco modos de ataque (golpe mental, instigación del subconsciente, látigo del ego, explosión psiónica y ruina psíquica) y cinco de defensa (barrera psíquica, escudo mental, mente en blanco, fortaleza del intelecto y torre de la voluntad férrea).</p>",
+  "source": "Clase: Místico psiónico",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!eBDJOavHf4UfHibZ"
+}

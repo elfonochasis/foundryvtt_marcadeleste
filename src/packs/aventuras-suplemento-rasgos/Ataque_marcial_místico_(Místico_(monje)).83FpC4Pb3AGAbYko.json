@@ -1,0 +1,25 @@
+{
+ "_id": "83FpC4Pb3AGAbYko",
+ "name": "Ataque marcial místico (Místico (monje))",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16).</p>",
+  "source": "Clase: Místico (monje)",
+  "level": 2
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!83FpC4Pb3AGAbYko"
+}

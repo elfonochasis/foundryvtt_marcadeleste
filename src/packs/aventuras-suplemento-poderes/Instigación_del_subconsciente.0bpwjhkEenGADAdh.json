@@ -1,0 +1,34 @@
+{
+ "_id": "0bpwjhkEenGADAdh",
+ "name": "Instigación del subconsciente",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Modo de ataque</b> de Combate psiónico. <b>Coste en PFP: 4.</b> Alcance: 50 metros. Duración: Instantáneo. Área: 3 metros de radio alrededor del objetivo.</p><p>Este poder busca desatar los impulsos, miedos y anhelos inconscientes de la víctima para enfrentarlos a sus propios ideales y ego. Las criaturas afectadas que fallen su tirada de salvación deben lanzar 1d4 reaccionando de la siguiente manera según el resultado: 1d4 Efecto El individuo se muestra temeroso y acobardado y huye a una distancia segura. El sujeto se enfurece repentinamente y ataca a la criatura más cercana con +1 de bonificación a la moral y las tiradas de salvación, así como a las tiradas de ataque y daño. La víctima está desesperada, suelta el arma y se rinde. El objetivo está aturdido y atontado, es incapaz de pensar o actuar por sí mismo, lanzar hechizos o habilidades psiónicas.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Combate psiónico (Modo de ataque)",
+  "castingTime": "4 PFP",
+  "range": "50 metros",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0bpwjhkEenGADAdh"
+}

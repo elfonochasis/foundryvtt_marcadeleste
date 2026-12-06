@@ -1,0 +1,25 @@
+{
+ "_id": "tZX22jhSs6CGaAhz",
+ "name": "Tesoro por nivel (opcional)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Probabilidad de monedas / cantidad en piezas de oro / gemas u objetos de valor / objetos mágicos. Nivel 1: 25 % / 1d6×10 / 5 % (1d4) / 2 % (1). Nivel 2-3: 30 % / 1d12×10 / 10 % (1d4) / 5 % (1). Nivel 4-5: 40 % / 1d6×100 / 15 % (1d6) / 10 % (1d2). Nivel 6-7: 50 % / 1d12×100 / 20 % (1d8) / 15 % (1d3). Nivel 8-9: 60 % / 1d6×1.000 / 25 % (1d10) / 20 % (1d4). Nivel 10+: 70 % / 1d12×1.000 / 30 % (1d12) / 25 % (1d6).</p><p><em>Fuente: Miscelánea de reglas del Compendio.</em></p>",
+  "source": "Regla opcional",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!tZX22jhSs6CGaAhz"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "woIeZq6FMIekk62g",
+ "name": "Control de energía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicometabólica. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: Ver descripción. Área: Personal.</p><p>Habilita al psiónico para canalizar energías dirigidas a él y disiparlas o desviarlas (por ejemplo, un ataque de aliento, un cono de hielo o una bola de fuego). El psiónico puede disipar un dado de daño por cada nivel que posea, momento en el que concluye este poder.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Ver descripción",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!woIeZq6FMIekk62g"
+}

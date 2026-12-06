@@ -1,0 +1,30 @@
+{
+ "_id": "y83sMnIFi2TktTSk",
+ "name": "Bastón de Azathoth",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/rod-of-asclepius.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>También conocido como bastón del caos, este poderoso bastón únicamente puede ser usado por un mago de naturaleza malvada; si es cogido por cualquier otra criatura sufrirá los efectos de un conjuro de desintegrar. Cuando un mago usa este bastón queda unido a él, y sería capaz de entregar su vida antes que deshacerse del bastón, formando una temible pareja que sembrará el caos a su paso. El bastón concede al mago un +3 en ataque y en CA, además de otorgarle un +4 a todas las tiradas de salvación. También, una vez al día, el mago puede lanzar los siguientes conjuros: • Bola de fuego • Devolver conjuro • Invisibilidad mejorada • Convocar monstruo VI • Palabra poderosa matar • Teleportar (Artefacto, Compendio de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!y83sMnIFi2TktTSk"
+}

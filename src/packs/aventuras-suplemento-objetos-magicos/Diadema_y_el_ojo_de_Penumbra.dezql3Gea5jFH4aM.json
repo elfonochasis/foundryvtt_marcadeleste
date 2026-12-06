@@ -1,0 +1,30 @@
+{
+ "_id": "dezql3Gea5jFH4aM",
+ "name": "Diadema y el ojo de Penumbra",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Estos poderosos objetos pertenecieron a la propia Penumbra y llevan perdidos miles de años sin que nadie los haya encontrado. Según cuenta la leyenda, el poder de estos objetos es devastador cuando son usados a la vez. La diadema de Penumbra: Es una preciosa diadema de diamantes engarzados. En el momento en que el aventurero se pone la diadema, su alineamiento cambia automáticamente a caótico y se convierte en adorador de Penumbra. La diadema le otorga un +3 a la Sabiduría y le permite expulsar o controlar el doble de DG de muertos vivientes de los que normalmente podría un clérigo de su nivel, es decir, un guerrero de nivel 6 podría controlar el doble de dados de golpe que un clérigo de nivel 6. La diadema también permite lanzar los siguientes conjuros una vez al día: • Animar a los muertos • Disipar el bien • Invocar elemental de fuego • Repudiar El ojo de Penumbra: Este artefacto es realmente el ojo de Penumbra. Cualquier criatura que lo coja en sus manos deberá realizar una tirada de salvación contra conjuros: si la supera, soltará el ojo de sus manos inmediatamente y no ocurrirá nada; si la falla, el ojo se insertará en su cara arrancando uno de los ojos de la criatura y causando 5d6 puntos de daño. Una vez incrustado el nuevo ojo, la criatura sufrirá los siguientes efectos: se convertirá en un ser de alineamiento caótico adorador de Penumbra, tendrá infravisión y ganará un +3 en Fuerza y Constitución, aunque sufrirá un -3 en Carisma. Además, podrá lanzar los siguientes conjuros una vez al día: • Bola de fuego • Desintegrar • Rayo eléctrico • Rayos multicolores El ojo permanecerá con la criatura hasta que muera o hasta que se lo extirpe de la cuenca, lo que causa 10d10 puntos de daño. Si se extirpa, además, la criatura debe superar una tirada de salvación contra muerte para no fallecer en el proceso. Si una misma criatura lleva el ojo y la diadema de Penumbra a la misma vez gana, además, los siguientes poderes: +3 a todas las tiradas de salvación, un +3 en sus puntuaciones de Destreza e Inteligencia, y además es capaz de regenerar el daño que sufra a un ritmo de 6 puntos de golpe por asalto. Si la criatura lleva los dos objetos durante más de un par de días seguidos ya no podrá separarse de ellos o morirá, además, se volverá en el más ferviente servidor de Penumbra y su único objetivo en la vida será sembrar el caos y la destrucción. (Artefacto, Compendio de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dezql3Gea5jFH4aM"
+}

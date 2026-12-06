@@ -1,0 +1,144 @@
+{
+ "_id": "Pw4jZSa4I3usRCLN",
+ "name": "Basira",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 16,
+   "faces": 8,
+   "bonus": 3
+  },
+  "hp": {
+   "value": 75,
+   "max": 75
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 4,
+   "paralisis": 5,
+   "aliento": 4,
+   "conjuros": 7
+  },
+  "saveText": "Cle16",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 18000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Hechizos</p><p>Nivel 1: Causar heridas leves (2), Causar miedo, Detectar magia (2),</p><p>Pisar cual araña, Protección contra el mal.</p><p>Nivel 2: Bendecir, Dominar, Rabia, Resistencia al fuego, Retener persona, Silencio.</p><p>Nivel 3: Animar a los muertos (2), Golpear, Maldición, Oscuridad</p><p>asfixiante, Marabunta.</p><p>Nivel 4: Causar heridas graves, Detectar mentiras, Protección contra el</p><p>bien en grupo, Protección contra el mal en grupo, Tortura.</p><p>Nivel 5: Causar heridas críticas, Golpe flamígero, Plaga de insectos,</p><p>Visión verdadera.</p><p>Nivel 6: Barrera de cuchillas, Beso letal, Dañar.</p><p>Nivel 7: Avatar de Dregol, Regenerar.</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Prestigio:</b> 10</p><p><b>Resistencia a la magia:</b> 75%</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "SM9PCaFxmyDo1m04",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10+4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Pw4jZSa4I3usRCLN.SM9PCaFxmyDo1m04"
+  },
+  {
+   "_id": "OuxXBewNkkzBpEKL",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10+4",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Pw4jZSa4I3usRCLN.OuxXBewNkkzBpEKL"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Basira",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Pw4jZSa4I3usRCLN"
+}

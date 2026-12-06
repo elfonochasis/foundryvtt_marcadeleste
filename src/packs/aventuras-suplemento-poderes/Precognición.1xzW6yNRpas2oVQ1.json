@@ -1,0 +1,34 @@
+{
+ "_id": "1xzW6yNRpas2oVQ1",
+ "name": "Precognición",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Presciencia. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: 1 turno*. Área: Personal.</p><p>Gracias a este poder el psiónico puede averiguar el resultado de una acción que vaya a acometer. solo es aplicable a acciones que vayan a resolverse en un lapso temporal futuro de apenas unas horas. Hay una posibilidad de base del 50% (más 5% por nivel del lanzador hasta un máximo del 95%) de que pueda discernir cuál va a ser el resultado del curso de acción emprendido. Si el intento de adivinación es positivo, el Narrador lanza en secreto 1d20 (el resultado de la tirada le indica la cantidad de detalles que puede proporcionar al místico sobre el futuro). Si el intento falla, el psiónico únicamente ve retazos de escenas futuras sin conexión aparente y emplazadas en su mente de manera deslavazada e incoherente. El uso de este poder requiere un turno completo de concentración total para que funcione.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 turno*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!1xzW6yNRpas2oVQ1"
+}

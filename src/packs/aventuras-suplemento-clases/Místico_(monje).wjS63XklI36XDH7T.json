@@ -322,7 +322,49 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Barrera mental (Místico (monje))",
+    "description": "<p>Inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar.</p>",
+    "level": 1
+   },
+   {
+    "name": "Don de lenguas (Místico (monje))",
+    "description": "<p>Entiende y expresa pensamientos con cualquier criatura que use una lengua estructurada.</p>",
+    "level": 1
+   },
+   {
+    "name": "Parpadeo (Místico (monje))",
+    "description": "<p>Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).</p>",
+    "level": 1
+   },
+   {
+    "name": "Resistencia (Místico (monje))",
+    "description": "<p>Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.</p>",
+    "level": 1
+   },
+   {
+    "name": "Sanación (Místico (monje))",
+    "description": "<p>Una vez al día se cura 1 PG por nivel.</p>",
+    "level": 1
+   },
+   {
+    "name": "Toque místico (Místico (monje))",
+    "description": "<p>Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.</p>",
+    "level": 1
+   },
+   {
+    "name": "Alerta (Místico (monje))",
+    "description": "<p>Solo es sorprendido con un 1 en 1d6.</p>",
+    "level": 2
+   },
+   {
+    "name": "Ataque marcial místico (Místico (monje))",
+    "description": "<p>Sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16).</p>",
+    "level": 2
+   }
+  ]
  },
  "effects": [],
  "folder": null,

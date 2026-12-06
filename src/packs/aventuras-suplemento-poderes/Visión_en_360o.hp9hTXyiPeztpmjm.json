@@ -1,0 +1,34 @@
+{
+ "_id": "hp9hTXyiPeztpmjm",
+ "name": "Visión en 360o",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Presciencia. <b>Coste en PFP: 1.</b> Alcance: Como la visión normal del psiónico. Duración: 3 turnos. Área: Personal.</p><p>Permite al psiónico ver simultáneamente en todas direcciones, con su alcance normal de visión, aunque el místico sufre una penalización de -4 en sus tiradas de salvación contra ataques de mirada, como el de una medusa o basilisco.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "Como la visión normal del psiónico",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!hp9hTXyiPeztpmjm"
+}

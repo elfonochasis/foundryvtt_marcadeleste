@@ -1,0 +1,34 @@
+{
+ "_id": "mD6awrz4Vp8j2SWP",
+ "name": "Afinidad animal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicometabólica. <b>Coste en PFP: 3.</b> Alcance: 0. Duración: 6 turnos. Área: Personal.</p><p>Este poder o habilidad establece un vínculo psicometabólico de afinidad con una especie animal, elegida al azar una vez el personaje conozca esta disciplina. De esta manera, el lanzador puede arrogarse una característica del animal en cuestión, como su CA (clase de armadura), su movimiento o ataque y daño, o cualquier otra característica específica de la criatura. El místico sufre una transformación física adecuada a la habilidad o característica asimilada (por ejemplo, le crecerán alas, agallas o bien garras, etcétera). Deberemos lanzar 1d20 para establecer la afinidad animal cuando empleemos este poder por vez primera. Mono Caballo Oso León Jabalí Pantera Toro Rinoceronte Cocodrilo Escorpión gigante Lobo Serpiente gigante Águila gigante Tiburón Elefante Ciervo Halcón gigante Tigre Grifo Araña gigante</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0",
+  "duration": "6 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mD6awrz4Vp8j2SWP"
+}

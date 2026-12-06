@@ -1,0 +1,34 @@
+{
+ "_id": "nr5x0dDG30OSme0a",
+ "name": "Imbuir poder",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Metapsiónica. <b>Coste en PFP: 5.</b> Alcance: Toque. Duración: Leer descripción. Área: 1 objeto.</p><p>El psiónico puede dotar de cierto nivel de inteligencia e incluso poderes psiónicos a determinados objetos. Tal y como sucede con la elaboración de objetos mágicos, imbuir de habilidades psiónicas a un objeto es una ardua tarea que requiere tiempo y mucho esfuerzo y que puede resultar a la postre infructuoso. La creación de estos objetos está sujeta a las siguientes condiciones: 1. En primer lugar, el místico debe procurarse un objeto de excepcional calidad que nunca se haya empleado antes y con un coste de al menos tres veces de un objeto similar. 2. Este objeto debe ser preparado para recibir los poderes psiónicos. Este proceso dura 1d4 días y requiere el gasto de 5 PFP por día. 3. El siguiente paso requiere que el objeto se «sintonice» con una de las disciplinas psiónicas. Esta fase precisa de 3d6 días y el gasto de 5 PFP cada jornada. Un objeto únicamente puede ser sintonizado en una única disciplina psiónica, exceptuando la disciplina de la metapsiónica. 4. Una vez el objeto queda sintonizado, se puede comenzar a imbuir el mismo con poderes psiónicos que provengan de la disciplina seleccionada y que estén en conocimiento del psiónico. Cada habilidad instilada en el objeto requiere 1d4 días con un coste de 5 PFP por día. 5. Finalmente, cuando el místico haya completado el proceso de imbuir los poderes en el objeto, este debe ser «sellado». Esto requiere un día y 5 PFP adicionales. La posibilidad de que este proceso resulte fallido es de 10% como base más 5% adicional por cada poder imbuido en el objeto. Esta tirada se realiza cuando el proceso se haya terminado. Atributos del objeto imbuido: Los objetos dotados de poderes psiónicos mediante este proceso tendrán tantos PFP como PFP se hayan gastado en cada uno de los poderes imbuidos en el mismo. La Inteligencia (INT) del objeto es la propia del psiónico menos 1d6 (con un mínimo de INT de 9). El alineamiento del objeto es el mismo que el del místico. Finalmente, el objeto tiene una cantidad de ego equivalente a dos puntos por cada competencia imbuida y tres puntos por cada maestría. Asimismo, dispone de una personalidad propia. Un objeto imbuido precisa de un «descanso» de unas ocho horas, al menos, para recuperar sus PFP consumidos.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Maestría)",
+  "castingTime": "5 PFP",
+  "range": "Toque",
+  "duration": "Leer descripción",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nr5x0dDG30OSme0a"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "zgTRnFwDGy7LTC0k",
+ "name": "Incrementar alcance",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: 0 (solo el psiónico). Duración: 1 turno. Área: Personal.</p><p>Mediante esta habilidad el psiónico puede incrementar el alcance de cualquier poder doblando su rango listado, no así su poder o daño. Aunque no puede doblar el rango de todo alcance que esté listado como 0 (solo el psiónico) o personal.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 turno",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zgTRnFwDGy7LTC0k"
+}

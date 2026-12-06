@@ -1,0 +1,34 @@
+{
+ "_id": "B1Ht59pCRGWoXOIx",
+ "name": "Receptáculo",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: Toque. Duración: Leer descripción. Área: 1 objeto.</p><p>Esta poderosa habilidad permite al psiónico almacenar PFP en un objeto para su uso posterior, que llamaremos receptáculo o filacteria. Cuando el místico decida retirar estos PFP acumulados en ningún caso podrá sobrepasar su límite de PFP según su nivel de místico. Generalmente el objeto elegido para servir de receptáculo para almacenar estos PFP es una joya, que puede llevarse en colgante o de cualquier otra forma. Aunque el místico es libre de idear sus propias filacterias. Si el receptáculo fuera una gema, por cada 100 monedas de oro de coste de la misma podrá almacenar 1 PFP, así una gema de 500 mo podrá guardar hasta 5 PFP. Si el receptáculo fuera un objeto distinto de una gema o piedra preciosa, el máximo de PFP que puede almacenar es la mitad del total de PFP que posea el místico según su nivel cuando esta habilidad sea empleada para crear la filacteria. Retirar los PFP para su uso inmediato es un acto automático.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "Toque",
+  "duration": "Leer descripción",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!B1Ht59pCRGWoXOIx"
+}

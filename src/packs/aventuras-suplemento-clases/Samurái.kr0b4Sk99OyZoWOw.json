@@ -466,7 +466,39 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Arquería",
+    "description": "<p>+1 a las tiradas de ataque con arco; +2 con arco corto desde una montura.</p>",
+    "level": 1
+   },
+   {
+    "name": "Camino del Guerrero",
+    "description": "<p>Código de honor: dona el 20 % de sus ganancias a su señor y es siempre legal. Si lo quebranta pierde su condición y pasa a ser un guerrero normal.</p>",
+    "level": 1
+   },
+   {
+    "name": "Dos armas",
+    "description": "<p>Puede luchar con dos armas sin restricciones. Ataque adicional a nivel 10 y tercer ataque a nivel 15.</p>",
+    "level": 1
+   },
+   {
+    "name": "Montura",
+    "description": "<p>+2 al ataque siempre que combate a caballo.</p>",
+    "level": 1
+   },
+   {
+    "name": "Daisho",
+    "description": "<p>Katana y wakizashi del samurái ganan bonificador al ataque y al daño: +1 (nivel 3), +2 (6), +3 (9), +4 (12), +5 (15), +6 (20). Opcionalmente despiertan otros poderes por sus gestas (llamas, luz, detectar alineamiento o trampas, ego del arma).</p>",
+    "level": 3
+   },
+   {
+    "name": "Seguidores",
+    "description": "<p>A nivel 10 atrae 1d6 seguidores: soldados de nivel 1 o 2 (50 % de cada).</p>",
+    "level": 10
+   }
+  ]
  },
  "effects": [],
  "folder": null,

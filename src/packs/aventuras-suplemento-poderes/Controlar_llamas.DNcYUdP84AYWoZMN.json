@@ -1,0 +1,34 @@
+{
+ "_id": "DNcYUdP84AYWoZMN",
+ "name": "Controlar llamas",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicokinética. <b>Coste en PFP: 1.</b> Alcance: 40 metros. Duración: 2 turnos. Área: 10 metros cuadrados.</p><p>Mediante esta competencia el psiónico puede aumentar un 100 % o decrecer un 50% la intensidad de la llama de un fuego de su elección. También permite aumentar la intensidad calórica del mismo doblando el daño o reduciendo el daño por calor a la mitad. Este poder no le permite controlar (ni aumentar ni reducir) fuegos de índole arcana, como una bola de fuego o aquellos procedentes de manos ardientes. Este poder también otorga la posibilidad de desplazar el fuego, como si el lanzador fuera capaz de animar las llamas, haciendo que adopten una forma de su elección (las llamas pueden tomar la silueta de un ser humano, una criatura monstruosa, etcétera). Este fuego así animado puede desplazarse treinta metros por asalto. No obstante, si el fuego es apartado de su combustible, solo arderá durante un asalto más antes de extinguirse.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "40 metros",
+  "duration": "2 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!DNcYUdP84AYWoZMN"
+}

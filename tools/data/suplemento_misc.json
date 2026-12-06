@@ -1,0 +1,929 @@
+{
+ "tablas": [
+  {
+   "name": "Pociones (Miscelánea)",
+   "formula": "1d20",
+   "desc": "Poción al azar. Cada entrada incluye su efecto principal.",
+   "rows": [
+    [
+     1,
+     1,
+     "Curación Ligera Recupera 1d6+1 Puntos de Golpe."
+    ],
+    [
+     2,
+     2,
+     "Curación Grave Recupera 2d6+2 Puntos de Golpe."
+    ],
+    [
+     3,
+     3,
+     "Antídoto Universal Cura cualquier veneno o efecto tóxico."
+    ],
+    [
+     4,
+     4,
+     "Invisibilidad El sujeto desaparece (hasta que ataque)."
+    ],
+    [
+     5,
+     5,
+     "Fuerza de Gigante +2 al daño y permite derribar muros."
+    ],
+    [
+     6,
+     6,
+     "Velocidad 2 ataques por asalto y doble movimiento."
+    ],
+    [
+     7,
+     7,
+     "Vuelo Permite volar a 12m/asalto (6 turnos)."
+    ],
+    [
+     8,
+     8,
+     "Respiración Acuática Respirar bajo el agua durante 1 hora."
+    ],
+    [
+     9,
+     9,
+     "Forma Gaseosa Se vuelve vapor; inmune a armas normales."
+    ],
+    [
+     10,
+     10,
+     "Heroísmo +2 a ataques y salvaciones (Guerreros)."
+    ],
+    [
+     11,
+     11,
+     "Resistencia al Fuego Inmune al fuego normal y calor extremo."
+    ],
+    [
+     12,
+     12,
+     "Levitación Flotar verticalmente a voluntad."
+    ],
+    [
+     13,
+     13,
+     "Control de Personas Hechiza a un humanoide si falla su TS."
+    ],
+    [
+     14,
+     14,
+     "Lectura de Mentes Oír pensamientos cercanos (6 turnos)."
+    ],
+    [
+     15,
+     15,
+     "Polimorfismo Cambia de forma a otro ser vivo."
+    ],
+    [
+     16,
+     16,
+     "Piel de Piedra La CA del sujeto pasa a ser 2."
+    ],
+    [
+     17,
+     17,
+     "Visión Nocturna Infravisión de 30m en oscuridad total."
+    ],
+    [
+     18,
+     18,
+     "Sangre de Troll Regenera 1 PG por asalto (10 asaltos)."
+    ],
+    [
+     19,
+     19,
+     "Aceite de Afilado +1 al ataque/daño del arma (1 combate)."
+    ],
+    [
+     20,
+     20,
+     "Veneno Mortal (Maldita) TS contra veneno o muerte."
+    ]
+   ]
+  },
+  {
+   "name": "Protección detallada: pergaminos (Miscelánea)",
+   "formula": "1d10",
+   "desc": "Pergamino de protección al azar.",
+   "rows": [
+    [
+     1,
+     1,
+     "Contra No-Muertos: Crea un círculo que los no-muertos no pueden cruzar (6 turnos)."
+    ],
+    [
+     2,
+     2,
+     "Contra Licántropos: Funciona igual que el anterior, contra hombres lobo y similares."
+    ],
+    [
+     3,
+     3,
+     "Contra Elementales: Protege contra ataques de fuego, agua, aire o tierra (4 turnos)."
+    ],
+    [
+     4,
+     4,
+     "Contra Magia: Crea una zona de 3m donde no se puede lanzar magia ni entran efectos mágicos."
+    ],
+    [
+     5,
+     5,
+     "Contra Demonios: Protección específica contra criaturas de los Planos Inferiores."
+    ],
+    [
+     6,
+     6,
+     "Contra Veneno: El portador es inmune a venenos y gases tóxicos (6 turnos)."
+    ],
+    [
+     7,
+     7,
+     "Contra Proyectiles: Los proyectiles no mágicos fallan automáticamente (6 turnos)."
+    ],
+    [
+     8,
+     8,
+     "Contra Dragones: El aliento de dragón hace la mitad de daño; +4 a salvaciones."
+    ],
+    [
+     9,
+     9,
+     "Escritura Ilusoria: Parece un pergamino valioso, pero al leerlo confunde al lector (Atontado 1d6 turnos)."
+    ],
+    [
+     10,
+     10,
+     "Protección contra el Mal: Círculo de 3m; +2 a CA y Salvaciones contra criaturas malvadas."
+    ]
+   ]
+  },
+  {
+   "name": "Objetos varios: vestimentas y protección",
+   "formula": "1d20",
+   "desc": "Objeto mágico vario al azar (categoría de vestimentas).",
+   "rows": [
+    [
+     1,
+     1,
+     "Botas de Velocidad: Doblan el movimiento (3 turnos/día)."
+    ],
+    [
+     2,
+     2,
+     "Botas de Elfo: Sigilo casi infalible (90%)."
+    ],
+    [
+     3,
+     3,
+     "Capa de Invisibilidad: Como el hechizo."
+    ],
+    [
+     4,
+     4,
+     "Capa de Desplazamiento: -2 al ser atacado."
+    ],
+    [
+     5,
+     5,
+     "Guanteletes de Fuerza: Fuerza 18 o +3 al daño."
+    ],
+    [
+     6,
+     6,
+     "Cinto de Enano: Visión en la oscuridad y +1 a Constitución."
+    ],
+    [
+     7,
+     7,
+     "Gorra de Disfraz: Cambia tu forma física."
+    ],
+    [
+     8,
+     8,
+     "Manto de Resistencia: +1 a todas las Salvaciones."
+    ],
+    [
+     9,
+     9,
+     "Brazales de Defensa: Fijan CA en 6 o dan +2."
+    ],
+    [
+     10,
+     10,
+     "Botas de Levitación: Subir/bajar a voluntad."
+    ],
+    [
+     11,
+     11,
+     "Guantes de Destreza: +1 a Destreza y robar bolsillos."
+    ],
+    [
+     12,
+     12,
+     "Yelmo de Comprensión: Leer cualquier idioma."
+    ],
+    [
+     13,
+     13,
+     "Zapatillas de Telaraña: Caminar por paredes/techos."
+    ],
+    [
+     14,
+     14,
+     "Manto de la Rata: Transformarse en rata (1/día)."
+    ],
+    [
+     15,
+     15,
+     "Botas de Siete Leguas: Gran salto de hasta 10 metros."
+    ],
+    [
+     16,
+     16,
+     "Túnica de Colores: Ciega a enemigos cercanos (1/día)."
+    ],
+    [
+     17,
+     17,
+     "Capa de la Mantarraya: Respirar y nadar bajo el agua."
+    ],
+    [
+     18,
+     18,
+     "Yelmo de Telepatía: Leer mentes a 20 metros."
+    ],
+    [
+     19,
+     19,
+     "Brazales de Tiro: +2 al ataque con arcos."
+    ],
+    [
+     20,
+     20,
+     "Sombrero de Sabio: +2 a chequeos de conocimiento."
+    ]
+   ]
+  },
+  {
+   "name": "Objetos varios: instrumentos y herramientas",
+   "formula": "1d20",
+   "desc": "Objeto mágico vario al azar (categoría de instrumentos).",
+   "rows": [
+    [
+     1,
+     1,
+     "Ganzúas Maestras: +15% a abrir cerraduras."
+    ],
+    [
+     2,
+     2,
+     "Cuerno del Valor: Aliados ignoran chequeos de moral."
+    ],
+    [
+     3,
+     3,
+     "Lira de Construcción: Repara o crea muros de piedra."
+    ],
+    [
+     4,
+     4,
+     "Flauta de las Ratas: Controla 1d100 ratas."
+    ],
+    [
+     5,
+     5,
+     "Espejo de la Verdad: Revela ilusiones."
+    ],
+    [
+     6,
+     6,
+     "Cuerda de Escalada: Se mueve sola (15m)."
+    ],
+    [
+     7,
+     7,
+     "Caldero de Abundancia: Comida para 12 personas."
+    ],
+    [
+     8,
+     8,
+     "Candil de Revelación: Detecta puertas secretas."
+    ],
+    [
+     9,
+     9,
+     "Catalejo de Visión Lejana: Ve a través de niebla."
+    ],
+    [
+     10,
+     10,
+     "Baraja de Ilusiones: Crea imágenes de monstruos."
+    ],
+    [
+     11,
+     11,
+     "Pipa del Descanso: Recuperas +2 PG al dormir."
+    ],
+    [
+     12,
+     12,
+     "Campana de Apertura: Abre puertas cerradas (5 usos)."
+    ],
+    [
+     13,
+     13,
+     "Tambor de Pánico: Enemigos huyen (Salvación)."
+    ],
+    [
+     14,
+     14,
+     "Pluma de Escriba: Copia documentos sola."
+    ],
+    [
+     15,
+     15,
+     "Sartén de Cocina Mágica: Nunca quema la comida y cura 1PG."
+    ],
+    [
+     16,
+     16,
+     "Martillo de Carpintero: Clava en cualquier superficie."
+    ],
+    [
+     17,
+     17,
+     "Farol de Luz Eterna: No necesita aceite."
+    ],
+    [
+     18,
+     18,
+     "Escoba Voladora: Vuelo a velocidad normal."
+    ],
+    [
+     19,
+     19,
+     "Reloj de Arena de Parada: Detiene el tiempo 1 asalto (1 uso/semana)."
+    ],
+    [
+     20,
+     20,
+     "Caja de Rapé Cegador: Al lanzarlo, ciega 1d4 asaltos."
+    ]
+   ]
+  },
+  {
+   "name": "Objetos varios: contenedores y objetos raros",
+   "formula": "1d20",
+   "desc": "Objeto mágico vario al azar (categoría de contenedores y objetos raros).",
+   "rows": [
+    [
+     1,
+     1,
+     "Bolsa de Contención: Interior de 250kg, peso nulo."
+    ],
+    [
+     2,
+     2,
+     "Saco Devorador: (Maldito) Se come lo que guardas."
+    ],
+    [
+     3,
+     3,
+     "Frasco de Aire: Respirar en el vacío."
+    ],
+    [
+     4,
+     4,
+     "Gema de Brillo: Luz cegadora (cargas)."
+    ],
+    [
+     5,
+     5,
+     "Efigie de Marfil: Caballo real instantáneo."
+    ],
+    [
+     6,
+     6,
+     "Polvos de Desaparición: Grupo invisible 1d6 turnos."
+    ],
+    [
+     7,
+     7,
+     "Incienso de Meditación: Recupera hechizos rápido."
+    ],
+    [
+     8,
+     8,
+     "Caja de Música de Sueño: Duerme a quien escuche."
+    ],
+    [
+     9,
+     9,
+     "Esfera de Cristal: Escudriñar lugares lejanos."
+    ],
+    [
+     10,
+     10,
+     "Alfombra Voladora: Vuelo para 3 personas."
+    ],
+    [
+     11,
+     11,
+     "Barca Plegable: Se convierte en bote de 3m."
+    ],
+    [
+     12,
+     12,
+     "Hierro de Marcar: Marca imborrable en cualquier material."
+    ],
+    [
+     13,
+     13,
+     "Huevo de Piedra: Al romperlo sale un Elemental de Tierra."
+    ],
+    [
+     14,
+     14,
+     "Espejo de Atrapamiento: Encierra a quien se mire (Salvación)."
+    ],
+    [
+     15,
+     15,
+     "Agujero Portátil: Círculo que crea un pozo de 3m."
+    ],
+    [
+     16,
+     16,
+     "Imán de Metales: Atrae objetos metálicos pequeños."
+    ],
+    [
+     17,
+     17,
+     "Cuentas de Fuerza: Al lanzarlas explotan (3d6 daño)."
+    ],
+    [
+     18,
+     18,
+     "Botella de genio: Contiene un genio (puede ser hostil)."
+    ],
+    [
+     19,
+     19,
+     "Vial de Veneno Infinito: 1 dosis/día (tipo básico)."
+    ],
+    [
+     20,
+     20,
+     "Tótem de Viaje: Siempre indica el Norte."
+    ]
+   ]
+  },
+  {
+   "name": "Objetos varios: joyería y reliquias",
+   "formula": "1d20",
+   "desc": "Objeto mágico vario al azar (categoría de joyería y reliquias).",
+   "rows": [
+    [
+     1,
+     1,
+     "Anillo de Protección: +1 CA y Salvaciones."
+    ],
+    [
+     2,
+     2,
+     "Anillo de Regeneración: Recupera 1 PV/turno."
+    ],
+    [
+     3,
+     3,
+     "Anillo de Almacenamiento: Guarda 1 hechizo."
+    ],
+    [
+     4,
+     4,
+     "Amuleto de Salud: Inmune a venenos."
+    ],
+    [
+     5,
+     5,
+     "Medallón de Pensamientos: Leer mentes."
+    ],
+    [
+     6,
+     6,
+     "Broche de Escudo: Absorbe proyectiles mágicos."
+    ],
+    [
+     7,
+     7,
+     "Talismán de Sabiduría: +1 a tiradas de Clérigo."
+    ],
+    [
+     8,
+     8,
+     "Anillo de Caminar sobre Agua: Flotar en líquidos."
+    ],
+    [
+     9,
+     9,
+     "Cuentas de Oración: +1 nivel de lanzador."
+    ],
+    [
+     10,
+     10,
+     "Anillo de los Deseos: 1d3 deseos."
+    ],
+    [
+     11,
+     11,
+     "Pendiente de Alerta: No puedes ser sorprendido mientras duermes."
+    ],
+    [
+     12,
+     12,
+     "Anillo de Rayo de Choque: Dispara rayo (1d6 daño)."
+    ],
+    [
+     13,
+     13,
+     "Collar de Bolas de Fuego: Varias perlas explosivas."
+    ],
+    [
+     14,
+     14,
+     "Anillo de Invisibilidad: Uso ilimitado."
+    ],
+    [
+     15,
+     15,
+     "Amuleto de Protección vs Proyectiles: +2 CA contra flechas."
+    ],
+    [
+     16,
+     16,
+     "Anillo de Control Mental: Contra un tipo de animal."
+    ],
+    [
+     17,
+     17,
+     "Gema del Inframundo: Permite hablar con los muertos."
+    ],
+    [
+     18,
+     18,
+     "Anillo de Sustento: No necesitas comer ni beber."
+    ],
+    [
+     19,
+     19,
+     "Brazalete de Amistad: Localiza a tus aliados."
+    ],
+    [
+     20,
+     20,
+     "Cetro de Mando: +2 a carisma y moral de tropas"
+    ]
+   ]
+  },
+  {
+   "name": "Armas y armaduras mágicas (Miscelánea)",
+   "formula": "1d20",
+   "desc": "Armadura o escudo mágico al azar.",
+   "rows": [
+    [
+     1,
+     1,
+     "Escudo +1 Bonificador estándar de +1 a la CA."
+    ],
+    [
+     2,
+     2,
+     "Escudo +2 Bonificador de +2 a la CA."
+    ],
+    [
+     3,
+     3,
+     "Escudo de Reflejo +1 CA. Puede reflejar proyectiles mágicos (1/día)."
+    ],
+    [
+     4,
+     4,
+     "Escudo de la Fe +1 CA. +2 en TS contra miedo o efectos divinos."
+    ],
+    [
+     5,
+     5,
+     "Armadura de Cuero +1 Ligera y flexible."
+    ],
+    [
+     6,
+     6,
+     "Armadura de Cuero +2 Excelente para exploradores y ladrones."
+    ],
+    [
+     7,
+     7,
+     "Cuero de las Sombras +1 CA. Otorga un +10% a la habilidad de Esconderse."
+    ],
+    [
+     8,
+     8,
+     "Cota de Malla +1 La armadura más común entre aventureros."
+    ],
+    [
+     9,
+     9,
+     "Cota de Malla +2 Reforzada con eslabones de mithril."
+    ],
+    [
+     10,
+     10,
+     "Cota de Malla Élfica +1 CA. Pesa la mitad y puede ser usada por Elfos/Magos."
+    ],
+    [
+     11,
+     11,
+     "Armadura de Bandas +1 Protección sólida para el frente de batalla."
+    ],
+    [
+     12,
+     12,
+     "Armadura de Bandas +2 Gran resistencia contra impactos físicos."
+    ],
+    [
+     13,
+     13,
+     "Coraza de Placas +1 La base de cualquier caballero."
+    ],
+    [
+     14,
+     14,
+     "Coraza de Placas +2 Acero templado mágicamente."
+    ],
+    [
+     15,
+     15,
+     "Coraza de Placas +3 Una reliquia legendaria de gran poder."
+    ],
+    [
+     16,
+     16,
+     "Armadura de Placas Completa +1 Máxima protección (CA base 1, antes de magia)."
+    ],
+    [
+     17,
+     17,
+     "Placas de Resistencia al Fuego +1 CA. Inmune al fuego normal; =====PAGE 5===== 6 -1 daño/dado de fuego mágico."
+    ],
+    [
+     18,
+     18,
+     "Cota de Malla del Enano +2 CA. Fabricada en oro enano; no reduce el movimiento."
+    ],
+    [
+     19,
+     19,
+     "Armadura Maldita (-1) Atrae los ataques. Solo se quita con Eliminar Maldición."
+    ],
+    [
+     20,
+     20,
+     "Armadura del Valor +2 CA. El portador es inmune al miedo (mágico o natural)."
+    ]
+   ]
+  },
+  {
+   "name": "Armas mágicas (Miscelánea)",
+   "formula": "1d20",
+   "desc": "Arma mágica al azar.",
+   "rows": [
+    [
+     1,
+     1,
+     "Daga +1 Puede ocultarse fácilmente; +2 al daño si es un ataque por la espalda."
+    ],
+    [
+     2,
+     2,
+     "Espada Corta +1 El arma favorita de los ladrones y medianos."
+    ],
+    [
+     3,
+     3,
+     "Espada Larga +1 Acero de gran calidad; +1 al ataque y al daño."
+    ],
+    [
+     4,
+     4,
+     "Espada Larga +2 Hoja grabada con runas que emite una luz tenue (radio de 2m)."
+    ],
+    [
+     5,
+     5,
+     "Espada Mandoble +1 Arma a dos manos (1d10 de daño base)."
+    ],
+    [
+     6,
+     6,
+     "Hacha de Batalla +1 Si la usa un Enano, ignora 1 punto de CA del enemigo."
+    ],
+    [
+     7,
+     7,
+     "Maza de Armas +1 Muy efectiva contra esqueletos y no-muertos."
+    ],
+    [
+     8,
+     8,
+     "Martillo de Guerra +1 Puede lanzarse (alcance 10m) y regresa a la mano."
+    ],
+    [
+     9,
+     9,
+     "Lanza +1 Puede usarse para cargar o mantenerse a distancia."
+    ],
+    [
+     10,
+     10,
+     "Arco Corto +1 Incluye un carcaj que nunca se queda vacío de flechas normales."
+    ],
+    [
+     11,
+     11,
+     "Arco Largo +1 Aumenta el rango de disparo en 15 metros."
+    ],
+    [
+     12,
+     12,
+     "Ballesta +1 Mecanismo reforzado; ignora penalizadores por viento."
+    ],
+    [
+     13,
+     13,
+     "Honda +1 Las piedras lanzadas estallan al impactar (1d4 daño extra)."
+    ],
+    [
+     14,
+     14,
+     "Tridente +1 Otorga +2 a las tiradas de ataque bajo el agua."
+    ],
+    [
+     15,
+     15,
+     "Espada Cazadora +1 (es +3 contra una raza específica: orcos, dragones, etc.)."
+    ],
+    [
+     16,
+     16,
+     "Maza del Alba +1. Una vez al día puede lanzar un destello que ciega (TS)."
+    ],
+    [
+     17,
+     17,
+     "Daga de Veneno +1. Si saca un 20 natural, el objetivo queda envenenado."
+    ],
+    [
+     18,
+     18,
+     "Hacha \"Bifrost\" +1. Forjada en frío; inflige 1d4 de daño adicional por frío."
+    ],
+    [
+     19,
+     19,
+     "Espada Maldita -1 Ataca siempre al aliado más cercano si fallas el ataque."
+    ],
+    [
+     20,
+     20,
+     "Arma Voluntad Propia, o especial Elige un arma (+2). Tiene voluntad propia y habla con el portador."
+    ]
+   ]
+  },
+  {
+   "name": "Gemas y joyas: valor rápido (Miscelánea)",
+   "formula": "1d100",
+   "desc": "Valor de un objeto valioso al azar.",
+   "rows": [
+    [
+     1,
+     20,
+     "10 po (gemas semipreciosas)"
+    ],
+    [
+     21,
+     45,
+     "50 po (lapislázuli, ágata)"
+    ],
+    [
+     46,
+     75,
+     "100 po (ámbar, amatista)"
+    ],
+    [
+     76,
+     95,
+     "500 po (perla, topacio)"
+    ],
+    [
+     96,
+     100,
+     "1.000 po (diamante, rubí)"
+    ]
+   ]
+  },
+  {
+   "name": "Categoría de objeto mágico (Miscelánea)",
+   "formula": "1d100",
+   "desc": "Tipo de objeto mágico hallado en un tesoro por nivel.",
+   "rows": [
+    [
+     1,
+     20,
+     "Pociones"
+    ],
+    [
+     21,
+     35,
+     "Pergaminos"
+    ],
+    [
+     36,
+     45,
+     "Varitas, bastones y varas"
+    ],
+    [
+     46,
+     55,
+     "Anillos"
+    ],
+    [
+     56,
+     80,
+     "Armas y armaduras"
+    ],
+    [
+     81,
+     100,
+     "Objetos varios"
+    ]
+   ]
+  }
+ ],
+ "especiales": [
+  [
+   "La Justiciera",
+   "Espada larga o mandoble, arma definitiva del paladín; en manos de cualquier otra clase es solo una espada +1. Bonificador +2 al ataque y al daño, +5 si la empuña un paladín. Aura de 3 metros con resistencia mágica del 50 % (o +5 a las salvaciones contra magia). El paladín puede usar Disipar magia a voluntad con nivel de lanzador igual a su nivel."
+  ],
+  [
+   "Hoja vorpal",
+   "Espada larga o mandoble de hoja inquietante. +3 al ataque y al daño. Decapita con el dado natural: 17-20 contra enemigos de tamaño humano o menor, 19-20 contra mayores que un humano y 20 natural contra gigantescos (dragones, gigantes); la decapitación causa la muerte instantánea."
+  ],
+  [
+   "Maza de disrupción",
+   "Maza de armas a una mano, +1 al ataque y al daño (daño 1d6+1), +3 contra no muertos. Todo no muerto golpeado debe superar una salvación contra muerte o es destruido en el acto; si la supera, recibe el daño normal. No afecta a criaturas vivas, constructos ni elementales (para ellos es una maza +1). Recomendada para niveles 7+, ideal para clérigos y paladines."
+  ]
+ ],
+ "reglas": [
+  [
+   "Clases semihumanas (opcional)",
+   "Elfo: explorador, clérigo, guerrero, ladrón y mago. Elfo oscuro: clérigo, asesino, ladrón, guerrero y mago. Semielfo: explorador, druida, bardo, clérigo, ladrón, guerrero y mago. Semiorco: clérigo, asesino y ladrón. Halfling: ladrón, explorador y clérigo. Gnomo: clérigo, ladrón, guerrero y mago. Enano: clérigo, guerrero y ladrón. Estas clases no obtienen los ataques extra de su clase natural por altos PX."
+  ],
+  [
+   "Exceder los límites de nivel (opcional)",
+   "Los semihumanos con puntuaciones primarias muy altas superan el nivel máximo racial. Con varios requisitos primarios se usa el más bajo. Niveles adicionales: 14-15 de puntuación, +1; 16-17, +2; 18, +3. Ejemplo: un semielfo ladrón (máximo 15) con Destreza 17 puede llegar a nivel 17."
+  ],
+  [
+   "Envejecimiento (opcional)",
+   "Edad base y variable (edad de inicio) / expectativa máxima. Gnomo: 60 + 3d12 / 200 + 3d100. Humano: 15 + 1d4 / 95 + 2d12. Semielfo: 15 + 1d6 / 125 + 3d20. Enano: 40 + 5d6 / 175 + 2d100. Elfo: 100 + 5d6 / 750 + 2d100. Halfling: 20 + 3d4 / 190 + 2d20."
+  ],
+  [
+   "Tesoro por nivel (opcional)",
+   "Probabilidad de monedas / cantidad en piezas de oro / gemas u objetos de valor / objetos mágicos. Nivel 1: 25 % / 1d6×10 / 5 % (1d4) / 2 % (1). Nivel 2-3: 30 % / 1d12×10 / 10 % (1d4) / 5 % (1). Nivel 4-5: 40 % / 1d6×100 / 15 % (1d6) / 10 % (1d2). Nivel 6-7: 50 % / 1d12×100 / 20 % (1d8) / 15 % (1d3). Nivel 8-9: 60 % / 1d6×1.000 / 25 % (1d10) / 20 % (1d4). Nivel 10+: 70 % / 1d12×1.000 / 30 % (1d12) / 25 % (1d6)."
+  ],
+  [
+   "Maestría en armas resumida (opcional)",
+   "Armas cuerpo a cuerpo: No entrenado −4 al ataque; Básico +0/+0; Experto +2/+2 (mejora la CA contra oponentes específicos); Maestro +4/+4 (puede desarmar o realizar ataques especiales); Gran maestro +6/+6 (más ataques por asalto o más dado de daño). Proyectiles: Básico +0/+0; Experto +2/+1 (el blanco actúa el último en el siguiente asalto); Maestro +3/+2 (el blanco salva contra parálisis o pierde su próximo ataque); Gran maestro +5/+3 (doble dado de daño). La red y las armas atrapadoras mantienen su propia tabla."
+  ]
+ ],
+ "fantasma": {
+  "name": "Fantasma mejorado",
+  "ca": "-2",
+  "dg": "14",
+  "mov": "27 metros",
+  "atq": "1 toque / 1 mirada",
+  "dano": "parálisis + especial",
+  "salv": "G7",
+  "moral": "10",
+  "tesoro": "32.000 mo",
+  "al": "Cualquiera",
+  "px": "5.500",
+  "text": "Además de las cualidades del fantasma del manual, cada golpe envejece a la víctima 1d4 × 10 años. Los elfos ignoran los primeros 200 años de envejecimiento, los enanos los primeros 50 y los halflings los primeros 20. Cada 10 años de envejecimiento hacen perder 1 punto de Constitución, de forma permanente y acumulativa. Un deseo restaura solo un punto perdido; el envejecimiento se contrarresta solo con una poción de envejecimiento o un deseo. Si la Constitución llega a 0, la víctima muere definitivamente."
+ }
+}

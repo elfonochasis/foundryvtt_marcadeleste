@@ -1,0 +1,34 @@
+{
+ "_id": "meWP1tfcB7cz3zE6",
+ "name": "Toque disipador",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicoteleportación. <b>Coste en PFP: 1.</b> Alcance: Toque. Duración: Instantáneo. Área: 1 individuo u objeto.</p><p>Transporta una porción de un individuo o criatura, o un objeto o porción del mismo, a un hueco dimensional, una suerte de «limbo astral». Afectar a una porción de una criatura causa a esta 1d6 por nivel del místico de daño. Los objetos normales no tienen derecho a tirada de salvación, mientras que los objetos mágicos son inmunes a este poder. Las criaturas vivas tienen derecho a una tirada de salvación contra parálisis para reducir a la mitad el daño. Es necesario, también, tener éxito en una tirada de ataque para tocar al individuo en la parte que se quiere disipar. Un conjuro de restablecimiento, regenerar, deseo limitado o deseo, cura los efectos de esta competencia.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "Toque",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!meWP1tfcB7cz3zE6"
+}

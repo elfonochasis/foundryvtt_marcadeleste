@@ -1,0 +1,34 @@
+{
+ "_id": "XHSG1VkipiWPQbuL",
+ "name": "Amplificar fobia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Telepatía. <b>Coste en PFP: 1.</b> Alcance: 40 metros. Duración: Concentración*. Área: 1 individuo.</p><p>Amplificar fobia, como su nombre indica, permite alterar la percepción de un individuo a elección del lanzador y descubrir aquello que más tema u odia para amplificar este temor de manera irracional. La víctima podría llegar a creer que el objeto de su fobia está presente incluso sin estarlo. El objetivo dedicará todos sus esfuerzos para escapar de la zona o eliminar la fuente, aunque ficticia, de su pavor inducido. El efecto se prolongará mientras el psiónico sea capaz de mantener la concentración y el sujeto se encuentre dentro del área de efecto. La víctima tiene derecho a una tirada de salvación psiónica para anular los efectos.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "40 metros",
+  "duration": "Concentración*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XHSG1VkipiWPQbuL"
+}

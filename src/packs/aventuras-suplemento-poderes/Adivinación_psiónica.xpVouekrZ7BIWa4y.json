@@ -1,0 +1,34 @@
+{
+ "_id": "xpVouekrZ7BIWa4y",
+ "name": "Adivinación psiónica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Presciencia. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: Leer descripción*. Área: Personal.</p><p>Este poder aporta información sobre la situación actual de una localización determinada que conozca el psiónico. Bien puede ser un claro de un bosque que acaba de dejar atrás, su hogar a muchas leguas de distancia, una taberna conocida, un castillo o fortaleza, etcétera. Los detalles que le permite discernir pueden referirse a la fauna y la flora del lugar, a las personas o criaturas que pasan o están en un lugar determinado, a los acontecimientos que están teniendo lugar allí, etcétera. El total de asaltos que un místico puede emplear esta habilidad equivale a su nivel, y cuantos más asaltos se gasten escrutando una localización, más detalles puede captar sobre la misma, a discreción del Narrador.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Leer descripción*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xpVouekrZ7BIWa4y"
+}

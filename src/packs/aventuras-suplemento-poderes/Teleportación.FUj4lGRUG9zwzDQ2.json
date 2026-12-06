@@ -1,0 +1,34 @@
+{
+ "_id": "FUj4lGRUG9zwzDQ2",
+ "name": "Teleportación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicoteleportación. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: Instantáneo. Área: Individual + especial.</p><p>Este poder transporta de inmediato al psiónico junto a toda su impedimenta a un lugar que conozca, por lejano que esté (el nivel de conocimiento del lugar al que quiera teleportarse es también relevante). Para comprobar el resultado, es necesario verificar el éxito lanzando 1d100 a cuyo resultado restaremos el nivel del lanzador, con arreglo a la siguiente tabla: Conocimiento del lugar Éxito Muy alto Muy bajo Muy familiar 01-95 96-99 Estudiado con detenimiento 01-80 81-90 91-00 Conocimiento casual 01-50 51-75 76-00 Visto una única vez 01-20 21-60 61-00 Apenas visto unos segundos 02-55 56-00 Llegar con éxito supone alcanzar el lugar deseado a nivel del suelo. Llegar muy alto implica que ha arribado al lugar por encima de lo previsto (1d10x3 metros), sufriendo 1d6 de daño por cada tres metros de caída. Si llega muy bajo, el psiónico se ha teleportado bajo tierra, muriendo de manera instantánea.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FUj4lGRUG9zwzDQ2"
+}

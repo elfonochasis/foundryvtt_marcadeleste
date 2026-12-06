@@ -1,0 +1,34 @@
+{
+ "_id": "e4elDBNUmpDsViP4",
+ "name": "Animar objeto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicokinética. <b>Coste en PFP: 1.</b> Alcance: 60 metros. Duración: Concentración*. Área: 1 objeto.</p><p>El psiónico es capaz de animar un objeto inerte (por ejemplo, provocar que una silla «camine», que una mesa salte, etcétera). Todo objeto dotado de «vida» de esta manera emitirá ruidos al moverse o actuar (crujidos, chasquidos, restallidos, etcétera), dependiendo de su naturaleza (madera, roca, etcétera). El objeto podrá moverse un máximo de veinte metros por asalto. La masa total que el psiónico puede animar no superará los quince kilos por nivel del lanzador. El tipo de material que puede afectar se regirá por la siguiente tabla: Nivel del psiónico Material Papel/tejidos Madera Arcilla Cuero Huesos y marfil Rocas y piedras Metales «blandos» Metales duros Vidrio, cristal, gemas</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicokinética (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "60 metros",
+  "duration": "Concentración*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!e4elDBNUmpDsViP4"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "SShwSyli72ApjbOd",
+ "name": "Empatía",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Telepatía. <b>Coste en PFP: 1.</b> Alcance: 20 metros. Duración: 3 turnos. Área: 1 corredor de 3 metros.</p><p>Permite al psiónico captar las emociones y deseos de los individuos dentro del área de efecto de este poder, en la dirección encarada por el lanzador en cada momento, siempre que las psiques de todos los sujetos presentes no estén protegidas por algún conjuro o poder psiónico. Entre las emociones que se pueden captar figuran odio, antipatía o simpatía, perdida, confusión, tristeza, ira, miedo, incertidumbre, fatiga, hambre y sed, desconfianza, dolor, etcétera.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "20 metros",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SShwSyli72ApjbOd"
+}

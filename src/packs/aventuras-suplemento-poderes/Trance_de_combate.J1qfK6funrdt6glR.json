@@ -1,0 +1,34 @@
+{
+ "_id": "J1qfK6funrdt6glR",
+ "name": "Trance de combate",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: 0 (solo el psiónico). Duración: Especial. Área: Personal.</p><p>Cuando el psiónico usa esta habilidad, se sume en un trance que maximiza su concentración y poder mental, preparándose para emplear todo su potencia y poderes, incluyendo modos de defensa y ataque. Entrar en trance requiere un asalto. Una vez en el mismo, todas sus habilidades, incluyendo modos de ataque y defensa, ganan un bonificador +2 psiónico. No obstante, mientras se encuentre en este estado, cualquier ataque físico contra su persona será un éxito automático, produciendo daño máximo y despertando al psiónico de su trance. Este estado de trance es algo liviano, así que un simple manotazo o empujón, o un ataque a distancia, logrará despertar al psiónico. Mientras el psiónico no sea «despertado» podrá seguir empleando el bonificador +2 durante el tiempo que desee.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Especial",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!J1qfK6funrdt6glR"
+}

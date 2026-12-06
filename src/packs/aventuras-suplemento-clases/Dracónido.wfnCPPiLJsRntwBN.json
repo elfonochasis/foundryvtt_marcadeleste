@@ -346,7 +346,24 @@
     "features": ""
    }
   ],
-  "secondary": false
+  "secondary": false,
+  "features": [
+   {
+    "name": "Arma de aliento",
+    "description": "<p>De un solo tipo (elegido al crear al personaje): 1d6 de daño una vez al día; 2d6 a nivel 4 y 3d6 a nivel 8; 2 usos a nivel 2, 3 a nivel 6 y 4 a nivel 12. Área mitad que la de un dragón y completa a nivel 10. Salvación contra conjuros para mitad de daño.</p>",
+    "level": 1
+   },
+   {
+    "name": "Combate contra dragones",
+    "description": "<p>+1 al ataque contra dragones, +2 a nivel 7 y +3 a nivel 12. Habla la lengua de los dragones.</p>",
+    "level": 1
+   },
+   {
+    "name": "Inmunidad cromática",
+    "description": "<p>Inmune a su propio aliento y al de un dragón de su color; sufre la mitad de daño de los conjuros de naturaleza similar.</p>",
+    "level": 1
+   }
+  ]
  },
  "effects": [],
  "folder": null,

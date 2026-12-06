@@ -1,0 +1,107 @@
+{
+ "_id": "ooafTk3bkZR47eaM",
+ "name": "Malgora Xor`Adar",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 15,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 68,
+   "max": 68
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 13,
+  "movementText": "13 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "Mag15",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "a elección del Narrador",
+  "alignment": "caótico",
+  "xp": 6500,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Hechizos</p><p>Nivel 1: Escudo, Leer magia, Proyectil mágico (3).</p><p>Nivel 2: Invisibilidad (2), Proyectiles horrendos, Telaraña.</p><p>Nivel 3: Acelerar, Bola de fuego (3).</p><p>Nivel 4: Confusión, Polimorfar, Puerta Dimensional, Quebrar resistencia.</p><p>Nivel 5: Contactar con otro plano, Muro de piedra, Paralizar monstruo, Susurro sombrío.</p><p>Nivel 6: Conjuro de muerte, Escudo protector contra la magia, Mover</p><p>la tierra.</p><p>Nivel 7: Bola de fuego de explosión retardada, Palabra poderosa atontar.</p><p>Nivel 8: Clonar.</p><p>Estilo de magia xorandyr: toda la resistencia mágica que posea el objetivo de uno de los hechizos de este personaje y que</p><p>quiera librarse de sus efectos se reduce en 25 + el nivel del</p><p>personaje (en este caso, 40%).</p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Prestigio:</b> 6</p><p><b>Resistencia a la magia:</b> 75%</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "s7WQ5kKjNoHpL5mE",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!ooafTk3bkZR47eaM.s7WQ5kKjNoHpL5mE"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Malgora Xor`Adar",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!ooafTk3bkZR47eaM"
+}

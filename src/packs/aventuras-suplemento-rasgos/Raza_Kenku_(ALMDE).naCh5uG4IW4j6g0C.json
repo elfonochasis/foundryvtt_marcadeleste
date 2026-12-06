@@ -1,0 +1,25 @@
+{
+ "_id": "naCh5uG4IW4j6g0C",
+ "name": "Raza: Kenku (ALMDE)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Requisitos:</b> Destreza 13 o más y Sabiduría 10 o más.. <b>Armadura:</b> Por Clase. <b>Armas:</b> Por Clase. Los kenku solo usan armas a una mano, arcos cortos, hondas o ballestas ligeras. <b>Habilidades:</b> Debido a su natural sigilo, tendrán éxito en los intentos de moverse en silencio o esconderse en las sombras obteniendo un resultado de 1-4 en 1d6 siempre y cuando no porten otras armaduras distintas a las de cuero o cuero tachonado, de lo contrario, sólo conseguirán tener éxito en ambas acciones con un resultado de 1-2 en 1d6. <b>Idiomas:</b> Córvido. Nivel máximo 36 (suplemento no oficial ALMDE, que separa raza y clase).</p>",
+  "source": "Suplemento de reglas ALMDE (no oficial)",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!naCh5uG4IW4j6g0C"
+}

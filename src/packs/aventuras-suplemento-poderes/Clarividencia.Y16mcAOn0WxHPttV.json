@@ -1,0 +1,34 @@
+{
+ "_id": "Y16mcAOn0WxHPttV",
+ "name": "Clarividencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Presciencia. <b>Coste en PFP: 1.</b> Alcance: 20 metros. Duración: 3 turnos. Área: Especial.</p><p>Gracias a este poder el lanzador puede ver a través de los ojos de otra criatura en el radio de alcance de esta habilidad, aunque no esté dentro de su rango de visión (por ejemplo, el individuo puede estar dentro del rango de alcance, esos veinte metros, pero detrás de una puerta o en otra habitación, o en el piso de abajo o arriba).</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "20 metros",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Y16mcAOn0WxHPttV"
+}

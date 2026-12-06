@@ -1,0 +1,463 @@
+{
+ "_id": "iVLtSbAdTW0oIIme",
+ "name": "Objetos varios: joyería y reliquias",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Objeto mágico vario al azar (categoría de joyería y reliquias). (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "xwkZcahODgYKUOZi",
+   "type": "text",
+   "name": "Anillo de Protección: +1 CA y Salvaciones.",
+   "text": "Anillo de Protección: +1 CA y Salvaciones.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.xwkZcahODgYKUOZi"
+  },
+  {
+   "_id": "BRaOtehTXIauil0w",
+   "type": "text",
+   "name": "Anillo de Regeneración: Recupera 1 PV/turno.",
+   "text": "Anillo de Regeneración: Recupera 1 PV/turno.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.BRaOtehTXIauil0w"
+  },
+  {
+   "_id": "UQG7rnqSdPxkrJ8w",
+   "type": "text",
+   "name": "Anillo de Almacenamiento: Guarda 1 hechizo.",
+   "text": "Anillo de Almacenamiento: Guarda 1 hechizo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.UQG7rnqSdPxkrJ8w"
+  },
+  {
+   "_id": "uDJ32HhrlHbJoS1C",
+   "type": "text",
+   "name": "Amuleto de Salud: Inmune a venenos.",
+   "text": "Amuleto de Salud: Inmune a venenos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.uDJ32HhrlHbJoS1C"
+  },
+  {
+   "_id": "DdXi5jIbbKKQV4sn",
+   "type": "text",
+   "name": "Medallón de Pensamientos: Leer mentes.",
+   "text": "Medallón de Pensamientos: Leer mentes.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.DdXi5jIbbKKQV4sn"
+  },
+  {
+   "_id": "RpGhp6RR30TDYLbQ",
+   "type": "text",
+   "name": "Broche de Escudo: Absorbe proyectiles mágicos.",
+   "text": "Broche de Escudo: Absorbe proyectiles mágicos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.RpGhp6RR30TDYLbQ"
+  },
+  {
+   "_id": "i2TkbuKiWzjqSMGn",
+   "type": "text",
+   "name": "Talismán de Sabiduría: +1 a tiradas de Clérigo.",
+   "text": "Talismán de Sabiduría: +1 a tiradas de Clérigo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.i2TkbuKiWzjqSMGn"
+  },
+  {
+   "_id": "mjLhCarWiaTMM9Y4",
+   "type": "text",
+   "name": "Anillo de Caminar sobre Agua: Flotar en líquidos.",
+   "text": "Anillo de Caminar sobre Agua: Flotar en líquidos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.mjLhCarWiaTMM9Y4"
+  },
+  {
+   "_id": "zYMfqkH59qCFIj63",
+   "type": "text",
+   "name": "Cuentas de Oración: +1 nivel de lanzador.",
+   "text": "Cuentas de Oración: +1 nivel de lanzador.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.zYMfqkH59qCFIj63"
+  },
+  {
+   "_id": "19dIUdSWd89eILnD",
+   "type": "text",
+   "name": "Anillo de los Deseos: 1d3 deseos.",
+   "text": "Anillo de los Deseos: 1d3 deseos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.19dIUdSWd89eILnD"
+  },
+  {
+   "_id": "ZJNcZVW4s9QL7nDh",
+   "type": "text",
+   "name": "Pendiente de Alerta: No puedes ser sorprendido mientras duermes.",
+   "text": "Pendiente de Alerta: No puedes ser sorprendido mientras duermes.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.ZJNcZVW4s9QL7nDh"
+  },
+  {
+   "_id": "3dSh1Wn67zlzyUtp",
+   "type": "text",
+   "name": "Anillo de Rayo de Choque: Dispara rayo (1d6 daño).",
+   "text": "Anillo de Rayo de Choque: Dispara rayo (1d6 daño).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.3dSh1Wn67zlzyUtp"
+  },
+  {
+   "_id": "WsB07hvYCeT49YQa",
+   "type": "text",
+   "name": "Collar de Bolas de Fuego: Varias perlas explosivas.",
+   "text": "Collar de Bolas de Fuego: Varias perlas explosivas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.WsB07hvYCeT49YQa"
+  },
+  {
+   "_id": "OQBv4tTfQsTgH2wG",
+   "type": "text",
+   "name": "Anillo de Invisibilidad: Uso ilimitado.",
+   "text": "Anillo de Invisibilidad: Uso ilimitado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.OQBv4tTfQsTgH2wG"
+  },
+  {
+   "_id": "99om3weiTbmBEdx2",
+   "type": "text",
+   "name": "Amuleto de Protección vs Proyectiles: +2 CA contra flechas.",
+   "text": "Amuleto de Protección vs Proyectiles: +2 CA contra flechas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.99om3weiTbmBEdx2"
+  },
+  {
+   "_id": "kkv0HqcTV2zIagtr",
+   "type": "text",
+   "name": "Anillo de Control Mental: Contra un tipo de animal.",
+   "text": "Anillo de Control Mental: Contra un tipo de animal.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.kkv0HqcTV2zIagtr"
+  },
+  {
+   "_id": "sPNnAY7WbtOjUZbn",
+   "type": "text",
+   "name": "Gema del Inframundo: Permite hablar con los muertos.",
+   "text": "Gema del Inframundo: Permite hablar con los muertos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.sPNnAY7WbtOjUZbn"
+  },
+  {
+   "_id": "22zoT0Dg5u02cglC",
+   "type": "text",
+   "name": "Anillo de Sustento: No necesitas comer ni beber.",
+   "text": "Anillo de Sustento: No necesitas comer ni beber.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.22zoT0Dg5u02cglC"
+  },
+  {
+   "_id": "zfi2hc4I7cBJsLh8",
+   "type": "text",
+   "name": "Brazalete de Amistad: Localiza a tus aliados.",
+   "text": "Brazalete de Amistad: Localiza a tus aliados.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.zfi2hc4I7cBJsLh8"
+  },
+  {
+   "_id": "2KpGHEcm28zCHkCX",
+   "type": "text",
+   "name": "Cetro de Mando: +2 a carisma y moral de tropas",
+   "text": "Cetro de Mando: +2 a carisma y moral de tropas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!iVLtSbAdTW0oIIme.2KpGHEcm28zCHkCX"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!iVLtSbAdTW0oIIme"
+}

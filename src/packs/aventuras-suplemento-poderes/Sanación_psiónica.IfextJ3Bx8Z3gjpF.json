@@ -1,0 +1,34 @@
+{
+ "_id": "IfextJ3Bx8Z3gjpF",
+ "name": "Sanación psiónica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Metapsiónica. <b>Coste en PFP: 5.</b> Alcance: Toque. Duración: 1 turno*. Área: 1 individuo.</p><p>Permite al psiónico sanar o restañar las habilidades psiónicas maltrechas o el daño mental recibido de muy diversas maneras. Cada una de las aplicaciones de este poder que listaremos a continuación requiere un turno completo para llevarla a cabo y la consunción de 5 PFP. • Eliminar compulsiones y encantamientos: Permite al místico eliminar cualquier efecto psiónico instantáneo o permanente presente en el sujeto a tratar causado por un poder psiónico. Esta aplicación no elimina los efectos de una maldición u otros efectos similares inducidos por los poderes arcanos o mágicos habituales. • Eliminar penalizaciones psiónicas a las habilidades o características: Permite eliminar cualquier tipo de penalización a las características o habilidades propias del personaje que hayan sido inducidas por un poder psiónico externo, restañando los puntos perdidos a su nivel original. • Eliminar alteraciones de la personalidad o psíquicas: Gracias a este poder es posible descartar cualquier poder psiónico externo que esté afectando negativamente las capacidades psíquicas o la personalidad de la víctima. Así mismo sana la locura o confusión inducida por medios psiónicos u otros trastornos similares, como un posible cambio de alineamiento. • Desencadenar poderes psiónicos salvajes: Podremos inducir el desencadenamiento de ciertos poderes psiónicos salvajes reprimidos o desconocidos en sujetos o individuos no psiónicos (ver el apéndice sobre poderes psiónicos salvajes). • Restaurar niveles: Permite al místico restaurar niveles perdidos, puntos de golpe y experiencia debidos a ataques de drenaje de energía, pero no los sufridos a consecuencia de la muerte del individuo. • Recuperar la memoria y habilidades psiónicas: Por último, el místico podrá recuperar los recuerdos y la memoria perdida debido al uso de poderes psiónicos agresivos.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Maestría)",
+  "castingTime": "5 PFP",
+  "range": "Toque",
+  "duration": "1 turno*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IfextJ3Bx8Z3gjpF"
+}

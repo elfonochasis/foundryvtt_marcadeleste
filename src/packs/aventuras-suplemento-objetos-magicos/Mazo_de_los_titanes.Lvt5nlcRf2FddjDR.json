@@ -1,0 +1,30 @@
+{
+ "_id": "Lvt5nlcRf2FddjDR",
+ "name": "Mazo de los titanes",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Este mazo tiene unas dimensiones de más de tres metros y pesa más de 100 kg, pero se adapta al tamaño de cualquier guerrero que lo toque sin por ello perder su poderosa fuerza, otorgando un +2 a todas las tiradas de salvación del portador y actuando como un martillo +5 y causa 2d6+2d6 puntos de daño por ataque, concediendo al portador un ataque adicional por asalto. (Artefacto, Compendio de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Lvt5nlcRf2FddjDR"
+}

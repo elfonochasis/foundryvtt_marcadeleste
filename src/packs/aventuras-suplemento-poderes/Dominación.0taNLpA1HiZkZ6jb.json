@@ -1,0 +1,34 @@
+{
+ "_id": "0taNLpA1HiZkZ6jb",
+ "name": "Dominación",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Telepatía. <b>Coste en PFP: 1.</b> Alcance: 10 metros. Duración: Leer descripción (requiere concentración)*. Área: 1 individuo.</p><p>Permite al psiónico dominar mentalmente a otro individuo obligándolo a realizar acciones a su voluntad. El místico solo podrá dominar a individuos cuyos dados de golpe sean iguales o inferiores a su nivel de lanzador. Durante el contacto inicial, las víctimas de este poder tienen derecho a una tirada de salvación psiónica. Si el objetivo es obligado a realizar una tarea que va en contra de su naturaleza o que le causará daño, el control sobre dicha criatura cesa de inmediato. La duración del poder puede verse alterada por la inteligencia de la criatura dominada, según la siguiente tabla: Inteligencia Modificador 13-15 -1 asalto 16-17 -2 asaltos -3 asaltos 19+ -4 asaltos</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "10 metros",
+  "duration": "Leer descripción (requiere concentración)*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0taNLpA1HiZkZ6jb"
+}

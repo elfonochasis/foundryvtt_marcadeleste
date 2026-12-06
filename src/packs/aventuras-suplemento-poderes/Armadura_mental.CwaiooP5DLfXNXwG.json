@@ -1,0 +1,34 @@
+{
+ "_id": "CwaiooP5DLfXNXwG",
+ "name": "Armadura mental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Telepatía. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: 1 día. Área: Personal.</p><p>Gracias a esta habilidad psiónica, el lanzador puede establecer una defensa contra determinados ataques de índole psiónica, como ataques de dominación o control, adivinación, sugestión, confusión, sueño, miedo y similares, posesiones de cualquier tipo o influencia telepática inducida por otros psiónicos, como dominación, empatía, hipnosis o telepatía. Además, esta armadura otorga un bonificador +1 por nivel del lanzador para todas las tiradas de salvación psiónicas o convencionales para ataques de los tipos listados anteriormente, ya tengan un origen psiónico o arcano. Adicionalmente, hay un 10% de posibilidades por nivel del lanzador por encima de nivel 10 de encontrar un amuleto u objeto similar que forme parte de un intento de posesión lanzado sobre el psiónico. Esta habilidad no funciona contra modos de ataques psiónicos. Puede usarse durante una proyección astral o en combinación con un modo de defensa psiónico, aunque no puede emplearse en combinación con otra habilidad psiónica.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 día",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!CwaiooP5DLfXNXwG"
+}

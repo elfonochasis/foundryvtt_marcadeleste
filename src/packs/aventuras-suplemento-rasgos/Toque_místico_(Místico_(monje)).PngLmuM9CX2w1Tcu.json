@@ -1,0 +1,25 @@
+{
+ "_id": "PngLmuM9CX2w1Tcu",
+ "name": "Toque místico (Místico (monje))",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.</p>",
+  "source": "Clase: Místico (monje)",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PngLmuM9CX2w1Tcu"
+}

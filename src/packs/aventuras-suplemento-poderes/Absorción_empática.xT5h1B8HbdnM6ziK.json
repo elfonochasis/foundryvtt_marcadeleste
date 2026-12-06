@@ -1,0 +1,34 @@
+{
+ "_id": "xT5h1B8HbdnM6ziK",
+ "name": "Absorción empática",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicometabólica. <b>Coste en PFP: 1.</b> Alcance: Toque. Duración: Instantáneo. Área: 1 individuo.</p><p>Este poder permite absorber un veneno o toxina, o bien una enfermedad (incluyendo enfermedades de índole mágica), del cuerpo de un individuo a elección del psiónico. Una vez absorbida, el místico debe realizar la tirada de salvación pertinente para no sufrir los efectos del veneno o enfermedad que ha asimilado.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "Toque",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!xT5h1B8HbdnM6ziK"
+}

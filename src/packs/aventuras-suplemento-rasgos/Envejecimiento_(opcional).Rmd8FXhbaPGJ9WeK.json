@@ -1,0 +1,25 @@
+{
+ "_id": "Rmd8FXhbaPGJ9WeK",
+ "name": "Envejecimiento (opcional)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Edad base y variable (edad de inicio) / expectativa máxima. Gnomo: 60 + 3d12 / 200 + 3d100. Humano: 15 + 1d4 / 95 + 2d12. Semielfo: 15 + 1d6 / 125 + 3d20. Enano: 40 + 5d6 / 175 + 2d100. Elfo: 100 + 5d6 / 750 + 2d100. Halfling: 20 + 3d4 / 190 + 2d20.</p><p><em>Fuente: Miscelánea de reglas del Compendio.</em></p>",
+  "source": "Regla opcional",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Rmd8FXhbaPGJ9WeK"
+}

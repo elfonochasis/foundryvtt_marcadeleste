@@ -1,0 +1,34 @@
+{
+ "_id": "biEbPaxzxTJftf0c",
+ "name": "Seccionar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Metapsiónica. <b>Coste en PFP: 5.</b> Alcance: 0 (solo el psiónico). Duración: 1 asalto por nivel + 1 asalto*. Área: Personal.</p><p>Permite al místico emplear dos poderes psiónicos a la vez que requieran concentración y que no podrían usarse al unísono en condiciones normales. Durante el primer asalto el psiónico se concentra en «seccionar» su mente para preparar los dos poderes. Una vez creada esta separación mental, el efecto de la misma durará tantos asaltos como niveles del psiónico. Al activar este poder, el lanzador puede emplear dos habilidades psiónicas a la par que requieran concentración, como si fueran utilizadas cada una por un psiónico diferente. No obstante, y como es lógico, los PFP se restarán del total disponible para el personaje por cada una de las habilidades empleadas en tándem. No obstante, el coste de usar seccionar es de 5 PFP, más el coste de cada uno de los poderes utilizados.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Maestría)",
+  "castingTime": "5 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 asalto por nivel + 1 asalto*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!biEbPaxzxTJftf0c"
+}

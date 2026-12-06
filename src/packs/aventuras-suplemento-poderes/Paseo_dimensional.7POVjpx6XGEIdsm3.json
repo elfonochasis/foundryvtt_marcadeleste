@@ -1,0 +1,34 @@
+{
+ "_id": "7POVjpx6XGEIdsm3",
+ "name": "Paseo dimensional",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicoteleportación. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: 1 turno/nivel del lanzador. Área: Personal.</p><p>Esta habilidad permite al lanzador recorrer grandes distancias (100 kilómetros a la hora) gracias a la capacidad para moverse entre las diferentes realidades dimensionales. No obstante, hay una probabilidad de perderse en una dimensión, incrementando el tiempo de viaje y la distancia recorrida. Este factor podremos ponderarlo según la siguiente tabla, con la correspondiente tirada de 1d10: Nivel psiónico Ajuste de tiempo (resultado 1d10) 2-3 4-5 6-7 8-9 +150% +100% +50% +25% +10% +/-0% 2-4 +100% +50% +25% +10% +/-0% +/-0% 5-7 +50% +25 +10% +/-0% +/-0% -10% 8 o más +25% +/- 10% +/-0% +/-0% -10% -50%</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicoteleportación (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 turno/nivel del lanzador",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!7POVjpx6XGEIdsm3"
+}

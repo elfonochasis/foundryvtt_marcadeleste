@@ -105,6 +105,20 @@
   "system": "marca-del-este"
  },
  {
+  "name": "aventuras-suplemento-poderes",
+  "label": "Suplemento: Poderes psiónicos",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-poderes",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "aventuras-suplemento-rasgos",
+  "label": "Suplemento: Rasgos y habilidades",
+  "type": "Item",
+  "path": "packs/aventuras-suplemento-rasgos",
+  "system": "marca-del-este"
+ },
+ {
   "name": "aventuras-suplemento-tablas",
   "label": "Suplemento: Tablas aleatorias",
   "type": "RollTable",

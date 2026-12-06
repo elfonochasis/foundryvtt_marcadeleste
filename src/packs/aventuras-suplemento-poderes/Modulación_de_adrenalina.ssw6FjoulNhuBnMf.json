@@ -1,0 +1,34 @@
+{
+ "_id": "ssw6FjoulNhuBnMf",
+ "name": "Modulación de adrenalina",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicometabólica. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: 2 turnos. Área: Personal.</p><p>Permite al psiónico descargar su adrenalina a voluntad, incrementando sus características físicas básicas. Esto otorga 1d6 de puntos adicionales que puede repartir entre sus características de FUE, DES y CON. Todos los bonificadores adquiridos se mantienen mientras el poder siga activo.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "2 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ssw6FjoulNhuBnMf"
+}

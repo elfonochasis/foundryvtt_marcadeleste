@@ -1,0 +1,30 @@
+{
+ "_id": "VQO0hLNRaTbYA7aD",
+ "name": "Maza de disrupción",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Maza de armas a una mano, +1 al ataque y al daño (daño 1d6+1), +3 contra no muertos. Todo no muerto golpeado debe superar una salvación contra muerte o es destruido en el acto; si la supera, recibe el daño normal. No afecta a criaturas vivas, constructos ni elementales (para ellos es una maza +1). Recomendada para niveles 7+, ideal para clérigos y paladines. (Miscelánea de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VQO0hLNRaTbYA7aD"
+}

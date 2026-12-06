@@ -1,0 +1,463 @@
+{
+ "_id": "S6ehSEhPFXiVWezV",
+ "name": "Objetos varios: contenedores y objetos raros",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Objeto mágico vario al azar (categoría de contenedores y objetos raros). (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "4LjUUZeSHMTuRiM0",
+   "type": "text",
+   "name": "Bolsa de Contención: Interior de 250kg, peso nulo.",
+   "text": "Bolsa de Contención: Interior de 250kg, peso nulo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.4LjUUZeSHMTuRiM0"
+  },
+  {
+   "_id": "4V5XV2s8AAYcOnVz",
+   "type": "text",
+   "name": "Saco Devorador: (Maldito) Se come lo que guardas.",
+   "text": "Saco Devorador: (Maldito) Se come lo que guardas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.4V5XV2s8AAYcOnVz"
+  },
+  {
+   "_id": "mQOkgLBVMD7ROiYv",
+   "type": "text",
+   "name": "Frasco de Aire: Respirar en el vacío.",
+   "text": "Frasco de Aire: Respirar en el vacío.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.mQOkgLBVMD7ROiYv"
+  },
+  {
+   "_id": "6inQBMVy9n5NgWYn",
+   "type": "text",
+   "name": "Gema de Brillo: Luz cegadora (cargas).",
+   "text": "Gema de Brillo: Luz cegadora (cargas).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.6inQBMVy9n5NgWYn"
+  },
+  {
+   "_id": "V9UkTKqWlkk78MS1",
+   "type": "text",
+   "name": "Efigie de Marfil: Caballo real instantáneo.",
+   "text": "Efigie de Marfil: Caballo real instantáneo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.V9UkTKqWlkk78MS1"
+  },
+  {
+   "_id": "YEi2kA5Vz8M0V6hH",
+   "type": "text",
+   "name": "Polvos de Desaparición: Grupo invisible 1d6 turnos.",
+   "text": "Polvos de Desaparición: Grupo invisible 1d6 turnos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.YEi2kA5Vz8M0V6hH"
+  },
+  {
+   "_id": "1glRJcS3XMSkmojw",
+   "type": "text",
+   "name": "Incienso de Meditación: Recupera hechizos rápido.",
+   "text": "Incienso de Meditación: Recupera hechizos rápido.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.1glRJcS3XMSkmojw"
+  },
+  {
+   "_id": "RB4ksNz2V0cJQXF8",
+   "type": "text",
+   "name": "Caja de Música de Sueño: Duerme a quien escuche.",
+   "text": "Caja de Música de Sueño: Duerme a quien escuche.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.RB4ksNz2V0cJQXF8"
+  },
+  {
+   "_id": "pht9mGRiDzsrmFa9",
+   "type": "text",
+   "name": "Esfera de Cristal: Escudriñar lugares lejanos.",
+   "text": "Esfera de Cristal: Escudriñar lugares lejanos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.pht9mGRiDzsrmFa9"
+  },
+  {
+   "_id": "ruuexIUfKBkMTkK4",
+   "type": "text",
+   "name": "Alfombra Voladora: Vuelo para 3 personas.",
+   "text": "Alfombra Voladora: Vuelo para 3 personas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.ruuexIUfKBkMTkK4"
+  },
+  {
+   "_id": "FhfPha0cFSqeWDzr",
+   "type": "text",
+   "name": "Barca Plegable: Se convierte en bote de 3m.",
+   "text": "Barca Plegable: Se convierte en bote de 3m.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.FhfPha0cFSqeWDzr"
+  },
+  {
+   "_id": "dyQG4xYlfwCJfXUR",
+   "type": "text",
+   "name": "Hierro de Marcar: Marca imborrable en cualquier material.",
+   "text": "Hierro de Marcar: Marca imborrable en cualquier material.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.dyQG4xYlfwCJfXUR"
+  },
+  {
+   "_id": "fsIeymAt7hCcm209",
+   "type": "text",
+   "name": "Huevo de Piedra: Al romperlo sale un Elemental de Tierra.",
+   "text": "Huevo de Piedra: Al romperlo sale un Elemental de Tierra.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.fsIeymAt7hCcm209"
+  },
+  {
+   "_id": "iYH1jIP68Ta1c5NC",
+   "type": "text",
+   "name": "Espejo de Atrapamiento: Encierra a quien se mire (Salvación).",
+   "text": "Espejo de Atrapamiento: Encierra a quien se mire (Salvación).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.iYH1jIP68Ta1c5NC"
+  },
+  {
+   "_id": "xBZdR9DgHd37Xh7E",
+   "type": "text",
+   "name": "Agujero Portátil: Círculo que crea un pozo de 3m.",
+   "text": "Agujero Portátil: Círculo que crea un pozo de 3m.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.xBZdR9DgHd37Xh7E"
+  },
+  {
+   "_id": "KCcCcXbwwLfT6Ah3",
+   "type": "text",
+   "name": "Imán de Metales: Atrae objetos metálicos pequeños.",
+   "text": "Imán de Metales: Atrae objetos metálicos pequeños.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.KCcCcXbwwLfT6Ah3"
+  },
+  {
+   "_id": "c9TKGxHomRaWQbny",
+   "type": "text",
+   "name": "Cuentas de Fuerza: Al lanzarlas explotan (3d6 daño).",
+   "text": "Cuentas de Fuerza: Al lanzarlas explotan (3d6 daño).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.c9TKGxHomRaWQbny"
+  },
+  {
+   "_id": "zITtp9dEa0qeBjnj",
+   "type": "text",
+   "name": "Botella de genio: Contiene un genio (puede ser hostil).",
+   "text": "Botella de genio: Contiene un genio (puede ser hostil).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.zITtp9dEa0qeBjnj"
+  },
+  {
+   "_id": "yhJ8bc5IpnPOkh8o",
+   "type": "text",
+   "name": "Vial de Veneno Infinito: 1 dosis/día (tipo básico).",
+   "text": "Vial de Veneno Infinito: 1 dosis/día (tipo básico).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.yhJ8bc5IpnPOkh8o"
+  },
+  {
+   "_id": "wRamdkFEL170Gl63",
+   "type": "text",
+   "name": "Tótem de Viaje: Siempre indica el Norte.",
+   "text": "Tótem de Viaje: Siempre indica el Norte.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!S6ehSEhPFXiVWezV.wRamdkFEL170Gl63"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!S6ehSEhPFXiVWezV"
+}

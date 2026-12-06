@@ -1,0 +1,25 @@
+{
+ "_id": "no7Iz4bDXMqCUOfQ",
+ "name": "Infravisión mejorada (Elfo oscuro de Xorandor)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Ven un mapa de color preciso del calor de cuerpos y objetos, tan bien como un humano a plena luz. Alcance 30 metros. Tardan un asalto en cambiar entre este sistema y la visión normal.</p><p><em>Fuente: La ciudad de Xorandor (XR1).</em></p>",
+  "source": "Raza: Elfo oscuro de Xorandor",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!no7Iz4bDXMqCUOfQ"
+}

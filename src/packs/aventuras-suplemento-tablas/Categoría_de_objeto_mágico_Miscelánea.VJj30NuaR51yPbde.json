@@ -1,0 +1,155 @@
+{
+ "_id": "VJj30NuaR51yPbde",
+ "name": "Categoría de objeto mágico (Miscelánea)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Tipo de objeto mágico hallado en un tesoro por nivel. (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "Rw5Ig558c8fYHQUB",
+   "type": "text",
+   "name": "Pociones",
+   "text": "Pociones",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    1,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VJj30NuaR51yPbde.Rw5Ig558c8fYHQUB"
+  },
+  {
+   "_id": "97oNMNFbVnaDbBXI",
+   "type": "text",
+   "name": "Pergaminos",
+   "text": "Pergaminos",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 15,
+   "range": [
+    21,
+    35
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VJj30NuaR51yPbde.97oNMNFbVnaDbBXI"
+  },
+  {
+   "_id": "mTdAc43fta2jzLnz",
+   "type": "text",
+   "name": "Varitas, bastones y varas",
+   "text": "Varitas, bastones y varas",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 10,
+   "range": [
+    36,
+    45
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VJj30NuaR51yPbde.mTdAc43fta2jzLnz"
+  },
+  {
+   "_id": "52s3fwPBoQjYuXsF",
+   "type": "text",
+   "name": "Anillos",
+   "text": "Anillos",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 10,
+   "range": [
+    46,
+    55
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VJj30NuaR51yPbde.52s3fwPBoQjYuXsF"
+  },
+  {
+   "_id": "ib3ZVvXDzRRBRBq2",
+   "type": "text",
+   "name": "Armas y armaduras",
+   "text": "Armas y armaduras",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 25,
+   "range": [
+    56,
+    80
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VJj30NuaR51yPbde.ib3ZVvXDzRRBRBq2"
+  },
+  {
+   "_id": "ee6vVFrqA2xEIjDM",
+   "type": "text",
+   "name": "Objetos varios",
+   "text": "Objetos varios",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 20,
+   "range": [
+    81,
+    100
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!VJj30NuaR51yPbde.ee6vVFrqA2xEIjDM"
+  }
+ ],
+ "formula": "1d100",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!VJj30NuaR51yPbde"
+}

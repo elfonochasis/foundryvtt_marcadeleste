@@ -1,0 +1,25 @@
+{
+ "_id": "KPwbUrjhuD5ZrSIb",
+ "name": "Raza: Gnomo (ALMDE)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Requisitos:</b> Destreza 9 o más y Constitución 9 o más.. <b>Armadura:</b> Por Clase. <b>Armas:</b> Por Clase. Además, los gnomos están limitados a armas pequeñas y medianas cuerpo a cuerpo/arrojadas, arcos cortos y ballestas. <b>Habilidades:</b> Infravisión 30 metros, 1-2 en 1D6 de probabilidades de detectar trampas, paredes deslizantes, pasillos inclinados y construcciones nuevas, -2 CA contra monstruos de tamaño mayor a humano. Ilusionista y Familiar, detalladas en la Caja Roja. <b>Idiomas:</b> Gnomo, Lendo Moru (enanos), Hobbit (halflings). Pequeños mamíferos como hurones, tejones, conejos y topos habituales de las madrigueras.. Nivel máximo 36 (suplemento no oficial ALMDE, que separa raza y clase).</p>",
+  "source": "Suplemento de reglas ALMDE (no oficial)",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!KPwbUrjhuD5ZrSIb"
+}

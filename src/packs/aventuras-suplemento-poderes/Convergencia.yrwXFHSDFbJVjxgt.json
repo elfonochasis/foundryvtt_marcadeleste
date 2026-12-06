@@ -1,0 +1,34 @@
+{
+ "_id": "yrwXFHSDFbJVjxgt",
+ "name": "Convergencia",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: 10 metros. Duración: Especial. Área: 3 metros de radio.</p><p>Permite a varios místicos unir sus mentes para conformar una unión mental más poderosa. No hay límite para el número de místicos que pueden converger, pero obviamente todos ellos deben poseer esta competencia. Una vez conectados, todos los PFP de los psiónicos participantes se suman a una bolsa común única que podrá ser empleada por cualquiera de los místicos del grupo. Adicionalmente, cualquier habilidad psiónica conocida por alguno de los psiónicos pasa a ser del conocimiento general del resto, pudiendo emplearla aún si conocerla previamente. Cada psiónico del grupo podrá usar sus habilidades psiónicas de manera normal. Cualquier modo de defensa empleado por uno de los participantes de convergencia se aplica también al resto de individuos. Si se produjera un ataque psiónico, se aplica la penalización de ataque más ventajosa disponible, basándose en los modos de defensa activos en el grupo, aplicándose entonces a las tiradas de salvación y tiradas de daño de acuerdo con las reglas de combate psiónico que se enumeran más adelante en este libro. Si algún ataque psiónico resultara exitoso, sus efectos los sufrirán todos los integrantes de convergencia. Por ejemplo, si un ataque con éxito resta 7 PFP, cada miembro participante deberá restarse 7 PFP. Por último, si un participante decide abandonar convergencia recibe una parte alícuota de los PFP restantes, redondeando hacia abajo. Por ejemplo, un psiónico que abandone convergencia de cuatro psiónicos con una bolsa unitaria de 45 PFP recibirá 11 PFP. Ningún psiónico que abandone convergencia puede recibir más PFP de los que normalmente puede disponer como máximo.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "10 metros",
+  "duration": "Especial",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!yrwXFHSDFbJVjxgt"
+}

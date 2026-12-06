@@ -1,0 +1,34 @@
+{
+ "_id": "j4czrOZk6bIt7pSB",
+ "name": "Animación suspendida",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicometabólica. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: Especial*. Área: Personal.</p><p>El psiónico es capaz de suspender sus funciones vitales entrando en una suerte de estado de estasis programado. Por cada nivel que posea, podrá permanecer una semana en este estado. Durante este tiempo el psiónico en animación suspendida no necesita aire para respirar y puede resistir temperaturas bajas de hasta 2 grados. El místico precisa una larga hora de meditación sin interrupciones para entrar en este estado, tiempo en el que no puede recuperar PFP. El psiónico elige el lapso temporal durante el que permanecerá en animación suspendida, despertando puntualmente al término del tiempo seleccionado; aunque no podrá volver a emplear este poder hasta un día después de despertar.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Especial*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!j4czrOZk6bIt7pSB"
+}

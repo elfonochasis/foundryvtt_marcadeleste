@@ -1,0 +1,25 @@
+{
+ "_id": "mdL4hYksP3whXBQs",
+ "name": "Maestría en armas resumida (opcional)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Armas cuerpo a cuerpo: No entrenado −4 al ataque; Básico +0/+0; Experto +2/+2 (mejora la CA contra oponentes específicos); Maestro +4/+4 (puede desarmar o realizar ataques especiales); Gran maestro +6/+6 (más ataques por asalto o más dado de daño). Proyectiles: Básico +0/+0; Experto +2/+1 (el blanco actúa el último en el siguiente asalto); Maestro +3/+2 (el blanco salva contra parálisis o pierde su próximo ataque); Gran maestro +5/+3 (doble dado de daño). La red y las armas atrapadoras mantienen su propia tabla.</p><p><em>Fuente: Miscelánea de reglas del Compendio.</em></p>",
+  "source": "Regla opcional",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mdL4hYksP3whXBQs"
+}

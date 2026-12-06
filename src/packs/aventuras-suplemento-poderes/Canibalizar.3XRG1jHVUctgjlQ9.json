@@ -1,0 +1,34 @@
+{
+ "_id": "3XRG1jHVUctgjlQ9",
+ "name": "Canibalizar",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: 0 (solo el psiónico). Duración: Leer descripción. Área: Personal.</p><p>Este singular poder habilita al psiónico para trocar uno de sus puntos de CON en 10 PFP (los PFP requeridos para poder lanzar este poder deben gastarse antes de obtener los PFP adicionales). Cualquier reducción devenida por la merma de puntos de CON se anota en la ficha de personaje. Recuperar un punto de CON canibalizado de esta manera requiere una semana de reposo absoluto.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "Leer descripción",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!3XRG1jHVUctgjlQ9"
+}

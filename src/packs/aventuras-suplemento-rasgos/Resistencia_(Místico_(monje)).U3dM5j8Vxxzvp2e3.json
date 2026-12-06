@@ -1,0 +1,25 @@
+{
+ "_id": "U3dM5j8Vxxzvp2e3",
+ "name": "Resistencia (Místico (monje))",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.</p>",
+  "source": "Clase: Místico (monje)",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!U3dM5j8Vxxzvp2e3"
+}

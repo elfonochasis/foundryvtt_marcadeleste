@@ -1,0 +1,463 @@
+{
+ "_id": "jP76qmmdMVEX7gon",
+ "name": "Armas y armaduras mágicas (Miscelánea)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Armadura o escudo mágico al azar. (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "fvGr65fpod4pXEvd",
+   "type": "text",
+   "name": "Escudo +1 Bonificador estándar de +1 a la CA.",
+   "text": "Escudo +1 Bonificador estándar de +1 a la CA.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.fvGr65fpod4pXEvd"
+  },
+  {
+   "_id": "vcmcrwhyQ866JVV2",
+   "type": "text",
+   "name": "Escudo +2 Bonificador de +2 a la CA.",
+   "text": "Escudo +2 Bonificador de +2 a la CA.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.vcmcrwhyQ866JVV2"
+  },
+  {
+   "_id": "Z9SfbjO4wVnXH2c6",
+   "type": "text",
+   "name": "Escudo de Reflejo +1 CA. Puede reflejar proyectiles mágicos (1/día).",
+   "text": "Escudo de Reflejo +1 CA. Puede reflejar proyectiles mágicos (1/día).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.Z9SfbjO4wVnXH2c6"
+  },
+  {
+   "_id": "IU6unmD5u47EHyvE",
+   "type": "text",
+   "name": "Escudo de la Fe +1 CA. +2 en TS contra miedo o efectos divinos.",
+   "text": "Escudo de la Fe +1 CA. +2 en TS contra miedo o efectos divinos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.IU6unmD5u47EHyvE"
+  },
+  {
+   "_id": "hzX9fBDYL2nmKQpo",
+   "type": "text",
+   "name": "Armadura de Cuero +1 Ligera y flexible.",
+   "text": "Armadura de Cuero +1 Ligera y flexible.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.hzX9fBDYL2nmKQpo"
+  },
+  {
+   "_id": "UUVgAb5N8pYmQ9Bv",
+   "type": "text",
+   "name": "Armadura de Cuero +2 Excelente para exploradores y ladrones.",
+   "text": "Armadura de Cuero +2 Excelente para exploradores y ladrones.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.UUVgAb5N8pYmQ9Bv"
+  },
+  {
+   "_id": "eA5Sa2WDhjkJDFmQ",
+   "type": "text",
+   "name": "Cuero de las Sombras +1 CA. Otorga un +10% a la habilidad de Esconderse.",
+   "text": "Cuero de las Sombras +1 CA. Otorga un +10% a la habilidad de Esconderse.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.eA5Sa2WDhjkJDFmQ"
+  },
+  {
+   "_id": "QUCYiHdrORvGcdi2",
+   "type": "text",
+   "name": "Cota de Malla +1 La armadura más común entre aventureros.",
+   "text": "Cota de Malla +1 La armadura más común entre aventureros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.QUCYiHdrORvGcdi2"
+  },
+  {
+   "_id": "a2WaBXA6iLMEPSkZ",
+   "type": "text",
+   "name": "Cota de Malla +2 Reforzada con eslabones de mithril.",
+   "text": "Cota de Malla +2 Reforzada con eslabones de mithril.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.a2WaBXA6iLMEPSkZ"
+  },
+  {
+   "_id": "BQASScyiqzqYj8Y1",
+   "type": "text",
+   "name": "Cota de Malla Élfica +1 CA. Pesa la mitad y puede ser usada por Elfos/Magos.",
+   "text": "Cota de Malla Élfica +1 CA. Pesa la mitad y puede ser usada por Elfos/Magos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.BQASScyiqzqYj8Y1"
+  },
+  {
+   "_id": "RHkeUflawVGBqlQR",
+   "type": "text",
+   "name": "Armadura de Bandas +1 Protección sólida para el frente de batalla.",
+   "text": "Armadura de Bandas +1 Protección sólida para el frente de batalla.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.RHkeUflawVGBqlQR"
+  },
+  {
+   "_id": "OOlw8F7YZLT3UmU7",
+   "type": "text",
+   "name": "Armadura de Bandas +2 Gran resistencia contra impactos físicos.",
+   "text": "Armadura de Bandas +2 Gran resistencia contra impactos físicos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.OOlw8F7YZLT3UmU7"
+  },
+  {
+   "_id": "Z8zoaGLvqGI4v0Pe",
+   "type": "text",
+   "name": "Coraza de Placas +1 La base de cualquier caballero.",
+   "text": "Coraza de Placas +1 La base de cualquier caballero.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.Z8zoaGLvqGI4v0Pe"
+  },
+  {
+   "_id": "vAMauQg1J5B39HUk",
+   "type": "text",
+   "name": "Coraza de Placas +2 Acero templado mágicamente.",
+   "text": "Coraza de Placas +2 Acero templado mágicamente.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.vAMauQg1J5B39HUk"
+  },
+  {
+   "_id": "Ac4HqLeCPQsNu8qT",
+   "type": "text",
+   "name": "Coraza de Placas +3 Una reliquia legendaria de gran poder.",
+   "text": "Coraza de Placas +3 Una reliquia legendaria de gran poder.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.Ac4HqLeCPQsNu8qT"
+  },
+  {
+   "_id": "RJd4bACeHLhytrey",
+   "type": "text",
+   "name": "Armadura de Placas Completa +1 Máxima protección (CA base 1, antes de magia).",
+   "text": "Armadura de Placas Completa +1 Máxima protección (CA base 1, antes de magia).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.RJd4bACeHLhytrey"
+  },
+  {
+   "_id": "fcuEcmnUizVCPzL3",
+   "type": "text",
+   "name": "Placas de Resistencia al Fuego +1 CA. Inmune al fuego normal; =====PAGE 5===== 6 -1 daño/dado de fuego mágico.",
+   "text": "Placas de Resistencia al Fuego +1 CA. Inmune al fuego normal; =====PAGE 5===== 6 -1 daño/dado de fuego mágico.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.fcuEcmnUizVCPzL3"
+  },
+  {
+   "_id": "hIPs6lVYCkWiTNPj",
+   "type": "text",
+   "name": "Cota de Malla del Enano +2 CA. Fabricada en oro enano; no reduce el movimiento.",
+   "text": "Cota de Malla del Enano +2 CA. Fabricada en oro enano; no reduce el movimiento.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.hIPs6lVYCkWiTNPj"
+  },
+  {
+   "_id": "vxWrbBmsjQbj2EcA",
+   "type": "text",
+   "name": "Armadura Maldita (-1) Atrae los ataques. Solo se quita con Eliminar Maldición.",
+   "text": "Armadura Maldita (-1) Atrae los ataques. Solo se quita con Eliminar Maldición.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.vxWrbBmsjQbj2EcA"
+  },
+  {
+   "_id": "ESi8VGtcZNPOeDaS",
+   "type": "text",
+   "name": "Armadura del Valor +2 CA. El portador es inmune al miedo (mágico o natural).",
+   "text": "Armadura del Valor +2 CA. El portador es inmune al miedo (mágico o natural).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!jP76qmmdMVEX7gon.ESi8VGtcZNPOeDaS"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!jP76qmmdMVEX7gon"
+}

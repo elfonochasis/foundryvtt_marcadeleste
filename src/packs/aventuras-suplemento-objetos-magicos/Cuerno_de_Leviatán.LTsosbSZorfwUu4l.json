@@ -1,0 +1,30 @@
+{
+ "_id": "LTsosbSZorfwUu4l",
+ "name": "Cuerno de Leviatán",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Según cuenta la leyenda marinera, el poseedor de este cuerno puede dominar el mar y a las criaturas que en él viven. Realmente, el último testimonio fiable del cuerno procede de hace cientos de años, cuando, según las crónicas de antaño, hubo en las Islas Piratas un capitán que lo encontró y ocultó junto a un tesoro formidable en alguna misteriosa gruta marina hoy perdida. Este artefacto tiene el aspecto de un cuerno de guerra normal, aunque posee un agujero que permite realizar dos sonidos diferentes al tocarlo, activando cada uno de ellos un poder diferente que puede ser utilizado una vez al día: El primer poder otorgado es el de controlar el clima y el oleaje en un radio de 100 kilómetros, pudiendo desencadenar una terrible tormenta con olas gigantescas, apaciguar el océano bravío o incluso convocar brisas y vientos que empujen la nave en la dirección adecuada y a buena velocidad. El segundo poder del cuerno es tan temible como el primero, tiene el mismo efecto que un conjuro de convocar monstruo, pero puede llamar hasta un máximo de 2d4 monstruos marinos de hasta 15 dados de golpe cada uno. (Artefacto, Compendio de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!LTsosbSZorfwUu4l"
+}

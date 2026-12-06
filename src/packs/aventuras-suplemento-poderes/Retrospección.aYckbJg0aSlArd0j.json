@@ -1,0 +1,34 @@
+{
+ "_id": "aYckbJg0aSlArd0j",
+ "name": "Retrospección",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Metapsiónica. <b>Coste en PFP: 5.</b> Alcance: 0 (solo el psiónico). Duración: 1 turno*. Área: Personal.</p><p>Permite a tres o más místicos converger en un estado de febril actividad mental cooperativa que les posibilita sintonizar con el universo de memorias colectivas del pasado para conocer un suceso o acontecimiento pretérito determinado o información específica. Cada psiónico que participe en esta convergencia retrospectiva debe gasta PFP para formar parte de la misma. Requiere todo un turno alcanzar el estado de sintonización mental colectiva para iniciar el proceso de retrospección, así como la concentración total de todos los participantes. Si cualquiera de los participantes es molestado durante el ritual, se cancelará de inmediato resultando en un fiasco. Una vez completado el proceso con éxito, el grado de información obtenida depende del total de niveles de los psiónicos participantes más el resultado de una tirada de 1d20 con arreglo a la siguiente tabla: Total de niveles psiónicos + 1d20 Cantidad y detalle de la información recibida 30 o menos El intento falla por completo 31-40 Información fragmentaria o vaga 41-50 Información incompleta o vaga 51-69 Información completa pero no específica 70+ Información completa y específica</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Maestría)",
+  "castingTime": "5 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "1 turno*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!aYckbJg0aSlArd0j"
+}

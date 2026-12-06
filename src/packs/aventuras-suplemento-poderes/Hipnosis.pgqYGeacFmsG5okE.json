@@ -1,0 +1,34 @@
+{
+ "_id": "pgqYGeacFmsG5okE",
+ "name": "Hipnosis",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Telepatía. <b>Coste en PFP: 1.</b> Alcance: 10 metros. Duración: Especial. Área: 1 criatura/nivel psiónico.</p><p>Gracias a este poder el psiónico puede inducir a un trance hipnótico a un número determinado de criaturas. solo criaturas con una INT de 7-17 se verán afectadas, aunque las criaturas con INT 13-17 tendrán derecho a una tirada de salvación psiónica.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "10 metros",
+  "duration": "Especial",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!pgqYGeacFmsG5okE"
+}

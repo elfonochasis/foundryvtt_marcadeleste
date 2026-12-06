@@ -1,0 +1,463 @@
+{
+ "_id": "2l03SLWnQVVliuGP",
+ "name": "Armas mágicas (Miscelánea)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Arma mágica al azar. (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "tdCO8PLDUM1p6xQr",
+   "type": "text",
+   "name": "Daga +1 Puede ocultarse fácilmente; +2 al daño si es un ataque por la espalda.",
+   "text": "Daga +1 Puede ocultarse fácilmente; +2 al daño si es un ataque por la espalda.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.tdCO8PLDUM1p6xQr"
+  },
+  {
+   "_id": "kUXMb7A3MKqlVBLH",
+   "type": "text",
+   "name": "Espada Corta +1 El arma favorita de los ladrones y medianos.",
+   "text": "Espada Corta +1 El arma favorita de los ladrones y medianos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.kUXMb7A3MKqlVBLH"
+  },
+  {
+   "_id": "BXGQcDs4hXXPtmvr",
+   "type": "text",
+   "name": "Espada Larga +1 Acero de gran calidad; +1 al ataque y al daño.",
+   "text": "Espada Larga +1 Acero de gran calidad; +1 al ataque y al daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.BXGQcDs4hXXPtmvr"
+  },
+  {
+   "_id": "dhoNJJfLkfc5GXjj",
+   "type": "text",
+   "name": "Espada Larga +2 Hoja grabada con runas que emite una luz tenue (radio de 2m).",
+   "text": "Espada Larga +2 Hoja grabada con runas que emite una luz tenue (radio de 2m).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.dhoNJJfLkfc5GXjj"
+  },
+  {
+   "_id": "R0w3e7YpTIkHIbyn",
+   "type": "text",
+   "name": "Espada Mandoble +1 Arma a dos manos (1d10 de daño base).",
+   "text": "Espada Mandoble +1 Arma a dos manos (1d10 de daño base).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.R0w3e7YpTIkHIbyn"
+  },
+  {
+   "_id": "DNcheHwHbSgn4EFv",
+   "type": "text",
+   "name": "Hacha de Batalla +1 Si la usa un Enano, ignora 1 punto de CA del enemigo.",
+   "text": "Hacha de Batalla +1 Si la usa un Enano, ignora 1 punto de CA del enemigo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.DNcheHwHbSgn4EFv"
+  },
+  {
+   "_id": "P6dxpUT7ZM2L2KGQ",
+   "type": "text",
+   "name": "Maza de Armas +1 Muy efectiva contra esqueletos y no-muertos.",
+   "text": "Maza de Armas +1 Muy efectiva contra esqueletos y no-muertos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.P6dxpUT7ZM2L2KGQ"
+  },
+  {
+   "_id": "va88VJy5buts3k5c",
+   "type": "text",
+   "name": "Martillo de Guerra +1 Puede lanzarse (alcance 10m) y regresa a la mano.",
+   "text": "Martillo de Guerra +1 Puede lanzarse (alcance 10m) y regresa a la mano.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.va88VJy5buts3k5c"
+  },
+  {
+   "_id": "iJzByAW9LyBz6v2X",
+   "type": "text",
+   "name": "Lanza +1 Puede usarse para cargar o mantenerse a distancia.",
+   "text": "Lanza +1 Puede usarse para cargar o mantenerse a distancia.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.iJzByAW9LyBz6v2X"
+  },
+  {
+   "_id": "IcWMF4dRvUAS1JcP",
+   "type": "text",
+   "name": "Arco Corto +1 Incluye un carcaj que nunca se queda vacío de flechas normales.",
+   "text": "Arco Corto +1 Incluye un carcaj que nunca se queda vacío de flechas normales.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.IcWMF4dRvUAS1JcP"
+  },
+  {
+   "_id": "7LP6JXLfcLTGxefE",
+   "type": "text",
+   "name": "Arco Largo +1 Aumenta el rango de disparo en 15 metros.",
+   "text": "Arco Largo +1 Aumenta el rango de disparo en 15 metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.7LP6JXLfcLTGxefE"
+  },
+  {
+   "_id": "Mwsf01jQewuYPTDm",
+   "type": "text",
+   "name": "Ballesta +1 Mecanismo reforzado; ignora penalizadores por viento.",
+   "text": "Ballesta +1 Mecanismo reforzado; ignora penalizadores por viento.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.Mwsf01jQewuYPTDm"
+  },
+  {
+   "_id": "uQsRK0YMY7yPeKLu",
+   "type": "text",
+   "name": "Honda +1 Las piedras lanzadas estallan al impactar (1d4 daño extra).",
+   "text": "Honda +1 Las piedras lanzadas estallan al impactar (1d4 daño extra).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.uQsRK0YMY7yPeKLu"
+  },
+  {
+   "_id": "JaRYLtk84tShoqn4",
+   "type": "text",
+   "name": "Tridente +1 Otorga +2 a las tiradas de ataque bajo el agua.",
+   "text": "Tridente +1 Otorga +2 a las tiradas de ataque bajo el agua.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.JaRYLtk84tShoqn4"
+  },
+  {
+   "_id": "rwvHpDwAls7Yi04d",
+   "type": "text",
+   "name": "Espada Cazadora +1 (es +3 contra una raza específica: orcos, dragones, etc.).",
+   "text": "Espada Cazadora +1 (es +3 contra una raza específica: orcos, dragones, etc.).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.rwvHpDwAls7Yi04d"
+  },
+  {
+   "_id": "1k62BzJnZt2ia1w7",
+   "type": "text",
+   "name": "Maza del Alba +1. Una vez al día puede lanzar un destello que ciega (TS).",
+   "text": "Maza del Alba +1. Una vez al día puede lanzar un destello que ciega (TS).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.1k62BzJnZt2ia1w7"
+  },
+  {
+   "_id": "YcUklJa8x8szH20V",
+   "type": "text",
+   "name": "Daga de Veneno +1. Si saca un 20 natural, el objetivo queda envenenado.",
+   "text": "Daga de Veneno +1. Si saca un 20 natural, el objetivo queda envenenado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.YcUklJa8x8szH20V"
+  },
+  {
+   "_id": "WLBra3c8J6mV5lBN",
+   "type": "text",
+   "name": "Hacha \"Bifrost\" +1. Forjada en frío; inflige 1d4 de daño adicional por frío.",
+   "text": "Hacha \"Bifrost\" +1. Forjada en frío; inflige 1d4 de daño adicional por frío.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.WLBra3c8J6mV5lBN"
+  },
+  {
+   "_id": "lcp6H3oywKVDhHjV",
+   "type": "text",
+   "name": "Espada Maldita -1 Ataca siempre al aliado más cercano si fallas el ataque.",
+   "text": "Espada Maldita -1 Ataca siempre al aliado más cercano si fallas el ataque.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.lcp6H3oywKVDhHjV"
+  },
+  {
+   "_id": "lObaT4qQXWbvVRfr",
+   "type": "text",
+   "name": "Arma Voluntad Propia, o especial Elige un arma (+2). Tiene voluntad propia y habla con el portador.",
+   "text": "Arma Voluntad Propia, o especial Elige un arma (+2). Tiene voluntad propia y habla con el portador.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!2l03SLWnQVVliuGP.lObaT4qQXWbvVRfr"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!2l03SLWnQVVliuGP"
+}

@@ -1,0 +1,25 @@
+{
+ "_id": "0nJ3LpkcbsZxqJ0w",
+ "name": "Parpadeo (Místico (monje))",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).</p>",
+  "source": "Clase: Místico (monje)",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!0nJ3LpkcbsZxqJ0w"
+}

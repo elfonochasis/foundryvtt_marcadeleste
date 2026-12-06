@@ -1,0 +1,74 @@
+[
+ {
+  "name": "Enano",
+  "req": "Constitución 9 o más.",
+  "arm": "Por Clase.",
+  "armas": "Por Clase. Además, los enanos están limitados a armas pequeñas y medianas cuerpo a cuerpo/arrojadizas, arcos cortos y ballestas.",
+  "hab": "Infravisión 20 metros, 1-2 en 1D6 de probabilidades de detectar trampas, paredes deslizantes, pasillos inclinados y construcciones nuevas.",
+  "idi": "Lendo Moru (enanos), nivel básico de lengua trasga."
+ },
+ {
+  "name": "Elfo",
+  "req": "Inteligencia 12 o más y Destreza 13 o más.",
+  "arm": "Por Clase.",
+  "armas": "Por Clase.",
+  "hab": "Infravisión 20 metros, 1-2 en 1D6 de probabilidades de detectar puertas secretas y ocultas, inmunidad a la parálisis.",
+  "idi": "Elverion (elfos)"
+ },
+ {
+  "name": "Gnomo",
+  "req": "Destreza 9 o más y Constitución 9 o más.",
+  "arm": "Por Clase.",
+  "armas": "Por Clase. Además, los gnomos están limitados a armas pequeñas y medianas cuerpo a cuerpo/arrojadas, arcos cortos y ballestas.",
+  "hab": "Infravisión 30 metros, 1-2 en 1D6 de probabilidades de detectar trampas, paredes deslizantes, pasillos inclinados y construcciones nuevas, -2 CA contra monstruos de tamaño mayor a humano. Ilusionista y Familiar, detalladas en la Caja Roja.",
+  "idi": "Gnomo, Lendo Moru (enanos), Hobbit (halflings). Pequeños mamíferos como hurones, tejones, conejos y topos habituales de las madrigueras."
+ },
+ {
+  "name": "Halfling",
+  "req": "Destreza 9 o más y Constitución 9 o más.",
+  "arm": "Por Clase.",
+  "armas": "Por Clase. Además, los halflings están limitados a armas pequeñas y medianas cuerpo a cuerpo/arrojadas, arcos cortos y ballestas.",
+  "hab": "-2 CA contra monstruos de tamaños mayor a humano, +1 a la iniciativa debido a su tamaño, +1 a las tiradas de ataque con armas de proyectiles, 1-4 en 1D6 de posibilidades de esconderse quieto en bosques o en construcciones interiores tenuemente iluminadas.",
+  "idi": "Volor"
+ },
+ {
+  "name": "Humano",
+  "req": "Ninguno",
+  "arm": "Por Clase.",
+  "armas": "Por Clase.",
+  "hab": "Ninguna.",
+  "idi": "Un idioma de trasfondo"
+ },
+ {
+  "name": "Kenku",
+  "req": "Destreza 13 o más y Sabiduría 10 o más.",
+  "arm": "Por Clase.",
+  "armas": "Por Clase. Los kenku solo usan armas a una mano, arcos cortos, hondas o ballestas ligeras.",
+  "hab": "Debido a su natural sigilo, tendrán éxito en los intentos de moverse en silencio o esconderse en las sombras obteniendo un resultado de 1-4 en 1d6 siempre y cuando no porten otras armaduras distintas a las de cuero o cuero tachonado, de lo contrario, sólo conseguirán tener éxito en ambas acciones con un resultado de 1-2 en 1d6.",
+  "idi": "Córvido"
+ },
+ {
+  "name": "Semielfo",
+  "req": "Destreza 10 o más, Inteligencia 10 o más y Carisma 10 o más.",
+  "arm": "Por Clase. Armaduras nunca más pesadas que una Cota de Malla.",
+  "armas": "Por Clase. Jamás emplean armas pesadas de 2 manos.",
+  "hab": "Infravisión 20 metros, 1-2 en 1D6 de probabilidades de detectar puertas secretas y ocultas. +1 al ataque y al daño usando arcos. +4 en las TS contra Parálisis. Poseen la habilidad de “Hechizar Persona”.",
+  "idi": "1 lengua humana y Elverion (elfos)"
+ },
+ {
+  "name": "Semiorco",
+  "req": "Fuerza 12 o más y Constitución 12 o más.",
+  "arm": "Por Clase.",
+  "armas": "Por Clase",
+  "hab": "Infravisión 20 metros. +1 al ataque durante el 1er asalto. A partir de nivel 5, un semiorco, según las condiciones del combate, tiene una probabilidad del 35% de entrar en un estado de furia incontrolada que le otorga un ataque extra, con un bonificador +2 al ataque y al daño y un penalizador de +2 a la CA. A nivel 9 gana un ataque extra.",
+  "idi": "Trasgo o una lengua humana"
+ },
+ {
+  "name": "Goblin",
+  "req": "Fue 15; Int 15; Sab 16; Des 18; Con 18; Car 14",
+  "arm": "Por Clase. Armadura base 9.",
+  "armas": "Por Clase. Además, los goblins están limitados a armas pequeñas y medianas cuerpo a cuerpo/arrojadas, arcos cortos y ballestas. Pueden rastrear en exteriores con un 1-3 e interiores con un 1-4.",
+  "hab": "Infravisión 20 metros. -1 a las tiradas de ataque cuando luchan a la luz del día.",
+  "idi": "Trasgo."
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "_id": "SbtD9nl39k6JRW6N",
+ "name": "Lobotomización",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Telepatía. <b>Coste en PFP: 3.</b> Alcance: Toque. Duración: Permanente. Área: 1 individuo.</p><p>Se trata de un singular modo de ataque mental que afecta a una porción del cerebro de la víctima lobotomizando a la misma de manera temporal. Este ataque no destruye el cerebro del objetivo, simplemente sella una parte de éste, tornándola inaccesible. El psiónico debe realizar primero una tirada de ataque con éxito. La víctima tiene derecho a una tirada de salvación psiónica. Si la falla, el ataque será considerado exitoso, tornando inaccesible una parte del cerebro de la víctima, y por tanto cualesquiera informaciones allí almacenadas. Además, la INT y SAB del objetivo se reducen en -1. Esto puede afectar al número de lenguas que habla el sujeto afectado, así como el número de conjuros memorizados. Esta pérdida de memoria es permanente a no ser que se lance sobre la víctima un cirugía psíquica. Este poder se puede acumular, hasta un máximo de pérdida de INT y SAB de -3 para cada característica.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "Toque",
+  "duration": "Permanente",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!SbtD9nl39k6JRW6N"
+}

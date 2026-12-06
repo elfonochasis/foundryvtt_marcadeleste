@@ -170,18 +170,20 @@ Todo el contenido se genera a partir de los manuales; cada juego solo ve los suy
 | Tablas aleatorias | 28 | 33 | 6 |
 
 ### Suplementos de Aventuras en la Marca del Este
-Los suplementos oficiales tienen sus propios compendios, con el prefijo «Suplemento» y agrupados en la carpeta de Aventuras. Cada tipo de contenido está en un único compendio (todos los conjuros nuevos juntos, todas las criaturas nuevas juntos…), y solo contienen lo que **no** está ya en los compendios base.
+Los suplementos tienen sus propios compendios, con el prefijo «Suplemento» y agrupados en la carpeta de Aventuras. Cada tipo de contenido está en un único compendio (todos los conjuros nuevos juntos, todas las criaturas nuevas juntos…) y solo contiene lo que **no** está ya en los compendios base.
 
 | Compendio | Elementos | Procedencia |
 |---|---|---|
 | Suplemento: Conjuros | 132 | Tomo de magia, La ciudad de Xorandor y los conjuros del Compendio de reglas ausentes del manual base |
-| Suplemento: Clases | 6 | Samurái, Ninja y Místico (monje) del Compendio de reglas; Místico psiónico (Manual de psiónica); Dracónido y Tiefling (Bestiario) |
-| Suplemento: Bestiario | 197 | Bestiario (BS1), La ciudad de Xorandor y el bestiario ampliado del Compendio de reglas |
+| Suplemento: Poderes psiónicos | 124 | Manual de psiónica: maestrías y competencias de seis disciplinas, 5 modos de ataque y 5 de defensa, con su coste en PFP |
+| Suplemento: Clases | 6 | Samurái, Ninja y Místico (monje) del Compendio; Místico psiónico (Manual de psiónica); Dracónido y Tiefling (Bestiario) |
+| Suplemento: Rasgos y habilidades | 50 | Rasgos de esas clases, elfo oscuro de Xorandor, razas del suplemento ALMDE y reglas opcionales de la Miscelánea |
+| Suplemento: Bestiario | 221 | Bestiario (BS1) con los cinco dracoliches, Xorandor (criaturas y 17 personajes con sus listas de hechizos y poderes), bestiario ampliado del Compendio y el fantasma mejorado |
 | Suplemento: Armas / Armaduras / Equipo | 35 / 4 / 16 | Armas no usuales y orientales, equipo ninja y tienda de Xorandor |
-| Suplemento: Objetos mágicos | 38 | Tomo de magia y La ciudad de Xorandor |
-| Suplemento: Tablas aleatorias | 11 | Las 11 tablas de «Vestir el megadungeon» (sonidos, olores, objetos, tesoros, trampas…) |
+| Suplemento: Objetos mágicos | 47 | Tomo de magia, Xorandor, artefactos del Compendio (Baraja de Nébula, Martillo de Moru…) y armas especiales de la Miscelánea |
+| Suplemento: Tablas aleatorias | 21 | Las 11 tablas de «Vestir el megadungeon» y las de la Miscelánea (pociones, objetos varios, armas y armaduras mágicas, gemas…) |
 
-Notas: el ninja y el tiefling no traen tabla de PX propia en el texto y usan la del ladrón; el místico (monje) usa las salvaciones del guerrero; el dracónido usa los PX de la tabla del guerrero (el suplemento no los imprime). Los poderes psiónicos del Manual de psiónica, las personalidades de Xorandor, las reglas de ALMDE y la Guía de Marjalnegro (solo ambientación) todavía no están como compendio.
+Notas: el ninja y el tiefling no traen tabla de PX propia en el texto y usan la del ladrón; el místico (monje) usa las salvaciones del guerrero; el dracónido usa la progresión del guerrero (el suplemento no imprime sus PX). Las razas de ALMDE (suplemento no oficial) se ofrecen como rasgos de referencia; sus clases duales, tablas hasta nivel 36 y sistema de magia por puntos no están modeladas. La Guía de Marjalnegro es solo ambientación y no genera compendio.
 
 Las tablas incluyen objetos mágicos aleatorios (que enlazan con el compendio), gemas, joyas y objetos de arte, reacción de los monstruos, perder la dirección según el terreno, viento en el mar, maldiciones, dinero inicial y composición del tesoro (Crónicas) y las de conjuros descritas arriba. Las de Estelar son las descritas en su sección.
 

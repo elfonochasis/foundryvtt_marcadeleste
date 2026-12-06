@@ -1,0 +1,34 @@
+{
+ "_id": "zI67QsshhWFi0Etb",
+ "name": "Capacidad camaleónica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicometabólica. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: 3 turnos. Área: Personal.</p><p>Gracias a esta singular capacidad psiónica, el místico o la criatura con poderes psiónicos puede cambiar el tono de su piel, así como la tonalidad del equipo que porte para adaptarse y mimetizarse con el entorno. Este poder ocurre independientemente del místico una vez activado, cambiando automáticamente sin su control para adecuarse al entorno cambiante. Esta capacidad proporciona una mejora para pasar desapercibido con arreglo a la siguiente tabla: Índice de movimiento Posibilidad de pasar desapercibido Parado 15% por nivel (máximo 99%) ¼ movimiento normal 10% por nivel (máximo 99%) ½ movimiento normal 5% por nivel (máximo 99%) Movimiento normal 2% por nivel (máximo 99%)</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!zI67QsshhWFi0Etb"
+}

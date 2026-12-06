@@ -1,0 +1,34 @@
+{
+ "_id": "2V3KoJZsYG3E3Lz3",
+ "name": "Eterealidad",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicometabólica. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: 3 turnos. Área: Personal + especiales.</p><p>Permite alterar la masa tangible del propio cuerpo para adquirir un estado etéreo, incluyendo veinticinco kilos de peso en equipo que lleve el portador por cada nivel. El psiónico puede cambiar de estado a voluntad (etéreo-sólido) mientras duren los efectos de este poder.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!2V3KoJZsYG3E3Lz3"
+}

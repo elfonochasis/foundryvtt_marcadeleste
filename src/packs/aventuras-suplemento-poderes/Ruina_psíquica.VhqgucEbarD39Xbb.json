@@ -1,0 +1,34 @@
+{
+ "_id": "VhqgucEbarD39Xbb",
+ "name": "Ruina psíquica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Modo de ataque</b> de Combate psiónico. <b>Coste en PFP: 5.</b> Alcance: 30 metros. Duración: Instantáneo. Área: 1 individuo.</p><p>Este modo de ataque golpea brutalmente la misma esencia mental del objetivo. Las criaturas afectadas reciben varios puntos de daño igual a 1 punto por nivel psiónico del atacante más 2d6 puntos adicionales. Modos de defensa psiónicos</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Combate psiónico (Modo de ataque)",
+  "castingTime": "5 PFP",
+  "range": "30 metros",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VhqgucEbarD39Xbb"
+}

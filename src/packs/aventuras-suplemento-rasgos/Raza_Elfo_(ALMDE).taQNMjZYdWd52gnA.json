@@ -1,0 +1,25 @@
+{
+ "_id": "taQNMjZYdWd52gnA",
+ "name": "Raza: Elfo (ALMDE)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Requisitos:</b> Inteligencia 12 o más y Destreza 13 o más.. <b>Armadura:</b> Por Clase. <b>Armas:</b> Por Clase. <b>Habilidades:</b> Infravisión 20 metros, 1-2 en 1D6 de probabilidades de detectar puertas secretas y ocultas, inmunidad a la parálisis. <b>Idiomas:</b> Elverion (elfos). Nivel máximo 36 (suplemento no oficial ALMDE, que separa raza y clase).</p>",
+  "source": "Suplemento de reglas ALMDE (no oficial)",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!taQNMjZYdWd52gnA"
+}

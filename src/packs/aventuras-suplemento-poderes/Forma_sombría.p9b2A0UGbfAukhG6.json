@@ -1,0 +1,34 @@
+{
+ "_id": "p9b2A0UGbfAukhG6",
+ "name": "Forma sombría",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Psicometabólica. <b>Coste en PFP: 3.</b> Alcance: 0 (solo el psiónico). Duración: 3 turnos. Área: Personal + especial.</p><p>Este poder permite al psiónico transformar su cuerpo en una sombra viviente, incluyendo veinticinco kilos de peso en equipo que lleve por cada nivel. En esta forma, puede moverse por la penumbra y la sombras a la mitad de su índice normal de movimiento, aunque no puede moverse atravesando zonas bien iluminadas. Tampoco puede causar daño mientras se encuentre transformado en sombra ni interactuar con objetos sólidos. Una criatura transformada así en sombras es solo detectable por medios psiónicos o por un conjuro de visión verdadera.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!p9b2A0UGbfAukhG6"
+}

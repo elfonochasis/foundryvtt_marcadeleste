@@ -1,0 +1,34 @@
+{
+ "_id": "wqHINGc8fTc0PSCo",
+ "name": "Drenaje psíquico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Metapsiónica. <b>Coste en PFP: 2.</b> Alcance: 10 metros. Duración: Especial. Área: Hasta seis mentes.</p><p>Este poder habilita al místico para «drenar» o absorber la energía psíquica de hasta seis individuos (en la forma de puntos de INT y SAB) para incrementar sus PFP. Los «huéspedes», aquellos sujetos cuyas mentes van a sufrir el drenaje psíquico, deben estar dormidos. El psiónico establece contacto con uno de los huéspedes sumiéndolo en un trance que durará 1d6+3 horas. Despertar a un huésped de su trance es complicado y requiere algo de tiempo. Nada más despertar, el huésped se mostrará mareado y aturdido, estado que perdurará durante una hora adicional. Mientras el huésped esté dormido, el místico puede drenar tantos puntos de INT o SAB como quiera, obteniendo 5 PFP por cada punto absorbido, aunque debe gastarlos en una horquilla temporal de tres turnos o los perderá. Un huésped solo será dañado por el drenaje de puntos si el mismo supera la mitad de sus puntos de INT o SAB, según el resultado obtenido en 1d20 empleando la tabla a continuación: Tirada Efecto en el huésped 1-10 Amnesia durante 1d6 semanas. 11-15 Amnesia durante 2d6 semanas. 16-17 Amnesia permanente. INT reducida a 4, en coma durante 1d6 días. Tirada de salvación contra parálisis para salir del coma o morir. INT reducida a 3, en coma durante 1d12 días. Tirada de salvación contra parálisis cada día para salir del coma o morir. Tirada de salvación contra muerte para no morir.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Metapsiónica (Competencia)",
+  "castingTime": "2 PFP",
+  "range": "10 metros",
+  "duration": "Especial",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!wqHINGc8fTc0PSCo"
+}

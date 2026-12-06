@@ -1,0 +1,243 @@
+{
+ "_id": "u62uJL2ZdDGggcK3",
+ "name": "Protección detallada: pergaminos (Miscelánea)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Pergamino de protección al azar. (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "oNtfUaQbDBLhfcWD",
+   "type": "text",
+   "name": "Contra No-Muertos: Crea un círculo que los no-muertos no pueden cruzar (6 turnos).",
+   "text": "Contra No-Muertos: Crea un círculo que los no-muertos no pueden cruzar (6 turnos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.oNtfUaQbDBLhfcWD"
+  },
+  {
+   "_id": "Cd2Hl9BfTl3hsf2n",
+   "type": "text",
+   "name": "Contra Licántropos: Funciona igual que el anterior, contra hombres lobo y similares.",
+   "text": "Contra Licántropos: Funciona igual que el anterior, contra hombres lobo y similares.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.Cd2Hl9BfTl3hsf2n"
+  },
+  {
+   "_id": "zvkMrmyvVuzL4YvH",
+   "type": "text",
+   "name": "Contra Elementales: Protege contra ataques de fuego, agua, aire o tierra (4 turnos).",
+   "text": "Contra Elementales: Protege contra ataques de fuego, agua, aire o tierra (4 turnos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.zvkMrmyvVuzL4YvH"
+  },
+  {
+   "_id": "8padIVyFIN7SALdE",
+   "type": "text",
+   "name": "Contra Magia: Crea una zona de 3m donde no se puede lanzar magia ni entran efectos mágicos.",
+   "text": "Contra Magia: Crea una zona de 3m donde no se puede lanzar magia ni entran efectos mágicos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.8padIVyFIN7SALdE"
+  },
+  {
+   "_id": "fQhduFyinQChTSq3",
+   "type": "text",
+   "name": "Contra Demonios: Protección específica contra criaturas de los Planos Inferiores.",
+   "text": "Contra Demonios: Protección específica contra criaturas de los Planos Inferiores.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.fQhduFyinQChTSq3"
+  },
+  {
+   "_id": "PaGT8LcSnPgH22qs",
+   "type": "text",
+   "name": "Contra Veneno: El portador es inmune a venenos y gases tóxicos (6 turnos).",
+   "text": "Contra Veneno: El portador es inmune a venenos y gases tóxicos (6 turnos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.PaGT8LcSnPgH22qs"
+  },
+  {
+   "_id": "vdOBfP39MmuBTvnM",
+   "type": "text",
+   "name": "Contra Proyectiles: Los proyectiles no mágicos fallan automáticamente (6 turnos).",
+   "text": "Contra Proyectiles: Los proyectiles no mágicos fallan automáticamente (6 turnos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.vdOBfP39MmuBTvnM"
+  },
+  {
+   "_id": "PVPTEMpdcj5bdS1L",
+   "type": "text",
+   "name": "Contra Dragones: El aliento de dragón hace la mitad de daño; +4 a salvaciones.",
+   "text": "Contra Dragones: El aliento de dragón hace la mitad de daño; +4 a salvaciones.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.PVPTEMpdcj5bdS1L"
+  },
+  {
+   "_id": "en4adU0NCYLNvLvn",
+   "type": "text",
+   "name": "Escritura Ilusoria: Parece un pergamino valioso, pero al leerlo confunde al lector (Atontado 1d6 turnos).",
+   "text": "Escritura Ilusoria: Parece un pergamino valioso, pero al leerlo confunde al lector (Atontado 1d6 turnos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.en4adU0NCYLNvLvn"
+  },
+  {
+   "_id": "TSrBCI71cFKw9B7y",
+   "type": "text",
+   "name": "Protección contra el Mal: Círculo de 3m; +2 a CA y Salvaciones contra criaturas malvadas.",
+   "text": "Protección contra el Mal: Círculo de 3m; +2 a CA y Salvaciones contra criaturas malvadas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!u62uJL2ZdDGggcK3.TSrBCI71cFKw9B7y"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!u62uJL2ZdDGggcK3"
+}

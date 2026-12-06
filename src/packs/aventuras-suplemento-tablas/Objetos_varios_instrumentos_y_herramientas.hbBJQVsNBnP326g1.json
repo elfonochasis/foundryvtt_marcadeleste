@@ -1,0 +1,463 @@
+{
+ "_id": "hbBJQVsNBnP326g1",
+ "name": "Objetos varios: instrumentos y herramientas",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Objeto mágico vario al azar (categoría de instrumentos). (Miscelánea de reglas)</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "bmb5Ki5thC79tOgs",
+   "type": "text",
+   "name": "Ganzúas Maestras: +15% a abrir cerraduras.",
+   "text": "Ganzúas Maestras: +15% a abrir cerraduras.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.bmb5Ki5thC79tOgs"
+  },
+  {
+   "_id": "FMEGD22DtyHoxnKc",
+   "type": "text",
+   "name": "Cuerno del Valor: Aliados ignoran chequeos de moral.",
+   "text": "Cuerno del Valor: Aliados ignoran chequeos de moral.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.FMEGD22DtyHoxnKc"
+  },
+  {
+   "_id": "ZF77VXe1C9LlUuY3",
+   "type": "text",
+   "name": "Lira de Construcción: Repara o crea muros de piedra.",
+   "text": "Lira de Construcción: Repara o crea muros de piedra.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.ZF77VXe1C9LlUuY3"
+  },
+  {
+   "_id": "CLTUhUuLE3crfUaY",
+   "type": "text",
+   "name": "Flauta de las Ratas: Controla 1d100 ratas.",
+   "text": "Flauta de las Ratas: Controla 1d100 ratas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.CLTUhUuLE3crfUaY"
+  },
+  {
+   "_id": "4kJ7ybQfnMH3tSRS",
+   "type": "text",
+   "name": "Espejo de la Verdad: Revela ilusiones.",
+   "text": "Espejo de la Verdad: Revela ilusiones.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.4kJ7ybQfnMH3tSRS"
+  },
+  {
+   "_id": "RdFblFgmxyIcuE2C",
+   "type": "text",
+   "name": "Cuerda de Escalada: Se mueve sola (15m).",
+   "text": "Cuerda de Escalada: Se mueve sola (15m).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.RdFblFgmxyIcuE2C"
+  },
+  {
+   "_id": "HoaxUeDztrTD71Dh",
+   "type": "text",
+   "name": "Caldero de Abundancia: Comida para 12 personas.",
+   "text": "Caldero de Abundancia: Comida para 12 personas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.HoaxUeDztrTD71Dh"
+  },
+  {
+   "_id": "jO3zeau3uHbYmacU",
+   "type": "text",
+   "name": "Candil de Revelación: Detecta puertas secretas.",
+   "text": "Candil de Revelación: Detecta puertas secretas.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.jO3zeau3uHbYmacU"
+  },
+  {
+   "_id": "Tv2GiCRNJOJI07Ft",
+   "type": "text",
+   "name": "Catalejo de Visión Lejana: Ve a través de niebla.",
+   "text": "Catalejo de Visión Lejana: Ve a través de niebla.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.Tv2GiCRNJOJI07Ft"
+  },
+  {
+   "_id": "jubkcfozIChG4V5r",
+   "type": "text",
+   "name": "Baraja de Ilusiones: Crea imágenes de monstruos.",
+   "text": "Baraja de Ilusiones: Crea imágenes de monstruos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.jubkcfozIChG4V5r"
+  },
+  {
+   "_id": "l6MVLBVYHhYWy1Ad",
+   "type": "text",
+   "name": "Pipa del Descanso: Recuperas +2 PG al dormir.",
+   "text": "Pipa del Descanso: Recuperas +2 PG al dormir.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.l6MVLBVYHhYWy1Ad"
+  },
+  {
+   "_id": "R7rFzpA4jfWpkEKd",
+   "type": "text",
+   "name": "Campana de Apertura: Abre puertas cerradas (5 usos).",
+   "text": "Campana de Apertura: Abre puertas cerradas (5 usos).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.R7rFzpA4jfWpkEKd"
+  },
+  {
+   "_id": "tLJdboyKKtf5oJvd",
+   "type": "text",
+   "name": "Tambor de Pánico: Enemigos huyen (Salvación).",
+   "text": "Tambor de Pánico: Enemigos huyen (Salvación).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.tLJdboyKKtf5oJvd"
+  },
+  {
+   "_id": "jj9dhQjb8mYAJQfJ",
+   "type": "text",
+   "name": "Pluma de Escriba: Copia documentos sola.",
+   "text": "Pluma de Escriba: Copia documentos sola.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.jj9dhQjb8mYAJQfJ"
+  },
+  {
+   "_id": "uBWKjIvWdpJMNWai",
+   "type": "text",
+   "name": "Sartén de Cocina Mágica: Nunca quema la comida y cura 1PG.",
+   "text": "Sartén de Cocina Mágica: Nunca quema la comida y cura 1PG.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.uBWKjIvWdpJMNWai"
+  },
+  {
+   "_id": "21AuSr8Rgf7Ty7Su",
+   "type": "text",
+   "name": "Martillo de Carpintero: Clava en cualquier superficie.",
+   "text": "Martillo de Carpintero: Clava en cualquier superficie.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.21AuSr8Rgf7Ty7Su"
+  },
+  {
+   "_id": "nETAapI3GOFFCqXz",
+   "type": "text",
+   "name": "Farol de Luz Eterna: No necesita aceite.",
+   "text": "Farol de Luz Eterna: No necesita aceite.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.nETAapI3GOFFCqXz"
+  },
+  {
+   "_id": "11j0j69CcGSDetlB",
+   "type": "text",
+   "name": "Escoba Voladora: Vuelo a velocidad normal.",
+   "text": "Escoba Voladora: Vuelo a velocidad normal.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.11j0j69CcGSDetlB"
+  },
+  {
+   "_id": "F2AhZCuvKgrJiww4",
+   "type": "text",
+   "name": "Reloj de Arena de Parada: Detiene el tiempo 1 asalto (1 uso/semana).",
+   "text": "Reloj de Arena de Parada: Detiene el tiempo 1 asalto (1 uso/semana).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.F2AhZCuvKgrJiww4"
+  },
+  {
+   "_id": "3u1dlvsiecguo8uj",
+   "type": "text",
+   "name": "Caja de Rapé Cegador: Al lanzarlo, ciega 1d4 asaltos.",
+   "text": "Caja de Rapé Cegador: Al lanzarlo, ciega 1d4 asaltos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!hbBJQVsNBnP326g1.3u1dlvsiecguo8uj"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!hbBJQVsNBnP326g1"
+}

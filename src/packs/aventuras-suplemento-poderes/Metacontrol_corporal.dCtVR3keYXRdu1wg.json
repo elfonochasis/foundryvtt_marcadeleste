@@ -1,0 +1,34 @@
+{
+ "_id": "dCtVR3keYXRdu1wg",
+ "name": "Metacontrol corporal",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicometabólica. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: 3 turnos. Área: Personal.</p><p>Este poder permite modular el cuerpo para aclimatarse a las condiciones físicas adversas (calor extremo, frío extremo, planos exteriores o entornos subacuáticos). El místico deberá elegir previamente a cuáles de estas condiciones adversas desea adaptarse. Esta habilidad le permite resistir adecuadamente, incluyendo la capacidad para respirar y moverse bajo las aguas. No obstante, este poder no le otorga inmunidad contra ataques de frío o calor, por ejemplo. Metacontrol corporal permite resistir las inclemencias meteorológicas de un clima ártico, pero no evita el daño producido por un conjuro de cono de frío.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "3 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dCtVR3keYXRdu1wg"
+}

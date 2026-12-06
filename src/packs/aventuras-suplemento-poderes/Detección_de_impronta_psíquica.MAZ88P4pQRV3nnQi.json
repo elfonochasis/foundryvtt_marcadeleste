@@ -1,0 +1,34 @@
+{
+ "_id": "MAZ88P4pQRV3nnQi",
+ "name": "Detección de impronta psíquica",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Presciencia. <b>Coste en PFP: 3.</b> Alcance: 20 metros. Duración: Leer descripción*. Área: Personal.</p><p>Algunos actos, acontecimientos, eventos o actividades, según su naturaleza, dejan un impacto o impronta psíquica en un lugar. Por ejemplo, un psiónico puede percibir si un lugar fue un campo de batalla o el lugar donde se cometió un asesinato especialmente salvaje, pues es capaz de captar lo que ocurrió en el lugar al detectar el sufrimiento psíquico que allí se produjo y que impregna la localización. También las circunstancias positivas dejan su residuo en un lugar, como nacimientos o alumbramientos, reencuentros, relaciones amorosas o de exaltación afectiva o emocional, etcétera. El número de eventos que el psiónico puede revelar sobre un lugar está limitado a un evento por cada dos niveles del lanzador, pero solo se le revela un evento por asalto, del más reciente al más lejano en el tiempo. El psiónico debe estar presente en el lugar para emplear este poder, y además debe estar concentrado durante toda la duración del poder.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Presciencia (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "20 metros",
+  "duration": "Leer descripción*",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!MAZ88P4pQRV3nnQi"
+}

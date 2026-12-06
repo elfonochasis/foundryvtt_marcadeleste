@@ -64,7 +64,7 @@ def build(g):
             seen[kind] = {norm(re.sub(r"\(.*?\)", "", d["name"])) for k in packs if k.startswith("aventuras-" + kind) and not k.startswith(S) for d in packs[k]} | \
                          {norm(re.sub(r"\(.*?\)", "", d["name"])) for k in actors if k.startswith("aventuras-" + kind) and not k.startswith(S) for d in actors[k]}
         return norm(re.sub(r"\(.*?\)", "", name)) in seen[kind]
-    SRC = {"tomo": "Tomo de magia (SP1)", "xor": "La ciudad de Xorandor (XR1)", "comp": "Compendio de reglas", "bs1": "Bestiario (BS1)", "ps1": "Manual de psiónica (PS1)"}
+    SRC = {"ps1": "Manual de psiónica (PS1)", "tomo": "Tomo de magia (SP1)", "xor": "La ciudad de Xorandor (XR1)", "comp": "Compendio de reglas", "bs1": "Bestiario (BS1)", "ps1": "Manual de psiónica (PS1)"}
     def fuente(k): return f"<p><em>Fuente: {SRC[k]}.</em></p>"
     counts = {}
 
@@ -144,6 +144,7 @@ def build(g):
         _tbl(S + "tablas", "aventuras", clean(t["name"]), t["formula"], clean(t["desc"]) + " (Vestir el megadungeon)", [(a, b, clean(x)) for a, b, x in t["rows"]])
     bestiario(g, S, have, SRC, fuente)
     clases(g, S)
+    extra(g, S, have, SRC, fuente)
 
 
 # ---------- BESTIARIO ----------
@@ -275,3 +276,111 @@ def clases(g, S):
         "<p>Infravisión 20 m; +4 a las salvaciones contra fuego, frío y electricidad; abisal como idioma adicional. Usa las habilidades de ladrón a un nivel inferior (mínimo 1). Lanza conjuros como un mago y conoce automáticamente un hechizo por nivel de personaje; no puede aprender otros.</p>"
         "<p><em>El suplemento no imprime tabla de PX del tiefling: se usa la del ladrón.</em></p>" + fuente("Bestiario (BS1), p. 28"),
         "Ninguna", "Cualquiera", "", pr, 10, 0, 0, casting="arcane")
+
+
+# ---------- RASGOS, PODERES PSIÓNICOS, ARTEFACTOS, MISCELÁNEA, PERSONAJES ----------
+FEATS = {
+ "Samurái": [("Arquería", "+1 a las tiradas de ataque con arco; +2 con arco corto desde una montura.", 1), ("Daisho", "Katana y wakizashi del samurái ganan bonificador al ataque y al daño: +1 (nivel 3), +2 (6), +3 (9), +4 (12), +5 (15), +6 (20). Opcionalmente despiertan otros poderes por sus gestas (llamas, luz, detectar alineamiento o trampas, ego del arma).", 3),
+             ("Montura", "+2 al ataque siempre que combate a caballo.", 1), ("Dos armas", "Puede luchar con dos armas sin restricciones. Ataque adicional a nivel 10 y tercer ataque a nivel 15.", 1), ("Seguidores", "A nivel 10 atrae 1d6 seguidores: soldados de nivel 1 o 2 (50 % de cada).", 10),
+             ("Camino del Guerrero", "Código de honor: dona el 20 % de sus ganancias a su señor y es siempre legal. Si lo quebranta pierde su condición y pasa a ser un guerrero normal.", 1)],
+ "Ninja": [("Asesinar", "Si sorprende a la víctima (moverse en silencio y esconderse en las sombras): +4 al ataque y daño ×2.", 1), ("Caer", "Cada nivel resta 2 metros a la altura de la caída.", 1), ("Escapar", "Tirada de habilidad por Destreza para librarse de ataduras o cadenas.", 1),
+           ("Maestro del disfraz", "95 % base de éxito al disfrazarse, −5 % si finge ser de otra raza o sexo; ajuste por INT + SAB de la víctima (+1 % por punto bajo 20, −1 % por punto sobre 24).", 1),
+           ("Equipo ninja", "Solo con armaduras y armas ninja puede emplear sus habilidades especiales y poderes de Chi. Ese equipo no se compra ni se vende.", 1), ("Atravesar paredes", "A nivel 12 puede atravesar 30 cm de pared por nivel con máxima concentración; si falla queda aturdido 1d4 asaltos. Solo si no usó otro poder de Chi ese día.", 12)],
+ "Místico (monje)": [("Alerta", "Solo es sorprendido con un 1 en 1d6.", 2), ("Ataque marcial místico", "Sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16).", 2), ("Barrera mental", "Inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar.", 1),
+                     ("Don de lenguas", "Entiende y expresa pensamientos con cualquier criatura que use una lengua estructurada.", 1), ("Parpadeo", "Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).", 1),
+                     ("Resistencia", "Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.", 1), ("Sanación", "Una vez al día se cura 1 PG por nivel.", 1),
+                     ("Toque místico", "Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.", 1)],
+ "Dracónido": [("Combate contra dragones", "+1 al ataque contra dragones, +2 a nivel 7 y +3 a nivel 12. Habla la lengua de los dragones.", 1), ("Arma de aliento", "De un solo tipo (elegido al crear al personaje): 1d6 de daño una vez al día; 2d6 a nivel 4 y 3d6 a nivel 8; 2 usos a nivel 2, 3 a nivel 6 y 4 a nivel 12. Área mitad que la de un dragón y completa a nivel 10. Salvación contra conjuros para mitad de daño.", 1),
+               ("Inmunidad cromática", "Inmune a su propio aliento y al de un dragón de su color; sufre la mitad de daño de los conjuros de naturaleza similar.", 1)],
+ "Tiefling": [("Infravisión", "20 metros.", 1), ("Resistencia infernal", "+4 a las salvaciones contra fuego, frío y electricidad.", 1), ("Habilidades de ladrón", "Usa las habilidades de ladrón a un nivel inferior (mínimo 1).", 1), ("Magia innata", "Conoce automáticamente un hechizo de mago por nivel de personaje; no puede aprender otros de ninguna manera.", 1)],
+ "Místico psiónico": [("Puntos de fuerza psiónica", "Reserva de 5 PFP por nivel (5 a nivel 1, 100 a nivel 20), que se recupera con ocho horas de descanso o meditación. Coste: maestría 3 PFP y competencia 1 PFP (metapsiónica 5 y 2). El total de PFP en uso a la vez no puede superar el nivel +3.", 1),
+                      ("Combate psiónico", "Cinco modos de ataque (golpe mental, instigación del subconsciente, látigo del ego, explosión psiónica y ruina psíquica) y cinco de defensa (barrera psíquica, escudo mental, mente en blanco, fortaleza del intelecto y torre de la voluntad férrea).", 1)],
+}
+def extra(g, S, have, SRC, fuente):
+    add, p, A, packs, actors = g["add"], g["p"], g["A"], g["packs"], g["actors"]; tbl = g["_tbl"]
+    # --- rasgos de clase ---
+    for cn, fl in FEATS.items():
+        for n, t, lv in fl:
+            add(S + "rasgos", A, "feature", f"{n} ({cn})", {"description": p(t), "source": f"Clase: {cn}", "level": lv}, seed=f"{S}rasgos:{cn}:{n}")
+    by = {}
+    for d in packs[S + "rasgos"]: by.setdefault(d["system"]["source"], []).append(d)
+    for c in packs[S + "clases"]:
+        c["system"]["features"] = [{"name": re.sub(r"\s*\([^)]*\)\s*$", "", f["name"]), "description": f["system"]["description"], "level": f["system"]["level"]} for f in sorted(by.get("Clase: " + c["name"], []), key=lambda x: (x["system"]["level"], x["name"]))]
+    # --- elfos oscuros de Xorandor, razas del suplemento ALMDE y reglas opcionales ---
+    for n, t in [("Infravisión mejorada", "Ven un mapa de color preciso del calor de cuerpos y objetos, tan bien como un humano a plena luz. Alcance 30 metros. Tardan un asalto en cambiar entre este sistema y la visión normal."),
+                 ("Resistencia mágica", "Resistencia mágica innata según el nivel del personaje: 1: 7 %; 2: 10 %; 3: 17 %; 4: 20 %; 5: 27 %; 6: 37 %; 7: 47 %; 8: 57 %; 9: 67 %; 10: 75 %."),
+                 ("Inmunidad a los venenos naturales", "Inmunes a los venenos de origen natural salvo los mágicos o especialmente virulentos (los de la obra les afectan con normalidad)."),
+                 ("Conjuros diarios", "Pueden lanzar Oscuridad y Fuego feérico una vez al día sin que les afecten el intelecto ni la armadura. Opcional (nobles): Levitar una vez al día."),
+                 ("Lenguaje de signos", "Comunicación silenciosa, incluso en total oscuridad, trazando signos con el calor de las manos."),
+                 ("Idiomas", "Infracomún y devar."),
+                 ("Estilo de magia xorandyr", "Los magos elfos oscuros reducen la resistencia mágica del objetivo de sus hechizos en 25 + su nivel.")]:
+        add(S + "rasgos", A, "feature", f"{n} (Elfo oscuro de Xorandor)", {"description": p(t) + fuente("xor"), "source": "Raza: Elfo oscuro de Xorandor", "level": 1}, seed=f"{S}rasgos:xor:{n}")
+    for r in J("suplemento_almde.json"):
+        t = f"<b>Requisitos:</b> {r['req']}. <b>Armadura:</b> {r['arm']} <b>Armas:</b> {r['armas']} <b>Habilidades:</b> {r['hab']} <b>Idiomas:</b> {r['idi']}. Nivel máximo 36 (suplemento no oficial ALMDE, que separa raza y clase)."
+        add(S + "rasgos", A, "feature", f"Raza: {r['name']} (ALMDE)", {"description": p(t), "source": "Suplemento de reglas ALMDE (no oficial)", "level": 1}, seed=f"{S}rasgos:almde:{r['name']}")
+    misc = J("suplemento_misc.json")
+    for n, t in misc["reglas"]:
+        add(S + "rasgos", A, "feature", n, {"description": p(t) + "<p><em>Fuente: Miscelánea de reglas del Compendio.</em></p>", "source": "Regla opcional", "level": 1}, seed=f"{S}rasgos:misc:{n}")
+    # --- poderes psiónicos ---
+    COST = {"Maestría": 3, "Competencia": 1}
+    for c in J("suplemento_psi.json"):
+        meta = c["disc"] == "Metapsiónica"; cost = c["cost"] or (f"Coste en PFP: {(5 if meta else 3) if c['kind'] == 'Maestría' else (2 if meta else 1)}")
+        txt = f"<p><b>{c['kind']}</b> de {c['disc']}. <b>{cost}.</b> Alcance: {c['range']}. Duración: {c['dur']}. Área: {c['area']}.</p><p>{clean(c['text'])}</p>" + fuente("ps1")
+        add(S + "poderes", A, "spell", c["name"], {"description": txt, "level": 0, "school": f"{c['disc']} ({c['kind']})", "castingTime": cost.replace("Coste en PFP: ", "") + " PFP", "range": c["range"], "duration": c["dur"],
+            "save": "", "type": "psi", "classes": "Místico psiónico", "formula": "", "prepared": 0, "used": 0}, seed=f"{S}poderes:{c['disc']}:{c['name']}")
+    # --- artefactos y objetos especiales ---
+    for a in J("suplemento_artefactos.json"):
+        if not have("objetos-magicos", a["name"]): g["eq"](S + "objetos-magicos", A, a["name"], clean(a["text"]) + " (Artefacto, Compendio de reglas)")
+    for n, t in misc["especiales"]:
+        if not have("objetos-magicos", n): g["eq"](S + "objetos-magicos", A, n, t + " (Miscelánea de reglas)")
+    # --- tablas de la Miscelánea ---
+    for t in misc["tablas"]:
+        tbl(S + "tablas", "aventuras", t["name"], t["formula"], t["desc"] + " (Miscelánea de reglas)", [(a, b, x) for a, b, x in t["rows"]])
+    # --- actores: Fantasma mejorado, dracoliches, personajes de Xorandor ---
+    fm = misc["fantasma"]
+    npc_actor(g, S, have, dict(fm, tesoro=fm["tesoro"]), "comp", fuente)
+    DL = [("blanco", "-3", "2d6+1d10/2d8+1d10/3d6+1d10", "Aliento de frío (20d6), inmune al frío, resistencia a conjuros", "100.000", "28.000", "4 de nivel 1, 3 de nivel 2 y 3 de nivel 3"),
+          ("negro", "-3", "2d6+1d10/2d8+1d10/3d6+1d10", "Aliento de ácido (20d6), inmune al ácido, resistencia a conjuros", "100.000", "28.000", "4 de nivel 1, 4 de nivel 2 y 3 de nivel 3"),
+          ("verde", "-4", "3d4+1d10/1d12+1d10/3d6+1d10", "Aliento de veneno (20d6), inmune al veneno, resistencia a conjuros", "120.000", "30.000", "4 de nivel 1, 4 de nivel 2, 3 de nivel 3 y 3 de nivel 4"),
+          ("azul", "-4", "3d4+1d10/1d12+1d10/3d6+1d10", "Aliento eléctrico (20d8), inmune a la electricidad, resistencia a conjuros", "120.000", "30.000", "4 de nivel 1, 4 de nivel 2, 4 de nivel 3 y 4 de nivel 4"),
+          ("rojo", "-4", "2d8+1d10/2d10+1d10/4d6+1d10", "Aliento de fuego (20d10), inmune al fuego, resistencia a fuego", "130.000", "32.000", "4 de nivel 1, 4 de nivel 2, 4 de nivel 3, 3 de nivel 4 y 3 de nivel 5")]
+    for col, ca, dm, esp, tes, px, sp in DL:
+        a1, a2, a3 = dm.split("/")
+        add_a = g["add_actor"]; hp = 90
+        add_a(S + "bestiario", A, f"Dracoliche {col}", {"hd": {"count": 20, "faces": 8, "bonus": 0}, "hp": {"value": 90, "max": 90}, "ac": {"value": int(ca), "alt": f"{19 - int(ca)}"}, "ba": g["CLS_A"]["Guerrero"]["ba"][19],
+            "attackBonus": 0, "movement": 10, "movementText": "10 a pie / 50 volando / 20 nadando", "saves": dict(zip(g["SK"], g["gsave"](20))), "saveText": "G20", "saveCat": "F", "morale": 12, "treasure": tes, "alignment": "Caótico",
+            "xp": int(px.replace(".", "")), "count": "", "size": "", "intelligence": "", "kind": ""}, [("Garra", a1, ""), ("Garra", a1, ""), ("Cola", a2, ""), ("Mordisco", a3, "")],
+            p(f"{esp}. Conjuros: {sp}."), f"Dracoliche {col}", "<p><em>CA descendente; la ascendente equivalente es 19 − CA. Dragón anciano convertido en liche; inmune a venenos, críticos, sueño y efectos de muerte.</em></p>" + fuente("bs1"))
+    for n in J("suplemento_xor_npcs.json"):
+        npc_actor(g, S, have, n, "xor", fuente, npc=True)
+    xorn = {"name": "Xorn", "ca": "2", "dg": "7", "mov": "7 metros", "atq": "2", "dano": "2d8+1 / 2d8+1", "salv": "G7", "moral": "8", "tesoro": "2.100", "al": "Legal", "px": "850",
+            "text": "Criaturas del plano elemental de la tierra, de cuerpo pétreo con tres piernas, tres brazos y tres ojos, y una boca enorme con la que trituran las gemas de las que se alimentan. Huelen minerales y gemas a miles de metros cúbicos de roca y pueden «nadar» en la roca tres veces al día a su velocidad normal, 150 metros por uso. Afables, odian los enfrentamientos."}
+    npc_actor(g, S, have, xorn, "xor", fuente)
+
+def npc_actor(g, S, have, m, src, fuente, npc=False):
+    name = clean(m["name"])
+    if have("bestiario", name): return
+    p, A = g["p"], g["A"]
+    cnt, faces, bon, hp = parse_dg(m.get("dg", "") or "18")
+    ca = _int(m.get("ca"), 0 if npc else 9); mv = _int(m.get("mov"), 9) or 9
+    sv = clean(m.get("salv", "")); tsl = _int(sv, cnt) or cnt
+    px = _num(m.get("px", "")) or 0
+    text = clean(m.get("text", "")) if not npc else "\n".join(m.get("text", "").split("\n"))
+    if npc:
+        text = m["text"].split("Apendices")[0]
+        text = "".join(f"<p>{clean(l)}</p>" for l in text.split("\n") if clean(l))
+    else: text = p(text)
+    extra = ""
+    if npc and m.get("prestigio"): extra += f"<p><b>Prestigio:</b> {m['prestigio']}</p>"
+    if npc and m.get("rm"): extra += f"<p><b>Resistencia a la magia:</b> {m['rm']}</p>"
+    if not m.get("dg") and npc:       # Garon Gerd: perfil de liche de nivel 20 del manual básico
+        lich = next((d for d in g["actors"]["aventuras-bestiario"] if d["name"] == "Liche"), None)
+        if lich: cnt, faces, bon, hp, ca, mv, px = lich["system"]["hd"]["count"], lich["system"]["hd"]["faces"], lich["system"]["hd"]["bonus"], lich["system"]["hp"]["max"], lich["system"]["ac"]["value"], lich["system"]["movement"], lich["system"]["xp"]
+    ata = attacks(m.get("atq", ""), m.get("dano", "")) if m.get("dano") else [("Ataque", "1d6", "")]
+    if npc and m.get("atq", "").isdigit() and m.get("dano"):
+        ata = [("Ataque", d.strip(), "") for d in re.split(r"\s*/\s*", m["dano"]) if d.strip()]
+        ata = [(n_, re.sub(r"\s*\+\s*Veneno", "", d_), "Veneno" if "Veneno" in d_ else "") for n_, d_, _ in ata]
+    g["add_actor"](S + "bestiario", A, name, {"hd": {"count": cnt, "faces": faces, "bonus": bon}, "hp": {"value": hp, "max": hp}, "ac": {"value": ca, "alt": f"{19 - ca}"}, "ba": g["CLS_A"]["Guerrero"]["ba"][min(max(cnt, 1), 20) - 1],
+        "attackBonus": 0, "movement": mv, "movementText": f"{mv} m", "saves": dict(zip(g["SK"], g["gsave"](min(tsl, 20)))), "saveText": sv or f"G{tsl}", "saveCat": "F", "morale": min(_int(m.get("moral"), 9) or 9, 12),
+        "treasure": clean(m.get("tesoro", "")), "alignment": clean(m.get("al", "")), "xp": px or 1, "count": "", "size": "", "intelligence": "", "kind": ""}, ata, text, name,
+        "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p>" + extra + fuente(src))

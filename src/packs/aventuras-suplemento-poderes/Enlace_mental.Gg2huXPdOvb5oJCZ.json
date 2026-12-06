@@ -1,0 +1,34 @@
+{
+ "_id": "Gg2huXPdOvb5oJCZ",
+ "name": "Enlace mental",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Maestría</b> de Telepatía. <b>Coste en PFP: 3.</b> Alcance: Ilimitado. Duración: Concentración. Área: 1 individuo.</p><p>Permite al místico establecer un vínculo mental con una criatura inteligente (5 de INT o más), habilitándoles para comunicarse sin articular palabra, mentalmente. Esta comunicación es bidireccional, pero al contrario que otros poderes similares, no permite leer la mente de la criatura enlazada, simplemente los mensajes que esta quiera hacer llegar. Esta comunicación funciona independiente de los idiomas que conozcan. La distancia entre ambas criaturas puede afectar a la hora de contactar, introduciendo una posibilidad de fallo, siguiendo la siguiente tabla como referencia: Distancia Posibilidad de fallo A la vista 0% 1 kilómetro 5% menos un 1% por nivel del lanzador 10 kilómetros 10% menos un 2% por nivel del lanzador 100 kilómetros 30% menos un 3% por nivel del lanzador 1.000 kilómetros 50 % menos un 4% por nivel del lanzador 10.000 kilómetros 70% menos un 5% por nivel del lanzador 100.000 kilómetros 90% menos un 6% por nivel del lanzador</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Telepatía (Maestría)",
+  "castingTime": "3 PFP",
+  "range": "Ilimitado",
+  "duration": "Concentración",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!Gg2huXPdOvb5oJCZ"
+}

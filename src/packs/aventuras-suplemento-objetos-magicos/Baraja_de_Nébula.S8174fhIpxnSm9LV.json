@@ -1,0 +1,30 @@
+{
+ "_id": "S8174fhIpxnSm9LV",
+ "name": "Baraja de Nébula",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Esta baraja aparece en una cajita de madera con la siguiente inscripción: “Valor es lo que se necesita para jugar, y templanza lo que se necesita para no jugar”. Una vez que se abre la caja, aparece suspendida en el aire una baraja de naipes y se oye una voz que invita a coger una carta. Cada carta desencadena un acontecimiento cuyas consecuencias sufrirá el aventurero. La mitad de las cartas tienen efectos benéficos, la otra mitad maléfico. Las reglas del juego son muy sencillas: cualquier criatura que se acerque a la baraja puede coger una sola carta, y una vez que la coge sufre las consecuencias de la carta de forma inmediata. Cada vez que se saca una carta, esta vuelve a la baraja una vez surta efecto y el mazo se baraja. Un mismo jugador puede sacar la misma carta dos veces, acumulando sus consecuencias. Hay un total de 22 cartas en la baraja, son las cartas del tarot. Ponemos las consecuencias beneficiosas, pero cada Narrador debe inventar las consecuencias negativas con antelación, de tal modo que los aventureros nunca sepan lo que les puede ocurrir; aunque dichas consecuencias pueden ser el opuesto del efecto beneficioso, es recomendable tener un poco de maldad y colocar algunos efectos inesperados. Efectos benévolos de las cartas: El mago, +2 a Inteligencia; La sacerdotisa, 1d4 deseos; La emperatriz, 100.000 mo; El emperador, un objeto mágico de hasta 50.000 mo; El sacerdote, +2 a Sabiduría; El enamorado, +2 a Carisma; El carro, +2 a Destreza; La justicia, el arma se vuelve mágica +5; El ermitaño, +2 a Constitución; La fortuna, sube un nivel; La fuerza, +2 a Fuerza. Las otras 11 cartas son malignas: el Narrador inventa sus consecuencias. (Artefacto, Compendio de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!S8174fhIpxnSm9LV"
+}

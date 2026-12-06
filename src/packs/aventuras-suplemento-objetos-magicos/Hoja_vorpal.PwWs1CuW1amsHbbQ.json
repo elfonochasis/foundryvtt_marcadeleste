@@ -1,0 +1,30 @@
+{
+ "_id": "PwWs1CuW1amsHbbQ",
+ "name": "Hoja vorpal",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Espada larga o mandoble de hoja inquietante. +3 al ataque y al daño. Decapita con el dado natural: 17-20 contra enemigos de tamaño humano o menor, 19-20 contra mayores que un humano y 20 natural contra gigantescos (dragones, gigantes); la decapitación causa la muerte instantánea. (Miscelánea de reglas)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PwWs1CuW1amsHbbQ"
+}

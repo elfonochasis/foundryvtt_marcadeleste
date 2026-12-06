@@ -1,0 +1,34 @@
+{
+ "_id": "ECrOL8ggzWXMjXMe",
+ "name": "Reducción",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Competencia</b> de Psicometabólica. <b>Coste en PFP: 1.</b> Alcance: 0 (solo el psiónico). Duración: 2 turnos. Área: Personal.</p><p>Permite al psiónico reducir su masa, aunque también implica la pérdida de parte de sus aptitudes físicas y características, especialmente su FUE (los bonificadores para golpear y al daño se pierden). Al reducir su tamaño, podrá escabullirse, esconderse en sitios pequeños y pasar desapercibido más fácilmente. Usaremos la siguiente tabla: Nivel Altura mínima Peso/reducción del daño Índice de movimiento Bonificación a la CA 1-2 -10% 10% Normal 3-4 -20% 20% Normal 5-6 -30% 30% Normal 7-8 -40% 40% 75% -1 9-10 -50% 50% 75% -1 11-12 -60% 60% 50% -2 13-14 -70% 70% 50% -2 15-16 -80% 80% 25% -3 17+ -90% 90% 25% -3 Cualquier posible bonificación para golpear a criaturas más grandes será compensada por la reducción de FUE y la consabida perdida de los bonificadores para golpear.</p><p><em>Fuente: Manual de psiónica (PS1).</em></p>",
+  "level": 0,
+  "school": "Psicometabólica (Competencia)",
+  "castingTime": "1 PFP",
+  "range": "0 (solo el psiónico)",
+  "duration": "2 turnos",
+  "save": "",
+  "type": "psi",
+  "classes": "Místico psiónico",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ECrOL8ggzWXMjXMe"
+}
