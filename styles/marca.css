@@ -374,3 +374,27 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .application.dialog .form-group > select { flex:1 1 100%; width:100%; }
 .marca .ab-score { position:relative; }
 .marca .ab-delta { position:absolute; top:3px; right:3px; font-size:.7rem; line-height:1; padding:1px 4px; border-radius:8px; background:var(--m-accent); color:#fff; font-weight:700; -webkit-text-fill-color:#fff; }
+/* Importador de escenas */
+.marca-scene-import .window-content { gap:.5rem; overflow:auto; }
+.marca-scene-import .scene-pattern { margin:0; padding:.4rem .6rem; border-left:3px solid var(--m-accent, #8a3b1d); background:rgba(0,0,0,.06); }
+.marca-scene-import .scene-pattern code { font-size:1rem; white-space:normal; }
+.marca-scene-import .scene-drop { border:2px dashed currentColor; border-radius:8px; padding:.8rem; text-align:center; cursor:pointer; opacity:.8; }
+.marca-scene-import .scene-drop.over { opacity:1; background:rgba(0,0,0,.08); }
+.marca-scene-import .scene-actions { display:flex; gap:.4rem; flex-wrap:wrap; }
+.marca-scene-import .scene-actions button { flex:1 1 auto; width:auto; height:auto; min-height:28px; line-height:1.2; white-space:normal; }
+.marca-scene-import .scene-table-wrap { max-height:38vh; overflow:auto; }
+.marca-scene-import .scene-table { width:100%; border-collapse:collapse; font-size:.85rem; }
+.marca-scene-import .scene-table th { text-align:left; font-size:.75rem; padding:2px 4px; position:sticky; top:0; background:var(--color-bg, #f0e6d2); }
+.marca-scene-import .scene-table td { padding:2px 3px; vertical-align:middle; }
+.marca-scene-import .scene-table input[type=text] { width:100%; min-width:130px; }
+.marca-scene-import .scene-table input[type=number] { width:62px; text-align:center; }
+.marca-scene-import .scene-table select { height:auto; min-height:26px; }
+.marca-scene-import .scene-table tr.bad input[data-k=cols], .marca-scene-import .scene-table tr.bad input[data-k=filas] { outline:1px solid #b33; }
+.marca-scene-import .scene-table tr.info td { padding:0 4px 6px; font-size:.75rem; }
+.marca-scene-import .scene-table tr.info.empty { display:none; }
+.marca-scene-import .scene-table .w { color:#a05a00; }
+.marca-scene-import .scene-table .dims { opacity:.7; }
+.marca-scene-import .scene-opts { display:grid; grid-template-columns:1fr 1fr; gap:.35rem .8rem; }
+.marca-scene-import .scene-opts label { display:flex; flex-direction:column; gap:2px; font-size:.85rem; white-space:normal; }
+.marca-scene-import .scene-opts label.check { flex-direction:row; align-items:center; gap:.4rem; }
+.marca-scene-import .scene-opts select, .marca-scene-import .scene-opts input[type=text], .marca-scene-import .scene-opts input[type=number] { height:auto; min-height:26px; }

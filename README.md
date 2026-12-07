@@ -110,6 +110,30 @@ El rasgo del clérigo y el del paladín se resuelve con la regla de cada manual:
 
 Consume un uso del rasgo si tiene límite. Se desactiva con el ajuste **Tablas de conjuros y rasgos**.
 
+## Importar escenas desde imágenes
+
+Botón **Importar escenas…** en el directorio de escenas (Director). Elige varias imágenes a la vez (o arrástralas al diálogo, o selecciona una **carpeta del servidor**) y el importador crea cada escena con la imagen de fondo, el tamaño y la cuadrícula ya configurados. El nombre del fichero lleva los datos:
+
+```
+nombre_[c|h]_columnas_filas_[dpi].png
+```
+
+| Parte | Significado |
+|---|---|
+| `nombre` | Nombre de la escena (los `_` adicionales pasan a espacios) |
+| `c` / `h` | Cuadrícula cuadrada o hexagonal. Opcional: si falta, `c` |
+| `columnas`, `filas` | Casillas (o hexágonos) de base y de alto |
+| `dpi` | Píxeles por casilla. Opcional: si falta, el ajuste *Escenas: DPI por defecto* (100) |
+
+Ejemplos: `Cripta del rey_c_30_20_100.jpg`, `Bosque_h_24_18.webp`, `Sala_12_8.png`. Si el nombre termina en números, usa `c` o `h` para separarlo (`Mazmorra_2_c_30_20.png`); sin tipo y con tres números, el último valor menor de 30 no se toma como dpi (`Mazmorra_2_30_20.png` → «Mazmorra 2», 30×20).
+
+Todos los valores se pueden revisar y **editar en una tabla** antes de crear nada, o rellenarse a mano con *Añadir a mano*: nombre, cuadrícula, columnas, filas, dpi y desplazamiento X/Y del fondo. Además:
+- Calcula el tamaño de la escena (cuadrada: columnas × dpi; hexagonal: con el desfase de media fila/columna) y el tipo de cuadrícula de Foundry, con orientación (punta arriba/lado arriba) y paridad de los hexágonos a elegir.
+- Compara la imagen con la cuadrícula: avisa si la proporción está deformada o si el tamaño no coincide, y ofrece usar los dpi que implica la propia imagen.
+- Sube las imágenes locales al mundo (`worlds/<mundo>/escenas`), genera la miniatura y las agrupa en una carpeta de escenas.
+- Si ya existe una escena con ese nombre, la actualiza, la omite o crea otra. Opciones de distancia por casilla (1,5 m por defecto), iluminación global y visión, y abrir la primera escena al terminar. Recuerda tus preferencias.
+- Macro: `game.marca.importScenes()`; sin diálogo, `game.marca.createScene({...})` y `game.marca.parseSceneFile("nombre_c_30_20_100.png")`.
+
 ## Importar personajes del generador
 Botón **Importar aventurero…** en el directorio de actores (Aventuras y Crónicas). **Solo sirve para héroes exportados (JSON) desde [rpgutilities.com](https://rpgutilities.com/)**, y el diálogo lo avisa. Acepta uno o varios ficheros JSON del generador de personajes (formatoVersion 2 y 3) y crea los actores con características base, nivel, PG, rasgos físicos e idiomas, dinero, clase y especie del compendio, equipo (con bonificadores y propiedades mágicas), conjuros preparados, habilidades extendidas y maestrías de arma. Si el JSON trae `id`, volver a importarlo **actualiza** el mismo personaje. Lo que no se encuentra en los compendios se crea con los datos del JSON y se avisa. También disponible como `game.marca.importAventurero(json)`.
 Los objetos, armas, armaduras, conjuros y rasgos que no existen en los compendios se **crean como Items nuevos en el mundo** (carpeta «Importados») con los datos del JSON, y se reutilizan en las siguientes importaciones. Al terminar, el importador muestra un **informe de lo que no se ha podido mapear**: clases o especies sin entrada en el Compendio, conjuros y objetos creados solo a partir del JSON (gemas, tesoros, munición…), maestrías sin tabla, habilidades especiales sin rasgo equivalente y datos del JSON que no se trasladan. Las habilidades especiales del generador se enlazan con los rasgos de la clase (con alias para los nombres distintos), con los rasgos del elfo oscuro de Xorandor para las variantes «de Xorandor», o se crean desde el JSON si traen descripción. Se prueba con una batería de 49 personajes (uno por clase y especie de Aventuras y Crónicas) en `tests/fixtures/bateria`; el Místico (Crónicas) y el Místico (monje) usan la CA por nivel de su clase (el monje con la tabla completa de CA, movimiento, ataques y daño del Compendio; el Dracónido usa los PX del mago y su tabla de conjuros).

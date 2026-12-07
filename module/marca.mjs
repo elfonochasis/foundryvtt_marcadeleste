@@ -16,6 +16,7 @@ import { assignSelected } from "./combat.mjs";
 import * as skills from "./skills.mjs";
 import * as mastery from "./mastery.mjs";
 import * as importer from "./importer.mjs";
+import * as sceneImporter from "./scene-importer.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 import { registrarSoporte } from "./soporte.mjs";
 
@@ -27,6 +28,8 @@ Hooks.once("init", () => {
   CONFIG.MARCA = MARCA;
   game.settings.register(ID, "variant", { name: "MARCA.Settings.variant.name", hint: "MARCA.Settings.variant.hint", scope: "world", config: true, type: String,
     default: "aventuras", requiresReload: true, choices: Object.fromEntries(Object.entries(MARCA.variants).filter(([, v]) => !v.hidden).map(([k, v]) => [k, game.i18n.localize(v.label)])) });
+  game.settings.register(ID, "sceneDefaultDpi", { name: "MARCA.Settings.sceneDefaultDpi.name", hint: "MARCA.Settings.sceneDefaultDpi.hint", scope: "world", config: true, type: Number, default: 100, range: { min: 20, max: 400, step: 5 } });
+  game.settings.register(ID, "sceneImportPrefs", { scope: "client", config: false, type: Object, default: {} });
   game.settings.register(ID, "variantChosen", { scope: "world", config: false, type: Boolean, default: false });
   game.settings.register(ID, "fixedND", { name: "MARCA.Settings.fixedND.name", hint: "MARCA.Settings.fixedND.hint", scope: "world", config: true, type: Boolean, default: false });
 
@@ -59,7 +62,7 @@ Hooks.once("init", () => {
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
   CONFIG.Combat.documentClass = MarcaCombat;
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
-  game.marca = { ...macros, importAventurero: importer.importar, importAventureroDialog: importer.importarDialogo, addMastery: mastery.addMasteryDialog, removeMastery: mastery.removeMastery, rollExtSkill: skills.rollExtSkill, addExtSkill: skills.addExtSkill, removeExtSkill: skills.removeExtSkill, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
+  game.marca = { ...macros, importAventurero: importer.importar, importAventureroDialog: importer.importarDialogo, importScenes: sceneImporter.importarEscenasDialogo, createScene: sceneImporter.crearEscena, parseSceneFile: sceneImporter.parsearArchivo, addMastery: mastery.addMasteryDialog, removeMastery: mastery.removeMastery, rollExtSkill: skills.rollExtSkill, addExtSkill: skills.addExtSkill, removeExtSkill: skills.removeExtSkill, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
   game.marca.help = macros.help;
   registerStatuses();
 
@@ -150,6 +153,15 @@ Hooks.on("renderActorDirectory", (app, html) => {   // importar personajes del g
   const b = document.createElement("button"); b.type = "button"; b.className = "marca-import-btn";
   b.innerHTML = `<i class="fa-solid fa-file-import"></i> ${game.i18n.localize("MARCA.Import.Button")}`;
   b.addEventListener("click", () => importer.importarDialogo());
+  (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
+});
+Hooks.on("renderSceneDirectory", (app, html) => {   // importar escenas desde imágenes
+  if (!game.user.can("SCENE_CREATE")) return;
+  const root = html instanceof HTMLElement ? html : html[0];
+  if (root.querySelector(".marca-scene-btn")) return;
+  const b = document.createElement("button"); b.type = "button"; b.className = "marca-scene-btn";
+  b.innerHTML = `<i class="fa-solid fa-map"></i> ${game.i18n.localize("MARCA.Scene.Button")}`;
+  b.addEventListener("click", () => sceneImporter.importarEscenasDialogo());
   (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
 });
 /* Monstruos: PG aleatorios y numeración de duplicados al colocar tokens sin vincular */
