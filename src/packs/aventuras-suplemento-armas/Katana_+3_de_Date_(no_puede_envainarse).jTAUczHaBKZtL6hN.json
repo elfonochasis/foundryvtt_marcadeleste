@@ -1,0 +1,37 @@
+{
+ "_id": "jTAUczHaBKZtL6hN",
+ "name": "Katana +3 de Date (no puede envainarse)",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Katana mágica +3 que no puede envainarse hasta haber probado sangre. Empuñada por los samuráis endoneses. <em>(Incursión a la tierra del dios azul)</em></p>",
+  "quantity": 1,
+  "weight": 3,
+  "ve": 0,
+  "cost": 0,
+  "damage": "1d10",
+  "bonus": 3,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": false,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Mágica; Cuerpo a cuerpo"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jTAUczHaBKZtL6hN"
+}

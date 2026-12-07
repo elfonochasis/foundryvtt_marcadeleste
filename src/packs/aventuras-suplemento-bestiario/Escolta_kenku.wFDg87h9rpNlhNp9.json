@@ -1,0 +1,107 @@
+{
+ "_id": "wFDg87h9rpNlhNp9",
+ "name": "Escolta kenku",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 5,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 34,
+   "max": 34
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G5",
+  "saveCat": "F",
+  "morale": 6,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: En compañía de cuervos.</em></p><p><b>Ficha del módulo:</b> CA: 4; DG: 5; Mov: 9 metros; Ataque: 1 con arma; BA: +2; Daño: Espada larga 1d8; Salvación: G5; Moral: 6; Tesoro: Ninguno; Alineamiento: Neutral; PX: 200</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "hGhBAof9rLMcATfb",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!wFDg87h9rpNlhNp9.hGhBAof9rLMcATfb"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Escolta kenku",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!wFDg87h9rpNlhNp9"
+}

@@ -1,0 +1,29 @@
+"""Objetos de los módulos El dios del río, Incursión a la tierra del dios azul y En compañía de cuervos (armas y armaduras en sus compendios del Suplemento; el resto en Suplemento: Objetos mágicos)."""
+FUENTE = {"rio": "El dios del río", "azul": "Incursión a la tierra del dios azul", "cuervos": "En compañía de cuervos"}
+def build(g):
+    add, A, p, cons, eq = g["add"], g["A"], g["p"], g["cons"], g["eq"]; P = "aventuras-suplemento-objetos-magicos"
+    def arma(name, desc, dmg, cost, bonus=0, ranged=False, props="", w=1, src=""):
+        add("aventuras-suplemento-armas", A, "weapon", name, {"description": p(f"{desc} <em>({FUENTE[src]})</em>"), "quantity": 1, "weight": w, "ve": 0, "cost": cost, "damage": dmg, "bonus": bonus, "ranged": ranged, "thrown": False, "range": "", "equipped": False, "crit": "", "size": "", "damageType": "", "properties": props})
+    def armadura(name, desc, ca, cost, src):
+        add("aventuras-suplemento-armaduras", A, "armor", name, {"description": p(f"CA {ca} [{19 - ca}]. {desc} <em>({FUENTE[src]})</em>"), "quantity": 1, "weight": 5, "ve": 0, "cost": cost, "acBonus": 9 - ca, "maxDex": 99, "checkPenalty": 0, "equipped": False, "onlyFor": "", "forbidden": "", "slot": "body"})
+    def alta(name, desc, cost, src="azul", ac=0, sv=0): eq(P, A, name, f"{desc} ({FUENTE[src]})", cost=cost, ac=ac, sv=sv)
+    # El dios del río
+    arma("Daga de Elian el Desterrado", "Reliquia antigua. Una vez al día el portador puede volverse invisible hasta que ataque, lance un conjuro o lo ataque alguien que pueda localizarlo. A diferencia del conjuro, no hace invisibles objetos ajenos, solo los que porta (lo que recoge se vuelve invisible; lo que suelta, visible; un objeto que sobresalga más de 3 m se vuelve visible). Si suelta la daga, la invisibilidad se disipa.", "1d4+1", 0, props="Mágica; Reliquia", w=1, src="rio")
+    alta("Escudo ocular", "Artefacto. Escudo de metal plateado con una gema azulada que simula un ojo. Tres veces al día bloquea un ataque mágico dirigido al portador (usando una reacción: absorbe el hechizo por completo). Visión arcana: ventaja al detectar magia oculta o ilusiones. Resistencia a la magia: ventaja en las salvaciones contra conjuros y efectos mágicos. Alineamiento caótico; 350 PX.", 0, "rio", ac=1)
+    alta("El corazón de la mazmorra", "Artefacto oscuro: un orbe de cristal negro azabache con una tenue luz esmeralda, creado por un antiguo culto a deidades oscuras para canalizar magia de otro plano. Colocado en su pedestal anima estatuas y crea ilusiones poderosas; usarlo acarrea graves consecuencias negativas para el portador.", 0, "rio")
+    # Incursión a la tierra del dios azul («Nuevos objetos mágicos»)
+    arma("Katana +3 de Date (no puede envainarse)", "Katana mágica +3 que no puede envainarse hasta haber probado sangre. Empuñada por los samuráis endoneses.", "1d10", 0, bonus=3, props="Mágica; Cuerpo a cuerpo", w=3, src="azul")
+    armadura("Armadura reflex", "Armadura de supermateriales.", 3, 2500, "azul")
+    armadura("Traje espacial con escafandra", "Traje reforzado con escafandra de ultracristal; un traje intacto sella al portador contra gases nocivos y efectos similares.", 3, 3000, "azul")
+    arma("Fusil de asalto", "Arma balística de alta tecnología. Antes de usarla hay que superar una tirada de INT para intuir qué es.", "1d10", 2000, ranged=True, props="Alta tecnología; Distancia", w=4, src="azul")
+    arma("Ametralladora de los elfos", "Instrumento muy pesado que hace daño en cono; se evita con una salvación contra aliento de dragón.", "3d6", 8000, ranged=True, props="Alta tecnología; Distancia; Cono", w=20, src="azul")
+    arma("Rifle láser", "Arma de energía que usa baterías (una completa permite diez disparos; admite 20). Ignora cualquier armadura: dispara siempre como si el objetivo tuviera CA 9.", "2d6", 15000, ranged=True, props="Alta tecnología; Distancia; Ignora armadura", w=4, src="azul")
+    arma("Pistola láser", "Arma de energía que usa baterías (hasta 10; una completa permite diez disparos). Ignora cualquier armadura: dispara siempre como si el objetivo tuviera CA 9.", "1d6", 2000, ranged=True, props="Alta tecnología; Distancia; Ignora armadura", w=1, src="azul")
+    arma("Rayo de la muerte", "Arma de energía que consume una batería completa por disparo y admite hasta veinte cargas. Si impacta, la víctima sufre 1d8 de daño y debe superar una salvación contra muerte o venenos; si falla, muere en el acto.", "1d8", 4500, ranged=True, props="Alta tecnología; Distancia", w=3, src="azul")
+    cons(P, A, "Batería de alta tecnología", f"Cilindro de metal del tamaño de un dedo índice que alimenta los aparatos de la nave. 100 mo para quien sepa lo que son. ({FUENTE['azul']})", cost=100)
+    for n, d, c in [("curación", "igual que Curar heridas graves: cura hasta 2d8+3", 300), ("lentificar veneno", "funciona también con la mutación", 300), ("levitar", "como la poción", 300), ("curar enfermedad", "como la poción", 750), ("sanar", "como la poción", 10000), ("resucitar", "como la poción", 25000)]:
+        cons(P, A, f"Biogel de {n}", f"Gel que se aplica sobre la piel con el mismo efecto que la poción correspondiente ({d}). ({FUENTE['azul']})", cost=c, heals=(n == "curación"), formula="2d8+3" if n == "curación" else "")
+    alta("Botas de levitar", "Botas metálicas que funcionan como el conjuro Levitar. Cada turno de uso hay un 30 % de que necesiten una batería nueva.", 7500)
+    alta("Traductor automático", "Traductor de audio en miniatura (se coloca como un pinganillo): permite comunicarse en cualquier idioma tras unos minutos de oírlo. Cada día hay un 30 % de que se quede sin energía y haya que recargarlo con una batería.", 2500)
+    # En compañía de cuervos
+    alta("Amuleto de protección (Kjindar)", "Amuleto que otorga +1 a todas las tiradas de salvación.", 0, "cuervos", sv=1)

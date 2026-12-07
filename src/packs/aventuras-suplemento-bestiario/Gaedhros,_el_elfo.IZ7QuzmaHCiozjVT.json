@@ -1,0 +1,107 @@
+{
+ "_id": "IZ7QuzmaHCiozjVT",
+ "name": "Gaedhros, el elfo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 20,
+   "max": 20
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 10,
+  "movementText": "10 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G6",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Legal",
+  "xp": 700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: No profanarás el sueño de los muertos.</em></p><p><b>Ficha del módulo:</b> CA: 4 [15] (cota de mallas élfica); DG: 6; PG: 20; Mov: 10 metros; Ataque: 1 espada élfica +1; BA: +5; Daño: 1d8+1; Salvación: Elf6; Moral: 12; Alineamiento: Legal; PX: 700.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "DXr8hy0gdnf9PyYh",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!IZ7QuzmaHCiozjVT.DXr8hy0gdnf9PyYh"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Gaedhros, el elfo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!IZ7QuzmaHCiozjVT"
+}

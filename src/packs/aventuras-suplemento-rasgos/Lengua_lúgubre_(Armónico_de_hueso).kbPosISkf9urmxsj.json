@@ -1,0 +1,25 @@
+{
+ "_id": "kbPosISkf9urmxsj",
+ "name": "Lengua lúgubre (Armónico de hueso)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Lee y entiende las lenguas de los distintos no muertos y de las civilizaciones desaparecidas de las que haya constancia; puede interpelar de forma sencilla a los cadáveres que encuentre.</p>",
+  "source": "Clase: Armónico de hueso",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!kbPosISkf9urmxsj"
+}

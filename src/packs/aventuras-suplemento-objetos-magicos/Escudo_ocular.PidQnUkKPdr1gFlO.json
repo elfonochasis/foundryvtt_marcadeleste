@@ -1,0 +1,31 @@
+{
+ "_id": "PidQnUkKPdr1gFlO",
+ "name": "Escudo ocular",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Artefacto. Escudo de metal plateado con una gema azulada que simula un ojo. Tres veces al día bloquea un ataque mágico dirigido al portador (usando una reacción: absorbe el hechizo por completo). Visión arcana: ventaja al detectar magia oculta o ilusiones. Resistencia a la magia: ventaja en las salvaciones contra conjuros y efectos mágicos. Alineamiento caótico; 350 PX. (El dios del río)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 1,
+  "saveBonus": 0,
+  "abilityMods": []
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PidQnUkKPdr1gFlO"
+}

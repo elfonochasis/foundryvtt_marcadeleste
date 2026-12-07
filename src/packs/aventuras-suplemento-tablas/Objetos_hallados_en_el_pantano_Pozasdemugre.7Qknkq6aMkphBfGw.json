@@ -1,0 +1,463 @@
+{
+ "_id": "7Qknkq6aMkphBfGw",
+ "name": "Objetos hallados en el pantano (Pozasdemugre)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>«Rebusco por la zona o los cuerpos».</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "aUmt9gZwdkBVl4Kk",
+   "type": "text",
+   "name": "5 monedas de oro.",
+   "text": "5 monedas de oro.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.aUmt9gZwdkBVl4Kk"
+  },
+  {
+   "_id": "rWVS5y83PhaWkUIh",
+   "type": "text",
+   "name": "Un tique para el tranvía.",
+   "text": "Un tique para el tranvía.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.rWVS5y83PhaWkUIh"
+  },
+  {
+   "_id": "AYC5pAqeUaDoKSUI",
+   "type": "text",
+   "name": "Una hoja con unos huevos extraños en el anverso.",
+   "text": "Una hoja con unos huevos extraños en el anverso.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.AYC5pAqeUaDoKSUI"
+  },
+  {
+   "_id": "FgSJCt9SRlbnWb9J",
+   "type": "text",
+   "name": "Una lista de la compra.",
+   "text": "Una lista de la compra.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.FgSJCt9SRlbnWb9J"
+  },
+  {
+   "_id": "8GeynUnYc1BvYQ4W",
+   "type": "text",
+   "name": "Un rollo de tela que contiene una pequeña colección de anzuelos.",
+   "text": "Un rollo de tela que contiene una pequeña colección de anzuelos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.8GeynUnYc1BvYQ4W"
+  },
+  {
+   "_id": "tbbbMeuwulQQSd3l",
+   "type": "text",
+   "name": "Una flor seca conservada entre dos pequeñas planchas de cristal.",
+   "text": "Una flor seca conservada entre dos pequeñas planchas de cristal.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.tbbbMeuwulQQSd3l"
+  },
+  {
+   "_id": "HfdnogkJYhfKGNJS",
+   "type": "text",
+   "name": "Una botella de cristal con agua del pantano.",
+   "text": "Una botella de cristal con agua del pantano.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.HfdnogkJYhfKGNJS"
+  },
+  {
+   "_id": "JgxwgLLrkeJccxMb",
+   "type": "text",
+   "name": "Un saquito bien lleno de botones.",
+   "text": "Un saquito bien lleno de botones.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.JgxwgLLrkeJccxMb"
+  },
+  {
+   "_id": "GKo31RpxCnzbg1zr",
+   "type": "text",
+   "name": "Una pluma de escribir de gran artesanía.",
+   "text": "Una pluma de escribir de gran artesanía.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.GKo31RpxCnzbg1zr"
+  },
+  {
+   "_id": "40cT8Hbs4EBn6ExJ",
+   "type": "text",
+   "name": "10 monedas de oro.",
+   "text": "10 monedas de oro.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.40cT8Hbs4EBn6ExJ"
+  },
+  {
+   "_id": "pDwM8wUSgJjeapFB",
+   "type": "text",
+   "name": "Dos pociones (1-2: Resistencia al ácido, 3-4: Curación [1d4], 5-6: Invisibilidad).",
+   "text": "Dos pociones (1-2: Resistencia al ácido, 3-4: Curación [1d4], 5-6: Invisibilidad).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.pDwM8wUSgJjeapFB"
+  },
+  {
+   "_id": "4e3C5VDErOb9sKvG",
+   "type": "text",
+   "name": "Un hacha de leña con el cabezal suelto.",
+   "text": "Un hacha de leña con el cabezal suelto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.4e3C5VDErOb9sKvG"
+  },
+  {
+   "_id": "eFmcENKwc5gk1RiE",
+   "type": "text",
+   "name": "Un pañuelo de vestir que está un poco sucio, pero que se puede lavar.",
+   "text": "Un pañuelo de vestir que está un poco sucio, pero que se puede lavar.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    13,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.eFmcENKwc5gk1RiE"
+  },
+  {
+   "_id": "AVV4DZQhWNSgVA8Q",
+   "type": "text",
+   "name": "Un tarro con un puñado de cascarones de insecto.",
+   "text": "Un tarro con un puñado de cascarones de insecto.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    14,
+    14
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.AVV4DZQhWNSgVA8Q"
+  },
+  {
+   "_id": "6eIxkPxKISrjKRx0",
+   "type": "text",
+   "name": "Una pieza de cubertería de plata.",
+   "text": "Una pieza de cubertería de plata.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    15,
+    15
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.6eIxkPxKISrjKRx0"
+  },
+  {
+   "_id": "ZbA4sXG4220cUiyv",
+   "type": "text",
+   "name": "Un par de sandalias para andar por el barro.",
+   "text": "Un par de sandalias para andar por el barro.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    16,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.ZbA4sXG4220cUiyv"
+  },
+  {
+   "_id": "YgPjfLnFbBR5IkDD",
+   "type": "text",
+   "name": "Un pequeño vial con sangre (si se consume, la persona contraerá vampirismo y entrará en contacto con su sire al instante).",
+   "text": "Un pequeño vial con sangre (si se consume, la persona contraerá vampirismo y entrará en contacto con su sire al instante).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.YgPjfLnFbBR5IkDD"
+  },
+  {
+   "_id": "Z5X06J81FRA8JyjN",
+   "type": "text",
+   "name": "Un arma de la conveniencia de quien la encuentre. Está oxidada y no tardará en romperse, pero hasta entonces provoca +1d4 de daño.",
+   "text": "Un arma de la conveniencia de quien la encuentre. Está oxidada y no tardará en romperse, pero hasta entonces provoca +1d4 de daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.Z5X06J81FRA8JyjN"
+  },
+  {
+   "_id": "dHY84laedvhRsIng",
+   "type": "text",
+   "name": "Un pergamino con un hechizo de mago de un solo uso.",
+   "text": "Un pergamino con un hechizo de mago de un solo uso.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.dHY84laedvhRsIng"
+  },
+  {
+   "_id": "rqEBGg7tzSDGd5iB",
+   "type": "text",
+   "name": "Tira dos veces e ignora este resultado.",
+   "text": "Tira dos veces e ignora este resultado.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7Qknkq6aMkphBfGw.rqEBGg7tzSDGd5iB"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!7Qknkq6aMkphBfGw"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "pQvVD1nrCVGHFfzJ",
+ "name": "Ogro mutado",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 4,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 24,
+   "max": 24
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "Ninguno",
+  "alignment": "Ca",
+  "xp": 125,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: Incursión a la tierra del dios azul.</em></p><p><b>Ficha del módulo:</b> CA: 5; DG: 4+1; Mov: 9 metros; Ataque: 1 garrote; BA: +0; Daño: arma +2; Salvación: G4; Moral: 12; Tesoro: Ninguno; Alineamiento: Caótico; PX: 125</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "R3bV7f4CnCKIcVks",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!pQvVD1nrCVGHFfzJ.R3bV7f4CnCKIcVks"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ogro mutado",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!pQvVD1nrCVGHFfzJ"
+}

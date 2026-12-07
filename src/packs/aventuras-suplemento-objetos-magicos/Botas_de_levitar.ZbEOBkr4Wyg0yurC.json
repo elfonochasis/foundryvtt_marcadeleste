@@ -1,0 +1,31 @@
+{
+ "_id": "ZbEOBkr4Wyg0yurC",
+ "name": "Botas de levitar",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Botas metálicas que funcionan como el conjuro Levitar. Cada turno de uso hay un 30 % de que necesiten una batería nueva. (Incursión a la tierra del dios azul)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 7500,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0,
+  "abilityMods": []
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!ZbEOBkr4Wyg0yurC"
+}

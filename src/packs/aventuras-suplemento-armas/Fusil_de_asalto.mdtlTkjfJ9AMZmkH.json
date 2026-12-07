@@ -1,0 +1,37 @@
+{
+ "_id": "mdtlTkjfJ9AMZmkH",
+ "name": "Fusil de asalto",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Arma balística de alta tecnología. Antes de usarla hay que superar una tirada de INT para intuir qué es. <em>(Incursión a la tierra del dios azul)</em></p>",
+  "quantity": 1,
+  "weight": 4,
+  "ve": 0,
+  "cost": 2000,
+  "damage": "1d10",
+  "bonus": 0,
+  "ranged": true,
+  "thrown": false,
+  "range": "",
+  "equipped": false,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Alta tecnología; Distancia"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!mdtlTkjfJ9AMZmkH"
+}

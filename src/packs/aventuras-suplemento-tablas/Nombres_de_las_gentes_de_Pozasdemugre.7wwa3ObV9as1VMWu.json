@@ -1,0 +1,243 @@
+{
+ "_id": "7wwa3ObV9as1VMWu",
+ "name": "Nombres de las gentes de Pozasdemugre",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Nombres para las gentes de Pozasdemugre y las Gentes del Musgo.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "SJdW3Xq2GCPIOV3V",
+   "type": "text",
+   "name": "Clima",
+   "text": "Clima",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.SJdW3Xq2GCPIOV3V"
+  },
+  {
+   "_id": "YI8SLA66r7XdQ9n1",
+   "type": "text",
+   "name": "Rotulina",
+   "text": "Rotulina",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.YI8SLA66r7XdQ9n1"
+  },
+  {
+   "_id": "lLGkxlz9zsYT6aF7",
+   "type": "text",
+   "name": "Rodaja",
+   "text": "Rodaja",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.lLGkxlz9zsYT6aF7"
+  },
+  {
+   "_id": "iylb6dkQ6eEgMWb3",
+   "type": "text",
+   "name": "Cuento",
+   "text": "Cuento",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.iylb6dkQ6eEgMWb3"
+  },
+  {
+   "_id": "xRV4X0NaisUXZgHr",
+   "type": "text",
+   "name": "Tiko",
+   "text": "Tiko",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.xRV4X0NaisUXZgHr"
+  },
+  {
+   "_id": "hLHwBHghK8zxAzdI",
+   "type": "text",
+   "name": "Leko",
+   "text": "Leko",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.hLHwBHghK8zxAzdI"
+  },
+  {
+   "_id": "91GHKwVjnnfIRvVv",
+   "type": "text",
+   "name": "Occipitán",
+   "text": "Occipitán",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    7,
+    7
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.91GHKwVjnnfIRvVv"
+  },
+  {
+   "_id": "g8Jak1t5rNmsdVhR",
+   "type": "text",
+   "name": "Yunque",
+   "text": "Yunque",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    8,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.g8Jak1t5rNmsdVhR"
+  },
+  {
+   "_id": "qaVgUDHP6WvYADne",
+   "type": "text",
+   "name": "Dako",
+   "text": "Dako",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.qaVgUDHP6WvYADne"
+  },
+  {
+   "_id": "RnHrWzByfVaumkA2",
+   "type": "text",
+   "name": "Lechuga",
+   "text": "Lechuga",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!7wwa3ObV9as1VMWu.RnHrWzByfVaumkA2"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!7wwa3ObV9as1VMWu"
+}

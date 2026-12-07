@@ -1,0 +1,34 @@
+{
+ "_id": "5uOQ1ddRJXZ3Cict",
+ "name": "Biogel de sanar",
+ "type": "consumable",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Gel que se aplica sobre la piel con el mismo efecto que la poción correspondiente (como la poción). (Incursión a la tierra del dios azul)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 10000,
+  "formula": "",
+  "heals": false,
+  "charges": {
+   "enabled": false,
+   "value": 0,
+   "max": 0
+  }
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5uOQ1ddRJXZ3Cict"
+}

@@ -1,0 +1,37 @@
+{
+ "_id": "iCufO9delgC7TJD7",
+ "name": "Daga de Elian el Desterrado",
+ "type": "weapon",
+ "img": "systems/marca-del-este/icons/gi/weapon/plain-dagger.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Reliquia antigua. Una vez al día el portador puede volverse invisible hasta que ataque, lance un conjuro o lo ataque alguien que pueda localizarlo. A diferencia del conjuro, no hace invisibles objetos ajenos, solo los que porta (lo que recoge se vuelve invisible; lo que suelta, visible; un objeto que sobresalga más de 3 m se vuelve visible). Si suelta la daga, la invisibilidad se disipa. <em>(El dios del río)</em></p>",
+  "quantity": 1,
+  "weight": 1,
+  "ve": 0,
+  "cost": 0,
+  "damage": "1d4+1",
+  "bonus": 0,
+  "ranged": false,
+  "thrown": false,
+  "range": "",
+  "equipped": false,
+  "crit": "",
+  "size": "",
+  "damageType": "",
+  "properties": "Mágica; Reliquia"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!iCufO9delgC7TJD7"
+}

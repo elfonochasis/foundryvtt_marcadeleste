@@ -1,0 +1,25 @@
+{
+ "_id": "5AgTMqTQHOBtYear",
+ "name": "Asustar persona o monstruo (Armónico de hueso)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Una vez al día inspira temor en otra persona o monstruo, que decide no acercarse a él mientras dure el efecto (no cambia su conducta hacia el resto del grupo). Dos veces al día a nivel 3, cuatro a nivel 6 y seis a nivel 9.</p>",
+  "source": "Clase: Armónico de hueso",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!5AgTMqTQHOBtYear"
+}

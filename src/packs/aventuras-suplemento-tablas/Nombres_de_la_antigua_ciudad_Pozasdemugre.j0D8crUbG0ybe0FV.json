@@ -1,0 +1,133 @@
+{
+ "_id": "j0D8crUbG0ybe0FV",
+ "name": "Nombres de la antigua ciudad (Pozasdemugre)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Nombres femeninos / masculinos para los habitantes de la antigua ciudad.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "RI1zJOtOd45v3BiF",
+   "type": "text",
+   "name": "Zelislava Morozoff / Bohumer Antokolskiy",
+   "text": "Zelislava Morozoff / Bohumer Antokolskiy",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!j0D8crUbG0ybe0FV.RI1zJOtOd45v3BiF"
+  },
+  {
+   "_id": "JN4W49L8u2UYdx6f",
+   "type": "text",
+   "name": "Elka Kraykowski / Zrinoslav Bondar",
+   "text": "Elka Kraykowski / Zrinoslav Bondar",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!j0D8crUbG0ybe0FV.JN4W49L8u2UYdx6f"
+  },
+  {
+   "_id": "bg2OIWgvnvCiglll",
+   "type": "text",
+   "name": "Grozdana Kondratienko / Lyuben Podolan",
+   "text": "Grozdana Kondratienko / Lyuben Podolan",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!j0D8crUbG0ybe0FV.bg2OIWgvnvCiglll"
+  },
+  {
+   "_id": "SeDADK5rYvvPhzvq",
+   "type": "text",
+   "name": "Mirna Czjzek / Cescimer Maslovaric",
+   "text": "Mirna Czjzek / Cescimer Maslovaric",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!j0D8crUbG0ybe0FV.SeDADK5rYvvPhzvq"
+  },
+  {
+   "_id": "de1RDtjrfAY21UXx",
+   "type": "text",
+   "name": "Ljupka Stamenkovikj / Jaroslaw Markovic",
+   "text": "Ljupka Stamenkovikj / Jaroslaw Markovic",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 2,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!j0D8crUbG0ybe0FV.de1RDtjrfAY21UXx"
+  }
+ ],
+ "formula": "1d10",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!j0D8crUbG0ybe0FV"
+}

@@ -1,0 +1,391 @@
+{
+ "_id": "XfYAhMbVKvx0OHvi",
+ "name": "Armónico de hueso",
+ "type": "class",
+ "img": "systems/marca-del-este/icons/gi/class/crossed-swords.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Requisito:</b> CAR 9. <b>Dado de golpe:</b> 1d6. Sube de nivel y tira las salvaciones como un mago; ataca como un ladrón y tiene sus restricciones de armadura y equipo. Artista típico del pueblo de Pozasdemugre: junta lo lúgubre y lo bello del pantano en una armonía de ritmo hipnótico y relajante, cuyas melodías trascienden lo mortal y deleitan a quienes, incluso muertos, moran a su alrededor. Una suerte de bardo que no encandila a los vivos.</p><p>Al crearlo, el personaje se ha expuesto a las influencias del pantano: tira 1d6 en la tabla «Mutaciones del pantano».</p><p><em>Fuente: Agitando pozas de mugre (anexos).</em></p>",
+  "hitDie": 6,
+  "primaryAbility": "car",
+  "requirements": {
+   "fue": 0,
+   "des": 0,
+   "con": 0,
+   "int": 0,
+   "sab": 0,
+   "car": 9
+  },
+  "casting": "",
+  "armorText": "Como el ladrón",
+  "weaponText": "Como el ladrón",
+  "alignmentText": "",
+  "xpIncrement": 0,
+  "maxLevel": 0,
+  "hpFixedFrom": 0,
+  "hpFixed": 0,
+  "progression": [
+   {
+    "level": 1,
+    "xp": 0,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 2,
+    "xp": 2500,
+    "ba": 0,
+    "thac0": 19,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 3,
+    "xp": 5000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 4,
+    "xp": 10000,
+    "ba": 1,
+    "thac0": 18,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 5,
+    "xp": 20000,
+    "ba": 2,
+    "thac0": 17,
+    "saves": [
+     13,
+     13,
+     13,
+     16,
+     14
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 6,
+    "xp": 40000,
+    "ba": 2,
+    "thac0": 17,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 7,
+    "xp": 80000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 8,
+    "xp": 160000,
+    "ba": 3,
+    "thac0": 16,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 9,
+    "xp": 300000,
+    "ba": 4,
+    "thac0": 15,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 10,
+    "xp": 450000,
+    "ba": 4,
+    "thac0": 15,
+    "saves": [
+     11,
+     11,
+     11,
+     14,
+     12
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 11,
+    "xp": 600000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 12,
+    "xp": 750000,
+    "ba": 5,
+    "thac0": 14,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 13,
+    "xp": 900000,
+    "ba": 6,
+    "thac0": 13,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 14,
+    "xp": 1100000,
+    "ba": 6,
+    "thac0": 13,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 15,
+    "xp": 1200000,
+    "ba": 7,
+    "thac0": 12,
+    "saves": [
+     9,
+     9,
+     9,
+     12,
+     8
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 16,
+    "xp": 1350000,
+    "ba": 7,
+    "thac0": 12,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 17,
+    "xp": 1500000,
+    "ba": 8,
+    "thac0": 11,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 18,
+    "xp": 1650000,
+    "ba": 8,
+    "thac0": 11,
+    "saves": [
+     7,
+     5,
+     6,
+     8,
+     6
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 19,
+    "xp": 1800000,
+    "ba": 9,
+    "thac0": 10,
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   },
+   {
+    "level": 20,
+    "xp": 1950000,
+    "ba": 9,
+    "thac0": 10,
+    "saves": [
+     6,
+     4,
+     5,
+     7,
+     4
+    ],
+    "slots": [],
+    "cantrips": 0,
+    "features": ""
+   }
+  ],
+  "secondary": false,
+  "features": [
+   {
+    "name": "Armonía de lo lúgubre",
+    "description": "<p>Puede hacer destacar la belleza de cualquier cosa en cualquier situación, por horrible que sea el sujeto de sus armonías.</p>",
+    "level": 1
+   },
+   {
+    "name": "Susurros de la muerte",
+    "description": "<p>Mediante una tirada de SAB o INT con la dificultad que imponga el Narrador, conoce las desgracias más recientes o importantes de la zona (y sus causas, si el Narrador lo considera).</p>",
+    "level": 1
+   },
+   {
+    "name": "Asustar persona o monstruo",
+    "description": "<p>Una vez al día inspira temor en otra persona o monstruo, que decide no acercarse a él mientras dure el efecto (no cambia su conducta hacia el resto del grupo). Dos veces al día a nivel 3, cuatro a nivel 6 y seis a nivel 9.</p>",
+    "level": 1
+   },
+   {
+    "name": "Lengua lúgubre",
+    "description": "<p>Lee y entiende las lenguas de los distintos no muertos y de las civilizaciones desaparecidas de las que haya constancia; puede interpelar de forma sencilla a los cadáveres que encuentre.</p>",
+    "level": 1
+   },
+   {
+    "name": "Usar pergaminos de magia",
+    "description": "<p>Puede usar pergaminos de las distintas escuelas de magia con una tirada de 1d20 sin modificador y con una dificultad impuesta por el Narrador. Un fallo hace polvo el pergamino e interrumpe el descanso de los cadáveres y no muertos de la zona.</p>",
+    "level": 1
+   }
+  ]
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XfYAhMbVKvx0OHvi"
+}

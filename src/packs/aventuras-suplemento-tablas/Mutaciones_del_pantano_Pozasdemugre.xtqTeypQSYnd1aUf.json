@@ -1,0 +1,155 @@
+{
+ "_id": "xtqTeypQSYnd1aUf",
+ "name": "Mutaciones del pantano (Pozasdemugre)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Mutación del Armónico de hueso por la influencia del pantano.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "461jkuiS2QNGsivH",
+   "type": "text",
+   "name": "Tienes un tercer brazo.",
+   "text": "Tienes un tercer brazo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xtqTeypQSYnd1aUf.461jkuiS2QNGsivH"
+  },
+  {
+   "_id": "D3deNBe2tBssuWKw",
+   "type": "text",
+   "name": "Tienes antenas receptoras y ojos compuestos.",
+   "text": "Tienes antenas receptoras y ojos compuestos.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xtqTeypQSYnd1aUf.D3deNBe2tBssuWKw"
+  },
+  {
+   "_id": "HxBnJAT9exEYChHY",
+   "type": "text",
+   "name": "Tienes las costillas articuladas y las puedes mover a voluntad.",
+   "text": "Tienes las costillas articuladas y las puedes mover a voluntad.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xtqTeypQSYnd1aUf.HxBnJAT9exEYChHY"
+  },
+  {
+   "_id": "7mFzx8DnE32eQT8G",
+   "type": "text",
+   "name": "Tus articulaciones rotan por completo.",
+   "text": "Tus articulaciones rotan por completo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xtqTeypQSYnd1aUf.7mFzx8DnE32eQT8G"
+  },
+  {
+   "_id": "CB29FqQDiGkhXUjG",
+   "type": "text",
+   "name": "Dentro de tu boca hay tres lenguas retráctiles y prensiles.",
+   "text": "Dentro de tu boca hay tres lenguas retráctiles y prensiles.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xtqTeypQSYnd1aUf.CB29FqQDiGkhXUjG"
+  },
+  {
+   "_id": "bp3905Dz6MmNPhCe",
+   "type": "text",
+   "name": "Tienes otra cara en la mejilla (puedes conversar con ella o cantar a dos voces).",
+   "text": "Tienes otra cara en la mejilla (puedes conversar con ella o cantar a dos voces).",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!xtqTeypQSYnd1aUf.bp3905Dz6MmNPhCe"
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!xtqTeypQSYnd1aUf"
+}

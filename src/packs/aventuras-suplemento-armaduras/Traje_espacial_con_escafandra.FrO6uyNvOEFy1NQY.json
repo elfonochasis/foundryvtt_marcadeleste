@@ -1,0 +1,34 @@
+{
+ "_id": "FrO6uyNvOEFy1NQY",
+ "name": "Traje espacial con escafandra",
+ "type": "armor",
+ "img": "systems/marca-del-este/icons/gi/armor/chest-armor.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>CA 3 [16]. Traje reforzado con escafandra de ultracristal; un traje intacto sella al portador contra gases nocivos y efectos similares. <em>(Incursión a la tierra del dios azul)</em></p>",
+  "quantity": 1,
+  "weight": 5,
+  "ve": 0,
+  "cost": 3000,
+  "acBonus": 6,
+  "maxDex": 99,
+  "checkPenalty": 0,
+  "equipped": false,
+  "onlyFor": "",
+  "forbidden": "",
+  "slot": "body"
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!FrO6uyNvOEFy1NQY"
+}

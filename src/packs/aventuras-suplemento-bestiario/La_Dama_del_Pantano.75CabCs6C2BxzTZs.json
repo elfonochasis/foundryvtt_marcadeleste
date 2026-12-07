@@ -1,0 +1,107 @@
+{
+ "_id": "75CabCs6C2BxzTZs",
+ "name": "La Dama del Pantano",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 14,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 63,
+   "max": 63
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 11,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G15",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Neutral",
+  "xp": 1900,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: Agitando pozas de mugre.</em></p><p><em>El módulo no indica los PX: se han estimado según los dados de golpe.</em></p><p><b>Ficha del módulo:</b> CA: 0 [20]; DG: 14; PG: 63; Mov: 9 metros; Ataque: 1 farola; BA: +11; Daño: 1d10+3 mágico; Salvación: G15; Moral: 12; Alineamiento: Neutral</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "pccL22mT33cCy8tm",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10+3",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!75CabCs6C2BxzTZs.pccL22mT33cCy8tm"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "La Dama del Pantano",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!75CabCs6C2BxzTZs"
+}

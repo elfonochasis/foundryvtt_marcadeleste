@@ -370,3 +370,17 @@ test("suplemento: tablas de críticos y pifias, Viajero de las estrellas y diari
   const titulos = j.pages.map(x => x.name);
   for (const n of ["Armas de asedio", "Cosmología de la Marca"]) assert.ok(titulos.includes(n), n);
 });
+
+test("suplemento: segunda pasada de módulos (criaturas, objetos, Armónico de hueso y tablas)", { skip: !has }, () => {
+  const b = load("aventuras-suplemento-bestiario");
+  for (const n of ["Balor", "Ellén trechend", "Mefisto, director del Circo de los Magníficos", "Alienígena toro", "Chimizu", "La Dama del Pantano", "Estatua de ojo tirano", "Hongoñeco"]) assert.ok(b.find(d => d.name === n), n);
+  assert.ok(b.filter(d => d.system.xp > 0).length === b.length, "todas con PX");
+  const noms = b.map(d => d.name); assert.equal(new Set(noms).size, noms.length, "sin nombres repetidos");
+  const c = load("aventuras-suplemento-clases").find(d => d.name === "Armónico de hueso");
+  assert.ok(c && c.system.hitDie === 6 && c.system.progression.length === 20);
+  const t = load("aventuras-suplemento-tablas").find(d => d.name.startsWith("Objetos hallados en el pantano"));
+  assert.equal(t.results.length, 20);
+  const ob = load("aventuras-suplemento-objetos-magicos").map(d => d.name);
+  for (const n of ["Escudo ocular", "Biogel de curación", "Botas de levitar"]) assert.ok(ob.includes(n), n);
+  assert.ok(load("aventuras-suplemento-armas").find(d => d.name === "Rifle láser"));
+});

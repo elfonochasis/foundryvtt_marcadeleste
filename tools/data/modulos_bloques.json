@@ -1,0 +1,764 @@
+[
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "General Calvera convertido en necrario",
+  "stat": "CA: 0 [19]; DG: 8; Mov: 10 metros; Ataque: 2 ataques de martillo; BA: +6; Daño 1d10+4 / 1d10+4; Salvación: G10; Moral: 12; Alineamiento: Caótico; PX: 2.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Necrarios guardaespaldas de Calvera",
+  "stat": "CA: 2 [17]; DG: 6; Mov: 10 metros; Ataque: 1 espada ancha; BA: +4; Daño 1d8+2; Salvación: G5; Moral: 12; Alineamien- to: Caótico; PX: 450."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Abejas gigantes",
+  "stat": "CA: 5 [14]; DG: 2; Mov: 12 metros volando; Ataque: 1 agui- jón; BA: +1; Daño 1d8; Salvación: G1; Moral: 10; Alinea- miento: Neutral; PX: 50."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Barguest",
+  "stat": "CA: 2 [17]; DG: 6+6 normal (12+12 adulto); Mov: 4 metros; Ataque: 2 Garras / 1 Mordisco; BA: +5; Daño: Garra 1D8+1 / Mordisco 1D12; TS: G6; Moral: 9; Alineamiento: Caótico; PX: 300."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Basilisco",
+  "stat": "CA: 4 [15]; DG: 6; Mov: 15 metros; Ataque: 1; BA: +6; Daño: Mordisco 1d10; TS: G5; Moral: 8; Alineamiento: Neutral; PX: 350."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Bulette",
+  "stat": "CA: -2 [21]; DG: 9; Mov: 15 metros; Ataque: 2 Garras / 1 Mordisco; BA: +8; Daño: Garra 2D6 / Mordisco 3D12; TS: G9; Moral: 8; Alineamiento: Neutral; PX: 3.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Ciempiés gigante",
+  "stat": "CA: 6 [13]; DG: 2; Mov: 10 metros (60 metros volando); Ata- que: 1; BA: +1; Daño: 1d8 + Veneno; Salvación: G2; Moral: 7; Alineamiento: Neutral; PX: 15."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Ankheg",
+  "stat": "CA: 5 [14]; DG: 4+2; Mov: 12 metros; Ataque: 2 pinzas / 1 mordedura; BA: +3; Daño 1d10 / 1d10 / 1d8; Salvación: G3; Moral: 7; Alineamiento: Caótico; PX: 800."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Árbol maldito",
+  "stat": "CA: 3 [16]; DG: 6+2; Mov: 1 metros; Ataque: 2 ramas / 1 raíz; BA: +5; Daño 1d10 / 1d10 / 1d8 (más presa); Salvación: G6; Moral: 10; Alineamiento: Caótico; PX: 1.200."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Arpía",
+  "stat": "CA: 7 [12]; DG: 3; Mov: 6 metros (15 metros volando); Ata- que: 2 garras / 1 arma + especial; BA: +2; Daño: 1d4 / 1d4 / 1d6; Salvación: G5; Moral: 7; Alineamiento: Caótico; PX: 50."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Baphomet",
+  "stat": "CA: 4 [15]; DG: 6; Mov: 15 metros; Ataque: 2 Garras / 1 Mordisco; BA: +5; Daño: Garra 2D6 / Mordisco 1D12; TS: G8; Moral: 9; Alineamiento: Caótico; PX: 1.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Cocatriz",
+  "stat": "CA: 6 [13]; DG: 5; Mov: 10 metros; Ataque: 1; BA: +4; Daño: Mordisco 1d4; TS: G3; Moral: 8; Alineamiento: Neutral; PX: 200."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 30,
+  "head": "Devorador",
+  "stat": "CA: -4 [23]; DG: 12; Mov: 25 metros; Ataque: 2 Garras; BA: +8; Daño: Garra 2D6; TS: G9; Moral: 11; Alineamiento: Mal- vado; PX: 5.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Dríada",
+  "stat": "CA: 3 [16]; DG: 7; Mov: 20 metros; Ataque: 2 garras; BA: +5; Daño: 1d6/1d6; Salvación: G6; Moral: 8; Alineamiento: Neutral; PX: 900."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Esqueleto",
+  "stat": "CA: 7 [12]; DG: 1; Mov: 6 metros; Ataque: 1 Arma / 1 Mor- dedura; BA: +1; Daño: Según Arma / 1d4; Salvación: G1; Moral: 12; Alineamiento: Caótico; PX: 10."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Kobold, sacerdote",
+  "stat": "CA: 5 [14]; DG: 2; Mov: 9 metros; Ataque: 1 mordisco o 1 arma; BA: +0; Daño: 1D4; Salvación: G1; Moral: 8; Alinea- miento: Caótico; PX: 50."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Kobold, hechicero",
+  "stat": "CA: 6 [13]; DG: 3; Mov: 9 metros; Ataque: 1 mordisco o 1 arma; BA: +1; Daño: 1D4; Salvación: G1; Moral: 8; Alinea- miento: Caótico; PX: 50."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Elemental de tierra (pequeño)",
+  "stat": "CA: 3 [16]; DG: 3+1; Mov: 15 metros; Ataque: 1 Golpetazo; BA: +2; Daño: Mordisco 2D4; TS: G3; Moral: 10; Alinea- miento: Neutral; PX: 200."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Ettin",
+  "stat": "CA: 3 [16]; DG: 10; Mov: 30 metros; Ataque: 2 Puños o 2 armas o 1 arma a dos manos; BA: +7; Daño: 1d8 o 4d4 o 5d6; Salvación: G8; Moral: 8; Alineamiento: Caótico; PX: 2.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Gigante de piedra",
+  "stat": "CA: 4 [15]; DG: 10+1; Mov: 40 metros; Ataque: 1 arma; BA: +7; Daño: 3d6; Salvación: G9; Moral: 9; Alineamiento: Caó- tico; PX: 900."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Lagarto gigante",
+  "stat": "CA: 5 [14]; DG: 3+1; Mov: 15 metros; Ataque: 1; BA: +1; Daño: Mordisco 1d8; TS: G3; Moral: 8; Alineamiento: Neu- tral; PX: 50."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Lince gigante",
+  "stat": "CA: 0 [19]; DG: 9+1; Mov: 25 metros; Ataque: 2 Garras / 1 Mordisco; BA: 7; Daño: 1d10 / 2D8; Salvación: G8; Moral: 10; Alineamiento: Neutral; PX: 2.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Gigante de piedra zombi",
+  "stat": "CA: 3 [16]; DG: 10+1; Mov: 40 metros; Ataque: 1 arma; BA: +7; Daño: 3d6; Salvación: G9; Moral: 12; Alineamiento: Caó- tico; PX: 1.100."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Mantícora",
+  "stat": "CA: 4 [15]; DG: 6+1; Mov: 40 metros (60 metros volando); Ataque: 2 garras / 1 mordisco o 6 púas; BA: +5; Daño: 1d4 / 1d4 / 2d4 o 1d6 cada púa; Salvación: G6; Moral: 9; Alinea- miento: Caótico; PX: 650."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Grifo",
+  "stat": "CA: 5 [14]; DG: 7; Movimiento: 25 metros (30 metros vo- lando); Ataque: 2 garras / 1 mordisco; BA: +6; Daño: 1d4 / 1d4 / 2d8; TS: G2; Moral: 8; Alineamiento: Neutral; PX: 450."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Gusano invernal",
+  "stat": "CA: 2 [17]; DG: 14; Mov: 20 metros; Ataque: 1 Mordisco; BA: +8; Daño: Mordisco 2D8+2; TS: G8; Moral: 8; Alinea- miento: Caótico; PX: 1500."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Hidra",
+  "stat": "CA: 2 [17]; DG: 7; Mov: 9 metros; Ataque: 2 garras / 1 mor- dedura; BA: +6; Daño: 2d4+1 / 2d4+1 / 2d10; Salvación: G7; Moral: 8; Alineamiento: Caótico; PX: 1.250."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Hongo violeta",
+  "stat": "CA: 7 [12]; DG: 2; Mov: 0 metros; Ataque: 1 proyección de esporas (hasta a 10 m); BA: +1; Daño: 1D4; Salvación: G3; Moral: 12; Alineamiento: Caótico; PX: 150."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Necrófago",
+  "stat": "CA: 6 [13]; DG: 2; Mov: 9 metros; Ataque: 2 garras / 1 mor- dedura; BA: +1; Daño: 1d4 / 1d4 / 1d4 + Especial; Salva- ción: G2; Moral: 9; Alineamiento: Caótico; PX: 2.542."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 31,
+  "head": "Pegaso",
+  "stat": "CA: 5 [14]; DG: 3; Mov: 20 metros (25 m volando); Ataque: 1 Mordisco / 1 Coz; Daño: 1D6 / 1D8; BA: +2; Salvación: G3; Moral: 8; Alineamiento: Bueno; PX: 150."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Ranas enormes",
+  "stat": "CA: 8 [11]; DG: 3; Mov: 9 metros (salto 15 metros); Ataque: Golpetazo/escupitajo venenoso; BA: +2; Daño: 1d6/1d10 + veneno (1d6 de daños adicional); Salvación: G3; Alineamien- to: Neutral; PX: 500."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Rakar Copasangre",
+  "stat": "CA: 2 [17]; DG: 5; Mov: 15 metros; Ataque: 1 Espada; BA: +4; Daño: 1D8+3; Salvación: G5; Moral: 10; Alineamiento: Neutral; PX: 2.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Remorhaz",
+  "stat": "CA: -2 [21]; DG: 10+1; Mov: 25 metros; Ataque: 1 Mordisco / 4 patas; BA: +8; Daño: Mordisco 2D6/ pata 1D10; TS: G9; Moral: 9; Alineamiento: Caótico; PX: 3.500."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Serpiente cornuda",
+  "stat": "CA: 0 [19]; DG: 9; Mov: 20 metros; Ataque: 1 Mordisco / 1 cornada; BA: +7; Daño: Mordisco 2D4/ cornada 1D10; TS: G8; Moral: 10; Alineamiento: Neutral; PX: 2.600."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Sindazar Fizvintilis",
+  "stat": "CA: -2 [21]; DG: 10+2; Mov: 9 metros (24 metros volando); Ataque: 2 garras / 1 mordisco / 1 coletazo / ataque de alien- to; BA: +8; Daño: 1d6 / 1d6 / 1d10 / 2D6 / cono de frío 8d6; TS: G10; Moral: 11; Alineamiento: Caótico; PX: 8.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Troll",
+  "stat": "CA: 4 [13]; DG: 6+3; Mov: 36 metros; Ataque: 2 garras / 1 mordisco; BA: +5; Daño: 1d6 / 1d6 / 1d10; Salvación: G6; Moral: 8; Alineamiento: Caótico; PX: 650."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Varaia Ojoañil",
+  "stat": "CA: 6 [13]; DG: 7; Mov: 15 metros; Ataque: 1 daga; BA: +6; Daño: 1D4; Salvación: M10; Moral: 10; Alineamiento: Neu- tral; PX: 2.000."
+ },
+ {
+  "mod": "La Taiga maldita",
+  "page": 32,
+  "head": "Vid asesina",
+  "stat": "CA: 8 [11]; DG: 3; Mov: 0 metros; Ataque: 3 tentáculos; BA: +1; Daño: 1d6; Salvación: G9; Moral: 12; Alineamiento: Caó- tico; PX: 250."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 7,
+  "head": "",
+  "stat": "CA: 4 [15]; DG: 5 (22 PG); ATQ: 1 espada larga (1d8); BA: +3; MV: 6; TS: G5; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 300."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 8,
+  "head": "",
+  "stat": "CA: 7 [12]; DG: 4 (18 PG); ATQ: 1 x martillo de guerra(1d6) o 1 x flechas de fuego de dragón (2d6); BA: +1; MV: 6; TS: I3; ML: 8; Tesoro: Ninguno; AL: Caótico; PX: 300."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 8,
+  "head": "GOR NAL’DUN (Asesino de nivel 6)",
+  "stat": "CA: 7 [12]; DG: 6 (20 PG); ATQ: 1 x espada larga mágica (1d8+1); BA: +2; MV: 6; TS: A6; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 350."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 8,
+  "head": "",
+  "stat": "CA: 4 [15]; DG: 3 (18 PG); ATQ: 2 x golpe (1d6); BA: +2; MV: 6; TS: G3; ML: 8; Tesoro: Ninguno; AL: Legal; PX: 120."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 9,
+  "head": "",
+  "stat": "CA: 7 [12]; DG: 3 (18 PG); ATQ: 1 x arco corto (1d6); BA: +1; MV: 8; TS: G3; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 60."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 9,
+  "head": "",
+  "stat": "CA: 7 [12]; DG: 6 (26 PG); ATQ: 1 x bastón (1d6); BA: +2; MV: 8; TS: G3; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 300."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 9,
+  "head": "",
+  "stat": "CA: 3 [16]; DG: 3 (18 PG); ATQ: 1 x mandoble (1d10); BA: +2; MV: 6; TS: G3; ML: 8; Tesoro: Ninguno; AL: Caótico; PX: 175."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 10,
+  "head": "",
+  "stat": "CA: 5 [14]; DG: 5 (28 PG); ATQ: 1 x hacha de batalla (1d10); BA: +3; MV: 8; TS: E6; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 300."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 10,
+  "head": "",
+  "stat": "CA: 7 [12]; DG: 5 (14 PG); ATQ: 1 x arco corto (1d6) o 1 x espada larga (1d8); BA: +1; MV: 8; TS: L3; ML: 8; Tesoro: Ninguno; AL: Caótico; PX: 250."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 50,
+  "head": "Acarreador enano",
+  "stat": "CA: 4 [15]; DG: 6 (36 PG); ATQ: 1 x martillo (1d6) + 1 x pico (1d6); BA: +5, MV: 6; TS: G7; ML: 8; Tesoro: 5.000 mo; AL: Neutral; PX: 350."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 50,
+  "head": "Amalgama Élfica (constructo nigromántico singular)",
+  "stat": "CA: 2 [17]; DG: 8 (48 PG); ATQ: 2 x golpe (1d8/1d8); BA: +4; MV: 3; TS: G4; ML: 12; Tesoro: Ninguno; AL: Caótico; PX: 1.100."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 51,
+  "head": "Apestados",
+  "stat": "CA: 7 [12]; DG: 1 (6 PG); ATQ: 1 x maza (1d6); BA: +1; MV: 6; TS: G3; ML: 11; Tesoro: Ninguno; AL: Neutral; PX: 50."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 51,
+  "head": "Enanos mineros",
+  "stat": "CA: 4 [15]; DG: 2 (12 PG); ATQ: 1 x martillo de guerra (1d6) o 1 x hacha de guerra (1d8); BA: +2; MV: 6; TS: G3; ML: 6; Tesoro: Ninguno; AL: Neutral; PX: 75."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 51,
+  "head": "Berserker alucinado (la Bestia)",
+  "stat": "CA: 3 [16]; DG: 7 (42 PG); ATQ: 2 x golpe (1d10/1d10) o mordis- co (1d10+2); BA: +6; MV: 6; TS: G8; ML: 12; Tesoro: Ninguno; AL: Caótico; PX: 750."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 51,
+  "head": "Nómadas del desierto",
+  "stat": "CA: 7 [12]; DG: 1 (6 PG); ATQ: 1 x cimitarra (1d8) o 1 x arco corto (1d6); BA: +0; MV: 6; TS: G1; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 50."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 51,
+  "head": "Constructo pétreo",
+  "stat": "CA: 4 [15]; DG: 3 (18 PG); ATQ: 2 x golpe (1d6); BA: +2; MV: 6; TS: G3; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 120."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 51,
+  "head": "Guardias de la Ciudadela",
+  "stat": "CA: 6 [13]; DG: 2 (10 PG); ATQ: 1 x espada larga (1d8); BA: +0; MV: 6; TS: G1; ML: 6; Tesoro: Ninguno; AL: Neutral; PX: 60."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 51,
+  "head": "Micónido",
+  "stat": "CA: 7 [12]; DG: 2 (12 PG); ATQ: 1 x arco corto (1d6); BA: +1; MV: 8; TS: G3; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 60."
+ },
+ {
+  "mod": "El altar impío",
+  "page": 52,
+  "head": "(Mor’Al-Mar, gran señor de las artes nigrománticas)",
+  "stat": "CA: 4 [15]; DG: 8 (48 PG); ATQ: 1 x bastón (1d8) o conjuro; BA: +5; MV: 6; TS: G10; ML: 8; Tesoro: Ninguno; AL: Caótico; PX: 2.000."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Dullahan",
+  "stat": "CA: 5 [14]; DG: 3 (22 PG); ATQ: 1 x toque (pérdida de energía); BA: +3; Mov: 800; TS: G4; ML: 12; Tesoro: Ninguno; AL: Caótico; PX: 900."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Balor",
+  "stat": "CA: 3 [16], DG: 15 (67 PG), ATQ: 1 x garra (3d10) u ojo maldito (3d6); BA: +11, Mov: 20, nadando 24; TS: G13; ML: 12; Tesoro: 3.000 mo: AL: Caótico; PX: 7.200."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "El Hombre Putrefacto",
+  "stat": "CA: 0 [19]; DG: 9d6 + 26 (80 PG); ATQ: 1 x toque o conjuro; BA: +10; Mov: 20; TS: M18; ML: 10; Tesoro: 100.000; AL: Caótico; PX. 28.000."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Birugderc",
+  "stat": "CA: 3 [16]; DG: 13 (58 PG); ATQ: 2 o 3 garras (3d10) o piedra (3d6); BA: +10; Mov: 20, nadando 24; TS: G13; ML: 8; Tesoro: 3.000 mo; AL: Caótico; PX: 3.200."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Conchobar mac Kern",
+  "stat": "CA: 2 [17]; DG: 12 (54 PG); ATQ: 1 x golpetazo (1d10) o arma (1d8 espada); BA: +9; Mov: 9; TS: G10; ML: 12; Tesoro: 8.000; AL: Caótico; PX: 5.000."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Ellén trechend",
+  "stat": "CA: -2 [21]; DG: 30 (135 PG); ATQ: 3 x picotazo (1d8/1d8/ 1d8) o 2 zarpazos (1d10/1d10) o aliento; BA: +14; Mov: 20 en tierra, 50 volando; TS: G15; ML: 12; Tesoro: 10.000; AL: Caótico; PX: 12.000."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Cuerpo Astado",
+  "stat": "CA: 2 [17]; DG: 6 (39 PG); ATQ: 1 x golpetazo (1d10) o arma (1d8 espada); BA: +7; Mov: 9; TS: G6; ML: 12; Tesoro: 2.000; AL: Caótico; PX: 3.000."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Fata guerrera",
+  "stat": "CA: 2 [17]; DG: 6 (35 PG); ATQ: 2 x arma (1d8+1); BA: +7; Mov: 22; TS: G6; ML: 10; Tesoro: 2000; AL: Caótico; PX: 1200."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 22,
+  "head": "Cuerpos fúngicos",
+  "stat": "CA: 4 [15]; DG: 6+3 (30 PG); ATQ: 2 x golpetazo (1d6/1d6); BA: +7; Mov: 36; TS: G6; ML: 12; Tesoro: 1.000; AL: Caótico; PX: 950."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 23,
+  "head": "Feile Na Marbh",
+  "stat": "CA: 2 [17]; DG: 9 (60 PG); ATQ: 1 x toque (1d10) o conjuro; BA: +7; Mov: 36; TS: G10; ML: 12; Tesoro: 5.000; AL: Caótico; PX: 3.300."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 23,
+  "head": "Fear Gorta",
+  "stat": "CA: 6 [13]; DG: 2 (6 PG); ATQ: 2 x garrazo (1d6); BA: +3; Mov: 18; TS: G1; ML: 12; Tesoro: Ninguno; AL: Caótico; PX: 80."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 23,
+  "head": "Fomoriano",
+  "stat": "CA: 3[16]; DG: 13 (58 PG); ATQ: 1 x garra (3d10) o piedra (3d6); BA: +9; Mov: 20, nadando 24; TS: G13; ML: 9; Tesoro: 3.000 mo; AL: Caótico, PX: 2.300."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 24,
+  "head": "Fuath",
+  "stat": "CA: 5 [14]; DG: 5 (29 PG); ATQ: 2 x zarpazos (1d6/1d6) o 1 mordisco (1d10); BA: +5; Mov: 12, nadando 24; TS: G4; ML: 8; Tesoro: 500; AL: Caótico; PX: 400."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 24,
+  "head": "Goblin sidhe",
+  "stat": "CA: 6 [13]; DG 8 (36 PG); ATQ: 1 x arma (1d6); BA: +5; Mov: 9; TS: G5; ML: 6; Tesoro: 125; AL: Caótico; PX: 200."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 24,
+  "head": "Kelpie",
+  "stat": "CA: 2 [17]; DG: 4 (22 PG); ATQ: 2 x garras (1d8/1d8) o 1 mor- disco (1d12); BA: +6; Mov: 80, nadando 60; TS: G8; ML: 7; Teso- ro: Ninguno; AL: Caótico; PX: 1.000."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 24,
+  "head": "Leprechaun",
+  "stat": "CA: 6 [13]; DG: 4 (24 PG); ATQ: 1 x arma (1d6); BA: +1; Mov:18; TS: G3; ML: 8; Tesoro: 125 mo; AL: Neutral; PX: 60."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 24,
+  "head": "Patsy",
+  "stat": "CA: 4 [15]; DG: 8 (36 PG); ATQ: 1 x arma (1d6); BA: +1; Mov:18; TS: G3; ML: 8; Tesoro: 1.000 mo; AL: Neutral; PX: 300."
+ },
+ {
+  "mod": "Tiempos oscuros en Dormunder",
+  "page": 24,
+  "head": "Powrie",
+  "stat": "CA: 6 [13]; DG: 3 (22 PG); ATQ: 1 x Hacha (1d8); BA: +2; Mov: 9; TS: G2; ML: 7; Tesoro: 150 mo; AL: Caótico; PX: 80."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 6,
+  "head": "11 (+0) DES 20 (+5) SAB",
+  "stat": "CA: 2 [17] (túnica del archimago); DG: 12 + 36; PG: 80;"
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 7,
+  "head": "FUE INT",
+  "stat": "CA: 9 [10] (cuero endurecido); DG: 6+ 4; PG: 28; Mov: 6 metros; Ataque: 4 (Espadas); BA: +5; Daño: 1d8 cada una; Salvación: G4; Moral: 9; Alineamiento: Neutral."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 7,
+  "head": "FUE INT",
+  "stat": "CA: 6 [13] (cuero endurecido), DG 7; PG: 38; Mov: 9 me- tros; Ataque: +3; BA +6; Ataques: 1 (lanza +2) o embestida; Daño: 1d6+2; Salvación: G4; Moral: 12 (nunca comprueba); Alineamiento: Caótico."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 10,
+  "head": "Wolfgang Rahn",
+  "stat": "CA: 7 [12]; DG: 11; PG: 50; Mov: 10 metros; Ataque: 1 mira- da; BA: +10, Daño: Especial; Salvación: M11; Alineamiento: Caótico; Moral: 11; PX: 3000."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 10,
+  "head": "Secuaces del Culto Carmesí",
+  "stat": "CA: 6 [13] (cuero tachonado); DG: 1: PG: 6; Mov: 9 metros; Ataque: 1 arma (maza o espada); BA: +0; Daño: Por arma (1d6 o 1d8); Salvación: Humano; Moral: 8; Tesoro: 1d6 mp; Alineamiento: Caótico; PX: 10."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 10,
+  "head": "Matón del Culto Carmesí",
+  "stat": "CA: 5 [14] (cota de malla); DG: 3; PG: 15; Mov: 9 metros; Ata- que: 1 arma (espada o maza usualmente); BA: +2; Daño: Cau- sado por arma (1d8 o 1d6, normalmente); Salvación: Humano; Moral: 9; Tesoro: 2d6 mp; Alineamiento: Caótico; PX: 150."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 11,
+  "head": "Capitán",
+  "stat": "CA: 4 [15] (cota de malla + escudo); DG: 6; PG: 32; Mov: 9 metros; Ataque: 1 arma (espada o maza usualmente); BA: +5; Daño: Por arma (1d8 o 1d6, normalmente); Salvación: G6; Moral: 9; Alineamiento: Legal (50%), Neutral (30%) o Caótico (20%); PX: 150."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 11,
+  "head": "Soldados regulares",
+  "stat": "CA: 4 [15] (cota de malla + escudo); DG: 2; PG: 10; Mov: 10 metros; Ataque: 1 arma (espada o lanza); BA: +1; Daño: Por arma (1d8 o 1d6, normalmente); Salvación: G2; Moral: 7; Alineamiento: Legal (50%), Neutral (30%) o Caótico (20%); Tesoro: 250 mo; PX: 20."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 11,
+  "head": "Sargento",
+  "stat": "CA: 4 [15] (cota de malla + escudo); DG: 4; PG: 20; Mov: 9 metros; Ataque: 1 arma (espada o maza usualmente); BA: +3; Daño: Por arma (1d8 o 1d6, normalmente); Salvación: G4; Moral: 9; Alineamiento: Legal (50%), Neutral (30%) o Caótico (20%); PX: 150."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 14,
+  "head": "Froilán",
+  "stat": "CA: 7 [12] (cuero tachonado); DG: 4+1; PG: 12; Mov: 9; Ataque: 1 daga o ballesta ligera; BA: +3; Daño: Por arma; Sal- vación: Bar4 o Cle4; Moral: 7; Alineamiento: Neutral; Tesoro: 500 mo; PX: 50. Encantar persona/monstruo: 37%; conoci- miento de bardo: 37%; usar pergamino de mago /elfo: 31%."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 14,
+  "head": "Dante (ladrón)",
+  "stat": "CA: 7 [12]; DG: 4; PG: 13; Mov: 12 metros; Ataque: 1 arma; BA: +3; Daño: 1d8 (espada, habitualmente); Salvación: L4; Moral: 8; Alineamiento: Caótico; Tesoro: 1.500 mo; PX: 175."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 14,
+  "head": "Fanáticos religiosos",
+  "stat": "CA: 6 [13]; DG: 4; PG: 21; Mov: 10 metros; Ataque: 1 arma (Bastón); BA: +3; Daño: por arma +1; Salvación: CL5; Mo- ral: 8; Alineamiento: Bueno; Tesoro: Ninguno; PX: 50."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 14,
+  "head": "Gaedhros",
+  "stat": "CA: 4 [15] (cota de mallas élfica); DG: 6; PG: 20; Mov: 10 metros; Ataque: 1 espada élfica +1; BA: +5; Daño: 1d8+1; Salvación: Elf6; Moral: 12; Alineamiento: Legal; PX: 700."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 15,
+  "head": "Morgana",
+  "stat": "CA: 7 [12]; DG: 4; PG: 21; Mov: 10 metros; Ataque: 1 arma (daga); BA: +3; Daño: Por arma +1; Salvación: G4; Moral: 8; Alineamiento: Legal; Tesoro: Ninguno; PX: 50."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 15,
+  "head": "Rudolf",
+  "stat": "CA: 7 [12]; DG: 4; PG: 21; Mov: 10 metros; Ataque: 1 arma (daga); BA: +3; Daño: por arma +1; Salvación: G4; Moral: 8; Alineamiento: Legal; Tesoro: Ninguno; PX: 50."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 15,
+  "head": "Johann",
+  "stat": "CA: 9 [10]; DG: 3; PG: 15; Mov: 10 metros; Ataque: 1 arma (daga); BA: +2; Daño: Por arma +1; Salvación: G3; Moral: 8; Alineamiento: Neutral; Tesoro: Ninguno; PX: 50."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 15,
+  "head": "Mercenarios (1d6+2)",
+  "stat": "CA: 4 [15]; DG: 3; PG: 20; Mov: 9 metros; Ataque: 1 espada larga; BA: +3; Daño: 1d8; Salvación: G3; Moral: 8; Alinea- miento: Caótico. PX 25."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 17,
+  "head": "Necrófagos (2d6)",
+  "stat": "CA: 6 [13]; DG: 2; Mov: 9 metros; Ataque: 2 garras / 1 mor- dedura; BA: +2; Daño: 1d4 / 1d4 / 1d4 + especial; Salvación: G2; Moral: 9; Alineamiento: Caótico; Tesoro: 500 mo; PX: 25."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 22,
+  "head": "Maleval",
+  "stat": "CA: 3 [16] (armadura de bandas y escudo); DG: 7; PG: 38; Mov: 9 metros; Ataque: 1 arma (espada larga+1); BA: +6; Daño: Por arma; Salvación: G7; Moral: 10; Alineamiento: Neutral."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 23,
+  "head": "Frederick Blanchard",
+  "stat": "CA: 7 [12]; DG: 6; PG: 30; Mov: 12 metros; Ataque: 1 arma; BA: +5; Daño: 1d8 (espada, habitualmente); Salvación: G6; Moral: 8; Alineamiento: Neutral."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 23,
+  "head": "Max Snyder",
+  "stat": "CA: 6 [13] (cuero y +1 por DES); DG: 7; PG: 32; Mov: 9 me- tros; Ataque: 1 arma (espada corta, daga y ballesta ligera); BA: +6; Daño: Por arma; Salvación: G7; Moral: 7; Alineamiento: Caótico."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 23,
+  "head": "Jakob Keller",
+  "stat": "CA: 8 [11]; DG: 2; PG: 8; Mov: 9 metros; Ataque: 1 arma; BA: +1; Daño: Por arma +1; Salvación: G2; Moral: 8; Alinea- miento: Caótico."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 26,
+  "head": "Cieno gris",
+  "stat": "CA: 8 [11]; DG: 3; Mov: 1 metro; Ataque: 1; Daño: 2d8; Sal- vación: G4; Moral: 12; Alineamiento: Neutral; Tesoro: Nin- guno; PX: 50."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 26,
+  "head": "Perros molosos",
+  "stat": "CA: 6 [13]; DG: 4+1; Mov: 18 metros; Ataque: 1 mordedura; BA: +3; Daño: 1d8; Salvación: G2; Moral: 8; Alineamiento: Neutral; PX: 125."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 27,
+  "head": "Armadura gólem",
+  "stat": "CA: 2 [17]; DG: 4+1; Mov: 6 metros; Ataques: 1; BA: +3; Daño: ld6; Tirada de salvación: G4; Moral 12; Alineamiento: Neutral; Tesoro: Ninguno; PX: 125."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 29,
+  "head": "Poltergeist",
+  "stat": "CA: -1 [20]; DG: 12; PG: 72; Mov: 20 metros levitando o volando; Ataque: +11; Ataques: 2 (arrojar objetos circuns- tanciales) o 1 especial; BA: +11; Daño: Según objeto lanzado; Salvación: Elfo nivel 12; Moral: 11; Alineamiento: Caótico; Tesoro: Especial; PX: 4.750."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 34,
+  "head": "Murciélagos rabiosos (50-100)",
+  "stat": "CA: 9 [10]; DG: 1; Mov: 12 metros; Ataque: 1 mordisco por bandada; BA: +0; Daño: 1d4 + enfermedad; Salvación: G1; Moral: 5; Alineamiento: Neutral; Tesoro: Ninguno; PX: 2."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 35,
+  "head": "Rata de cloacas (5-10)",
+  "stat": "CA: 9 [10]; DG: 1; Mov: 6 metros; Ataque: 1 mordisco por manada; BA: +0; Daño: 1d6 + enfermedad; Salvación: G1; Moral: 5; Alineamiento: Neutral; Tesoro: Ninguno; PX: 2."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 35,
+  "head": "Rata gigante",
+  "stat": "CA: 7 [12]; DG: 2; PG: 8; Mov: 12 metros (nadando: 6 metros); Ataque: 1 mordedura por rata; BA: +1; Daño: 1d4 + enfer- medad; Salvación: G2; Moral: 8; Alineamiento: Neutral; PX: 5"
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 39,
+  "head": "Zombis",
+  "stat": "CA: 8 [11]; DG: 2; Mov: 9 metros; Ataque: 1 garra o 1 arma; BA: +1; Daño: 1d8 o daño del arma; Salvación: G1; Moral: 12; Alineamiento: Caótico: PX: 20."
+ },
+ {
+  "mod": "No profanarás el sueño de los muertos",
+  "page": 39,
+  "head": "Vyacheslav (Liche)",
+  "stat": "CA: 0 [19]; DG: 9d6+26 (nivel 35); Mov: 30 metros; Ata- que: 1 toque o 1 conjuro; BA: +8; Daño: 1d10 + parálisis o conjuro; Salvación: Mago nivel 18; Moral: 10; Alineamiento: Caótico; Tesoro: 305.000 mo; PX: 28.000."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 17,
+  "head": "Babuino asesino",
+  "stat": "CA: 7 [12]; DG: 1+1 (6 PG); Ataque: arma (1d4+1 puñal) o mordedura (1d4); BA: +1; Movimiento: 12; Salvación: L1; Moral: 9; Tesoro: 250; Alineamiento: Caótico; PX: veinte."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 17,
+  "head": "Babuino demonio",
+  "stat": "CA: 5 [14]; DG: 4 (18 PG); Ataque: arma (1d8 espada) o mor- dedura (2d4); BA: +3; Movimiento: 12; Salvación: G4; Moral: 11; Tesoro: 1500; Alineamiento: Caótico; PX: 275."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 17,
+  "head": "Anubiano",
+  "stat": "CA: 5 [14]; DG: 3 (14 PG); Ataque: arma (1d8 khopesh) o mordedura (1d6 + parálisis); BA: +3; Movimiento: 12; Salva- ción: G3; Moral: 10; Tesoro: 800; Alineamiento: Legal; PX: 80."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 17,
+  "head": "Cocodrilo común",
+  "stat": "CA: 5 [14]; DG: 3 (14 PG); Ataque: mordedura (2d4), sacudida (1d12); BA: +3; Movimiento: 6 (12 nadando); Salvación: G3; Moral: 10; Tesoro: Ninguno; Alineamiento: Neutral; PX: 65."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 17,
+  "head": "Cocodrilo gigante",
+  "stat": "CA: 4 [15]; DG: 7 (32 PG); Ataque: mordedura (3d6), sacudida (2d20); BA: +7; Movimiento: 6 (12 nadando); Salvación: G7; Moral: 12; Tesoro: Ninguno; Alineamiento: Neutral; PX: 2.500."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 17,
+  "head": "Cocodrilo momificado",
+  "stat": "CA: 4 [15]; DG: 4 (18 PG); Ataque: mordedura (3d4), sacudi- da (1d20); BA: +4; Movimiento: 6; Salvación: G4; Moral: 12; Tesoro: Ninguno; Alineamiento: Legal; PX: 80."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 17,
+  "head": "Crioesfinge",
+  "stat": "CA: 0 [19]; DG: 10 (45 PG); Ataque: 2 x garras (2d4/2d4), cornada (3d6); BA: +8; Movimiento: 12 (24 volando); Salva- ción: C10; Moral: 11; Tesoro: 5.500; Alineamiento: Neutral; PX: 1.700."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Dromedario",
+  "stat": "CA: 7 [12]; DG: 3 (14 PG); Ataque: mordedura (1d4); BA: +2; Movimiento: 21; Salvación: G3; Moral: 9; Tesoro: Ningu- no; Alineamiento: Neutral; PX: 65."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Escarabajo de fuego",
+  "stat": "CA: 3 [16]; DG: 1+2 (7 PG); Ataque: mordedura (2d4); BA: +1; Movimiento: 12; Salvación: G1; Moral: 8; Tesoro: 250; Alineamiento: Neutral; PX: veinte."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Gacela",
+  "stat": "CA: 7 [12]; DG: 1 (5 PG); Ataque: cornada (1d4); BA: +1; Movimiento: 15; Salvación: G1; Moral: 6; Tesoro: Ninguno; Alineamiento: Neutral; PX: 10."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Halcón gigante",
+  "stat": "CA: 5 [14]; DG: 8 (36 PG); Ataque: 2 x garras (1d8/1d8), pico (3d6); BA: +9; Movimiento: 3 (48 volando); Salvación: G8; Moral: 12; Tesoro: 3.000; Alineamiento: Legal; PX: 1.560."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Escorpión venenoso",
+  "stat": "CA: 6 [13]; DG: 1 (5 PG); Ataque: 1 x picadura (1d4 + vene- no); BA: +0; Movimiento: 9; Salvación: G1; Moral: 7; Tesoro: Ninguno; Alineamiento: Neutral; PX: 13."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Esqueleto de Set",
+  "stat": "CA: 6 [13]; DG: 2 (10 PG); Ataque: arma (1d6 o tipo de arma); BA: +1; Movimiento: 9; Salvación: G4; Moral: 12; Te- soro: 250; Alineamiento: Neutral; PX; 30."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Hiena",
+  "stat": "CA: 7 [12]; DG; 3 (14 PG); Ataque: mordedura (2d4); BA: +3; Movimiento: 12; Salvación: G3; Moral: 9; Tesoro: Ningu- no; Alineamiento: Neutral; PX: 50."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Hipopótamo momificado",
+  "stat": "CA: 5 [14]; DG: 9 (41 PG); Ataque: mordedura (3d6 + enfer- medad); BA: +7; Movimiento: 9 (12 nadando); Salvación: G8; Moral: 12; Tesoro: Ninguno; Alineamiento: Legal; PX: 1.700."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Estatua animada",
+  "stat": "CA: 5 [15]; DG: 5 (22 PG); Ataque: puños (2d4); BA: +5; Movimiento: 6; Salvación: G9; Moral: 12; Tesoro: 1500; Ali- neamiento; Neutral; PX: 950."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 18,
+  "head": "Momia noble",
+  "stat": "CA: 2 [17]; DG: 10 (45 PG); Ataque: 2 x garras (1d10/1d10 + enfermedad + drenar CON); BA: +9; Movimiento: 10; Sal- vación: C10; Moral: 12; Tesoro: 5.500; Alineamiento: Legal; PX: 1.500."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 19,
+  "head": "Pantera momificada",
+  "stat": "CA: 4 [15]; DG: 5 (21 PG); Ataque: 2 x zarpas (1d6/1d6), mordedura (1d8); BA: +4; Movimiento: 15; Salvación: G3; Moral: 10; Tesoro: 1.500; Alineamiento: Legal; PX: 200."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 19,
+  "head": "Nómada del desierto",
+  "stat": "CA: 6 [13]; DG: 2 (9 PG); Ataque: arma (1d6+1 lanza o espa- da); BA: +2; Movimiento: 12; Salvación: G1; Moral: 8; Teso- ro: 500; Alineamiento: Caótico; PX: veinte."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 19,
+  "head": "Serpopardo",
+  "stat": "CA: 6 [13]; DG: 5 (21 PG); Ataque: 2 x zarpas (1d6/1d6); BA: +4; Movimiento: 15; Salvación: G3; Moral: 9; Tesoro: 1.500; Alineamiento: Caótico; PX: 350."
+ },
+ {
+  "mod": "La pirámide del faraón negro",
+  "page": 19,
+  "head": "Vaso canope animado",
+  "stat": "CA: 7 [12]; DG: 1+1 (6 PG); Ataque: pseudópodo (1d4+es- pecial); BA: 0; Movimiento: 3; Salvación: C1; Moral: 9; Teso- ro: 300; Alineamiento: Legal; PX: 25."
+ }
+]

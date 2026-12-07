@@ -1,0 +1,31 @@
+{
+ "_id": "HXyvEMVeRgPxIPPa",
+ "name": "Amuleto de protección (Kjindar)",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Amuleto que otorga +1 a todas las tiradas de salvación. (En compañía de cuervos)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 1,
+  "abilityMods": []
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!HXyvEMVeRgPxIPPa"
+}

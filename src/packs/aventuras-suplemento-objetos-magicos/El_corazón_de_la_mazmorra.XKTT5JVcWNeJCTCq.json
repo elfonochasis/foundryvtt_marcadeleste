@@ -1,0 +1,31 @@
+{
+ "_id": "XKTT5JVcWNeJCTCq",
+ "name": "El corazón de la mazmorra",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Artefacto oscuro: un orbe de cristal negro azabache con una tenue luz esmeralda, creado por un antiguo culto a deidades oscuras para canalizar magia de otro plano. Colocado en su pedestal anima estatuas y crea ilusiones poderosas; usarlo acarrea graves consecuencias negativas para el portador. (El dios del río)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 0,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0,
+  "abilityMods": []
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XKTT5JVcWNeJCTCq"
+}

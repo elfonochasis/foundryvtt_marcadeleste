@@ -1,0 +1,25 @@
+{
+ "_id": "oUdR7CYwRkEZop7G",
+ "name": "Susurros de la muerte (Armónico de hueso)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Mediante una tirada de SAB o INT con la dificultad que imponga el Narrador, conoce las desgracias más recientes o importantes de la zona (y sus causas, si el Narrador lo considera).</p>",
+  "source": "Clase: Armónico de hueso",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!oUdR7CYwRkEZop7G"
+}

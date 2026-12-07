@@ -1,0 +1,25 @@
+{
+ "_id": "53agSWw7bMEsLO2a",
+ "name": "Usar pergaminos de magia (Armónico de hueso)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Puede usar pergaminos de las distintas escuelas de magia con una tirada de 1d20 sin modificador y con una dificultad impuesta por el Narrador. Un fallo hace polvo el pergamino e interrumpe el descanso de los cadáveres y no muertos de la zona.</p>",
+  "source": "Clase: Armónico de hueso",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!53agSWw7bMEsLO2a"
+}

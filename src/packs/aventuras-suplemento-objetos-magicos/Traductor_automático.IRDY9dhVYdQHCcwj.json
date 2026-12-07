@@ -1,0 +1,31 @@
+{
+ "_id": "IRDY9dhVYdQHCcwj",
+ "name": "Traductor automático",
+ "type": "equipment",
+ "img": "systems/marca-del-este/icons/gi/magic/ring.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Traductor de audio en miniatura (se coloca como un pinganillo): permite comunicarse en cualquier idioma tras unos minutos de oírlo. Cada día hay un 30 % de que se quede sin energía y haya que recargarlo con una batería. (Incursión a la tierra del dios azul)</p>",
+  "quantity": 1,
+  "weight": 0,
+  "ve": 0,
+  "cost": 2500,
+  "equipped": false,
+  "acBonus": 0,
+  "saveBonus": 0,
+  "abilityMods": []
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!IRDY9dhVYdQHCcwj"
+}

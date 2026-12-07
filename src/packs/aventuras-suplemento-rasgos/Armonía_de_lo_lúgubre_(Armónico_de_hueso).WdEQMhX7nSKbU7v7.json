@@ -1,0 +1,25 @@
+{
+ "_id": "WdEQMhX7nSKbU7v7",
+ "name": "Armonía de lo lúgubre (Armónico de hueso)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Puede hacer destacar la belleza de cualquier cosa en cualquier situación, por horrible que sea el sujeto de sus armonías.</p>",
+  "source": "Clase: Armónico de hueso",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WdEQMhX7nSKbU7v7"
+}
