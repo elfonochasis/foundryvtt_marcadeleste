@@ -485,6 +485,9 @@ def feature_pack(game, rs):
             for f in pdf.get(_norm(cn), []):
                 if re.match(r"(Reglas opcionales|Progresión de conjuros)", f["name"]): continue
                 feats.append((f["name"], hh(f["paras"])))
+        if game == "aventuras":
+            for n, txt in class_features_manual.A_EXTRA.get(cn, []):
+                if _norm(n) not in {_norm(x[0]) for x in feats}: feats.append((n, f"<p>{txt}</p>"))
         for n, d in feats:
             nm = f"{n} ({cn})"
             add(pack, rs, "feature", nm, {"description": d, "source": f"Clase: {cn}", "level": flevel(game, cn, n)}, seed=f"{pack}:clase:{cn}:{n}")

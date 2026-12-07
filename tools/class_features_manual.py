@@ -73,3 +73,12 @@ A_MANUAL = {
   ("Ataque extra", "Al nivel 9 gana un ataque extra. Usa la tabla de ataque del guerrero."),
  ],
 }
+
+# Rasgos que el manual cita pero que no están en las tablas de la clase; se añaden a los ya leídos del PDF (Compendio y Caja Roja)
+A_EXTRA = {
+ "Ladrón": [("Apuñalar por la espalda", "Si sorprende a la víctima usando moverse en silencio y esconderse en las sombras, recibe +4 al ataque y multiplica el daño por 2.")],
+ "Gnomo": [("Infravisión", "Ve en la oscuridad hasta 30 metros."),
+           ("Comunicación con mamíferos de madriguera", "Puede comunicarse con tejones, hurones, topos y otros pequeños mamíferos que habitan en madrigueras; alguno puede convertirse en su animal de compañía, a discreción del Narrador.")],
+ "Semielfo": [("Infravisión", "Ve en la oscuridad hasta 20 metros.")],
+ "Elfo Oscuro": [("Infravisión", "Ve en la oscuridad hasta 30 metros.")],
+}

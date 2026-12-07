@@ -389,6 +389,11 @@
   "secondary": false,
   "features": [
    {
+    "name": "Infravisión",
+    "description": "<p>Ve en la oscuridad hasta 30 metros.</p>",
+    "level": 1
+   },
+   {
     "name": "Moverse en silencio",
     "description": "<p>Los elfos de la sombra se mueven con una capacidad sobrenatural para no producir ruido alguno, siendo especialmente hábiles en este cometido.</p>",
     "level": 1

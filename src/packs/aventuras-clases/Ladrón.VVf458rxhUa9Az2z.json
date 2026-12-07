@@ -354,6 +354,11 @@
     "level": 1
    },
    {
+    "name": "Apuñalar por la espalda",
+    "description": "<p>Si sorprende a la víctima usando moverse en silencio y esconderse en las sombras, recibe +4 al ataque y multiplica el daño por 2.</p>",
+    "level": 1
+   },
+   {
     "name": "Encontrar y desactivar trampas",
     "description": "<p>El ladrón sólo tiene una oportunidad de encontrar y desactivar una trampa en un área determinada. Es decir, primero deberá hallar la trampa, realizando su correspondiente tirada, y luego intentará desactivarla con otra nueva tirada.</p>",
     "level": 1

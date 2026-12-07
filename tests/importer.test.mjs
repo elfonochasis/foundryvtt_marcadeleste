@@ -126,7 +126,7 @@ test("batería: lo no mapeado se informa por categorías", () => {
   assert.deepEqual(r.sinMapear.clase, []); assert.deepEqual(r.sinMapear.habilidades, []);
   r.sinMapear.clase.push("Inexistente");
   const d = construir(bat("alme-druida.json"), buscador("aventuras")).sinMapear; assert.ok(d.conjuros.includes("Resistencia al frío / calor"));
-  const g = construir(bat("alme-elfo-oscuro.json"), buscador("aventuras")).sinMapear; assert.ok(g.habilidades.length >= 0);
+  const g = construir(bat("alme-elfo-oscuro.json"), buscador("aventuras")).sinMapear; assert.deepEqual(g.habilidades, []);
   const html = informeSinMapear([{ nombre: "Kenku", sinMapear: r.sinMapear }, { nombre: "Nada", sinMapear: { clase: [], objetos: [] } }]);
   assert.match(html, /Inexistente/); assert.doesNotMatch(html, /Nada/);
   assert.equal(informeSinMapear([{ nombre: "x", sinMapear: {} }]), "");
@@ -155,4 +155,13 @@ test("batería: CA (y BA en Crónicas) calculadas coinciden con las del generado
   }
   // Única diferencia conocida: el generador da CA 6 a la armadura de escamas y el manual básico 5
   assert.deepEqual(dif, ["alme-barbaro-de-xorandor.json: CA 3 / 4", "alme-barbaro.json: CA 3 / 4"]);
+});
+
+test("batería: las habilidades especiales se enlazan con rasgos (alias, elfo oscuro de Xorandor) o se crean desde el JSON", () => {
+  const sin = {}, nombres = {};
+  for (const f of BAT) { const j = bat(f), r = construir(j, buscador(juegoDe(j))); if (r.sinMapear.habilidades.length) sin[f] = r.sinMapear.habilidades; nombres[f] = r.items.filter(i => i.type === "feature").map(i => i.name); }
+  assert.deepEqual(sin, { "alme-explorador-de-xorandor.json": ["+1 por nivel al ataque contra razas de superficie (creada desde el JSON)"] });
+  assert.ok(nombres["alme-guerrero-de-xorandor.json"].includes("Infravisión mejorada (Elfo oscuro de Xorandor)"));
+  assert.ok(nombres["alme-mago-de-xorandor.json"].includes("Estilo de magia xorandyr (Elfo oscuro de Xorandor)"));
+  assert.ok(!nombres["alme-guerrero.json"].length);   // la clase base no añade rasgos sueltos
 });

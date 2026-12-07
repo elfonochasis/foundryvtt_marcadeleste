@@ -1,0 +1,25 @@
+{
+ "_id": "XgrzyPY6DtJe7Ni9",
+ "name": "Infravisión (Elfo Oscuro)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Ve en la oscuridad hasta 30 metros.</p>",
+  "source": "Clase: Elfo Oscuro",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!XgrzyPY6DtJe7Ni9"
+}

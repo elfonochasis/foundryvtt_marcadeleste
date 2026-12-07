@@ -289,6 +289,16 @@
   "secondary": false,
   "features": [
    {
+    "name": "Comunicación con mamíferos de madriguera",
+    "description": "<p>Puede comunicarse con tejones, hurones, topos y otros pequeños mamíferos que habitan en madrigueras; alguno puede convertirse en su animal de compañía, a discreción del Narrador.</p>",
+    "level": 1
+   },
+   {
+    "name": "Infravisión",
+    "description": "<p>Ve en la oscuridad hasta 30 metros.</p>",
+    "level": 1
+   },
+   {
     "name": "Ilusionista",
     "description": "<p>En quinto nivel el gnomo ganará la habilidad de lanzar una vez al día el conjuro de Mago/Elfo de nivel 1 Ventriloquia. A nivel 10 ganará la habilidad de lanzar el hechizo de nivel 2 Fuerza fantasmal (también una vez al día).</p>",
     "level": 5

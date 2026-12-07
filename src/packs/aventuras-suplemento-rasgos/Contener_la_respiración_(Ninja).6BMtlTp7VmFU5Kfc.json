@@ -1,0 +1,25 @@
+{
+ "_id": "6BMtlTp7VmFU5Kfc",
+ "name": "Contener la respiración (Ninja)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Poder de Chi (nivel 1): contiene la respiración tantos asaltos como su nivel, una vez al día. Solo con equipo ninja.</p>",
+  "source": "Clase: Ninja",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!6BMtlTp7VmFU5Kfc"
+}

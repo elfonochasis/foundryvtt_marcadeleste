@@ -397,3 +397,9 @@ test("Místico (monje): tabla de CA, movimiento y ataques por nivel del Compendi
   const d = load("aventuras-suplemento-clases").find(x => x.name === "Dracónido").system;
   assert.equal(d.progression[8].xp, 300000); assert.deepEqual(d.progression[4].saves, [6, 7, 8, 10, 10]);
 });
+
+test("clases: Apuñalar por la espalda (Ladrón), Infravisión (Gnomo, Semielfo), poderes de Chi (Ninja) y ataques del monje", () => {
+  const n = (c, pack = "aventuras-clases") => load(pack).find(d => d.name === c).system.features.map(f => f.name);
+  assert.ok(n("Ladrón").includes("Apuñalar por la espalda")); assert.ok(n("Gnomo").includes("Infravisión")); assert.ok(n("Semielfo").includes("Infravisión"));
+  assert.ok(n("Ninja", "aventuras-suplemento-clases").includes("Caminar sobre el agua")); assert.ok(n("Místico (monje)", "aventuras-suplemento-clases").includes("Ataques adicionales"));
+});

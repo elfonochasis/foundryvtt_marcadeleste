@@ -360,6 +360,11 @@
     "level": 1
    },
    {
+    "name": "Contener la respiración",
+    "description": "<p>Poder de Chi (nivel 1): contiene la respiración tantos asaltos como su nivel, una vez al día. Solo con equipo ninja.</p>",
+    "level": 1
+   },
+   {
     "name": "Equipo ninja",
     "description": "<p>Solo con armaduras y armas ninja puede emplear sus habilidades especiales y poderes de Chi. Ese equipo no se compra ni se vende.</p>",
     "level": 1
@@ -373,6 +378,11 @@
     "name": "Maestro del disfraz",
     "description": "<p>95 % base de éxito al disfrazarse, −5 % si finge ser de otra raza o sexo; ajuste por INT + SAB de la víctima (+1 % por punto bajo 20, −1 % por punto sobre 24).</p>",
     "level": 1
+   },
+   {
+    "name": "Caminar sobre el agua",
+    "description": "<p>Poder de Chi (nivel 5): camina sobre el agua a 10 metros por asalto durante tantos asaltos como su nivel; la concentración se rompe si es herido o distraído.</p>",
+    "level": 5
    },
    {
     "name": "Atravesar paredes",

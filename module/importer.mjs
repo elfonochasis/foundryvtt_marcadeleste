@@ -15,6 +15,18 @@ const JUEGOS = { alme: "aventuras", clme: "cronicas" };
 const TIPO_ES = { weapon: "arma", armor: "armadura", equipment: "equipo", consumable: "consumible", spell: "conjuro" };
 const MONEDAS = { mpl: "pt", mo: "oro", me: "electrum", mp: "plata", mc: "cobre" };
 
+/** Habilidades especiales del generador → rasgos del Compendio con otro nombre (el primero que exista en la clase/especie, o si no en el compendio de rasgos). */
+export const ALIAS_HABILIDADES = [
+  [/infravisi[oó]n/i, ["Infravisión mejorada", "Infravisión"]], [/inmune a los venenos/i, ["Inmunidad a los venenos naturales", "Resistencia a la magia y a los venenos"]],
+  [/bonificador exp/i, ["Bonificador de experiencia especial del asesino"]], [/identificar especie/i, ["Identificar naturaleza"]], [/par[aá]lisis/i, ["Inmunidad a la parálisis"]],
+  [/ataque extra|ataques? adicional/i, ["Ataques adicionales", "Ataque extra"]], [/apu[nñ]alar/i, ["Apuñalar por la espalda"]], [/sorprendido/i, ["Difícil de sorprender", "Alerta"]],
+  [/contra goblinoides/i, ["Enemigos favoritos"]], [/sanar enfermedad|inmune a las enfermedades/i, ["Curar enfermedad"]], [/aura de protecci/i, ["Detectar el mal"]],
+  [/comunicaci[oó]n b[aá]sica/i, ["Idiomas subterráneos"]], [/mam[ií]feros de madriguera/i, ["Comunicación con mamíferos de madriguera"]], [/ventriloquia/i, ["Ilusionista"]],
+  [/ataques a distancia/i, ["Puntería"]], [/ca contra criaturas/i, ["Pequeño"]], [/contener la respiraci/i, ["Contener la respiración"]], [/caminar sobre el agua/i, ["Caminar sobre el agua"]],
+  [/primer asalto por miedo/i, ["Aspecto temible"]], [/abisal/i, ["Idioma abisal"]], [/dragon/i, ["Combate contra dragones", "Inmunidad cromática"]], [/asustar persona/i, ["Asustar persona o monstruo"]],
+  [/conjuros raciales/i, ["Conjuros diarios"]], [/idiomas:/i, ["Idiomas"]], [/estilo de magia/i, ["Estilo de magia xorandyr"]], [/lenguaje de signos/i, ["Lenguaje de signos"]]];
+const NOMBRES_ALIAS = [...new Set(ALIAS_HABILIDADES.flatMap(a => a[1]))];
+
 /** Nombre de clase probable: «Guerrero de Xorandor» → «Guerrero» si la variante no existe en los compendios. */
 const nombresClase = n => [limpiar(n), limpiar(n).replace(/\s+de Xorandor$/i, "")];
 
@@ -94,9 +106,20 @@ export function construir(json, buscar) {
   }
   // Habilidades especiales (clase y especie) que no tienen rasgo equivalente en el Compendio
   const rasgos = new Set(items.filter(i => ["class", "species"].includes(i.type)).flatMap(i => (i.system.features ?? []).map(f => normalizar(f.name))));
+  const hay = n => { const t = normalizar(n); return [...rasgos].some(r => r === t || r.includes(t) || t.includes(r)); };
+  const descJson = new Map([...lista(json.clase?.habilidadesEspeciales), ...lista(json.especie?.habilidadesEspeciales)].filter(h => h?.texto).map(h => [normalizar(h.texto), h.descripcion]));
   for (const h of lista(est.habilidades_especiales)) {
     const t = normalizar(h.texto); if (!t) continue;
-    if (![...rasgos].some(r => r === t || r.includes(t) || t.includes(r)) && !buscar("feature", h.texto)) sin.habilidades.push(limpiar(h.texto));
+    if (hay(h.texto)) continue;
+    const alias = ALIAS_HABILIDADES.filter(([re]) => re.test(h.texto)).flatMap(a => a[1]);
+    if (alias.some(hay)) continue;
+    // rasgo suelto del Compendio (p. ej. los del elfo oscuro de Xorandor): se añade al personaje
+    const r = [h.texto, ...alias].map(n => buscar("feature", n)).find(Boolean);
+    if (r) { if (!items.some(i => i.name === r.name)) { const it = clonar(r); delete it._id; items.push(it); } continue; }
+    // sin equivalente: se crea a partir de los datos del JSON si traen descripción
+    const d = descJson.get(t);
+    if (d && d !== limpiar(h.texto)) { items.push({ name: limpiar(h.texto), type: "feature", system: { ruleset: juego, description: html(d), source: "Importado", level: 1 } }); sin.habilidades.push(`${limpiar(h.texto)} (creada desde el JSON)`); }
+    else sin.habilidades.push(limpiar(h.texto));
   }
   // Campos del JSON con contenido que el importador no traslada
   for (const [k, et] of [["armaEntrenamiento", "Arma de entrenamiento"], ["armaEspecializacion", "Arma de especialización"], ["formasSalvajes", "Formas salvajes"], ["otrasHabilidades", "Otras habilidades"]]) {
@@ -124,7 +147,7 @@ export async function importar(json, { silencioso = false } = {}) {
   const mapa = await indice(), cache = new Map();
   // `buscar` es síncrona: se resuelven antes los documentos que hacen falta
   const pedidos = new Set([...lista(json.equipo).map(e => [e.esArma || String(e.tipo?.codigo) === "2" ? "weapon" : String(e.tipo?.codigo) === "1" ? "armor" : null, e.nombre]), ...lista(json.conjuros).map(s => ["spell", s.nombre])].filter(([t]) => t).map(x => x.join("|")));
-  const nombres = [...nombresClase(typeof json.clase === "object" ? json.clase?.nombre : json.clase).map(n => ["class", n]), ["species", json.estadisticas?.datos?.especie], ...lista(json.equipo).map(e => ["equipment", e.nombre]), ...lista(json.equipo).map(e => ["consumable", e.nombre]), ...lista(json.estadisticas?.habilidades_especiales).map(h => ["feature", h.texto]), ...[...pedidos].map(x => x.split("|"))];
+  const nombres = [...nombresClase(typeof json.clase === "object" ? json.clase?.nombre : json.clase).map(n => ["class", n]), ["species", json.estadisticas?.datos?.especie], ...lista(json.equipo).map(e => ["equipment", e.nombre]), ...lista(json.equipo).map(e => ["consumable", e.nombre]), ...lista(json.estadisticas?.habilidades_especiales).flatMap(h => [["feature", h.texto], ...NOMBRES_ALIAS.map(n => ["feature", n])]), ...[...pedidos].map(x => x.split("|"))];
   for (const [t, n] of nombres) { if (!n) continue; const r = mapa.get(`${t}|${normalizar(n)}`); if (r && !cache.has(`${t}|${normalizar(n)}`)) cache.set(`${t}|${normalizar(n)}`, (await r.p.getDocument(r.id)).toObject()); }
   const { actor, items, avisos, sinMapear } = construir(json, (t, n) => cache.get(`${t}|${normalizar(n)}`) ?? null);
   const id = json.id, previo = id != null ? game.actors.find(a => a.getFlag("marca-del-este", "importacion")?.id === id) : null;

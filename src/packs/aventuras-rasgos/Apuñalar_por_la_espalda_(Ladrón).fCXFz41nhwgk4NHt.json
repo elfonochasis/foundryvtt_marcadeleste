@@ -1,0 +1,25 @@
+{
+ "_id": "fCXFz41nhwgk4NHt",
+ "name": "Apuñalar por la espalda (Ladrón)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Si sorprende a la víctima usando moverse en silencio y esconderse en las sombras, recibe +4 al ataque y multiplica el daño por 2.</p>",
+  "source": "Clase: Ladrón",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!fCXFz41nhwgk4NHt"
+}

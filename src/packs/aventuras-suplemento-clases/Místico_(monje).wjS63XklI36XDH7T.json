@@ -342,47 +342,52 @@
   "acTable": true,
   "features": [
    {
-    "name": "Alerta (Místico (monje))",
+    "name": "Alerta",
     "description": "<p>Solo es sorprendido con un 1 en 1d6.</p>",
     "level": 2
    },
    {
-    "name": "Ataque marcial místico (Místico (monje))",
+    "name": "Ataque marcial místico",
     "description": "<p>Sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16).</p>",
     "level": 2
    },
    {
-    "name": "Sanación (Místico (monje))",
+    "name": "Sanación",
     "description": "<p>Una vez al día se cura 1 PG por nivel.</p>",
     "level": 4
    },
    {
-    "name": "Hablar animales (Místico (monje))",
+    "name": "Ataques adicionales",
+    "description": "<p>Número de ataques por asalto según el nivel: 1 (niveles 1-4), 2 (5-8), 3 (9-12) y 4 (13-16).</p>",
+    "level": 5
+   },
+   {
+    "name": "Hablar animales",
     "description": "<p>Habilidad adicional del místico a nivel 6 (tabla de habilidades adicionales).</p>",
     "level": 6
    },
    {
-    "name": "Resistencia (Místico (monje))",
+    "name": "Resistencia",
     "description": "<p>Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.</p>",
     "level": 8
    },
    {
-    "name": "Don de lenguas (Místico (monje))",
+    "name": "Don de lenguas",
     "description": "<p>Entiende y expresa pensamientos con cualquier criatura que use una lengua estructurada.</p>",
     "level": 10
    },
    {
-    "name": "Barrera mental (Místico (monje))",
+    "name": "Barrera mental",
     "description": "<p>Inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar.</p>",
     "level": 12
    },
    {
-    "name": "Parpadeo (Místico (monje))",
+    "name": "Parpadeo",
     "description": "<p>Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).</p>",
     "level": 14
    },
    {
-    "name": "Toque místico (Místico (monje))",
+    "name": "Toque místico",
     "description": "<p>Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.</p>",
     "level": 16
    }
