@@ -1,0 +1,1232 @@
+{
+    "formatoVersion": 2,
+    "id": 207,
+    "personaje": "Elenduïl Bosquesombrío",
+    "jugador": "Sergio",
+    "juego": "alme",
+    "nivel": 8,
+    "origen": null,
+    "alineamiento": "Neutral",
+    "altura": "1,54 m",
+    "peso": "47 kg",
+    "sexo": "Varón",
+    "edad": "237",
+    "cabello": "Rubio y largo",
+    "ojos": "Verdes con motas grises",
+    "marcas": null,
+    "descripcion": "<p>Elend&uuml;il parece cumplir los estereotipos &eacute;lficos a veces, pero muchas otras no. La arraigada educaci&oacute;n familiar sale a flote a menudo cuando se encuentra en presencia de desconocidos, pero suele situarse en segunda l&iacute;nea, donde no es el foco de atenci&oacute;n. A ello mucho ayuda Mina, que atrae todas las miradas. Parco en palabras, cuando habla su tono es sosegado y dir&iacute;ase que sabio, no en vano es joven para un elfo pero sobrepasa en experiencia a cualquier humano.</p>\r\n<p>Es uno de los exploradores del grupo, y hace buenas migas con Morgano. A veces incluso no se le ve durante d&iacute;as, avanzando por sendas diferentes a los dem&aacute;s, lo suficientemente cerca para apoyarles o avisarles de peligros de ser necesario, lo suficientemente lejos para pasar inadvertido. Se dice de &eacute;l que es mort&iacute;fero con su arco, y que nadie sabe c&oacute;mo, nunca se queda sin saetas. Adem&aacute;s, cuentan que las pocas veces que un enemigo se ha acercado lo suficiente a &eacute;l como para obligarle a sacar la espada, se ha arrepentido de ello cuando la danza &eacute;lfica de la cimitarra le sajaba en dos, con elegancia pero tan mort&iacute;fera como sus flechas. Incluso han llegado a decir que la hoja brilla en un tono dorado como el de Mina, pero... si nadie sobrevive en combate con el elfo, &iquest;c&oacute;mo pueden saberlo? S&oacute;lo son habladur&iacute;as... parece...</p>",
+    "historia": "<p>De familia acomodada pr&oacute;xima a la nobleza &eacute;lfica, Elend&uuml;il nunca se sinti&oacute; c&oacute;modo entre los protocolos y los eventos de la corte. Obligado por su linaje, durante a&ntilde;os tuvo que asistir a recepciones de extranjeros en el bosque donde los elfos ten&iacute;an su reino. Mientras tanto, recorr&iacute;a el bosque, a veces rastreando alima&ntilde;as, otras ayudando a la fauna y flora en apuros, hasta los l&iacute;mites donde comenzaban las praderas de los humanos. A veces incluso so&ntilde;aba con ir m&aacute;s all&aacute;, pero las advertencias de su paciente padre siempre le disuad&iacute;an.</p>\r\n<p>Todo eso cambi&oacute;. En la en&eacute;sima recepci&oacute;n a la que no quer&iacute;a asistir, conoci&oacute; a una mujer intrigante de la que hab&iacute;an llegado noticias incluso al interior de aquel bosque. Se sorprendi&oacute; al darse cuenta de que las historias se quedaban cortas, y de que quer&iacute;a saber m&aacute;s. As&iacute;, cuando Mina march&oacute; &eacute;l la acompa&ntilde;&oacute; en la distancia hasta los l&iacute;mites del bosque, sin ser descubierto por ella ni sus compatriotas. No hab&iacute;a decidido, al menos conscientemente, de que aquel ser&iacute;a el d&iacute;a de hacer lo que tantas veces no pudo: explorar m&aacute;s all&aacute; del bosque.</p>\r\n<p>No fue hasta tres d&iacute;as despu&eacute;s que se acerc&oacute; al campamento de Mina, donde alguien ya le ten&iacute;a preparada la cena y un hueco al lado de la hoguera. Sin apenas palabras, se sent&oacute; y disfrut&oacute; aquella noche como nunca ha disfrutado.</p>",
+    "notas": null,
+    "caracteristicas": {
+        "fue": 13,
+        "des": 16,
+        "con": 16,
+        "int": 15,
+        "sab": 13,
+        "car": 12
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        "5",
+        "6",
+        "5",
+        "5",
+        "5",
+        "6",
+        "3",
+        "2"
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": {
+        "1": {
+            "nivel": "2",
+            "nombre": "Acrobacias"
+        },
+        "2": {
+            "nivel": "4",
+            "nombre": "Alquimia"
+        },
+        "3": {
+            "nivel": "2",
+            "nombre": "Atletismo"
+        },
+        "4": {
+            "nivel": "2",
+            "nombre": "Diplomacia"
+        },
+        "5": {
+            "nivel": "3",
+            "nombre": "Empatía animal (zorro)"
+        },
+        "6": {
+            "nivel": "4",
+            "nombre": "Folclore élfico"
+        },
+        "7": {
+            "nivel": "2",
+            "nombre": "Historia"
+        },
+        "8": {
+            "nivel": "2",
+            "nombre": "Leyes"
+        },
+        "9": {
+            "nivel": "3",
+            "nombre": "Rastrear"
+        },
+        "10": {
+            "nivel": "2",
+            "nombre": "Saber natural"
+        }
+    },
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": true,
+        "habilidadesExtendidas": true,
+        "maestrias": true
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 13,
+        "reqCon": null,
+        "reqInt": 12,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 6,
+        "nivelMaximo": 10,
+        "reqLibroConjuros": true,
+        "habilidadesEspeciales": [
+            {
+                "codigo": 2,
+                "texto": "Infravisión 20 m",
+                "descripcion": "Infravisión 20 m"
+            },
+            {
+                "codigo": 3,
+                "texto": "Inmune a la parálisis",
+                "descripcion": "Inmune a la parálisis"
+            }
+        ],
+        "movBase": 40,
+        "movCombate": 13,
+        "movCarrera": 80,
+        "movCargado": 20,
+        "cargaMaxima": 30,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "Bueno"
+        },
+        "fuentes": [
+            {
+                "codigo": "1",
+                "texto": "Caja roja original",
+                "descripcion": ""
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": ""
+            }
+        ],
+        "slug": "elfo",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 7,
+        "nombre": "Elfo",
+        "descripcion": "<p><strong>Requisitos:</strong> INT 12 y DES 13<br /><strong>Caracter&iacute;stica Principal:</strong> Destreza e Inteligencia (DES y INT)<br /><strong>Dado de golpe:</strong> 1d6<br /><strong>Nivel M&aacute;ximo:</strong> 10</p>\r\n<p>Los elfos son criaturas ligadas a la naturaleza, de inquisitiva inteligencia e innegable belleza. Su aspecto f&iacute;sico es el de criaturas esbeltas y ligeramente similares en estatura (1, 65 metros aproximadamente) a los de un humano, aunque m&aacute;s ligeros de peso (60 kgs aproximadamente). Su aparente fragilidad es enga&ntilde;osa, ya que son duros como robles y &aacute;giles como el viento. Los elfos son seres muy longevos. Poseen una inclinaci&oacute;n natural hacia la magia, lo que les permite emplear conjuros con habilidad. Los elfos son esquivos en el trato con otras razas, y se muestran especialmente recelosos ante los enanos. En general, detestan a toda criatura maligna que da&ntilde;e la naturaleza o rompa su equilibro natural.</p>\r\n<p>Existen cinco razas &eacute;lficas bien diferenciadas: altos elfos, elfos grises, elfos silvanos, elfos oscuros (malignos) y elfos acu&aacute;ticos. La raza m&aacute;s extendida es la de los altos elfos, aunque el jugador puede elegir cualquiera de las otras familias con permiso del Narrador.</p>\r\n<p>Los elfos pueden portar cualquier arma o armadura que les plazca, aunque se inclinan por armamento ligero, especialmente arcos largos y armaduras igualmente livianas, como cotas o petos de cuero y escudos o rodelas peque&ntilde;os. Adicionalmente, los elfos son diestros en el uso de la magia y pueden lanzar conjuros, aunque no con tanto poder y maestr&iacute;a como lo har&iacute;a un mago.</p>\r\n<p>Los elfos poseen la habilidad de ver en la oscuridad (infravisi&oacute;n) con un alcance de 20 metros. Su fina percepci&oacute;n, astucia e inteligencia les permiten detectar puertas secretas o compartimientos ocultos, siempre que obtengan un 1-2 en una tirada de 1d6. Gracias a su fortaleza y conexi&oacute;n con la naturaleza, los elfos son inmunes a la par&aacute;lisis.</p>",
+        "habilidadesClase": "<p>1</p>",
+        "origenesFiltro": [
+            "roja_original",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 8,
+            "px": 200000,
+            "dg": null,
+            "tsVenenos": 8,
+            "tsVaritas": 9,
+            "tsParalisis": 9,
+            "tsAliento": 9,
+            "tsConjuros": 11,
+            "conjurosN0": null,
+            "conjurosN1": 3,
+            "conjurosN2": 3,
+            "conjurosN3": 2,
+            "conjurosN4": 2,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 4,
+            "habilidadesEspeciales": [],
+            "id": 39,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "4",
+                        "texto": "Detectar puertas secretas",
+                        "descripcion": "Detectar puertas secretas"
+                    },
+                    "value": 2,
+                    "id": 23
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 20,
+                "ataqueCAm5": 19,
+                "ataqueCAm4": 18,
+                "ataqueCAm3": 17,
+                "ataqueCAm2": 16,
+                "ataqueCAm1": 15,
+                "ataqueCA0": 14,
+                "ataqueCA1": 13,
+                "ataqueCA2": 12,
+                "ataqueCA3": 11,
+                "ataqueCA4": 10,
+                "ataqueCA5": 9,
+                "ataqueCA6": 8,
+                "ataqueCA7": 7,
+                "ataqueCA8": 6,
+                "ataqueCA9": 5,
+                "id": 104
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 939,
+            "nombre": "Agrandar",
+            "cantidad": 1,
+            "efecto": "Aumenta o reduce el tamaño de una criatura u objeto hasta un 10% por nivel.",
+            "descripcion": "<p>El conjurador puede lanzar este hechizo contra una criatura u objeto. Si el objetivo no supera la tirada de salvación contra conjuros, su tamaño y su peso se verán incrementados inmediatamente hasta un 10% por nivel del lanzador, a elección de éste. Por el contrario, si se supera la tirada de salvación, el conjuro no tiene efecto. El objetivo crece de manera proporcional a su altura, anchura y peso, además todo el equipo que porte en ese momento se incrementa en la misma proporción.lanzar este conjuro el objetivo ha de estar en el alcance visual del mago. Si en el lugar donde se encuentra el objetivo no existiera espacio suficiente para alcanzar el tamaño deseado por el conjurador, el objetivo crecerá lo máximo posible. Las las características físicas del objetivo se ven afectadas al agrandarse, pero no las mágicas, la categoría de armadura (CA), ni las tiradas de ataque, que serán las de la criatura base.</p><p>Este conjuro es reversible, y puede reducir con las mismas características que agrandar. Además, cualquiera de ellos sirve para negar al otro, es decir, un objetivo reducido que se vea afectado por un conjuro de agrandar volverá a su tamaño normal. El límite existente para reducir es hasta el 90% del tamaño original; como mucho, el objetivo tendrá un 10% de su tamaño original.</p>",
+            "alcance": "5 metros/nivel",
+            "duracion": "5 asaltos/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 938,
+            "nombre": "Alarma",
+            "cantidad": 0,
+            "efecto": "Hace sonar una alarma si algo entra en el área elegida.",
+            "descripcion": "<p>El lanzador deberá seleccionar el área sobre la que desea lanzar este conjuro. Una vez realizado el conjuro, cualquier criatura que entre dentro del área de efecto del conjuro provocará que suene un fuerte repiqueteo audible en un radio de 20 metros. Este radio se ve reducido en 3 metros por cada puerta interpuesta y en 6 metros por cada pared, durante un asalto. Las criaturas incorpóreas, invisibles y gaseosas activan la alarma igualmente, pero no una criatura que sea teletransportada al interior del área de efecto.</p><p>El lanzador puede elegir otra versión del conjuro: en lugar de sonar una alarma en toda la zona, solamente se activa en su mente y es la única persona que se percata de la activación de la alarma.</p>",
+            "alcance": "10 metros",
+            "duracion": "4 horas + 1/2 hora/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 935,
+            "nombre": "Caída de pluma",
+            "cantidad": 0,
+            "efecto": "Reduce el peso de criaturas y objetos en caída libre, evitando el daño por caída.",
+            "descripcion": "<p>En el momento en que se lanza este conjuro todas las criaturas y objetos que se encuentren dentro del alcance del conjuro, un cubo de 3 metros de lado y un máximo de peso de 100 kg más 100 kg por nivel del lanzador, adquieren la masa de una pluma, es decir, si están en caída libre, a partir de ese momento su velocidad descenderá hasta medio metro por segundo evitando cualquier daño por caída. Una vez terminada la duración del conjuro, los objetos afectados volverán a tener su índice de caída normal. El conjuro sólo funciona con criaturas y objetos en caída libre.</p>",
+            "alcance": "1 cubo de 3 metros",
+            "duracion": "1 asalto por nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 686,
+            "nombre": "Detectar Magia",
+            "cantidad": 1,
+            "efecto": "Revela con un aura tenue objetos o criaturas mágicas en 20 metros, salvo tras barreras.",
+            "descripcion": "<p>Con este hechizo, el conjurador se percatará de manera inmediata de todos los objetos y criaturas mágicas existentes dentro de un área de 20 metros a su alrededor. Todos los objetos e individuos de naturaleza mágica brillarán con una tenue aura sólo discernible para el lanzador. Este brillo no traspasa barreras físicas normales, como muros, puertas o baúles. Así, un anillo mágico escondido dentro de un cajón secreto brillará si está dentro del alcance del conjuro, pero el hechicero no se percatará de su presencia a menos que descubra y abra el cajón.</p>",
+            "alcance": "Radio de 20 metros",
+            "duracion": "2 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 684,
+            "nombre": "Dormir",
+            "cantidad": 0,
+            "efecto": "Duerme hasta 2d8 DG de criaturas pequeñas, dejándolas indefensas hasta que reciban un golpe.",
+            "descripcion": "<p>Este conjuro provocará que todas las criaturas dentro del alcance caigan en un sopor parecido al sueño. El conjuro sólo afectará a criaturas pequeñas, o humanoides no mayores que un hombre con 4 DG, con un máximo de 2d8 DG criaturas afectadas. Las criaturas con menos DG serán las primeras afectadas, y aquellas con menos de 1 DG serán considerados, para los efectos de este conjuro como de 1 DG. Las criaturas caerán dormidas y quedarán indefensas. No obstante, una herida o golpe no mortal despertará al individuo. Los muertos vivientes y otras cria- turas específicas son inmunes a estos efectos.</p>",
+            "alcance": "80 metros",
+            "duracion": "4d4 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 683,
+            "nombre": "Escudo",
+            "cantidad": 1,
+            "efecto": "Crea una barrera invisible que da -2 CA contra proyectiles y -4 contra otros ataques.",
+            "descripcion": "<p>Con este sortilegio se crea una barrera invisible alrededor del cuerpo del receptor del conjuro, muy próxima al mismo (unos pocos centímetros). La barrera se mueve con el aventurero imitando todos sus movimientos. Mientras surte efecto, este escudo mágico proporcionará al receptor un bonificador adicional de armadura -2 contra armas de proyectil, y -4 contra otros tipos de ataque. Si un proyectil mágico golpea el escudo, el receptor protegido por el escudo tendrá derecho a una tirada de salvación contra conjuros. Si tiene éxito en la tirada, el proyectil no causará daño alguno.</p>",
+            "alcance": "0 metros",
+            "duracion": "2 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 941,
+            "nombre": "Grasa",
+            "cantidad": 0,
+            "efecto": "Engrasa una superficie u objeto haciendo caer a quien lo use si falla la salvación.",
+            "descripcion": "<p>Con este conjuro el lanzador puede cubrir una superficie de su elección con una capa grasienta que hará la zona muy resbaladiza. Cualquiera que intente pasar por dicho lugar ha de realizar una tirada de salvación contra conjuros o caerá al suelo automáticamente. En el siguiente asalto volverá a realizar una tirada de salvación para salir de la zona, y así hasta que pase la tirada o expire el conjuro. La superficie máxima que se puede \"engrasar\" ocupa un radio de 5 metros.</p><p>Otro uso muy común de este conjuro es engrasar un objeto con el fin de dificultar su uso, como por ejemplo la espada de un enemigo. Este uso funciona exactamente igual: la criatura que pretenda usar el objeto \"engrasado\" deberá pasar la correspondiente tirada de salvación.</p>",
+            "alcance": "10 metros",
+            "duracion": "3 asaltos + 1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 931,
+            "nombre": "Identificar",
+            "cantidad": 0,
+            "efecto": "Tras concentrarse 2 horas, intenta identificar objetos mágicos con una probabilidad según el nivel.",
+            "descripcion": "<p>&gt;Este conjuro es de gran utilidad para los usuarios de la magia, pues sirve para identificar las características de otros objetos mágicos. Este proceso requiere de mucha concentración para el mago, por lo tanto es necesario que reste al menos 2 horas ininterrumpidas estudiando las auras mágicas de cada objeto antes de poder lanzar el conjuro. Si dicho estudio se ve interrumpido tendrá que comenzarse de nuevo.</p><p>El lanzador podrá identificar 1 objeto mágico por nivel de lanzador, una vez seleccionados los objetos, el Narrador realizará una tirada secreta para ver el resultado de la identificación. El lanzador tiene una probabilidad del 10% por nivel de lanzador, hasta un máximo del 90%, de identificar el objeto. Con un resultado de 91-95% no identifica nada, y un resultado de 96-100% da una identificación incorrecta. El resultado de la misma es a elección del Narrador. Por ejemplo, una espada +1, puede ser identificada como una espada maldita -1, el lanzador creerá que está en lo cierto y sólo se podrá caer en la cuenta de su error con el uso del objeto en cuestión y si resulta evidente. Se realizarán tiradas independientes por cada objeto a identificar.</p><p>Si un objeto mágico tiene más de una característica, en el momento de la identificación sólo es revelada una de ellas. Por ejemplo una varita de curación será revelada como tal pero no se sabrá cuantas cargas le quedan. El orden en el que son descubiertas las habilidades del objeto se deja a discreción del director del juego o Narrador.</p><p>Para volver a lanzar este conjuro sobre un objeto, el lanzador ha de esperar hasta subir un nivel de experiencia, tanto si no ha adivinado nada, como si es para descubrir una segunda característica del objeto.<br>Debido a las emanaciones mágicas que son necesarias trastocar para identificar objetos mágicos, el lanzador perderá un punto de constitución por cada objeto que examine. Una vez acabado el conjuro, el mago deberá descansar y recuperará un punto de constitución por hora.</p>",
+            "alcance": "0",
+            "duracion": "1 turno/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 602,
+            "nombre": "Luz",
+            "cantidad": 0,
+            "efecto": "Ilumina 20 metros alrededor o ciega a una criatura; su reverso crea oscuridad.",
+            "descripcion": "<p>Con este conjuro se ilumina un área de 20 metros alrededor del lanzador, como si éste estuviera equipado con una antorcha normal. El conjuro puede lanzarse sobre un objeto para que el mismo despida luz, como la punta de un bastón, un cetro, o incluso una espada. El conjuro también puede utilizarse para cegar a una criatura, lanzándolo directamente sobre sus ojos. La víctima deberá tener éxito en una tirada de salvación contra conjuros o quedará cegada durante 12 turnos. El conjuro de luz no funcionará en un área donde esté surtiendo efecto un conjuro de Oscuridad, y viceversa. El reverso de un conjuro de Luz es conocido como Oscuridad, y causa que un área de 20 metros de radio alrededor del lanzador o un objeto quede sumido en una oscuridad impenetrable. Ambos conjuros contrarrestan su efectos y disipan el contrario.</p>",
+            "alcance": "R 20 metros",
+            "duracion": "6 turnos + 1 turno x nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 626,
+            "nombre": "Leer Magia",
+            "cantidad": 0,
+            "efecto": "Permite leer escritura arcana, runas y pergaminos mágicos; ya leídos, no hace falta repetirlo.",
+            "descripcion": "<p>Este hechizo permitirá al lanzador leer cualquier escritura de índole arcana, así como runas y escritos mágicos en pergaminos y similares. No obstante, una vez que el hechicero lea un pergamino o escritura arcana, el contenido podrá releerse sin tener que lanzar de nuevo el conjuro. Todos los libros de conjuros están protegidos usando escritura arcana y sólo sus propietarios pueden estudiarlos sin tener que recurrir a este sortilegio. Libros de conjuros pertenecientes a otros magos/elfos desconocidos que los aventureros encuentren en el curso de sus exploraciones requerirán el uso de este conjuro para su lectura.</p>",
+            "alcance": "0",
+            "duracion": "1 turno",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 632,
+            "nombre": "Detectar el Mal",
+            "cantidad": 0,
+            "efecto": "Detecta criaturas u objetos malignos en un radio de 20 metros mediante un aura tenue.",
+            "descripcion": "<p>Gracias a este sortilegio, el conjurador podrá detectar a toda criatura u objetos malignos en un radio de 20 metros. Los objetos o individuos de naturaleza malvada brillarán con una tenue aura sólo discernible para el lanzador. El veneno o las trampas no son considerados objetos malvados y, por lo tanto, no puedan ser detectados mediante este hechizo.</p>",
+            "alcance": "20 metros",
+            "duracion": "2 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 919,
+            "nombre": "Detectar invisibilidad",
+            "cantidad": 0,
+            "efecto": "Permite ver criaturas y objetos invisibles, astrales o etéreos dentro del campo de visión.",
+            "descripcion": "<p>Al lanzar este conjuro las personas y objetos invisibles serán vistos por el lanzador, además de cualquier criatura astral o etérea.<br>Este sortilegio no detecta ilusiones ni permite al lanzador ver a través de los objetos; si la criatura u objeto invisible no están en la línea de visión del mago, éste no los detecta.</p>",
+            "alcance": "10 metros por nivel",
+            "duracion": " 5 asaltos/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 917,
+            "nombre": "Flecha ácida de Nefertiri",
+            "cantidad": 1,
+            "efecto": "Lanza una flecha de ácido que causa 2d4 de daño sin salvación posible.",
+            "descripcion": "<p>Este conjuro provoca que una flecha mágica verdosa salga de la punta del dedo índice del lanzador y se dirija al objetivo elegido por el mago. Una vez alcanza a su víctima, inflinge 2d4 puntos de daño por ácido, sin posibilidad de tirada de salvación para el objetivo, aunque si para los objetos que sean golpeados por la flecha, como pueden ser las armas o armaduras que porte el objetivo. Por cada tres niveles del lanzador, la flecha permanecerá un asalto más en el cuerpo del objetivo causando 2d4 pg más.</p>",
+            "alcance": "180 metros",
+            "duracion": "Especial",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 636,
+            "nombre": "Invisibilidad ",
+            "cantidad": 0,
+            "efecto": "Vuelve invisible a una criatura y su equipo, hasta que ataque o sea descubierta.",
+            "descripcion": "<p>Este conjuro tornará invisible a cualquier individuo u objeto elegido por el lanzador, incluyéndose a sí mismo. Cuando una criatura se vuelve invisible, todos los objetos que porta también se vuelven invisibles. Un individuo invisible permanecerá en dicho estado hasta que decida atacar, lanzar un nuevo sortilegio o sea atacado por alguien que pueda localizarlo. Un objeto invisible volverá a ser visible de nuevo si es tocado por alguien. Cualquier objeto que recoja el sujeto invisible se volverá invisible a su vez. No obstante, cualquier objeto que deje caer se tornará visible. Un objeto que sobresalga más de 3 metros del personaje invisible se volverá visible.</p>",
+            "alcance": "80 metros",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 637,
+            "nombre": "Levitar",
+            "cantidad": 1,
+            "efecto": "Hace levitar verticalmente al receptor u objeto elegido, sin poder desplazarse en horizontal.",
+            "descripcion": "<p>Usando este hechizo se crea un efecto mágico que produce que el receptor, u objeto elegido, leviten sobre el suelo, arriba y abajo, a voluntad del conjurador. No obstante, no podrá desplazarse horizontalmente por sí mismo.</p>",
+            "alcance": "0",
+            "duracion": "6 t + 1 x  nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 628,
+            "nombre": "Proyectil Mágico",
+            "cantidad": 0,
+            "efecto": "Lanza proyectiles infalibles que causan 1d6+1 de daño cada uno, más proyectiles cada cinco niveles.",
+            "descripcion": "<p>Al conjurar este sortilegio, un proyectil luminoso, parecido a una flecha, surgirá de los dedos del mago y golpeará a la víctima elegida de manera infalible siempre que se encuentre en la línea de visión del lanzador. El proyectil causa un daño de 1d6+1 y no se permite tirada de salvación para eludir sus efectos.</p><p>Cada cinco niveles de experiencia, el conjurador ganará dos proyectiles adicionales en el mismo hechizo. Así por ejemplo, a nivel 5 el lanzador dispondrá de tres proyectiles, cinco a nivel 10, siete a nivel 15 y así sucesivamente. Cada uno de estos proyectiles puede golpear objetivos diferentes.</p>",
+            "alcance": "20 metros",
+            "duracion": "Instantánea",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 641,
+            "nombre": "Telaraña",
+            "cantidad": 1,
+            "efecto": "Crea una red pegajosa que bloquea un área de 3x3x3 metros; el fuego la destruye.",
+            "descripcion": "<p>Este sortilegio crea una intrincada red de pegajosa tela de araña. La tela bloquea de manera efectiva un área de 3x3x3 metros. Criaturas enormes con gran fuerza, como los gigantes o dragones, pueden romper la red sin dificultad y no se ven afectados por su existencia. La telaraña es vulnerable al fuego, que la destruirá en dos asaltos, afectando a las criaturas que se encuentren en la maraña con 1d6 puntos de daño por fuego.</p>",
+            "alcance": "30 metros",
+            "duracion": "45 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 885,
+            "nombre": "Convocar monstruos I",
+            "cantidad": 0,
+            "efecto": "Invoca 2d4 monstruos de 1 dado de golpe que luchan hasta morir por el mago.",
+            "descripcion": "<p>En el turno siguiente al lanzamiento de este conjuro aparecen dentro del área del conjuro 2d4 monstruos de 1 dado de golpe. Estos serán seleccionados por el Narrador de su tabla de encuentros aleatorios o bien de los que pueden estar por el entorno. Los monstruos atacaran a los enemigos del mago hasta que sean abatidos o cese el conjuro, los monstruos no se ven afectados por las tiradas de moral y luchan hasta la muerte, si mueren en combate desaparecen. Las estadísticas de los monstruos son las que se indican en su ficha.</p>",
+            "alcance": "30 metros",
+            "duracion": "2 asaltos + 1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 881,
+            "nombre": "Muro de viento",
+            "cantidad": 1,
+            "efecto": "Crea una ráfaga de viento que desvía objetos ligeros, flechas y ataques de aliento.",
+            "descripcion": "<p>Este conjuro crea una ráfaga de viento de 1 metro de ancho. La fuerza de esta ventolera empujará aves pequeñas, insectos y objetos que pesen menos de 1 kg, además desviará las flechas y los proyectiles lanzados de menos de 0,5 metros. También desviará los ataques en forma de aliento y las criaturas gaseosas no podrán atravesar el muro. El muro permanecerá estático en el lugar en el que sea convocado, aunque se puede lanzar sobre un objeto, como un escudo, pudiendo moverse el susodicho, lo que hará que se traslade el muro.</p>",
+            "alcance": "10 metros por nivel",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 653,
+            "nombre": "Volar",
+            "cantidad": 1,
+            "efecto": "Permite al mago volar libremente a 40 metros por asalto, sin restricciones.",
+            "descripcion": "<p>Este conjuro permitirá al mago volar libremente sin limitaciones, con un índice de movimiento de 40 metros cada asalto.</p>",
+            "alcance": "0",
+            "duracion": "1d6 T+ 1xnivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 642,
+            "nombre": "Acelerar",
+            "cantidad": 0,
+            "efecto": "Duplica los ataques y el movimiento de hasta 20 criaturas en el alcance.",
+            "descripcion": "<p>Este hechizo permitirá al conjurador acelerar los movimientos de una criatura, o hasta un máximo de 20 receptores en un radio de 20 metros que pueden llegar a ser afectados a un tiempo. Una criatura bajo los efectos de este conjuro puede doblar el número de sus ataques en un asalto; así como duplicar su rango de movimiento, inclusive volando, nadando, corriendo, escalando, etc. Sin embargo, un conjurador afectado por este hechizo no podrá en ningún caso lanzar más de un conjuro por asalto. Los efectos de este hechizo no son acumulativos.</p>",
+            "alcance": "80 metros",
+            "duracion": "3 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 873,
+            "nombre": "Armadura natural",
+            "cantidad": 1,
+            "efecto": "Endurece la piel como piedra, dando inmunidad a ataques físicos durante varios golpes.",
+            "descripcion": "<p>Este conjuro provoca que la piel del objetivo se endurezca como la piedra haciéndolo inmune a los ataques físicos, aunque los ataques mágicos tendrán su efecto normal.<br>El conjuro dura 1d4 ataques más un ataque por cada dos niveles del lanzador; si la criatura afectada por piel de piedra sufre un ataque mágico, se descontará de los ataques que puede soportar.</p>",
+            "alcance": "Toque",
+            "duracion": "Especial",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 654,
+            "nombre": "Confusión",
+            "cantidad": 1,
+            "efecto": "Confunde a 3d6 criaturas, que no pueden actuar y a veces atacan a sus aliados.",
+            "descripcion": "<p>Este conjuro provoca un estado de confusión en 3d6 criaturas impidiendo que realicen acción alguna. En ocasiones excepcionales, a elección del Narrador, la criatura confusa puede decidir atacar a alguno de sus compañeros o enemigos, nunca así al lanzador.</p>",
+            "alcance": "40 metros",
+            "duracion": "12 asaltos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 869,
+            "nombre": "Convocar monstruos II",
+            "cantidad": 0,
+            "efecto": "Como Convocar Monstruos I, pero llama a 2d4 monstruos de 2 dados de golpe.",
+            "descripcion": "<p>El conjuro funciona igual que <i>Convocar monstruos I</i>, con la diferencia de que convoca 2d4 monstruos de 2 dados de golpe.</p>",
+            "alcance": "40 metros",
+            "duracion": " 3 asaltos + 1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 655,
+            "nombre": "Crecimiento Vegetal",
+            "cantidad": 0,
+            "efecto": "Provoca un crecimiento vegetal sobrenatural en hasta 100 metros cuadrados, dificultando el paso.",
+            "descripcion": "<p>Este peculiar hechizo causa un anormal y precipitado crecimiento de algunas plantas, tales como hierba, arbustos, plantas de enredadera, árboles, viñedos, manglares, etc. La superficie máxima de materia vegetal afectada no será nunca superior a 100 metros cuadrados. Las plantas, al verse afectadas por este conjuro, crecen de manera sobrenatural formando intrincadas marañas que entorpecen el paso y dificultan el movimiento.</p>",
+            "alcance": "40 metros",
+            "duracion": "Leer",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 260,
+            "nombre": "Cota de mallas élfica",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": "0.00",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 5,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 3,
+            "nombre": "Arco largo",
+            "cantidad": 1,
+            "descripcion": "<p>arco largo</p>",
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": "25.00",
+            "peso": "5.00",
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": "Bonificador +2",
+            "propiedadesMagicas": [
+                "De iniciativa",
+                "Mortal"
+            ]
+        },
+        {
+            "id": 18,
+            "nombre": "Cimitarra",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": "15.00",
+            "peso": "2.00",
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": "Bonificador +2",
+            "propiedadesMagicas": [
+                "Afilada"
+            ]
+        },
+        {
+            "id": 140,
+            "nombre": "Anillo de Protección +1",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "2000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 146,
+            "nombre": "Anillo de Resistencia a los elementos (fuego)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "44000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 170,
+            "nombre": "Botas élficas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "12000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 289,
+            "nombre": "Brazales de arquero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "0.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 293,
+            "nombre": "Capa élfica",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "0.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 163,
+            "nombre": "Carcaj de Weit",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "1800.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 69,
+            "nombre": "Libro de conjuros",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "15.00",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.50",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 72,
+            "nombre": "Mochila (vacía)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 74,
+            "nombre": "Odre",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 75,
+            "nombre": "Pala",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "2.00",
+            "peso": "4.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 78,
+            "nombre": "Petate",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [
+        {
+            "id": 2,
+            "nombre": "Maestría en Arco largo",
+            "nivel": 3,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador a la armadura</strong></td>\r\n<td style=\"text-align: center;\"><strong>P&eacute;rdida de iniciativa</strong></td>\r\n<td style=\"text-align: center;\"><strong>Alcance</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-1</td>\r\n<td style=\"text-align: center;\">1d4</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">20&nbsp;metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d6</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">20&nbsp;metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+1</td>\r\n<td style=\"text-align: center;\">1d8+1</td>\r\n<td style=\"text-align: center;\">-1 contra 1</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">30 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d10+2</td>\r\n<td style=\"text-align: center;\">-2 contra 1</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">35 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">1d10+4</td>\r\n<td style=\"text-align: center;\">-2 contra 2</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">40 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">1d10+6</td>\r\n<td style=\"text-align: center;\">-2 contra 2</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">45 metros</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                1,
+                4,
+                13
+            ]
+        },
+        {
+            "id": 10,
+            "nombre": "Maestría en Cimitarra",
+            "nivel": 1,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador a la armadura</strong></td>\r\n<td style=\"text-align: center;\"><strong>Desviar</strong></td>\r\n<td style=\"text-align: center;\"><strong>Desarmar</strong></td>\r\n<td style=\"text-align: center;\"><strong>Alcance</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d4</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d8</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d12</td>\r\n<td style=\"text-align: center;\">-2 contra 1</td>\r\n<td style=\"text-align: center;\">1</td>\r\n<td style=\"text-align: center;\">0</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">1d12+4</td>\r\n<td style=\"text-align: center;\">-2 contra 2</td>\r\n<td style=\"text-align: center;\">2</td>\r\n<td style=\"text-align: center;\">-1</td>\r\n<td style=\"text-align: center;\">2&nbsp;metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">1d12+6</td>\r\n<td style=\"text-align: center;\">-3 contra 3</td>\r\n<td style=\"text-align: center;\">3</td>\r\n<td style=\"text-align: center;\">-2</td>\r\n<td style=\"text-align: center;\">3&nbsp;metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+8</td>\r\n<td style=\"text-align: center;\">1d12+8</td>\r\n<td style=\"text-align: center;\">-4 contra 3</td>\r\n<td style=\"text-align: center;\">4</td>\r\n<td style=\"text-align: center;\">-4</td>\r\n<td style=\"text-align: center;\">5&nbsp;metros</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                1,
+                4,
+                6,
+                8
+            ]
+        },
+        {
+            "id": 67,
+            "nombre": "Maestría en Kumade",
+            "nivel": 0,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador a la armadura</strong></td>\r\n<td style=\"text-align: center;\"><strong>Enganchar</strong></td>\r\n<td style=\"text-align: center;\"><strong>Desviar</strong></td>\r\n<td style=\"text-align: center;\"><strong>Desarmar</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d8</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d8</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">0</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">0</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d10</td>\r\n<td style=\"text-align: center;\">-1 contra 1</td>\r\n<td style=\"text-align: center;\">0</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">0</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">2d6</td>\r\n<td style=\"text-align: center;\">-2 contra 1</td>\r\n<td style=\"text-align: center;\">-1</td>\r\n<td style=\"text-align: center;\">1</td>\r\n<td style=\"text-align: center;\">-1</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">2d6+2</td>\r\n<td style=\"text-align: center;\">-2 contra 2</td>\r\n<td style=\"text-align: center;\">-2</td>\r\n<td style=\"text-align: center;\">1</td>\r\n<td style=\"text-align: center;\">-2</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+8</td>\r\n<td style=\"text-align: center;\">2d6+4</td>\r\n<td style=\"text-align: center;\">-3 contra 2</td>\r\n<td style=\"text-align: center;\">-3</td>\r\n<td style=\"text-align: center;\">2</td>\r\n<td style=\"text-align: center;\">-3</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                4,
+                6,
+                8,
+                10
+            ]
+        }
+    ],
+    "privado": false,
+    "creadoEn": "2018-11-08T00:30:27+00:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Elenduïl Bosquesombrío",
+            "jugador": "Sergio",
+            "nivel": 8,
+            "clase": "Elfo",
+            "origen": null,
+            "alineamiento": "Neutral",
+            "altura": "1,54 m",
+            "peso": "47 kg",
+            "sexo": "Varón",
+            "edad": "237",
+            "cabello": "Rubio y largo",
+            "ojos": "Verdes con motas grises",
+            "marcas": null,
+            "notas": null,
+            "historia": "De familia acomodada próxima a la nobleza élfica, Elendüil nunca se sintió cómodo entre los protocolos y los eventos de la corte. Obligado por su linaje, durante años tuvo que asistir a recepciones de extranjeros en el bosque donde los elfos tenían su reino. Mientras tanto, recorría el bosque, a veces rastreando alimañas, otras ayudando a la fauna y flora en apuros, hasta los límites donde comenzaban las praderas de los humanos. A veces incluso soñaba con ir más allá, pero las advertencias de su paciente padre siempre le disuadían.\n\r\nTodo eso cambió. En la enésima recepción a la que no quería asistir, conoció a una mujer intrigante de la que habían llegado noticias incluso al interior de aquel bosque. Se sorprendió al darse cuenta de que las historias se quedaban cortas, y de que quería saber más. Así, cuando Mina marchó él la acompañó en la distancia hasta los límites del bosque, sin ser descubierto por ella ni sus compatriotas. No había decidido, al menos conscientemente, de que aquel sería el día de hacer lo que tantas veces no pudo: explorar más allá del bosque.\n\r\nNo fue hasta tres días después que se acercó al campamento de Mina, donde alguien ya le tenía preparada la cena y un hueco al lado de la hoguera. Sin apenas palabras, se sentó y disfrutó aquella noche como nunca ha disfrutado."
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 13,
+                "modificador": 1
+            },
+            "des": {
+                "puntuacion": 16,
+                "modificador": 2
+            },
+            "con": {
+                "puntuacion": 16,
+                "modificador": 2
+            },
+            "int": {
+                "puntuacion": 15,
+                "modificador": 1
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 12,
+                "modificador": 0
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 8
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 9
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 9
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 9
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 11
+            }
+        },
+        "pg": 53,
+        "dg": 6,
+        "iniciativa": {
+            "total": 2,
+            "caract": 2
+        },
+        "mov": {
+            "base": 40,
+            "combate": 13,
+            "carrera": 80,
+            "cargado": 20,
+            "media": 37
+        },
+        "habilidades_especiales": {
+            "2": 2,
+            "3": 3
+        },
+        "ataques": {},
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 14,
+            "escudo": 0,
+            "otros": -1,
+            "armadura": -4,
+            "base_sin_armadura": 9,
+            "des": -2,
+            "total": 17,
+            "sorprendido": 15
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 3
+            },
+            "N2": {
+                "nivel": 3
+            },
+            "N3": {
+                "nivel": 2
+            },
+            "N4": {
+                "nivel": 2
+            }
+        },
+        "maestrias": {
+            "puntos": {
+                "totales": 4,
+                "disponibles": 0
+            },
+            "datos": [
+                {
+                    "id": 2,
+                    "nombre": "Arco largo",
+                    "nivel": 3,
+                    "nivelNombre": "Experto",
+                    "ataque": 2,
+                    "dano": "1d10+2",
+                    "efecto": "Alcance a distancia, Bonificador a la armadura, Pérdida de Iniciativa"
+                },
+                {
+                    "id": 10,
+                    "nombre": "Cimitarra",
+                    "nivel": 1,
+                    "nivelNombre": "Básico",
+                    "ataque": 0,
+                    "dano": "1d8",
+                    "efecto": "Alcance a distancia, Bonificador a la armadura, Desarmar, Desviar"
+                },
+                {
+                    "id": 67,
+                    "nombre": "Kumade",
+                    "nivel": 0,
+                    "nivelNombre": "Sin entrenar",
+                    "ataque": 0,
+                    "dano": "1d8",
+                    "efecto": "Bonificador a la armadura, Desarmar, Desviar, Enganchar"
+                }
+            ]
+        },
+        "armas": [
+            {
+                "nombre": "Arco largo +2 De iniciativa Mortal",
+                "ataqueCaract": 2,
+                "ataqueMagia": 2,
+                "ataque": 11,
+                "dano": "1d10+2",
+                "maestria": {}
+            },
+            {
+                "nombre": "Cimitarra +2 Afilada",
+                "ataqueCaract": 1,
+                "ataqueMagia": 2,
+                "ataque": 8,
+                "dano": "1d8+3",
+                "danoCaract": 1,
+                "danoMagia": 2,
+                "maestria": {}
+            }
+        ],
+        "habilidades_extendidas": {
+            "habilidades": [
+                {
+                    "nombre": "Acrobacias",
+                    "nivel": "2"
+                },
+                {
+                    "nombre": "Alquimia",
+                    "nivel": "4"
+                },
+                {
+                    "nombre": "Atletismo",
+                    "nivel": "2"
+                },
+                {
+                    "nombre": "Diplomacia",
+                    "nivel": "2"
+                },
+                {
+                    "nombre": "Empatía animal (zorro)",
+                    "nivel": "3"
+                },
+                {
+                    "nombre": "Folclore élfico",
+                    "nivel": "4"
+                },
+                {
+                    "nombre": "Historia",
+                    "nivel": "2"
+                },
+                {
+                    "nombre": "Leyes",
+                    "nivel": "2"
+                },
+                {
+                    "nombre": "Rastrear",
+                    "nivel": "3"
+                },
+                {
+                    "nombre": "Saber natural",
+                    "nivel": "2"
+                }
+            ],
+            "puntos": {
+                "disponibles": 0,
+                "totales": 26
+            }
+        }
+    }
+}

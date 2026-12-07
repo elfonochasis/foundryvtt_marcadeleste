@@ -12,7 +12,8 @@
   "cost": 0,
   "equipped": false,
   "acBonus": 0,
-  "saveBonus": 0
+  "saveBonus": 0,
+  "abilityMods": []
  },
  "effects": [],
  "folder": null,

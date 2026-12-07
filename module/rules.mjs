@@ -18,7 +18,14 @@ export const rowFor = (cls, level) => {
 };
 const physical = a => a.items.filter(i => typeof i.system.quantity === "number");
 const equipped = (a, t) => a.items.filter(i => i.type === t && i.system.equipped);
-const armorSum = a => equipped(a, "armor").reduce((t, i) => t + i.system.acBonus, 0) + equipped(a, "equipment").reduce((t, i) => t + i.system.acBonus, 0) + defensiveBonus(a);
+/** Anillos y capas de protección no se acumulan (cuenta el mejor); la capa solo mejora la CA con ropa o armadura de cuero no mágica (Compendio). */
+const isProt = i => /protecci[oó]n/i.test(i.name) && i.system.acBonus > 0;
+const armorSum = a => {
+  const body = equipped(a, "armor").filter(i => (i.system.slot || "body") === "body"), plainLeather = !body.length || body.every(i => /cuero/i.test(i.name) && !/\+\d/.test(i.name) && i.system.acBonus <= 2);
+  const prot = equipped(a, "equipment").filter(isProt).filter(i => !/^capa/i.test(i.name) || plainLeather);
+  return equipped(a, "armor").reduce((t, i) => t + i.system.acBonus, 0) + equipped(a, "equipment").filter(i => !isProt(i)).reduce((t, i) => t + i.system.acBonus, 0)
+    + Math.max(0, ...prot.map(i => i.system.acBonus)) + defensiveBonus(a);
+};
 /** Bonificadores situacionales (de especie y clase): «+3 contra conjuros», «+1 al atacar a goblins»… */
 export const situational = (actor, applies) => [actor.system, actor.system.class1, actor.system.class2, actor.system.speciesItem].filter(Boolean)
   .flatMap(i => ((i.system ?? i).situational ?? []).map(s => ({ label: s.label, value: s.value, applies: s.applies }))).filter(s => s.applies === applies);

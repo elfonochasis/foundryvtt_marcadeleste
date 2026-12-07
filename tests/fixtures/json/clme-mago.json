@@ -1,0 +1,767 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Mago aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": true,
+        "sab": true,
+        "car": false
+    },
+    "pg": [
+        2,
+        4,
+        2,
+        1,
+        4
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 4,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": true,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "167",
+                "texto": "Conjuros arcanos",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "mago",
+        "juego": "clme",
+        "armasPermitidasModo": "lista",
+        "armasPermitidas": [
+            "baston",
+            "daga",
+            "dardo",
+            "garrote"
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "int"
+        ],
+        "id": 49,
+        "nombre": "Mago",
+        "descripcion": "<p><strong>Característica principal:</strong> inteligencia (INT)<br /><strong>Dado de golpe:</strong> d4<br /><strong>Alineamiento:</strong> cualquiera<br /><strong>Armas:</strong> bastón, daga, dardo y garrote<br /><strong>Armaduras:</strong> ninguna</p><p>Aquellos versados en el uso de las fuerzas arcanas, en la manipulación de la energía mágica que impregna el mundo de la Marca del Este y en su empleo ofensivo son conocidos como conjuradores, brujos, hechiceros o, más comúnmente, magos. Los magos son capaces de lanzar potentes conjuros a medida que ganan niveles y experiencia. Los magos pasan gran parte de su vida estudiando y memorizando complicadas fórmulas arcanas que transcriben en su inseparable libro de conjuros, herramienta fundamental del mago y pieza imprescindible para ejercer su arte. Debido a la movilidad y destreza que precisan para realizar los complicados gestos y movimientos que requiere el uso de la magia, los conjuradores no pueden llevar ningún tipo de armadura o escudo. En cuanto a las armas más tangibles, apenas tienen experiencia empleando pequeñas armas para defensa personal, tales como dagas, cuchillos y bastones.</p><p>Muchos magos y hechiceros de renombre han horadado las tierras de Valion, Cirinea y Ziyarid. Nombres como Fistan, Nefertiri, Karkemish, Talandar, Usher, Uztum o Malifax son ampliamente reconocidos, y algunos incluso perviven a través de sus creaciones: conjuros que pasan de mago en mago y que conservan el nombre de sus creadores a modo de reconocimiento.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20801,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": 5,
+            "conjurosN1": 4,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 1,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": null,
+            "id": 809,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [
+        {
+            "id": 1413,
+            "nombre": "Laberinto",
+            "cantidad": 1,
+            "efecto": "Envía a la víctima a un laberinto extradimensional cuya duración de retención depende de su inteligencia.",
+            "descripcion": "<p>El conjurador enviará a la víctima de este hechizo a un laberinto extradimensional. El número de asaltos que el sujeto permanecerá allí retenido es determinado por su inteligencia:</p><p>#### Tabla de tiempo de retención en el laberinto</p><p>| Inteligencia | Tiempo de retención | |---|---| | 0-2 | 2d4 días | | 3-5 | 1d4 días | | 6-8 | 5d4 horas | | 9-12 | 4d4 minutos | | 13-15 | 3d4 asaltos | | 16-17 | 2d4 asaltos | | 18 o más | 1d4 asaltos |</p><p>Los minotauros son inmunes a este conjuro.</p>",
+            "alcance": "15 metros",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1380,
+            "nombre": "Hechizar a las masas",
+            "cantidad": 1,
+            "efecto": "Como Hechizar Persona pero afecta al doble de DG/niveles, con -2 a la salvación de CAR.",
+            "descripcion": "<p>Este potente conjuro funciona como hechizar persona. Sin embargo, el total de DG/niveles que se verán afectados se eleva hasta el doble del nivel del lanzador. Todas las criaturas afectadas realizarán sus tiradas de salvación de CAR con un penalizador de -2. Si hay más criaturas dentro del alcance de las que pueden ser hechizadas, el lanzador elige una a una el orden en el que se ven afectadas, hasta llegar al límite de DG/niveles permitido.</p>",
+            "alcance": "15 metros",
+            "duracion": "1 día/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CAR niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1403,
+            "nombre": "Invisibilidad",
+            "cantidad": 1,
+            "efecto": "Vuelve invisible a una criatura y su equipo, hasta que ataque, lance un conjuro o sea descubierta.",
+            "descripcion": "<p>Este conjuro tornará invisible a cualquier individuo u objeto elegido por el lanzador, incluyéndose a sí mismo. Cuando una criatura se vuelve invisible, todos los objetos que porta también se vuelven invisibles. Un individuo invisible permanecerá en dicho estado hasta que decida atacar, lanzar un nuevo sortilegio o sea atacado por alguien que pueda localizarlo. Un objeto invisible volverá a ser visible de nuevo si es tocado por alguien. Cualquier objeto que recoja el sujeto invisible se volverá invisible a su vez. No obstante, cualquier objeto que deje caer se tornará visible. Un objeto que sobresalga más de 3 metros de la criatura invisible se volverá visible. Una fuente de luz tampoco desaparecerá del todo. La fuente será invisible, pero no así la luz proyectada a más de 3 metros del lanzador.</p>",
+            "alcance": "toque",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1516,
+            "nombre": "Protección contra el mal/bien en grupo",
+            "cantidad": 0,
+            "efecto": "Como Protección contra el mal/bien, pero extiende el +2 a la CA y salvaciones a todos en un radio de 3 metros.",
+            "descripcion": "<p>Este hechizo crea una esfera invisible de 3 metros de radio alrededor del lanzador, de manera que este y todo el que permanezca dentro del área afectada ganará un +2 a su CA y a todas sus tiradas de salvación, mientras dure el efecto del conjuro, contra criaturas malignas o benignas, a elección del lanzador. Adicionalmente, todo individuo bajo los efectos de un conjuro de hechizar persona no podrá atacar al conjurador ni a los compañeros dentro del área. Este conjuro no contrarresta los efectos dañinos de un proyectil mágico, pero bloquea efectivamente los efectos de los conjuros de encantamiento y control mental.</p>",
+            "alcance": "radio de 3 metros",
+            "duracion": "3 asaltos/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1394,
+            "nombre": "Imagen reflejada",
+            "cantidad": 1,
+            "efecto": "Crea 1d4 reflejos ilusorios del mago que absorben ataques hasta desaparecer uno a uno.",
+            "descripcion": "<p>Gracias a este conjuro, el lanzador podrá crear 1d4 reflejos de su propia imagen que imitarán todos sus movimientos, siendo indistinguibles. Estas imágenes aparecerán próximas al lanzador y se moverán a la par que él mismo. El lanzador no necesita mantener la concentración y sus imágenes reflejadas permanecerán junto a él hasta que se agote el conjuro. Las imágenes no son reales y no pueden, por tanto, realizar tareas, pues son una mera ilusión. Cualquier ataque sobre el lanzador golpeará primero contra una de estas imágenes, haciendo que desaparezca hasta que no quede ninguna.</p>",
+            "alcance": "15 metros",
+            "duracion": "3 asaltos/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1238,
+            "nombre": "Cambiar de forma",
+            "cantidad": 0,
+            "efecto": "Permite transformarse en cualquier ser vivo conocido, adoptando sus características salvo sus poderes mágicos.",
+            "descripcion": "<p>Este conjuro permite al lanzador cambiar su forma por la de cualquier cosa viva que conozca una vez por asalto, excepto por un dios o su avatar. Una vez transformado, el lanzador asume todas las características de la criatura en la que se transforma, excepto la resistencia a la magia y las habilidades mágicas innatas (la capacidad de petrificar de un basilisco por ejemplo). El lanzador retiene la inteligencia de su forma anterior, pudiendo lanzar sus conjuros de forma normal, siempre que la criatura tenga la capacidad de hablar y brazos para realizar los movimientos necesarios que desencadenan un conjuro. El lanzador puede cambiar tantas veces como desee de forma mientras dure el hechizo, aunque solo una vez en un mismo asalto. Cualquier criatura en la que se transforme el conjurador mantendrá los puntos de golpe que tuviera el lanzador en el momento del cambio.</p><p>No es necesaria ningún tipo de tirada, de característica o de salvación, para realizar las transformaciones, pues se producen de manera automática. Este conjuro no se puede lanzar sobre ninguna criatura, únicamente tiene efecto sobre el propio lanzador.</p>",
+            "alcance": "ver texto",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1564,
+            "nombre": "Salto",
+            "cantidad": 0,
+            "efecto": "Permite al objetivo saltar 10 metros adelante, 3 atrás o 5 hacia arriba cada turno.",
+            "descripcion": "<p>Este conjuro puede ser lanzado sobre el propio lanzador o sobre cualquier criatura que toque. Una vez realizado el conjuro, el objetivo del mismo podrá saltar 10 metros hacia delante, 3 hacia atrás o 5 hacia arriba hasta agotar su duración. Este salto no impide al aventurero efectuar la acción que desee durante su asalto; por ejemplo, permitiéndole saltar y atacar durante un mismo asalto.</p>",
+            "alcance": "toque",
+            "duracion": "1 turno/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1613,
+            "nombre": "Truco de la cuerda",
+            "cantidad": 0,
+            "efecto": "Hace ascender una cuerda hasta un espacio extradimensional donde caben diez criaturas ocultas de la vista.",
+            "descripcion": "<p>Este conjuro ha de ser lanzado sobre un trozo de cuerda y un extremo de la misma se alzará verticalmente como si estuviera colgada de un techo. Cualquier criatura que suba por la cuerda accederá a un espacio extradimensional del que realmente cuelga la cuerda. En este espacio caben hasta diez criaturas humanoides de tamaño normal. Una vez arriba, las criaturas pueden tirar de la cuerda y subirla al espacio extradimensional, con lo que su ubicación quedaría totalmente oculta. Las criaturas pueden ver perfectamente a través del espacio extradimensional y han de bajar del mismo antes de la expiración del conjuro, de lo contrario caerán desde la altura a la que subieron que será la de la cuerda, al menos 3 metros, y sufrirán el daño por caída correspondiente.</p>",
+            "alcance": "toque",
+            "duracion": "1 hora/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1511,
+            "nombre": "Portal interdimensional",
+            "cantidad": 0,
+            "efecto": "Abre una puerta a otro plano para que una criatura poderosa nombrada por el lanzador la cruce y le preste ayuda, a su discreción.",
+            "descripcion": "<p>Este conjuro crea una puerta interdimensional entre el plano de existencia en el que se encuentre el lanzador y el plano de existencia de una criatura específica de gran poder, como un dios, demonio, etc., que permite a esta última cruzar la puerta para llegar al plano del lanzador. Cuando el mago lanza el conjuro debe mencionar el nombre de la criatura que quiere que le ayude y que puede cruzar la puerta.</p><p>Una vez que la criatura aparece, el mago solicita ayuda a la criatura, la cual, en función de su alineamiento y del cometido que se le solicita, puede acceder a conceder la ayuda al conjurador y pedir un pago a cambio, o decidir que el asunto no tiene la importancia como para que lo hayan molestado y marcharse, o bien colegir que lo que le piden va contra sus convicciones y atacar al propio lanzador, en cualquier caso será el Narrador quien decida la actitud de la criatura llamada.</p><p>También es posible usar este conjuro para viajar entre planos.</p>",
+            "alcance": "15 metros",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "2",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1415,
+            "nombre": "Leer y comprender lenguas",
+            "cantidad": 1,
+            "efecto": "Permite leer y comprender cualquier idioma o lengua, aunque no permite hablarlo.",
+            "descripcion": "<p>Este conjuro permitirá al lanzador comprender y leer cualquier lengua o idioma, no así hablar dicha lengua.</p>",
+            "alcance": "2 metros",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1341,
+            "nombre": "Escudo",
+            "cantidad": 1,
+            "efecto": "Crea una barrera invisible que otorga CA 16-18 según el tipo de ataque, con inmunidad a proyectil mágico.",
+            "descripcion": "<p>Con este sortilegio se crea un muro invisible frente al lanzador del conjuro. La barrera se mueve con el aventurero imitando todos sus movimientos. Mientras permanezca en efecto, el escudo mágico proporciona la siguiente clase de armadura al lanzador: CA 16 contra ataques cuerpo a cuerpo; CA 17 contra proyectiles de arcos, ballestas u hondas; CA 18 contra proyectiles arrojados a mano, como lanzas, jabalinas o dagas. El lanzador puede añadir su bonificador por DES a la CA otorgada. Este conjuro también proporciona total inmunidad contra el conjuro proyectil mágico. Otros ataques realizados desde direcciones diferentes a la frontal no se ven afectados por el escudo.</p>",
+            "alcance": "ver texto",
+            "duracion": "1 turno/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1415,
+            "nombre": "Leer y comprender lenguas",
+            "cantidad": 1,
+            "efecto": "Permite leer y comprender cualquier idioma o lengua, aunque no permite hablarlo.",
+            "descripcion": "<p>Este conjuro permitirá al lanzador comprender y leer cualquier lengua o idioma, no así hablar dicha lengua.</p>",
+            "alcance": "2 metros",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1244,
+            "nombre": "Cerrar portal",
+            "cantidad": 0,
+            "efecto": "Bloquea mágicamente una puerta como si tuviera cerrojo; lo anula Abrir o Disipar Magia.",
+            "descripcion": "<p>Este conjuro bloqueará mágicamente una puerta, o similar, como si poseyera una cerradura u otro tipo de cerrojo. Un conjuro de apertura o disipar magia cancelará los efectos de cerrar portal.</p>",
+            "alcance": "15 metros",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1325,
+            "nombre": "Dormir",
+            "cantidad": 0,
+            "efecto": "Duerme hasta 2d4 DG de criaturas pequeñas, dejándolas indefensas hasta que reciban un golpe.",
+            "descripcion": "<p>Este conjuro provocará que todas las criaturas dentro de su alcance caigan en un sopor parecido al sueño. El conjuro solo afectará a criaturas pequeñas, o humanoides no mayores que un hombre con 4 DG o menos, con un máximo de 2d4 DG de criaturas afectadas. Las criaturas con menos DG serán las primeras afectadas, y aquellas con menos de 1 DG serán consideradas, para los efectos de este conjuro, como 1 dado de golpe. Las criaturas caerán dormidas y quedarán indefensas. No obstante, una herida o golpe no mortal despertará al sujeto afectado. Los muertos vivientes y otras criaturas específicas son inmunes a estos efectos.</p>",
+            "alcance": "área de 20 metros",
+            "duracion": "1 turno/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1338,
+            "nombre": "Escalada de araña",
+            "cantidad": 0,
+            "efecto": "Permite trepar como una araña por paredes y techos, a mitad de velocidad.",
+            "descripcion": "<p>Gracias a este conjuro, el lanzador o la criatura elegida, podrá trepar por muros, paredes y techo como si se tratase de una araña, pudiendo moverse de esta forma a la mitad de su rango de movimiento habitual.</p>",
+            "alcance": "toque",
+            "duracion": "2 asaltos/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1291,
+            "nombre": "Descarga eléctrica",
+            "cantidad": 1,
+            "efecto": "Transmite una descarga eléctrica al tocar, causando 1d8+1 de daño por nivel del lanzador.",
+            "descripcion": "<p>El lanzador es capaz de transmitir una potente descarga eléctrica al contacto con su mano. El daño producido es de 1d8+1 por nivel del lanzador. Por ejemplo, un lanzador de nivel 3 causará 1d8+3 puntos de daño. Un objetivo que trate activamente de evitar ser tocado por la mano electrificada forzará al lanzador a realizar una tirada de ataque de toque. El conjuro termina una vez sea aplicada la descarga con éxito. La descarga se puede transmitir a través de objetos metálicos.</p>",
+            "alcance": "toque",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1437,
+            "nombre": "Manos ardientes",
+            "cantidad": 0,
+            "efecto": "Lanza llamas en abanico que causan 1d2+1 por nivel de daño a quien esté cerca.",
+            "descripcion": "<p>Una vez lanzado este conjuro, brotan a través de las puntas de los dedos del lanzador unas llamas abrasadoras que arrasan lo que encuentran a su paso hasta una distancia de 2 metros. Salen 10 chorros en forma de abanico y abarcan un arco aproximado de 120 grados. Cualquiera que se halle dentro del área de efecto del conjuro sufrirá 1d2 puntos de golpe + 1 PG por nivel del lanzador. Cualquier material inflamable dentro de la zona afectada arde automáticamente sin ningún tipo de tirada de salvación.</p>",
+            "alcance": "2 metros",
+            "duracion": "instantáneo",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1232,
+            "nombre": "Borrar",
+            "cantidad": 1,
+            "efecto": "Borra escritura normal siempre; la mágica peligrosa requiere una tirada de INT al tocarla.",
+            "descripcion": "<p>El lanzador, gracias a este conjuro, puede borrar todo tipo de escritura normal y mágica incluyendo la propia del conjuro de marca arcana, ya sea en un libro, pergamino, runas, etc. La escritura no mágica será borrada siempre. En lo tocante a la escritura mágica de naturaleza peligrosa, como las runas explosivas, el conjurador deberá tocar las mismas y realizar una tirada de característica de INT. Un fallo indica que el borrado tiene éxito pero el efecto pernicioso se activa.</p>",
+            "alcance": "15 metros o toque",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1197,
+            "nombre": "Alterar atributo",
+            "cantidad": 1,
+            "efecto": "Aumenta o disminuye en 1d4 puntos cualquier característica de una criatura, con salvación de CON para evitarlo.",
+            "descripcion": "<p>El lanzador es capaz de aumentar o disminuir en 1d4 puntos cualquiera de las seis características básicas de una criatura.</p>",
+            "alcance": "toque",
+            "duracion": "1 hora/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CON niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1229,
+            "nombre": "Boca mágica",
+            "cantidad": 0,
+            "efecto": "Encanta un objeto para que emita un mensaje de hasta 25 palabras al cumplirse una condición fijada por el lanzador.",
+            "descripcion": "<p>Este conjuro confiere a un objeto una boca mágica, que se activará siempre que se cumplan unas condiciones establecidas por el lanzador (condiciones que deben estar basadas en la imagen o el sonido). La boca emitirá un mensaje de no más de 25 palabras, en una de las lenguas conocidas por el mago.</p>",
+            "alcance": "toque",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1233,
+            "nombre": "Bruma",
+            "cantidad": 0,
+            "efecto": "Crea una bruma de unos 15x6x6 metros que dificulta la visión, incluida la infravisión, hasta que la disipe el viento.",
+            "descripcion": "<p>El lanzador es capaz de crear una bruma mágica para cubrir un área de unos 15x6x6 metros aproximadamente, dificultando así la visión en la zona (incluyendo visión en la oscuridad e infravisión). Un viento moderado bastará para disipar la bruma.</p>",
+            "alcance": "40 metros",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1355,
+            "nombre": "Estallar",
+            "cantidad": 1,
+            "efecto": "Rompe cristal u objetos quebradizos de hasta 0,5 kg por nivel en 8x8 metros, o 5 kg si se enfoca en uno solo.",
+            "descripcion": "<p>Este conjuro crea una onda sónica que rompe en docenas de pedazos cualquier cristal o sustancia quebradiza dentro de un área de 8 x 8 metros. Cosas como pociones, ventanas, espejos, etc., son vulnerables a este hechizo siempre que su peso no sea mayor a 0,5 kilos por nivel de lanzador. Si el conjuro se concentra en un único objeto, el elemento puede pesar hasta 5 kilos por nivel de lanzador y se verá afectado sin importar el material o su composición. Todos los objetos inanimados tienen derecho a una tirada de salvación de constitución para evitar los efectos de este conjuro. A discreción del Narrador, cualquier criatura de material frágil (como un gólem de cristal) recibirá 1d6 puntos de daño por nivel del lanzador, con derecho a una tirada de salvación de CON que puede reducir este daño a la mitad.</p>",
+            "alcance": "15 metros",
+            "duracion": "instantáneo",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "ver texto",
+            "resistenciaAConjuros": "ver texto"
+        },
+        {
+            "id": 1407,
+            "nombre": "Invisibilidad en grupo",
+            "cantidad": 0,
+            "efecto": "Vuelve invisible a todos en 3 metros del lanzador, hasta que se alejen o ataquen.",
+            "descripcion": "<p>Este conjuro tiene el mismo efecto que el conjuro invisibilidad, pero afectará a toda criatura dentro de un radio de 3 metros alrededor del lanzador. Toda persona o criatura que se aleje más allá de 3 metros del lanzador se volverá visible de inmediato. Si el conjurador o cualquiera de los invisibles decide atacar o lanzar un nuevo conjuro, el efecto de la invisibilidad se disipará de inmediato para todos. Las criaturas invisibles no pueden verse las unas a las otras.</p>",
+            "alcance": "ver texto",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1189,
+            "nombre": "Acelerar/ralentizar",
+            "cantidad": 1,
+            "efecto": "Duplica ataques y movimiento de una criatura; su reverso los reduce a la mitad.",
+            "descripcion": "<p>Este hechizo permitirá al conjurador acelerar los movimientos de un individuo. Una criatura bajo los efectos de este conjuro puede doblar el número de sus ataques en un asalto, así como duplicar su rango de movimiento, inclusive volando, nadando, corriendo, escalando, etc. Sin embargo, un conjurador afectado por este hechizo no podrá en ningún caso lanzar más de un conjuro por asalto. Los efectos de este sortilegio no son acumulativos.</p><p>El reverso de este conjuro, ralentizar, reduce a la mitad el rango de movimiento de la criatura afectada y el número de ataques que puede realizar.</p>",
+            "alcance": "15 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CON niega",
+            "resistenciaAConjuros": "sí"
+        }
+    ],
+    "equipo": [
+        {
+            "id": 522,
+            "nombre": "Daga",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 3,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": 6,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 814,
+            "nombre": "Brazales +8",
+            "cantidad": 1,
+            "descripcion": "<p><strong>Brazales +8:</strong> igual que los brazales +4, pero conceden un bonificador de +8.</p>",
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": 64000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 8,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 648,
+            "nombre": "Comida de taberna, buena",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 1,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 778,
+            "nombre": "Gargantilla de esmeraldas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Mago aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Mago",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": false,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": true,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            }
+        },
+        "pg": 18,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "167",
+                "texto": "Conjuros arcanos"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            }
+        ],
+        "ba_propio": 1,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 0,
+            "otros": 8,
+            "armadura": 0,
+            "total": 19,
+            "sorprendido": 18
+        },
+        "conjuros": {
+            "N0": {
+                "nivel": 5,
+                "adicionales": 0
+            },
+            "N1": {
+                "nivel": 4,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Daga",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 3,
+                "ataqueBaPropio": 1,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d4+2",
+                "danoCaract": 2,
+                "danoMagia": 0
+            }
+        ],
+        "lc": {
+            "ligera": 16,
+            "media": 48
+        }
+    }
+}

@@ -1,0 +1,1011 @@
+{
+    "formatoVersion": 2,
+    "id": 208,
+    "personaje": "Morgano",
+    "jugador": "Sergio",
+    "juego": "alme",
+    "nivel": 10,
+    "origen": null,
+    "alineamiento": "Neutral",
+    "altura": "1,82 m",
+    "peso": "78 kg",
+    "sexo": "Varón",
+    "edad": "26",
+    "cabello": "Moreno",
+    "ojos": "verdes",
+    "marcas": "cicatriz en el ojo izquierdo",
+    "descripcion": "<p>Moreno es un hombre alto y esbelto, aunque no especialmente corpulento. Est&aacute; entrenado en el rastreo dentro de los bosques, y siempre va acompa&ntilde;ado de un lobo que le ayuda en su misi&oacute;n. No suele gustarle demasiado el combate, pero su espada corta se ha ba&ntilde;ado en sangre de goblins y algunos gnolls durante los &uacute;ltimos a&ntilde;os.</p>",
+    "historia": "<p>Nacido en una peque&ntilde;a pero pr&oacute;spera aldea al pie de las monta&ntilde;as del norte, en un valle regado por un caudaloso r&iacute;o en el duro invierno, y moderado en verano, Morgano creci&oacute; acompa&ntilde;ando a su padre como porteador de los m&uacute;ltiples aventureros que acuden cada a&ntilde;o en busca de piedras preciosas y quiz&aacute; oro en las monta&ntilde;as. De eso vive su aldea, de guiar por los frondosos bosques a los que buscan hacerse ricos. En la &eacute;poca m&aacute;s dura, cuando los extranjeros ya se han marchado para volver al a&ntilde;o siguiente, se dedic&oacute; a cazar en los bosques que tan bien conoce. All&iacute; se top&oacute; una vez con Miska, un lobo herido acosado por los goblins que viv&iacute;an en el coraz&oacute;n del bosque. Tras dar buena cuenta de aquellos bichos, san&oacute; y cuid&oacute; del lobo, que para su sorpresa, no quiso marcharse. Desde entonces son u&ntilde;a y carne.</p>\r\n<p>Un d&iacute;a, siguiendo el rastro de unos goblins que se acercaron demasiado, acab&oacute; encontr&aacute;ndose en las lindes de un bosque enorme. All&iacute; conoci&oacute; a Elend&uuml;il y enseguida se hicieron amigos. Meses despu&eacute;s apareci&oacute; en la aldea junto con un par de compa&ntilde;eros de viaje, y es cuando conoci&oacute; a Mina. Necesitaba un explorador que conociese bien aquellos bosques, y &eacute;l ser&iacute;a su hombre. Desde entonces, viendo de lo que era capaz aquella mujer, ha continuado siendo su explorador all&aacute; donde les llevase el camino.</p>",
+    "notas": null,
+    "caracteristicas": {
+        "fue": 13,
+        "des": 13,
+        "con": 14,
+        "int": 12,
+        "sab": 14,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        "8",
+        "3",
+        "2",
+        "8",
+        "6",
+        "4",
+        "6",
+        "4",
+        "8"
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": {
+        "1": {
+            "nivel": "3",
+            "nombre": "Atletismo"
+        },
+        "2": {
+            "nivel": "6",
+            "nombre": "Empatía animal (cánidos)"
+        },
+        "3": {
+            "nivel": "2",
+            "nombre": "Folclore (norteños)"
+        },
+        "4": {
+            "nivel": "3",
+            "nombre": "Geografía"
+        },
+        "5": {
+            "nivel": "2",
+            "nombre": "Montar trampas"
+        },
+        "6": {
+            "nivel": "3",
+            "nombre": "Oficio (cazador)"
+        },
+        "7": {
+            "nivel": "7",
+            "nombre": "Rastrear"
+        },
+        "8": {
+            "nivel": "5",
+            "nombre": "Saber natural"
+        }
+    },
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": true,
+        "habilidadesExtendidas": true,
+        "maestrias": true
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": 12,
+        "reqDes": 9,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 12,
+        "reqCar": null,
+        "dg": 8,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": 5,
+                "texto": "+1 por nivel al ataque contra goblinoides y gigantes",
+                "descripcion": "+1 por nivel al ataque contra goblinoides y gigantes"
+            },
+            {
+                "codigo": 6,
+                "texto": "Sólo sorprendido con 1 en 1d6",
+                "descripcion": "Sólo sorprendido con 1 en 1d6"
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "Bueno"
+        },
+        "fuentes": [
+            {
+                "codigo": "1",
+                "texto": "Caja roja original",
+                "descripcion": ""
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": ""
+            }
+        ],
+        "slug": "explorador",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 8,
+        "nombre": "Explorador",
+        "descripcion": "<p><strong>Requisitos:</strong> FUE 12, DES 9, SAB 12<br /><strong>Caracter&iacute;stica Principal:</strong> Fuerza, Sabidur&iacute;a (FUE, SAB)<br /><strong>Dado de golpe:</strong> 1d8<br /><strong>Nivel M&aacute;ximo:</strong> Ninguno</p>\r\n<p>Estos aventureros se han especializado en la supervivencia frente al medio natural y son expertos rastreadores. Adem&aacute;s son h&aacute;biles luchadores, astutos y &aacute;giles cazadores que pasan la mayor parte del tiempo viajando a la intemperie de un lugar a otro. Los exploradores, tambi&eacute;n conocidos como guardabosques, sienten una especial conexi&oacute;n con la naturaleza y los seres que la habitan y siempre tratar&aacute;n de no romper el equilibrio natural de los mismos. Los exploradores pueden portar cualquier tipo de armadura, pero no escudo, aunque como buenos montaraces, se inclinan por las armaduras ligeras, como el cuero tachonado. De igual modo, los exploradores pueden usar cualquier arma, aunque preferiblemente utilizar&aacute;n arcos largos y espadas ligeras.</p>\r\n<p><strong>Habilidades del Explorador:</strong></p>\r\n<p>Reciben un bonificador +1 por nivel cuando ataquen a criaturas goblinoides y gigantes (osgos, orcos, kobolds, goblins, hobgoblins, ogros, ettins, gigantes y trolls).</p>\r\n<p>Los exploradores s&oacute;lo pueden ser sorprendidos con un 1 en una tirada de 1d6; y podr&aacute;n sorprender con 1-3 en 1d6. Son expertos rastreadores, pudiendo identificar y seguir el rastro de una criatura, tanto al aire libre (1-5 en 1d6) como en grutas y cavernas (1-4 en 1d6).</p>\r\n<p>Al alcanzar el octavo nivel, el explorador puede atraer un animal de compa&ntilde;&iacute;a (ave rapaz, perro, lobo, felino, gran felino o animal similar a discreci&oacute;n del Narrador).</p>\r\n<p>El explorador tendr&aacute; una especial conexi&oacute;n con este animal y viceversa, pudiendo entrenarlo para que ataque, defienda o realice tareas sencillas. Si el animal de compa&ntilde;&iacute;a muere, el explorador no podr&aacute; volver a atraer otro hasta que no haya transcurrido al menos un mes.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "roja_original",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 10,
+            "px": 360000,
+            "dg": 2,
+            "tsVenenos": 6,
+            "tsVaritas": 7,
+            "tsParalisis": 8,
+            "tsAliento": 7,
+            "tsConjuros": 10,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 5,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": 7,
+                    "texto": "Animal de compañía",
+                    "descripcion": "Animal de compañía"
+                }
+            ],
+            "id": 63,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "1",
+                        "texto": "Sorprendido",
+                        "descripcion": "Sorprendido"
+                    },
+                    "value": 3,
+                    "id": 77
+                },
+                {
+                    "habilidad": {
+                        "codigo": "6",
+                        "texto": "Rastrear en exteriores",
+                        "descripcion": "Rastrear en exteriores"
+                    },
+                    "value": 5,
+                    "id": 78
+                },
+                {
+                    "habilidad": {
+                        "codigo": "7",
+                        "texto": "Rastrear en interiores",
+                        "descripcion": "Rastrear en interiores"
+                    },
+                    "value": 4,
+                    "id": 79
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 19,
+                "ataqueCAm5": 18,
+                "ataqueCAm4": 17,
+                "ataqueCAm3": 16,
+                "ataqueCAm2": 15,
+                "ataqueCAm1": 14,
+                "ataqueCA0": 13,
+                "ataqueCA1": 12,
+                "ataqueCA2": 11,
+                "ataqueCA3": 10,
+                "ataqueCA4": 9,
+                "ataqueCA5": 8,
+                "ataqueCA6": 7,
+                "ataqueCA7": 6,
+                "ataqueCA8": 5,
+                "ataqueCA9": 4,
+                "id": 106
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 42,
+            "nombre": "Armadura de escamas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": "65.00",
+            "peso": "20.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 6,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": "Bonificador +2",
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 4,
+            "nombre": "Arco corto",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": "16.00",
+            "peso": "4.00",
+            "dano": "1d6",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 22,
+            "nombre": "Espada corta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": "5.00",
+            "peso": "1.00",
+            "dano": "1d6",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": "Bonificador +2",
+            "propiedadesMagicas": [
+                "Arrojadiza",
+                "Relampagueante"
+            ]
+        },
+        {
+            "id": 141,
+            "nombre": "Anillo de Protección +2",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "8000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -2,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 147,
+            "nombre": "Anillo de Resistencia a los elementos (frío)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "44000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 170,
+            "nombre": "Botas élficas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "12000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 294,
+            "nombre": "Capa de protección +1",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "0.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 166,
+            "nombre": "Guanteletes de destreza",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "4000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 52,
+            "nombre": "Antorchas (8)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.30",
+            "peso": "4.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 59,
+            "nombre": "Cuerda (15 m)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "5.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 60,
+            "nombre": "Escala (3 m)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "10.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 61,
+            "nombre": "Escarpia",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 63,
+            "nombre": "Estacas (3)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.05",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.50",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 71,
+            "nombre": "Martillo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.50",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 72,
+            "nombre": "Mochila (vacía)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 74,
+            "nombre": "Odre",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 75,
+            "nombre": "Pala",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "2.00",
+            "peso": "4.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 78,
+            "nombre": "Petate",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 79,
+            "nombre": "Pica (escalada)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "3.00",
+            "peso": "5.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 92,
+            "nombre": "Yesca y pedernal",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [
+        {
+            "id": 3,
+            "nombre": "Maestría en Arco corto",
+            "nivel": 2,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador a la armadura</strong></td>\r\n<td style=\"text-align: center;\"><strong>P&eacute;rdida de iniciativa</strong></td>\r\n<td style=\"text-align: center;\"><strong>Alcance</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-1</td>\r\n<td style=\"text-align: center;\">1d4</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">15 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d6</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">15 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+1</td>\r\n<td style=\"text-align: center;\">1d6+2</td>\r\n<td style=\"text-align: center;\">-1 contra 1</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">20 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d6+4</td>\r\n<td style=\"text-align: center;\">-2 contra 1</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">25 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">1d6+6</td>\r\n<td style=\"text-align: center;\">-2 contra 2</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">30 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">1d6+7</td>\r\n<td style=\"text-align: center;\">-2 contra 2</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">35 metros</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                1,
+                4,
+                13
+            ]
+        },
+        {
+            "id": 14,
+            "nombre": "Maestría en Espada corta",
+            "nivel": 3,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador a la armadura</strong></td>\r\n<td style=\"text-align: center;\"><strong>Desviar</strong></td>\r\n<td style=\"text-align: center;\"><strong>Desarmar</strong></td>\r\n<td style=\"text-align: center;\"><strong>Alcance</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d3</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d6</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d6+2</td>\r\n<td style=\"text-align: center;\">-1 contra 1</td>\r\n<td style=\"text-align: center;\">1</td>\r\n<td style=\"text-align: center;\">-1</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">1d6+4</td>\r\n<td style=\"text-align: center;\">-2 contra 2</td>\r\n<td style=\"text-align: center;\">2</td>\r\n<td style=\"text-align: center;\">-2</td>\r\n<td style=\"text-align: center;\">3 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">1d6+6</td>\r\n<td style=\"text-align: center;\">-2 contra 3</td>\r\n<td style=\"text-align: center;\">3</td>\r\n<td style=\"text-align: center;\">-4</td>\r\n<td style=\"text-align: center;\">5&nbsp;metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+8</td>\r\n<td style=\"text-align: center;\">1d6+8</td>\r\n<td style=\"text-align: center;\">-3 contra 3</td>\r\n<td style=\"text-align: center;\">3</td>\r\n<td style=\"text-align: center;\">-6</td>\r\n<td style=\"text-align: center;\">7&nbsp;metros&nbsp;</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                1,
+                4,
+                6,
+                8
+            ]
+        }
+    ],
+    "privado": false,
+    "creadoEn": "2018-11-14T23:29:29+00:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Morgano",
+            "jugador": "Sergio",
+            "nivel": 10,
+            "clase": "Explorador",
+            "origen": null,
+            "alineamiento": "Neutral",
+            "altura": "1,82 m",
+            "peso": "78 kg",
+            "sexo": "Varón",
+            "edad": "26",
+            "cabello": "Moreno",
+            "ojos": "verdes",
+            "marcas": "cicatriz en el ojo izquierdo",
+            "notas": null,
+            "historia": "Nacido en una pequeña pero próspera aldea al pie de las montañas del norte, en un valle regado por un caudaloso río en el duro invierno, y moderado en verano, Morgano creció acompañando a su padre como porteador de los múltiples aventureros que acuden cada año en busca de piedras preciosas y quizá oro en las montañas. De eso vive su aldea, de guiar por los frondosos bosques a los que buscan hacerse ricos. En la época más dura, cuando los extranjeros ya se han marchado para volver al año siguiente, se dedicó a cazar en los bosques que tan bien conoce. Allí se topó una vez con Miska, un lobo herido acosado por los goblins que vivían en el corazón del bosque. Tras dar buena cuenta de aquellos bichos, sanó y cuidó del lobo, que para su sorpresa, no quiso marcharse. Desde entonces son uña y carne.\n\r\nUn día, siguiendo el rastro de unos goblins que se acercaron demasiado, acabó encontrándose en las lindes de un bosque enorme. Allí conoció a Elendüil y enseguida se hicieron amigos. Meses después apareció en la aldea junto con un par de compañeros de viaje, y es cuando conoció a Mina. Necesitaba un explorador que conociese bien aquellos bosques, y él sería su hombre. Desde entonces, viendo de lo que era capaz aquella mujer, ha continuado siendo su explorador allá donde les llevase el camino."
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 13,
+                "modificador": 1
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 12,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 2,
+                "puntuacion": 6
+            },
+            "tsvaritas": {
+                "modificador": 2,
+                "puntuacion": 7
+            },
+            "tsparalisis": {
+                "modificador": 2,
+                "puntuacion": 8
+            },
+            "tsaliento": {
+                "modificador": 2,
+                "puntuacion": 7
+            },
+            "tsconjuros": {
+                "modificador": 2,
+                "puntuacion": 10
+            }
+        },
+        "pg": 60,
+        "dg": 8,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27
+        },
+        "habilidades_especiales": {
+            "5": 5,
+            "6": 6,
+            "7": 7
+        },
+        "ataques": {},
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 3,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 5,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 4,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 15,
+            "escudo": 0,
+            "otros": -2,
+            "armadura": -5,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 18,
+            "sorprendido": 17
+        },
+        "maestrias": {
+            "puntos": {
+                "totales": 5,
+                "disponibles": 0
+            },
+            "datos": [
+                {
+                    "id": 3,
+                    "nombre": "Arco corto",
+                    "nivel": 2,
+                    "nivelNombre": "Entrenado",
+                    "ataque": 1,
+                    "dano": "1d6+2",
+                    "efecto": "Alcance a distancia, Bonificador a la armadura, Pérdida de Iniciativa"
+                },
+                {
+                    "id": 14,
+                    "nombre": "Espada corta",
+                    "nivel": 3,
+                    "nivelNombre": "Experto",
+                    "ataque": 4,
+                    "dano": "1d6+4",
+                    "efecto": "Alcance a distancia, Bonificador a la armadura, Desarmar, Desviar"
+                }
+            ]
+        },
+        "armas": [
+            {
+                "nombre": "Arco corto",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 8,
+                "dano": "1d6+2",
+                "maestria": {}
+            },
+            {
+                "nombre": "Espada corta +2 Arrojadiza Relampagueante",
+                "ataqueCaract": 1,
+                "ataqueMagia": 2,
+                "ataque": 13,
+                "dano": "1d6+4+3",
+                "danoCaract": 1,
+                "danoMagia": 2,
+                "maestria": {}
+            }
+        ],
+        "habilidades_extendidas": {
+            "habilidades": [
+                {
+                    "nombre": "Atletismo",
+                    "nivel": "3"
+                },
+                {
+                    "nombre": "Empatía animal (cánidos)",
+                    "nivel": "6"
+                },
+                {
+                    "nombre": "Folclore (norteños)",
+                    "nivel": "2"
+                },
+                {
+                    "nombre": "Geografía",
+                    "nivel": "3"
+                },
+                {
+                    "nombre": "Montar trampas",
+                    "nivel": "2"
+                },
+                {
+                    "nombre": "Oficio (cazador)",
+                    "nivel": "3"
+                },
+                {
+                    "nombre": "Rastrear",
+                    "nivel": "7"
+                },
+                {
+                    "nombre": "Saber natural",
+                    "nivel": "5"
+                }
+            ],
+            "puntos": {
+                "disponibles": 0,
+                "totales": 31
+            }
+        }
+    }
+}

@@ -1,0 +1,555 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Ladrón aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        2,
+        2,
+        4,
+        2,
+        1
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 10,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 4,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "12",
+                "texto": "Apuñalar por la espalda",
+                "descripcion": "Apuñalar por la espalda"
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "1",
+                "texto": "Caja roja original",
+                "descripcion": null
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": null
+            }
+        ],
+        "slug": "ladron",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 10,
+        "nombre": "Ladrón",
+        "descripcion": "<p><strong>Requisitos:</strong> DES 10<br /><strong>Característica Principal:</strong> Destreza (DES)<br /><strong>Dado de golpe:</strong> 1d4<br /><strong>Nivel Máximo:</strong> Ninguno</p>\n<p>Los ladrones son buscavidas hábiles y astutos acostumbrados a ganarse la vida en las duras calles de la ciudad, trapicheando, cuando no robando o engañando, recopilando información o simplemente sobreviviendo como pueden. Generalmente un ladrón pertenecerá al gremio de ladrones local y deberá por ello cederles una parte de sus ganancias como diezmo (el 10% de todo lo que gane). No obstante, a elección del Narrador, puede actuar por libre, como un ladrón solitario e independiente de gremio o asociación alguna.</p>\n<p>Debido en parte a la pericia, sigilo y rapidez que precisan para realizar sus acciones, los ladrones no pueden utilizar armaduras más pesadas que una cota de cuero, y tampoco pueden usar escudos. Sin embargo, pueden emplear cualquier arma que deseen con notable destreza. Un ladrón tiene la habilidad de apuñalar por la espalda a un adversario. Para ello, deberá sorprender a la víctima usando su habilidad de moverse en silencio y esconderse en las sombras. En tal caso, el ladrón recibirá un bonificador +4 al ataque y multiplicará el daño por 2.</p>\n<p><strong>Habilidades de ladrón:</strong></p>\n<p><strong>Abrir cerraduras</strong></p>\n<p>El ladrón es diestro en el arte de forzar cerraduras, aunque precisará de un juego de ganzúas para realizar esta acción (las ganzúas están incluidas en las herramientas de ladrón). Si falla una primera vez, sólo podrá volver a intentarlo una vez más. Si fallara en esta segunda ocasión, no podrá intentarlo de nuevo hasta volver a subir de nivel.</p>\n<p><strong>Encontrar y desactivar trampas</strong></p>\n<p>El ladrón sólo tiene una oportunidad de encontrar y desactivar una trampa en un área determinada. Es decir, primero deberá hallar la trampa, realizando su correspondiente tirada, y luego intentará desactivarla con otra<br />nueva tirada.</p>\n<p><strong>Hurtar</strong></p>\n<p>El ladrón, usando esta habilidad, puede intentar robar algo a una víctima determinada, ya sea su bolsa de monedas, objetos en una mochila, etc. Una tirada en la tabla de habilidades que sobrepasen en el doble, o más del doble, de la cifra necesaria significará que la víctima del hurto se ha percatado del mismo con las consecuencias que establezca el Narrador.</p>\n<p><strong>Moverse en silencio</strong></p>\n<p>El ladrón podrá moverse de manera sigilosa, sin producir apenas ruido alguno, siempre que tenga éxito en la correspondiente tirada.</p>\n<p><strong>Escalar muros</strong></p>\n<p>Los ladrones son hábiles trepadores y pueden escalar casi cualquier tipo de superficie con el material adecuado y con las condiciones necesarias. Cada 30 metros de altura escalada, será necesaria una nueva tirada de habilidad. Si caen, recibirán 1d6 de daño por cada 3 metros de caída.</p>\n<p><strong>Esconderse en las sombras</strong></p>\n<p>Para esconderse en las sombras con efectividad, el ladrón debe permanecer quieto y en silencio.</p>\n<p><strong>Escuchar ruidos</strong></p>\n<p>Si las condiciones lo permiten, el ladrón puede intentar escuchar ruidos. Al contrario que el resto de habilidades, escuchar ruidos precisa de una tirada de 1d6.</p>\n<p><strong>Habilidades adicionales:</strong></p>\n<p>Además de las habilidades anteriormente enumeradas, el ladrón se beneficia de algunas habilidades extra a medida que progresa en nivel:</p>\n<p><strong>A nivel 4º:</strong> el ladrón podrá entender diversos lenguajes, casi cualquiera de ellos, aunque estén cifrados, con un 80% de habilidad. Esta habilidad no incluye lenguaje arcano o mágico. Si la tirada no tiene éxito, el ladrón no podrá volver a intentarlo hasta subir de nivel.</p>\n<p><strong>A nivel 10º:</strong> el ladrón podrá leer y usar conjuros en pergamino con un 90% de habilidad. Una tirada fallida significa que el conjuro no funciona como es debido, con consecuencias imprevisibles que dejamos a discreción del Narrador, como puede ser que el daño del conjuro afecte a un compañero, o que la ilusión creada sea diferente a la que se quería conseguir, además el pergamino será destruido en el proceso.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "roja_original",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 10000,
+            "dg": null,
+            "tsVenenos": 14,
+            "tsVaritas": 13,
+            "tsParalisis": 11,
+            "tsAliento": 14,
+            "tsConjuros": 12,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [],
+            "id": 102,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "101",
+                        "texto": "Abrir cerraduras",
+                        "descripcion": "Abrir cerraduras"
+                    },
+                    "value": 35,
+                    "id": 146
+                },
+                {
+                    "habilidad": {
+                        "codigo": "102",
+                        "texto": "Encontrar / Desactivar trampas",
+                        "descripcion": "Encontrar / Desactivar trampas"
+                    },
+                    "value": 33,
+                    "id": 147
+                },
+                {
+                    "habilidad": {
+                        "codigo": "103",
+                        "texto": "Hurtar",
+                        "descripcion": "Hurtar"
+                    },
+                    "value": 40,
+                    "id": 148
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 40,
+                    "id": 149
+                },
+                {
+                    "habilidad": {
+                        "codigo": "105",
+                        "texto": "Escalar muros",
+                        "descripcion": "Escalar muros"
+                    },
+                    "value": 91,
+                    "id": 150
+                },
+                {
+                    "habilidad": {
+                        "codigo": "106",
+                        "texto": "Esconderse en las sombras",
+                        "descripcion": "Esconderse en las sombras"
+                    },
+                    "value": 30,
+                    "id": 151
+                },
+                {
+                    "habilidad": {
+                        "codigo": "2",
+                        "texto": "Escuchar ruidos",
+                        "descripcion": "Escuchar ruidos"
+                    },
+                    "value": 3,
+                    "id": 152
+                },
+                {
+                    "habilidad": {
+                        "codigo": "107",
+                        "texto": "Comprender lenguajes",
+                        "descripcion": "Comprender lenguajes"
+                    },
+                    "value": 80,
+                    "id": 154
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 226,
+            "nombre": "Martillo de Kondor",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 10,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 41,
+            "nombre": "Armadura de cuero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 20,
+            "peso": 8,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 138,
+            "nombre": "Gargantilla de esmeraldas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.5,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 116,
+            "nombre": "Aguamarina",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 1000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Ladrón aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Ladrón",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 14
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 11
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 12
+            }
+        },
+        "pg": 16,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "12",
+                "texto": "Apuñalar por la espalda"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 3,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 35,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 33,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 91,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 30,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 80,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 7,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -2,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 6,
+            "sorprendido": 7
+        },
+        "armas": [
+            {
+                "nombre": "Martillo de Kondor",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {}
+            }
+        ]
+    }
+}

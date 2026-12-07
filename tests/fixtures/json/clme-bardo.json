@@ -1,0 +1,521 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Bardo aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": true,
+        "sab": false,
+        "car": true
+    },
+    "pg": [
+        6,
+        10,
+        6,
+        5,
+        6
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 10,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "109",
+                "texto": "Conocimiento de bardo",
+                "descripcion": null
+            },
+            {
+                "codigo": "110",
+                "texto": "Leer lenguajes antiguos y/o arcanos",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "bardo",
+        "juego": "clme",
+        "armasPermitidasModo": "lista",
+        "armasPermitidas": [
+            "arco-corto",
+            "arco-corto-compuesto",
+            "arco-largo",
+            "arco-largo-compuesto",
+            "baston",
+            "cachiporra",
+            "cerbatana",
+            "cimitarra",
+            "daga",
+            "dardo",
+            "espada-corta",
+            "espada-larga",
+            "hacha-de-mano",
+            "jabalina",
+            "lanza",
+            "martillo-de-guerra",
+            "martillo-ligero"
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "car"
+        ],
+        "id": 42,
+        "nombre": "Bardo",
+        "descripcion": "<p><strong>Característica principal:</strong> carisma (CAR)<br /><strong>Dado de golpe:</strong> d10<br /><strong>Alineamiento:</strong> cualquiera<br /><strong>Armas:</strong> arcos, bastón, cachiporra, cerbatana, cimitarra, daga, dardos, espada corta, espada larga, hacha de mano, jabalina, lanza, martillos<br /><strong>Armaduras:</strong> armaduras de cuero, armadura de anillas, camisote de mallas, cota de escamas, armadura laminada y peto de coraza</p><p>Los bardos son individuos de múltiples habilidades, inteligentes y cultivados, amantes de la buena vida, del saber popular, de leyendas, ritos y costumbres del pasado. Estos aventureros son espíritus libres, que vagan por el mundo recopilando historias, epopeyas y sagas del acervo popular de cada región, ciudad y pueblo que visitan en el curso de sus andanzas. Los bardos son artistas consumados, músicos diestros que disfrutan componiendo bellas canciones de las que se sirven para transmitir sus conocimientos de cuentos y leyendas de antaño. Además, son buenos lectores, amén de escritores consumados capaces de redactar y leer con pericia.</p><p>Los bardos se abren camino en la vida con encanto, talento e ingenio. Estos aventureros aprenden muchas y variadas habilidades, como gente de mundo que son. Pueden usar cualquier arma. También pueden protegerse con casi todas las armaduras, pero no aquellas más ampulosas. Todos los bardos son excelentes cantantes, recitadores o vocalistas, y pueden tocar perfectamente un instrumento musical a elección del jugador (preferiblemente uno portátil).</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 15001,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 4,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "111",
+                    "texto": "Exaltar (+2)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "115",
+                    "texto": "Fascinar",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "116",
+                    "texto": "Fascinar (hechizar)",
+                    "descripcion": null
+                }
+            ],
+            "id": 669,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 542,
+            "nombre": "Martillo de guerra",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 7,
+            "peso": 4,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 4,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 555,
+            "nombre": "Armadura de anillas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 85,
+            "peso": 14,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 4,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 839,
+            "nombre": "Resurrección",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "12",
+                "texto": "Pociones"
+            },
+            "coste": 25000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 523,
+            "nombre": "Daga de plata",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 30,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": 6,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 599,
+            "nombre": "Herramientas de ladrón",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 30,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Bardo aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Bardo",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": false,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": false,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            }
+        },
+        "pg": 38,
+        "dg": 10,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "109",
+                "texto": "Conocimiento de bardo"
+            },
+            {
+                "codigo": "110",
+                "texto": "Leer lenguajes antiguos y/o arcanos"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            },
+            {
+                "codigo": "111",
+                "texto": "Exaltar (+2)"
+            },
+            {
+                "codigo": "115",
+                "texto": "Fascinar"
+            },
+            {
+                "codigo": "116",
+                "texto": "Fascinar (hechizar)"
+            }
+        ],
+        "ba_propio": 4,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": 4,
+            "total": 15,
+            "sorprendido": 14
+        },
+        "armas": [
+            {
+                "nombre": "Martillo de guerra",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 6,
+                "ataqueBaPropio": 4,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d8+2",
+                "danoCaract": 2,
+                "danoMagia": 0
+            },
+            {
+                "nombre": "Daga de plata",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 2,
+                "ataqueBaPropio": 4,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "ataqueNoPermitida": -4,
+                "dano": "1d4+2",
+                "danoCaract": 2,
+                "danoMagia": 0
+            }
+        ],
+        "lc": {
+            "ligera": 16,
+            "media": 48
+        }
+    }
+}

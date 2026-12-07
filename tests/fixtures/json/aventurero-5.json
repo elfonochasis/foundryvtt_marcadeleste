@@ -1,0 +1,714 @@
+{
+    "formatoVersion": 2,
+    "id": 5,
+    "personaje": "Noa",
+    "jugador": "Tersoal",
+    "juego": "alme",
+    "nivel": 20,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 9,
+        "des": 13,
+        "con": 11,
+        "int": 6,
+        "sab": 14,
+        "car": 7
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        "3",
+        "2",
+        "5",
+        "2",
+        "3",
+        "4",
+        "5",
+        "5",
+        "3"
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": 4,
+        "mo": 3,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 10,
+        "reqCar": null,
+        "dg": 6,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": 1,
+                "texto": "Expulsar muertos vivientes",
+                "descripcion": "Expulsar muertos vivientes"
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "Regular"
+        },
+        "fuentes": [
+            {
+                "codigo": "1",
+                "texto": "Caja roja original",
+                "descripcion": ""
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": ""
+            }
+        ],
+        "slug": "clerigo",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 5,
+        "nombre": "Clérigo",
+        "descripcion": "<p><strong>Requisitos:</strong> SAB 10<br /><strong>Caracter&iacute;stica Principal:</strong> Sabidur&iacute;a (SAB)<br /><strong>Dado de golpe:</strong> 1d6<br /><strong>Nivel M&aacute;ximo:</strong> Ninguno</p>\r\n<p>Los cl&eacute;rigos son humanos que han consagrado su vida a servir fielmente a una deidad, respetando el camino marcado por su fe y defendiendo su doctrina con fuerza y vehemencia, siempre dispuestos a que prevalezca la palabra y deseo de su dios. Para ello, los cl&eacute;rigos pueden hacer uso de conjuros que le son otorgados por sus dioses patrones; as&iacute; como la fuerza impuesta por las armas marciales. La cantidad y poder de los conjuros a disposici&oacute;n del cl&eacute;rigo depender&aacute;n de su nivel de aventurero, tal y como muestra la tabla inferior. Si en alguna ocasi&oacute;n el cl&eacute;rigo contraviniera las normas de su doctrina, perder&iacute;a el favor de su dios y el aventurero no podr&iacute;a lanzar conjuros hasta que consiguiera redimirse ante su deidad. Existen gran variedad de dioses de todos los alineamientos, un cl&eacute;rigo puede optar por consagrar su vida a un s&oacute;lo dios o a todos los de un mismo alineamiento, el Narrador ser&aacute; el encargado de explicar al jugador los dioses disponibles en su campa&ntilde;a.</p>\r\n<p>Los cl&eacute;rigos pueden usar todo tipo de armas y armaduras, excepto aquellas que dispongan de un filo cortante, como espadas, hachas, lanzas o flechas. Por otra parte tienen libertad para utilizar armas contundentes, ya sean martillos de guerra, mazas, hondas de proyectil redondo, etc.</p>\r\n<p>Nota: La prohibici&oacute;n para los cl&eacute;rigos de usar armas de filo cortante se ha mantenido en nuestro juego siempre buscando mantener el esp&iacute;ritu del sistema de reglas original que ha inspirado Aventuras en la Marca del Este. No obstante, como regla opcional, podr&iacute;a permitirse que los cl&eacute;rigos usaran todo tipo de armas sin ning&uacute;n problema.</p>",
+        "habilidadesClase": "<p>2222</p>",
+        "origenesFiltro": [
+            "roja_original",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 20,
+            "px": 1300000,
+            "dg": 11,
+            "tsVenenos": 2,
+            "tsVaritas": 4,
+            "tsParalisis": 6,
+            "tsAliento": 6,
+            "tsConjuros": 5,
+            "conjurosN0": null,
+            "conjurosN1": 9,
+            "conjurosN2": 8,
+            "conjurosN3": 8,
+            "conjurosN4": 6,
+            "conjurosN5": 5,
+            "conjurosN6": 5,
+            "conjurosN7": 3,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 7,
+            "habilidadesEspeciales": [],
+            "id": 31,
+            "habilidades": [],
+            "ataqueCA": {
+                "ataqueCAm6": 16,
+                "ataqueCAm5": 15,
+                "ataqueCAm4": 14,
+                "ataqueCAm3": 13,
+                "ataqueCAm2": 12,
+                "ataqueCAm1": 11,
+                "ataqueCA0": 10,
+                "ataqueCA1": 9,
+                "ataqueCA2": 8,
+                "ataqueCA3": 7,
+                "ataqueCA4": 6,
+                "ataqueCA5": 5,
+                "ataqueCA6": 4,
+                "ataqueCA7": 3,
+                "ataqueCA8": 2,
+                "ataqueCA9": 2,
+                "id": 96
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 594,
+            "nombre": "Detectar el mal",
+            "cantidad": 1,
+            "efecto": "Detecta criaturas u objetos malignos en un radio de 30 metros mediante un aura tenue.",
+            "descripcion": "<p>Gracias a este sortilegio, el conjurador podrá detectar a toda criatura u objetos malignos en un radio de 30 metros. Los objetos o individuos malvados brillarán con una tenue aura sólo discernible para el lanzador. El veneno o las trampas no son objetos malvados como tales, así que no pueden ser detectados por este método.</p>",
+            "alcance": "30 metros",
+            "duracion": "6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 686,
+            "nombre": "Detectar Magia",
+            "cantidad": 1,
+            "efecto": "Revela con un aura tenue objetos o criaturas mágicas en 20 metros, salvo tras barreras.",
+            "descripcion": "<p>Con este hechizo, el conjurador se percatará de manera inmediata de todos los objetos y criaturas mágicas existentes dentro de un área de 20 metros a su alrededor. Todos los objetos e individuos de naturaleza mágica brillarán con una tenue aura sólo discernible para el lanzador. Este brillo no traspasa barreras físicas normales, como muros, puertas o baúles. Así, un anillo mágico escondido dentro de un cajón secreto brillará si está dentro del alcance del conjuro, pero el hechicero no se percatará de su presencia a menos que descubra y abra el cajón.</p>",
+            "alcance": "Radio de 20 metros",
+            "duracion": "2 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 589,
+            "nombre": "Conocer alineamiento",
+            "cantidad": 1,
+            "efecto": "Detecta el alineamiento de una criatura u objeto tras concentrarse mirándolo durante 1 asalto.",
+            "descripcion": "<p>Este conjuro permite al clérigo detectar el alineamiento de una criatura u objeto. El clérigo ha de permanecer concentrado durante 1 asalto mirando fijamente a la criatura u objeto.</p>",
+            "alcance": "10 metros",
+            "duracion": "1 asalto",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 588,
+            "nombre": "Encantar serpientes",
+            "cantidad": 1,
+            "efecto": "Hipnotiza serpientes dentro del alcance, hasta un número de DG igual al nivel del clérigo.",
+            "descripcion": "<p>Una vez es lanzado este conjuro, provoca que las serpientes que estén dentro del alcance del conjuro cesen toda actividad y queden hipnotizadas con un leve movimiento oscilante de sus cabezas mientras dure el conjuro. Un clérigo puede encantar tantos DG de serpiente según el nivel que posea. Es decir, un clérigo de nivel 8º puede hechizar 8 DG de serpientes.</p>",
+            "alcance": "20 metros",
+            "duracion": "Leer descripción del conjuro",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 587,
+            "nombre": "Encontrar trampas",
+            "cantidad": 1,
+            "efecto": "Revela con un brillo azul todas las trampas del alcance, sin indicar cómo desactivarlas.",
+            "descripcion": "<p>Este conjuro permite al lanzador detectar todas las trampas (mecánicas o mágicas) que se encuentren dentro de la línea de visión del lanzador y el alcance del conjuro, que brillarán con una tenue luz azul sólo distinguible para él.</p><p>El lanzador sabe que la trampa existe, pero no podrá discernir sus efectos ni como desactivarla.</p>",
+            "alcance": "10 metros",
+            "duracion": "3 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 586,
+            "nombre": "Hablar con los animales",
+            "cantidad": 1,
+            "efecto": "Permite comprender y comunicarse con cualquier animal no mágico y recibir respuestas sencillas.",
+            "descripcion": "<p>Una vez lanzado el conjuro, el clérigo puede comprender y comunicarse con cualquier animal no mágico que tenga mente.</p><p>El clérigo puede preguntar a las criaturas y recibir respuestas sencillas que dependerán de la inteligencia e intenciones del animal. Si el animal se muestra amistoso, es posible que realice alguna tarea para el conjurador.</p>",
+            "alcance": "10 metros",
+            "duracion": "6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 655,
+            "nombre": "Crecimiento Vegetal",
+            "cantidad": 1,
+            "efecto": "Provoca un crecimiento vegetal sobrenatural en hasta 100 metros cuadrados, dificultando el paso.",
+            "descripcion": "<p>Este peculiar hechizo causa un anormal y precipitado crecimiento de algunas plantas, tales como hierba, arbustos, plantas de enredadera, árboles, viñedos, manglares, etc. La superficie máxima de materia vegetal afectada no será nunca superior a 100 metros cuadrados. Las plantas, al verse afectadas por este conjuro, crecen de manera sobrenatural formando intrincadas marañas que entorpecen el paso y dificultan el movimiento.</p>",
+            "alcance": "40 metros",
+            "duracion": "Leer",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 573,
+            "nombre": "Curar heridas graves",
+            "cantidad": 1,
+            "efecto": "Sana 2d8+2 puntos de daño grave o elimina parálisis; su reverso causa el mismo daño.",
+            "descripcion": "<p>Este conjuro nos permitirá sanar una herida grave o eliminar la parálisis. Si usamos el conjuro para curar una herida, la misma sanará 2d8+2 puntos de daño. Por el contrario, no curará punto alguno si el conjuro es empleado para eliminar los efectos de la parálisis. Este sortilegio nunca subirá los puntos de golpe por encima del máximo actual del aventurero. Obviamente, un clérigo puede curarse a sí mismo.</p><p>También puede emplearse su reverso, Causar heridas graves, lo cual ocasiona un daño de 2d8+2 a la criatura tocada. Es necesario una tirada de ataque para lograr tocar a la víctima y que el conjuro tenga éxito. Si el receptor está incapacitado para defenderse, no será necesaria esta tirada.</p>",
+            "alcance": "Toque",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 572,
+            "nombre": "Detectar mentiras",
+            "cantidad": 1,
+            "efecto": "Revela si una criatura miente y, en su reverso, oculta mentiras a la detección mágica.",
+            "descripcion": "<p>Cuando un clérigo ha lanzado este conjuro es capaz de discernir si una criatura que se encuentra dentro del alcance del conjuro está mintiendo. Este conjuro es reversible, por mentira indetectable, e impide la detección mágica de las mentiras durante 24 horas.</p>",
+            "alcance": "3 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 575,
+            "nombre": "Crear comida y agua",
+            "cantidad": 3,
+            "efecto": "Crea comida y agua de la nada para alimentar a varias criaturas durante un día.",
+            "descripcion": "<p>Este conjuro hace aparecer de la nada comida y agua. Con cada uso de este hechizo, se consigue mantener a tres criaturas de tamaño humano, o a una grande, durante todo un día, +1 criatura adicional por nivel del conjurador. Cuando transcurren 24 horas, la comida y el agua se vuelven inservibles, aunque se pueden restablecer por otras 24 horas con un conjuro de purificar agua y comida.</p>",
+            "alcance": "3 metros",
+            "duracion": "Especial",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 149,
+            "nombre": "Anillo de Resistencia a los elementos (ácido)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "44000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 116,
+            "nombre": "Aguamarina",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": "1000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 1,
+            "nombre": "Ónice",
+            "cantidad": 1,
+            "descripcion": "<p>&oacute;nice</p>",
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": "100.00",
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 41,
+            "nombre": "Armadura de cuero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": "20.00",
+            "peso": "8.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": "Bonificador +2",
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 118,
+            "nombre": "Esmeralda",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": "4000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 114,
+            "nombre": "Jade",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": "200.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 153,
+            "nombre": "Anillo de Comandar elementales de agua",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "200000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 145,
+            "nombre": "Anillo de Invisibilidad",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "20000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 144,
+            "nombre": "Anillo de Nadar",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "2500.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2015-03-17T15:56:15+00:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Noa",
+            "jugador": "Tersoal",
+            "nivel": 20,
+            "clase": "Clérigo",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 9,
+                "modificador": 0
+            },
+            "des": {
+                "puntuacion": 13,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 11,
+                "modificador": 0
+            },
+            "int": {
+                "puntuacion": 6,
+                "modificador": -1
+            },
+            "sab": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 7,
+                "modificador": -1
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 2
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 4
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 6
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 6
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 5
+            }
+        },
+        "pg": 43,
+        "dg": 6,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27
+        },
+        "habilidades_especiales": {
+            "1": 1
+        },
+        "ataques": {},
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 5,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -4,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 4,
+            "sorprendido": 5
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 9
+            },
+            "N2": {
+                "nivel": 8
+            },
+            "N3": {
+                "nivel": 8
+            },
+            "N4": {
+                "nivel": 6
+            },
+            "N5": {
+                "nivel": 5
+            },
+            "N6": {
+                "nivel": 5
+            },
+            "N7": {
+                "nivel": 3
+            }
+        }
+    }
+}

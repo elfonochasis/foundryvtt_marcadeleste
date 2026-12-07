@@ -12,7 +12,14 @@
   "cost": 4000,
   "equipped": false,
   "acBonus": 0,
-  "saveBonus": 0
+  "saveBonus": 0,
+  "abilityMods": [
+   {
+    "ability": "sab",
+    "mode": "add",
+    "value": 2
+   }
+  ]
  },
  "effects": [],
  "folder": null,

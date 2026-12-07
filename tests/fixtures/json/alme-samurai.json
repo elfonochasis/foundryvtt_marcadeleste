@@ -1,0 +1,545 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Samurái aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        6,
+        6,
+        8,
+        6,
+        5
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": 12,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 12,
+        "reqCar": 12,
+        "dg": 8,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "55",
+                "texto": "Arquería",
+                "descripcion": null
+            },
+            {
+                "codigo": "63",
+                "texto": "Montura",
+                "descripcion": null
+            },
+            {
+                "codigo": "65",
+                "texto": "El Camino del Guerrero",
+                "descripcion": null
+            },
+            {
+                "codigo": "66",
+                "texto": "Luchar con dos armas",
+                "descripcion": null
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": 1,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "<p>Bueno</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "2",
+                "texto": "Caja verde",
+                "descripcion": null
+            }
+        ],
+        "slug": "samurai",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 21,
+        "nombre": "Samurái",
+        "descripcion": "<p align=\"justify\">Los samuráis son guerreros formidables, oriundos de Endo, famosos por su pericia marcial, sentido del honor y disciplina. Aparte de ello, estos soldados excepcionales, son individuos cultivados, inteligentes y refinados, instruidos en disciplinas como la escritura simbólica, la poesía, la literatura y otras artes humanistas. Pero, por encima de todo, el samurái es un guerrero consumado que se debe a su señor. La vida de este soldado se rige por un código escrito de normas conocido como “El Camino del Guerrero”. En este vademécum se recoge la filosofía de vida del samurái, un código de honor que bajo ningún concepto se puede quebrantar. Queda a discreción del Narrador delimitar el alcance y profundidad de este conjunto de normas.</p>\n<p align=\"justify\">En general, esta clase de aventurero es igual en esencia a la del Paladín, con algunos cambios puntuales.</p>\n<p align=\"justify\"><strong>Requisitos:</strong> Fuerza (FUE) 12, Sabiduría (SAB) 12 y Carisma (CAR) 12<br /><strong>Característica principal:</strong> Fuerza (FUE) y Carisma (CAR)<br /><strong>Dado de golpe:</strong> 1d8<br /><strong>Nivel máximo:</strong> ninguno</p>\n<p align=\"justify\">El samurái empleará la tabla de progresión de nivel del Paladín, sus tiradas de salvación y la tabla de ataque de éste.</p>\n<p align=\"justify\"><strong>Habilidades especiales del Samurái:</strong></p>\n<p align=\"justify\">Las samuráis están obligados a donar un 20% de todas sus ganancias a su señor. Su alineamiento debe ser siempre legal.</p>\n<p align=\"justify\">Como es natural, dada su condición de guerrero excepcional, pueden usar todo tipo de armas y armaduras, aunque por regla general sólo emplearán su daisho tradicional, integrado por una katana (espada larga) y un wazikashi (espada corta). Estas armas son de capital importancia para el samurái, ya que son un tesoro familiar que pasa de padres a hijos de generación en generación, desde tiempos ancestrales. Estas armas extraordinarias son receptáculos de poder, dotadas de facultades extraordinarias imbuidos por los espíritus de los antepasados del samurái, que protegen y guardan el arma, incrementando su poder. De ahí que, según el samurái gane en experiencia y pericia marcial, éste pueda despertar los poderes latentes de su daisho e incrementar su poder y eficacia. Para ello, el guerrero debe emplear estas armas en batalla y cuidarlas con mimo y esmero, amén de donar una cantidad de dinero a su familiar y señor, a discreción del Narrador. Opcionalmente, y si las gestas del samurái son lo suficientemente excepcionales y su comportamiento honorable, otros poderes pueden despertar en su espada, aparte de los bonificadores al ataque y daño consignados en la siguiente tabla. Algunos ejemplos de estos poderes despertados podrían ser: inflamarse en llamas que provocan daño adicional, producir luz, detectar alineamientos o trampas, incluso despertar el ego del arma y que ésta tome conciencia de sí misma, convirtiéndose en una espada inteligente.</p>\n<p align=\"justify\">Al llegar al 10º nivel, los samurái atraen 1d6 servidores, que serán soldados de nivel 1º o 2º (50% de cada nivel). Debido a su elevada habilidad y entrenamiento, los samurái pueden luchar con dos armas sin restricciones. A partir de 10º nivel, ganan un ataque adicional y al alcanzar nivel 15º podrán realizar un tercer ataque convencional.</p>\n<p align=\"justify\">Un samurái que deshonren a su señor o familia, o el “Camino del Guerrero”, perderá su condición automáticamente para pasar a ser un guerrero normal, con las características de esta clase de aventurero, tal y como quedan establecidas en el reglamento básico contenido en la caja roja. </p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "verde"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20000,
+            "dg": null,
+            "tsVenenos": 10,
+            "tsVaritas": 11,
+            "tsParalisis": 12,
+            "tsAliento": 13,
+            "tsConjuros": 14,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "57",
+                    "texto": "Daisho (+1)",
+                    "descripcion": null
+                }
+            ],
+            "id": 282,
+            "habilidades": [],
+            "ataqueCA": {
+                "ataqueCAm6": 22,
+                "ataqueCAm5": 21,
+                "ataqueCAm4": 20,
+                "ataqueCAm3": 19,
+                "ataqueCAm2": 18,
+                "ataqueCAm1": 17,
+                "ataqueCA0": 16,
+                "ataqueCA1": 15,
+                "ataqueCA2": 14,
+                "ataqueCA3": 13,
+                "ataqueCA4": 12,
+                "ataqueCA5": 11,
+                "ataqueCA6": 10,
+                "ataqueCA7": 9,
+                "ataqueCA8": 8,
+                "ataqueCA9": 7,
+                "id": 161
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 226,
+            "nombre": "Martillo de Kondor",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 10,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 47,
+            "nombre": "Cuero tachonado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 30,
+            "peso": 10,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 6,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 67,
+            "nombre": "Grilletes",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 15,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 10,
+            "nombre": "Escudo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 10,
+            "peso": 5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 460,
+            "nombre": "Ungüento Embalsamador de Anubis",
+            "cantidad": 1,
+            "descripcion": "<p>Esta pomada imbuida de propiedades mágicas es utilizada desde tiempos ancestrales por los sumos sacerdotes de Neferu, siempre presentes en los rituales de embalsamamiento. Cuando se aplica el ungüento en una criatura recién fallecida, esta sustancia evita que el sujeto pueda ser convertida en un muerto viviente, resucitada a la no-vida, revivida como zombi o esqueleto por un nigromante o vuelta la \"vida\" en forma de momia.</p>",
+            "tipo": {
+                "codigo": "12",
+                "texto": "Pociones"
+            },
+            "coste": 0,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 40,
+            "nombre": "Tridente",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 4,
+            "peso": 2,
+            "dano": "1d6",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Samurái aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Samurái",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 10
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 11
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 12
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 14
+            }
+        },
+        "pg": 36,
+        "dg": 8,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "55",
+                "texto": "Arquería"
+            },
+            {
+                "codigo": "63",
+                "texto": "Montura"
+            },
+            {
+                "codigo": "65",
+                "texto": "El Camino del Guerrero"
+            },
+            {
+                "codigo": "66",
+                "texto": "Luchar con dos armas"
+            },
+            {
+                "codigo": "57",
+                "texto": "Daisho (+1)"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 6,
+            "escudo": -1,
+            "otros": 0,
+            "armadura": -3,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 4,
+            "sorprendido": 6
+        },
+        "armas": [
+            {
+                "nombre": "Martillo de Kondor",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {}
+            },
+            {
+                "nombre": "Tridente",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d6+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {}
+            }
+        ]
+    }
+}

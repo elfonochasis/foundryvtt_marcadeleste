@@ -1,0 +1,847 @@
+{
+    "formatoVersion": 2,
+    "id": 73,
+    "personaje": "Uzar-din",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 11,
+    "origen": null,
+    "alineamiento": "Legal",
+    "altura": "1,68 m",
+    "peso": "70 kg",
+    "sexo": "Varón",
+    "edad": "24 años",
+    "cabello": "Calvo",
+    "ojos": "Extraños, como si lo fueran de este mundo",
+    "marcas": "Tatuajes",
+    "descripcion": "<p>Uzar-din es un monje poco hablador, abstemio y que nunca se mete en l&iacute;os. De hecho nunca se le ve en el interior de una taberna. Nunca lleva armas, pero no significa que est&eacute; indefenso. Tiene dos rasgos muy caracter&iacute;sticos: sus tatuajes y sus extra&ntilde;os ojos brillantes de otro mundo.</p>",
+    "historia": "<p>Nada se sabe de Uzar-din. Un d&iacute;a Mina se top&oacute; con &eacute;l cuando vio c&oacute;mo le segu&iacute;an varios matones. Les sigui&oacute; al interior de un callej&oacute;n oscuro, y dentro no tuvo tiempo de desenvainar la espada cuando vio c&oacute;mo ca&iacute;a el &uacute;ltimo de ellos. Alrededor del monje yac&iacute;an en el suelo los matones, quej&aacute;ndose de varios huesos rotos y luxaciones. Mina sonri&oacute; d&aacute;ndose cuenta de que quiz&aacute; era m&aacute;s peligroso aquel extra&ntilde;o tipo que ella misma. A pesar de no hablar con &eacute;l durante semanas, sab&iacute;a que pod&iacute;a confiar en &eacute;l. De alguna manera aquel tipo debi&oacute; sentir lo mismo puesto que acepto acompa&ntilde;arla.</p>",
+    "notas": null,
+    "caracteristicas": {
+        "fue": 17,
+        "des": 16,
+        "con": 12,
+        "int": 12,
+        "sab": 15,
+        "car": 15
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        "6",
+        "2",
+        "3",
+        "2",
+        "6",
+        "2",
+        "2",
+        "5",
+        "6"
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": {
+        "1": {
+            "nivel": "10",
+            "nombre": "Acrobacias"
+        },
+        "2": {
+            "nivel": "9",
+            "nombre": "Atletismo"
+        },
+        "3": {
+            "nivel": "7",
+            "nombre": "Leyes"
+        },
+        "4": {
+            "nivel": "8",
+            "nombre": "Saber natural"
+        }
+    },
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": true,
+        "habilidadesExtendidas": true,
+        "maestrias": true
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 13,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 13,
+        "reqCar": null,
+        "dg": 6,
+        "nivelMaximo": 16,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "Bueno"
+        },
+        "fuentes": [
+            {
+                "codigo": "2",
+                "texto": "Caja verde",
+                "descripcion": ""
+            }
+        ],
+        "slug": "mistico-monje",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 19,
+        "nombre": "Místico (monje)",
+        "descripcion": "<p><strong>Requisitos:</strong> Sabidur&iacute;a (SAB) y Destreza (DES) 13 o superior.<br /><strong>Caracter&iacute;sticas Principales:</strong> Fuerza (FUE) y Destreza (DES)<br /><strong>Dado de golpe:</strong> 1d6 por nivel hasta alcanzar el noveno nivel. A partir de nivel 10&ordm; los m&iacute;sticos ganan 2 puntos de golpe por nivel, aparte de su dado de golpe, y dejan de considerarse los ajustes por constituci&oacute;n.<br /><strong>Nivel M&aacute;ximo:</strong> 16<br /><strong>Tiradas de Salvaci&oacute;n:</strong> Como M&iacute;stico</p>\r\n<p>El m&iacute;stico es un ser profundamente imbuido por la fe, disciplinado, frugal, modesto y meditabundo que consagran su vida a conseguir la perfecci&oacute;n espiritual, agudeza y equilibrio mental y f&iacute;sico, empleando las artes marciales para convertir su cuerpo en un arma letal y precisa. Generalmente, estos individuos viven en comunidades mon&aacute;sticas aisladas, laborando incansables y orando a sus dioses, aunque de tanto en cuanto deciden abandonar los muros de sus congregaciones conventuales para buscar aventuras y aprender as&iacute; las lecciones que la vida pudiera brindarles. Rara vez puede encontrarse a dos m&iacute;sticos en un mismo grupo de aventureros.</p>\r\n<p>Los m&iacute;sticos deben ser de alineamiento legal, y est&aacute;n obligados a guardar juramento de obediencia a su deidad patrona por encima de cualquier condici&oacute;n o circunstancia. Si el m&iacute;stico se viera obligado a romper sus votos, perder&iacute;a de inmediato su condici&oacute;n y dejar&iacute;a de ganar niveles en su correspondiente clase para convertirse en un guerrero normal.</p>\r\n<p>Dado su peculiar estilo f&iacute;sico de combate, los m&iacute;sticos no portan armadura de ning&uacute;n tipo, as&iacute; como escudos. De igual manera, rechazan equiparse con objetos m&aacute;gicos defensivos, tales como anillos de protecci&oacute;n, etc.</p>\r\n<p>Los m&iacute;sticos pueden usar las siguientes habilidades tal cual sus compa&ntilde;eros ladrones del mismo nivel: detectar trampas y fosos, moverse en silencio, escalar y esconderse en las sombras.</p>\r\n<p><strong>Equipo y tesoros</strong></p>\r\n<p>Como se ha dicho, el m&iacute;stico no usa armas ni porta armaduras, aunque ocasionalmente se le puede ver armado con un bast&oacute;n largo u otra arma marcial singular. El Narrador podr&iacute;a permitirle emplear otras armas ex&oacute;ticas, como nunchakus o similares. De igual modo, el m&iacute;stico es una persona frugal, modesta, casi espartana, sin ambiciones terrenales, por ello, todo tesoro recolectado en el curso de sus aventuras debe ser depositado en las arcas de su congregaci&oacute;n conventual o bien donado a la caridad o a su grupo de compa&ntilde;eros. Un m&iacute;stico no poseer&aacute; tierras ni feudos, castillos ni mansiones, no aceptando prebendas ni t&iacute;tulos nobiliarios.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "verde"
+        ],
+        "nivelActual": {
+            "nivel": 11,
+            "px": 550000,
+            "dg": 4,
+            "tsVenenos": 6,
+            "tsVaritas": 7,
+            "tsParalisis": 8,
+            "tsAliento": 9,
+            "tsConjuros": 10,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": -10,
+            "modifMov": 69,
+            "danoMistico": "2d12",
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 6,
+            "habilidadesEspeciales": {
+                "0": {
+                    "codigo": 33,
+                    "texto": "Alerta",
+                    "descripcion": ""
+                },
+                "1": {
+                    "codigo": 34,
+                    "texto": "Sanación",
+                    "descripcion": ""
+                },
+                "2": {
+                    "codigo": 35,
+                    "texto": "Hablar con los animales",
+                    "descripcion": ""
+                },
+                "3": {
+                    "codigo": 36,
+                    "texto": "Resistencia",
+                    "descripcion": ""
+                },
+                "5": {
+                    "codigo": 44,
+                    "texto": "Ataque marcial místico (+3)",
+                    "descripcion": ""
+                },
+                "6": {
+                    "codigo": 47,
+                    "texto": "2 ataques extra por asalto",
+                    "descripcion": ""
+                },
+                "7": {
+                    "codigo": 19,
+                    "texto": "Don de lenguas",
+                    "descripcion": ""
+                }
+            },
+            "id": 252,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "102",
+                        "texto": "Encontrar / Desactivar trampas",
+                        "descripcion": "Encontrar / Desactivar trampas"
+                    },
+                    "value": 93,
+                    "id": 610
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 93,
+                    "id": 611
+                },
+                {
+                    "habilidad": {
+                        "codigo": "105",
+                        "texto": "Escalar muros",
+                        "descripcion": "Escalar muros"
+                    },
+                    "value": 97,
+                    "id": 612
+                },
+                {
+                    "habilidad": {
+                        "codigo": "106",
+                        "texto": "Esconderse en las sombras",
+                        "descripcion": "Esconderse en las sombras"
+                    },
+                    "value": 87,
+                    "id": 613
+                },
+                {
+                    "habilidad": {
+                        "codigo": "1",
+                        "texto": "Sorprendido",
+                        "descripcion": "Sorprendido"
+                    },
+                    "value": 1,
+                    "id": 614
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 18,
+                "ataqueCAm5": 17,
+                "ataqueCAm4": 16,
+                "ataqueCAm3": 15,
+                "ataqueCAm2": 14,
+                "ataqueCAm1": 13,
+                "ataqueCA0": 12,
+                "ataqueCA1": 11,
+                "ataqueCA2": 10,
+                "ataqueCA3": 9,
+                "ataqueCA4": 8,
+                "ataqueCA5": 7,
+                "ataqueCA6": 6,
+                "ataqueCA7": 5,
+                "ataqueCA8": 4,
+                "ataqueCA9": 3,
+                "id": 107
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 7,
+            "nombre": "Anillo de oro",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": "50.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 135,
+            "nombre": "Brazalete de platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": "2000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 142,
+            "nombre": "Anillo de Protección +3",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "18000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -3,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 246,
+            "nombre": "Anillo de acción libre",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "0.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 288,
+            "nombre": "Botas de salto",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "0.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 173,
+            "nombre": "Brazales +8",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "64000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 296,
+            "nombre": "Capa de protección +3",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "0.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -3,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 167,
+            "nombre": "Guanteletes de fuerza",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "4000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 59,
+            "nombre": "Cuerda (15 m)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "5.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 62,
+            "nombre": "Espejo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "5.00",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.50",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 72,
+            "nombre": "Mochila (vacía)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 74,
+            "nombre": "Odre",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 78,
+            "nombre": "Petate",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 83,
+            "nombre": "Ración de comida",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.40",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 136,
+            "nombre": "Collar de perlas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": "4000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": false,
+    "creadoEn": "2017-11-05T14:49:56+00:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Uzar-din",
+            "jugador": null,
+            "nivel": 11,
+            "clase": "Místico (monje)",
+            "origen": null,
+            "alineamiento": "Legal",
+            "altura": "1,68 m",
+            "peso": "70 kg",
+            "sexo": "Varón",
+            "edad": "24 años",
+            "cabello": "Calvo",
+            "ojos": "Extraños, como si lo fueran de este mundo",
+            "marcas": "Tatuajes",
+            "notas": null,
+            "historia": "Nada se sabe de Uzar-din. Un día Mina se topó con él cuando vio cómo le seguían varios matones. Les siguió al interior de un callejón oscuro, y dentro no tuvo tiempo de desenvainar la espada cuando vio cómo caía el último de ellos. Alrededor del monje yacían en el suelo los matones, quejándose de varios huesos rotos y luxaciones. Mina sonrió dándose cuenta de que quizá era más peligroso aquel extraño tipo que ella misma. A pesar de no hablar con él durante semanas, sabía que podía confiar en él. De alguna manera aquel tipo debió sentir lo mismo puesto que acepto acompañarla."
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 19,
+                "modificador": 3
+            },
+            "des": {
+                "puntuacion": 16,
+                "modificador": 2
+            },
+            "con": {
+                "puntuacion": 12,
+                "modificador": 0
+            },
+            "int": {
+                "puntuacion": 12,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 15,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 15,
+                "modificador": 1
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 4,
+                "puntuacion": 6
+            },
+            "tsvaritas": {
+                "modificador": 4,
+                "puntuacion": 7
+            },
+            "tsparalisis": {
+                "modificador": 4,
+                "puntuacion": 8
+            },
+            "tsaliento": {
+                "modificador": 4,
+                "puntuacion": 9
+            },
+            "tsconjuros": {
+                "modificador": 4,
+                "puntuacion": 10
+            }
+        },
+        "pg": 38,
+        "dg": 6,
+        "iniciativa": {
+            "total": 2,
+            "caract": 2
+        },
+        "mov": {
+            "base": 69,
+            "combate": 23,
+            "carrera": 138,
+            "cargado": 35,
+            "media": 66
+        },
+        "ataques": {},
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 93,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 93,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 97,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 87,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "habilidades_especiales": {
+            "33": 33,
+            "34": 34,
+            "35": 35,
+            "36": 36,
+            "44": 44,
+            "47": 47,
+            "19": 19
+        },
+        "ca": {
+            "base": 20,
+            "escudo": 0,
+            "otros": -3,
+            "armadura": 0,
+            "base_sin_armadura": -1,
+            "des": -2,
+            "total": 25,
+            "sorprendido": 23
+        },
+        "armas": [
+            {
+                "nombre": "Ataque marcial místico",
+                "ataqueCaract": 3,
+                "ataque": 10,
+                "dano": "2d12+3",
+                "danoCaract": 3
+            }
+        ],
+        "maestrias": {
+            "puntos": {
+                "totales": 6,
+                "disponibles": 6
+            },
+            "datos": []
+        },
+        "habilidades_extendidas": {
+            "habilidades": [
+                {
+                    "nombre": "Acrobacias",
+                    "nivel": "10"
+                },
+                {
+                    "nombre": "Atletismo",
+                    "nivel": "9"
+                },
+                {
+                    "nombre": "Leyes",
+                    "nivel": "7"
+                },
+                {
+                    "nombre": "Saber natural",
+                    "nivel": "8"
+                }
+            ],
+            "puntos": {
+                "disponibles": 0,
+                "totales": 34
+            }
+        }
+    }
+}

@@ -1,0 +1,1101 @@
+{
+    "formatoVersion": 2,
+    "id": 206,
+    "personaje": "Gothrath Roblefuerte",
+    "jugador": "Sergio",
+    "juego": "alme",
+    "nivel": 10,
+    "origen": null,
+    "alineamiento": "Neutral bueno",
+    "altura": "1,17 m",
+    "peso": "73 kg",
+    "sexo": "Varón",
+    "edad": "85 años",
+    "cabello": "Castaño",
+    "ojos": "Marrón oscuro",
+    "marcas": "Quemadura en un brazo",
+    "descripcion": "<p>Gothrath es un enano de lo m&aacute;s t&iacute;pico: bajo, fornido, con barba y gasta muy mala leche. Siempre est&aacute; refunfu&ntilde;ando, salvo en dos momentos: cuando entra en batalla y cuando est&aacute; cocinando. En batalla se le espera lento y torpe, pero adem&aacute;s de poderoso es r&aacute;pido como quien le persigue un demonio.</p>",
+    "historia": "<p>La historia de&nbsp;Gothrath parece de risa, aunque pocos se han mofado de &eacute;l y han vivido para contarlo. Cuando era un adolescente se met&iacute;a en m&aacute;s peleas de taberna que nadie, y aunque casi siempre sal&iacute;a ganando, la ira de su padre crec&iacute;a cada vez que le sacaba de los calabozos por ser la verg&uuml;enza del peque&ntilde;o clan Roblefuerte. Al final, cansado de que no espabilara, se vali&oacute; de sus contactos en&nbsp;los ej&eacute;rcitos enanos de las monta&ntilde;as y contact&oacute; con un general para que le diese una lecci&oacute;n de humildad. As&iacute; fue como fue reclutado y entrenado en el hacha, pero pasaba la mayor parte en las cocinas trabajando para los dem&aacute;s, motivo de mofa entre todos los soldados.</p>\r\n<p>Pero result&oacute; que le gustaba cocinar. As&iacute; pas&oacute; la campa&ntilde;a de casi 12 a&ntilde;os contra los orcos del norte: entre ollas y cebollas, y rebanando alg&uacute;n pescuezo cuando las cosas se pon&iacute;an dif&iacute;ciles. Ya m&aacute;s mayor, sin haber tenido grandes logros en el ej&eacute;rcito, se licenci&oacute; y pas&oacute; a ser un aventurero m&aacute;s que se ten&iacute;a que buscar la vida. Vag&oacute; de taberna en taberna, cocinando a veces y meti&eacute;ndose en peleas otras muchas. Hasta que en una de aquellas, un tipo un tanto cobarde y rastrero intent&oacute; atacar a una chica que defend&iacute;a a un par de camareras. Pero nada m&aacute;s sacar los pu&ntilde;ales, y justo cuando se abalanzaba por la espalda, un hacha reban&oacute; limpiamente una de sus mu&ntilde;ecas y le salv&oacute; la vida a la muchacha.&nbsp;Gothrath desde entonces no se ha separado de Mina, record&aacute;ndole de vez en cuando las numerosas veces que le ha salvado la vida, sac&aacute;ndole una sonrisa a la palad&iacute;n.</p>\r\n<p>Cuentan los rumores, no se sabe de d&oacute;nde han salido, que alg&uacute;n superviviente o testigo de alguna de las batallas del enano cree haber visto brillar de color dorado una de las cabezas del hacha que le acompa&ntilde;a siempre. Se dice que&nbsp;Gothrath nunca tiene que afilar la hoja y que corta todo lo que encuentra en su camino. Otros se preguntan si el dorado del hacha no tendr&aacute; nada que ver con la espada de la palad&iacute;n...</p>",
+    "notas": null,
+    "caracteristicas": {
+        "fue": 16,
+        "des": 11,
+        "con": 16,
+        "int": 14,
+        "sab": 12,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        "3",
+        "7",
+        "4",
+        "8",
+        "6",
+        "5",
+        "4",
+        "5",
+        "4"
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": {
+        "1": {
+            "nivel": "3",
+            "nombre": "Atletismo"
+        },
+        "2": {
+            "nivel": "5",
+            "nombre": "Cocinar"
+        },
+        "3": {
+            "nivel": "4",
+            "nombre": "Folclore (enano)"
+        },
+        "4": {
+            "nivel": "6",
+            "nombre": "Ingeniería"
+        },
+        "5": {
+            "nivel": "7",
+            "nombre": "Intimidar"
+        },
+        "6": {
+            "nivel": "4",
+            "nombre": "Oficio (herrero)"
+        },
+        "7": {
+            "nivel": "3",
+            "nombre": "Religión"
+        }
+    },
+    "tesoro": {
+        "mpl": 2,
+        "mo": 24,
+        "me": 17,
+        "mp": 19,
+        "mc": 100
+    },
+    "reglas": {
+        "caPositiva": true,
+        "habilidadesExtendidas": true,
+        "maestrias": true
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": 9,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 8,
+        "nivelMaximo": 12,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": 2,
+                "texto": "Infravisión 20 m",
+                "descripcion": "Infravisión 20 m"
+            },
+            {
+                "codigo": 4,
+                "texto": "Comunicación básica con goblins, kobolds, gnomos y orcos",
+                "descripcion": "Comunicación básica con goblins, kobolds, gnomos y orcos"
+            }
+        ],
+        "movBase": 20,
+        "movCombate": 7,
+        "movCarrera": 40,
+        "movCargado": 10,
+        "cargaMaxima": 50,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "Bueno"
+        },
+        "fuentes": [
+            {
+                "codigo": "1",
+                "texto": "Caja roja original",
+                "descripcion": ""
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": ""
+            }
+        ],
+        "slug": "enano",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 6,
+        "nombre": "Enano",
+        "descripcion": "<p><strong>Requisitos:</strong> CON 9<br /><strong>Caracter&iacute;stica Principal:</strong> Fuerza (FUE)<br /><strong>Dado de golpe:</strong> 1d8<br /><strong>Nivel M&aacute;ximo:</strong> 12</p>\r\n<p>Los enanos son vigorosos individuos, fuertes, de constituci&oacute;n recia y cuerpo achaparrado. Estos seres se caracterizan por su vehemente car&aacute;cter -en ocasiones tosco-, arrojo y fuerte sentido del honor. Los enanos son generalmente buenos compa&ntilde;eros de aventuras, aunque se muestran recelosos ante los elfos por viejas rencillas del pasado. Estas criaturas moran en complejas e intrincadas galer&iacute;as cavernosas bajo las monta&ntilde;as y colinas. Tal vez por ello su piel adopte los tonos terrosos por los que se caracterizan, as&iacute; como las tupidas barbas que lucen en sus caras de rasgos duros. A causa de su corta estatura (aproximadamente 1,40 metros), los enanos no pueden usar armas grandes de dos manos o arcos largos. Sin embargo, son capaces de manejar con destreza cualquier arma que sea adecuada a su tama&ntilde;o.</p>\r\n<p>Debido a su h&aacute;bito de vivir en complejos cavernosos y grutas, los enanos han desarrollado la habilidad de ver en la oscuridad gracias a su infravisi&oacute;n, con un alcance efectivo de 20 metros. Gracias a su experiencia subterr&aacute;nea, los enanos pueden detectar la existencia de trampas, muros falsos, pendientes o construcciones ocultas, siempre que obtenga un 1-2 en un 1d6. Los enanos son seres de f&eacute;rrea voluntad, especialmente frente a la magia, como queda reflejado en sus tiradas de salvaci&oacute;n. Debido a la frecuente interacci&oacute;n con otras razas subterr&aacute;neas como goblins, kobolds, gnomos u orcos, los enanos pueden comunicarse en un nivel b&aacute;sico con estas criaturas.</p>",
+        "habilidadesClase": "<p>222</p>",
+        "origenesFiltro": [
+            "roja_original",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 10,
+            "px": 400000,
+            "dg": 3,
+            "tsVenenos": 2,
+            "tsVaritas": 3,
+            "tsParalisis": 4,
+            "tsAliento": 4,
+            "tsConjuros": 6,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 5,
+            "habilidadesEspeciales": [],
+            "id": 51,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "4",
+                        "texto": "Detectar puertas secretas",
+                        "descripcion": "Detectar puertas secretas"
+                    },
+                    "value": 2,
+                    "id": 37
+                },
+                {
+                    "habilidad": {
+                        "codigo": "5",
+                        "texto": "Detectar trampas y fosos",
+                        "descripcion": "Detectar trampas y fosos"
+                    },
+                    "value": 2,
+                    "id": 47
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 19,
+                "ataqueCAm5": 18,
+                "ataqueCAm4": 17,
+                "ataqueCAm3": 16,
+                "ataqueCAm2": 15,
+                "ataqueCAm1": 14,
+                "ataqueCA0": 13,
+                "ataqueCA1": 12,
+                "ataqueCA2": 11,
+                "ataqueCA3": 10,
+                "ataqueCA4": 9,
+                "ataqueCA5": 8,
+                "ataqueCA6": 7,
+                "ataqueCA7": 6,
+                "ataqueCA8": 5,
+                "ataqueCA9": 4,
+                "id": 106
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 46,
+            "nombre": "Cota de mallas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": "150.00",
+            "peso": "15.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 5,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": "Bonificador +2",
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 15,
+            "nombre": "Ballesta ligera",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": "25.00",
+            "peso": "1.00",
+            "dano": "1d6",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 28,
+            "nombre": "Hacha de mano",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": "4.00",
+            "peso": "2.00",
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 27,
+            "nombre": "Hacha de batalla",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": "7.00",
+            "peso": "3.00",
+            "dano": "1d10",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": "Bonificador +2",
+            "propiedadesMagicas": [
+                "Afilada",
+                "Relampagueante"
+            ]
+        },
+        {
+            "id": 142,
+            "nombre": "Anillo de Protección +3",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "18000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -3,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 146,
+            "nombre": "Anillo de Resistencia a los elementos (fuego)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "6",
+                "texto": "Anillos"
+            },
+            "coste": "44000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 285,
+            "nombre": "Botas de correr",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "0.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 167,
+            "nombre": "Guanteletes de fuerza",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": "4000.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 196,
+            "nombre": "Curación",
+            "cantidad": 4,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "12",
+                "texto": "Pociones"
+            },
+            "coste": "300.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 195,
+            "nombre": "Invisibilidad",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "12",
+                "texto": "Pociones"
+            },
+            "coste": "300.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 50,
+            "nombre": "Agua bendita (frasco)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "25.00",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 49,
+            "nombre": "Ajo (3 cabezas)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "5.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 54,
+            "nombre": "Barra",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "2.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 56,
+            "nombre": "Cadena (3 m)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "30.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 58,
+            "nombre": "Cerrojo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "20.00",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 60,
+            "nombre": "Escala (3 m)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "10.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 61,
+            "nombre": "Escarpia",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 63,
+            "nombre": "Estacas (3)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.05",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.50",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 72,
+            "nombre": "Mochila (vacía)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "1.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 74,
+            "nombre": "Odre",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 78,
+            "nombre": "Petate",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": "2.00",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 83,
+            "nombre": "Ración de comida",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "0.40",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 84,
+            "nombre": "Saco grande",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "2.00",
+            "peso": "0.50",
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 92,
+            "nombre": "Yesca y pedernal",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": "1.00",
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [
+        {
+            "id": 19,
+            "nombre": "Maestría en Hacha de combate",
+            "nivel": 3,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>P&eacute;rdida de iniciativa</strong></td>\r\n<td style=\"text-align: center;\"><strong>Aturdir</strong></td>\r\n<td style=\"text-align: center;\"><strong>Alcance</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d4</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d8</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+1</td>\r\n<td style=\"text-align: center;\">1d8+2</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">-</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d8+4</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">2 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">1d8+6</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">4 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">1d8+8</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">6 metros</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                1,
+                3,
+                13
+            ]
+        },
+        {
+            "id": 20,
+            "nombre": "Maestría en Hacha de mano",
+            "nivel": 1,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>Alcance</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d3</td>\r\n<td style=\"text-align: center;\">3 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d6</td>\r\n<td style=\"text-align: center;\">3 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+1</td>\r\n<td style=\"text-align: center;\">1d6+2</td>\r\n<td style=\"text-align: center;\">4 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d6+3</td>\r\n<td style=\"text-align: center;\">6 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">1d6+4</td>\r\n<td style=\"text-align: center;\">8 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">1d6+6</td>\r\n<td style=\"text-align: center;\">10 metros</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                1
+            ]
+        },
+        {
+            "id": 7,
+            "nombre": "Maestría en Ballesta ligera",
+            "nivel": 1,
+            "descripcion": "<div class=\"table-responsive\">\r\n<table class=\"table table-striped table-condensed\">\r\n<tbody>\r\n<tr>\r\n<td style=\"text-align: center;\"><strong>Nivel de maestr&iacute;a</strong></td>\r\n<td style=\"text-align: center;\"><strong>Bonificador al ataque</strong></td>\r\n<td style=\"text-align: center;\"><strong>Da&ntilde;o</strong></td>\r\n<td style=\"text-align: center;\"><strong>Aturdir</strong></td>\r\n<td style=\"text-align: center;\"><strong>Alcance</strong></td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Sin entrenar</td>\r\n<td style=\"text-align: center;\">-1</td>\r\n<td style=\"text-align: center;\">1d3</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">10 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">B&aacute;sico</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">1d6</td>\r\n<td style=\"text-align: center;\">-</td>\r\n<td style=\"text-align: center;\">10 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Entrenado</td>\r\n<td style=\"text-align: center;\">+2</td>\r\n<td style=\"text-align: center;\">1d6+2</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">15 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Experto</td>\r\n<td style=\"text-align: center;\">+4</td>\r\n<td style=\"text-align: center;\">1d8</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">20 metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Maestro</td>\r\n<td style=\"text-align: center;\">+6</td>\r\n<td style=\"text-align: center;\">1d10</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">25&nbsp;metros</td>\r\n</tr>\r\n<tr>\r\n<td style=\"text-align: center;\">Gran Maestro</td>\r\n<td style=\"text-align: center;\">+8</td>\r\n<td style=\"text-align: center;\">1d12</td>\r\n<td style=\"text-align: center;\">A</td>\r\n<td style=\"text-align: center;\">30 metros</td>\r\n</tr>\r\n</tbody>\r\n</table>\r\n</div>",
+            "efectos": [
+                1,
+                3
+            ]
+        }
+    ],
+    "privado": false,
+    "creadoEn": "2018-11-07T20:56:36+00:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Gothrath Roblefuerte",
+            "jugador": "Sergio",
+            "nivel": 10,
+            "clase": "Enano",
+            "origen": null,
+            "alineamiento": "Neutral bueno",
+            "altura": "1,17 m",
+            "peso": "73 kg",
+            "sexo": "Varón",
+            "edad": "85 años",
+            "cabello": "Castaño",
+            "ojos": "Marrón oscuro",
+            "marcas": "Quemadura en un brazo",
+            "notas": null,
+            "historia": "La historia de Gothrath parece de risa, aunque pocos se han mofado de él y han vivido para contarlo. Cuando era un adolescente se metía en más peleas de taberna que nadie, y aunque casi siempre salía ganando, la ira de su padre crecía cada vez que le sacaba de los calabozos por ser la vergüenza del pequeño clan Roblefuerte. Al final, cansado de que no espabilara, se valió de sus contactos en los ejércitos enanos de las montañas y contactó con un general para que le diese una lección de humildad. Así fue como fue reclutado y entrenado en el hacha, pero pasaba la mayor parte en las cocinas trabajando para los demás, motivo de mofa entre todos los soldados.\n\r\nPero resultó que le gustaba cocinar. Así pasó la campaña de casi 12 años contra los orcos del norte: entre ollas y cebollas, y rebanando algún pescuezo cuando las cosas se ponían difíciles. Ya más mayor, sin haber tenido grandes logros en el ejército, se licenció y pasó a ser un aventurero más que se tenía que buscar la vida. Vagó de taberna en taberna, cocinando a veces y metiéndose en peleas otras muchas. Hasta que en una de aquellas, un tipo un tanto cobarde y rastrero intentó atacar a una chica que defendía a un par de camareras. Pero nada más sacar los puñales, y justo cuando se abalanzaba por la espalda, un hacha rebanó limpiamente una de sus muñecas y le salvó la vida a la muchacha. Gothrath desde entonces no se ha separado de Mina, recordándole de vez en cuando las numerosas veces que le ha salvado la vida, sacándole una sonrisa a la paladín.\n\r\nCuentan los rumores, no se sabe de dónde han salido, que algún superviviente o testigo de alguna de las batallas del enano cree haber visto brillar de color dorado una de las cabezas del hacha que le acompaña siempre. Se dice que Gothrath nunca tiene que afilar la hoja y que corta todo lo que encuentra en su camino. Otros se preguntan si el dorado del hacha no tendrá nada que ver con la espada de la paladín..."
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 18,
+                "modificador": 3
+            },
+            "des": {
+                "puntuacion": 11,
+                "modificador": 0
+            },
+            "con": {
+                "puntuacion": 16,
+                "modificador": 2
+            },
+            "int": {
+                "puntuacion": 14,
+                "modificador": 1
+            },
+            "sab": {
+                "puntuacion": 12,
+                "modificador": 0
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 0,
+                "puntuacion": 2
+            },
+            "tsvaritas": {
+                "modificador": 0,
+                "puntuacion": 3
+            },
+            "tsparalisis": {
+                "modificador": 0,
+                "puntuacion": 4
+            },
+            "tsaliento": {
+                "modificador": 0,
+                "puntuacion": 4
+            },
+            "tsconjuros": {
+                "modificador": 0,
+                "puntuacion": 6
+            }
+        },
+        "pg": 67,
+        "dg": 8,
+        "iniciativa": {
+            "total": 0,
+            "caract": 0
+        },
+        "mov": {
+            "base": 60,
+            "combate": 20,
+            "carrera": 120,
+            "cargado": 30,
+            "media": 57
+        },
+        "habilidades_especiales": {
+            "2": 2,
+            "4": 4
+        },
+        "ataques": {},
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 16,
+            "escudo": 0,
+            "otros": -3,
+            "armadura": -6,
+            "base_sin_armadura": 9,
+            "des": 0,
+            "total": 19,
+            "sorprendido": 19
+        },
+        "maestrias": {
+            "puntos": {
+                "totales": 5,
+                "disponibles": 0
+            },
+            "datos": [
+                {
+                    "id": 19,
+                    "nombre": "Hacha de combate",
+                    "nivel": 3,
+                    "nivelNombre": "Experto",
+                    "ataque": 2,
+                    "dano": "1d8+4",
+                    "efecto": "Alcance a distancia, Aturdir, Pérdida de Iniciativa"
+                },
+                {
+                    "id": 20,
+                    "nombre": "Hacha de mano",
+                    "nivel": 1,
+                    "nivelNombre": "Básico",
+                    "ataque": 0,
+                    "dano": "1d6",
+                    "efecto": "Alcance a distancia"
+                },
+                {
+                    "id": 7,
+                    "nombre": "Ballesta ligera",
+                    "nivel": 1,
+                    "nivelNombre": "Básico",
+                    "ataque": 0,
+                    "dano": "1d6",
+                    "efecto": "Alcance a distancia, Aturdir"
+                }
+            ]
+        },
+        "armas": [
+            {
+                "nombre": "Ballesta ligera",
+                "ataqueCaract": 0,
+                "ataqueMagia": 0,
+                "ataque": 6,
+                "dano": "1d6",
+                "maestria": {}
+            },
+            {
+                "nombre": "Hacha de mano",
+                "ataqueCaract": 3,
+                "ataqueMagia": 0,
+                "ataque": 9,
+                "dano": "1d6+3",
+                "danoCaract": 3,
+                "danoMagia": 0,
+                "maestria": {}
+            },
+            {
+                "nombre": "Hacha de batalla +2 Afilada Relampagueante",
+                "ataqueCaract": 3,
+                "ataqueMagia": 2,
+                "ataque": 13,
+                "dano": "1d8+4+5",
+                "danoCaract": 3,
+                "danoMagia": 2,
+                "maestria": {}
+            }
+        ],
+        "habilidades_extendidas": {
+            "habilidades": [
+                {
+                    "nombre": "Atletismo",
+                    "nivel": "3"
+                },
+                {
+                    "nombre": "Cocinar",
+                    "nivel": "5"
+                },
+                {
+                    "nombre": "Folclore (enano)",
+                    "nivel": "4"
+                },
+                {
+                    "nombre": "Ingeniería",
+                    "nivel": "6"
+                },
+                {
+                    "nombre": "Intimidar",
+                    "nivel": "7"
+                },
+                {
+                    "nombre": "Oficio (herrero)",
+                    "nivel": "4"
+                },
+                {
+                    "nombre": "Religión",
+                    "nivel": "3"
+                }
+            ],
+            "puntos": {
+                "disponibles": 0,
+                "totales": 32
+            }
+        }
+    }
+}

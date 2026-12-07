@@ -15,6 +15,7 @@ import { openToolkit, advanceTurn, groupRoll, drawAndCreate, light } from "./too
 import { assignSelected } from "./combat.mjs";
 import * as skills from "./skills.mjs";
 import * as mastery from "./mastery.mjs";
+import * as importer from "./importer.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 const ID = "marca-del-este";
 
@@ -54,7 +55,7 @@ Hooks.once("init", () => {
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
   CONFIG.Combat.documentClass = MarcaCombat;
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
-  game.marca = { ...macros, addMastery: mastery.addMasteryDialog, removeMastery: mastery.removeMastery, rollExtSkill: skills.rollExtSkill, addExtSkill: skills.addExtSkill, removeExtSkill: skills.removeExtSkill, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
+  game.marca = { ...macros, importAventurero: importer.importar, importAventureroDialog: importer.importarDialogo, addMastery: mastery.addMasteryDialog, removeMastery: mastery.removeMastery, rollExtSkill: skills.rollExtSkill, addExtSkill: skills.addExtSkill, removeExtSkill: skills.removeExtSkill, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
   game.marca.help = macros.help;
   registerStatuses();
 
@@ -136,6 +137,15 @@ Hooks.on("renderActorDirectory", (app, html) => {   // botón de herramientas de
   const b = document.createElement("button"); b.type = "button"; b.className = "marca-tk-btn";
   b.innerHTML = `<i class="fa-solid fa-toolbox"></i> ${game.i18n.localize("MARCA.Tk.Title")}`;
   b.addEventListener("click", () => openToolkit());
+  (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
+});
+Hooks.on("renderActorDirectory", (app, html) => {   // importar personajes del generador (JSON)
+  if (!game.user.can("ACTOR_CREATE") || CONFIG.MARCA.variant.engine === "estelar") return;
+  const root = html instanceof HTMLElement ? html : html[0];
+  if (root.querySelector(".marca-import-btn")) return;
+  const b = document.createElement("button"); b.type = "button"; b.className = "marca-import-btn";
+  b.innerHTML = `<i class="fa-solid fa-file-import"></i> ${game.i18n.localize("MARCA.Import.Button")}`;
+  b.addEventListener("click", () => importer.importarDialogo());
   (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
 });
 /* Monstruos: PG aleatorios y numeración de duplicados al colocar tokens sin vincular */

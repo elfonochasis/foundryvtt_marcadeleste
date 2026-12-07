@@ -28,8 +28,15 @@ def cons(pack, rs, name, desc, formula="", w=0, ve=0, cost=0, charges=None, heal
     if charges is None: charges = _count(name)      # los lotes llevan sus usos como cargas
     ch = {"enabled": charges is not None, "value": charges or 0, "max": charges or 0} if charges is not None else NOCH
     add(pack, rs, "consumable", name, {"description": p(desc), "quantity": 1, "weight": w, "ve": ve, "cost": cost, "formula": formula, "heals": heals, "charges": ch})
+_AB = r"(FUE|DES|CON|INT|SAB|CAR)"
+def _ability_mods(desc):
+    """'+2 a la FUE' / 'Mejora la INT del portador en +2' -> modificadores de característica del objeto equipado."""
+    out = []
+    for m in _re.finditer(r"([+-]\d+) (?:a la |al |a )" + _AB + r"\b", desc or ""): out.append({"ability": m.group(2).lower(), "mode": "add", "value": int(m.group(1))})
+    for m in _re.finditer(r"Mejora la " + _AB + r"[^.]*?([+-]\d+)", desc or ""): out.append({"ability": m.group(1).lower(), "mode": "add", "value": int(m.group(2))})
+    return out
 def eq(pack, rs, name, desc, w=0, ve=0, cost=0, ac=0, sv=0):
-    add(pack, rs, "equipment", name, {"description": p(desc), "quantity": 1, "weight": w, "ve": ve, "cost": cost, "equipped": False, "acBonus": ac, "saveBonus": sv})
+    add(pack, rs, "equipment", name, {"description": p(desc), "quantity": 1, "weight": w, "ve": ve, "cost": cost, "equipped": False, "acBonus": ac, "saveBonus": sv, "abilityMods": _ability_mods(desc)})
 def spell(pack, rs, name, lvl, typ, classes, rng, dur, eff, formula="", school="", cast="", save=""):
     add(pack, rs, "spell", name, {"description": p(eff), "level": lvl, "school": school, "castingTime": cast, "range": rng, "duration": dur,
         "save": save, "type": typ, "classes": classes, "formula": formula, "prepared": 0, "used": 0})

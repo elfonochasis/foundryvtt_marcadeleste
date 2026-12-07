@@ -104,6 +104,9 @@ El rasgo del clérigo y el del paladín se resuelve con la regla de cada manual:
 
 Consume un uso del rasgo si tiene límite. Se desactiva con el ajuste **Tablas de conjuros y rasgos**.
 
+## Importar personajes del generador
+Botón **Importar aventurero…** en el directorio de actores (Aventuras y Crónicas): acepta uno o varios ficheros JSON del generador de personajes (formatoVersion 2 y 3) y crea los actores con características base, nivel, PG, rasgos físicos e idiomas, dinero, clase y especie del compendio, equipo (con bonificadores y propiedades mágicas), conjuros preparados, habilidades extendidas y maestrías de arma. Si el JSON trae `id`, volver a importarlo **actualiza** el mismo personaje. Lo que no se encuentra en los compendios se crea con los datos del JSON y se avisa. También disponible como `game.marca.importAventurero(json)`.
+
 ## Rasgos, usos y descanso
 - **Rasgos** de clase y de especie (Crónicas) como objetos agrupados por origen, con su nivel de obtención. Se retiran al quitar la clase o la especie. «Conceder rasgos automáticamente» se puede desactivar y sincronizar a mano.
 - **Usos limitados** por día o por encuentro (Imposición de manos, Furia desatada, Forma animal, Hechizar persona, Expulsar muertos vivientes…): se configuran solos según el nivel, se editan en el rasgo y se gastan al usarlo desde la ficha.
