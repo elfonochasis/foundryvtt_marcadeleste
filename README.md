@@ -34,8 +34,9 @@ En Crónicas, la especie modifica la **puntuación** de las características (p.
 14. [Compendios](#compendios)
 15. [Ajustes](#ajustes)
 16. [Reglas no incluidas](#reglas-no-incluidas)
-17. [Desarrollo y publicación](#desarrollo-y-publicación)
-18. [Créditos](#créditos)
+17. [Soporte y otros sistemas](#soporte-y-otros-sistemas)
+18. [Desarrollo y publicación](#desarrollo-y-publicación)
+19. [Créditos](#créditos)
 
 ## Instalación
 En Foundry: **Sistemas de juego → Instalar sistema → URL del manifest**:
@@ -253,6 +254,14 @@ Todos los automatismos son opcionales (Configuración → Ajustes del juego → 
 
 ## Reglas no incluidas
 Revisados los manuales, no existe regla para: conjuros a nivel superior, conjuros rituales, recarga de objetos mágicos por día o fase lunar ni flanqueo como regla propia (solo el +1 de la tabla de circunstancias). Por eso no se han añadido. La traducción al inglés no está hecha.
+
+## Soporte y otros sistemas
+
+¿Has encontrado un problema o tienes una sugerencia? Dentro de Foundry, en **Configurar ajustes → La Marca del Este → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, puedes:
+
+- **Abrir una incidencia** en [GitHub](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues) con las versiones ya rellenadas.
+- **Escribir un correo** a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) si no tienes cuenta de GitHub.
+- **Descubrir el resto de sistemas y módulos** del autor en el [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt).
 
 ## Desarrollo y publicación
 - `npm install && npm run build:packs && npm test` (Node 22). Las pruebas (`tests/`) simulan lo mínimo de Foundry con `tests/harness.mjs` y cubren reglas, usos, maniobras, botones de chat, estados, compendios, idioma y tablas de conjuros.
