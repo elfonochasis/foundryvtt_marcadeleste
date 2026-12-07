@@ -25,6 +25,23 @@
       <a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a></li>
     {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
   </ul>
+  {{#if mastery}}
+  <h3 class="ribbon"><span>{{localize "MARCA.Mastery.Title"}}</span>
+    <em>{{localize "MARCA.Mastery.Options"}}: <b class="{{#if mastery.over}}over{{/if}}">{{mastery.left}}</b> / {{mastery.total}}
+      {{#if editable}}<a class="btn small" data-action="addMastery"><i class="fa-solid fa-plus"></i> {{localize "MARCA.Mastery.Add"}}</a>{{/if}}</em></h3>
+  <ul class="items mastery">
+    {{#each mastery.list}}
+    <li><span class="n">{{weapon}}<small>{{summary}}</small></span>
+      <select name="system.masteries.{{index}}.level" title="{{localize 'MARCA.Mastery.Level'}}">
+        <option value="0" {{#if (eq level 0)}}selected{{/if}}>{{localize "MARCA.Mastery.L0"}}</option><option value="1" {{#if (eq level 1)}}selected{{/if}}>{{localize "MARCA.Mastery.L1"}}</option>
+        <option value="2" {{#if (eq level 2)}}selected{{/if}}>{{localize "MARCA.Mastery.L2"}}</option><option value="3" {{#if (eq level 3)}}selected{{/if}}>{{localize "MARCA.Mastery.L3"}}</option>
+        <option value="4" {{#if (eq level 4)}}selected{{/if}}>{{localize "MARCA.Mastery.L4"}}</option><option value="5" {{#if (eq level 5)}}selected{{/if}}>{{localize "MARCA.Mastery.L5"}}</option></select>
+      {{#if ../editable}}<a data-action="delMastery" data-index="{{index}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</li>
+    {{else}}<li class="empty-row">{{localize "MARCA.Mastery.Empty"}}</li>{{/each}}
+  </ul>
+  {{#if mastery.firstLevel}}<p class="hint warn">{{localize "MARCA.Mastery.FirstLevel"}}</p>{{/if}}
+  <p class="hint">{{localize "MARCA.Mastery.Hint"}}</p>
+  {{/if}}
   <h3 class="ribbon"><span>{{localize "MARCA.Armor"}}</span></h3>
   <ul class="items">
     {{#each armors}}

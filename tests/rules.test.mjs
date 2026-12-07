@@ -319,3 +319,41 @@ test.describe("Habilidades extendidas", () => {
     assert.equal(sys.ext.points, false); assert.equal(sys.ext.list[0].target, sys.ext.list[0].base);
   });
 });
+
+/* ---------- Maestría en armas ---------- */
+globalThis.__ma = await import("../module/mastery.mjs");
+test.describe("Maestría en armas", () => {
+  const { masteryOptions, tableFor, prepareMastery, masteryFor, MASTERY_TABLES } = globalThis.__ma;
+  test.beforeEach(() => { useVariant("aventuras"); settings.weaponMastery = true; });
+  test.afterEach(() => { settings.weaponMastery = false; });
+  test("opciones en armas por clase y nivel (muestras: nivel 10 → 5, nivel 13 → 6)", () => {
+    assert.equal(masteryOptions(1, true), 4); assert.equal(masteryOptions(1, false), 2); assert.equal(masteryOptions(3, true), 5);
+    assert.equal(masteryOptions(10, false), 5); assert.equal(masteryOptions(13, false), 6); assert.equal(masteryOptions(36, true), 15); assert.equal(masteryOptions(0, true), 0);
+  });
+  test("42 tablas de 6 niveles; las armas se asocian por nombre y alias", () => {
+    assert.equal(MASTERY_TABLES.length, 42); assert.ok(MASTERY_TABLES.every(t => t.rows.length === 6));
+    const t = n => tableFor({ name: n, system: {} })?.title;
+    assert.equal(t("Espada larga"), "Espada larga"); assert.equal(t("Hacha de batalla"), "Hacha de combate o batalla"); assert.equal(t("hacha de mano"), "Hacha de mano");
+    assert.equal(t("Boleadora"), "Boleadoras"); assert.equal(t("Honda"), undefined);
+    assert.equal(tableFor({ name: "Honda", system: { mastery: "Espada larga" } }).title, "Espada larga");   // tabla elegida a mano
+  });
+  test("opciones gastadas: cada nivel de maestría cuesta una opción", () => {
+    const { sys } = makeActor({ level: 10 }); sys.masteries = [{ weapon: "Hacha de combate o batalla", level: 3 }, { weapon: "Hacha de mano", level: 1 }, { weapon: "Ballesta ligera", level: 1 }];
+    prepareMastery(sys);
+    assert.equal(sys.mastery.total, 5); assert.equal(sys.mastery.spent, 5); assert.equal(sys.mastery.left, 0); assert.equal(sys.mastery.over, false);
+  });
+  test("ataque y daño usan la tabla; sin entrenar usa la fila inicial", async () => {
+    const { actor, sys } = makeActor({ abilities: { fue: 10 }, level: 10 }); sys.class1 = null; actor.items = [];
+    sys.masteries = [{ weapon: "Hacha de combate o batalla", level: 3 }]; osr.prepare(sys, actor);
+    assert.equal(sys.mastery.left, 2);   // 5 opciones (nivel 10, no guerrero) − 3
+    const axe = item("weapon", { name: "Hacha de batalla", damage: "1d10", bonus: 2, ranged: false, thrown: false });
+    const mr = masteryFor(actor, axe);
+    assert.equal(mr.levelName, "Experto"); assert.equal(mr.row.atk, 4); assert.equal(mr.row.dmg, "1d8+4");
+    queue.dice.push(8); await osr.rollDamage(actor, axe);   // 8 + 4 (maestría) + 2 (arma mágica) = 14
+    assert.match(last().content, /class="total">14</);
+    const sword = item("weapon", { name: "Espada larga", damage: "1d8", bonus: 0 });
+    const un = masteryFor(actor, sword); assert.equal(un.levelName, "Sin entrenar"); assert.equal(un.row.dmg, "1d4"); assert.equal(un.learned, false);
+    queue.dice.push(4); await osr.rollDamage(actor, sword); assert.match(last().content, /class="total">4</);
+    settings.weaponMastery = false; assert.equal(masteryFor(actor, sword), null);
+  });
+});

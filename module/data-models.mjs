@@ -23,6 +23,7 @@ class ActorBase extends foundry.abstract.TypeDataModel {
       est: new f.SchemaField({ mut: int(0, { min: 0 }), psi: int(0, { min: 0 }), pp: new f.SchemaField({ value: int(0, { min: 0 }), max: int(0, { min: 0 }) }),
         skills: new f.SchemaField(Object.fromEntries((CONFIG.MARCA.skills ?? []).map(k => [k.key, int(0, { min: 0, max: 9 })]))) }),
       extSkills: new f.ArrayField(new f.SchemaField({ name: str(), ability: str("int"), points: int(0, { min: 0 }) })),
+      masteries: new f.ArrayField(new f.SchemaField({ weapon: str(), level: int(1, { min: 0, max: 5 }) })),
       notes: html(),
       journal: new f.ArrayField(new f.SchemaField({ world: str(), real: str(), title: str(), text: str(), tags: str() })),
       situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") }))
@@ -99,7 +100,7 @@ export class ConsumableData extends foundry.abstract.TypeDataModel {
 export class WeaponData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return { ...physical(), damage: str("1d6"), bonus: int(0), ranged: new f.BooleanField(), thrown: new f.BooleanField(), range: str(),
-      equipped: new f.BooleanField({ initial: true }), crit: str(), size: str(), damageType: str(), properties: str() };
+      equipped: new f.BooleanField({ initial: true }), crit: str(), size: str(), damageType: str(), properties: str(), mastery: str() };
   }
 }
 export class ArmorData extends foundry.abstract.TypeDataModel {

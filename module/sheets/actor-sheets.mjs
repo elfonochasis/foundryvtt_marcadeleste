@@ -3,6 +3,7 @@ import { rollInitiative, card, ICONS } from "../chat.mjs";
 import { foreign } from "../ruleset.mjs";
 import { statusList } from "../status.mjs";
 import * as SK from "../skills.mjs";
+import * as MA from "../mastery.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 const TE = () => foundry.applications.ux.TextEditor.implementation;
@@ -49,6 +50,8 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     classes: ["marca", "sheet", "actor"], position: { width: 860, height: 900 }, window: { resizable: true },
     form: { submitOnChange: true },
     actions: {
+      addMastery: function () { return MA.addMasteryDialog(this.document); },
+      delMastery: function (e, t) { return MA.removeMastery(this.document, Number(t.dataset.index)); },
       rollExtSkill: function (e, t) { return SK.rollExtSkill(this.document, Number(t.dataset.index)); },
       addExtSkill: function () { return SK.addExtSkillDialog(this.document); },
       delExtSkill: function (e, t) { return SK.removeExtSkill(this.document, Number(t.dataset.index)); },
@@ -118,6 +121,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   async render(options = {}, _options = {}) { if (foreign(this.document)) return this; return super.render(options, _options); }
 
   /** La pestaña de habilidades extendidas solo existe en Aventuras y Crónicas, con el ajuste activado o si el personaje ya tiene habilidades. */
+  _showMastery() { return CONFIG.MARCA.variant.like === "osr" && CONFIG.MARCA.variant.engine !== "estelar" && (MA.masteryOn() || this.document.system.masteries?.length > 0); }
   _showExtSkills() { return CONFIG.MARCA.variant.engine !== "estelar" && (SK.skillsOn() || this.document.system.extSkills?.length > 0); }
   _configureRenderParts(options) { const parts = super._configureRenderParts(options); if (!this._showExtSkills()) delete parts.extskills; return parts; }
 
@@ -166,7 +170,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         { key: "species", label: "MARCA.Slot.species", item: spc, show: isD20 }],
       abilities: M_.abilities.map(k => ({ key: k, label: `MARCA.Abilities.${k}`, ...sys.abilities[k] })),
       saves: M_.saves.map(k => ({ key: k, label: `MARCA.Saves.${k}`, value: sys.saves[k] })),
-      extras: sys.extras,
+      extras: sys.extras, mastery: this._showMastery() ? sys.mastery : null,
       reqWarnings: sys.class1 ? M.requirementWarnings(actor, sys.class1) : [],
       weapons: rows(byType("weapon")), armors: rows(byType("armor")), gear: arrange(actor, rows(byType("equipment"))), consumables: arrange(actor, rows(byType("consumable"))),
       coins: v.coins.map(c => ({ ...c, count: sys.money[c.key] })),

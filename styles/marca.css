@@ -334,3 +334,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca ul.skill-list.ext li { grid-template-columns:1fr 4.6em 3.4em 2.2em 1.4em; }
 .marca ul.skill-list.ext li select { font-size:.85em; }
 .marca .ribbon em b.over { color:var(--m-danger, #b02a1c); }
+
+/* Maestría en armas */
+.marca ul.items.mastery li { display:grid; grid-template-columns:1fr 9em 1.6em; align-items:center; gap:6px; }
+.marca p.hint.warn { color:var(--m-danger, #b02a1c); }

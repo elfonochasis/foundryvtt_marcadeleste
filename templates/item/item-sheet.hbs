@@ -25,6 +25,7 @@
       <label>{{localize "MARCA.Crit"}} <input type="text" name="system.crit" value="{{system.crit}}"></label>
       <label>{{localize "MARCA.Size"}} <input type="text" name="system.size" value="{{system.size}}"></label>
       <label>{{localize "MARCA.DamageType"}} <input type="text" name="system.damageType" value="{{system.damageType}}"></label>
+      {{#if masteryChoices}}<label title="{{localize 'MARCA.Mastery.TableHint'}}">{{localize "MARCA.Mastery.Table"}} <select name="system.mastery">{{selectOptions masteryChoices selected=system.mastery}}</select></label>{{/if}}
       <label class="check"><input type="checkbox" name="system.ranged" {{checked system.ranged}}> {{localize "MARCA.Ranged"}}</label>
       <label class="check"><input type="checkbox" name="system.thrown" {{checked system.thrown}}> {{localize "MARCA.Thrown"}}</label></fieldset>{{/if}}
     {{#if isArmor}}<fieldset class="grid"><legend>{{localize "MARCA.Armor"}}</legend>

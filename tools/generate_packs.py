@@ -547,6 +547,7 @@ for _n, _t in estelar_tablas.ARMAS_VEHICULO:
     add("estelar-transporte", "estelar", "equipment", _n, {"description": p(_t), "quantity": 1, "weight": 0, "ve": 0, "cost": "", "equipped": False, "acBonus": 0, "saveBonus": 0})
 
 import suplemento_packs
+import gen_mastery_js; gen_mastery_js.write()   # module/mastery-data.mjs
 suplemento_packs.build(globals())
 scenes = {}; journals = {}
 import suplemento_mapa

@@ -5,6 +5,7 @@ import { card, ICONS, damageButtons } from "./chat.mjs";
 import { currentTargets, noteAttack, autoApply } from "./damage.mjs";
 import { attackModifiers, acStance, consumeAim } from "./status.mjs";
 import { prepareExtSkills } from "./skills.mjs";
+import { prepareMastery, masteryFor, summaryOf } from "./mastery.mjs";
 const band = v => (v <= 3 ? 0 : v <= 5 ? 1 : v <= 8 ? 2 : v <= 12 ? 3 : v <= 15 ? 4 : v <= 17 ? 5 : 6);
 const BX = [-3, -2, -1, 0, 1, 2, 3];
 const d20mod = v => (v <= 1 ? -4 : v <= 3 ? -3 : v <= 5 ? -2 : v <= 8 ? -1 : v <= 12 ? 0 : v <= 15 ? 1 : v <= 17 ? 2 : v <= 19 ? 3 : 3 + Math.floor((v - 19) / 2));
@@ -148,7 +149,7 @@ export const osr = {
     const cat = value >= heavy ? "pesada" : "ligera";
     sys.encumbrance = { value, max: hardMax, heavy, cat, over: value > hardMax, pct: Math.min(100, Math.round(100 * value / hardMax)) };
     sys.moveEff = cat === "pesada" ? Math.floor(sys.movement / 2) : sys.movement; sys.dexAutoFail = false; sys.dexPenalty = 0; sys.armorPenalty = 0;
-    prepareExtSkills(sys);
+    prepareExtSkills(sys); prepareMastery(sys);
   },
   async rollAbility(actor, key) {
     const adj = await askNumber(L(`MARCA.Abilities.${key}`), L("MARCA.Difficulty"), 0);
@@ -186,7 +187,8 @@ export const osr = {
     if (ask) { const r = await circDialog(item.name, "osr", situational(actor, "attack")); if (!r) return; ({ circ, useDex, notes } = r); }
     const mod = (w.ranged || useDex) ? A.des.mod : A.fue.mod;
     const sm = attackModifiers(actor, targetActor(), "osr", item); notes = [...notes, ...sm.notes];
-    const roll = await new Roll("1d20 + @mod + @b + @c", { mod, b: w.bonus + s.attackBonus, c: circ + sm.mod }).evaluate();
+    const mr = masteryFor(actor, item); if (mr) notes.push(`${L("MARCA.Mastery.Title")}: ${mr.levelName}${mr.row.extra && Object.keys(mr.row.extra).length ? " — " + summaryOf({ atk: 0, dmg: "", extra: mr.row.extra }) : ""}`);
+    const roll = await new Roll("1d20 + @mod + @b + @c", { mod, b: w.bonus + s.attackBonus + (mr?.row.atk ?? 0), c: circ + sm.mod }).evaluate();
     await consumeAim(actor);
     const crit = critOn(), nat = roll.dice[0].total, ac = targetAC(), hitAC = s.thac0Eff - roll.total;
     const hit = (crit && nat === 20) || (!(crit && nat === 1) && ac !== undefined && roll.total >= s.thac0Eff - ac);
@@ -199,9 +201,10 @@ export const osr = {
   async rollDamage(actor, item) {
     const mod = item.system.ranged ? 0 : actor.system.abilities.fue.mod;
     const xm = await extraMod(item.name); if (xm === null) return;
-    const roll = await new Roll(`max(1, ${item.system.damage} + @m + @b + @x)`, { m: mod, b: item.system.bonus, x: xm }).evaluate();
+    const mr = masteryFor(actor, item), dice = mr?.row.dmg || item.system.damage;
+    const roll = await new Roll(`max(1, ${dice} + @m + @b + @x)`, { m: mod, b: item.system.bonus, x: xm }).evaluate();
     const targets = currentTargets();
-    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: extraRow(xm),
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: [...extraRow(xm), ...(mr?.row.dmg ? [[`${L("MARCA.Mastery.Title")} (${mr.levelName})`, mr.row.dmg]] : [])],
       buttons: damageButtons(roll.total) });
     await autoApply(actor, roll.total);
     return msg;
