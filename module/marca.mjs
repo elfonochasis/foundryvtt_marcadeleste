@@ -39,7 +39,7 @@ Hooks.once("init", () => {
     default: MARCA.variants[game.settings.get(ID, "variant")]?.like === "osr" && MARCA.variants[game.settings.get(ID, "variant")]?.engine !== "estelar" ? "side" : "individual",
     choices: { individual: game.i18n.localize("MARCA.Settings.initMode.individual"), side: game.i18n.localize("MARCA.Settings.initMode.side") } });
   flag("autoFeatures"); flag("limitedUses"); flag("restHeal"); flag("chatButtons"); flag("spellTables"); flag("slotLimit"); flag("levelUpNotice"); flag("showChangelog");
-  flag("extSkills", false); flag("weaponMastery", false); flag("powerPoints"); flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
+  flag("extSkills", false); flag("weaponMastery", false); flag("xpRules", false); flag("sanity", false); flag("powerPoints"); flag("monsterHP"); flag("autoDamage"); flag("numberTokens"); flag("tokenDefaults"); flag("nightVision");
   game.settings.register(ID, "supplements", { name: "MARCA.Settings.supplements.name", hint: "MARCA.Settings.supplements.hint", scope: "world", config: true, type: Boolean, default: false,
     onChange: () => { try { ui.compendium?.render(); } catch { /* sin barra lateral */ } } });
   game.settings.register(ID, "wanderingEvery", { name: "MARCA.Settings.wanderingEvery.name", hint: "MARCA.Settings.wanderingEvery.hint", scope: "world", config: true, type: Number, default: 0 });

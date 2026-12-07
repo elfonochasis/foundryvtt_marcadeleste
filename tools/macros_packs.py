@@ -97,6 +97,9 @@ const r = await foundry.applications.api.DialogV2.prompt({ window: { title: `Con
 if (!r || !(r.n > 0)) return;
 const cada = r.d ? Math.floor(r.n / grupo.length) : r.n;
 for (const a of grupo) await game.marca.awardXP(a, cada);""", gm=True)
+mac("Personaje", "Recompensa de experiencia", "icons/svg/upgrade.svg", "Regla opcional de la Caja Verde: recompensa ideas, interpretación o regreso de la muerte (con el ajuste por característica principal; activa «Experiencia opcional»).", PRE + "const a = una(); if (a) await game.marca.rewardXP(a);", juegos=("aventuras",))
+mac("Personaje", "Tirada de cordura", "icons/svg/terror.svg", "Regla opcional de la Caja Verde: tirada de salvación; si falla, pierde 1d6 de Cordura (activa «Cordura» en los ajustes).", PRE + "for (const a of actores()) await game.marca.rollSanity(a);", juegos=("aventuras",))
+mac("Director", "Lucha de masas", "icons/svg/combat.svg", "Regla opcional de la Caja Verde: resuelve una batalla entre dos ejércitos (niveles, tácticas, factores y resultado).", "await game.marca.battle();", gm=True, juegos=("aventuras",))
 mac("Personaje", "Subir de nivel", "icons/svg/upgrade.svg", "Sube de nivel al personaje seleccionado si tiene PX suficientes.", PRE + "const a = una(); if (a) await game.marca.levelUp(a);")
 mac("Personaje", "Pagar", "icons/svg/coins.svg", "Descuenta monedas del personaje (cambia automáticamente entre monedas).", PRE + 'const a = una(); if (a) await game.marca.moneyDialog(a, "pay");')
 mac("Personaje", "Cobrar", "icons/svg/chest.svg", "Añade monedas al personaje.", PRE + 'const a = una(); if (a) await game.marca.moneyDialog(a, "receive");')

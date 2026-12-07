@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Turno de exploración (solo Director)\n// Avanza un turno de exploración: gasta la luz, recuerda los encuentros errantes y avanza el reloj del mundo.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.advanceTurn(1);",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 2600000,
+ "sort": 2900000,
  "ownership": {
   "default": 0
  },

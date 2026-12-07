@@ -5,6 +5,10 @@ import { turnUndead, isTurnFeature, tableButton } from "./spelltables.mjs";
 import { restHealFormula, startingMoney } from "./manual.mjs";
 const opt = k => game.settings.get("marca-del-este", k);
 const E = () => CONFIG.MARCA.engine;
+import { xpAdjust, rewardDialog, restoreSanity, sanityOn } from "./optional.mjs";
+import { battleDialog } from "./battle.mjs";
+export { rollSanity, loseSanity, restoreSanity } from "./optional.mjs";
+export const battle = () => battleDialog();
 import { card, ICONS, damageButtons, healButton, saveButton } from "./chat.mjs";
 const speaker = a => ChatMessage.getSpeaker({ actor: a });
 const L = k => game.i18n.localize(k);
@@ -45,11 +49,13 @@ export async function castSpell(actor, item, { free = false } = {}) {
 export async function awardXP(actor, amount, { silent = false } = {}) {
   amount = Math.round(amount);
   if (!amount) return 0;
+  const base = amount; amount = xpAdjust(actor, amount);
   await actor.update({ "system.details.xp.value": actor.system.details.xp.value + amount });
-  if (!silent) await card({ actor, title: L("MARCA.XPGain"), icon: ICONS.level, rows: [[L("MARCA.XP"), `+${amount}`]],
+  if (!silent) await card({ actor, title: L("MARCA.XPGain"), icon: ICONS.level, rows: [[L("MARCA.XP"), `+${amount}`], ...(amount !== base ? [[L("MARCA.XPRules.adjust"), `${base} → ${amount}`]] : [])],
     outcome: actor.system.canLevel ? { type: "success", label: L("MARCA.CanLevelUp") } : undefined });
   return amount;
 }
+export const rewardXP = actor => rewardDialog(actor, { award: awardXP });
 export async function xpDialog(actor) {
   const n = await askNumber(L("MARCA.XPGain"), L("MARCA.XPAmount"), 0);
   if (n) return awardXP(actor, n);
@@ -81,6 +87,7 @@ export async function applyRest(actor, { heal = "" } = {}) {
   if (ups.length) await actor.updateEmbeddedDocuments("Item", ups);
   let roll = null;
   if (heal) { roll = await new Roll(heal, actor.getRollData()).evaluate(); await actor.applyHealing(roll.total); }
+  if (sanityOn()) await restoreSanity(actor, 1);
   return card({ actor, title: L("MARCA.Chat.Rest"), subtitle: L("MARCA.RestDone"), icon: ICONS.rest, roll: roll ?? undefined,
     rows: roll ? [[L("MARCA.HP"), `+${Math.max(0, roll.total)}`]] : [] });
 }

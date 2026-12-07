@@ -4,6 +4,7 @@ import { foreign } from "../ruleset.mjs";
 import { statusList } from "../status.mjs";
 import * as SK from "../skills.mjs";
 import * as MA from "../mastery.mjs";
+import * as OP from "../optional.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 const TE = () => foundry.applications.ux.TextEditor.implementation;
@@ -72,7 +73,9 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       addJournal: function () { return M.journalDialog(this.document); },
       delJournal: function (e, t) { return M.deleteJournal(this.document, Number(t.dataset.index)); },
       wizard: function () { return M.createWizard(this.document); },
-      addXP: function () { return M.xpDialog(this.document); },
+      addXP: function () { return OP.xpRulesOn() ? M.rewardXP(this.document) : M.xpDialog(this.document); },
+      rollSanity: function () { return OP.rollSanity(this.document); },
+      editSanity: function () { return OP.editSanity(this.document); },
       toggleItem: function (e, t) {
         const li = t.closest("li"), id = li.dataset.itemId; this._openItems ??= new Set();
         li.classList.toggle("open") ? this._openItems.add(id) : this._openItems.delete(id);
@@ -171,7 +174,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         { key: "species", label: "MARCA.Slot.species", item: spc, show: isD20 }],
       abilities: M_.abilities.map(k => ({ key: k, label: `MARCA.Abilities.${k}`, ...sys.abilities[k] })),
       saves: M_.saves.map(k => ({ key: k, label: `MARCA.Saves.${k}`, value: sys.saves[k] })),
-      extras: sys.extras, mastery: this._showMastery() ? sys.mastery : null,
+      sanity: OP.sanityOn() ? OP.sanityOf(actor) : null, extras: sys.extras, mastery: this._showMastery() ? sys.mastery : null,
       reqWarnings: sys.class1 ? M.requirementWarnings(actor, sys.class1) : [],
       weapons: rows(byType("weapon")), armors: rows(byType("armor")), gear: arrange(actor, rows(byType("equipment"))), consumables: arrange(actor, rows(byType("consumable"))),
       coins: v.coins.map(c => ({ ...c, count: sys.money[c.key] })),

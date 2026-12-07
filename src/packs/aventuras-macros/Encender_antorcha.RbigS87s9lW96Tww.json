@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Encender antorcha (solo Director)\n// El grupo enciende una antorcha: se contarán sus turnos de duración.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.light(\"torch\");",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 2700000,
+ "sort": 3000000,
  "ownership": {
   "default": 0
  },

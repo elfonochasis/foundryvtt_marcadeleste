@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Herramientas del Director (solo Director)\n// Abre el panel del Director: grupo, reparto de PX y tesoro, turnos de exploración, tiradas de grupo y generadores.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\ngame.marca.toolkit();",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 2300000,
+ "sort": 2600000,
  "ownership": {
   "default": 0
  },

@@ -338,3 +338,6 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 /* Maestría en armas */
 .marca ul.items.mastery li { display:grid; grid-template-columns:1fr 9em 1.6em; align-items:center; gap:6px; }
 .marca p.hint.warn { color:var(--m-danger, #b02a1c); }
+.marca-sheet .sanity-chip { display: flex; gap: 8px; align-items: center; font-size: .8rem; margin: 2px 0 0 4px; }
+.marca-sheet .sanity-chip a { color: inherit; cursor: pointer; }
+.marca-sheet .sanity-chip b { font-weight: 700; }

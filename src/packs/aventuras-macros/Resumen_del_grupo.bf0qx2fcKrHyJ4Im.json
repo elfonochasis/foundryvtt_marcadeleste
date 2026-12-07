@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Resumen del grupo (solo Director)\n// Publica en el chat los PG, la CA y los PX del grupo de jugadores.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst g = game.actors.filter(a => a.type === \"character\" && a.hasPlayerOwner);\nconst fila = a => `<tr><td>${a.name}</td><td>${a.system.hp.value}/${a.system.hp.max}</td><td>${a.system.acShown ?? a.system.ac?.value ?? \"—\"}</td><td>${a.system.details.xp.value}</td></tr>`;\nawait ChatMessage.create({ content: `<table><thead><tr><th>Personaje</th><th>PG</th><th>CA</th><th>PX</th></tr></thead><tbody>${g.map(fila).join(\"\")}</tbody></table>`, whisper: [game.user.id] });",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 2500000,
+ "sort": 2800000,
  "ownership": {
   "default": 0
  },

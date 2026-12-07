@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Tirar en una tabla (solo Director)\n// Elige una tabla aleatoria de los compendios del juego y tira en ella.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst tablas = [];\nfor (const p of game.packs.filter(p => p.documentName === \"RollTable\" && p.metadata.name.startsWith(CONFIG.MARCA.variantKey))) for (const x of await p.getIndex()) tablas.push({ uuid: x.uuid, name: x.name });\ntablas.sort((a, b) => a.name.localeCompare(b.name, \"es\"));\nconst u = await foundry.applications.api.DialogV2.prompt({ window: { title: \"Tirar en una tabla\" }, rejectClose: false, content: `<div class=\"form-group\"><label>Tabla</label><select name=\"k\">${tablas.map(t => `<option value=\"${t.uuid}\">${t.name}</option>`).join(\"\")}</select></div>`, ok: { label: \"Tirar\", callback: (e, b) => b.form.elements.k.value } });\nif (u) await (await fromUuid(u)).draw();",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 3000000,
+ "sort": 3300000,
  "ownership": {
   "default": 0
  },

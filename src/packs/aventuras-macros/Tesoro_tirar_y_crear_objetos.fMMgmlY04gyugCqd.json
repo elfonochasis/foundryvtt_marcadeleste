@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Tesoro: tirar y crear objetos (solo Director)\n// Tira en una tabla de tesoro y crea los objetos obtenidos en el personaje elegido (o en el mundo).\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst tablas = [];\nfor (const p of game.packs.filter(p => p.documentName === \"RollTable\" && p.metadata.name.startsWith(CONFIG.MARCA.variantKey))) for (const x of await p.getIndex()) tablas.push({ uuid: x.uuid, name: x.name });\ntablas.sort((a, b) => a.name.localeCompare(b.name, \"es\"));\nconst pjs = game.actors.filter(a => a.type === \"character\");\nconst r = await foundry.applications.api.DialogV2.prompt({ window: { title: \"Tesoro\" }, rejectClose: false, content: `<div class=\"form-group\"><label>Tabla</label><select name=\"t\">${tablas.map(t => `<option value=\"${t.uuid}\">${t.name}</option>`).join(\"\")}</select></div><div class=\"form-group\"><label>Para</label><select name=\"a\"><option value=\"\">Mundo (objetos sueltos)</option>${pjs.map(a => `<option value=\"${a.id}\">${a.name}</option>`).join(\"\")}</select></div>`,\n  ok: { label: \"Tirar\", callback: (e, b) => ({ t: b.form.elements.t.value, a: b.form.elements.a.value }) } });\nif (r) await game.marca.drawAndCreate(await fromUuid(r.t), r.a ? game.actors.get(r.a) : null);",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 3100000,
+ "sort": 3400000,
  "ownership": {
   "default": 0
  },

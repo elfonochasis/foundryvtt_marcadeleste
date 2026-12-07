@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Descanso del grupo (solo Director)\n// Todos los personajes de jugadores descansan: recuperan conjuros y usos.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nfor (const a of game.actors.filter(a => a.type === \"character\" && a.hasPlayerOwner)) await game.marca.applyRest(a, {});",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 2400000,
+ "sort": 2700000,
  "ownership": {
   "default": 0
  },

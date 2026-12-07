@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Avanzar el tiempo (solo Director)\n// Avanza el reloj del mundo (minutos, horas o días) y muestra la fecha.\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nconst r = await foundry.applications.api.DialogV2.prompt({ window: { title: \"Avanzar el tiempo\" }, rejectClose: false, content: `<div class=\"form-group\"><label>Cantidad</label><input type=\"number\" name=\"n\" value=\"1\" min=\"1\"><select name=\"u\"><option value=\"60\">minutos</option><option value=\"3600\" selected>horas</option><option value=\"86400\">días</option></select></div>`,\n  ok: { label: \"Avanzar\", callback: (e, b) => ({ n: Number(b.form.elements.n.value), u: Number(b.form.elements.u.value) }) } });\nif (!r) return;\nawait game.time.advance(r.n * r.u);\nawait ChatMessage.create({ content: `<p><b>Fecha:</b> ${game.marca.worldDate()}</p>` });",
  "folder": "ccWtSfpKer9lsHLH",
- "sort": 2900000,
+ "sort": 3200000,
  "ownership": {
   "default": 0
  },

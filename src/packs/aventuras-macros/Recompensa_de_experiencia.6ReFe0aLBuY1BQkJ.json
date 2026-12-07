@@ -1,0 +1,21 @@
+{
+ "_id": "6ReFe0aLBuY1BQkJ",
+ "name": "Recompensa de experiencia",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/upgrade.svg",
+ "scope": "global",
+ "command": "// Recompensa de experiencia\n// Regla opcional de la Caja Verde: recompensa ideas, interpretación o regreso de la muerte (con el ajuste por característica principal; activa «Experiencia opcional»).\nconst actores = () => { const s = (canvas.tokens?.controlled ?? []).map(t => t.actor).filter(Boolean); return s.length ? s : (game.user.character ? [game.user.character] : []); };\nconst una = () => { const a = actores()[0]; if (!a) ui.notifications.warn(\"Selecciona un token o asigna un personaje a tu usuario.\"); return a; };\nconst pedir = (titulo, contenido, leer) => foundry.applications.api.DialogV2.prompt({ window: { title: titulo }, rejectClose: false, content: contenido, ok: { label: \"Aceptar\", callback: (e, b) => leer(b.form.elements) } });\nconst a = una(); if (a) await game.marca.rewardXP(a);",
+ "folder": "CPRBAvx4eUhRVoSc",
+ "sort": 1900000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!6ReFe0aLBuY1BQkJ"
+}

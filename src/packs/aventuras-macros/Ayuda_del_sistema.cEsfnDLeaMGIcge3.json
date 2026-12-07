@@ -7,7 +7,7 @@
  "scope": "global",
  "command": "// Ayuda del sistema\n// Muestra en el chat la lista de macros y atajos del sistema.\ngame.marca.help();",
  "folder": "Py0hR5dvAdNXJs27",
- "sort": 3200000,
+ "sort": 3500000,
  "ownership": {
   "default": 0
  },

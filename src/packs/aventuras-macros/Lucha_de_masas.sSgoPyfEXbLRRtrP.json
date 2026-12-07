@@ -1,0 +1,21 @@
+{
+ "_id": "sSgoPyfEXbLRRtrP",
+ "name": "Lucha de masas",
+ "type": "script",
+ "author": null,
+ "img": "icons/svg/combat.svg",
+ "scope": "global",
+ "command": "// Lucha de masas (solo Director)\n// Regla opcional de la Caja Verde: resuelve una batalla entre dos ejércitos (niveles, tácticas, factores y resultado).\nif (!game.user.isGM) return ui.notifications.warn(\"Solo el Director puede usar esta macro.\");\nawait game.marca.battle();",
+ "folder": "ccWtSfpKer9lsHLH",
+ "sort": 2100000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.16.0",
+  "coreVersion": "13"
+ },
+ "_key": "!macros!sSgoPyfEXbLRRtrP"
+}
