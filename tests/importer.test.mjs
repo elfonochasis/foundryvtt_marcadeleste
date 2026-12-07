@@ -141,7 +141,9 @@ test("batería: CA (y BA en Crónicas) calculadas coinciden con las del generado
   for (const f of BAT) {
     const j = bat(f), al = j.juego === "alme", est = j.estadisticas, { actor, items } = construir(j, buscador(juegoDe(j)));
     useVariant(al ? "aventuras" : "cronicas");
-    const ab = Object.fromEntries(Object.entries(actor.system.abilities).map(([k, v]) => [k, v.value]));
+    const esp = items.find(i => i.type === "species");   // en Crónicas la especie modifica la puntuación (data-models)
+    const ab = Object.fromEntries(Object.entries(actor.system.abilities).map(([k, v]) => [k, v.value + (!al && esp ? esp.system.abilityMods[k] ?? 0 : 0)]));
+    if (!al) for (const k of Object.keys(ab)) assert.equal(ab[k], est.caract[k].puntuacion, `${f} ${k}: puntuación con especie`);
     const { actor: a, sys } = makeActor({ abilities: ab, level: j.nivel, extra: al ? {} : { primary: Object.keys(j.primarias).filter(k => j.primarias[k]) } });
     const clase = items.find(i => i.type === "class");
     if (al) {

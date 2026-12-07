@@ -35,6 +35,11 @@ class ActorBase extends foundry.abstract.TypeDataModel {
     this.class1 = actor.items.find(i => i.type === "class" && !i.system.secondary) ?? null;
     this.class2 = actor.items.find(i => i.type === "class" && i.system.secondary) ?? null;
     this.speciesItem = actor.items.find(i => i.type === "species") ?? null;
+    // Crónicas: la especie modifica la PUNTUACIÓN de las características (p. ej. elfo +1 DES, -1 CON); el modificador sale de la puntuación final
+    for (const [k, a] of Object.entries(this.abilities)) {
+      a.base = a.value; a.speciesDelta = CONFIG.MARCA.variant.like === "d20" ? (this.speciesItem?.system.abilityMods?.[k] ?? 0) : 0;
+      a.value += a.speciesDelta;
+    }
     applyAbilityMods(actor, this.abilities);
     CONFIG.MARCA.engine.prepare(this, actor);
     deriveSlots(this);

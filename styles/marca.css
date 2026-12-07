@@ -372,3 +372,5 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-circ label.circ { align-items:flex-start; line-height:1.3; } .marca-circ label.circ input { margin-top:3px; flex:none; }
 .application.dialog .form-group:has(> select) > label { flex:1 1 100%; }
 .application.dialog .form-group > select { flex:1 1 100%; width:100%; }
+.marca .ab-score { position:relative; }
+.marca .ab-delta { position:absolute; top:3px; right:3px; font-size:.7rem; line-height:1; padding:1px 4px; border-radius:8px; background:var(--m-accent); color:#fff; font-weight:700; -webkit-text-fill-color:#fff; }

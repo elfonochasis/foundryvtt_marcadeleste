@@ -172,7 +172,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         { key: "class1", label: "MARCA.Slot.class1", item: sys.class1, show: true },
         { key: "class2", label: "MARCA.Slot.class2", item: sys.class2, show: isD20 },
         { key: "species", label: "MARCA.Slot.species", item: spc, show: isD20 }],
-      abilities: M_.abilities.map(k => ({ key: k, label: `MARCA.Abilities.${k}`, ...sys.abilities[k] })),
+      abilities: M_.abilities.map(k => ({ key: k, label: `MARCA.Abilities.${k}`, ...sys.abilities[k], value: sys.abilities[k].base ?? sys.abilities[k].value, total: sys.abilities[k].value, delta: (sys.abilities[k].value - (sys.abilities[k].base ?? sys.abilities[k].value)) })),
       saves: M_.saves.map(k => ({ key: k, label: `MARCA.Saves.${k}`, value: sys.saves[k] })),
       sanity: OP.sanityOn() ? OP.sanityOf(actor) : null, extras: sys.extras, mastery: this._showMastery() ? sys.mastery : null,
       reqWarnings: sys.class1 ? M.requirementWarnings(actor, sys.class1) : [],

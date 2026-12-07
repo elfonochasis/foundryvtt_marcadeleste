@@ -228,7 +228,7 @@ export const d20 = {
     for (const [k, a] of Object.entries(A)) {
       a.mod = d20mod(a.value);
       a.isPrimary = a.primary || c1?.system.primaryAbility === k;
-      a.speciesTotal = a.species + (sp?.system.abilityMods[k] ?? 0);
+      a.speciesTotal = a.species;   // «Esp»: otros bonificadores de especie a las tiradas (la especie ya modifica la puntuación)
     }
     sys.level2 = c2 ? Math.floor(sys.details.level / 2) : 0;
     const w = common(sys, actor);

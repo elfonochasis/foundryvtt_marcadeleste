@@ -403,3 +403,9 @@ test("clases: Apuñalar por la espalda (Ladrón), Infravisión (Gnomo, Semielfo)
   assert.ok(n("Ladrón").includes("Apuñalar por la espalda")); assert.ok(n("Gnomo").includes("Infravisión")); assert.ok(n("Semielfo").includes("Infravisión"));
   assert.ok(n("Ninja", "aventuras-suplemento-clases").includes("Caminar sobre el agua")); assert.ok(n("Místico (monje)", "aventuras-suplemento-clases").includes("Ataques adicionales"));
 });
+test("especies de Crónicas: modificadores a las características según el manual", { skip: !has }, () => {
+  const sp = load("cronicas-especies"), m = n => Object.fromEntries(Object.entries(sp.find(d => d.name === n).system.abilityMods).filter(([, v]) => v));
+  assert.deepEqual(m("Elfo"), { des: 1, con: -1 }); assert.deepEqual(m("Elfo oscuro"), { des: 1, con: -1 }); assert.deepEqual(m("Enano"), { des: -1, con: 1 });
+  assert.deepEqual(m("Gnomo"), { fue: -1, int: 1 }); assert.deepEqual(m("Halfling"), { fue: -1, des: 1 }); assert.deepEqual(m("Humano"), {});
+  assert.deepEqual(m("Semielfo"), { des: 1, con: -1 }); assert.deepEqual(m("Semiorco"), { fue: 1, con: 1, car: -2 });
+});

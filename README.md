@@ -8,7 +8,7 @@ Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del 
 | **Crónicas de la Marca** | `d20` | CA 10, bono de ataque, salvaciones y pruebas contra ND (12 CP / 18 CS + GD), categorías primarias y secundarias, carga en VE/LC, rondas de 1 minuto. |
 | **Aventuras en la Marca Estelar** | `estelar` | Ciencia ficción sobre la base de Aventuras: CA ascendente (10 + armadura + DES), ataque 1d20 + BA, 5 salvaciones propias (veneno, aparatos alienígenas, radiación, aliento, psiónica), habilidades 1d6 ≤ nivel, mutaciones, poderes psiónicos con puntos de poder, biogeles y créditos. |
 
-Toda la interfaz está en español y cada juego queda aislado del otro (hojas, reglas y compendios).
+En Crónicas, la especie modifica la **puntuación** de las características (p. ej. elfo +1 DES y −1 CON); la hoja muestra tu puntuación base y un distintivo con el ajuste, y el modificador sale de la puntuación final. Toda la interfaz está en español y cada juego queda aislado del otro (hojas, reglas y compendios).
 
 > **Criterio de diseño:** solo se automatiza lo que aparece en los manuales. No hay reglas inventadas, y cada automatismo se puede desactivar en los ajustes (ver [Ajustes](#ajustes)).
 

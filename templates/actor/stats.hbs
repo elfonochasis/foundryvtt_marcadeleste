@@ -6,7 +6,7 @@
         {{#each abilities}}
         <div class="ability {{#if isPrimary}}primary{{/if}}">
           <a class="ab-name" data-action="rollAbility" data-key="{{key}}" title="{{#if ../isD20}}{{localize 'MARCA.CheckD20'}}{{else}}{{localize 'MARCA.RollUnder'}}{{/if}}"><i class="gi gi-{{key}}"></i> {{localize label}}</a>
-          <div class="ab-score"><input type="number" name="system.abilities.{{key}}.value" value="{{value}}"></div>
+          <div class="ab-score"><input type="number" name="system.abilities.{{key}}.value" value="{{value}}">{{#if delta}}<span class="ab-delta" title="{{localize 'MARCA.AbilityTotal'}}: {{total}}">{{numberFormat delta sign=true}}</span>{{/if}}</div>
           <div class="ab-mod" title="{{localize 'MARCA.Modifier'}}">{{numberFormat mod sign=true}}</div>
           {{#if ../isD20}}
           <div class="ab-extra">
