@@ -390,3 +390,10 @@ test("Kenku (K1): tabla de PX, ataque y salvaciones del manual", () => {
   assert.deepEqual(r(20).saves, [3, 3, 5, 2, 4]); assert.equal(r(20).ba, 8); assert.equal(k.hpFixedFrom, 10); assert.equal(k.hpFixed, 2);
   assert.equal(k.features.length, 3);
 });
+test("Místico (monje): tabla de CA, movimiento y ataques por nivel del Compendio; Dracónido con PX del mago", () => {
+  const m = load("aventuras-suplemento-clases").find(d => d.name === "Místico (monje)").system, r = l => m.progression.find(x => x.level === l);
+  assert.equal(m.acTable, true); assert.deepEqual([1, 5, 9, 10, 16].map(l => r(l).ac), [9, 5, 1, 0, -6]);
+  assert.match(m.description, /Toque místico<\/td>/); assert.deepEqual(m.features.filter(f => /Parpadeo|Toque|Sanación/.test(f.name)).map(f => f.level).sort((a, b) => a - b), [4, 14, 16]);
+  const d = load("aventuras-suplemento-clases").find(x => x.name === "Dracónido").system;
+  assert.equal(d.progression[8].xp, 300000); assert.deepEqual(d.progression[4].saves, [6, 7, 8, 10, 10]);
+});

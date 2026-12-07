@@ -343,7 +343,7 @@ for name, (cp, ali, wtxt, atxt, tab, casting) in META_C.items():
               + "".join(f"<tr><td>{a_}</td><td>{b_}</td><td>{c_}</td><td>{e_}</td><td>{f_} m</td></tr>" for a_, b_, c_, e_, f_ in MISTICO_T) + "</table>")
     if name == "Paladín": d += "<p><em>Sin tabla de conjuros: sus poderes son facultades de clase (aura divina de protección, imposición de manos, castigar el mal y expulsión de muertos vivientes).</em></p>"
     add("cronicas-clases", C, "class", name, {"description": d, "hitDie": hd, "primaryAbility": cp, "requirements": REQ0, "casting": casting, "armorText": atxt, "weaponText": wtxt, "alignmentText": ali,
-      "xpIncrement": inc, "maxLevel": 0, "hpFixedFrom": fixed_from, "hpFixed": fixed, "progression": pr, "secondary": False})
+      "xpIncrement": inc, "maxLevel": 0, "hpFixedFrom": fixed_from, "hpFixed": fixed, "progression": pr, "secondary": False, "acTable": name == "Místico"})
 
 from species_data import SP
 for n,mods,mv,size,lang,vida,pred,feats,sit,acn in SP:

@@ -5,7 +5,7 @@
  "img": "systems/marca-del-este/icons/gi/class/monk-face.svg",
  "system": {
   "ruleset": "aventuras",
-  "description": "<p><b>Requisitos:</b> DES 13, SAB 13. <b>Dado de golpe:</b> 1d6. <b>Nivel máximo:</b> 16. Monje legal; ataca como el guerrero, no usa armadura, escudos ni objetos mágicos defensivos. Sus CA, movimiento, ataques y daño dependen del nivel: nivel 1: CA 9, mov 36, 1 ataque 1d4; nivel 5: CA 5, 2 ataques 1d8; nivel 9: CA 1, 3 ataques 2d8.</p><p><b>Habilidades de ladrón:</b> detectar trampas, moverse en silencio, escalar y esconderse en las sombras como un ladrón de su nivel. <b>Alerta:</b> solo es sorprendido con 1 en 1d6. <b>Sanación:</b> cura 1 PG por nivel una vez al día. <b>Barrera mental:</b> inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar. <b>Resistencia:</b> mitad de daño de conjuros y aliento si falla la salvación, ninguno si la supera. <b>Parpadeo:</b> invisible 1 asalto por nivel. <b>Don de lenguas.</b> <b>Toque místico:</b> una vez al día, sin salvación (hechizar persona o monstruo, inmovilizar persona, palabra poderosa, matar o sanar).</p><p><b>Ataque marcial:</b> sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16). Todo tesoro debe donarse a su congregación.</p><p><em>El manual no detalla las salvaciones del místico: aquí se usan las del guerrero.</em></p><p><em>Fuente: Compendio de reglas, pp. 20-22.</em></p>",
+  "description": "<p><b>Requisitos:</b> DES 13, SAB 13. <b>Dado de golpe:</b> 1d6. <b>Nivel máximo:</b> 16. Monje legal; ataca como el guerrero, no usa armadura, escudos ni objetos mágicos defensivos. Sus CA, movimiento, ataques y daño dependen del nivel: nivel 1: CA 9, mov 36, 1 ataque 1d4; nivel 5: CA 5, 2 ataques 1d8; nivel 9: CA 1, 3 ataques 2d8.</p><p><b>Habilidades de ladrón:</b> detectar trampas, moverse en silencio, escalar y esconderse en las sombras como un ladrón de su nivel. <b>Alerta:</b> solo es sorprendido con 1 en 1d6. <b>Sanación:</b> cura 1 PG por nivel una vez al día. <b>Barrera mental:</b> inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar. <b>Resistencia:</b> mitad de daño de conjuros y aliento si falla la salvación, ninguno si la supera. <b>Parpadeo:</b> invisible 1 asalto por nivel. <b>Don de lenguas.</b> <b>Toque místico:</b> una vez al día, sin salvación (hechizar persona o monstruo, inmovilizar persona, palabra poderosa, matar o sanar).</p><p><b>Ataque marcial:</b> sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16). Todo tesoro debe donarse a su congregación.</p><p><em>El manual no detalla las salvaciones del místico: aquí se usan las del guerrero.</em></p><p><b>Tabla de habilidades adicionales del místico</b></p><table><tr><th>Nivel</th><th>CA</th><th>Movimiento</th><th>Ataques</th><th>Daño</th><th>Habilidad</th></tr><tr><td>1</td><td>9</td><td>36 m</td><td>1</td><td>1d4</td><td></td></tr><tr><td>2</td><td>8</td><td>39 m</td><td>1</td><td>1d4+1</td><td>Alerta</td></tr><tr><td>3</td><td>7</td><td>42 m</td><td>1</td><td>1d6</td><td></td></tr><tr><td>4</td><td>6</td><td>46 m</td><td>1</td><td>1d6+1</td><td>Sanación</td></tr><tr><td>5</td><td>5</td><td>49 m</td><td>2</td><td>1d8</td><td></td></tr><tr><td>6</td><td>4</td><td>52 m</td><td>2</td><td>1d8+1</td><td>Hablar animales</td></tr><tr><td>7</td><td>3</td><td>56 m</td><td>2</td><td>1d10</td><td></td></tr><tr><td>8</td><td>2</td><td>59 m</td><td>2</td><td>1d12</td><td>Resistencia</td></tr><tr><td>9</td><td>1</td><td>62 m</td><td>3</td><td>2d8</td><td></td></tr><tr><td>10</td><td>0</td><td>66 m</td><td>3</td><td>2d10</td><td>Don de lenguas</td></tr><tr><td>11</td><td>-1</td><td>69 m</td><td>3</td><td>2d12</td><td></td></tr><tr><td>12</td><td>-2</td><td>72 m</td><td>3</td><td>3d8+1</td><td>Barrera mental</td></tr><tr><td>13</td><td>-3</td><td>76 m</td><td>4</td><td>4d6+2</td><td></td></tr><tr><td>14</td><td>-4</td><td>79 m</td><td>4</td><td>5d6</td><td>Parpadeo</td></tr><tr><td>15</td><td>-5</td><td>82 m</td><td>4</td><td>4d8</td><td></td></tr><tr><td>16</td><td>-6</td><td>90 m</td><td>4</td><td>3d12</td><td>Toque místico</td></tr></table><p><em>Fuente: Compendio de reglas, pp. 20-22.</em></p>",
   "hitDie": 6,
   "primaryAbility": "fue",
   "requirements": {
@@ -193,7 +193,7 @@
     "slots": [],
     "cantrips": 0,
     "features": "",
-    "ac": 1
+    "ac": 0
    },
    {
     "level": 11,
@@ -210,7 +210,7 @@
     "slots": [],
     "cantrips": 0,
     "features": "",
-    "ac": 1
+    "ac": -1
    },
    {
     "level": 12,
@@ -227,7 +227,7 @@
     "slots": [],
     "cantrips": 0,
     "features": "",
-    "ac": 1
+    "ac": -2
    },
    {
     "level": 13,
@@ -244,7 +244,7 @@
     "slots": [],
     "cantrips": 0,
     "features": "",
-    "ac": 1
+    "ac": -3
    },
    {
     "level": 14,
@@ -261,7 +261,7 @@
     "slots": [],
     "cantrips": 0,
     "features": "",
-    "ac": 1
+    "ac": -4
    },
    {
     "level": 15,
@@ -278,7 +278,7 @@
     "slots": [],
     "cantrips": 0,
     "features": "",
-    "ac": 1
+    "ac": -5
    },
    {
     "level": 16,
@@ -295,7 +295,7 @@
     "slots": [],
     "cantrips": 0,
     "features": "",
-    "ac": 1
+    "ac": -6
    },
    {
     "level": 17,
@@ -305,8 +305,7 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": "",
-    "ac": 0
+    "features": ""
    },
    {
     "level": 18,
@@ -316,8 +315,7 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": "",
-    "ac": 0
+    "features": ""
    },
    {
     "level": 19,
@@ -327,8 +325,7 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": "",
-    "ac": 0
+    "features": ""
    },
    {
     "level": 20,
@@ -338,42 +335,12 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": "",
-    "ac": 0
+    "features": ""
    }
   ],
   "secondary": false,
+  "acTable": true,
   "features": [
-   {
-    "name": "Barrera mental (Místico (monje))",
-    "description": "<p>Inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar.</p>",
-    "level": 1
-   },
-   {
-    "name": "Don de lenguas (Místico (monje))",
-    "description": "<p>Entiende y expresa pensamientos con cualquier criatura que use una lengua estructurada.</p>",
-    "level": 1
-   },
-   {
-    "name": "Parpadeo (Místico (monje))",
-    "description": "<p>Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).</p>",
-    "level": 1
-   },
-   {
-    "name": "Resistencia (Místico (monje))",
-    "description": "<p>Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.</p>",
-    "level": 1
-   },
-   {
-    "name": "Sanación (Místico (monje))",
-    "description": "<p>Una vez al día se cura 1 PG por nivel.</p>",
-    "level": 1
-   },
-   {
-    "name": "Toque místico (Místico (monje))",
-    "description": "<p>Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.</p>",
-    "level": 1
-   },
    {
     "name": "Alerta (Místico (monje))",
     "description": "<p>Solo es sorprendido con un 1 en 1d6.</p>",
@@ -383,6 +350,41 @@
     "name": "Ataque marcial místico (Místico (monje))",
     "description": "<p>Sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16).</p>",
     "level": 2
+   },
+   {
+    "name": "Sanación (Místico (monje))",
+    "description": "<p>Una vez al día se cura 1 PG por nivel.</p>",
+    "level": 4
+   },
+   {
+    "name": "Hablar animales (Místico (monje))",
+    "description": "<p>Habilidad adicional del místico a nivel 6 (tabla de habilidades adicionales).</p>",
+    "level": 6
+   },
+   {
+    "name": "Resistencia (Místico (monje))",
+    "description": "<p>Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.</p>",
+    "level": 8
+   },
+   {
+    "name": "Don de lenguas (Místico (monje))",
+    "description": "<p>Entiende y expresa pensamientos con cualquier criatura que use una lengua estructurada.</p>",
+    "level": 10
+   },
+   {
+    "name": "Barrera mental (Místico (monje))",
+    "description": "<p>Inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar.</p>",
+    "level": 12
+   },
+   {
+    "name": "Parpadeo (Místico (monje))",
+    "description": "<p>Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).</p>",
+    "level": 14
+   },
+   {
+    "name": "Toque místico (Místico (monje))",
+    "description": "<p>Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.</p>",
+    "level": 16
    }
   ]
  },

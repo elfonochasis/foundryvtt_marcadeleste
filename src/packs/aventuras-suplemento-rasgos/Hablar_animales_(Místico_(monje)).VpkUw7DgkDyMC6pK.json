@@ -1,0 +1,25 @@
+{
+ "_id": "VpkUw7DgkDyMC6pK",
+ "name": "Hablar animales (Místico (monje))",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Habilidad adicional del místico a nivel 6 (tabla de habilidades adicionales).</p>",
+  "source": "Clase: Místico (monje)",
+  "level": 6
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!VpkUw7DgkDyMC6pK"
+}

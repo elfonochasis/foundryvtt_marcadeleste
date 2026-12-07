@@ -226,7 +226,7 @@ def clases(g, S):
         return pr
     def put(name, hd, prim, rq, text, armor, weapon, align, pr, maxl, fixed_from=0, fixed=0, casting="", xpi=0):
         add(S + "clases", A, "class", name, {"description": text, "hitDie": hd, "primaryAbility": prim, "requirements": rq, "casting": casting, "armorText": armor, "weaponText": weapon, "alignmentText": align,
-            "xpIncrement": xpi, "maxLevel": maxl, "hpFixedFrom": fixed_from, "hpFixed": fixed, "progression": pr, "secondary": False})
+            "xpIncrement": xpi, "maxLevel": maxl, "hpFixedFrom": fixed_from, "hpFixed": fixed, "progression": pr, "secondary": False, "acTable": any("ac" in r for r in pr)})
     fuente = lambda s: f"<p><em>Fuente: {s}.</em></p>"
     # Samurái: tablas de PX, ataque y salvaciones del paladín (Compendio, p. 37)
     # Kenku (K1 «En compañía de cuervos», pp. 3-4)
@@ -259,12 +259,17 @@ def clases(g, S):
     # Místico (monje)
     xp = [0, 2000, 4000, 8000, 17500, 35000, 70000, 140000, 280000, 400000, 550000, 700000, 850000, 1000000, 1150000, 1300000]
     pr = prog("Guerrero", xp, maxl=16)
-    for r in pr: r["ac"] = max(1, 10 - r["level"]) if r["level"] <= 16 else 0   # CA 9 (nivel 1), 5 (nivel 5), 1 (nivel 9); se mantiene en 1
+    MONJE = [(9, 36, 1, "1d4", ""), (8, 39, 1, "1d4+1", "Alerta"), (7, 42, 1, "1d6", ""), (6, 46, 1, "1d6+1", "Sanación"), (5, 49, 2, "1d8", ""), (4, 52, 2, "1d8+1", "Hablar animales"), (3, 56, 2, "1d10", ""),
+             (2, 59, 2, "1d12", "Resistencia"), (1, 62, 3, "2d8", ""), (0, 66, 3, "2d10", "Don de lenguas"), (-1, 69, 3, "2d12", ""), (-2, 72, 3, "3d8+1", "Barrera mental"), (-3, 76, 4, "4d6+2", ""),
+             (-4, 79, 4, "5d6", "Parpadeo"), (-5, 82, 4, "4d8", ""), (-6, 90, 4, "3d12", "Toque místico")]
+    for r in pr:
+        if r["level"] <= 16: r["ac"] = MONJE[r["level"] - 1][0]   # tabla de habilidades adicionales del místico (Compendio p. 21)
+    TABLA_MONJE = "<p><b>Tabla de habilidades adicionales del místico</b></p><table><tr><th>Nivel</th><th>CA</th><th>Movimiento</th><th>Ataques</th><th>Daño</th><th>Habilidad</th></tr>" + "".join(f"<tr><td>{i + 1}</td><td>{a}</td><td>{m} m</td><td>{n}</td><td>{d}</td><td>{h}</td></tr>" for i, (a, m, n, d, h) in enumerate(MONJE)) + "</table>"
     put("Místico (monje)", 6, "fue", req(des=13, sab=13),
         "<p><b>Requisitos:</b> DES 13, SAB 13. <b>Dado de golpe:</b> 1d6. <b>Nivel máximo:</b> 16. Monje legal; ataca como el guerrero, no usa armadura, escudos ni objetos mágicos defensivos. Sus CA, movimiento, ataques y daño dependen del nivel: nivel 1: CA 9, mov 36, 1 ataque 1d4; nivel 5: CA 5, 2 ataques 1d8; nivel 9: CA 1, 3 ataques 2d8.</p>"
         "<p><b>Habilidades de ladrón:</b> detectar trampas, moverse en silencio, escalar y esconderse en las sombras como un ladrón de su nivel. <b>Alerta:</b> solo es sorprendido con 1 en 1d6. <b>Sanación:</b> cura 1 PG por nivel una vez al día. <b>Barrera mental:</b> inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar. <b>Resistencia:</b> mitad de daño de conjuros y aliento si falla la salvación, ninguno si la supera. <b>Parpadeo:</b> invisible 1 asalto por nivel. <b>Don de lenguas.</b> <b>Toque místico:</b> una vez al día, sin salvación (hechizar persona o monstruo, inmovilizar persona, palabra poderosa, matar o sanar).</p>"
         "<p><b>Ataque marcial:</b> sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16). Todo tesoro debe donarse a su congregación.</p>"
-        "<p><em>El manual no detalla las salvaciones del místico: aquí se usan las del guerrero.</em></p>" + fuente("Compendio de reglas, pp. 20-22"),
+        "<p><em>El manual no detalla las salvaciones del místico: aquí se usan las del guerrero.</em></p>" + TABLA_MONJE + fuente("Compendio de reglas, pp. 20-22"),
         "Ninguna", "Cualquiera salvo armas pesadas; prefiere bastón largo", "Legal", pr, 16, 10, 2)
     # Místico psiónico (PS1)
     xp = [0, 2200, 4400, 8800, 16600, 33000, 66000, 125000, 250000, 500000, 750000, 1000000, 1250000, 1500000, 1750000, 2000000, 2250000, 2500000, 2750000, 3000000]
@@ -281,11 +286,13 @@ def clases(g, S):
     # Dracónido y Tiefling (BS1)
     sv = [[8, 9, 10, 13, 12], [6, 7, 8, 10, 10], [4, 5, 6, 7, 8]]
     pr = prog("Guerrero")
-    pr = [dict(r, xp=0) for r in pr]
+    for r, rg, re_ in zip(pr, prog("Mago"), prog("Enano")): r["xp"] = rg["xp"] if r["level"] <= 12 else 0; r["saves"] = re_["saves"]   # salvaciones del enano   # «tabla de progresión de los magos»
+    CONJ_DRAC = [[1], [2], [2, 1], [2, 2], [2, 2, 1], [2, 2, 2], [2, 2, 2, 1], [2, 2, 2, 2], [2, 2, 2, 2, 1], [2, 2, 2, 2, 2], [2, 2, 2, 2, 2], [2, 2, 2, 2, 2]]
+    TABLA_CONJ = "<p><b>Conjuros de mago (muy excepcional, máximo dos por nivel, de nivel 1 a 5)</b></p><table><tr><th>Nivel</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr>" + "".join(f"<tr><td>{i + 1}</td>" + "".join(f"<td>{c[k] if k < len(c) else ''}</td>" for k in range(5)) + "</tr>" for i, c in enumerate(CONJ_DRAC)) + "</table>"
     put("Dracónido", 8, "fue", req(fue=14, car=12),
         "<p><b>Requisitos:</b> FUE 14, CAR 12. <b>Dado de golpe:</b> 1d8. <b>Nivel máximo:</b> 12. Clase de personaje reptiliana: usa las salvaciones del enano, la tabla de ataque del guerrero y la de progresión del mago. Armas y armaduras hechas a medida.</p>"
         "<p><b>Combate contra dragones:</b> +1 al ataque, +2 a nivel 7 y +3 a nivel 12; habla la lengua de los dragones. <b>Arma de aliento</b> (de un solo tipo, elegido al crear al personaje): 1d6 de daño una vez al día; 2d6 a nivel 4 y 3d6 a nivel 8; 2 usos a nivel 2, 3 a nivel 6 y 4 a nivel 12; área mitad que la de un dragón y completa a nivel 10; salvación contra conjuros para mitad de daño; inmune a su propio aliento. Excepcionalmente pueden lanzar hasta dos conjuros de mago por nivel de conjuro (1-5).</p>"
-        "<p><em>La tabla de PX del dracónido no figura en el texto del suplemento: usa la de la clase correspondiente que decida el Narrador.</em></p>" + fuente("Bestiario (BS1), pp. 13-14"),
+        "<p><em>Usa la tabla de PX del mago (hasta nivel 12).</em></p>" + TABLA_CONJ + fuente("Bestiario (BS1), pp. 13-14"),
         "Cualquiera, a medida", "Cualquiera, a medida", "", pr, 12, 0, 0)
     pr = prog("Ladrón")
     for r, rg in zip(pr, prog("Mago")): r["saves"] = rg["saves"]
@@ -305,10 +312,10 @@ FEATS = {
  "Ninja": [("Asesinar", "Si sorprende a la víctima (moverse en silencio y esconderse en las sombras): +4 al ataque y daño ×2.", 1), ("Caer", "Cada nivel resta 2 metros a la altura de la caída.", 1), ("Escapar", "Tirada de habilidad por Destreza para librarse de ataduras o cadenas.", 1),
            ("Maestro del disfraz", "95 % base de éxito al disfrazarse, −5 % si finge ser de otra raza o sexo; ajuste por INT + SAB de la víctima (+1 % por punto bajo 20, −1 % por punto sobre 24).", 1),
            ("Equipo ninja", "Solo con armaduras y armas ninja puede emplear sus habilidades especiales y poderes de Chi. Ese equipo no se compra ni se vende.", 1), ("Atravesar paredes", "A nivel 12 puede atravesar 30 cm de pared por nivel con máxima concentración; si falla queda aturdido 1d4 asaltos. Solo si no usó otro poder de Chi ese día.", 12)],
- "Místico (monje)": [("Alerta", "Solo es sorprendido con un 1 en 1d6.", 2), ("Ataque marcial místico", "Sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16).", 2), ("Barrera mental", "Inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar.", 1),
-                     ("Don de lenguas", "Entiende y expresa pensamientos con cualquier criatura que use una lengua estructurada.", 1), ("Parpadeo", "Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).", 1),
-                     ("Resistencia", "Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.", 1), ("Sanación", "Una vez al día se cura 1 PG por nivel.", 1),
-                     ("Toque místico", "Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.", 1)],
+ "Místico (monje)": [("Alerta", "Solo es sorprendido con un 1 en 1d6.", 2), ("Hablar animales", "Habilidad adicional del místico a nivel 6 (tabla de habilidades adicionales).", 6), ("Ataque marcial místico", "Sus golpes cuentan como arma de plata (nivel 2), +1 (5), +2 (8), +3 (11), +4 (14) y +5 (16).", 2), ("Barrera mental", "Inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar.", 12),
+                     ("Don de lenguas", "Entiende y expresa pensamientos con cualquier criatura que use una lengua estructurada.", 10), ("Parpadeo", "Se vuelve invisible un asalto por nivel (solo lo detectan visión verdadera o deseo).", 14),
+                     ("Resistencia", "Mitad de daño de conjuros y armas de aliento si falla la salvación, ninguno si la supera.", 8), ("Sanación", "Una vez al día se cura 1 PG por nivel.", 4),
+                     ("Toque místico", "Una vez al día y sin salvación: hechizar persona, inmovilizar persona, hechizar monstruo, palabra poderosa, matar o sanar. Los de nivel o DG igual o mayor son inmunes.", 16)],
  "Dracónido": [("Combate contra dragones", "+1 al ataque contra dragones, +2 a nivel 7 y +3 a nivel 12. Habla la lengua de los dragones.", 1), ("Arma de aliento", "De un solo tipo (elegido al crear al personaje): 1d6 de daño una vez al día; 2d6 a nivel 4 y 3d6 a nivel 8; 2 usos a nivel 2, 3 a nivel 6 y 4 a nivel 12. Área mitad que la de un dragón y completa a nivel 10. Salvación contra conjuros para mitad de daño.", 1),
                ("Inmunidad cromática", "Inmune a su propio aliento y al de un dragón de su color; sufre la mitad de daño de los conjuros de naturaleza similar.", 1)],
  "Tiefling": [("Infravisión", "20 metros.", 1), ("Resistencia infernal", "+4 a las salvaciones contra fuego, frío y electricidad.", 1), ("Habilidades de ladrón", "Usa las habilidades de ladrón a un nivel inferior (mínimo 1).", 1), ("Magia innata", "Conoce automáticamente un hechizo de mago por nivel de personaje; no puede aprender otros de ninguna manera.", 1)],
