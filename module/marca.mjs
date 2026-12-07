@@ -17,6 +17,10 @@ import * as skills from "./skills.mjs";
 import * as mastery from "./mastery.mjs";
 import * as importer from "./importer.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
+import { registrarSoporte } from "./soporte.mjs";
+
+registrarSoporte({ id: "marca-del-este", tipo: "system", titulo: "La Marca del Este", repo: "https://github.com/elfonochasis/foundryvtt_marcadeleste" });
+
 const ID = "marca-del-este";
 
 Hooks.once("init", () => {
