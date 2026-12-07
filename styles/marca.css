@@ -34,14 +34,14 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca .slots { display:flex; gap:6px; flex-wrap:wrap; }
 .marca .slot { position:relative; flex:1 1 140px; min-width:130px; display:flex; align-items:center; gap:6px; padding:14px 8px 4px; border:1px solid var(--m-line); border-radius:2px; background:var(--m-card); }
 .marca .slot.empty { border-style:dashed; background:transparent; justify-content:center; }
-.marca .slot-label { position:absolute; top:3px; left:8px; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--m-ink-soft); }
+.marca .slot-label { position:absolute; top:3px; left:8px; font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; color:var(--m-ink-soft); }
 .marca .slot img { width:22px; height:22px; border:none; } .marca .slot-name { flex:1; font-weight:bold; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .marca .slot-x { opacity:.4; } .marca .slot-x:hover { opacity:1; } .marca .slot-pick { color:var(--m-ink-soft); font-size:.9rem; }
 .marca .vitals { display:flex; gap:10px; align-items:center; }
 .marca .level-orb { position:relative; flex:none; width:52px; height:52px; border:1px solid var(--m-ink-soft); border-radius:2px; text-align:center; background:var(--m-card); }
-.marca .level-orb small { position:absolute; top:2px; left:0; right:0; font-size:.66rem; letter-spacing:.12em; text-transform:uppercase; color:var(--m-ink-soft); }
+.marca .level-orb small { position:absolute; top:2px; left:0; right:0; font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; color:var(--m-ink-soft); }
 .marca .level-orb input { position:absolute; bottom:2px; left:8px; width:36px; height:28px; font-size:1.5rem; font-weight:bold; font-family:var(--m-font-title); border:none; }
-.marca .level-orb em { position:absolute; right:-1px; top:-1px; font-style:normal; background:var(--m-accent); color:var(--m-parch); width:16px; height:16px; font-size:.7rem; line-height:16px; }
+.marca .level-orb em { position:absolute; right:-1px; top:-1px; font-style:normal; background:var(--m-accent); color:var(--m-parch); width:16px; height:16px; font-size:.85rem; line-height:16px; }
 .marca .bars { flex:1; display:flex; flex-direction:column; gap:4px; min-width:0; }
 .marca .bar { position:relative; height:24px; background:#2b2b2b; border:1px solid var(--m-leather); border-radius:2px; overflow:hidden; }
 .marca .bar .fill { height:100%; }
@@ -56,9 +56,9 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca .hp-tools { display:flex; flex-direction:column; gap:4px; color:var(--m-ink-soft); }
 .marca .head-badges { display:flex; flex-direction:row; flex-wrap:wrap; justify-content:center; align-content:flex-start; gap:6px 4px; width:92px; }
 .marca .shield { flex:0 0 100%; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:4px 0; border:1px solid var(--m-accent); color:var(--m-accent); }
-.marca .shield b { font-family:var(--m-font-title); font-size:2rem; line-height:1; } .marca .shield small { font-size:.78rem; letter-spacing:.2em; font-family:var(--m-font-title); }
+.marca .shield b { font-family:var(--m-font-title); font-size:2rem; line-height:1; } .marca .shield small { font-size:.85rem; letter-spacing:.2em; font-family:var(--m-font-title); }
 .marca .badge { width:44px; display:flex; flex-direction:column; align-items:center; padding:2px 0; border:1px solid var(--m-line); border-radius:2px; background:var(--m-card); box-sizing:border-box; justify-content:center; }
-.marca .badge b,.marca .badge i { font-size:1.1rem; font-family:var(--m-font-title); font-style:normal; } .marca .badge small { font-size:.66rem; letter-spacing:.08em; font-family:var(--m-font-title); color:var(--m-ink-soft); }
+.marca .badge b,.marca .badge i { font-size:1.1rem; font-family:var(--m-font-title); font-style:normal; } .marca .badge small { font-size:.85rem; letter-spacing:.08em; font-family:var(--m-font-title); color:var(--m-ink-soft); }
 .marca a.badge:hover { border-color:var(--m-accent); }
 .marca .badge.init { cursor:pointer; border-color:var(--m-ink-soft); } .marca .badge.init i { display:none; } .marca .badge.init b { font-size:1.2rem; }
 
@@ -247,7 +247,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-tk-btn { margin:4px; flex:none; }
 .marca.toolkit .tk { padding:8px; } .marca.toolkit table.party { width:100%; } .marca.toolkit .tk-row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:6px 0; }
 .marca.toolkit .tk-row input[type=number] { width:70px; }
-.side-chip { margin-left:6px; padding:0 6px; border-radius:2px; font-size:.72rem; line-height:1.4; color:#fff !important; background:var(--side,#777); cursor:pointer; white-space:nowrap; }
+.side-chip { margin-left:6px; padding:0 6px; border-radius:2px; font-size:.85rem; line-height:1.4; color:#fff !important; background:var(--side,#777); cursor:pointer; white-space:nowrap; }
 .marca-side-note { margin:4px 8px; font-size:.8rem; color:var(--m-ink-soft); }
 .marca.toolkit .side-btn.side-pc { border-color:#2b6cb0; } .marca.toolkit .side-btn.side-foe { border-color:#a31515; } .marca.toolkit .side-btn.side-other { border-color:#7a7a7a; }
 
@@ -266,7 +266,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-card header img { width:32px; height:32px; flex:none; object-fit:cover; border:1px solid var(--c-line); border-radius:2px; background:#1b1b1b; }
 .marca-card .head-text { display:flex; flex-direction:column; min-width:0; }
 .marca-card h4 { margin:0; padding:0; border:none; font-family:var(--c-title); font-weight:400; font-size:1.2rem; letter-spacing:.03em; line-height:1.1; color:var(--c-ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.marca-card header small { font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--c-soft); }
+.marca-card header small { font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; color:var(--c-soft); }
 .marca-card .kind { margin-left:auto; color:var(--c-soft); } .marca-card .kind.gi { width:1.4em; height:1.4em; }
 .marca-card .dice-line { display:flex; align-items:center; justify-content:center; gap:8px; padding:8px 8px 0; flex-wrap:wrap; }
 .marca-card .chips { display:flex; gap:4px; align-items:center; justify-content:center; flex-wrap:wrap; }

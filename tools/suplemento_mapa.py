@@ -8,7 +8,7 @@ from suplemento_packs import norm  # noqa: F401  (misma carpeta)
 IMG_W, IMG_H = 10394, 7087          # TIF original (300 ppp)
 ESC = 1.1                            # factor de escena (Foundry exige cuadrícula >= 50 px)
 H_ALTO = 290.44 / 6                  # alto del hexágono mediano (Hp) en el TIF: 48,41 px
-SHIFT = (23.3, 1.0)                  # desfase del retículo Hp respecto a la esquina del TIF (medido)
+OFFSET = (-41, -6)                   # desplazamiento X/Y de la rejilla en Foundry (ajustado a mano en la escena)
 H_KM = 20.78                         # distancia entre lados opuestos de un Hp (área 374 km²)
 
 
@@ -26,7 +26,7 @@ def escena(mkid):
     w, h = round(IMG_W * ESC), round(IMG_H * ESC)
     return {"_id": sid, "name": "Mapamundi de Valion", "active": False, "navigation": False, "navOrder": 0, "navName": "Valion",
         "thumb": "systems/marca-del-este/assets/maps/valion-miniatura.webp",
-        "background": {"src": "systems/marca-del-este/assets/maps/valion.webp", "anchorX": 0, "anchorY": 0, "offsetX": round(-SHIFT[0] * ESC, 2), "offsetY": round(-SHIFT[1] * ESC, 2),
+        "background": {"src": "systems/marca-del-este/assets/maps/valion.webp", "anchorX": 0, "anchorY": 0, "offsetX": OFFSET[0], "offsetY": OFFSET[1],
                        "fit": "fill", "scaleX": 1, "scaleY": 1, "rotation": 0, "tint": "#ffffff", "alphaThreshold": 0},
         "foreground": None, "foregroundElevation": 20, "fog": {"exploration": False, "overlay": None, "colors": {"explored": None, "unexplored": None}},
         "width": w, "height": h, "padding": 0, "initial": {"x": w // 2, "y": h // 2, "scale": 0.1}, "backgroundColor": "#0b2a45",

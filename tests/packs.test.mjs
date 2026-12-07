@@ -296,6 +296,7 @@ test("suplemento: escena de Valion con cuadrícula hexagonal y diarios del mundo
   const [sc] = load("aventuras-suplemento-escenas");
   assert.equal(sc.name, "Mapamundi de Valion");
   assert.equal(sc.grid.type, 4); assert.ok(sc.grid.size >= 50, "Foundry exige cuadrícula >= 50 px");
+  assert.deepEqual([sc.background.offsetX, sc.background.offsetY], [-41, -6], "desplazamiento de la rejilla");
   assert.ok(exists(sc.background.src) && exists(sc.thumb), "faltan la imagen o la miniatura");
   assert.ok(sc.width > 10000 && sc.height > 7000);
   const di = load("aventuras-suplemento-diarios"), nombres = di.map(d => d.name).join("|");

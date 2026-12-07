@@ -1,0 +1,120 @@
+/* Capas de ambientación. Aventuras y Crónicas: fantasía medieval (pergamino, cuero, oro, escudos). La Marca Estelar: consola de ciencia ficción de los 80/90
+   (negro espacial, ámbar y cian, esquinas biseladas, rejilla y líneas de barrido). Contraste alto y tamaños de letra generosos. */
+
+/* ---------- Base común: lectura cómoda ---------- */
+.marca.sheet .window-content { font-size:17px; line-height:1.35; }
+.marca .ab-name,.marca .ab-save,.marca .ab-extra,.marca .cb small,.marca .next,.marca ul.items li .n small,.marca .tag { font-size:.9rem; }
+.marca nav.tabs a { font-size:1rem; padding:7px 8px; }
+.marca .slot-label,.marca .level-orb small,.marca .badge small,.marca .shield small { font-size:.85rem; }
+
+/* ---------- AVENTURAS (por defecto) y CRÓNICAS: fantasía medieval ---------- */
+body {
+  --m-ink:#1f150b; --m-ink-soft:#52432f; --m-accent:#7d1f17; --m-gold:#8a6414; --m-line:#b59b62;
+  --paper:radial-gradient(ellipse at 50% 0%, rgba(255,250,235,.55), transparent 60%), radial-gradient(ellipse at 50% 100%, rgba(120,80,30,.22), transparent 55%),
+          url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .33  0 0 0 0 .15  0 0 0 .16 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.marca.sheet .window-content { background-color:var(--m-parch); background-image:var(--paper); }
+.marca.sheet .window-header { background:linear-gradient(#3b2b1b,#241910); border-bottom:3px double var(--m-gold); color:#f3e6c4; }
+.marca.sheet .window-header .window-title { font-size:1.15rem; letter-spacing:.08em; text-transform:uppercase; }
+.marca.sheet { border:2px solid #241910; box-shadow:0 0 0 1px var(--m-gold), 0 6px 22px rgba(0,0,0,.55); }
+.marca input.name { font-size:2.3rem; height:46px; color:var(--m-accent); text-shadow:0 1px 0 rgba(255,255,255,.5); border-bottom:2px solid var(--m-gold) !important; }
+.marca .portrait { border:3px double var(--m-gold); border-radius:3px; box-shadow:0 2px 6px rgba(0,0,0,.35); }
+.marca .sheet-header { border-bottom:3px double var(--m-gold); }
+/* títulos de sección con filete ornamental */
+.marca h3.ribbon,.marca h4.ribbon { border-bottom:none; margin:16px 0 8px; position:relative; padding-bottom:7px; }
+.marca h3.ribbon::after,.marca h4.ribbon::after { content:"❖"; position:absolute; left:0; right:0; bottom:-9px; text-align:center; font-size:.8rem; line-height:1; color:var(--m-gold);
+  background:linear-gradient(var(--m-gold),var(--m-gold)) left center/calc(50% - 14px) 1px no-repeat, linear-gradient(var(--m-gold),var(--m-gold)) right center/calc(50% - 14px) 1px no-repeat; }
+.marca .ribbon > span { font-size:1.3rem; font-weight:700; letter-spacing:.12em; }
+/* tarjetas: marco doble dorado */
+.marca .ability,.marca .cb,.marca .purse,.marca .card,.marca .slot,.marca .badge,.marca .level-orb { background:color-mix(in srgb,var(--m-card) 88%,transparent); border:1px solid var(--m-gold); box-shadow:inset 0 0 0 2px var(--m-card), inset 0 0 0 3px var(--m-line); }
+.marca .ability.primary { border-color:var(--m-accent); box-shadow:inset 0 0 0 2px var(--m-card), inset 0 0 0 3px var(--m-accent); border-top-width:1px; }
+.marca .ab-score input { font-size:2.5rem; font-weight:700; color:var(--m-ink); }
+.marca .ab-mod { font-size:1.3rem; font-weight:700; }
+.marca .ab-name { font-size:1rem; color:var(--m-ink); font-weight:700; }
+/* barras de cuero y oro */
+.marca .bars .bar { height:28px; background:#1c130b; border:2px solid var(--m-gold); border-radius:3px; box-shadow:inset 0 2px 5px rgba(0,0,0,.7); }
+.marca .bars .bar.xp .fill { background:linear-gradient(#4b78ad,#2a4a75); } .marca .bars .bar.hp .fill { background:linear-gradient(#b5392e,#7a1d16); }
+.marca .bars .bar span { font-size:1.05rem; text-shadow:0 1px 2px #000, 0 0 3px #000; }
+/* escudo de CA */
+.marca .shield { position:relative; isolation:isolate; border:none; background:var(--m-accent); clip-path:polygon(0 0,100% 0,100% 66%,50% 100%,0 66%); padding:6px 0 20px; color:#fff; }
+.marca .shield::before { content:""; position:absolute; inset:3px; z-index:-1; clip-path:polygon(0 0,100% 0,100% 66%,50% 100%,0 66%); background:var(--m-card); }
+.marca .shield b { color:var(--m-accent); font-size:2.3rem; } .marca .shield small { color:var(--m-accent); font-weight:700; }
+/* pestañas como marcapáginas */
+.marca nav.tabs { border-bottom:2px solid var(--m-gold); gap:3px; }
+.marca nav.tabs a { color:var(--m-ink-soft); border:1px solid transparent; border-bottom:none; border-radius:6px 6px 0 0; font-weight:700; text-transform:uppercase; letter-spacing:.07em; }
+.marca nav.tabs a.active { color:var(--m-parch); background:linear-gradient(#8f2a20,#6d1912); border-color:var(--m-gold); }
+.marca nav.tabs a:hover:not(.active) { background:color-mix(in srgb,var(--m-gold) 18%,transparent); color:var(--m-ink); }
+.marca a.btn { background:linear-gradient(#8f2a20,#6d1912); border:1px solid var(--m-gold); font-weight:700; padding:3px 14px; font-size:1rem; }
+.marca ul.items li { min-height:42px; } .marca ul.items li .n { font-size:1.08rem; }
+.marca .lvl-feature { border-left:3px solid var(--m-gold); }
+
+/* Crónicas: acero, piedra y heráldica azul verdosa */
+body.marca-cronicas {
+  --m-ink:#141e21; --m-ink-soft:#43565a; --m-accent:#17565e; --m-gold:#7f8e92; --m-line:#a9b6b2; --m-parch:#e3e8e2; --m-card:#f1f5ef;
+  --paper:radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.5), transparent 60%), radial-gradient(ellipse at 50% 100%, rgba(40,70,75,.2), transparent 55%),
+          url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .2  0 0 0 0 .3  0 0 0 0 .32  0 0 0 .18 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+body.marca-cronicas .marca.sheet .window-header,body.marca-cronicas.marca.sheet .window-header { background:linear-gradient(#2c3f42,#16262a); border-bottom:3px double #9fb0b3; }
+body.marca-cronicas .marca nav.tabs a.active,body.marca-cronicas .marca a.btn { background:linear-gradient(#1d6a73,#103f46); }
+body.marca-cronicas .marca .bars .bar.hp .fill { background:linear-gradient(#a8332a,#701c16); }
+body.marca-cronicas .marca h3.ribbon::after,body.marca-cronicas .marca h4.ribbon::after { content:"◆"; color:#7f8e92; }
+body.marca-cronicas .marca .ability,body.marca-cronicas .marca .cb,body.marca-cronicas .marca .purse,body.marca-cronicas .marca .card,body.marca-cronicas .marca .slot,body.marca-cronicas .marca .badge,body.marca-cronicas .marca .level-orb { border-color:#7f8e92; }
+
+/* ---------- LA MARCA ESTELAR: consola de ciencia ficción ---------- */
+body.marca-estelar {
+  --m-ink:#eef3f6; --m-ink-soft:#a9c0cc; --m-parch:#070b10; --m-card:#0e1620; --m-accent:#ffb21f; --m-accent-2:#4fd8ff; --m-gold:#ffb21f; --m-line:#2d4a5c; --m-leather:#04070a;
+  --m-bar-xp:#1f78b0; --m-bar-hp:#c23a2e; --m-bar-ok:#2f9e5a; --m-bar-mid:#c98a14;
+  --m-font-title:"Signika","Eurostile","Bank Gothic","Segoe UI",system-ui,sans-serif; --m-font:"Signika","Segoe UI",system-ui,sans-serif; }
+body.marca-estelar .marca.sheet .window-content { background-color:#070b10;
+  background-image:repeating-linear-gradient(0deg, rgba(79,216,255,.035) 0 1px, transparent 1px 3px), linear-gradient(rgba(79,216,255,.05) 1px, transparent 1px) 0 0/44px 44px, linear-gradient(90deg, rgba(79,216,255,.05) 1px, transparent 1px) 0 0/44px 44px,
+    radial-gradient(ellipse at 50% 0%, rgba(30,90,130,.35), transparent 65%); }
+body.marca-estelar .marca.sheet .window-header { background:linear-gradient(90deg,#04070a,#102233 60%,#04070a); border-bottom:2px solid var(--m-accent); color:var(--m-accent-2); }
+body.marca-estelar .marca.sheet .window-header .window-title { letter-spacing:.2em; font-weight:700; }
+body.marca-estelar .marca.sheet { border:1px solid var(--m-accent-2); box-shadow:0 0 14px rgba(79,216,255,.35), 0 8px 24px rgba(0,0,0,.7); }
+body.marca-estelar .marca input.name { color:var(--m-accent); text-transform:uppercase; letter-spacing:.14em; font-weight:700; font-size:2.1rem; text-shadow:0 0 10px rgba(255,178,31,.55); border-bottom:2px solid var(--m-accent) !important; }
+body.marca-estelar .marca .sheet-header { border-bottom:1px solid var(--m-accent-2); }
+body.marca-estelar .marca .portrait { border:2px solid var(--m-accent-2); border-radius:0; box-shadow:0 0 10px rgba(79,216,255,.4); clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px)); }
+/* títulos de sección: rótulo con barra */
+body.marca-estelar .marca h3.ribbon,body.marca-estelar .marca h4.ribbon { border-bottom:1px solid var(--m-line); border-left:6px solid var(--m-accent); padding:2px 0 3px 10px; margin:16px 0 8px; background:linear-gradient(90deg,rgba(255,178,31,.14),transparent 55%); }
+body.marca-estelar .marca h3.ribbon::after,body.marca-estelar .marca h4.ribbon::after { content:none; background:none; }
+body.marca-estelar .marca .ribbon > span { color:var(--m-accent) !important; -webkit-text-fill-color:var(--m-accent); font-size:1.2rem; font-weight:700; letter-spacing:.2em; }
+/* paneles con esquinas en bracket */
+body.marca-estelar .marca .ability,body.marca-estelar .marca .cb,body.marca-estelar .marca .purse,body.marca-estelar .marca .card,body.marca-estelar .marca .slot,body.marca-estelar .marca .badge,body.marca-estelar .marca .level-orb {
+  border:1px solid var(--m-line); border-radius:0; background-color:rgba(14,22,32,.92); box-shadow:none;
+  background-image:linear-gradient(var(--m-accent-2),var(--m-accent-2)),linear-gradient(var(--m-accent-2),var(--m-accent-2)),linear-gradient(var(--m-accent-2),var(--m-accent-2)),linear-gradient(var(--m-accent-2),var(--m-accent-2)),
+    linear-gradient(var(--m-accent-2),var(--m-accent-2)),linear-gradient(var(--m-accent-2),var(--m-accent-2)),linear-gradient(var(--m-accent-2),var(--m-accent-2)),linear-gradient(var(--m-accent-2),var(--m-accent-2));
+  background-repeat:no-repeat;
+  background-size:12px 2px,2px 12px,12px 2px,2px 12px,12px 2px,2px 12px,12px 2px,2px 12px;
+  background-position:0 0,0 0,100% 0,100% 0,0 100%,0 100%,100% 100%,100% 100%; }
+body.marca-estelar .marca .ability.primary { border-color:var(--m-accent); background-image:linear-gradient(var(--m-accent),var(--m-accent)),linear-gradient(var(--m-accent),var(--m-accent)),linear-gradient(var(--m-accent),var(--m-accent)),linear-gradient(var(--m-accent),var(--m-accent)),linear-gradient(var(--m-accent),var(--m-accent)),linear-gradient(var(--m-accent),var(--m-accent)),linear-gradient(var(--m-accent),var(--m-accent)),linear-gradient(var(--m-accent),var(--m-accent)); border-top-width:1px; }
+body.marca-estelar .marca .ab-name { color:var(--m-accent-2); font-weight:700; letter-spacing:.12em; font-size:.95rem; }
+body.marca-estelar .marca .ab-score input { color:#fff; font-size:2.5rem; font-weight:700; text-shadow:0 0 8px rgba(79,216,255,.5); }
+body.marca-estelar .marca .ab-mod { color:var(--m-accent); font-size:1.3rem; font-weight:700; }
+body.marca-estelar .marca .cb b,body.marca-estelar .marca .shield b,body.marca-estelar .marca .badge b { color:var(--m-accent); text-shadow:0 0 8px rgba(255,178,31,.5); }
+/* barras tipo HUD */
+body.marca-estelar .marca .bars .bar { height:28px; background:#03060a; border:1px solid var(--m-accent-2); border-radius:0; box-shadow:0 0 8px rgba(79,216,255,.25) inset; transform:skewX(-14deg); margin:0 8px; }
+body.marca-estelar .marca .bars .bar > * { transform:skewX(14deg); }
+body.marca-estelar .marca .bars .bar .fill { transform:none; }
+body.marca-estelar .marca .bars .bar.xp .fill { background:repeating-linear-gradient(90deg,#27a0e0 0 8px,#1b78ad 8px 10px); }
+body.marca-estelar .marca .bars .bar.hp .fill { background:repeating-linear-gradient(90deg,#e0483a 0 8px,#a82c22 8px 10px); }
+body.marca-estelar .marca .bars .bar span { font-weight:700; letter-spacing:.06em; font-size:1.05rem; }
+/* escudo de CA: hexágono de consola */
+body.marca-estelar .marca .shield { border:none; background:var(--m-accent); clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%); position:relative; isolation:isolate; padding:6px 0; }
+body.marca-estelar .marca .shield::before { content:""; position:absolute; inset:2px; z-index:-1; clip-path:polygon(11px 0,calc(100% - 11px) 0,100% 50%,calc(100% - 11px) 100%,11px 100%,0 50%); background:#0b121a; }
+body.marca-estelar .marca .shield small { color:var(--m-accent); }
+/* pestañas: botones de consola */
+body.marca-estelar .marca nav.tabs { border-bottom:1px solid var(--m-accent-2); gap:4px; }
+body.marca-estelar .marca nav.tabs a { color:var(--m-ink-soft); background:rgba(79,216,255,.06); border:1px solid var(--m-line); border-bottom:none; border-radius:0; clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%); text-transform:uppercase; letter-spacing:.12em; font-weight:700; }
+body.marca-estelar .marca nav.tabs a.active { color:#04070a; background:var(--m-accent); border-color:var(--m-accent); }
+body.marca-estelar .marca nav.tabs a:hover:not(.active) { color:var(--m-accent-2); background:rgba(79,216,255,.16); }
+body.marca-estelar .marca a.btn { background:transparent; color:var(--m-accent); border:1px solid var(--m-accent); border-radius:0; text-transform:uppercase; letter-spacing:.12em; font-weight:700; clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,0 100%); }
+body.marca-estelar .marca a.btn:hover { background:var(--m-accent); color:#04070a; border-color:var(--m-accent); }
+body.marca-estelar .marca input:focus,body.marca-estelar .marca select:focus { background:rgba(79,216,255,.14); border-bottom-color:var(--m-accent-2); }
+body.marca-estelar .marca select option { background:#0e1620; color:#eef3f6; }
+body.marca-estelar .marca .lvl-feature { border-left:3px solid var(--m-accent-2); }
+body.marca-estelar .marca ul.items li > a[data-action=rollAttack],body.marca-estelar .marca ul.items li > a[data-action=rollDamage],body.marca-estelar .marca ul.items li > a[data-action=castSpell],body.marca-estelar .marca ul.items li > a[data-action=consume] { color:#04070a; background:var(--m-accent); }
+
+/* Ajustes de espacio tras subir los tamaños */
+.marca .slot { padding-top:21px; }
+.marca nav.tabs a { font-size:.9rem; letter-spacing:.01em; padding:7px 3px; min-width:max-content; overflow:visible; }
+body.marca-estelar .marca nav.tabs a { letter-spacing:.02em; padding:7px 2px; }
+.marca .ab-name { font-size:.92rem; letter-spacing:.02em; }
+body.marca-estelar .marca .ab-name { letter-spacing:.06em; font-size:.9rem; }
