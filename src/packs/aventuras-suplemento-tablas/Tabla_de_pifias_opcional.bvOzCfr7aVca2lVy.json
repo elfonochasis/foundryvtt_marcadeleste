@@ -1,0 +1,221 @@
+{
+ "_id": "bvOzCfr7aVca2lVy",
+ "name": "Tabla de pifias (opcional)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Regla opcional: se tira tras un 1 natural en el ataque. Si los aventureros la usan, los enemigos también.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "pb67We3PWIkkutja",
+   "type": "text",
+   "name": "Falta de concentración. El siguiente ataque contra el mismo enemigo tiene −1 al impacto y al daño. (Armas naturales: solo este resultado.)",
+   "text": "Falta de concentración. El siguiente ataque contra el mismo enemigo tiene −1 al impacto y al daño. (Armas naturales: solo este resultado.)",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.pb67We3PWIkkutja"
+  },
+  {
+   "_id": "XjNX5tnZZjVaypLc",
+   "type": "text",
+   "name": "Desconcertado por no tener claro por dónde atacar. El siguiente ataque contra el mismo enemigo tiene −2 al impacto y al daño.",
+   "text": "Desconcertado por no tener claro por dónde atacar. El siguiente ataque contra el mismo enemigo tiene −2 al impacto y al daño.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.XjNX5tnZZjVaypLc"
+  },
+  {
+   "_id": "sl4fkAGvcuDOCssf",
+   "type": "text",
+   "name": "Perdido en mitad del combate. Durante los siguientes (1d6 − bonificador de DES) asaltos, −2 al impacto y al daño contra cualquier enemigo.",
+   "text": "Perdido en mitad del combate. Durante los siguientes (1d6 − bonificador de DES) asaltos, −2 al impacto y al daño contra cualquier enemigo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    3,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.sl4fkAGvcuDOCssf"
+  },
+  {
+   "_id": "86HXZGRSduRXWKrN",
+   "type": "text",
+   "name": "Desajuste del arma durante 1d3 asaltos: −3 al impacto y al daño contra cualquier enemigo.",
+   "text": "Desajuste del arma durante 1d3 asaltos: −3 al impacto y al daño contra cualquier enemigo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 8,
+   "range": [
+    6,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.86HXZGRSduRXWKrN"
+  },
+  {
+   "_id": "eaDKh8Pr93gMO0tf",
+   "type": "text",
+   "name": "Enemigo enfurecido: penalización de 2 a la CA hasta el final del combate.",
+   "text": "Enemigo enfurecido: penalización de 2 a la CA hasta el final del combate.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    14,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.eaDKh8Pr93gMO0tf"
+  },
+  {
+   "_id": "GgWxIUYufcB6RQn8",
+   "type": "text",
+   "name": "Caído de bruces frente al enemigo más peligroso, a unos 5 metros.",
+   "text": "Caído de bruces frente al enemigo más peligroso, a unos 5 metros.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.GgWxIUYufcB6RQn8"
+  },
+  {
+   "_id": "xiTMNOFH430RfEUZ",
+   "type": "text",
+   "name": "Autolesión: se inflige el daño normal de su arma.",
+   "text": "Autolesión: se inflige el daño normal de su arma.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.xiTMNOFH430RfEUZ"
+  },
+  {
+   "_id": "BXZfNBawsxocEngX",
+   "type": "text",
+   "name": "Arma inservible. Si es mágica o con bonificación superior a +3, solo hay un 25 % de que se rompa.",
+   "text": "Arma inservible. Si es mágica o con bonificación superior a +3, solo hay un 25 % de que se rompa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.BXZfNBawsxocEngX"
+  },
+  {
+   "_id": "CShQA5CCFmJUwzqq",
+   "type": "text",
+   "name": "Daños normales al compañero más cercano. Todos los compañeros tienen −1 al ataque durante 1 turno.",
+   "text": "Daños normales al compañero más cercano. Todos los compañeros tienen −1 al ataque durante 1 turno.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!bvOzCfr7aVca2lVy.CShQA5CCFmJUwzqq"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!bvOzCfr7aVca2lVy"
+}

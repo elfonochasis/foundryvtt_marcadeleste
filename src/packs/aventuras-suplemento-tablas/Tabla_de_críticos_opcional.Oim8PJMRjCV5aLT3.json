@@ -1,0 +1,221 @@
+{
+ "_id": "Oim8PJMRjCV5aLT3",
+ "name": "Tabla de críticos (opcional)",
+ "img": "icons/svg/d20-grey.svg",
+ "description": "<p>Regla opcional: se tira tras un 20 natural en el ataque. Si los aventureros la usan, los enemigos también; los monstruos que no sufren críticos sí pueden causarlos.</p><p><em>Fuente: Aventuras en la Marca del Este (Caja Roja).</em></p>",
+ "results": [
+  {
+   "_id": "YPvWtPctdekBZt2N",
+   "type": "text",
+   "name": "Daños normales y +1 al impacto y al daño en el siguiente ataque contra el mismo enemigo.",
+   "text": "Daños normales y +1 al impacto y al daño en el siguiente ataque contra el mismo enemigo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.YPvWtPctdekBZt2N"
+  },
+  {
+   "_id": "ux7jL7C9fGwsshi2",
+   "type": "text",
+   "name": "Daños normales y +2 al impacto y al daño en el siguiente ataque contra el mismo enemigo.",
+   "text": "Daños normales y +2 al impacto y al daño en el siguiente ataque contra el mismo enemigo.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.ux7jL7C9fGwsshi2"
+  },
+  {
+   "_id": "0G8Hyq6PbhLe35iD",
+   "type": "text",
+   "name": "Daños normales + (FUE + 1) × 2 en cuerpo a cuerpo o (DES + 1) × 2 a distancia.",
+   "text": "Daños normales + (FUE + 1) × 2 en cuerpo a cuerpo o (DES + 1) × 2 a distancia.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    3,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.0G8Hyq6PbhLe35iD"
+  },
+  {
+   "_id": "l2VT02XQ1C9NmpF7",
+   "type": "text",
+   "name": "Daños normales × 2.",
+   "text": "Daños normales × 2.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 8,
+   "range": [
+    6,
+    13
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.l2VT02XQ1C9NmpF7"
+  },
+  {
+   "_id": "81RHsK5K5A0FJ4Qi",
+   "type": "text",
+   "name": "Daños normales × 2. El enemigo sufre durante 2 asaltos −3 a ataques y defensa.",
+   "text": "Daños normales × 2. El enemigo sufre durante 2 asaltos −3 a ataques y defensa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 3,
+   "range": [
+    14,
+    16
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.81RHsK5K5A0FJ4Qi"
+  },
+  {
+   "_id": "HNVtVr5amLKDoSTg",
+   "type": "text",
+   "name": "Enemigo desarmado. El enemigo sufre durante 2 asaltos −3 a ataques y defensa.",
+   "text": "Enemigo desarmado. El enemigo sufre durante 2 asaltos −3 a ataques y defensa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    17,
+    17
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.HNVtVr5amLKDoSTg"
+  },
+  {
+   "_id": "lofLuEkt5WuKm9f2",
+   "type": "text",
+   "name": "Armadura rota. El enemigo sufre durante 2 asaltos −3 a ataques y defensa.",
+   "text": "Armadura rota. El enemigo sufre durante 2 asaltos −3 a ataques y defensa.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    18,
+    18
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.lofLuEkt5WuKm9f2"
+  },
+  {
+   "_id": "LvO6d24XsNYewo13",
+   "type": "text",
+   "name": "Daños normales × 3 y miembro cercenado (−1d10 PG por asalto hasta curar la herida). Tira 1d4: 1 pierna derecha, 2 pierna izquierda, 3 brazo izquierdo, 4 brazo derecho.",
+   "text": "Daños normales × 3 y miembro cercenado (−1d10 PG por asalto hasta curar la herida). Tira 1d4: 1 pierna derecha, 2 pierna izquierda, 3 brazo izquierdo, 4 brazo derecho.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    19,
+    19
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.LvO6d24XsNYewo13"
+  },
+  {
+   "_id": "W9sfad4DqkjcpAK7",
+   "type": "text",
+   "name": "Decapitado o golpe letal que mata o destruye al enemigo. Los compañeros obtienen +1 ataque durante 1 turno.",
+   "text": "Decapitado o golpe letal que mata o destruye al enemigo. Los compañeros obtienen +1 ataque durante 1 turno.",
+   "img": "icons/svg/d20-black.svg",
+   "description": "",
+   "documentUuid": null,
+   "weight": 1,
+   "range": [
+    20,
+    20
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.9.0",
+    "coreVersion": "13"
+   },
+   "_key": "!tables.results!Oim8PJMRjCV5aLT3.W9sfad4DqkjcpAK7"
+  }
+ ],
+ "formula": "1d20",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.9.0",
+  "coreVersion": "13"
+ },
+ "_key": "!tables!Oim8PJMRjCV5aLT3"
+}

@@ -96,6 +96,192 @@
    "_key": "!journal.pages!HqZgFvCw9XiVOESd.2B5FOH84a4k8QKAu"
   },
   {
+   "_id": "Vh3GqkThWPDZOe07",
+   "name": "Armas de asedio",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Máquinas de asalto y defensa de fortalezas. Para armas de asedio embarcadas se usan las del apartado <em>Combate en el mar: armamento de los barcos</em> del manual básico. Peso del proyectil: balista ligera 2-15 kg; balista pesada 5-20 kg; catapulta pesada 10-50 kg; catapulta ligera 5-25 kg; trabuquete 80-100 kg.</p><table><thead><tr><th>Arma</th><th>Daño</th><th>Alcance máx.</th><th>Dotación</th><th>Cadencia</th><th>Coste (mo)</th><th>CA (PG estructurales)</th></tr></thead><tbody><tr><td>Ariete</td><td>1d8+8</td><td>—</td><td>10</td><td>—</td><td>100</td><td>−4 (60 PG)</td></tr><tr><td>Balista ligera</td><td>1d6+6</td><td>200 m</td><td>2 entrenados</td><td>1 por asalto (1 cada 2 sin experiencia)</td><td>75</td><td>5 (5 PG)</td></tr><tr><td>Balista pesada</td><td>1d8+8</td><td>250 m</td><td>4 entrenados</td><td>1 cada 2 asaltos (1 cada 3 sin experiencia)</td><td>100</td><td>4 (10 PG)</td></tr><tr><td>Catapulta pesada</td><td>1d10+10</td><td>200 m</td><td>8 entrenados</td><td>1 cada 6 asaltos (1 cada 9 sin experiencia)</td><td>300</td><td>0 (30 PG)</td></tr><tr><td>Catapulta ligera</td><td>1d8+6</td><td>100 m</td><td>6 entrenados</td><td>1 cada 4 asaltos (1 cada 6 sin experiencia)</td><td>300</td><td>4 (20 PG)</td></tr><tr><td>Torre de asedio</td><td>—</td><td>—</td><td>40 o más (acoge hasta 50)</td><td>—</td><td>1.000</td><td>0 (300 PG)</td></tr><tr><td>Tortuga</td><td>—</td><td>—</td><td>10 o más</td><td>—</td><td>500</td><td>0 (250 PG)</td></tr><tr><td>Trabuquete</td><td>1d12+13 (daño estructural)</td><td>300 m</td><td>12 entrenados</td><td>1 cada 6 asaltos (1 cada 12 sin experiencia)</td><td>500</td><td>0 (40 PG)</td></tr></tbody></table><p><b>Ariete:</b> tronco rematado en un espolón de hierro para derribar puertas y muros. <b>Torre de asedio:</b> torre móvil con rampa levadiza y saeteras, a veces con cuero húmedo o planchas contra el fuego; puede llevar balistas o catapultas arriba. <b>Tortuga:</b> parapeto móvil con techo a dos aguas reforzado con hierro. <b>Trabuquete:</b> brazo con contrapeso y honda; también se ha usado para lanzar cadáveres infectados. Velocidad de torres y tortugas: a criterio del Narrador.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!HqZgFvCw9XiVOESd.Vh3GqkThWPDZOe07"
+  },
+  {
+   "_id": "81SyNdt2aMvSnjPK",
+   "name": "Feudos: títulos y dominios",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Un <strong>dominio</strong> está formado por feudos (cada feudo cubre unos 20 km de radio; lo normal es un solo feudo) y se gobierna en una escala de meses y años. Se obtiene por gracia del rey, por conquista o por compra, herencia o colonización. Antes de establecerlo, el territorio debe quedar libre de monstruos.</p><h3>Títulos nobiliarios</h3><p><strong>Barón.</strong> Señor de un solo dominio; el título más bajo de los terratenientes. Un conde puede nombrar barones.</p><p><strong>Vizconde.</strong> Barón con un segundo dominio (conquista, compra o concesión real). Puede ser asistido por un barón, pero no nombrarlo.</p><p><strong>Conde.</strong> Noble con al menos dos dominios, uno conquistado a un enemigo del rey, que logra un tercero por las armas. Sus dominios forman un condado; puede nombrar barones con aprobación real.</p><p><strong>Marqués.</strong> Conde que sigue añadiendo dominios al reino. Forma un marquesado; nombra barones y caballeros.</p><p><strong>Duque.</strong> El más alto título noble; premio a marqueses de buen servicio. Pasa mucho tiempo en la corte y delega en barones.</p><p><strong>Archiduque.</strong> Duque de la familia real; forma parte del consejo del monarca.</p><p><strong>Príncipe.</strong> Hijo del rey; puede tener dominios propios (principados). El primogénito es príncipe heredero.</p><p><strong>Caballero.</strong> Normalmente sin dominio y a las órdenes de un noble; puede gobernar un feudo en ausencia del barón.</p><p><strong>Rey.</strong> Gobernante legítimo de un país; su poder es absoluto a efectos de juego.</p><p><strong>Emperador.</strong> Rey que suma otros países a sus dominios.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!HqZgFvCw9XiVOESd.81SyNdt2aMvSnjPK"
+  },
+  {
+   "_id": "HK4bs6d7gQgQzOjC",
+   "name": "Feudos: clasificación, recursos y eventos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h3>Clasificación de dominios y feudos</h3><p>Según el terreno y la distancia a una ciudad (a menos de 200 km, a 200 km y a más de 200 km pero a menos de 100 km de un feudo civilizado, o más lejos):</p><table><thead><tr><th>Terreno</th><th>En la ciudad / cerca</th><th>A unos 200 km</th><th>Lejos</th></tr></thead><tbody><tr><td>Asentamiento</td><td>Tierra civilizada</td><td>—</td><td>—</td></tr><tr><td>Bosque</td><td>Tierra de frontera</td><td>Tierra salvaje</td><td>Tierra salvaje</td></tr><tr><td>Bosque élfico*</td><td>Tierra civilizada</td><td>Tierra de frontera</td><td>Tierra salvaje</td></tr><tr><td>Colinas*</td><td>Tierra civilizada</td><td>Tierra de frontera</td><td>Tierra salvaje</td></tr><tr><td>Desierto</td><td>Tierra de frontera****</td><td>Tierra salvaje</td><td>Tierra salvaje</td></tr><tr><td>Jungla**</td><td>Tierra de frontera</td><td>Tierra salvaje</td><td>Tierra salvaje</td></tr><tr><td>Llanuras*</td><td>Tierra civilizada</td><td>Tierra de frontera</td><td>Tierra salvaje</td></tr><tr><td>Montañas***</td><td>Tierra de frontera</td><td>Tierra salvaje</td><td>Tierra salvaje</td></tr><tr><td>Océano</td><td>Tierra salvaje</td><td>Tierra salvaje</td><td>Tierra salvaje</td></tr><tr><td>Pantano</td><td>Tierra de frontera</td><td>Tierra salvaje</td><td>Tierra salvaje</td></tr><tr><td>Páramos</td><td>Tierra de frontera</td><td>Tierra salvaje</td><td>Tierra salvaje</td></tr><tr><td>Praderas*</td><td>Tierra civilizada</td><td>Tierra de frontera</td><td>Tierra salvaje</td></tr></tbody></table><p>* Pasan a asentamiento con población fija. ** Bosque o jungla poblados por elfos u hombres serpiente. *** Montaña poblada por enanos o gnomos. **** Con oasis o pozos puede ser tierra civilizada.</p><h3>Nivel de civilización</h3><table><thead><tr><th>Nivel</th><th>Familias asentadas</th><th>Máximo aprox.</th></tr></thead><tbody><tr><td>Tierra salvaje</td><td>1d10 × 10</td><td>1.500</td></tr><tr><td>Tierra de frontera</td><td>2d6 × 100</td><td>3.000</td></tr><tr><td>Tierra civilizada</td><td>1d10 × 500</td><td>6.000</td></tr></tbody></table><p>Los feudos próximos con rutas comerciales libres ayudan a civilizar las tierras. Un feudo de bosque, colinas, llanuras o praderas con más de 1.000 familias pasa a asentamiento (en montaña, si son 1.000 familias de enanos o gnomos; en jungla o bosque, de elfos u hombres serpiente); si pierde esas familias, revierte.</p><h3>Recursos</h3><p>Cada feudo produce de 1 a 4 recursos (1d10: 1 = uno; 2-7 = dos; 8-9 = tres; 10 = cuatro). Para cada uno, 1d10: 1-3 animal; 4-8 vegetal; 9-10 mineral. El Narrador concreta el recurso con el jugador.</p><h3>Cambios demográficos mensuales</h3><table><thead><tr><th>Familias</th><th>Cambio</th></tr></thead><tbody><tr><td>1-100</td><td>+25 %</td></tr><tr><td>101-200</td><td>+20 %</td></tr><tr><td>201-300</td><td>+15 %</td></tr><tr><td>301-400</td><td>+10 %</td></tr><tr><td>401-500</td><td>+5 %</td></tr><tr><td>501-750</td><td>+3 %</td></tr><tr><td>751-1000</td><td>+2 %</td></tr><tr><td>1001 o más</td><td>+1 %</td></tr></tbody></table><p>Si hay menos de 250 familias, 1d6 más: 1-3 pierde 1d10 familias; 4-6 gana 1d10. El Narrador puede cambiar el lapso (trimestral, anual…).</p><h3>Eventos anuales</h3><p><strong>Opción A (1d6):</strong> 1 epidemia (1d100 % de la población); 2 calamidad natural (pierde un recurso); 3 malas cosechas (−25 % de población); 4 sin consecuencias; 5 buena cosecha (+25 %); 6 año de bienes (+25 % y recupera un recurso).</p><p><strong>Opción B:</strong> 1d4 sucesos al año y 1d100 por cada uno:</p><table><thead><tr><th>1d100</th><th>Evento</th><th>Efecto máximo</th></tr></thead><tbody><tr><td>01-05</td><td>Gran evento positivo</td><td>Población +25 %; confianza o ingresos hasta +75 %</td></tr><tr><td>06-20</td><td>Evento positivo menor</td><td>Población +10 %; ingresos hasta +25 %</td></tr><tr><td>21-40</td><td>Evento neutral</td><td>Confianza ±10 %; ingresos y población ±25 %</td></tr><tr><td>41-75</td><td>Evento negativo menor</td><td>Ingresos hasta −50 %; población −25 %</td></tr><tr><td>76-95</td><td>Evento negativo mayor</td><td>Ingresos hasta −75 %; confianza y población −50 %</td></tr><tr><td>96-100</td><td>Gran calamidad</td><td>A criterio del Narrador</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!HqZgFvCw9XiVOESd.HK4bs6d7gQgQzOjC"
+  },
+  {
+   "_id": "D8i46tszTeyICI6q",
+   "name": "Feudos: economía y confianza",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h3>Economía feudal</h3><p><strong>Ingresos por recurso</strong> (por familia al mes): animal 2 mo; vegetal 1 mo; mineral 3 mo. Cada familia trabaja en un solo recurso; por defecto se reparten por igual. Al menos el 20 % de las familias debe trabajar cada recurso (−1 de confianza por cada 1 % menos) y no más del 50 % puede dedicarse a minerales (−1 de confianza por cada 1 % de más). Cambiar la economía solo se puede ordenar una vez al año. Un feudo con más de 15.000 mo de ingresos mensuales pierde 1d10 × 10 % por corrupción, salvo que contenga la fortaleza del señor.</p><p><strong>Servicios:</strong> cada familia aporta 10 mo al mes en trabajos. <strong>Impuestos:</strong> 1 mo por familia al mes; cada 5 mp de más resta 10 puntos de confianza al año y cada 5 mp de menos suma 5. <strong>Tasas:</strong> los vasallos nobles ceden el 20 % de sus ingresos al señor del dominio.</p><h3>Gastos</h3><ul><li>El mantenimiento de la fortaleza se paga con los ingresos por servicios; los gastos extraordinarios, con las arcas del señor.</li><li><strong>Levas:</strong> el 10 % de las familias (2 miembros de media) forma una milicia de calidad máxima guerrero de nivel 1; otro 10 % como milicia auxiliar. Dejan de explotar recursos.</li><li><strong>Mercenarios (por mes):</strong> guerrero nivel 1, 200 mo; nivel 2, 400; enano nivel 2, 450; elfo nivel 2, 800; mago nivel 2, 500; clérigo nivel 2, 425.</li><li><strong>Donaciones religiosas:</strong> no atenderlas un año resta 50 puntos de confianza y acumula un 25 % anual de un desastre por furia divina.</li><li><strong>Fiestas:</strong> 5 mo por familia y día; cada día de fiesta suma +2 de confianza; cancelar una fiesta establecida resta 5.</li><li><strong>Visitas de etiqueta</strong> (gasto diario según el rango del invitado): caballero sin coste; barón 100; vizconde 150; conde 300; marqués 400; duque 600; archiduque 700; príncipe 800; rey 1.000; emperador 1.500 mo.</li></ul><h3>Experiencia por ingresos</h3><p>Solo los ingresos monetarios brutos (recursos e impuestos, no servicios ni tasas) dan PX, antes de restar gastos.</p><h3>Índice y nivel de confianza</h3><p>Al establecer el dominio: suma de las seis características del señor + 150 + 1d100. Cada año se consulta el nivel:</p><table><thead><tr><th>Índice</th><th>Nivel</th><th>Efecto</th></tr></thead><tbody><tr><td>49 o menos</td><td>Turbulento</td><td>95 % de familias en milicia rebelde; sin impuestos ni ingresos; −15 al mes; 75 % de ayuda de feudos rivales a los rebeldes</td></tr><tr><td>50-99</td><td>Beligerante</td><td>Sin impuestos; solo ¼ de ingresos por recursos; −10 al mes; 50 % de ayuda rival</td></tr><tr><td>100-149</td><td>Rebelde</td><td>35 % de milicia rebelde; sin impuestos; ingresos ≤ ⅓; −10 al año; 40 % de ayuda rival</td></tr><tr><td>150-199</td><td>Desafiante</td><td>25 % de milicia rebelde; sin impuestos; mitad de los ingresos por recursos</td></tr><tr><td>200-229</td><td>Inestable</td><td>20 % de caer 10 puntos; 20 % de que se infiltre un espía</td></tr><tr><td>230-269</td><td>Normal</td><td>Sin efectos</td></tr><tr><td>270-299</td><td>Estable</td><td>25 % de exponer a un espía enemigo</td></tr><tr><td>300-349</td><td>Saludable</td><td>Ingresos +10 %; 25 % de detectar espías</td></tr><tr><td>350-399</td><td>Próspero</td><td>Ingresos +10 %; 25 % de espías; 25 % de evitar un desastre</td></tr><tr><td>400-499</td><td>Exultante</td><td>Ingresos +10 %; 50 % de exponer espías; 25 % de evitar un desastre</td></tr><tr><td>500 o más</td><td>Ideal</td><td>Ingresos +15 %; 75 % por espía; 30 % de evitar desastres; +25 de confianza al año; no baja de 400 ese año</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!HqZgFvCw9XiVOESd.D8i46tszTeyICI6q"
+  },
+  {
+   "_id": "PL1xIf5eAC2Etds3",
+   "name": "Cosmología de la Marca",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>El universo se compone de varios planos de existencia. Solo unos pocos sabios (magos y clérigos iluminados) saben de ellos; el Narrador debe procurar que solo los aventureros veteranos comprendan qué son y cómo se viaja entre ellos.</p><ul><li><strong>Plano material:</strong> el mundo de juego, incluido el Mundo Subterráneo y las profundidades del mar de Leviatán.</li><li><strong>Plano celestial (Celestia):</strong> superpuesto al material; morada de las deidades (Valion, Rivulus, Sargón…) y sus servidores, agrupados en panteones con fortalezas de cúpulas doradas sobre nubes.</li><li><strong>Inframundo:</strong> bajo el mundo terrenal, entre brumas y tinieblas; allí cae un gran foso de almas hasta el Pozo de Almas, donde habita Penumbra en su palacio Tenebras.</li><li><strong>Vermigor:</strong> semiplano terrible más allá del horizonte y de las fauces del kraken de Leviatán, contaminado por horrores del Inframundo.</li><li><strong>Planos elementales:</strong> cuatro semiplanos (fuego, agua, viento y tierra) que giran alrededor del plano material; sus criaturas son los elementales que pueden convocarse.</li><li><strong>Plano onírico:</strong> envuelve el plano material y se nutre de sueños y pesadillas; se accede mediante el sueño o la magia.</li><li><strong>Plano astral:</strong> firmamento infinito que se solapa con los demás y los une; para viajar a otra realidad hay que atravesarlo. Lo recorren espíritus, sombras, fantasmas y espectros subyugados por Penumbra.</li></ul><h3>El éter</h3><p>Todos los planos están hechos de una materia primordial de naturaleza dual: éter luminoso y éter oscuro. El éter oscuro alimenta la nigromancia y a los no muertos; el luminoso es la luz que proyectan las estrellas y la magia que protege. Hay zonas donde el éter es más o menos potente, o ni siquiera permite conjurar; en otras potencia los conjuros o crea resultados caóticos, a discreción del Narrador.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!HqZgFvCw9XiVOESd.PL1xIf5eAC2Etds3"
+  },
+  {
+   "_id": "WCCqKoBCoKLDxhW7",
+   "name": "CA positiva (alternativa)",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Regla para usar CA positiva con una sola tirada: la CA base pasa a 10 y todo modificador se aplica con el signo contrario (lo que bajaba la CA ahora la sube). El ataque es <strong>1d20 + bonificador de ataque + otros bonificadores &gt; CA</strong> del objetivo, donde el bonificador de ataque sustituye a la tabla por clase y nivel. Para convertir una CA existente, suma a 10 la diferencia entre 9 y su CA (CA 7 → 12). El sistema ya ofrece este modo en el ajuste «Modo de CA».</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!HqZgFvCw9XiVOESd.WCCqKoBCoKLDxhW7"
+  },
+  {
    "_id": "sGD5XY6NvccHYbAa",
    "name": "Venenos",
    "type": "text",
@@ -114,7 +300,7 @@
    },
    "src": null,
    "system": {},
-   "sort": 400000,
+   "sort": 1000000,
    "ownership": {
     "default": -1
    },

@@ -353,3 +353,20 @@ test("suplemento: clase Inventor con sus 24 invenciones y las criaturas del anex
   for (let l = 1; l <= 6; l++) assert.deepEqual(inv.filter(d => d.system.level === l).map(d => d.system.school).sort(), ["Adminículo", "Artefacto", "Artificio", "Artilugio"]);
   const bs = load("aventuras-suplemento-bestiario"); for (const n of ["Acarreador enano", "Amalgama élfica (constructo nigromántico singular)"]) assert.ok(bs.some(d => d.name === n), n);
 });
+
+test("suplemento: tablas de críticos y pifias, Viajero de las estrellas y diarios de la Caja Verde", { skip: !has }, () => {
+  const tb = load("aventuras-suplemento-tablas");
+  for (const n of ["Tabla de críticos (opcional)", "Tabla de pifias (opcional)"]) {
+    const t = tb.find(d => d.name === n);
+    assert.ok(t, n);
+    assert.equal(t.formula, "1d20");
+    assert.equal(t.results.reduce((a, r) => a + (r.range[1] - r.range[0] + 1), 0), 20);
+  }
+  const v = load("aventuras-suplemento-clases").find(d => d.name === "Viajero de las estrellas");
+  assert.ok(v);
+  assert.equal(v.system.hitDie, 8);
+  assert.equal(v.system.progression.length, 20);
+  const j = load("aventuras-suplemento-diarios").find(d => d.name.includes("Caja Verde"));
+  const titulos = j.pages.map(x => x.name);
+  for (const n of ["Armas de asedio", "Cosmología de la Marca"]) assert.ok(titulos.includes(n), n);
+});

@@ -1,0 +1,25 @@
+{
+ "_id": "PZ60cquSy5zekOgz",
+ "name": "Armas y armaduras (Viajero de las estrellas)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>También maneja armas de filo cortante y contundentes; puede usar cualquier armadura y escudo.</p>",
+  "source": "Clase: Viajero de las estrellas",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PZ60cquSy5zekOgz"
+}
