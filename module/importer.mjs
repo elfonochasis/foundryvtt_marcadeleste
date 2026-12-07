@@ -97,7 +97,7 @@ export function construir(json, buscar) {
 const L = k => game.i18n.localize(k);
 /** Índice de los compendios de Item de la variante activa (primero los base, luego los suplementos). */
 async function indice() {
-  const prefijo = CONFIG.MARCA.variant.id === "d20" ? "cronicas" : "aventuras";
+  const prefijo = CONFIG.MARCA.variant.like === "d20" ? "cronicas" : "aventuras";
   const packs = game.packs.filter(p => p.documentName === "Item" && p.collection.startsWith(`marca-del-este.${prefijo}-`)).sort((a, b) => /suplemento/.test(a.collection) - /suplemento/.test(b.collection));
   const mapa = new Map();
   for (const p of packs) for (const e of await p.getIndex()) { const k = `${e.type}|${normalizar(e.name)}`; if (!mapa.has(k)) mapa.set(k, { p, id: e._id }); }
