@@ -165,3 +165,19 @@ test("batería: las habilidades especiales se enlazan con rasgos (alias, elfo os
   assert.ok(nombres["alme-mago-de-xorandor.json"].includes("Estilo de magia xorandyr (Elfo oscuro de Xorandor)"));
   assert.ok(!nombres["alme-guerrero.json"].length);   // la clase base no añade rasgos sueltos
 });
+test("lo que no existe en el Compendio se devuelve como «nuevos» y se crea una sola vez en el mundo (carpeta Importados)", async () => {
+  const j = bat("alme-druida.json"), r = construir(j, buscador("aventuras"));
+  assert.ok(r.nuevos.length > 0 && r.nuevos.every(n => r.items.includes(n)), "nuevos son objetos del personaje");
+  assert.ok(r.nuevos.some(n => n.type === "spell" && n.name === "Resistencia al frío / calor"));
+  assert.ok(!r.nuevos.some(n => n.type === "class"));
+  const { crearEnMundo } = await import("../module/importer.mjs");
+  const mundo = [], carpetas = [], previo = { game: globalThis.game, Folder: globalThis.Folder, Item: globalThis.Item };
+  globalThis.game = { ...(previo.game ?? {}), items: mundo, folders: carpetas, i18n: { localize: k => k, format: k => k } };
+  globalThis.Folder = { create: async d => { const f = { id: "f1", ...d }; carpetas.push(f); return f; } };
+  globalThis.Item = { createDocuments: async ds => { for (const d of ds) mundo.push({ ...d, type: d.type, name: d.name }); return ds; } };
+  try {
+    const a = await crearEnMundo([...r.nuevos, ...r.nuevos]);
+    assert.equal(a.length, new Set(r.nuevos.map(n => `${n.type}|${n.name}`)).size); assert.ok(a.every(d => d.folder === "f1" && !("_id" in d)));
+    assert.equal((await crearEnMundo(r.nuevos)).length, 0, "no duplica los ya existentes"); assert.equal(carpetas.length, 1);
+  } finally { Object.assign(globalThis, previo); if (!previo.game) delete globalThis.game; }
+});

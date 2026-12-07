@@ -12,7 +12,7 @@ const bonus = t => { const m = /([+-]\d+)/.exec(String(t ?? "")); return m ? Num
 const html = t => (t ? `<p>${limpiar(t).replace(/\n+/g, "</p><p>")}</p>` : "");
 export const base_ac = (buscar, n) => buscar("equipment", n)?.system?.acBonus ?? 0;
 const JUEGOS = { alme: "aventuras", clme: "cronicas" };
-const TIPO_ES = { weapon: "arma", armor: "armadura", equipment: "equipo", consumable: "consumible", spell: "conjuro" };
+const TIPO_ES = { weapon: "arma", armor: "armadura", equipment: "equipo", consumable: "consumible", spell: "conjuro", feature: "rasgo" };
 const MONEDAS = { mpl: "pt", mo: "oro", me: "electrum", mp: "plata", mc: "cobre" };
 
 /** Habilidades especiales del generador → rasgos del Compendio con otro nombre (el primero que exista en la clase/especie, o si no en el compendio de rasgos). */
@@ -33,10 +33,11 @@ const nombresClase = n => [limpiar(n), limpiar(n).replace(/\s+de Xorandor$/i, ""
 /**
  * @param {object} json  Personaje del generador.
  * @param {(tipo:string, nombre:string)=>object|null} buscar  Devuelve el objeto (datos de origen) del compendio o null.
- * @returns {{actor:object, items:object[], avisos:string[], sinMapear:Object<string,string[]>}} `sinMapear`: lo que no se ha podido enlazar con el Compendio, por categoría.
+ * @returns {{actor:object, items:object[], avisos:string[], nuevos:object[], sinMapear:Object<string,string[]>}} `sinMapear`: lo que no se ha podido enlazar con el Compendio, por categoría.
  */
 export function construir(json, buscar) {
   const avisos = [], sin = { clase: [], especie: [], objetos: [], conjuros: [], maestrias: [], habilidades: [], campos: [] };
+  const nuevos = [];   // objetos sin entrada en el Compendio: se crean también como Items del mundo
   const est = json.estadisticas ?? {}, juego = JUEGOS[json.juego];
   if (!juego) throw new Error(`Juego desconocido: ${json.juego}`);
   const aventuras = juego === "aventuras", A = json.caracteristicas ?? {};
@@ -68,7 +69,7 @@ export function construir(json, buscar) {
   const poner = (tipo, nombre, sistema = {}, soloNuevo = {}) => {
     const base = buscar(tipo, nombre); if (!base && tipo !== "spell") sin.objetos.push(`${limpiar(nombre)} (${TIPO_ES[tipo] ?? tipo})`);
     const it = base ? clonar(base) : { name: limpiar(nombre), type: tipo, system: { ruleset: juego, ...soloNuevo } };
-    delete it._id; it.system = { ...it.system, ...sistema }; items.push(it); return { it, base };
+    delete it._id; it.system = { ...it.system, ...sistema }; items.push(it); if (!base) nuevos.push(it); return { it, base };
   };
   // Clase y especie
   const c = typeof json.clase === "object" ? json.clase?.nombre : json.clase, nc = nombresClase(c ?? est.datos?.clase);
@@ -118,7 +119,7 @@ export function construir(json, buscar) {
     if (r) { if (!items.some(i => i.name === r.name)) { const it = clonar(r); delete it._id; items.push(it); } continue; }
     // sin equivalente: se crea a partir de los datos del JSON si traen descripción
     const d = descJson.get(t);
-    if (d && d !== limpiar(h.texto)) { items.push({ name: limpiar(h.texto), type: "feature", system: { ruleset: juego, description: html(d), source: "Importado", level: 1 } }); sin.habilidades.push(`${limpiar(h.texto)} (creada desde el JSON)`); }
+    if (d && d !== limpiar(h.texto)) { const nuevo = { name: limpiar(h.texto), type: "feature", system: { ruleset: juego, description: html(d), source: "Importado", level: 1 } }; items.push(nuevo); nuevos.push(nuevo); sin.habilidades.push(`${limpiar(h.texto)} (creada desde el JSON)`); }
     else sin.habilidades.push(limpiar(h.texto));
   }
   // Campos del JSON con contenido que el importador no traslada
@@ -128,7 +129,7 @@ export function construir(json, buscar) {
   if (lista(est.otras_habilidades).length) sin.campos.push("Otras habilidades");
   const actor = { name: limpiar(json.personaje) || "Aventurero", type: "character", system: sys,
     flags: { "marca-del-este": { importacion: { id: json.id ?? null, formatoVersion: json.formatoVersion ?? null, juego: json.juego, creadoEn: json.creadoEn ?? null, reglas: json.reglas ?? null } } } };
-  return { actor, items, avisos, sinMapear: Object.fromEntries(Object.entries(sin).map(([k, v]) => [k, [...new Set(v)]])) };
+  return { actor, items, avisos, nuevos, sinMapear: Object.fromEntries(Object.entries(sin).map(([k, v]) => [k, [...new Set(v)]])) };
 }
 
 /* ---------- Integración con Foundry ---------- */
@@ -141,6 +142,20 @@ async function indice() {
   for (const p of packs) for (const e of await p.getIndex()) { const k = `${e.type}|${normalizar(e.name)}`; if (!mapa.has(k)) mapa.set(k, { p, id: e._id }); }
   return mapa;
 }
+/** Crea en el mundo, como Items nuevos (carpeta «Importados»), los objetos que no existen en los compendios ni en el mundo. */
+export async function crearEnMundo(nuevos) {
+  const faltan = [], vistos = new Set();
+  for (const it of nuevos) {
+    const k = `${it.type}|${normalizar(it.name)}`;
+    if (vistos.has(k) || game.items.some(i => i.type === it.type && normalizar(i.name) === normalizar(it.name))) continue;
+    vistos.add(k); faltan.push(it);
+  }
+  if (!faltan.length) return [];
+  const nombre = L("MARCA.Import.Folder"), carpeta = game.folders.find(f => f.type === "Item" && f.name === nombre) ?? await Folder.create({ name: nombre, type: "Item" });
+  const docs = faltan.map(it => { const d = JSON.parse(JSON.stringify(it)); delete d._id; d.folder = carpeta.id; return d; });
+  await Item.createDocuments(docs);
+  return docs;
+}
 export async function importar(json, { silencioso = false } = {}) {
   const juego = JUEGOS[json.juego], variante = CONFIG.MARCA.variant.like === "d20" ? "cronicas" : "aventuras";
   if (juego !== variante || CONFIG.MARCA.variant.engine === "estelar") return ui.notifications.error(game.i18n.format("MARCA.Import.WrongGame", { json: json.juego, world: variante }));
@@ -149,7 +164,11 @@ export async function importar(json, { silencioso = false } = {}) {
   const pedidos = new Set([...lista(json.equipo).map(e => [e.esArma || String(e.tipo?.codigo) === "2" ? "weapon" : String(e.tipo?.codigo) === "1" ? "armor" : null, e.nombre]), ...lista(json.conjuros).map(s => ["spell", s.nombre])].filter(([t]) => t).map(x => x.join("|")));
   const nombres = [...nombresClase(typeof json.clase === "object" ? json.clase?.nombre : json.clase).map(n => ["class", n]), ["species", json.estadisticas?.datos?.especie], ...lista(json.equipo).map(e => ["equipment", e.nombre]), ...lista(json.equipo).map(e => ["consumable", e.nombre]), ...lista(json.estadisticas?.habilidades_especiales).flatMap(h => [["feature", h.texto], ...NOMBRES_ALIAS.map(n => ["feature", n])]), ...[...pedidos].map(x => x.split("|"))];
   for (const [t, n] of nombres) { if (!n) continue; const r = mapa.get(`${t}|${normalizar(n)}`); if (r && !cache.has(`${t}|${normalizar(n)}`)) cache.set(`${t}|${normalizar(n)}`, (await r.p.getDocument(r.id)).toObject()); }
-  const { actor, items, avisos, sinMapear } = construir(json, (t, n) => cache.get(`${t}|${normalizar(n)}`) ?? null);
+  // Los objetos que ya se crearon en el mundo en una importación anterior cuentan como encontrados
+  const delMundo = (t, n) => game.items.find(i => i.type === t && normalizar(i.name) === normalizar(n))?.toObject() ?? null;
+  const { actor, items, avisos, nuevos, sinMapear } = construir(json, (t, n) => cache.get(`${t}|${normalizar(n)}`) ?? delMundo(t, n));
+  const creados = await crearEnMundo(nuevos);
+  if (creados.length) sinMapear.creados = creados.map(i => `${i.name} (${TIPO_ES[i.type] ?? i.type})`);
   const id = json.id, previo = id != null ? game.actors.find(a => a.getFlag("marca-del-este", "importacion")?.id === id) : null;
   let doc;
   if (previo) { await previo.deleteEmbeddedDocuments("Item", previo.items.map(i => i.id)); await previo.update({ name: actor.name, system: actor.system, flags: actor.flags }); doc = previo; }
@@ -158,7 +177,7 @@ export async function importar(json, { silencioso = false } = {}) {
   if (!silencioso) ui.notifications.info(game.i18n.format(previo ? "MARCA.Import.Updated" : "MARCA.Import.Created", { name: doc.name }));
   return { actor: doc, avisos, sinMapear };
 }
-const ETIQUETAS = { clase: "Clases", especie: "Especies", objetos: "Objetos creados desde el JSON (sin entrada en el Compendio)", conjuros: "Conjuros sin entrada en el Compendio", maestrias: "Maestrías sin tabla", habilidades: "Habilidades especiales sin rasgo equivalente", campos: "Datos del JSON no trasladados" };
+const ETIQUETAS = { clase: "Clases", especie: "Especies", objetos: "Objetos sin entrada en el Compendio (se han creado como objetos nuevos)", conjuros: "Conjuros sin entrada en el Compendio (se han creado como objetos nuevos)", creados: "Items nuevos creados en el mundo (carpeta «Importados»)", maestrias: "Maestrías sin tabla", habilidades: "Habilidades especiales sin rasgo equivalente", campos: "Datos del JSON no trasladados" };
 const esc = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 /** Informe de lo que no se ha podido mapear: [{nombre, sinMapear}] → HTML (vacío si todo se ha enlazado). */
 export function informeSinMapear(resultados) {
