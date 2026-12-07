@@ -1,0 +1,107 @@
+{
+ "_id": "aegAfBJWzPdDbcbo",
+ "name": "Feile Na Marbh",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 60,
+   "max": 60
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 7,
+  "attackBonus": 0,
+  "movement": 36,
+  "movementText": "36 m",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "5.000",
+  "alignment": "Ca",
+  "xp": 3300,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: Tiempos oscuros en Dormunder.</em></p><p><b>Ficha del módulo:</b> CA: 2 [17]; DG: 9 (60 PG); ATQ: 1 x toque (1d10) o conjuro; BA: +7; Mov: 36; TS: G10; ML: 12; Tesoro: 5.000; AL: Caótico; PX: 3.300. Feila Na Marbh es una fata de una belleza terrible de contemplar, con largos y sedosos cabellos rojizos que caen hasta el suelo, ojos azules que se tornan negros cuando se enfada, y tiene una piel recubierta de tatuajes, oro y plata tan blanca como la luna. Ama la belleza de lo macabro, su sentido de lo estético es intrínsecamente cruel y sanguinario, y pobre de aquel que acabe convertido en una de sus piezas de arte. Feile es capaz de crear ilusiones para confundir a sus enemigos a voluntad, además puede lanzar los siguientes hechizos cuantas veces quiera: hechizar persona, disipar magia y dormir.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ggxDw7KLeb0qIXWc",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!aegAfBJWzPdDbcbo.ggxDw7KLeb0qIXWc"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Feile Na Marbh",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!aegAfBJWzPdDbcbo"
+}

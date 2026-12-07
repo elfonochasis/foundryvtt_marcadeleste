@@ -1,0 +1,181 @@
+{
+ "_id": "j6H2kyzmJSDvZS2G",
+ "name": "Ellén trechend",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 30,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 135,
+   "max": 135
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 14,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G15",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "10.000",
+  "alignment": "Ca",
+  "xp": 12000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: Tiempos oscuros en Dormunder.</em></p><p><b>Ficha del módulo:</b> CA: -2 [21]; DG: 30 (135 PG); ATQ: 3 x picotazo (1d8/1d8/ 1d8) o 2 zarpazos (1d10/1d10) o aliento; BA: +14; Mov: 20 en tierra, 50 volando; TS: G15; ML: 12; Tesoro: 10.000; AL: Caótico; PX: 12.000.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "0xabJjK3u264FVHj",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!j6H2kyzmJSDvZS2G.0xabJjK3u264FVHj"
+  },
+  {
+   "_id": "YTUgVzobuLYvHVfJ",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!j6H2kyzmJSDvZS2G.YTUgVzobuLYvHVfJ"
+  },
+  {
+   "_id": "QBDh0liAfZ5M9mJH",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!j6H2kyzmJSDvZS2G.QBDh0liAfZ5M9mJH"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Ellén trechend",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!j6H2kyzmJSDvZS2G"
+}

@@ -1,0 +1,144 @@
+{
+ "_id": "cZjOq4pFZV4u5pNg",
+ "name": "Birugderc",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 13,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 58,
+   "max": 58
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G13",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "3.000 mo",
+  "alignment": "Ca",
+  "xp": 3200,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: Tiempos oscuros en Dormunder.</em></p><p><b>Ficha del módulo:</b> CA: 3 [16]; DG: 13 (58 PG); ATQ: 2 o 3 garras (3d10) o piedra (3d6); BA: +10; Mov: 20, nadando 24; TS: G13; ML: 8; Tesoro: 3.000 mo; AL: Caótico; PX: 3.200.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "AOtm52PclfNhTaqb",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!cZjOq4pFZV4u5pNg.AOtm52PclfNhTaqb"
+  },
+  {
+   "_id": "ruR2vrJmzB3hXWd6",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!cZjOq4pFZV4u5pNg.ruR2vrJmzB3hXWd6"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Birugderc",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!cZjOq4pFZV4u5pNg"
+}

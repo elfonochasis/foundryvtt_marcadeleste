@@ -1,0 +1,107 @@
+{
+ "_id": "Alxs0tyTexryNXd1",
+ "name": "El Hombre Putrefacto",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 80,
+   "max": 80
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 10,
+  "attackBonus": 0,
+  "movement": 20,
+  "movementText": "20 m",
+  "saves": {
+   "veneno": 4,
+   "varitas": 4,
+   "paralisis": 5,
+   "aliento": 4,
+   "conjuros": 7
+  },
+  "saveText": "G18",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "100.000",
+  "alignment": "Ca",
+  "xp": 28000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: Tiempos oscuros en Dormunder.</em></p><p><b>Ficha del módulo:</b> CA: 0 [19]; DG: 9d6 + 26 (80 PG); ATQ: 1 x toque o conjuro; BA: +10; Mov: 20; TS: M18; ML: 10; Tesoro: 100.000; AL: Caótico; PX. 28.000.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "p1PmOjfGOeMOHXqh",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Alxs0tyTexryNXd1.p1PmOjfGOeMOHXqh"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "El Hombre Putrefacto",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Alxs0tyTexryNXd1"
+}

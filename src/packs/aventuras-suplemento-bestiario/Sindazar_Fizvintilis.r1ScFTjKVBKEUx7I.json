@@ -1,0 +1,181 @@
+{
+ "_id": "r1ScFTjKVBKEUx7I",
+ "name": "Sindazar Fizvintilis",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 10,
+   "faces": 8,
+   "bonus": 2
+  },
+  "hp": {
+   "value": 47,
+   "max": 47
+  },
+  "ac": {
+   "value": -2,
+   "alt": "21"
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 6,
+   "varitas": 7,
+   "paralisis": 8,
+   "aliento": 7,
+   "conjuros": 10
+  },
+  "saveText": "G10",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "",
+  "alignment": "Ca",
+  "xp": 8000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: La Taiga maldita.</em></p><p><b>Ficha del módulo:</b> CA: -2 [21]; DG: 10+2; Mov: 9 metros (24 metros volando); Ataque: 2 garras / 1 mordisco / 1 coletazo / ataque de aliento; BA: +8; Daño: 1d6 / 1d6 / 1d10 / 2D6 / cono de frío 8d6; TS: G10; Moral: 11; Alineamiento: Caótico; PX: 8.000. Sindazar es capaz de lanzar su arma de aliento hasta 3 veces al día. Sindazar conoce seis hechizos al gusto del Narrador que deben estar todos relacionados con frío o modificados para aparentar ser hechizos relacionados con el hielo. Sindazar puede convocar a voluntad una gélida bruma que se extiende desde su posición a razón de diez metros por asalto. Todos los atrapados en esa gélida bruma deben hacer TS cada turno contra cetros, varitas y conjuros o reciben 1D8 de daño por congelación.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "ayiHyYg2oaVKCLUu",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!r1ScFTjKVBKEUx7I.ayiHyYg2oaVKCLUu"
+  },
+  {
+   "_id": "MGnjdLgtN13fgvV9",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!r1ScFTjKVBKEUx7I.MGnjdLgtN13fgvV9"
+  },
+  {
+   "_id": "dkuw8hYr30n1NuDp",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!r1ScFTjKVBKEUx7I.dkuw8hYr30n1NuDp"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Sindazar Fizvintilis",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!r1ScFTjKVBKEUx7I"
+}

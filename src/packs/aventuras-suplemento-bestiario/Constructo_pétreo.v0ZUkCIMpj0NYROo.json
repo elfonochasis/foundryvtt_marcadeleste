@@ -1,0 +1,107 @@
+{
+ "_id": "v0ZUkCIMpj0NYROo",
+ "name": "Constructo pétreo",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 3,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 18,
+   "max": 18
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 2,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 120,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: El altar impío.</em></p><p><b>Ficha del módulo:</b> CA: 4 [15]; DG: 3 (18 PG); ATQ: 2 x golpe (1d6); BA: +2; MV: 6; TS: G3; ML: 8; Tesoro: Ninguno; AL: Neutral; PX: 120. Un constructo pétreo es un ser animado formado por rocas y piedras. De gran tamaño y movimientos lentos, son extraordinariamente fuertes y resistentes, aunque su capacidad de raciocinio se encuentra limitada. Como norma general se utilizan como guardianes o para el cumplimiento de tareas y órdenes simples. En algunos casos, se han encontrado constructos con cierto nivel de inteligencia y de un tamaño y resistencia menor, aunque se suelen considerar constructos fallidos y son desechados. A pesar de tener una forma humanoide claramente definida, sus cuerpos pueden ser muy desproporcionados y asimétricos, ya que estarán formados por rocas de forma arbitraria. Las rocas que componen su cuerpo entrechocan continuamente, creando un peculiar e inconfundible sonido que les delata mucho antes de ser vistos. Los constructos pétreos son inmunes a la enfermedad o al envenenamiento y tienen una piel extraordinariamente dura que les proporciona una protección natural a los ataques.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "tVipVvimcp9YGlWB",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!v0ZUkCIMpj0NYROo.tVipVvimcp9YGlWB"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Constructo pétreo",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!v0ZUkCIMpj0NYROo"
+}

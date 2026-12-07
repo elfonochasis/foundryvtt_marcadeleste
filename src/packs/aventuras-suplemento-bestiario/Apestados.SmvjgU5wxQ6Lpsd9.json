@@ -1,0 +1,107 @@
+{
+ "_id": "SmvjgU5wxQ6Lpsd9",
+ "name": "Apestados",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 6,
+   "max": 6
+  },
+  "ac": {
+   "value": 7,
+   "alt": "12"
+  },
+  "ba": 1,
+  "attackBonus": 0,
+  "movement": 9,
+  "movementText": "9 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G3",
+  "saveCat": "F",
+  "morale": 11,
+  "treasure": "Ninguno",
+  "alignment": "Neutral",
+  "xp": 50,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: El altar impío.</em></p><p><b>Ficha del módulo:</b> CA: 7 [12]; DG: 1 (6 PG); ATQ: 1 x maza (1d6); BA: +1; MV: 6; TS: G3; ML: 11; Tesoro: Ninguno; AL: Neutral; PX: 50. Los apestados forman una turba que puede arrollar, simplemente por su número, a cualquier grupo de personajes. Su alta moral, rozando el fanatismo, les impide, con toda probabilidad, abandonar un combate. En combate utilizan armas contundentes cubiertas de añadidos punzantes contaminados con miasmas de su enfermedad, por lo que un ataque exitoso contagiará la peste del navegante salvo que el objetivo supere una tirada de salvación contra venenos y muerte.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "iBwl5ySY2RUtn1Am",
+   "name": "Ataque",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SmvjgU5wxQ6Lpsd9.iBwl5ySY2RUtn1Am"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Apestados",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!SmvjgU5wxQ6Lpsd9"
+}

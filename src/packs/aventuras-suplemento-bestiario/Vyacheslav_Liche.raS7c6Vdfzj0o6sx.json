@@ -1,0 +1,181 @@
+{
+ "_id": "raS7c6Vdfzj0o6sx",
+ "name": "Vyacheslav (Liche)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/skeleton.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 1,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 4,
+   "max": 4
+  },
+  "ac": {
+   "value": 0,
+   "alt": "19"
+  },
+  "ba": 8,
+  "attackBonus": 0,
+  "movement": 30,
+  "movementText": "30 m",
+  "saves": {
+   "veneno": 12,
+   "varitas": 13,
+   "paralisis": 14,
+   "aliento": 15,
+   "conjuros": 16
+  },
+  "saveText": "G1",
+  "saveCat": "F",
+  "morale": 10,
+  "treasure": "305.000 mo",
+  "alignment": "Ca",
+  "xp": 28000,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "",
+  "notes": "<p><em>Fuente: No profanarás el sueño de los muertos.</em></p><p><b>Ficha del módulo:</b> CA: 0 [19]; DG: 9d6+26 (nivel 35); Mov: 30 metros; Ataque: 1 toque o 1 conjuro; BA: +8; Daño: 1d10 + parálisis o conjuro; Salvación: Mago nivel 18; Moral: 10; Alineamiento: Caótico; Tesoro: 305.000 mo; PX: 28.000. Su sola presencia causa miedo en todos aquellos de nivel 5 o inferior (sin posibilidad de TS). El resto debe tirar TS contra parálisis o quedarán paralizados durante 1d100 días. Un solo toque de su dedo cadavérico causa el mismo efecto. Puede ser expulsado, pero no destruido por un clérigo. Es inmune a cualquier hechizo de nivel 4 o menor, además de los conjuros de hechizar monstruo, dormir, polimorfar, rayo eléctrico y muerte. Solo se le puede causar daño con un arma mágica. Posee cuatro artefactos mágicos: anillo de invisibilidad, túnica de nigromante, centro de cancelación y libro de la oscuridad vil. Comanda una legión de zombis (miles) llegados desde el Inframundo, regalo de Sa’Nna. Una vez regrese a la vida, dará inicio a su venganza contra los felices morowellianos. Posee un gran conocimiento de la muerte: infligir heridas, revivir, hablar con los muertos, estar en comunión con los muertos, resucitar muertos, resurrección y resurrección verdadera. Ha perfeccionado la manera definitiva de no ser destruido. Ha descargado toda su fuerza vital en una filacteria, que hace que en caso de que muera regrese transcurridos 1d100 días, mientras no sea destruida. Solo Rahn sabe dónde se encuentra oculta.</p><p><em>Las salvaciones se muestran como las del guerrero del nivel indicado; consulta la ficha original para la categoría exacta.</em></p>"
+ },
+ "items": [
+  {
+   "_id": "lqRhLLuD25jDk1Zx",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!raS7c6Vdfzj0o6sx.lqRhLLuD25jDk1Zx"
+  },
+  {
+   "_id": "xIQ5lGKQiy85LnfY",
+   "name": "Ataque 2",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 2</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d100",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!raS7c6Vdfzj0o6sx.xIQ5lGKQiy85LnfY"
+  },
+  {
+   "_id": "VpOKhi0m0C0NvbOO",
+   "name": "Ataque 3",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 3</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d100",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 300000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!raS7c6Vdfzj0o6sx.VpOKhi0m0C0NvbOO"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Vyacheslav (Liche)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!raS7c6Vdfzj0o6sx"
+}
