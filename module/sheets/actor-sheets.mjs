@@ -262,7 +262,6 @@ const groupFeatures = (list, open = new Set()) => {
 const noSpells = () => { const p = { ...MarcaActorSheet.PARTS }; delete p.spells; return p; };
 export class AventurasSheet extends MarcaActorSheet { static DEFAULT_OPTIONS = { classes: ["aventuras"] }; }
 export class CronicasSheet extends MarcaActorSheet { static DEFAULT_OPTIONS = { classes: ["cronicas"] }; }
-export class ClasicosSheet extends MarcaActorSheet { static DEFAULT_OPTIONS = { classes: ["clasicos"] }; }
 export class EstelarSheet extends MarcaActorSheet {
   static DEFAULT_OPTIONS = { classes: ["estelar"], actions: {
     rollSkill: function (e, t) { return CONFIG.MARCA.engine.rollSkill(this.document, t.dataset.key); },

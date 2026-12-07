@@ -30,11 +30,10 @@ export const MARCA = {
   abilities: ["fue", "des", "con", "int", "sab", "car"],
   saves: ["veneno", "varitas", "paralisis", "aliento", "conjuros"],
   skills: ESTELAR_SKILLS,
-  rulesets: ["aventuras", "cronicas", "clasicos", "estelar"],
+  rulesets: ["aventuras", "cronicas", "estelar"],
   variants: {
     aventuras: { label: "MARCA.Variants.aventuras", theme: "aventuras", engine: "osr", like: "osr", initiative: "1d6 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg" },
     cronicas: { label: "MARCA.Variants.cronicas", theme: "cronicas", engine: "d20", like: "d20", initiative: "1d10 + @abilities.des.mod", coins: D20_COINS, coinsPerUnit: 150, weightUnit: "VE" },
-    clasicos: { label: "MARCA.Variants.clasicos", theme: "clasicos", engine: "osr", like: "osr", initiative: "1d10 + @abilities.des.init", coins: OSR_COINS, coinsPerUnit: 100, weightUnit: "kg", hidden: true }, // TODO sin datos: oculto del selector hasta que se desarrolle
     estelar: { label: "MARCA.Variants.estelar", theme: "estelar", engine: "estelar", like: "osr", initiative: "1d20 + @abilities.des.init", coins: ESTELAR_COINS, coinsPerUnit: 100, weightUnit: "kg", skills: true,
       saves: ["veneno", "aparatos", "radiacion", "aliento", "psionica"] }
   },

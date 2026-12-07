@@ -1,7 +1,7 @@
 /** Aislamiento entre juegos: oculta compendios/documentos de otros juegos y bloquea mezclas. */
 const L = k => game.i18n.localize(k);
 const cur = () => CONFIG.MARCA.variantKey;
-const PACK_RE = /^(aventuras|cronicas|clasicos|estelar)-/;
+const PACK_RE = /^(aventuras|cronicas|estelar)-/;
 const rootOf = html => (html instanceof HTMLElement ? html : html?.[0]);
 
 function hideForeign(html, collection) {

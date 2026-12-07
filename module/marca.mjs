@@ -5,7 +5,7 @@ import { ENGINES } from "./rules.mjs";
 import { MarcaActor, MarcaItem } from "./documents.mjs";
 import { registerRulesetHooks } from "./ruleset.mjs";
 import { registerChatHooks } from "./chat.mjs";
-import { AventurasSheet, CronicasSheet, ClasicosSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
+import { AventurasSheet, CronicasSheet, EstelarSheet, MarcaNpcSheet } from "./sheets/actor-sheets.mjs";
 import { registerStatuses, registerStatusHooks } from "./status.mjs";
 import { MarcaCombat, registerCombatUI } from "./combat.mjs";
 import { infravisionRange, tokenSizeFor, RING_COLORS } from "./manual.mjs";
@@ -63,7 +63,7 @@ Hooks.once("init", () => {
     if (!Handlebars.helpers[n]) Handlebars.registerHelper(n, fn);
   Handlebars.registerHelper("mconcat", (...a) => a.slice(0, -1).join(""));
 
-  const sheets = { aventuras: AventurasSheet, cronicas: CronicasSheet, clasicos: ClasicosSheet, estelar: EstelarSheet };
+  const sheets = { aventuras: AventurasSheet, cronicas: CronicasSheet, estelar: EstelarSheet };
   const { DocumentSheetConfig } = foundry.applications.apps;
   DocumentSheetConfig.unregisterSheet(Actor, "core", foundry.appv1.sheets.ActorSheet);
   DocumentSheetConfig.unregisterSheet(Item, "core", foundry.appv1.sheets.ItemSheet);
