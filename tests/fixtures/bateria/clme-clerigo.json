@@ -1,0 +1,688 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Clérigo aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": true,
+        "sab": true,
+        "car": false
+    },
+    "pg": [
+        6,
+        8,
+        6,
+        5,
+        8
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 8,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "138",
+                "texto": "Conjuros divinos",
+                "descripcion": null
+            },
+            {
+                "codigo": "1",
+                "texto": "Expulsar muertos vivientes",
+                "descripcion": "Expulsar muertos vivientes"
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "clerigo",
+        "juego": "clme",
+        "armasPermitidasModo": "lista",
+        "armasPermitidas": [
+            "baston",
+            "cachiporra",
+            "garrote",
+            "honda",
+            "lucero-del-alba",
+            "martillo-de-guerra",
+            "martillo-ligero",
+            "maza"
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "sab"
+        ],
+        "id": 44,
+        "nombre": "Clérigo",
+        "descripcion": "<p><strong>Característica principal:</strong> sabiduría (SAB)<br /><strong>Dado de golpe:</strong> d8<br /><strong>Alineamiento:</strong> cualquiera<br /><strong>Armas:</strong> bastón, cachiporra, garrote, honda, lucero del alba, martillo de guerra, martillo ligero, maza<br /><strong>Armaduras:</strong> cualquiera</p><p>Los clérigos son individuos que han consagrado su vida a servir fielmente a una deidad, respetando el camino marcado por su fe y defendiendo su doctrina con fuerza y vehemencia, siempre dispuestos a que prevalezca la palabra y deseo de su dios. Para ello, los clérigos pueden hacer uso tanto de conjuros que le son otorgados por sus dioses patrones, así como de la fuerza impuesta por las armas marciales. La cantidad y poder de los conjuros a disposición del clérigo dependerán de su nivel de aventurero, tal y como muestra la tabla inferior. Si en alguna ocasión el clérigo contraviniera las normas de su doctrina, perdería el favor de su dios y el aventurero no podría lanzar conjuros hasta que consiguiera redimirse ante su deidad. Existen gran variedad de dioses de todos los alineamientos, un clérigo puede optar por consagrar su vida a un solo dios o a todos los de un mismo alineamiento, el Narrador será el encargado de explicar al jugador los dioses disponibles en su campaña.</p><p>Los clérigos pueden utilizar todo tipo de armas y armaduras, excepto aquellas que dispongan de un filo cortante, como espadas, hachas, lanzas o flechas. Por otra parte, tienen libertad para emplear armas contundentes, ya sean martillos de guerra, mazas, hondas de proyectil redondo, etc.</p><p><strong>Nota:</strong> la prohibición para los clérigos de usar armas de filo cortante se ha mantenido en nuestro juego siempre buscando mantener el espíritu del sistema de reglas original que ha inspirado *Crónicas de la Marca del Este*. No obstante, como regla opcional, podría permitirse que los clérigos emplearan todo tipo de armas sin ningún problema.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 18001,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": 4,
+            "conjurosN1": 3,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 2,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [],
+            "id": 709,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [
+        {
+            "id": 1431,
+            "nombre": "Luz permanente",
+            "cantidad": 1,
+            "efecto": "Crea un globo de luz permanente que ilumina un radio de 10 metros, solo apagable por medios mágicos.",
+            "descripcion": "<p>Este conjuro crea un globo de luz que ilumina un área de 10 metros de radio. La luz que emite el orbe es más brillante que la de una antorcha, pero de menor intensidad que la luz diurna natural. El globo iluminará de forma ininterrumpida, a menos que se extinga por medios mágicos (por ejemplo, con un conjuro de disipar magia).</p>",
+            "alcance": "20 metros",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1195,
+            "nombre": "Aliado mayor de los planos",
+            "cantidad": 1,
+            "efecto": "Invoca ayuda divina de hasta 16 dados de golpe en criaturas extraplanares, que pueden pedir algo a cambio.",
+            "descripcion": "<p>Gracias a este conjuro, el lanzador podrá interpelar a su deidad para que esta le envíe ayuda en forma de elementales y criaturas extraplanares. El conjurador podrá disponer de hasta 16 dados de golpe de criaturas que acudirán en su ayuda. El lanzador podrá pedir una criatura determinada, pero la deidad puede escoger entre las disponibles a voluntad, no atendiendo al ruego específico de su servidor. Una vez ante el lanzador, este podrá requerir a la criatura o criaturas convocadas que lleven a cabo una determinada acción, incluso combatir, pero puede que según las circunstancias de la tarea requerida, la criatura o criaturas pidan algo a cambio.</p>",
+            "alcance": "15 metros",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "ver texto",
+            "resistenciaAConjuros": "ver texto"
+        },
+        {
+            "id": 1210,
+            "nombre": "Atar alma",
+            "cantidad": 1,
+            "efecto": "Extrae el alma de un muerto reciente y la encierra en una gema, impidiendo cualquier resurrección salvo que se destruya la gema.",
+            "descripcion": "<p>Este hechizo extrae el alma de una criatura recién muerta y la encierra en una gema (de al menos 5.000 mo de valor). La víctima debe haber fallecido no hace más de 1 asalto por nivel de lanzador. Una vez que el alma está contenida en la gema, no se puede devolver a la vida mediante clon, revivir a los muertos, resurrección, resurrección verdadera ni incluso mediante un milagro o uso de deseo. Solo destruir la gema puede liberar el alma.</p>",
+            "alcance": "toque",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1513,
+            "nombre": "Primeros auxilios",
+            "cantidad": 1,
+            "efecto": "Detiene hemorragias y evita la pérdida adicional de puntos de golpe, útil cuando un personaje cae por debajo de 0 PG.",
+            "descripcion": "<p>Este es el conjuro de curación más básico que se conoce. Cuando se usa permite restañar heridas abiertas cortando la hemorragia y evitando la pérdida de más puntos de vida y posibles infecciones (por ejemplo, cuando un aventurero cae por debajo de los 0 puntos de golpe).</p>",
+            "alcance": "toque",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1286,
+            "nombre": "Curar heridas leves/causar heridas leves",
+            "cantidad": 1,
+            "efecto": "Restaura 1d8 puntos de golpe con un toque; su reverso causa 1d8 de daño, reducible a la mitad con SAB.",
+            "descripcion": "<p>Este útil conjuro permitirá al lanzador sanar una herida leve. Si usamos el conjuro para curar una herida, la misma sanará 1d8 puntos de daño. Este sortilegio nunca subirá los puntos de golpe por encima del máximo actual del aventurero. En el caso particular de los ilusionistas, el blanco debe realizar una tirada de salvación de INT. Si tiene éxito, se dará cuenta de que todo es una ilusión y el conjuro fallará. En todos los casos, si es aplicado contra un muerto viviente, le provocará a la criatura 1d8 puntos de daño.</p><p>Este conjuro tiene un reverso, denominado causar heridas leves que provocará una herida de 1d8 puntos de daño en una criatura, siempre que el lanzador logre tocarla con una tirada de ataque sin armas. El blanco tendrá derecho a una tirada de salvación de SAB para reducir el daño a la mitad.</p>",
+            "alcance": "toque",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "ver texto",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1227,
+            "nombre": "Bendecir/maldecir",
+            "cantidad": 1,
+            "efecto": "Da +1 a ataque, daño y salvaciones contra miedo a un grupo; su reverso impone -1 a los mismos.",
+            "descripcion": "<p>El receptor del conjuro, y todos los compañeros elegidos y dentro de un área de 15 metros de diámetro, ganan un bonus de +1 en las tiradas de ataque y daño y un +1 a las tiradas de salvación contra miedo (CAR) mientras el conjuro esté activo. El reverso, maldecir, impone un penalizador de -1 a las tiradas de ataque y tiradas de salvación contra miedo (CAR).</p>",
+            "alcance": "15 metros",
+            "duracion": "1 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1577,
+            "nombre": "Soportar los elementos",
+            "cantidad": 1,
+            "efecto": "Otorga +2 a las tiradas de salvación contra un elemento elegido: frío, fuego, electricidad, ácido o sonido.",
+            "descripcion": "<p>El receptor de este conjuro queda protegido de los efectos de un elemento a elección del lanzador: frío/hielo, calor/fuego, electricidad/rayo, ácido y sonido/aire, ya sean de naturaleza convencional o mágica. El conjuro otorga un bonificador de +2 a las tiradas de salvación contra efectos del elemento seleccionado.</p>",
+            "alcance": "toque",
+            "duracion": "1 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1206,
+            "nombre": "Arma espiritual",
+            "cantidad": 1,
+            "efecto": "Convoca un arma de energía divina que ataca telepáticamente, causando 1d8 de daño con un ataque exitoso.",
+            "descripcion": "<p>El lanzador convoca un arma compuesta de energía divina que puede mover telepáticamente para golpear a sus contrincantes, provocando 1d8 puntos de daño. El conjurador deberá tener éxito en una tirada de ataque para causar daño, como si de un ataque cuerpo a cuerpo normal se tratara. El arma espiritual es considerada como un arma mágica.</p>",
+            "alcance": "15 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1418,
+            "nombre": "Lentificar veneno",
+            "cantidad": 1,
+            "efecto": "Ralentiza el avance de un veneno en el organismo, sin restaurar los puntos de vida ya perdidos.",
+            "descripcion": "<p>Este conjuro es capaz de ralentizar los efectos de un veneno en el organismo de la criatura afectada durante la duración del mismo (evitando el empeoramiento del blanco). Aún con todo, el hechizo no restaura puntos de vida perdidos por efecto de la toxina. Si por alguna razón el blanco desea resistirse a los efectos del conjuro, tiene derecho a una tirada de salvación de CON.</p>",
+            "alcance": "toque",
+            "duracion": "1 hora/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CON niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1527,
+            "nombre": "Quitar ceguera o sordera/causar ceguera o sordera",
+            "cantidad": 1,
+            "efecto": "Cura la ceguera o sordera de una criatura; su reverso las causa (salvación de CON), con fuertes penalizadores a ataque, CA y movimiento.",
+            "descripcion": "<p>Este hechizo cura la ceguera o la sordera de una criatura, ya sean de origen normal o mágico. El hechizo no restaurará los oídos ni los ojos que se hayan perdido, pero los cura si están dañados.</p><p>El reverso de este hechizo hace que la criatura tocada (ataque sin armas) quede cegada o ensordecida, a elección del conjurador. Además de los efectos obvios, una criatura cegada sufre -10 a las tiradas de ataque, un -2 a su CA a la que tampoco podrá sumar su bonificador de DES, ve reducido a la mitad su rango de movimiento y sufre un -4 a las tiradas de FUE, DES e iniciativa. La víctima tiene derecho a una tirada de salvación de CON para evitar los efectos de este hechizo.</p>",
+            "alcance": "toque",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "ver texto",
+            "resistenciaAConjuros": "sí"
+        }
+    ],
+    "equipo": [
+        {
+            "id": 518,
+            "nombre": "Bastón",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 4,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 4,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 561,
+            "nombre": "Cota de bandas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 250,
+            "peso": 20,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 6,
+            "ataque": null,
+            "ve": 4,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 571,
+            "nombre": "Escudo pequeño - madera",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 3,
+            "peso": 1.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 1,
+            "ataque": null,
+            "ve": 2,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 522,
+            "nombre": "Daga",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 3,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": 6,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 617,
+            "nombre": "Símbolo sagrado, plata",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 25,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 756,
+            "nombre": "Esmeralda",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 4000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 751,
+            "nombre": "Ónice",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 100,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Clérigo aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Clérigo",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": false,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": true,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            }
+        },
+        "pg": 38,
+        "dg": 8,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "138",
+                "texto": "Conjuros divinos"
+            },
+            {
+                "codigo": "1",
+                "texto": "Expulsar muertos vivientes"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            }
+        ],
+        "ba_propio": 2,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 1,
+            "otros": 0,
+            "armadura": 6,
+            "total": 18,
+            "sorprendido": 16
+        },
+        "conjuros": {
+            "N0": {
+                "nivel": 4,
+                "adicionales": 0
+            },
+            "N1": {
+                "nivel": 3,
+                "adicionales": 1
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Bastón",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 4,
+                "ataqueBaPropio": 2,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d8+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Daga",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 0,
+                "ataqueBaPropio": 2,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "ataqueNoPermitida": -4,
+                "dano": "1d4+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "danoClase": 0
+            }
+        ],
+        "lc": {
+            "ligera": 16,
+            "media": 48
+        },
+        "habilidades": null,
+        "habilidades_extendidas": null,
+        "maestrias": null,
+        "ts": null,
+        "otras_habilidades": []
+    }
+}

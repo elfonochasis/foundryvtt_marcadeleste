@@ -247,6 +247,7 @@ def clases(g, S):
     # Místico (monje)
     xp = [0, 2000, 4000, 8000, 17500, 35000, 70000, 140000, 280000, 400000, 550000, 700000, 850000, 1000000, 1150000, 1300000]
     pr = prog("Guerrero", xp, maxl=16)
+    for r in pr: r["ac"] = max(1, 10 - r["level"]) if r["level"] <= 16 else 0   # CA 9 (nivel 1), 5 (nivel 5), 1 (nivel 9); se mantiene en 1
     put("Místico (monje)", 6, "fue", req(des=13, sab=13),
         "<p><b>Requisitos:</b> DES 13, SAB 13. <b>Dado de golpe:</b> 1d6. <b>Nivel máximo:</b> 16. Monje legal; ataca como el guerrero, no usa armadura, escudos ni objetos mágicos defensivos. Sus CA, movimiento, ataques y daño dependen del nivel: nivel 1: CA 9, mov 36, 1 ataque 1d4; nivel 5: CA 5, 2 ataques 1d8; nivel 9: CA 1, 3 ataques 2d8.</p>"
         "<p><b>Habilidades de ladrón:</b> detectar trampas, moverse en silencio, escalar y esconderse en las sombras como un ladrón de su nivel. <b>Alerta:</b> solo es sorprendido con 1 en 1d6. <b>Sanación:</b> cura 1 PG por nivel una vez al día. <b>Barrera mental:</b> inmune a sueño, adivinación, detección de alineamiento, encantamientos, retener y ralentizar. <b>Resistencia:</b> mitad de daño de conjuros y aliento si falla la salvación, ninguno si la supera. <b>Parpadeo:</b> invisible 1 asalto por nivel. <b>Don de lenguas.</b> <b>Toque místico:</b> una vez al día, sin salvación (hechizar persona o monstruo, inmovilizar persona, palabra poderosa, matar o sanar).</p>"

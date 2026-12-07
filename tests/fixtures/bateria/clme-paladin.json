@@ -1,0 +1,621 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Paladín aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": true,
+        "sab": false,
+        "car": true
+    },
+    "pg": [
+        6,
+        10,
+        6,
+        5,
+        6
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 10,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "211",
+                "texto": "Aura divina",
+                "descripcion": null
+            },
+            {
+                "codigo": "212",
+                "texto": "Detectar el mal",
+                "descripcion": null
+            },
+            {
+                "codigo": "213",
+                "texto": "Resistencia divina",
+                "descripcion": null
+            },
+            {
+                "codigo": "214",
+                "texto": "Sanar con las manos",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "paladin",
+        "juego": "clme",
+        "armasPermitidasModo": "todas",
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "car"
+        ],
+        "id": 51,
+        "nombre": "Paladín",
+        "descripcion": "<p><strong>Característica principal:</strong> carisma (CAR)<br /><strong>Dado de golpe:</strong> d10<br /><strong>Alineamiento:</strong> legal bueno<br /><strong>Armas:</strong> cualquiera<br /><strong>Armaduras:</strong> cualquiera</p><p>Los paladines son guerreros imbuidos de una fe capaz de mover montañas. Servidores de su dios, consagran todas sus energías a velar y salvaguardar los principios rectores de su deidad y la iglesia que la sustenta. Sujetos a un estricto código moral y ético, los paladines se definen por sus acciones, y sus acciones las dicta su código. Ante todo veneran la virtud, el coraje, la nobleza y el compromiso para contra el mal en todas sus formas. El código de un paladín les exige respeto a la autoridad legítima, actuar con honor, ayudar a los necesitados y castigar a los que dañan o amenazan a los inocentes.</p><p>Los paladines no pueden cometer actos impuros, malvados o cuestionables moralmente pues perderían el favor de su dios y su condición de paladines. Si así ocurre, no podrán subir de nivel ni emplear sus habilidades de clase, incluyendo el uso de su montura, salvo que consigan el perdón de su deidad patrona. Es el Narrador quien establece en cada caso los requisitos para lograr dicho perdón.</p><p>Los paladines son guerreros bien adiestrados que no sufren de restricciones a la hora de elegir armas o armaduras.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 24001,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 4,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "217",
+                    "texto": "Curar enfermedad (1/semana)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "1",
+                    "texto": "Expulsar muertos vivientes",
+                    "descripcion": "Expulsar muertos vivientes"
+                },
+                {
+                    "codigo": "221",
+                    "texto": "Montura divina",
+                    "descripcion": null
+                }
+            ],
+            "id": 849,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 533,
+            "nombre": "Hacha de batalla",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 7,
+            "peso": 2,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 562,
+            "nombre": "Armadura de placas y mallas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 600,
+            "peso": 22,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": 4,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 574,
+            "nombre": "Escudo medio - metal",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 15,
+            "peso": 5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 1,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 523,
+            "nombre": "Daga de plata",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 30,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": 6,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 599,
+            "nombre": "Herramientas de ladrón",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 30,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 650,
+            "nombre": "Hospedaje, posada buena",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 2,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 613,
+            "nombre": "Ración de comida (1 día)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.5,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 621,
+            "nombre": "Vial (30 mililitros, vacío)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.1,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 608,
+            "nombre": "Petate",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.1,
+            "peso": 2.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Paladín aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Paladín",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": false,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": false,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            }
+        },
+        "pg": 38,
+        "dg": 10,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "211",
+                "texto": "Aura divina"
+            },
+            {
+                "codigo": "212",
+                "texto": "Detectar el mal"
+            },
+            {
+                "codigo": "213",
+                "texto": "Resistencia divina"
+            },
+            {
+                "codigo": "214",
+                "texto": "Sanar con las manos"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            },
+            {
+                "codigo": "217",
+                "texto": "Curar enfermedad (1/semana)"
+            },
+            {
+                "codigo": "1",
+                "texto": "Expulsar muertos vivientes"
+            },
+            {
+                "codigo": "221",
+                "texto": "Montura divina"
+            }
+        ],
+        "ba_propio": 4,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 1,
+            "otros": 0,
+            "armadura": 7,
+            "total": 19,
+            "sorprendido": 17
+        },
+        "armas": [
+            {
+                "nombre": "Hacha de batalla",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 6,
+                "ataqueBaPropio": 4,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d8+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Daga de plata",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 6,
+                "ataqueBaPropio": 4,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d4+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "lc": {
+            "ligera": 16,
+            "media": 48
+        },
+        "conjuros": null,
+        "habilidades": null,
+        "habilidades_extendidas": null,
+        "maestrias": null,
+        "ts": null,
+        "otras_habilidades": []
+    }
+}

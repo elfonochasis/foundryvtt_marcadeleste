@@ -1,0 +1,661 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Inventor aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        2,
+        2,
+        4,
+        2,
+        1
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 4,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "76",
+                "texto": "Reparar",
+                "descripcion": "Inventor: puede realizar cualquier tipo de reparación sobre armas, armaduras, invenciones y otro equipo en general, con tiempo y herramientas adecuadas y superando una tirada de Inteligencia. Reparar una invención cuesta 1d6 asaltos por nivel de la invención."
+            },
+            {
+                "codigo": "77",
+                "texto": "Identificar y Manejar Maquinaria e Invenciones",
+                "descripcion": "Inventor: mediante una tirada de Inteligencia, puede desentrañar y modificar el modo de funcionamiento de cualquier tipo de maquinaria o artilugio (por ejemplo, desactivar o modificar una trampa ya descubierta, poner en marcha un artilugio mecánico, etc.)."
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "14",
+                "texto": "El Altar Impío",
+                "descripcion": null
+            }
+        ],
+        "slug": "inventor",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 27,
+        "nombre": "Inventor",
+        "descripcion": "<p><strong>Característica principal:</strong> Inteligencia (INT)<br /><strong>Dado de golpe:</strong> 1d4<br /><strong>Nivel máximo:</strong> ninguno<br /><strong>Movimiento:</strong> como un humano<br /><strong>Arquetipo de ataque:</strong> Regular<br /><strong>Requisitos:</strong> INT 12 y CAR 10</p><p>Los inventores son una clase de personajes especializados en el empleo de su ingenio e inventiva para crear, desarrollar y utilizar invenciones que les permiten realizar proezas de otro modo imposibles salvo para la magia.</p><p>Desde la creación y manejo de complejos artilugios mecánicos a precisos adminículos que potencian sus habilidades, pasando por poderosos artefactos, los inventores disponen de un completo arsenal de recursos para utilizar durante el juego.</p><p>Con el paso de los años, los inventores acaban acumulando una gran cantidad de adminículos y artilugios, que suelen integrar en sus ropajes y armas, lo que les hace adquirir una apariencia inconfundible y un tanto estrafalaria. Esto hace que muchos les tachen de excéntricos, con una vocación y dedicación que raya en lo obsesivo en sus invenciones, y con una fe ciega en las capacidades de la técnica (que no tanto de la ciencia).</p><p>Los inventores no pueden llevar armadura de ningún tipo salvo su mandil de trabajo, que les protege como una armadura de cuero.</p><p>Tan solo pueden utilizar armas que puedan ser consideradas herramientas, como martillos o picos, confiando más en sus invenciones que en sus habilidades de combate.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 18000,
+            "dg": null,
+            "tsVenenos": 12,
+            "tsVaritas": 11,
+            "tsParalisis": 12,
+            "tsAliento": 14,
+            "tsConjuros": 13,
+            "conjurosN0": null,
+            "conjurosN1": 2,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": 1,
+            "conjurosN5": 1,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 2,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [],
+            "id": 389,
+            "habilidades": [],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 1131,
+            "nombre": "Auscultador",
+            "cantidad": 1,
+            "efecto": "Permite escuchar y grabar lo que sucede al otro lado de una puerta o pared.",
+            "descripcion": "<p><strong>Rama:</strong> Adminículo.</p><p>El inventor puede aplicar este adminículo a una puerta o pared, de manera que pueda escuchar nítidamente qué sucede tras ella. También podrá almacenar el sonido y posteriormente reproducirlo.</p><p><strong>Modo de fallo simple:</strong> Escuchas voces de ultratumba, pero no disciernes si son reales o no.</p>",
+            "alcance": "Corto alcance",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1133,
+            "nombre": "Flechas de Fuego de Dragón",
+            "cantidad": 1,
+            "efecto": "Dispara flechas propulsadas que causan 2d4+2 de daño con gran estruendo.",
+            "descripcion": "<p><strong>Rama:</strong> Artificio.</p><p>El inventor dispone de un tipo especial de flechas que cuentan con un poderoso propulsor químico capaz de hacerlas volar directamente hacia su objetivo, con un fuerte estruendo y a una velocidad tal, que causan 2d4+2 puntos de daño a su objetivo.</p><p><strong>Modo de fallo simple:</strong> El lanzador se atasca y la flecha explota en su interior. Recibes 1d4 puntos de daño si no superas una tirada de salvación contra varitas mágicas. La invención requiere una reparación antes de poder volver a utilizarse.</p>",
+            "alcance": "Corto/Medio/Largo 15/30/50 m (aplicar el correspondiente penalizador/bonificador por alcance a la tirada de Inteligencia)",
+            "duracion": "Instantáneo",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1137,
+            "nombre": "Lanzafuegos",
+            "cantidad": 1,
+            "efecto": "Ilumina como antorcha o lanza llamas que causan 2d6 de daño en área.",
+            "descripcion": "<p><strong>Rama:</strong> Artificio.</p><p>Este polivalente artificio genera una llama de intensidad variable, alimentada desde un pequeño depósito que lleva a sus espaldas. A su intensidad más baja, esta llama permite iluminar una estancia como una antorcha o un candil con una autonomía de una hora. A su potencia nominal, este artificio permite lanzar ráfagas de llamas, que pueden ser empleadas como arma ofensiva causando 2d6 de daño de fuego a todo un arco de 3 m de radio enfrente del inventor.</p><p><strong>Modo de fallo simple:</strong> Se produce una deflagración, que causa al inventor 1d6 puntos de daño por fuego (que se pueden reducir a la mitad superando una tirada de salvación contra armas de aliento).</p>",
+            "alcance": "3 m de radio (efecto de área)",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1136,
+            "nombre": "Lanzagarfios Trepador",
+            "cantidad": 1,
+            "efecto": "Dispara un garfio que engancha y sube al inventor por una cuerda de 20 metros.",
+            "descripcion": "<p><strong>Rama:</strong> Artilugio.</p><p>Un pequeño tubo provisto de una carga de pólvora, que impulsa un garfio unido a una cuerda de 20 m de longitud. En caso de éxito, el garfio queda anclado y un resorte recoge la cuerda elevando al inventor hacia el anclaje. Tras su uso, el inventor necesita, al menos, 1d6 asaltos para volver a recomponer la invención para un nuevo uso.</p><p><strong>Modo de fallo simple:</strong> El garfio se suelta de su anclaje nada más comenzar el ascenso, ocasionando la caída del inventor desde 3 m de altura. En caso de superar una tirada de salvación contra muerte se puede evitar el daño ocasionado por la caída.</p>",
+            "alcance": "Largo alcance",
+            "duracion": "NA",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1139,
+            "nombre": "Monóculo de Visión Verdadera",
+            "cantidad": 1,
+            "efecto": "Permite encontrar trampas, puertas secretas o mecanismos ocultos tras una búsqueda minuciosa.",
+            "descripcion": "<p><strong>Rama:</strong> Adminículo.</p><p>Todo un sistema de lupas, focos y sensores, que permiten al inventor la detección de las minúsculas imperfecciones y marcas que delatan la presencia de puertas secretas, trampas o mecanismos ocultos. A efectos del juego, esta habilidad permite encontrar cualquier trampa, puerta secreta o mecanismo oculto siempre que la tirada de Inteligencia sea superada con éxito y el inventor tenga acceso físico a la zona a inspeccionar. El inventor debe emplear, al menos, 1d6 asaltos en su búsqueda minuciosa.</p><p><strong>Modo de fallo simple:</strong> Si hay una puerta secreta no se detecta, y si hay una trampa, se activará. Si no las hay, se descubren indicios de ellas (¡que realmente no existen!).</p>",
+            "alcance": "Corto alcance",
+            "duracion": "Instantáneo",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1144,
+            "nombre": "Cancelador Sónico",
+            "cantidad": 1,
+            "efecto": "Crea una burbuja de silencio donde nadie puede hablar ni lanzar conjuros mientras se mantenga.",
+            "descripcion": "<p><strong>Rama:</strong> Artilugio.</p><p>Permite emitir haces de sonido concentrado de una frecuencia complementaria a la dominante ambiental, de manera que se genera una burbuja de total silencio alrededor del emisor. En ella, ninguna criatura podrá comunicarse con éxito y tampoco podrán lanzarse conjuros. El efecto se mantendrá mientras el inventor manipule el Cancelador Sónico sin realizar ninguna otra acción.</p><p><strong>Modo de fallo simple:</strong> Las frecuencias no coinciden. En lugar del efecto buscado, se crea una burbuja de amplificación sónica que ensordece a todos los que se encuentran en su interior si no superan una tirada de salvación contra conjuros.</p>",
+            "alcance": "9 m de radio",
+            "duracion": "Permanente, hasta su desconexión",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1147,
+            "nombre": "Herramientas de Precisión",
+            "cantidad": 1,
+            "efecto": "Da +3 a las tiradas de Destreza durante 1d4 asaltos con herramientas de precisión.",
+            "descripcion": "<p><strong>Rama:</strong> Adminículo.</p><p>Se trata de un conjunto de herramientas para trabajos delicados que permiten realizar obras con una precisión que, de otro modo, resultaría imposible. Otorgan un modificador temporal, durante 1d4 asaltos, de +3 a todas las tiradas de Destreza.</p><p><strong>Modo de fallo simple:</strong> Tus herramientas se descalibran. Durante 1d4 sufres un penalizador de -3 a todas las tiradas que involucren al Destreza. Se necesita una reparación antes de poder volver a emplear esta invención.</p>",
+            "alcance": "NA",
+            "duracion": "1d4 asaltos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 212,
+            "nombre": "Corcesca",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 8,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 55,
+            "nombre": "Botella de vino de cristal",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 2,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 61,
+            "nombre": "Escarpia",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 1,
+            "peso": 2,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 413,
+            "nombre": "Baterías",
+            "cantidad": 1,
+            "descripcion": "<p>Cilindros de metal del tamaño de un dedo índice que permiten alimentar los distintos aparatos de la nave, para alguien que sepa lo que son.</p>",
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 100,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 120,
+            "nombre": "Rubí",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 119,
+            "nombre": "Zafiro",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 5000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 128,
+            "nombre": "Manto de seda y platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 5000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Inventor aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Inventor",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 12
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 11
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 12
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 13
+            }
+        },
+        "pg": 16,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "76",
+                "texto": "Reparar"
+            },
+            {
+                "codigo": "77",
+                "texto": "Identificar y Manejar Maquinaria e Invenciones"
+            }
+        ],
+        "ba_propio": 2,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 9,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": 0,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 8,
+            "sorprendido": 9
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            },
+            "N4": {
+                "nivel": 1,
+                "adicionales": 0
+            },
+            "N5": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Corcesca",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

@@ -1,0 +1,616 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Bardo de Xorandor aleatorio #8437",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 11,
+        "int": 16,
+        "sab": 10,
+        "car": 17
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        2,
+        5,
+        6,
+        6,
+        4
+    ],
+    "idiomas": [
+        "Infracomún",
+        "Devar",
+        "Lenguaje de signos"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": 12,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": 12,
+        "reqSab": null,
+        "reqCar": 15,
+        "dg": 6,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos",
+                "descripcion": null
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor",
+                "descripcion": "Elfo oscuro: puede lanzar Oscuridad y Fuego feérico una vez al día cada uno, sin que cuenten como conjuros memorizados ni se vean afectados por el intelecto o la armadura que porte."
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos",
+                "descripcion": "Elfo oscuro: lenguaje de signos silencioso trazado con el calor de las manos, interpretable en total oscuridad por otro elfo oscuro."
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar",
+                "descripcion": "Elfo oscuro: domina el Infracomún (lengua base de la Subterráneo) y el Devar (lengua propia de los elfos oscuros)."
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "15",
+                "texto": "La ciudad de Xorandor",
+                "descripcion": null
+            }
+        ],
+        "slug": "bardo-de-xorandor",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 30,
+        "nombre": "Bardo de Xorandor",
+        "descripcion": "<p>Versión jugable en Xorandor (Reino Subterráneo) de Bardo, para personajes elfos oscuros — Apéndice A de \"La ciudad de Xorandor\" (sustituye el proceso de creación de elfos oscuros de Caja Verde). Mismas estadísticas de clase base (PX, TS, BA, dado de golpe) más las características raciales de elfo oscuro: infravisión mejorada (30 m), resistencia mágica por nivel, inmunidad a los venenos naturales, conjuros raciales (Oscuridad y Fuego feérico una vez al día cada uno), lenguaje de signos e idiomas Infracomún y Devar.</p><p><strong>Nota de clase:</strong> Sin cambios mecánicos respecto a la clase base.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20000,
+            "dg": null,
+            "tsVenenos": 12,
+            "tsVaritas": 13,
+            "tsParalisis": 11,
+            "tsAliento": 14,
+            "tsConjuros": 12,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [],
+            "id": 439,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "111",
+                        "texto": "Resistencia a la magia",
+                        "descripcion": null
+                    },
+                    "value": 27,
+                    "id": 1021
+                },
+                {
+                    "habilidad": {
+                        "codigo": "109",
+                        "texto": "Encantar persona / monstruo",
+                        "descripcion": null
+                    },
+                    "value": 40,
+                    "id": 1022
+                },
+                {
+                    "habilidad": {
+                        "codigo": "110",
+                        "texto": "Conocimiento de bardo",
+                        "descripcion": null
+                    },
+                    "value": 40,
+                    "id": 1023
+                },
+                {
+                    "habilidad": {
+                        "codigo": "108",
+                        "texto": "Usar pergaminos",
+                        "descripcion": "Usar pergaminos"
+                    },
+                    "value": 35,
+                    "id": 1024
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 16,
+            "nombre": "Virotes (20)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 5,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 41,
+            "nombre": "Armadura de cuero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 20,
+            "peso": 8,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 115,
+            "nombre": "Perla blanca",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 135,
+            "nombre": "Brazalete de platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 2000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 427,
+            "nombre": "Soldador Por Resistencia",
+            "cantidad": 1,
+            "descripcion": "<p>Herramienta del taller: hace 1d10+4 puntos de daño y quemaduras, puede deslumbrar. Necesita una batería nueva tras usarse durante 10 minutos seguidos o al segundo combate.</p>",
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 2000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 129,
+            "nombre": "Ajedrez de oro y platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 49,
+            "nombre": "Ajo (3 cabezas)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 5,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Bardo de Xorandor aleatorio #8437",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Bardo de Xorandor",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 16,
+                "modificador": 2,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 10,
+                "modificador": 0,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 17,
+                "modificador": 2,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 0,
+                "puntuacion": 12
+            },
+            "tsvaritas": {
+                "modificador": 0,
+                "puntuacion": 13
+            },
+            "tsparalisis": {
+                "modificador": 0,
+                "puntuacion": 11
+            },
+            "tsaliento": {
+                "modificador": 0,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 0,
+                "puntuacion": 12
+            }
+        },
+        "pg": 23,
+        "dg": 6,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m"
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos"
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor"
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos"
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 35,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 27,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 7,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -2,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 6,
+            "sorprendido": 7
+        },
+        "armas": [
+            {
+                "nombre": "Soldador Por Resistencia",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": null,
+                "maestria": null,
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

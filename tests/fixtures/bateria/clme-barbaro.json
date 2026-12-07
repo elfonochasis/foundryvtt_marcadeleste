@@ -1,0 +1,608 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Bárbaro aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": true,
+        "int": false,
+        "sab": true,
+        "car": false
+    },
+    "pg": [
+        6,
+        12,
+        10,
+        1,
+        8
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 12,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "33",
+                "texto": "Alerta",
+                "descripcion": null
+            },
+            {
+                "codigo": "95",
+                "texto": "Instintos primitivos",
+                "descripcion": null
+            },
+            {
+                "codigo": "96",
+                "texto": "Rastreador nato",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "barbaro",
+        "juego": "clme",
+        "armasPermitidasModo": "todas_salvo",
+        "armasPermitidas": [
+            "ballesta-ligera",
+            "ballesta-de-mano",
+            "ballesta-pesada",
+            "ballesta-de-repeticion"
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "con"
+        ],
+        "id": 41,
+        "nombre": "Bárbaro",
+        "descripcion": "<p><strong>Característica principal:</strong> constitución (CON)<br /><strong>Dado de golpe:</strong> d12<br /><strong>Alineamiento:</strong> cualquiera<br /><strong>Armas:</strong> cualquiera salvo las ballestas<br /><strong>Armaduras:</strong> cualquiera</p><p>Los bárbaros son poderosos guerreros, de voluntad indómita, tenaces y arrojados en el combate. Generalmente, provienen de zonas poco civilizadas, donde los humanos se congregan en pequeños grupos tribales dominados por grandes caudillos militares. Muchos de estos individuos tienen un carácter taciturno, violento e irascible, fruto del entorno salvaje donde se han criado. Generalmente, son nómadas, personas inquietas que gustan de la naturaleza y disfrutan al aire libre.</p><p>Los bárbaros son competentes con todas las armas del juego salvo las ballestas, pero prefieren las espadas y las hachas. Se desenvuelven bien con todas las armaduras y escudos, aunque las armaduras ligeras como cotas de cuero tachonado o corazas pectorales ligeras, son sus favoritas. No gustan de llevar armaduras completas, ya que pueden mermar y restringir el uso de sus habilidades.</p><p>Es también notable que los bárbaros odian la magia y a los hechiceros. Respetan y temen las artes arcanas, pues son individuos supersticiosos anclados en sus costumbres y folclore tradicionales.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20001,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 4,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "100",
+                    "texto": "Furia desatada (2 oponentes)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "104",
+                    "texto": "Intimidar (2 criaturas)",
+                    "descripcion": null
+                }
+            ],
+            "id": 649,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 513,
+            "nombre": "Arco largo compuesto",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 50,
+            "peso": 1.5,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": 35,
+            "ca": null,
+            "ataque": null,
+            "ve": 4,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 562,
+            "nombre": "Armadura de placas y mallas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 600,
+            "peso": 22,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": 4,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 574,
+            "nombre": "Escudo medio - metal",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 15,
+            "peso": 5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 1,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 524,
+            "nombre": "Dardo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 0.5,
+            "peso": 0.25,
+            "dano": "1d3",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": 6,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 599,
+            "nombre": "Herramientas de ladrón",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 30,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 650,
+            "nombre": "Hospedaje, posada buena",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 2,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 613,
+            "nombre": "Ración de comida (1 día)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.5,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 621,
+            "nombre": "Vial (30 mililitros, vacío)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.1,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 608,
+            "nombre": "Petate",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.1,
+            "peso": 2.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Bárbaro aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Bárbaro",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": true,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": true,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            }
+        },
+        "pg": 42,
+        "dg": 12,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "33",
+                "texto": "Alerta"
+            },
+            {
+                "codigo": "95",
+                "texto": "Instintos primitivos"
+            },
+            {
+                "codigo": "96",
+                "texto": "Rastreador nato"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            },
+            {
+                "codigo": "100",
+                "texto": "Furia desatada (2 oponentes)"
+            },
+            {
+                "codigo": "104",
+                "texto": "Intimidar (2 criaturas)"
+            }
+        ],
+        "ba_propio": 4,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 1,
+            "otros": 0,
+            "armadura": 7,
+            "total": 19,
+            "sorprendido": 17
+        },
+        "armas": [
+            {
+                "nombre": "Arco largo compuesto",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 5,
+                "ataqueBaPropio": 4,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d8",
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Dardo",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 5,
+                "ataqueBaPropio": 4,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d3",
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            }
+        ],
+        "lc": {
+            "ligera": 19,
+            "media": 57
+        },
+        "conjuros": null,
+        "habilidades": null,
+        "habilidades_extendidas": null,
+        "maestrias": null,
+        "ts": null,
+        "otras_habilidades": []
+    }
+}

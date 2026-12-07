@@ -1,0 +1,637 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Paladín de Xorandor aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        6,
+        6,
+        8,
+        6,
+        5
+    ],
+    "idiomas": [
+        "Infracomún",
+        "Devar",
+        "Lenguaje de signos"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": 12,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 12,
+        "reqCar": 12,
+        "dg": 8,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "13",
+                "texto": "Imposición de manos (2 pg/nivel)",
+                "descripcion": "Imposición de manos (2 pg/nivel)"
+            },
+            {
+                "codigo": "14",
+                "texto": "Sanar enfermedad (1 al día / 5 niveles)",
+                "descripcion": "Sanar enfermedad (1 al día / 5 niveles)"
+            },
+            {
+                "codigo": "15",
+                "texto": "Inmune a las enfermedades",
+                "descripcion": "Inmune a las enfermedades"
+            },
+            {
+                "codigo": "16",
+                "texto": "Detectar el mal 20 m",
+                "descripcion": "Detectar el mal 20 m"
+            },
+            {
+                "codigo": "17",
+                "texto": "Aura de protección contra el mal (3 m)",
+                "descripcion": "Aura de protección contra el mal (3 m)"
+            },
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos",
+                "descripcion": null
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor",
+                "descripcion": "Elfo oscuro: puede lanzar Oscuridad y Fuego feérico una vez al día cada uno, sin que cuenten como conjuros memorizados ni se vean afectados por el intelecto o la armadura que porte."
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos",
+                "descripcion": "Elfo oscuro: lenguaje de signos silencioso trazado con el calor de las manos, interpretable en total oscuridad por otro elfo oscuro."
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar",
+                "descripcion": "Elfo oscuro: domina el Infracomún (lengua base de la Subterráneo) y el Devar (lengua propia de los elfos oscuros)."
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": 2,
+        "tsVaritas": 2,
+        "tsParalisis": 2,
+        "tsAliento": 2,
+        "tsConjuros": 2,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "<p>Bueno</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "15",
+                "texto": "La ciudad de Xorandor",
+                "descripcion": null
+            }
+        ],
+        "slug": "paladin-de-xorandor",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 38,
+        "nombre": "Paladín de Xorandor",
+        "descripcion": "<p>Versión jugable en Xorandor (Reino Subterráneo) de Paladín, para personajes elfos oscuros — Apéndice A de \"La ciudad de Xorandor\" (sustituye el proceso de creación de elfos oscuros de Caja Verde). Mismas estadísticas de clase base (PX, TS, BA, dado de golpe) más las características raciales de elfo oscuro: infravisión mejorada (30 m), resistencia mágica por nivel, inmunidad a los venenos naturales, conjuros raciales (Oscuridad y Fuego feérico una vez al día cada uno), lenguaje de signos e idiomas Infracomún y Devar.</p><p><strong>Nota de clase:</strong> La presencia de un paladín en Xorandor supone, por sí misma, un fuerte impacto social al tratarse de una fuerza del bien preclara en una sociedad de elfos oscuros.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20000,
+            "dg": null,
+            "tsVenenos": 10,
+            "tsVaritas": 11,
+            "tsParalisis": 12,
+            "tsAliento": 13,
+            "tsConjuros": 14,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "1",
+                    "texto": "Expulsar muertos vivientes",
+                    "descripcion": "Expulsar muertos vivientes"
+                }
+            ],
+            "id": 589,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "111",
+                        "texto": "Resistencia a la magia",
+                        "descripcion": null
+                    },
+                    "value": 27,
+                    "id": 1526
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 22,
+                "ataqueCAm5": 21,
+                "ataqueCAm4": 20,
+                "ataqueCAm3": 19,
+                "ataqueCAm2": 18,
+                "ataqueCAm1": 17,
+                "ataqueCA0": 16,
+                "ataqueCA1": 15,
+                "ataqueCA2": 14,
+                "ataqueCA3": 13,
+                "ataqueCA4": 12,
+                "ataqueCA5": 11,
+                "ataqueCA6": 10,
+                "ataqueCA7": 9,
+                "ataqueCA8": 8,
+                "ataqueCA9": 7,
+                "id": 161
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 226,
+            "nombre": "Martillo de Kondor",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 10,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 47,
+            "nombre": "Cuero tachonado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 30,
+            "peso": 10,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 6,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 67,
+            "nombre": "Grilletes",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 15,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 10,
+            "nombre": "Escudo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 10,
+            "peso": 5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 460,
+            "nombre": "Ungüento Embalsamador de Anubis",
+            "cantidad": 1,
+            "descripcion": "<p>Esta pomada imbuida de propiedades mágicas es utilizada desde tiempos ancestrales por los sumos sacerdotes de Neferu, siempre presentes en los rituales de embalsamamiento. Cuando se aplica el ungüento en una criatura recién fallecida, esta sustancia evita que el sujeto pueda ser convertida en un muerto viviente, resucitada a la no-vida, revivida como zombi o esqueleto por un nigromante o vuelta la \"vida\" en forma de momia.</p>",
+            "tipo": {
+                "codigo": "12",
+                "texto": "Pociones"
+            },
+            "coste": 0,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 40,
+            "nombre": "Tridente",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 4,
+            "peso": 2,
+            "dano": "1d6",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Paladín de Xorandor aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Paladín de Xorandor",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 3,
+                "puntuacion": 10
+            },
+            "tsvaritas": {
+                "modificador": 3,
+                "puntuacion": 11
+            },
+            "tsparalisis": {
+                "modificador": 3,
+                "puntuacion": 12
+            },
+            "tsaliento": {
+                "modificador": 3,
+                "puntuacion": 13
+            },
+            "tsconjuros": {
+                "modificador": 3,
+                "puntuacion": 14
+            }
+        },
+        "pg": 36,
+        "dg": 8,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "13",
+                "texto": "Imposición de manos (2 pg/nivel)"
+            },
+            {
+                "codigo": "14",
+                "texto": "Sanar enfermedad (1 al día / 5 niveles)"
+            },
+            {
+                "codigo": "15",
+                "texto": "Inmune a las enfermedades"
+            },
+            {
+                "codigo": "16",
+                "texto": "Detectar el mal 20 m"
+            },
+            {
+                "codigo": "17",
+                "texto": "Aura de protección contra el mal (3 m)"
+            },
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m"
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos"
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor"
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos"
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar"
+            },
+            {
+                "codigo": "1",
+                "texto": "Expulsar muertos vivientes"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 27,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 6,
+            "escudo": -1,
+            "otros": 0,
+            "armadura": -3,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 4,
+            "sorprendido": 6
+        },
+        "armas": [
+            {
+                "nombre": "Martillo de Kondor",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Tridente",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d6+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

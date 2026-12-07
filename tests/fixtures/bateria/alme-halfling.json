@@ -1,0 +1,566 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Halfling aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        4,
+        6,
+        6,
+        4,
+        1
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 9,
+        "reqCon": 9,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 6,
+        "nivelMaximo": 8,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "9",
+                "texto": "+1 a todos los ataques a distancia",
+                "descripcion": "+1 a todos los ataques a distancia"
+            },
+            {
+                "codigo": "10",
+                "texto": "-2 a la CA contra criaturas más grandes que un humano",
+                "descripcion": "-2 a la CA contra criaturas más grandes que un humano"
+            },
+            {
+                "codigo": "11",
+                "texto": "+1 a la iniciativa",
+                "descripcion": "+1 a la iniciativa"
+            }
+        ],
+        "movBase": 20,
+        "movCombate": 7,
+        "movCarrera": 40,
+        "movCargado": 10,
+        "cargaMaxima": 30,
+        "iniciativa": 1,
+        "ataqueDistancia": 1,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "<p>Bueno</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "1",
+                "texto": "Caja roja original",
+                "descripcion": null
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": null
+            }
+        ],
+        "slug": "halfling",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 9,
+        "nombre": "Halfling",
+        "descripcion": "<p><strong>Requisitos:</strong> DES 9 y CON 9<br /><strong>Característica Principal:</strong> Fuerza y Destreza (FUE y DES)<br /><strong>Dado de golpe:</strong> 1d6<br /><strong>Nivel Máximo:</strong> 8</p>\n<p>Los halflings, también conocidos como medianos, son criaturas robustas de escaso tamaño (unos 30 kgs y 1 metro de altura aproximadamente), casi la mitad que un humano de complexión y altura normal. De hecho, se parecen mucho a los humanos en cuanto a físico se refiere. Los halflings son criaturas apacibles y hogareñas, pero observadoras y muy perceptivas, dotados de una inherente curiosidad y un coraje natural que les convierte en compañeros muy valiosos. Por lo general, los halflings son criaturas honestas, trabajadoras, abnegadas, de vida sencilla y apacible, aunque en situaciones de riesgo pueden demostrar un valor impropio de su tamaño. Un halfling normal puede llegar a vivir entre los 150 y 200 años, aunque se han registrado casos mucho más longevos.</p>\n<p>Existen tres razas principales de halflings: los sagaces, los recios y los grandotes. Los sagaces son los más numerosos, aunque el jugador puede elegir la raza que más le agrade. Como los enanos, los halflings no pueden usar armamento de grandes dimensiones, como armas de dos manos, pero no tienen problemas a la hora de blandir otro tipo de armas, prefiriendo las espadas cortas, dagas, hondas y hachas pequeñas arrojadizas. Las armas de tamaño mediano, como espadas largas, deben usarlas a dos manos. Pueden portar la armadura que les plazca, aunque se decantan generalmente por armaduras livianas, como cotas de cuero o cuero tachonado.</p>\n<p>Los halflings son inusualmente hábiles a la hora de camuflarse en la naturaleza o entre las sombras, siempre que superen una tirada de 1-4 en un 1d6, aunque deben procurar ser muy sigilosos. Su destreza y habilidad natural también los convierte en adversarios temibles con armas a distancia, ganando un +1 en cualquier tirada de ataque a distancia que realicen. Por último, debido a su tamaño, los halflings reciben un bonificador +2 a su armadura cuando son atacados por criaturas más grandes que un humano (por ejemplo, gigantes, trolls, ogros, etc). En todas las tiradas de iniciativa un halfling obtiene un +1 debido a su tamaño.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "roja_original",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 16000,
+            "dg": null,
+            "tsVenenos": 6,
+            "tsVaritas": 7,
+            "tsParalisis": 8,
+            "tsAliento": 10,
+            "tsConjuros": 10,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [],
+            "id": 94,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "8",
+                        "texto": "Ocultarse",
+                        "descripcion": "Ocultarse"
+                    },
+                    "value": 4,
+                    "id": 114
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 22,
+                "ataqueCAm5": 21,
+                "ataqueCAm4": 20,
+                "ataqueCAm3": 19,
+                "ataqueCAm2": 18,
+                "ataqueCAm1": 17,
+                "ataqueCA0": 16,
+                "ataqueCA1": 15,
+                "ataqueCA2": 14,
+                "ataqueCA3": 13,
+                "ataqueCA4": 12,
+                "ataqueCA5": 11,
+                "ataqueCA6": 10,
+                "ataqueCA7": 9,
+                "ataqueCA8": 8,
+                "ataqueCA9": 7,
+                "id": 161
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 226,
+            "nombre": "Martillo de Kondor",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 10,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 47,
+            "nombre": "Cuero tachonado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 30,
+            "peso": 10,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 6,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 67,
+            "nombre": "Grilletes",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 15,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 10,
+            "nombre": "Escudo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 10,
+            "peso": 5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 460,
+            "nombre": "Ungüento Embalsamador de Anubis",
+            "cantidad": 1,
+            "descripcion": "<p>Esta pomada imbuida de propiedades mágicas es utilizada desde tiempos ancestrales por los sumos sacerdotes de Neferu, siempre presentes en los rituales de embalsamamiento. Cuando se aplica el ungüento en una criatura recién fallecida, esta sustancia evita que el sujeto pueda ser convertida en un muerto viviente, resucitada a la no-vida, revivida como zombi o esqueleto por un nigromante o vuelta la \"vida\" en forma de momia.</p>",
+            "tipo": {
+                "codigo": "12",
+                "texto": "Pociones"
+            },
+            "coste": 0,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 40,
+            "nombre": "Tridente",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 4,
+            "peso": 2,
+            "dano": "1d6",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Halfling aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Halfling",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 6
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 7
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 8
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 10
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 10
+            }
+        },
+        "pg": 26,
+        "dg": 6,
+        "iniciativa": {
+            "total": 2,
+            "caract": 1,
+            "misc": 1
+        },
+        "mov": {
+            "base": 20,
+            "combate": 7,
+            "carrera": 40,
+            "cargado": 10,
+            "media": 17,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "9",
+                "texto": "+1 a todos los ataques a distancia"
+            },
+            {
+                "codigo": "10",
+                "texto": "-2 a la CA contra criaturas más grandes que un humano"
+            },
+            {
+                "codigo": "11",
+                "texto": "+1 a la iniciativa"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 4,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 6,
+            "escudo": -1,
+            "otros": 0,
+            "armadura": -3,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 4,
+            "sorprendido": 6
+        },
+        "armas": [
+            {
+                "nombre": "Martillo de Kondor",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Tridente",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d6+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

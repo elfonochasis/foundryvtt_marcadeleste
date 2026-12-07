@@ -1,0 +1,626 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Ladrón de Xorandor aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        2,
+        2,
+        4,
+        2,
+        1
+    ],
+    "idiomas": [
+        "Infracomún",
+        "Devar",
+        "Lenguaje de signos"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 10,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 4,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "12",
+                "texto": "Apuñalar por la espalda",
+                "descripcion": "Apuñalar por la espalda"
+            },
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos",
+                "descripcion": null
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor",
+                "descripcion": "Elfo oscuro: puede lanzar Oscuridad y Fuego feérico una vez al día cada uno, sin que cuenten como conjuros memorizados ni se vean afectados por el intelecto o la armadura que porte."
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos",
+                "descripcion": "Elfo oscuro: lenguaje de signos silencioso trazado con el calor de las manos, interpretable en total oscuridad por otro elfo oscuro."
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar",
+                "descripcion": "Elfo oscuro: domina el Infracomún (lengua base de la Subterráneo) y el Devar (lengua propia de los elfos oscuros)."
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "15",
+                "texto": "La ciudad de Xorandor",
+                "descripcion": null
+            }
+        ],
+        "slug": "ladron-de-xorandor",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 35,
+        "nombre": "Ladrón de Xorandor",
+        "descripcion": "<p>Versión jugable en Xorandor (Reino Subterráneo) de Ladrón, para personajes elfos oscuros — Apéndice A de \"La ciudad de Xorandor\" (sustituye el proceso de creación de elfos oscuros de Caja Verde). Mismas estadísticas de clase base (PX, TS, BA, dado de golpe) más las características raciales de elfo oscuro: infravisión mejorada (30 m), resistencia mágica por nivel, inmunidad a los venenos naturales, conjuros raciales (Oscuridad y Fuego feérico una vez al día cada uno), lenguaje de signos e idiomas Infracomún y Devar.</p><p><strong>Nota de clase:</strong> Sin cambios mecánicos respecto a la clase base.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 10000,
+            "dg": null,
+            "tsVenenos": 14,
+            "tsVaritas": 13,
+            "tsParalisis": 11,
+            "tsAliento": 14,
+            "tsConjuros": 12,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [],
+            "id": 533,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "111",
+                        "texto": "Resistencia a la magia",
+                        "descripcion": null
+                    },
+                    "value": 27,
+                    "id": 1252
+                },
+                {
+                    "habilidad": {
+                        "codigo": "101",
+                        "texto": "Abrir cerraduras",
+                        "descripcion": "Abrir cerraduras"
+                    },
+                    "value": 35,
+                    "id": 1253
+                },
+                {
+                    "habilidad": {
+                        "codigo": "102",
+                        "texto": "Encontrar / Desactivar trampas",
+                        "descripcion": "Encontrar / Desactivar trampas"
+                    },
+                    "value": 33,
+                    "id": 1254
+                },
+                {
+                    "habilidad": {
+                        "codigo": "103",
+                        "texto": "Hurtar",
+                        "descripcion": "Hurtar"
+                    },
+                    "value": 40,
+                    "id": 1255
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 40,
+                    "id": 1256
+                },
+                {
+                    "habilidad": {
+                        "codigo": "105",
+                        "texto": "Escalar muros",
+                        "descripcion": "Escalar muros"
+                    },
+                    "value": 91,
+                    "id": 1257
+                },
+                {
+                    "habilidad": {
+                        "codigo": "106",
+                        "texto": "Esconderse en las sombras",
+                        "descripcion": "Esconderse en las sombras"
+                    },
+                    "value": 30,
+                    "id": 1258
+                },
+                {
+                    "habilidad": {
+                        "codigo": "2",
+                        "texto": "Escuchar ruidos",
+                        "descripcion": "Escuchar ruidos"
+                    },
+                    "value": 3,
+                    "id": 1259
+                },
+                {
+                    "habilidad": {
+                        "codigo": "107",
+                        "texto": "Comprender lenguajes",
+                        "descripcion": "Comprender lenguajes"
+                    },
+                    "value": 80,
+                    "id": 1260
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 226,
+            "nombre": "Martillo de Kondor",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 10,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 41,
+            "nombre": "Armadura de cuero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 20,
+            "peso": 8,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 138,
+            "nombre": "Gargantilla de esmeraldas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.5,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 116,
+            "nombre": "Aguamarina",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 1000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Ladrón de Xorandor aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Ladrón de Xorandor",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 14
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 11
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 12
+            }
+        },
+        "pg": 16,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "12",
+                "texto": "Apuñalar por la espalda"
+            },
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m"
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos"
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor"
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos"
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 3,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 35,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 33,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 91,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 30,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 80,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 27,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 7,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -2,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 6,
+            "sorprendido": 7
+        },
+        "armas": [
+            {
+                "nombre": "Martillo de Kondor",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

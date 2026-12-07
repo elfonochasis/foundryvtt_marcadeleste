@@ -1,0 +1,645 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Asesino aleatorio #8437",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 11,
+        "int": 16,
+        "sab": 10,
+        "car": 17
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        2,
+        1,
+        2,
+        4,
+        4
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": 12,
+        "reqDes": 12,
+        "reqCon": null,
+        "reqInt": 12,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 4,
+        "nivelMaximo": 15,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "18",
+                "texto": "Asesinar",
+                "descripcion": null
+            },
+            {
+                "codigo": "19",
+                "texto": "Don de lenguas",
+                "descripcion": null
+            },
+            {
+                "codigo": "20",
+                "texto": "Maestro del disfraz",
+                "descripcion": null
+            },
+            {
+                "codigo": "21",
+                "texto": "Maestría con los venenos",
+                "descripcion": null
+            },
+            {
+                "codigo": "22",
+                "texto": "Bonificador EXP",
+                "descripcion": null
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "2",
+                "texto": "Caja verde",
+                "descripcion": null
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": null
+            }
+        ],
+        "slug": "asesino",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 13,
+        "nombre": "Asesino",
+        "descripcion": "<p><strong>Requisitos:</strong> Fuerza (FUE) 12, Destreza (DES) 12, Inteligencia (INT) 12<br /><strong>Característica Principal:</strong> Ninguna<br /><strong>Dado de golpe:</strong> 1d4<br /><strong>Nivel Máximo:</strong> 15</p>\n<p>El asesino es un maestro del disfraz y la infiltración, especializado en asesinatos por encargo. Normalmente se les puede encontrar en grandes ciudades, donde hay más oportunidades de negocio, siempre inmiscuidos en intrigas políticas y comerciales. Por regla general, el asesino pertenecerá al gremio de asesinos local, que le ofrece protección y apoyo, además de facilitarle encargos (el Narrador deberá establecer si el asesino debe ceder una parte de sus ganancias al gremio como pago de estos servicios). Podría decirse, que el asesino es una derivación de la clase de ladrón, con la especialización en el asesinato por encargo.</p>\n<p>Los asesinos, siempre rápidos y sigilosos, no pueden utilizar armaduras más pesadas que la de cuero, aunque pueden usar escudos. Esta clase de aventurero puede emplear cualquier arma con maestría, aunque prefieren espadas cortas, dagas y ballestas. Además, los asesinos suelen emponzoñar sus armas con venenos diversos para asegurarse la muerte de la víctima. Un asesino es un maestro en el apuñalar por la espalda. Para ello, han de sorprender a su víctima usando su habilidad de moverse en silencio y esconderse en las sombras. Si tiene éxito, el asesino recibirá un bonificador de +4 al ataque y multiplicará el daño por 3.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "verde",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 12000,
+            "dg": null,
+            "tsVenenos": 14,
+            "tsVaritas": 13,
+            "tsParalisis": 11,
+            "tsAliento": 14,
+            "tsConjuros": 12,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [],
+            "id": 162,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "101",
+                        "texto": "Abrir cerraduras",
+                        "descripcion": "Abrir cerraduras"
+                    },
+                    "value": 27,
+                    "id": 300
+                },
+                {
+                    "habilidad": {
+                        "codigo": "102",
+                        "texto": "Encontrar / Desactivar trampas",
+                        "descripcion": "Encontrar / Desactivar trampas"
+                    },
+                    "value": 20,
+                    "id": 301
+                },
+                {
+                    "habilidad": {
+                        "codigo": "103",
+                        "texto": "Hurtar",
+                        "descripcion": "Hurtar"
+                    },
+                    "value": 30,
+                    "id": 302
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 30,
+                    "id": 303
+                },
+                {
+                    "habilidad": {
+                        "codigo": "105",
+                        "texto": "Escalar muros",
+                        "descripcion": "Escalar muros"
+                    },
+                    "value": 89,
+                    "id": 304
+                },
+                {
+                    "habilidad": {
+                        "codigo": "106",
+                        "texto": "Esconderse en las sombras",
+                        "descripcion": "Esconderse en las sombras"
+                    },
+                    "value": 20,
+                    "id": 305
+                },
+                {
+                    "habilidad": {
+                        "codigo": "2",
+                        "texto": "Escuchar ruidos",
+                        "descripcion": "Escuchar ruidos"
+                    },
+                    "value": 3,
+                    "id": 306
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 16,
+            "nombre": "Virotes (20)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 5,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 41,
+            "nombre": "Armadura de cuero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 20,
+            "peso": 8,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 10,
+            "nombre": "Escudo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 10,
+            "peso": 5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 427,
+            "nombre": "Soldador Por Resistencia",
+            "cantidad": 1,
+            "descripcion": "<p>Herramienta del taller: hace 1d10+4 puntos de daño y quemaduras, puede deslumbrar. Necesita una batería nueva tras usarse durante 10 minutos seguidos o al segundo combate.</p>",
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 2000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 129,
+            "nombre": "Ajedrez de oro y platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 49,
+            "nombre": "Ajo (3 cabezas)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 5,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 58,
+            "nombre": "Cerrojo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 20,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Asesino aleatorio #8437",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Asesino",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 16,
+                "modificador": 2,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 10,
+                "modificador": 0,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 17,
+                "modificador": 2,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 0,
+                "puntuacion": 14
+            },
+            "tsvaritas": {
+                "modificador": 0,
+                "puntuacion": 13
+            },
+            "tsparalisis": {
+                "modificador": 0,
+                "puntuacion": 11
+            },
+            "tsaliento": {
+                "modificador": 0,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 0,
+                "puntuacion": 12
+            }
+        },
+        "pg": 13,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "18",
+                "texto": "Asesinar"
+            },
+            {
+                "codigo": "19",
+                "texto": "Don de lenguas"
+            },
+            {
+                "codigo": "20",
+                "texto": "Maestro del disfraz"
+            },
+            {
+                "codigo": "21",
+                "texto": "Maestría con los venenos"
+            },
+            {
+                "codigo": "22",
+                "texto": "Bonificador EXP"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 3,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 27,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 20,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 30,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 30,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 89,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 20,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 7,
+            "escudo": -1,
+            "otros": 0,
+            "armadura": -2,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 5,
+            "sorprendido": 7
+        },
+        "armas": [
+            {
+                "nombre": "Soldador Por Resistencia",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": null,
+                "maestria": null,
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

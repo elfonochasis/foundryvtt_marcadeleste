@@ -123,7 +123,7 @@ export class ClassData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return { ...base(), hitDie: int(0, { min: 0 }), primaryAbility: str(), requirements: perAbility(() => int(0, { min: 0 })),
       casting: str(), armorText: str(), weaponText: str(), alignmentText: str(), xpIncrement: int(0, { min: 0 }), maxLevel: int(0, { min: 0 }), hpFixedFrom: int(0, { min: 0 }), hpFixed: int(0, { min: 0 }), secondary: new f.BooleanField(), features: new f.ArrayField(new f.SchemaField({ name: str(), description: str(), level: int(1, { min: 1 }) })), situational: new f.ArrayField(new f.SchemaField({ label: str(), value: int(0), applies: str("save") })),
-      progression: new f.ArrayField(new f.SchemaField({ level: int(1, { min: 1 }), xp: int(0, { min: 0 }), ba: int(0), thac0: int(0, { min: 0 }),
+      progression: new f.ArrayField(new f.SchemaField({ level: int(1, { min: 1 }), xp: int(0, { min: 0 }), ba: int(0), thac0: int(0, { min: 0 }), ac: int(0),
         saves: new f.ArrayField(int(0)), slots: new f.ArrayField(int(0)), cantrips: int(0, { min: 0 }), features: str(), sp: int(0, { min: 0 }), extra: new f.ArrayField(int(0)) })),
       skills: new f.ArrayField(str()) };
   }

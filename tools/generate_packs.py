@@ -338,6 +338,7 @@ for name, (cp, ali, wtxt, atxt, tab, casting) in META_C.items():
          f"<p><b>PG:</b> 1d{hd} por nivel hasta el nivel {fixed_from - 1}; niveles {fixed_from}-12: +{fixed} PG fijos; a partir del 13 no aumentan dados ni PG ni BA. <b>PX:</b> +{fmt(inc)} por nivel desde el nivel 13.</p>")
     if casting: d += "<p>Conjuros por nivel según la tabla de la clase (los de nivel 0 son trucos).</p>"
     if name == "Místico":
+        for r in pr: r["ac"] = MISTICO_T[min(r["level"], 13) - 1][1]   # CA sin armadura por nivel
         d += ("<p><b>Combate sin armas</b></p><table><tr><th>Nivel</th><th>CA</th><th>Ataque principal</th><th>Ataque secundario</th><th>Movimiento</th></tr>"
               + "".join(f"<tr><td>{a_}</td><td>{b_}</td><td>{c_}</td><td>{e_}</td><td>{f_} m</td></tr>" for a_, b_, c_, e_, f_ in MISTICO_T) + "</table>")
     if name == "Paladín": d += "<p><em>Sin tabla de conjuros: sus poderes son facultades de clase (aura divina de protección, imposición de manos, castigar el mal y expulsión de muertos vivientes).</em></p>"

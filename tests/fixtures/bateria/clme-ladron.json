@@ -1,0 +1,658 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Ladrón aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": true,
+        "con": false,
+        "int": false,
+        "sab": true,
+        "car": false
+    },
+    "pg": [
+        6,
+        6,
+        4,
+        1,
+        2
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin",
+        "Germanía"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 6,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "174",
+                "texto": "Abrir cerraduras",
+                "descripcion": null
+            },
+            {
+                "codigo": "175",
+                "texto": "Descifrar escritura",
+                "descripcion": null
+            },
+            {
+                "codigo": "176",
+                "texto": "Escalar muros",
+                "descripcion": null
+            },
+            {
+                "codigo": "89",
+                "texto": "Esconderse",
+                "descripcion": null
+            },
+            {
+                "codigo": "90",
+                "texto": "Escuchar",
+                "descripcion": null
+            },
+            {
+                "codigo": "177",
+                "texto": "Germanía",
+                "descripcion": null
+            },
+            {
+                "codigo": "91",
+                "texto": "Montar y desmontar trampas",
+                "descripcion": null
+            },
+            {
+                "codigo": "92",
+                "texto": "Moverse en silencio",
+                "descripcion": null
+            },
+            {
+                "codigo": "178",
+                "texto": "Hurtar",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "ladron",
+        "juego": "clme",
+        "armasPermitidasModo": "todas",
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "des"
+        ],
+        "id": 48,
+        "nombre": "Ladrón",
+        "descripcion": "<p><strong>Característica principal:</strong> destreza (DES)<br /><strong>Dado de golpe:</strong> d6<br /><strong>Alineamiento:</strong> cualquiera<br /><strong>Armas:</strong> cualquiera<br /><strong>Armaduras:</strong> armadura de cuero acolchado, endurecido o tachonado</p><p>Los ladrones son buscavidas hábiles y astutos acostumbrados a ganarse la vida en las duras calles de la ciudad, trapicheando, cuando no robando o engañando, recopilando información o simplemente sobreviviendo como pueden. Generalmente, un ladrón pertenecerá al gremio de ladrones local y deberá por ello cederles una parte de sus ganancias como diezmo (el 10% de todo lo que gane). No obstante, a elección del Narrador, puede actuar por libre, como un ladrón solitario e independiente de gremio o asociación alguna.</p><p>Los ladrones, ya que precisan ser prestos y ágiles, no suelen utilizar armaduras más pesadas que las de cuero o cuero tachonado, aunque pueden usar escudos (si bien su uso penalizará las tiradas de habilidad con un -1). Si un ladrón decidiera emplear otro tipo de armadura, sufrirá una penalización de -1 en el empleo de sus habilidades de clase por cada punto por encima de +2 que le proporcione dicha protección a su clase de armadura (CA). Esta clase de aventurero puede blandir cualquier arma con maestría, aunque prefieren espadas cortas, dagas y ballestas.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 12001,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 2,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "180",
+                    "texto": "Ataque por la espalda (x3 daño)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "84",
+                    "texto": "Ataque furtivo",
+                    "descripcion": null
+                }
+            ],
+            "id": 789,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 533,
+            "nombre": "Hacha de batalla",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 7,
+            "peso": 2,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 552,
+            "nombre": "Armadura de cuero endurecido",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 20,
+            "peso": 7,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 2,
+            "ataque": null,
+            "ve": 2,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 574,
+            "nombre": "Escudo medio - metal",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 15,
+            "peso": 5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 1,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 523,
+            "nombre": "Daga de plata",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 30,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": 6,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 599,
+            "nombre": "Herramientas de ladrón",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 30,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 650,
+            "nombre": "Hospedaje, posada buena",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 2,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 613,
+            "nombre": "Ración de comida (1 día)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.5,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 621,
+            "nombre": "Vial (30 mililitros, vacío)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.1,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 608,
+            "nombre": "Petate",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.1,
+            "peso": 2.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Ladrón aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Ladrón",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": true,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": false,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": true,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            }
+        },
+        "pg": 24,
+        "dg": 6,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "174",
+                "texto": "Abrir cerraduras"
+            },
+            {
+                "codigo": "175",
+                "texto": "Descifrar escritura"
+            },
+            {
+                "codigo": "176",
+                "texto": "Escalar muros"
+            },
+            {
+                "codigo": "89",
+                "texto": "Esconderse"
+            },
+            {
+                "codigo": "90",
+                "texto": "Escuchar"
+            },
+            {
+                "codigo": "177",
+                "texto": "Germanía"
+            },
+            {
+                "codigo": "91",
+                "texto": "Montar y desmontar trampas"
+            },
+            {
+                "codigo": "92",
+                "texto": "Moverse en silencio"
+            },
+            {
+                "codigo": "178",
+                "texto": "Hurtar"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            },
+            {
+                "codigo": "180",
+                "texto": "Ataque por la espalda (x3 daño)"
+            },
+            {
+                "codigo": "84",
+                "texto": "Ataque furtivo"
+            }
+        ],
+        "ba_propio": 2,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 1,
+            "otros": 0,
+            "armadura": 2,
+            "total": 14,
+            "sorprendido": 12
+        },
+        "armas": [
+            {
+                "nombre": "Hacha de batalla",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 4,
+                "ataqueBaPropio": 2,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d8+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Daga de plata",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 4,
+                "ataqueBaPropio": 2,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d4+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "lc": {
+            "ligera": 16,
+            "media": 48
+        },
+        "conjuros": null,
+        "habilidades": null,
+        "habilidades_extendidas": null,
+        "maestrias": null,
+        "ts": null,
+        "otras_habilidades": []
+    }
+}

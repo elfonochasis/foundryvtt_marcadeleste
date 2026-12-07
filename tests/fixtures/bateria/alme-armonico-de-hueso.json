@@ -1,0 +1,523 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Armónico de Hueso aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        4,
+        6,
+        6,
+        4,
+        1
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": 9,
+        "dg": 6,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "69",
+                "texto": "Susurros de la Muerte",
+                "descripcion": "Armónico de Hueso: mediante una tirada de sabiduría o inteligencia con dificultad impuesta por el Narrador, conoce las desgracias más recientes o importantes de la zona (y sus causas, si el Narrador lo considera)."
+            },
+            {
+                "codigo": "70",
+                "texto": "Lengua Lúgubre",
+                "descripcion": "Armónico de Hueso: lee y entiende las lenguas de los distintos tipos de no-muertos y de civilizaciones extintas, e interpela de forma sencilla a los cadáveres que encuentre."
+            },
+            {
+                "codigo": "71",
+                "texto": "Usar Pergaminos de Magia",
+                "descripcion": "Armónico de Hueso: puede usar pergaminos de cualquier escuela de magia mediante 1d20 sin modificador y con dificultad impuesta por el Narrador; un fallo destruye el pergamino e interrumpe el descanso de los no-muertos de la zona."
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "6",
+                "texto": "Agitando Pozasdemugre",
+                "descripcion": null
+            }
+        ],
+        "slug": "armonico-de-hueso",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 26,
+        "nombre": "Armónico de Hueso",
+        "descripcion": "<p><strong>Característica principal:</strong> carisma (CAR)<br /><strong>Dado de golpe:</strong> 1d6<br /><strong>Movimiento:</strong> como un humano<br /><strong>Arquetipo de ataque:</strong> Regular<br /><strong>Requisitos:</strong> carisma 9</p><p>Lo primero que debemos tener en cuenta al crear un personaje Armónico de Hueso es que su entrenamiento en las artes de la armonía se ha realizado en la escuela del pueblo de Pozasdemugre; por tanto, el personaje se ha visto expuesto a las influencias del pantano.</p><p>A nivel mecánico, el Armónico de Hueso sube de nivel (puntos de experiencia por nivel) y tiene sus tiradas de salvación como el Mago, y sus tiradas de ataque (BA) como el Ladrón. Sus restricciones de armadura y equipo son también como las del Ladrón.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20000,
+            "dg": null,
+            "tsVenenos": 13,
+            "tsVaritas": 13,
+            "tsParalisis": 13,
+            "tsAliento": 16,
+            "tsConjuros": 14,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 1,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "73",
+                    "texto": "Asustar Persona y/o Monstruo (2 veces al día)",
+                    "descripcion": "Armónico de Hueso, nivel 3: la misma habilidad que \"Asustar Persona y/o Monstruo\", ahora dos veces al día."
+                }
+            ],
+            "id": 369,
+            "habilidades": [],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 226,
+            "nombre": "Martillo de Kondor",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 10,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 41,
+            "nombre": "Armadura de cuero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 20,
+            "peso": 8,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 138,
+            "nombre": "Gargantilla de esmeraldas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.5,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 116,
+            "nombre": "Aguamarina",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 1000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Armónico de Hueso aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Armónico de Hueso",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 16
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 14
+            }
+        },
+        "pg": 26,
+        "dg": 6,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "69",
+                "texto": "Susurros de la Muerte"
+            },
+            {
+                "codigo": "70",
+                "texto": "Lengua Lúgubre"
+            },
+            {
+                "codigo": "71",
+                "texto": "Usar Pergaminos de Magia"
+            },
+            {
+                "codigo": "73",
+                "texto": "Asustar Persona y/o Monstruo (2 veces al día)"
+            }
+        ],
+        "ba_propio": 1,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 7,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -2,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 6,
+            "sorprendido": 7
+        },
+        "armas": [
+            {
+                "nombre": "Martillo de Kondor",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

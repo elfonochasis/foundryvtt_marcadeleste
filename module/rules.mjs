@@ -136,7 +136,7 @@ export const osr = {
       { label: "Reacción (CAR)", value: sgn([2, 1, 1, 0, -1, -1, -2][b("car")]) }, { label: "Ayudantes máx. (CAR)", value: [1, 2, 3, 4, 5, 6, 7][b("car")] },
       { label: "Moral ayudantes (CAR)", value: [4, 5, 6, 7, 8, 9, 10][b("car")] }];
     sys.level2 = 0;
-    sys.ac.value = 9 - armorSum(actor) - sys.ac.bonus + A.des.acMod + acStance(actor, "osr");
+    sys.ac.value = (rowFor(sys.class1, sys.details.level)?.ac || 9) - armorSum(actor) - sys.ac.bonus + A.des.acMod + acStance(actor, "osr");
     sys.hp.deathAt = -3;
     sys.saveBonus = saveBonus(actor);
     const row = rowFor(sys.class1, sys.details.level);
@@ -244,7 +244,7 @@ export const d20 = {
     let des = Math.min(A.des.mod, cap);
     if (cat === "sobrecarga") des = Math.min(0, des);
     const noBody = !equipped(actor, "armor").some(i => (i.system.slot || "body") === "body" && i.system.acBonus > 0);
-    const innate = noBody ? (sp?.system.acNoArmor || 0) : 0;
+    const innate = noBody ? Math.max(sp?.system.acNoArmor || 0, (rowFor(c1, sys.details.level)?.ac || 10) - 10) : 0;   // especie (Semiorco) o CA por nivel de la clase (Místico)
     sys.ac.value = 10 + des + armorSum(actor) + innate + sys.ac.bonus + acStance(actor, "d20");
     sys.hp.deathAt = -10; sys.saveBonus = saveBonus(actor);
     const f = CONFIG.MARCA.hdFaces, d1 = c1?.system.hitDie || sys.details.hd, d2 = c2?.system.hitDie || 0;

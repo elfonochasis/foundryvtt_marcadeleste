@@ -1,0 +1,534 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Místico aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": true,
+        "int": false,
+        "sab": true,
+        "car": false
+    },
+    "pg": [
+        6,
+        12,
+        10,
+        1,
+        8
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 12,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "182",
+                "texto": "Artes marciales",
+                "descripcion": null
+            },
+            {
+                "codigo": "183",
+                "texto": "Ataque aturdidor",
+                "descripcion": null
+            },
+            {
+                "codigo": "184",
+                "texto": "Movimiento rápido",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "mistico",
+        "juego": "clme",
+        "armasPermitidasModo": "todas_salvo",
+        "armasPermitidas": [
+            "arco-corto",
+            "arco-corto-compuesto",
+            "arco-largo",
+            "arco-largo-compuesto",
+            "ballesta-ligera",
+            "ballesta-de-mano",
+            "ballesta-pesada",
+            "ballesta-de-repeticion",
+            "espada-bastarda",
+            "espada-a-dos-manos",
+            "hacha-de-batalla",
+            "lanza-de-caballeria",
+            "martillo-de-guerra",
+            "tridente",
+            "pica"
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "con"
+        ],
+        "id": 50,
+        "nombre": "Místico",
+        "descripcion": "<p><strong>Característica principal:</strong> constitución (CON)<br /><strong>Dado de golpe:</strong> d12<br /><strong>Alineamiento:</strong> cualquiera<br /><strong>Armas:</strong> cualquiera arma salvo arcos, ballestas y armas muy pesadas a dos manos (espada bastarda, espada a dos manos, hacha de batalla, lanza de caballería, martillo de guerra, tridente y pica)<br /><strong>Armaduras:</strong> ninguna</p><p>El místico es un ser profundamente imbuido por la fe, disciplinado, frugal, modesto y meditabundo que consagra su vida a conseguir perfección espiritual, agudeza y equilibrio mental y físico, empleando las artes marciales para convertir su cuerpo en un arma letal y precisa. Generalmente, estos individuos viven en comunidades monásticas aisladas, laborando incansables y orando a sus dioses, aunque de tanto en cuanto deciden abandonar los muros de sus congregaciones conventuales para buscar aventuras y aprender así las lecciones que la vida pudiera brindarles. Rara vez puede encontrarse a dos místicos en un mismo grupo de aventureros.</p><p>Si pueden elegir, los místicos prefieren el combate cuerpo a cuerpo. Algunos usan armas simples o mundanas que parecen inocuas, pero que se convierten en extensiones mortales de su cuerpo cuando se dominan. Este tipo de armas solo es otro ejemplo de la filosofía común detrás de los místicos: convertir lo que se percibe como débil e inofensivo en algo fuerte y letal. En cambio, nunca emplean armaduras o escudos, y evitan cargar con objetos voluminosos o muy pesados, ya que penalizarían su rapidez y reflejos.</p><p>Los místicos son en última instancia personas frugales, modestas y sin ambiciones terrenales, por ello, todo tesoro recolectado en el curso de sus aventuras debe ser depositado en las arcas de su congregación conventual o bien donado a la caridad o a su grupo de compañeros. Un místico no poseerá tierras o feudos, castillos o mansiones, y no admitirá prebendas ni títulos nobiliarios.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20001,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 4,
+            "modifCA": 3,
+            "modifMov": 14,
+            "danoMistico": "1d8",
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "185",
+                    "texto": "Caída ralentizada (-5 m)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "192",
+                    "texto": "Esquivar proyectiles (1/asalto)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "202",
+                    "texto": "Puño de hierro (+2)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "207",
+                    "texto": "Resistencia superior (+2)",
+                    "descripcion": null
+                }
+            ],
+            "id": 829,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 550,
+            "nombre": "Virotes ligeros (20)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 5,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 754,
+            "nombre": "Agua marina",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 1000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 583,
+            "nombre": "Árnica",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 10,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 759,
+            "nombre": "Diamante azulado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 10000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 779,
+            "nombre": "Anillo de diamantes",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 10000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Místico aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Místico",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": true,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": true,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            }
+        },
+        "pg": 42,
+        "dg": 12,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "182",
+                "texto": "Artes marciales"
+            },
+            {
+                "codigo": "183",
+                "texto": "Ataque aturdidor"
+            },
+            {
+                "codigo": "184",
+                "texto": "Movimiento rápido"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            },
+            {
+                "codigo": "185",
+                "texto": "Caída ralentizada (-5 m)"
+            },
+            {
+                "codigo": "192",
+                "texto": "Esquivar proyectiles (1/asalto)"
+            },
+            {
+                "codigo": "202",
+                "texto": "Puño de hierro (+2)"
+            },
+            {
+                "codigo": "207",
+                "texto": "Resistencia superior (+2)"
+            }
+        ],
+        "ba_propio": 4,
+        "mov": {
+            "base": 14,
+            "combate": 14,
+            "deprisa": 28,
+            "carrera": 56,
+            "media": 11,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 13,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": 0,
+            "total": 14,
+            "sorprendido": 13
+        },
+        "armas": [
+            {
+                "nombre": "Ataque marcial místico",
+                "ataqueCaract": 2,
+                "ataque": 2,
+                "dano": "1d8+2",
+                "danoCaract": 2,
+                "maestria": null,
+                "ataqueMagia": 0,
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            }
+        ],
+        "lc": {
+            "ligera": 19,
+            "media": 57
+        },
+        "conjuros": null,
+        "habilidades": null,
+        "habilidades_extendidas": null,
+        "maestrias": null,
+        "ts": null,
+        "otras_habilidades": []
+    }
+}

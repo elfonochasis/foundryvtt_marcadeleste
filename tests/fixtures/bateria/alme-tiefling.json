@@ -1,0 +1,645 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Tiefling aleatorio #8437",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 11,
+        "int": 16,
+        "sab": 10,
+        "car": 17
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        2,
+        1,
+        2,
+        4,
+        4
+    ],
+    "idiomas": [
+        "Abisal"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 12,
+        "reqCon": null,
+        "reqInt": 14,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 4,
+        "nivelMaximo": 10,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "2",
+                "texto": "Infravisión 20 m",
+                "descripcion": "Infravisión 20 m"
+            },
+            {
+                "codigo": "259",
+                "texto": "Resistencia infernal (+4 a TS contra fuego, frío y electricidad)",
+                "descripcion": null
+            },
+            {
+                "codigo": "260",
+                "texto": "Idioma adicional: Abisal",
+                "descripcion": null
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "18",
+                "texto": "BS1 — Bestiario de Criaturas Extraordinarias",
+                "descripcion": null
+            }
+        ],
+        "slug": "tiefling",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 53,
+        "nombre": "Tiefling",
+        "descripcion": "<p><strong>Requisitos:</strong> Destreza (DES) 12, Inteligencia (INT) 14<br /><strong>Característica principal:</strong> Destreza (DES) e Inteligencia (INT)<br /><strong>Dado de golpe:</strong> 1d4<br /><strong>Nivel máximo:</strong> 10</p><p>Un tiefling es un cruce antinatural entre un ser infernal y un humano, dando como resultado un híbrido, generalmente tocado con cuernos y una fuerte cola, vestigios de su herencia infernal.</p><p>Atacan como un ladrón y emplean las tiradas de salvación de los magos. No pueden usar armaduras ni escudos, pero sí todas las armas que deseen.</p><p><strong>Herencia infernal:</strong> tienen infravisión de hasta 20 metros, una bonificación racial de +4 a las tiradas de salvación contra el fuego, el frío y la electricidad, y el abisal como idioma adicional.</p><p><strong>Habilidades de ladrón:</strong> pueden usar todas las habilidades de ladrón, pero a un nivel más bajo (nivel mínimo 1).</p><p><strong>Conjuros:</strong> aprenden y lanzan hechizos como un mago. Según el manual conocen automáticamente un hechizo por nivel de personaje y no pueden aprenderlos de ninguna otra forma.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20000,
+            "dg": null,
+            "tsVenenos": 13,
+            "tsVaritas": 13,
+            "tsParalisis": 13,
+            "tsAliento": 16,
+            "tsConjuros": 14,
+            "conjurosN0": null,
+            "conjurosN1": 2,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [],
+            "id": 881,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "101",
+                        "texto": "Abrir cerraduras",
+                        "descripcion": "Abrir cerraduras"
+                    },
+                    "value": 31,
+                    "id": 1570
+                },
+                {
+                    "habilidad": {
+                        "codigo": "102",
+                        "texto": "Encontrar / Desactivar trampas",
+                        "descripcion": "Encontrar / Desactivar trampas"
+                    },
+                    "value": 23,
+                    "id": 1571
+                },
+                {
+                    "habilidad": {
+                        "codigo": "103",
+                        "texto": "Hurtar",
+                        "descripcion": "Hurtar"
+                    },
+                    "value": 37,
+                    "id": 1572
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 37,
+                    "id": 1573
+                },
+                {
+                    "habilidad": {
+                        "codigo": "105",
+                        "texto": "Escalar muros",
+                        "descripcion": "Escalar muros"
+                    },
+                    "value": 90,
+                    "id": 1574
+                },
+                {
+                    "habilidad": {
+                        "codigo": "106",
+                        "texto": "Esconderse en las sombras",
+                        "descripcion": "Esconderse en las sombras"
+                    },
+                    "value": 27,
+                    "id": 1575
+                },
+                {
+                    "habilidad": {
+                        "codigo": "2",
+                        "texto": "Escuchar ruidos",
+                        "descripcion": "Escuchar ruidos"
+                    },
+                    "value": 3,
+                    "id": 1576
+                },
+                {
+                    "habilidad": {
+                        "codigo": "107",
+                        "texto": "Comprender lenguajes",
+                        "descripcion": "Comprender lenguajes"
+                    },
+                    "value": 80,
+                    "id": 1577
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 930,
+            "nombre": "Manos ardientes",
+            "cantidad": 1,
+            "efecto": "Lanza llamas en abanico que causan 1d4+1 por nivel de daño a quien esté cerca.",
+            "descripcion": "<p>Una vez lanzado este conjuro, brotan a través de las puntas de los dedos del lanzador unas llamas abrasadoras que arrasan lo que encuentran a su paso hasta una distancia de 2 metros. Salen 10 chorros en forma de abanico y abarcan un arco aproximado de 120º, cualquiera que se hallé dentro del área de efecto del conjuro sufrirán 1d4 puntos de golpe, + 1 pg por nivel del lanzador, hasta un máximo de 20. Las criaturas y objetos que se vean afectadas por el conjuro tienen derecho a una tirada de salvación contra conjuros para sufrir sólo mitad de daño. Cualquier material inflamable dentro de la zona arde automáticamente sin ningún tipo de tirada de salvación, el resto de objetos han de realizar la tirada de salvación o sufrir los efectos del fuego.</p>",
+            "alcance": "2 metros",
+            "duracion": "1 asalto",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 938,
+            "nombre": "Alarma",
+            "cantidad": 1,
+            "efecto": "Hace sonar una alarma si algo entra en el área elegida.",
+            "descripcion": "<p>El lanzador deberá seleccionar el área sobre la que desea lanzar este conjuro. Una vez realizado el conjuro, cualquier criatura que entre dentro del área de efecto del conjuro provocará que suene un fuerte repiqueteo audible en un radio de 20 metros. Este radio se ve reducido en 3 metros por cada puerta interpuesta y en 6 metros por cada pared, durante un asalto. Las criaturas incorpóreas, invisibles y gaseosas activan la alarma igualmente, pero no una criatura que sea teletransportada al interior del área de efecto.</p><p>El lanzador puede elegir otra versión del conjuro: en lugar de sonar una alarma en toda la zona, solamente se activa en su mente y es la única persona que se percata de la activación de la alarma.</p>",
+            "alcance": "10 metros",
+            "duracion": "4 horas + 1/2 hora/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 912,
+            "nombre": "Truco de la cuerda",
+            "cantidad": 1,
+            "efecto": "Convierte una cuerda en acceso a un espacio extradimensional oculto para hasta diez criaturas.",
+            "descripcion": "<p>Este conjuro ha de ser lanzado sobre un trozo de cuerda, y un extremo de la misma se alzará verticalmente como si estuviera colgada de un techo. Cualquier criatura que suba por la cuerda accederá a un espacio extradimensional del que realmente cuelga la cuerda. En este espacio caben hasta diez criaturas humanoides de tamaño normal. Una vez arriba las criaturas pueden tirar de la cuerda y subirla al espacio extradimensional, con lo que su ubicación quedaría totalmente oculta. Las criaturas pueden ver perfectamente a través del espacio extradimensional y han de bajar del mismo antes de la expiración del conjuro, de lo contrario caerán desde la altura a la que subieron que será la de la cuerda, al menos 3 metros, y sufrirán el daño por caída correspondiente.</p>",
+            "alcance": "Individuo",
+            "duracion": "1 turno por nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1044,
+            "nombre": "Daga Voladora de Malifax",
+            "cantidad": 1,
+            "efecto": "Encanta una daga que ataca dos veces por asalto y vuelve a la mano.",
+            "descripcion": "<p>El hechicero podrá encantar una daga, cuchillo o arma similar para lanzarla con precisión hacia un objetivo dentro de su alcance y siempre en línea recta. Este efecto se resolverá como un ataque como si el mago dispusiera de dos niveles adicionales. Además, el daño que produzca el arma se incrementará en 1d4 adicional, considerándose la daga o cuchillo así encantado como un arma mágica +1. Tras el primer ataque, el arma volverá a las manos del conjurador, que podrá elegir otro destinatario para un segundo ataque. Sin embargo, una criatura golpeada por el arma tiene derecho a realizar una tirada de Destreza para intentar atrapar la daga mágica, seguida de una tirada de Fuerza para romper el encantamiento. Si cualquiera de estas tiradas fallara, el arma regresará velozmente a la mano del mago.</p>",
+            "alcance": "20 metros",
+            "duracion": "2 asaltos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 877,
+            "nombre": "Runas explosivas",
+            "cantidad": 1,
+            "efecto": "Traza runas que explotan causando 6d4+6 de daño si las lee alguien no autorizado.",
+            "descripcion": "<p>Una vez desencadenado el conjuro, el mago traza unas runas mágicas en un libro, pergamino, mapa u objeto similar, estas runas sólo podrán ser leídas por las personas que designe el lanzador. Si alguien intenta leer las runas y no está autorizado, explotan causando 6d4 + 6 puntos de golpe en un área de 5 metros de diámetro. No hay tirada de salvación que evite el daño y afectará a todas las criaturas dentro del área. Las runas se podrán ver perfectamente y sólo hay un 10% de probabilidades de ser detectadas como runas explosivas, el ladrón puede identificarlas con su habilidad de buscar trampas. Las runas sólo pueden eliminarse a voluntad del lanzador o mediante un conjuro de <i>disipar magia</i>.</p>",
+            "alcance": "Toque",
+            "duracion": "Especial",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 209,
+            "nombre": "Bumerán",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 5,
+            "peso": 1,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 77,
+            "nombre": "Pértiga (3 m)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.2,
+            "peso": 4,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 188,
+            "nombre": "Pergamino de nivel 7",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "11",
+                "texto": "Pergaminos"
+            },
+            "coste": 4000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 50,
+            "nombre": "Agua bendita (frasco)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 25,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Tiefling aleatorio #8437",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Tiefling",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 16,
+                "modificador": 2,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 10,
+                "modificador": 0,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 17,
+                "modificador": 2,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 0,
+                "puntuacion": 13
+            },
+            "tsvaritas": {
+                "modificador": 0,
+                "puntuacion": 13
+            },
+            "tsparalisis": {
+                "modificador": 0,
+                "puntuacion": 13
+            },
+            "tsaliento": {
+                "modificador": 0,
+                "puntuacion": 16
+            },
+            "tsconjuros": {
+                "modificador": 0,
+                "puntuacion": 14
+            }
+        },
+        "pg": 13,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "2",
+                "texto": "Infravisión 20 m"
+            },
+            {
+                "codigo": "259",
+                "texto": "Resistencia infernal (+4 a TS contra fuego, frío y electricidad)"
+            },
+            {
+                "codigo": "260",
+                "texto": "Idioma adicional: Abisal"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 3,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 31,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 23,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 37,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 37,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 90,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 27,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 80,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 9,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": 0,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 8,
+            "sorprendido": 9
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Bumerán",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d4",
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            }
+        ],
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

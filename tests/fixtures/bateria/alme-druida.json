@@ -1,0 +1,657 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Druida aleatorio #5674",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 13,
+        "des": 10,
+        "con": 15,
+        "int": 10,
+        "sab": 14,
+        "car": 16
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        1,
+        1,
+        4,
+        5,
+        6
+    ],
+    "idiomas": [
+        "Druídico",
+        "Dracónico"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 12,
+        "reqCar": 15,
+        "dg": 6,
+        "nivelMaximo": 14,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "2",
+                "texto": "Caja verde",
+                "descripcion": null
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": null
+            }
+        ],
+        "slug": "druida",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 16,
+        "nombre": "Druida",
+        "descripcion": "<p>Los druidas son personas con una especial conexión con la naturaleza, devotos, sabios y ponderados individuos, que porfían por el equilibrio de todas las cosas que son en la naturaleza. Creen firmemente que la tierra y el mar son padres y madres de todo en la vida, y por ende lo más importante, algo trascendental que debe ser protegido a toda costa. Tal vez por ello, los druidas son siempre neutrales, nunca legales o caóticos. Los druidas son una subclase de los clérigos.</p>\n<p><strong>Requisitos:</strong> Sabiduría (SAB) 12, Carisma (CAR) 15<br /><strong>Característica Principal: </strong>Sabiduría (SAB) y Carisma (CAR)<br /><strong>Dado de golpe:</strong> 1d6.<br /><strong>Nivel Máximo:</strong> 14</p>\n<p>Los druidas son personas solitarias, pertenecientes a una organización de veneradores de la naturaleza. Constituyen una sociedad que se extiende por todas las regiones, ignorando las fronteras políticas. Los aspirantes a druida entran a formar parte de tal sociedad por medio de rituales secretos. Normalmente, todos los druidas, forman parte de un círculo druídico, aunque algunos de ellos están tan aislados que jamás han llegado a ver a los compañeros de más categoría ni a participar en las reuniones del grupo. Los druidas hablan su propia idioma druídico, y al alcanzar el tercer nivel, pueden elegir otro idioma entre los siguientes: centauro, dracónico, dríada (idioma de hadas y espíritus de la naturaleza, como nixies, sprites, árboles, etc), élfico, enano, gnomo, saurial (lenguaje de los hombres saurio), entre otros, a discreción del Narrador.</p>\n<p>Podría considerarse a los druidas como clérigos de la naturaleza, pudiendo manejar cualquier arma, aunque suelen decantarse por bastones, cimitarras, hoces, hondas y dagas. Sólo pueden llevar armaduras de cuero y de cuero tachonado, lo que les permite moverse con libertad y agilidad en la naturaleza. También pueden llevar escudos, pero sólo pueden estar fabricados con madera. Los aventureros de esta clase emplearán la tabla de ataque de los clérigos, al igual que su tabla de tiradas de salvación. No obstante, los druidas reciben un bonificador +2 a las tiradas de salvación contra ataques basados en electricidad o fuego. De igual modo, los clérigos podrán emplear objetos mágicos destinados a clérigos, pero no así pergaminos, ya que la lista de conjuros de los druidas es sensiblemente diferente. Los druidas no tienen poder sobre los muertos vivientes, así que no pueden expulsarlos, destruirlos o controlarlos en modo alguno.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "verde",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 12500,
+            "dg": null,
+            "tsVenenos": 9,
+            "tsVaritas": 10,
+            "tsParalisis": 12,
+            "tsAliento": 14,
+            "tsConjuros": 12,
+            "conjurosN0": null,
+            "conjurosN1": 4,
+            "conjurosN2": 3,
+            "conjurosN3": 2,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "24",
+                    "texto": "Identificar especie animal / planta",
+                    "descripcion": null
+                }
+            ],
+            "id": 212,
+            "habilidades": [],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 949,
+            "nombre": "Detectar trampas y pozos",
+            "cantidad": 1,
+            "efecto": "Revela trampas, pozos y pesos que caen en un sendero de 3x12 metros.",
+            "descripcion": "<p>Mediante este conjuro, el lanzador es capaz de detectar trampas, pozos, caídas de pesos y riesgos similares a lo largo de un sendero de 3 metros de ancho por 12 de largo. Ejemplos de los riesgos pueden ser simples pozos, pesos que caen sobre la cabeza, trampas con criaturas peligrosas (por ejemplo arañas, droseras gigantes, hormigas león, etc.) y trampas primitivas construidas con materiales naturales (trampas de lazo, de proyectiles, de cazador, etc.). Otros riesgos, como una caverna que se inunda cuando llueve, una construcción insegura o una planta de naturaleza venenosa, no son revelados.</p><p>El lanzador tiene que mirar en la dirección deseada para determinar si existe un pozo o ha sido tendida una trampa en esa dirección, y experimenta una sensación de peligro procedente de la dirección del riesgo detectado, que se incrementa a medida que se acerca al peligro. El lanzador averigua la naturaleza general del peligro (pozo, trampa, peso), pero no conoce su funcionamiento exacto ni sabe cómo desmantelar las trampas.</p><p>El conjuro no detecta trampas mágicas (salvo aquellas que operan mediante pozo, caída de peso o trampa de lazo) ni aquellas que son mecánicamente complejas, como tampoco detecta trampas o caída de pesos que hayan dejado de funcionar.</p>",
+            "alcance": "0",
+            "duracion": "4 asaltos/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 957,
+            "nombre": "Resistencia al frío / calor",
+            "cantidad": 1,
+            "efecto": "Protege contra frío o calor extremo, reduciendo el daño por encima del límite.",
+            "descripcion": "<p>El receptor de este conjuro queda protegido de los efectos del frío o del calor, a elección del lanzador. El receptor podrá soportar temperaturas de -35° (Frío) o +55° (Calor). Por encima de estas temperaturas, el portador sufre la mitad del daño normal. Este hechizo no protege del daño causado por frío o calor de procedencia mágica o de armas de aliento.</p>",
+            "alcance": "Contacto",
+            "duracion": "1 hora/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 602,
+            "nombre": "Luz",
+            "cantidad": 1,
+            "efecto": "Ilumina 20 metros alrededor o ciega a una criatura; su reverso crea oscuridad.",
+            "descripcion": "<p>Con este conjuro se ilumina un área de 20 metros alrededor del lanzador, como si éste estuviera equipado con una antorcha normal. El conjuro puede lanzarse sobre un objeto para que el mismo despida luz, como la punta de un bastón, un cetro, o incluso una espada. El conjuro también puede utilizarse para cegar a una criatura, lanzándolo directamente sobre sus ojos. La víctima deberá tener éxito en una tirada de salvación contra conjuros o quedará cegada durante 12 turnos. El conjuro de luz no funcionará en un área donde esté surtiendo efecto un conjuro de Oscuridad, y viceversa. El reverso de un conjuro de Luz es conocido como Oscuridad, y causa que un área de 20 metros de radio alrededor del lanzador o un objeto quede sumido en una oscuridad impenetrable. Ambos conjuros contrarrestan su efectos y disipan el contrario.</p>",
+            "alcance": "R 20 metros",
+            "duracion": "6 turnos + 1 turno x nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 908,
+            "nombre": "Enredar",
+            "cantidad": 1,
+            "efecto": "Hace que las plantas del área enreden a las criaturas, reduciendo o impidiendo su movimiento.",
+            "descripcion": "<p>Con este conjuro el clérigo puede hacer que todas las plantas dentro del alcance del conjuro se enreden en las criaturas que tengan a su alrededor, impidiendo que se muevan libremente, así las criaturas que se encuentre dentro del área deberán realizar una tirada de salvación contra conjuros, si la superan podrán moverse a un cuarto de su movimiento normal, si no la superan quedarán enmarañadas y no podrán moverse. Para que este conjuro funcione es necesario que en el área existan plantas, hierba, lianas o árboles, es decir, debe haber vegetación abundante.</p>",
+            "alcance": "80 metros",
+            "duracion": "1 turno",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 897,
+            "nombre": "Calentar metal",
+            "cantidad": 1,
+            "efecto": "Calienta metal portado hasta dañar 1d8 por asalto; su reverso enfría con el mismo daño.",
+            "descripcion": "<p>A través de este hechizo, el lanzador es capaz de calentar cualquier tipo de metal que contenga algo de hierro. Durante el primer asalto el metal se pone muy caliente al tacto, si el objeto calentado es portado por una criatura y ésta no se lo quita de encima durante el primer asalto, a partir del segundo asalto el metal se calienta tanto que causa 1d8 puntos de golpe por cada asalto en el que sea tocado o portado por alguna criatura. Además a partir del tercer asalto, cualquier material inflamable que esté en contacto con el objeto calentado comenzará a arder produciendo daño por fuego a su alrededor. Este conjuro es reversible y se puede utilizar <em>enfriar metal</em>, que contrarresta los efectos de <em>calentar metal</em> o bien causa el mismo daño por frío.</p>",
+            "alcance": "40 metros",
+            "duracion": "10 asaltos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 966,
+            "nombre": "Helar metal",
+            "cantidad": 1,
+            "efecto": "Congela el equipo metálico de un objetivo, dañando 1d4 por asalto si lo lleva puesto.",
+            "descripcion": "<p>Este conjuro hace que el equipo metálico del objetivo del conjuro se congele hasta temperaturas extremas, sufriendo el portador de dicho objeto 1d4 puntos de daño por cada asalto que esté en contacto con los objetos metálicos que han sido congelados. El druida puede congelar un objeto por cada 3 niveles de experiencia que posea.</p><p>Las criaturas que se vean afectadas por este conjuro tienen derecho a una tirada de salvación contra conjuros para evitar el efecto.</p>",
+            "alcance": "50 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 893,
+            "nombre": "Hoja de llamas",
+            "cantidad": 1,
+            "efecto": "Crea una espada de llamas que causa 1d4+4 de daño, más contra muertos vivientes.",
+            "descripcion": "<p>Una vez lanzado el conjuro, aparece en la mano del clérigo un haz de llamas con la forma de una espada larga. El lanzador podrá usar esta “espada” como arma, si logra golpear con éxito infringirá un daño de 1d4+4 puntos de golpe. Por otro lado, si ataca con este arma a un muerto viviente o a una criatura sensible al fuego se aplicará un bonificador adicional de +4 al daño, sin embargo, si la usa contra una criatura de fuego o afín al fuego, sólo provocará 1d4 puntos de golpe. El arma no es mágica y no afectará a criaturas que sólo puedan ser dañadas por armas mágicas. Además todos los objetos inflamables a los que se golpee con la espada, comenzarán a arder en el turno siguiente a ser golpeados.</p>",
+            "alcance": "Toque",
+            "duracion": "3 asaltos + 1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 881,
+            "nombre": "Muro de viento",
+            "cantidad": 1,
+            "efecto": "Crea una ráfaga de viento que desvía objetos ligeros, flechas y ataques de aliento.",
+            "descripcion": "<p>Este conjuro crea una ráfaga de viento de 1 metro de ancho. La fuerza de esta ventolera empujará aves pequeñas, insectos y objetos que pesen menos de 1 kg, además desviará las flechas y los proyectiles lanzados de menos de 0,5 kg. También desviará los ataques en forma de aliento y las criaturas gaseosas no podrán atravesar el muro. El muro permanecerá estático en el lugar en el que sea convocado, aunque se puede lanzar sobre un objeto, como un escudo, pudiendo moverse el susodicho, lo que hará que se traslade el muro.</p>",
+            "alcance": "10 metros por nivel",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 979,
+            "nombre": "Neutralizar veneno",
+            "cantidad": 1,
+            "efecto": "Cura el veneno de forma permanente y puede revivir a quien murió envenenado hace poco.",
+            "descripcion": "<p>Cuando el clérigo lanza este conjuro sobre una criatura envenenada consigue que ésta se vuelva inmune al veneno de manera permanente y repara los efectos que el veneno pudiera haberle causado. Si un personaje ha muerto debido al efecto de un veneno, este conjuro puede traerlo a la vida si no han transcurrido más de 10 asaltos desde su muerte.</p>",
+            "alcance": "Contacto",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 13,
+            "nombre": "Flechas (10)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 3,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 47,
+            "nombre": "Cuero tachonado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 30,
+            "peso": 10,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 6,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 480,
+            "nombre": "Látigo de serpientes",
+            "cantidad": 1,
+            "descripcion": "<p>Entregado solo a madres matronas y sumas sacerdotisas, este látigo +1 posee una característica singular: los extremos de sus colas tienen forma de cabezas de serpiente, las cuales sisean y muerden cuando se usa. Las cabezas de serpiente inoculan un veneno extremadamente doloroso al desdichado que sufre su mordisco. En términos de juego, cada golpe recibido que produzca daño en el objetivo exigirá una tirada exitosa de salvación contra veneno, que, de no ser superada, volverá loco de dolor al afectado, al que se considerará en estado paralizado. La víctima tiene derecho a una tirada de salvación cada asalto para librarse del efecto.</p><p>Estos látigos pueden ser de cinco, siete o nueve colas, dependiendo del rango de la sacerdotisa. Los dos últimos tienen un factor de mejora de +2 y +3 respectivamente y hacen que la tirada de salvación contra su veneno tenga un penalizador de -1 y -2.</p><p>Si el que empuña esta arma no es una sacerdotisa de Dregol, el arma se volverá contra él, intentando morderle y negándose a atacar a nadie que no sea el que empuña el látigo de manera fraudulenta.</p><p>## Bastones</p>",
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 200000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 123,
+            "nombre": "Tela con hilos de platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 200,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 70,
+            "nombre": "Manta",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.5,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 130,
+            "nombre": "Copa ceremonial con rubíes",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 10000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Druida aleatorio #5674",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Druida",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 10,
+                "modificador": 0,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 10,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 16,
+                "modificador": 2,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 9
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 10
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 12
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 12
+            }
+        },
+        "pg": 22,
+        "dg": 6,
+        "iniciativa": {
+            "total": 0,
+            "caract": 0,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "24",
+                "texto": "Identificar especie animal / planta"
+            }
+        ],
+        "ca": {
+            "base": 6,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -3,
+            "base_sin_armadura": 9,
+            "des": 0,
+            "total": 6,
+            "sorprendido": 6
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 4,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 3,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 2,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Látigo de serpientes",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": null,
+                "maestria": null,
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            }
+        ],
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

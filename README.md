@@ -111,6 +111,7 @@ Consume un uso del rasgo si tiene límite. Se desactiva con el ajuste **Tablas d
 
 ## Importar personajes del generador
 Botón **Importar aventurero…** en el directorio de actores (Aventuras y Crónicas): acepta uno o varios ficheros JSON del generador de personajes (formatoVersion 2 y 3) y crea los actores con características base, nivel, PG, rasgos físicos e idiomas, dinero, clase y especie del compendio, equipo (con bonificadores y propiedades mágicas), conjuros preparados, habilidades extendidas y maestrías de arma. Si el JSON trae `id`, volver a importarlo **actualiza** el mismo personaje. Lo que no se encuentra en los compendios se crea con los datos del JSON y se avisa. También disponible como `game.marca.importAventurero(json)`.
+Al terminar, el importador muestra un **informe de lo que no se ha podido mapear**: clases o especies sin entrada en el Compendio, conjuros y objetos creados solo a partir del JSON (gemas, tesoros, munición…), maestrías sin tabla, habilidades especiales sin rasgo equivalente y datos del JSON que no se trasladan. Se prueba con una batería de 49 personajes (uno por clase y especie de Aventuras y Crónicas) en `tests/fixtures/bateria`; el Místico (Crónicas) y el Místico (monje) usan ahora la CA por nivel de su clase.
 
 ## Rasgos, usos y descanso
 - **Rasgos** de clase y de especie (Crónicas) como objetos agrupados por origen, con su nivel de obtención. Se retiran al quitar la clase o la especie. «Conceder rasgos automáticamente» se puede desactivar y sincronizar a mano.

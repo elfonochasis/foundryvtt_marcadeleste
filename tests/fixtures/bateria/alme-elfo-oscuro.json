@@ -1,0 +1,806 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Elfo Oscuro aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        4,
+        6,
+        6,
+        4,
+        1
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": 10,
+        "reqDes": 10,
+        "reqCon": null,
+        "reqInt": 10,
+        "reqSab": null,
+        "reqCar": 10,
+        "dg": 6,
+        "nivelMaximo": 10,
+        "reqLibroConjuros": true,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos",
+                "descripcion": null
+            }
+        ],
+        "movBase": 40,
+        "movCombate": 13,
+        "movCarrera": 80,
+        "movCargado": 20,
+        "cargaMaxima": 30,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "<p>Bueno</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "2",
+                "texto": "Caja verde",
+                "descripcion": null
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": null
+            }
+        ],
+        "slug": "elfo-oscuro",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 17,
+        "nombre": "Elfo Oscuro",
+        "descripcion": "<p><strong>Requisitos:</strong> FUE 10, DES 10, INT 10 y CAR 10<br /><strong>Característica Principal:</strong> Fuerza, Destreza e Inteligencia (FUE, DES y INT)<br /><strong>Dado de golpe:</strong> 1d6<br /><strong>Nivel Máximo:</strong> 10</p>\n<p>En el mundo de Aventuras de la Marca del Este, los elfos oscuros (también conocidos como elfos de la sombra) son las criaturas humanoides más terribles y peligrosas que aventurero alguno pueda encontrarse en sus andanzas. Estos extraordinarios seres son odiados y temidos por todo Valion y Cirinea, y rara vez se pueden encontrar fuera de Ziyarid, más allá de sus ciudades subterráneas, fundamentalmente la mítica Xorandor. Sea como fuere, y gracias a sus portales mágicos, pueden trasladarse a cualquier punto del mundo para sembrar el caos y la destrucción doquiera uno pueda imaginar. Por todo ello, es aconsejable que el Narrador controle con celo la creación de estos personajes, y su idoneidad para con la campaña a desarrollar, ya que son un tipo de aventureros con los que, dads sus condiciones particulares, resulta muy complicado jugar.</p>\n<p>Los elfos oscuros miden entre 1,50 y 1,70 metros, con un peso aproximado de 60-70 kilogramos. Estas criaturas pueden llegar a vivir cientos de años, nadie sabe exactamente cuántos, pero algunos eruditos hablan de 400 e incluso 500 años. Los elfos de la sombra son individuos taciturnos, atléticos y extramadamente agraciados, con generosas cabelleras de color blanco níveo o gris perla, aunque algunos pocos individuos poseen cabellos negros brillantes. Su piel tiende a adquirir una tonalidad grisácea apagada, pero algunos elfos negros pueden mostrar tonalidades verdosas oscuras o más oscuras aún, como el ébano. Sus ojos son grandes, almendrados en su forma, y suelen ser de color rojo, azul celeste, lila, naranja o gris. Conformen avanzan en edad, los ojos tienden a tornarse completamente blancos, y la mirada gélida de estos ojos lechosos, como sudario de muerto, irradia una malevolencia más allá de este mundo.</p>\n<p>Los elfos oscuros son siempre caóticos, aunque, con el permiso del Narrador, pueden darse excepciones a esta norma. Estas criaturas poseen una infravisión con un alcance de 30 metros y pueden detectar puertas secretas con 1-3 en 1d6. Los elfos de la sombra también son consumados luchadores, y pueden usar cualquier arma o armadura existente con una solutra sorprendente. Además, pueden moverse en silencio y ocultarse en las sombras con facilidad, amén de contar con una extraordinaria resistencia a la magia y a los venenos, junto a la capacidad innata para lanzar conjuros.</p>\n<p>Los elfos oscuros emplean la tabla de salvación y la tabla de ataque de los elfos.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "verde",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 32500,
+            "dg": null,
+            "tsVenenos": 10,
+            "tsVaritas": 11,
+            "tsParalisis": 11,
+            "tsAliento": 13,
+            "tsConjuros": 13,
+            "conjurosN0": null,
+            "conjurosN1": 3,
+            "conjurosN2": 3,
+            "conjurosN3": 2,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [],
+            "id": 226,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "4",
+                        "texto": "Detectar puertas secretas",
+                        "descripcion": "Detectar puertas secretas"
+                    },
+                    "value": 3,
+                    "id": 515
+                },
+                {
+                    "habilidad": {
+                        "codigo": "8",
+                        "texto": "Ocultarse",
+                        "descripcion": "Ocultarse"
+                    },
+                    "value": 47,
+                    "id": 533
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 43,
+                    "id": 534
+                },
+                {
+                    "habilidad": {
+                        "codigo": "111",
+                        "texto": "Resistencia a la magia",
+                        "descripcion": null
+                    },
+                    "value": 27,
+                    "id": 535
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 22,
+                "ataqueCAm5": 21,
+                "ataqueCAm4": 20,
+                "ataqueCAm3": 19,
+                "ataqueCAm2": 18,
+                "ataqueCAm1": 17,
+                "ataqueCA0": 16,
+                "ataqueCA1": 15,
+                "ataqueCA2": 14,
+                "ataqueCA3": 13,
+                "ataqueCA4": 12,
+                "ataqueCA5": 11,
+                "ataqueCA6": 10,
+                "ataqueCA7": 9,
+                "ataqueCA8": 8,
+                "ataqueCA9": 7,
+                "id": 161
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 627,
+            "nombre": "Protección contra el Mal",
+            "cantidad": 1,
+            "efecto": "Penaliza -1 el ataque de criaturas malignas y da +1 a las salvaciones del lanzador.",
+            "descripcion": "<p>Este hechizo crea una esfera invisible en torno al cuerpo del lanzador, de manera que todo ataque perpetrado por criaturas malignas será penalizado en las tiradas de ataque con -1, mientras que el conjurador ganará un +1 a todas sus tiradas de salvación mientras dure el efecto del conjuro. Adicionalmente, todo individuo bajo los efectos de un conjuro de Hechizar Persona no podrá atacar al conjurador. Este conjuro no contrarresta los efectos dañinos de un Proyectil Mágico.</p>",
+            "alcance": "0",
+            "duracion": "6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 932,
+            "nombre": "Encontrar familiar",
+            "cantidad": 1,
+            "efecto": "Invoca un animal familiar vinculado al mago, con puntos de golpe y salvaciones propias.",
+            "descripcion": "<p>Con este conjuro el lanzador llama a un familiar para que sea su compañero, normalmente un animal pequeño. Una vez que éste aparece, se crea un vínculo entre el animal y el lanzador que permite a este último dar breves órdenes al familiar. El conjuro, adicionalmente, vincula los poderes sensoriales del familiar con los de su amo. El familiar obtenido tendrá 3 puntos de inteligencia más de lo normal, amén de 4 puntos de golpe + 1 punto de golpe por nivel de lanzador y su CA será de 6. Además sus tiradas de salvación serán las de su amo (en caso de superarlas no sufrirá daño, de lo contrario sólo la mitad). Su longevidad estará unida a la de su amo y no envejecerá mientras continúen juntos. El familiar ha de permanecer en contacto con el amo, siempre que se halle a más de 1,5 km de distancia pierde 1 pg al día, cuando llegue a cero morirá. El fallecimiento del familiar por cualquier causa obliga al amo a realizar una tirada de salvación contra muerte, si falla, el lanzador morirá, si la pasa perderá un punto de constitución (CON) de forma permanente y no podrá llamar a otro familiar hasta transcurrido un año. Las órdenes que se pueden dar al familiar son muy básicas, así como las respuestas de mismo. El familiar no puede realizar acciones complejas y tendrá todas las dificultades propias de su especie; el amo no puede ver, ni oír a través de su familiar, este le podrá transmitir de manera básica lo que escuche u observe. Cuando es conjurado este poderoso arcano, el mago ha de lanzar 1d8 y mirar en la siguiente tabla para ver que familiar encuentra. Cada uno de ellos concederá al mago un poder especial, siempre y cuando el familiar esté con él, pero no puede elegir que familiar encuentra. Si no encuentra ninguno, no podrá volver a lanzar el conjuro hasta transcurrido un año:</p><table><tbody><tr><td><b>Tirada d20</b></td><td><b>Familiar *</b></td><td><b>Poderes sensoriales</b></td></tr><tr><td>1</td><td>Gato</td><td>Visión nocturna 10 metros</td></tr><tr><td>2</td><td>Cuervo</td><td>+1 punto de inteligencia</td></tr><tr><td>3</td><td>Rata</td><td>+1 Tiradas de salvación</td></tr><tr><td>4</td><td>Búho</td><td>+1 punto de sabiduría</td></tr><tr><td>5</td><td>Sapo</td><td>+1 punto de golpe</td></tr><tr><td>6<br />7</td><td>Comadreja</td><td>+1 tiradas de sorpresa e iniciativa</td></tr><tr><td>8</td><td colspan=\"2\">Nada Ningún familiar disponible</td></tr></tbody></table><p>El Narrador puede sustituir éstos animales por otros que estime convenientes, o que sean más típicos de la zona en la que se encuentren los aventureros, en cualquier caso, con parecidas características y otorgando poderes similares.</p>",
+            "alcance": "1,5 km./nivel",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 685,
+            "nombre": "Disco Flotante de Nébula",
+            "cantidad": 0,
+            "efecto": "Crea un disco invisible y flotante que sigue al lanzador y carga hasta 1.000 kg.",
+            "descripcion": "<p>Este conjuro crea un disco mágico que flota cerca del lanzador de manera invisible. El disco tiene las mismas dimensiones y forma que un escudo mediano. Sobre él se puede acomodar una carga de hasta un máximo de 1.000 kilogramos.</p><p>El escudo flotante no puede crearse en el mismo espacio que ocupe otra estructura o criatura; y flotará a la altura de la cintura del lanzador, manteniendo esa posición y siguiendo al conjurador allá donde vaya a una distancia máxima de 2 metros. El disco flotante no podrá usarse como arma, debido a su entidad nebulosa. Cuando la duración del conjuro llegue a su fin, el disco desaparecerá, dejando caer todo equipo o pertrecho que sostuviera.</p>",
+            "alcance": "0 metros",
+            "duracion": "6 tyrnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 738,
+            "nombre": "Rostro cadavérico",
+            "cantidad": 0,
+            "efecto": "Transforma un rostro en un semblante cadavérico que da bonificación a sorpresa y causa miedo.",
+            "descripcion": "<p>Este conjuro nigromántico permite al lanzador transformar su rostro, o el de aquel que toque, en el horrible semblante de un muerto, de un cadáver en descomposición. El efecto de esta ilusión es tan poderoso e impactante, que el lanzador o la persona afectada, ganará un bonificador +1 a su tirada de sorpresa. Adicionalmente, toda criatura de 1 DG o menos, deberá realizar una tirada de salvación contra miedo para no caer presa del pánico y huir por 1d4 asaltos. Si el hechizo es lanzado sobre una criatura no amistosa, ésta tendrá derecho a una tirada de salvación contra conjuros para evitar sus efectos.</p>",
+            "alcance": "Toque",
+            "duracion": "2 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 687,
+            "nombre": "Cerrar Portal",
+            "cantidad": 1,
+            "efecto": "Bloquea mágicamente una puerta como si tuviera cerrojo; lo anula Abrir o Disipar Magia.",
+            "descripcion": "<p>Este conjuro bloqueará mágicamente una puerta, o simi- lar, como si poseyera una cerradura u otro tipo de cerrojo. Un conjuro de Apertura o Disipar Magia cancelará los efectos de Cerrar Portal.</p>",
+            "alcance": "3 metros",
+            "duracion": "2d6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 934,
+            "nombre": "Cambiar el yo",
+            "cantidad": 0,
+            "efecto": "Cambia el aspecto del lanzador a otro humanoide, sin darle propiedades especiales.",
+            "descripcion": "<p>Mediante este conjuro el lanzador puede cambiar su propio aspecto, incluyendo la ropa y el equipo que lleve en ese momento. El conjurador puede transformarse en cualquier criatura bípeda de aspecto humanoide que desee alterando su cuerpo, aunque el tamaño no puede variar más de 0,5 metros. Además el lanzador mantendrá sus características, pues esta alteración no le concede ninguna propiedad, especial o no, que tenga el tipo de criatura en la que se transforme.</p><p>Si el lanzador una vez transformado actúa de manera extraña en comparación a como debe actuar según su nuevo aspecto, las criaturas que lo vean tienen derecho a una tirada de salvación contra conjuros (o una tirada de Inteligencia, a discreción del Narrador) para percatarse del engaño.</p>",
+            "alcance": "0",
+            "duracion": "Nivel del lanzador +6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 633,
+            "nombre": "Detectar lo invisible",
+            "cantidad": 1,
+            "efecto": "Permite descubrir objetos o criaturas invisibles dentro del alcance del conjuro.",
+            "descripcion": "<p>Gracias a este efecto arcano, el lanzador será capaz de descubrir aquellos objetos o individuos que se mantienen invisibles dentro del alcance del conjuro.</p>",
+            "alcance": "3 m por nivel",
+            "duracion": "6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 637,
+            "nombre": "Levitar",
+            "cantidad": 1,
+            "efecto": "Hace levitar verticalmente al receptor u objeto elegido, sin poder desplazarse en horizontal.",
+            "descripcion": "<p>Usando este hechizo se crea un efecto mágico que produce que el receptor, u objeto elegido, leviten sobre el suelo, arriba y abajo, a voluntad del conjurador. No obstante, no podrá desplazarse horizontalmente por sí mismo.</p>",
+            "alcance": "0",
+            "duracion": "6 t + 1 x nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1041,
+            "nombre": "Camuflaje",
+            "cantidad": 0,
+            "efecto": "Mimetiza a una criatura por nivel con el entorno, ocultándola si se mueve despacio.",
+            "descripcion": "<p>El conjuro Camuflaje permite mimetizar a una criatura por nivel con el entorno natural en el que se encuentre. De este modo, el conjuro trocará la piel y ropajes del individuo afectado para que se mezcle con la vegetación y accidentes geográficos presentes en su entorno aledaño, tornando así muy complicada su localización, incluso para criaturas dotadas de infravisión y visión en la oscuridad. Los personajes afectados por este conjuro retendrán todas sus capacidades innatas y mágicas, y podrán abandonar su condición de camuflados a su antojo. Los individuos camuflados de esta manera podrán moverse, pero muy lentamente; si se movieran a velocidad normal o incrementada, el conjuro dejará de surtir efecto inmediatamente.</p>",
+            "alcance": "Toque",
+            "duracion": "1 turno/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1044,
+            "nombre": "Daga Voladora de Malifax",
+            "cantidad": 0,
+            "efecto": "Encanta una daga que ataca dos veces por asalto y vuelve a la mano.",
+            "descripcion": "<p>El hechicero podrá encantar una daga, cuchillo o arma similar para lanzarla con precisión hacia un objetivo dentro de su alcance y siempre en línea recta. Este efecto se resolverá como un ataque como si el mago dispusiera de dos niveles adicionales. Además, el daño que produzca el arma se incrementará en 1d4 adicional, considerándose la daga o cuchillo así encantado como un arma mágica +1. Tras el primer ataque, el arma volverá a las manos del conjurador, que podrá elegir otro destinatario para un segundo ataque. Sin embargo, una criatura golpeada por el arma tiene derecho a realizar una tirada de Destreza para intentar atrapar la daga mágica, seguida de una tirada de Fuerza para romper el encantamiento. Si cualquiera de estas tiradas fallara, el arma regresará velozmente a la mano del mago.</p>",
+            "alcance": "20 metros",
+            "duracion": "2 asaltos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 635,
+            "nombre": "Imagen Reflejada",
+            "cantidad": 1,
+            "efecto": "Crea 1d4 reflejos ilusorios del mago que absorben ataques hasta desaparecer uno a uno.",
+            "descripcion": "<p>Gracias a este conjuro, el mago podrá crear 1d4 reflejos de su propia imagen que imitarán todos sus movimientos, siendo indistinguibles. Estas imágenes aparecerán próximas al lanzador y se moverán a la par que él mismo. El lanzador no necesita mantener la concentración y sus imágenes reflejadas permanecerán junto a él hasta que se agote el conjuro. Las imágenes no son reales y no pueden, por tanto, realizar tareas, pues son una mera ilusión. Cualquier ataque sobre el lanzador golpeará primero contra una de estas imágenes, haciendo que desaparezca hasta que no quede ninguna.</p>",
+            "alcance": "0",
+            "duracion": "6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 639,
+            "nombre": "Luz Permanente",
+            "cantidad": 0,
+            "efecto": "Crea un globo de luz permanente de 20 metros de radio, o ciega a alguien.",
+            "descripcion": "<p>Este conjuro crea un globo de luz que ilumina un área de 20 metros de radio. La luz que emite el orbe es más brillante que la de una antorcha, pero de menor intensidad que la luz diurna natural. El globo iluminará de forma ininterrumpida, a menos que se extinga por medios mágicos (por ejemplo, con un conjuro de disipar magia). Este hechizo también puede emplearse para cegar a un contrincante, lanzándolo a los ojos, en cuyo caso, el receptor deberá superar una tirada de salvación contra conjuros para evitar quedar cegado durante 12 turnos.</p>",
+            "alcance": "40 metros",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 646,
+            "nombre": "Infravisión",
+            "cantidad": 1,
+            "efecto": "Permite ver en la oscuridad hasta 20 metros, como si tuviera infravisión natural.",
+            "descripcion": "<p>El conjurador, u otra criatura de su elección, será capaz de ver en la oscuridad con un alcance efectivo de 20 metros de distancia, como si estuviera dotado de la habilidad natural de la infravisión.</p>",
+            "alcance": "20 metros",
+            "duracion": "1 día",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 653,
+            "nombre": "Volar",
+            "cantidad": 1,
+            "efecto": "Permite al mago volar libremente a 40 metros por asalto, sin restricciones.",
+            "descripcion": "<p>Este conjuro permitirá al mago volar libremente sin limitaciones, con un índice de movimiento de 40 metros cada asalto.</p>",
+            "alcance": "0",
+            "duracion": "1d6 T+ 1xnivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1161,
+            "nombre": "Rostro de araña",
+            "cantidad": 0,
+            "efecto": "Da un mordisco venenoso mortal y hace que las arañas dejen de atacar.",
+            "descripcion": "<p>El rostro del conjurador cambia al de una araña: seis ojos en vez de dos, quelíceros en vez de labios y un fuerte pelaje en todo el rostro. Mientras dure el conjuro, el afectado obtiene un ataque de mordisco que causa 1d6 de daño e inocula un fuerte veneno al que sufre el ataque si este no logra tener éxito en una tirada de salvación contra venenos. Esto matará al infectado en 1d10 horas. Si el infectado es un elfo oscuro, este tardará 1d6 días en morir en vez del tiempo habitual. Adicionalmente a esto, ninguna araña atacará al afectado por el conjuro a menos que este la haga antes. Si el animal ya estaba atacando al afectado cuando este recibe el *rostro de araña*, cambiará de objetivo o se alejará del mismo y no volverá a atacarlo (excepto si esta lo ataca antes, como hemos especificado).</p>",
+            "alcance": "toque",
+            "duracion": "1 hora/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 876,
+            "nombre": "Sugestión",
+            "cantidad": 0,
+            "efecto": "Da una instrucción breve y razonable que la criatura obedece si falla su salvación.",
+            "descripcion": "<p>Este conjuro permite al lanzador influenciar las acciones de la criatura receptora del conjuro, el mago podrá dar unas breves instrucciones a la criatura y ésta las obedecerá. El mago ha de pronunciar en la mente de la criatura las instrucciones en un lenguaje que la misma pueda comprender, de lo contrario la sugestión no surtirá efecto. Además, las instrucciones han de ser razonables, sugerir que ataque a sus compañeros, se suicide o cosas por el estilo, no tendrá efecto sobre la criatura, sin embargo sugerir que huya, que se alíe con ellos para alcanzar una meta conjunta y demás, sí surtirá efecto sobre la criatura (queda a discreción del Narrador las acciones que pueden ser o no razonables para el individuo afectado). La víctima tiene derecho a una tirada de salvación para evitar la sugestión.</p>",
+            "alcance": "30 metros",
+            "duracion": "1 hora + 1 hora/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 16,
+            "nombre": "Virotes (20)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 5,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 47,
+            "nombre": "Cuero tachonado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 30,
+            "peso": 10,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 6,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 67,
+            "nombre": "Grilletes",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 15,
+            "peso": 1,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 88,
+            "nombre": "Tinta (vial)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 8,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 21,
+            "nombre": "Dardo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 0.5,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 35,
+            "nombre": "Martillo ligero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 1,
+            "peso": 1,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Elfo Oscuro aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Elfo Oscuro",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 10
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 11
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 11
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 13
+            }
+        },
+        "pg": 26,
+        "dg": 6,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 40,
+            "combate": 13,
+            "carrera": 80,
+            "cargado": 20,
+            "media": 37,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m"
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 3,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 6,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 43,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 27,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 6,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -3,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 5,
+            "sorprendido": 6
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 3,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 3,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 2,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Dardo",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d4",
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Martillo ligero",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d4+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

@@ -1,0 +1,727 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Druida aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": true,
+        "sab": true,
+        "car": false
+    },
+    "pg": [
+        6,
+        8,
+        6,
+        5,
+        8
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin",
+        "Druídico"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 8,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "138",
+                "texto": "Conjuros divinos",
+                "descripcion": null
+            },
+            {
+                "codigo": "139",
+                "texto": "Conocimiento de la naturaleza",
+                "descripcion": null
+            },
+            {
+                "codigo": "140",
+                "texto": "Lenguaje druídico",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "druida",
+        "juego": "clme",
+        "armasPermitidasModo": "lista",
+        "armasPermitidas": [
+            "arco-corto",
+            "arco-corto-compuesto",
+            "arco-largo",
+            "arco-largo-compuesto",
+            "baston",
+            "cimitarra",
+            "daga",
+            "espada-corta",
+            "espada-larga",
+            "garrote",
+            "guadana",
+            "hacha-de-mano",
+            "honda",
+            "hoz",
+            "martillo-de-guerra",
+            "martillo-ligero",
+            "maza",
+            "lanza"
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "sab"
+        ],
+        "id": 45,
+        "nombre": "Druida",
+        "descripcion": "<p><strong>Característica principal:</strong> sabiduría (SAB)<br /><strong>Dado de golpe:</strong> d8<br /><strong>Alineamiento:</strong> cualquiera neutral<br /><strong>Armas:</strong> arcos, bastón, cimitarra, daga, espada corta, espada larga, garrote, guadaña, hacha de mano, honda, hoz, martillos, maza, lanza<br /><strong>Armaduras:</strong> solo armaduras de cuero</p><p>Los druidas son personas con una especial conexión con la naturaleza, devotos, sabios y ponderados individuos, que porfían por el equilibrio de todas las cosas que existen en la naturaleza. Creen firmemente que la tierra y el mar son padres y madres de todo en la vida, y por ende lo más importante, algo trascendental que debe ser protegido a toda costa.</p><p>Los druidas son personas solitarias, aunque forman parte de una comunidad global consagrada a venerar y proteger los bienes naturales que los dioses, por su mediación divina, han puesto a disposición de sus criaturas. Los aspirantes a druida entran a formar parte de tal sociedad por medio de rituales secretos. Normalmente, todos los druidas forman parte de un círculo druídico, aunque algunos de ellos están tan aislados que jamás han llegado a ver a los compañeros de más categoría ni a participar en las reuniones del grupo.</p><p>Podría considerarse a los druidas como clérigos de la naturaleza, pudiendo manejar cualquier arma, aunque suelen decantarse por bastones, cimitarras, hoces, hondas y dagas. Solo pueden llevar armaduras de cuero, incluyendo cuero tachonado, lo que les permite moverse con libertad y agilidad en la naturaleza. También pueden portar escudos, pero solo si están fabricados con madera. Los aventureros druidas podrán emplear objetos mágicos destinados a clérigos, pero no así pergaminos, ya que su lista de conjuros de los druidas es sensiblemente diferente. Los druidas no tienen poder sobre los muertos vivientes, así que no pueden expulsarlos, destruirlos o controlarlos en modo alguno.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 17001,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": 4,
+            "conjurosN1": 3,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 2,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "148",
+                    "texto": "Resistencia a los elementos",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "149",
+                    "texto": "Zancada de la floresta",
+                    "descripcion": null
+                }
+            ],
+            "id": 729,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [
+        {
+            "id": 1465,
+            "nombre": "Muro de viento",
+            "cantidad": 1,
+            "efecto": "Crea una ráfaga de viento que desvía objetos ligeros, flechas y criaturas voladoras pequeñas.",
+            "descripcion": "<p>Muro de viento permite al lanzador crear una ventolera a modo de barrera, cubriendo 6 metros de largo por 3 metros de altura. El viento huracanado que forma este muro impedirá el paso de criaturas voladoras pequeñas (menores que un águila). Así mismo, flechas y virotes, incluso lanzas o jabalinas, serán desviadas por efecto del viento. También impide el paso de gases y criaturas en forma gaseosa (aunque no detendrá a una criatura incorpórea).</p>",
+            "alcance": "15 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1199,
+            "nombre": "Amistad animal",
+            "cantidad": 1,
+            "efecto": "Gana la amistad natural de un animal, al que puede enseñar de 3 a 6 trucos.",
+            "descripcion": "<p>Gracias a este conjuro, el lanzador puede ganarse la amistad de un animal. La amistad del animal será natural y no de naturaleza mágica, y perdurará en el tiempo. Sin embargo, el animal tiene derecho a una tirada de salvación de CAR para evitar los efectos del hechizo. El conjurador podrá enseñar de 3 a 6 trucos al animal, a discreción del Narrador. Con todo, el animal seguirá siendo un animal, y no ganará en inteligencia tras ser afectado por este sortilegio. No obstante, defenderá al lanzador ante el ataque de otros animales.</p>",
+            "alcance": "15 metros",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1 min",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CAR niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1226,
+            "nombre": "Bastón cambiante",
+            "cantidad": 1,
+            "efecto": "Transforma un bastón en un treant animado que obedece al lanzador hasta que sea destruido o expire el conjuro.",
+            "descripcion": "<p>Gracias a este conjuro, el lanzador puede transformar un bastón en una criatura animada tipo planta similar a un treant (árbol viviente), con sus mismas características, salvo que no podrá convocar a otras criaturas del bosque o animar a otros árboles, como hacen los verdaderos treants. Esta criatura combatirá como un treant, y obedecerá todas las órdenes del druida hasta que sea destruido o se llegue a la duración máxima del conjuro.</p>",
+            "alcance": "toque",
+            "duracion": "1 hora/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1502,
+            "nombre": "Pirotecnia",
+            "cantidad": 1,
+            "efecto": "Convierte una llama cercana en fuegos artificiales que ciegan en 30 metros (salvación de DES) o en una nube de humo asfixiante.",
+            "descripcion": "<p>El lanzador podrá elegir una fuente de fuego próxima, bien una antorcha o fanal, fuego, hoguera o similar, y emplear dicha llama para crear efectos pirotécnicos (fuegos artificiales), una deflagración de fuego o una densa nube de humo negro. Los fuegos artificiales serán brillantes y cegadores, de colores vivos e intensos. Dichos efectos cegarán momentáneamente a cualquier criatura dentro de un área de 30 metros durante 1d4 asaltos (una tirada de salvación de DES anula este efecto). La resistencia a la magia también evita los efectos de la ceguera. El humo producido se extenderá por un área de 12 metros, entorpeciendo la visión y causando asfixia y tos a todos los presentes dentro de la misma durante 1 asalto por nivel del lanzador.</p>",
+            "alcance": "45 metros",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "ver texto",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1234,
+            "nombre": "Buenas bayas",
+            "cantidad": 1,
+            "efecto": "Encanta bayas que alimentan como una comida completa y curan 1 punto de golpe cada una, máximo 8 cada 8 horas.",
+            "descripcion": "<p>El druida puede encantar un puñado de bayas o frutos de cualquier tipo, que podrán alimentar a un individuo como si hubiera ingerido una comida completa. Además, cada baya permite recuperar 1 punto de golpe. Solo se pueden comer 8 bayas cada 8 horas.</p>",
+            "alcance": "ver texto",
+            "duracion": "1 día/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1199,
+            "nombre": "Amistad animal",
+            "cantidad": 1,
+            "efecto": "Gana la amistad natural de un animal, al que puede enseñar de 3 a 6 trucos.",
+            "descripcion": "<p>Gracias a este conjuro, el lanzador puede ganarse la amistad de un animal. La amistad del animal será natural y no de naturaleza mágica, y perdurará en el tiempo. Sin embargo, el animal tiene derecho a una tirada de salvación de CAR para evitar los efectos del hechizo. El conjurador podrá enseñar de 3 a 6 trucos al animal, a discreción del Narrador. Con todo, el animal seguirá siendo un animal, y no ganará en inteligencia tras ser afectado por este sortilegio. No obstante, defenderá al lanzador ante el ataque de otros animales.</p>",
+            "alcance": "15 metros",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1 min",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CAR niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1498,
+            "nombre": "Piedra mágica",
+            "cantidad": 1,
+            "efecto": "Encanta tres piedras que golpean como armas +1, causando 1d6+1 de daño (2d6+2 a no-muertos).",
+            "descripcion": "<p>El lanzador podrá encantar tres guijarros o piedras pequeñas que golpearán con gran fuerza si son lanzados a mano o por medio de una honda. La criatura que use estas piedras podrá lanzar las mismas con un bonificador de +1 a la tirada de ataque, causando 1d6+1 puntos de daño (2d6+2 de daño contra muertos vivientes).</p>",
+            "alcance": "toque",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1200,
+            "nombre": "Animal mensajero",
+            "cantidad": 1,
+            "efecto": "Hechiza a un pequeño animal para que lleve un objeto o mensaje a un lugar conocido cercano.",
+            "descripcion": "<p>El lanzador podrá hechizar a un pequeño animal de la zona para que transporte un pequeño objeto o un mensaje escrito. El animal solo puede llevarlo a un lugar bien conocido por el lanzador y que no se encuentre muy lejos (a discreción del Narrador según el tipo de animal). El animal viajará hasta la localización y esperará allí hasta que expire el conjuro.</p>",
+            "alcance": "15 metros",
+            "duracion": "1 día/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1400,
+            "nombre": "Inmovilizar animal",
+            "cantidad": 1,
+            "efecto": "Inmoviliza a un animal elegido, que permanece consciente, salvo que supere una salvación de SAB.",
+            "descripcion": "<p>Este conjuro nos permitirá retener a un animal de nuestra elección, el cual permanecerá inmóvil en su posición, aunque plenamente consciente de lo que ocurre a su alrededor. El animal en cuestión tiene derecho a una tirada de salvación de SAB para evitar los efectos del conjuro.</p>",
+            "alcance": "15 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "SAB niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1551,
+            "nombre": "Respirar bajo el agua",
+            "cantidad": 1,
+            "efecto": "Permite al receptor respirar con normalidad bajo el agua, como si estuviera en la superficie.",
+            "descripcion": "<p>El conjurador, u otra criatura elegida por el lanzador, puede respirar normalmente bajo el agua como si se encontrara en la superficie. Cualquier número de individuos puede recibir los beneficios de este conjuro a la vez, pero la duración de los efectos mágicos del conjuro se obtendrá dividiendo la duración total del mismo entre cada uno de los afectados. Por ejemplo, si disponemos de 6 horas de duración del conjuro y deseamos que 3 individuos puedan beneficiarse de sus efectos, cada uno de ellos podrá respirar bajo el agua no más de 2 horas.</p>",
+            "alcance": "toque",
+            "duracion": "2 horas/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CON niega",
+            "resistenciaAConjuros": "sí"
+        }
+    ],
+    "equipo": [
+        {
+            "id": 531,
+            "nombre": "Guadaña",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 18,
+            "peso": 6,
+            "dano": "2d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 4,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 551,
+            "nombre": "Armadura de cuero acolchado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 5,
+            "peso": 5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 1,
+            "ataque": null,
+            "ve": 2,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 571,
+            "nombre": "Escudo pequeño - madera",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 3,
+            "peso": 1.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 1,
+            "ataque": null,
+            "ve": 2,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 521,
+            "nombre": "Cimitarra",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 15,
+            "peso": 1.5,
+            "dano": "1d6",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 3,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 617,
+            "nombre": "Símbolo sagrado, plata",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 25,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 756,
+            "nombre": "Esmeralda",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 4000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 751,
+            "nombre": "Ónice",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 100,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Druida aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Druida",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": false,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": true,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            }
+        },
+        "pg": 38,
+        "dg": 8,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "138",
+                "texto": "Conjuros divinos"
+            },
+            {
+                "codigo": "139",
+                "texto": "Conocimiento de la naturaleza"
+            },
+            {
+                "codigo": "140",
+                "texto": "Lenguaje druídico"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            },
+            {
+                "codigo": "148",
+                "texto": "Resistencia a los elementos"
+            },
+            {
+                "codigo": "149",
+                "texto": "Zancada de la floresta"
+            }
+        ],
+        "ba_propio": 2,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 1,
+            "otros": 0,
+            "armadura": 1,
+            "total": 13,
+            "sorprendido": 11
+        },
+        "conjuros": {
+            "N0": {
+                "nivel": 4,
+                "adicionales": 0
+            },
+            "N1": {
+                "nivel": 3,
+                "adicionales": 1
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Guadaña",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 4,
+                "ataqueBaPropio": 2,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "2d4+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Cimitarra",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 4,
+                "ataqueBaPropio": 2,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d6+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "lc": {
+            "ligera": 16,
+            "media": 48
+        },
+        "habilidades": null,
+        "habilidades_extendidas": null,
+        "maestrias": null,
+        "ts": null,
+        "otras_habilidades": []
+    }
+}

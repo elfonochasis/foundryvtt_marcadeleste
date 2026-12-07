@@ -12,6 +12,7 @@ const bonus = t => { const m = /([+-]\d+)/.exec(String(t ?? "")); return m ? Num
 const html = t => (t ? `<p>${limpiar(t).replace(/\n+/g, "</p><p>")}</p>` : "");
 export const base_ac = (buscar, n) => buscar("equipment", n)?.system?.acBonus ?? 0;
 const JUEGOS = { alme: "aventuras", clme: "cronicas" };
+const TIPO_ES = { weapon: "arma", armor: "armadura", equipment: "equipo", consumable: "consumible", spell: "conjuro" };
 const MONEDAS = { mpl: "pt", mo: "oro", me: "electrum", mp: "plata", mc: "cobre" };
 
 /** Nombre de clase probable: «Guerrero de Xorandor» → «Guerrero» si la variante no existe en los compendios. */
@@ -20,10 +21,11 @@ const nombresClase = n => [limpiar(n), limpiar(n).replace(/\s+de Xorandor$/i, ""
 /**
  * @param {object} json  Personaje del generador.
  * @param {(tipo:string, nombre:string)=>object|null} buscar  Devuelve el objeto (datos de origen) del compendio o null.
- * @returns {{actor:object, items:object[], avisos:string[]}}
+ * @returns {{actor:object, items:object[], avisos:string[], sinMapear:Object<string,string[]>}} `sinMapear`: lo que no se ha podido enlazar con el Compendio, por categoría.
  */
 export function construir(json, buscar) {
-  const avisos = [], est = json.estadisticas ?? {}, juego = JUEGOS[json.juego];
+  const avisos = [], sin = { clase: [], especie: [], objetos: [], conjuros: [], maestrias: [], habilidades: [], campos: [] };
+  const est = json.estadisticas ?? {}, juego = JUEGOS[json.juego];
   if (!juego) throw new Error(`Juego desconocido: ${json.juego}`);
   const aventuras = juego === "aventuras", A = json.caracteristicas ?? {};
   const hpTotal = num(est.pg) || lista(json.pg).reduce((t, n) => t + num(n), 0) || 1;
@@ -36,6 +38,7 @@ export function construir(json, buscar) {
     money: Object.fromEntries(Object.entries(MONEDAS).map(([k, v]) => [v, num(json.tesoro?.[k])])),
     notes: [json.descripcion && `<h3>Descripción</h3>${html(json.descripcion)}`, json.historia && `<h3>Historia</h3>${html(json.historia)}`, json.notas && `<h3>Notas</h3>${html(json.notas)}`].filter(Boolean).join("")
   };
+  if (lista(json.idiomas).some(i => /^\d+$/.test(String(i)))) sin.campos.push("Idiomas (vienen como códigos numéricos)");
   if (lista(json.idiomas).some(i => /^\d+$/.test(String(i)))) avisos.push("Los idiomas vienen como códigos numéricos y no se han importado.");
   if (est.pg && lista(json.pg).length) sys.hp.max = sys.hp.value = num(est.pg);
   // Habilidades extendidas: {"1":{nivel,nombre}} — «nivel» son los puntos gastados
@@ -45,22 +48,23 @@ export function construir(json, buscar) {
   for (const m of lista(json.maestrias)) {
     if (!(num(m.nivel) > 0)) continue;
     const nombre = limpiar(m.nombre).replace(/^maestr[ií]a (?:en|con) /i, ""), t = MASTERY_TABLES.find(t => t.names.some(a => normalizar(a) === normalizar(nombre)));
-    if (t) sys.masteries.push({ weapon: t.title, level: Math.min(5, num(m.nivel)) }); else avisos.push(`Maestría sin tabla en el Compendio: ${nombre}`);
+    if (t) sys.masteries.push({ weapon: t.title, level: Math.min(5, num(m.nivel)) }); else { avisos.push(`Maestría sin tabla en el Compendio: ${nombre}`); sin.maestrias.push(nombre); }
   }
   const items = [];
   const clonar = o => JSON.parse(JSON.stringify(o));
   /** Crea el objeto a partir del compendio (si existe) o de los datos del JSON; `sistema` se aplica encima. */
   const poner = (tipo, nombre, sistema = {}, soloNuevo = {}) => {
-    const base = buscar(tipo, nombre), it = base ? clonar(base) : { name: limpiar(nombre), type: tipo, system: { ruleset: juego, ...soloNuevo } };
+    const base = buscar(tipo, nombre); if (!base && tipo !== "spell") sin.objetos.push(`${limpiar(nombre)} (${TIPO_ES[tipo] ?? tipo})`);
+    const it = base ? clonar(base) : { name: limpiar(nombre), type: tipo, system: { ruleset: juego, ...soloNuevo } };
     delete it._id; it.system = { ...it.system, ...sistema }; items.push(it); return { it, base };
   };
   // Clase y especie
   const c = typeof json.clase === "object" ? json.clase?.nombre : json.clase, nc = nombresClase(c ?? est.datos?.clase);
   const clase = nc.map(n => buscar("class", n)).find(Boolean);
   if (clase) { const it = clonar(clase); delete it._id; items.push(it); if (nc[0] !== clase.name) avisos.push(`Clase «${nc[0]}» no existe: se usa «${clase.name}».`); }
-  else avisos.push(`Clase no encontrada: ${nc[0]}`);
+  else { avisos.push(`Clase no encontrada: ${nc[0]}`); sin.clase.push(nc[0]); }
   const esp = est.datos?.especie ?? json.especie?.nombre;
-  if (!aventuras && esp) { const e = buscar("species", esp); if (e) { const it = clonar(e); delete it._id; items.push(it); } else avisos.push(`Especie no encontrada: ${esp}`); }
+  if (!aventuras && esp) { const e = buscar("species", esp); if (e) { const it = clonar(e); delete it._id; items.push(it); } else { avisos.push(`Especie no encontrada: ${esp}`); sin.especie.push(limpiar(esp)); } }
   // Equipo
   let cuerpo = false, escudo = false;
   for (const e of lista(json.equipo)) {
@@ -85,12 +89,23 @@ export function construir(json, buscar) {
   // Conjuros: se preparan tantos como indica «cantidad»
   for (const s of lista(json.conjuros)) {
     const base = buscar("spell", s.nombre);
-    if (!base) avisos.push(`Conjuro no encontrado (se crea sin nivel): ${limpiar(s.nombre)}`);
+    if (!base) { avisos.push(`Conjuro no encontrado (se crea sin nivel): ${limpiar(s.nombre)}`); sin.conjuros.push(limpiar(s.nombre)); }
     poner("spell", s.nombre, { prepared: Math.max(1, num(s.cantidad) || 1), used: 0 }, { level: 1, range: limpiar(s.alcance), duration: limpiar(s.duracion), description: s.descripcion ?? html(s.efecto) });
   }
+  // Habilidades especiales (clase y especie) que no tienen rasgo equivalente en el Compendio
+  const rasgos = new Set(items.filter(i => ["class", "species"].includes(i.type)).flatMap(i => (i.system.features ?? []).map(f => normalizar(f.name))));
+  for (const h of lista(est.habilidades_especiales)) {
+    const t = normalizar(h.texto); if (!t) continue;
+    if (![...rasgos].some(r => r === t || r.includes(t) || t.includes(r)) && !buscar("feature", h.texto)) sin.habilidades.push(limpiar(h.texto));
+  }
+  // Campos del JSON con contenido que el importador no traslada
+  for (const [k, et] of [["armaEntrenamiento", "Arma de entrenamiento"], ["armaEspecializacion", "Arma de especialización"], ["formasSalvajes", "Formas salvajes"], ["otrasHabilidades", "Otras habilidades"]]) {
+    const v = json[k]; if (v != null && v !== "" && !(Array.isArray(v) && !v.length) && !(typeof v === "object" && !Object.keys(v).length)) sin.campos.push(et);
+  }
+  if (lista(est.otras_habilidades).length) sin.campos.push("Otras habilidades");
   const actor = { name: limpiar(json.personaje) || "Aventurero", type: "character", system: sys,
     flags: { "marca-del-este": { importacion: { id: json.id ?? null, formatoVersion: json.formatoVersion ?? null, juego: json.juego, creadoEn: json.creadoEn ?? null, reglas: json.reglas ?? null } } } };
-  return { actor, items, avisos };
+  return { actor, items, avisos, sinMapear: Object.fromEntries(Object.entries(sin).map(([k, v]) => [k, [...new Set(v)]])) };
 }
 
 /* ---------- Integración con Foundry ---------- */
@@ -109,17 +124,23 @@ export async function importar(json, { silencioso = false } = {}) {
   const mapa = await indice(), cache = new Map();
   // `buscar` es síncrona: se resuelven antes los documentos que hacen falta
   const pedidos = new Set([...lista(json.equipo).map(e => [e.esArma || String(e.tipo?.codigo) === "2" ? "weapon" : String(e.tipo?.codigo) === "1" ? "armor" : null, e.nombre]), ...lista(json.conjuros).map(s => ["spell", s.nombre])].filter(([t]) => t).map(x => x.join("|")));
-  const nombres = [...nombresClase(typeof json.clase === "object" ? json.clase?.nombre : json.clase).map(n => ["class", n]), ["species", json.estadisticas?.datos?.especie], ...lista(json.equipo).map(e => ["equipment", e.nombre]), ...lista(json.equipo).map(e => ["consumable", e.nombre]), ...[...pedidos].map(x => x.split("|"))];
+  const nombres = [...nombresClase(typeof json.clase === "object" ? json.clase?.nombre : json.clase).map(n => ["class", n]), ["species", json.estadisticas?.datos?.especie], ...lista(json.equipo).map(e => ["equipment", e.nombre]), ...lista(json.equipo).map(e => ["consumable", e.nombre]), ...lista(json.estadisticas?.habilidades_especiales).map(h => ["feature", h.texto]), ...[...pedidos].map(x => x.split("|"))];
   for (const [t, n] of nombres) { if (!n) continue; const r = mapa.get(`${t}|${normalizar(n)}`); if (r && !cache.has(`${t}|${normalizar(n)}`)) cache.set(`${t}|${normalizar(n)}`, (await r.p.getDocument(r.id)).toObject()); }
-  const { actor, items, avisos } = construir(json, (t, n) => cache.get(`${t}|${normalizar(n)}`) ?? null);
+  const { actor, items, avisos, sinMapear } = construir(json, (t, n) => cache.get(`${t}|${normalizar(n)}`) ?? null);
   const id = json.id, previo = id != null ? game.actors.find(a => a.getFlag("marca-del-este", "importacion")?.id === id) : null;
   let doc;
   if (previo) { await previo.deleteEmbeddedDocuments("Item", previo.items.map(i => i.id)); await previo.update({ name: actor.name, system: actor.system, flags: actor.flags }); doc = previo; }
   else doc = await Actor.create(actor);
   await doc.createEmbeddedDocuments("Item", items);
   if (!silencioso) ui.notifications.info(game.i18n.format(previo ? "MARCA.Import.Updated" : "MARCA.Import.Created", { name: doc.name }));
-  for (const a of avisos) ui.notifications.warn(`${doc.name}: ${a}`);
-  return { actor: doc, avisos };
+  return { actor: doc, avisos, sinMapear };
+}
+const ETIQUETAS = { clase: "Clases", especie: "Especies", objetos: "Objetos creados desde el JSON (sin entrada en el Compendio)", conjuros: "Conjuros sin entrada en el Compendio", maestrias: "Maestrías sin tabla", habilidades: "Habilidades especiales sin rasgo equivalente", campos: "Datos del JSON no trasladados" };
+const esc = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+/** Informe de lo que no se ha podido mapear: [{nombre, sinMapear}] → HTML (vacío si todo se ha enlazado). */
+export function informeSinMapear(resultados) {
+  const partes = resultados.filter(r => Object.values(r.sinMapear ?? {}).some(l => l.length)).map(r => `<section class="sin-mapear"><h3>${esc(r.nombre)}</h3>${Object.entries(r.sinMapear).filter(([, l]) => l.length).map(([k, l]) => `<p><strong>${ETIQUETAS[k] ?? k}</strong></p><ul>${l.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`).join("")}</section>`);
+  return partes.join("");
 }
 /** Diálogo: elegir uno o varios ficheros .json del generador. */
 export async function importarDialogo() {
@@ -129,5 +150,11 @@ export async function importarDialogo() {
   if (!r?.length) return;
   const out = [];
   for (const f of r) { try { out.push(await importar(JSON.parse(await f.text()))); } catch (e) { console.error(e); ui.notifications.error(`${f.name}: ${e.message}`); } }
+  const cuerpo = informeSinMapear(out.filter(Boolean).map(r => ({ nombre: r.actor.name, sinMapear: r.sinMapear })));
+  if (cuerpo) {
+    console.warn("Marca del Este | Importación: elementos sin mapear", out.filter(Boolean).map(r => [r.actor.name, r.sinMapear]));
+    await foundry.applications.api.DialogV2.prompt({ window: { title: L("MARCA.Import.UnmappedTitle") }, rejectClose: false, classes: ["marca-import-report"], position: { width: 520 },
+      content: `<p>${L("MARCA.Import.UnmappedHint")}</p><div class="import-report" style="max-height:60vh;overflow:auto">${cuerpo}</div>`, ok: { label: L("MARCA.Import.Close") } });
+  }
   return out;
 }

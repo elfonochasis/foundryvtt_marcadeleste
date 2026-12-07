@@ -1,0 +1,686 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Místico (monje) de Xorandor aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        4,
+        6,
+        6,
+        4,
+        1
+    ],
+    "idiomas": [
+        "Infracomún",
+        "Devar",
+        "Lenguaje de signos"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 13,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 13,
+        "reqCar": null,
+        "dg": 6,
+        "nivelMaximo": 16,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos",
+                "descripcion": null
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor",
+                "descripcion": "Elfo oscuro: puede lanzar Oscuridad y Fuego feérico una vez al día cada uno, sin que cuenten como conjuros memorizados ni se vean afectados por el intelecto o la armadura que porte."
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos",
+                "descripcion": "Elfo oscuro: lenguaje de signos silencioso trazado con el calor de las manos, interpretable en total oscuridad por otro elfo oscuro."
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar",
+                "descripcion": "Elfo oscuro: domina el Infracomún (lengua base de la Subterráneo) y el Devar (lengua propia de los elfos oscuros)."
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "<p>Bueno</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "15",
+                "texto": "La ciudad de Xorandor",
+                "descripcion": null
+            }
+        ],
+        "slug": "mistico-monje-de-xorandor",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 37,
+        "nombre": "Místico (monje) de Xorandor",
+        "descripcion": "<p>Versión jugable en Xorandor (Reino Subterráneo) de Místico (monje), para personajes elfos oscuros — Apéndice A de \"La ciudad de Xorandor\" (sustituye el proceso de creación de elfos oscuros de Caja Verde). Mismas estadísticas de clase base (PX, TS, BA, dado de golpe) más las características raciales de elfo oscuro: infravisión mejorada (30 m), resistencia mágica por nivel, inmunidad a los venenos naturales, conjuros raciales (Oscuridad y Fuego feérico una vez al día cada uno), lenguaje de signos e idiomas Infracomún y Devar.</p><p><strong>Nota de clase:</strong> Sin cambios mecánicos respecto a la clase base.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 17500,
+            "dg": null,
+            "tsVenenos": 10,
+            "tsVaritas": 11,
+            "tsParalisis": 12,
+            "tsAliento": 13,
+            "tsConjuros": 14,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": -4,
+            "modifMov": 49,
+            "danoMistico": "1d8",
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "33",
+                    "texto": "Alerta",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "34",
+                    "texto": "Sanación",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "42",
+                    "texto": "Ataque marcial místico (+1)",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "8",
+                    "texto": "Ataque extra por asalto",
+                    "descripcion": "Ataque extra por asalto"
+                }
+            ],
+            "id": 573,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "111",
+                        "texto": "Resistencia a la magia",
+                        "descripcion": null
+                    },
+                    "value": 27,
+                    "id": 1450
+                },
+                {
+                    "habilidad": {
+                        "codigo": "102",
+                        "texto": "Encontrar / Desactivar trampas",
+                        "descripcion": "Encontrar / Desactivar trampas"
+                    },
+                    "value": 33,
+                    "id": 1451
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 40,
+                    "id": 1452
+                },
+                {
+                    "habilidad": {
+                        "codigo": "105",
+                        "texto": "Escalar muros",
+                        "descripcion": "Escalar muros"
+                    },
+                    "value": 91,
+                    "id": 1453
+                },
+                {
+                    "habilidad": {
+                        "codigo": "106",
+                        "texto": "Esconderse en las sombras",
+                        "descripcion": "Esconderse en las sombras"
+                    },
+                    "value": 30,
+                    "id": 1454
+                },
+                {
+                    "habilidad": {
+                        "codigo": "1",
+                        "texto": "Sorprendido",
+                        "descripcion": "Sorprendido"
+                    },
+                    "value": 1,
+                    "id": 1455
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 22,
+                "ataqueCAm5": 21,
+                "ataqueCAm4": 20,
+                "ataqueCAm3": 19,
+                "ataqueCAm2": 18,
+                "ataqueCAm1": 17,
+                "ataqueCA0": 16,
+                "ataqueCA1": 15,
+                "ataqueCA2": 14,
+                "ataqueCA3": 13,
+                "ataqueCA4": 12,
+                "ataqueCA5": 11,
+                "ataqueCA6": 10,
+                "ataqueCA7": 9,
+                "ataqueCA8": 8,
+                "ataqueCA9": 7,
+                "id": 161
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 226,
+            "nombre": "Martillo de Kondor",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 10,
+            "peso": 3,
+            "dano": "1d8",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 64,
+            "nombre": "Estuche (mapa, pergamino)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 1,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 138,
+            "nombre": "Gargantilla de esmeraldas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 61,
+            "nombre": "Escarpia",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 1,
+            "peso": 2,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 116,
+            "nombre": "Aguamarina",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 1000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 62,
+            "nombre": "Espejo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 5,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 121,
+            "nombre": "Diamante azulado",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 10000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Místico (monje) de Xorandor aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Místico (monje) de Xorandor",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 10
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 11
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 12
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 13
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 14
+            }
+        },
+        "pg": 26,
+        "dg": 6,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 49,
+            "combate": 16,
+            "carrera": 98,
+            "cargado": 25,
+            "media": 46,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "28",
+                "texto": "Infravisión 30 m"
+            },
+            {
+                "codigo": "29",
+                "texto": "Inmune a los venenos"
+            },
+            {
+                "codigo": "78",
+                "texto": "Conjuros raciales de Xorandor"
+            },
+            {
+                "codigo": "79",
+                "texto": "Lenguaje de signos"
+            },
+            {
+                "codigo": "80",
+                "texto": "Idiomas: Infracomún y Devar"
+            },
+            {
+                "codigo": "33",
+                "texto": "Alerta"
+            },
+            {
+                "codigo": "34",
+                "texto": "Sanación"
+            },
+            {
+                "codigo": "42",
+                "texto": "Ataque marcial místico (+1)"
+            },
+            {
+                "codigo": "8",
+                "texto": "Ataque extra por asalto"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 33,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 91,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 30,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 27,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 5,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": 0,
+            "base_sin_armadura": 5,
+            "des": -1,
+            "total": 4,
+            "sorprendido": 5
+        },
+        "armas": [
+            {
+                "nombre": "Ataque marcial místico",
+                "ataqueCaract": 1,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "maestria": null,
+                "ataqueMagia": 0,
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Martillo de Kondor",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d8+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

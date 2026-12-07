@@ -1,0 +1,795 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Ilusionista aleatorio #1261",
+    "jugador": null,
+    "juego": "clme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 13,
+        "int": 11,
+        "sab": 13,
+        "car": 13
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": true,
+        "sab": true,
+        "car": false
+    },
+    "pg": [
+        2,
+        4,
+        2,
+        1,
+        4
+    ],
+    "idiomas": [
+        "Común",
+        "Orco",
+        "Goblin"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": null,
+        "dg": 4,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": true,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "167",
+                "texto": "Conjuros arcanos",
+                "descripcion": null
+            },
+            {
+                "codigo": "87",
+                "texto": "Disfraz",
+                "descripcion": null
+            }
+        ],
+        "movBase": null,
+        "movCombate": null,
+        "movCarrera": null,
+        "movCargado": null,
+        "cargaMaxima": null,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": null,
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "slug": "ilusionista",
+        "juego": "clme",
+        "armasPermitidasModo": "lista",
+        "armasPermitidas": [
+            "baston",
+            "daga",
+            "dardo",
+            "garrote"
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": [
+            "int"
+        ],
+        "id": 47,
+        "nombre": "Ilusionista",
+        "descripcion": "<p><strong>Característica principal:</strong> inteligencia (INT)<br /><strong>Dado de golpe:</strong> d4<br /><strong>Alineamiento:</strong> cualquiera<br /><strong>Armas:</strong> bastón, daga, dardo y garrote<br /><strong>Armaduras:</strong> ninguna</p><p>Los ilusionistas usan la magia para alterar lo que los demás perciben a través de sus sentidos. Su magia arcana crea imágenes y sonidos falsos, altera los sentidos, afecta a la mente y, en algunos casos, es capaz de cambiar la propia realidad. El ilusionista es un tipo de hechicero poco común y, en no pocos casos, subestimado. Sin embargo, son muy apreciados por su comprensión de los procesos mentales seguidos por la mayoría de las especies inteligentes.</p><p>A menudo, encontraremos a los ilusionistas sirviendo como altos cargos del gobierno, sirviéndose de sus habilidades para influenciar tanto a los súbditos de alta cuna como a los de baja, retorciendo y dirigiendo los deseos de cualquiera que pueda ser de utilidad o represente un peligro potencial. Los más poderosos de los ilusionistas pueden incluso convertir a un grupo de bandidos en los más leales de los soldados, y en completos incapaces a los más brillantes generales y militares.</p><p>En la ambientación de la Marca del Este, los ilusionistas, al igual que los magos, sienten un gran respeto por Nébula. Sin embargo, la mayoría consideran a Silas el Indiferente como su patrón, seguramente por su carácter impredecible y su poder para alterar la realidad cada vez que se hace presente en el firmamento. Algunas leyendas antiguas explican que fue el propio Silas quien enseñó su arte al primero de los ilusionistas, un conjurador de gran poder conocido solo como Dejavú.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20801,
+            "dg": null,
+            "tsVenenos": 0,
+            "tsVaritas": 0,
+            "tsParalisis": 0,
+            "tsAliento": 0,
+            "tsConjuros": 0,
+            "conjurosN0": 5,
+            "conjurosN1": 4,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": 1,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "169",
+                    "texto": "Sentidos agudizados (+2)",
+                    "descripcion": null
+                }
+            ],
+            "id": 769,
+            "habilidades": [],
+            "ataqueCA": null
+        }
+    },
+    "especie": {
+        "juego": "clme",
+        "slug": "semiorco",
+        "fuentes": [
+            {
+                "codigo": "17",
+                "texto": "Crónicas de la Marca del Este",
+                "descripcion": null
+            }
+        ],
+        "numCaracteristicasPrincipales": 1,
+        "caracteristicasPrincipalesElegibles": null,
+        "modifFue": 1,
+        "modifDes": null,
+        "modifCon": 1,
+        "modifInt": null,
+        "modifSab": null,
+        "modifCar": -2,
+        "lenguajes": [
+            "común",
+            "orco",
+            "goblin"
+        ],
+        "tamano": {
+            "codigo": "mediano",
+            "texto": "Mediano",
+            "descripcion": null
+        },
+        "movBase": 10,
+        "esperanzaVidaMaxima": 60,
+        "edadMedia": 30,
+        "edadMadura": 45,
+        "clasesPredilectas": [
+            "asesino",
+            "barbaro",
+            "clerigo",
+            "explorador",
+            "guerrero",
+            "ladron"
+        ],
+        "modificadoresClase": {
+            "explorador": "+2 a rastrear"
+        },
+        "habilidadesEspeciales": [
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m",
+                "descripcion": null
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia",
+                "descripcion": null
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado",
+                "descripcion": null
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades",
+                "descripcion": null
+            }
+        ],
+        "infravision": 18,
+        "rc": null,
+        "id": 8,
+        "nombre": "Semiorco",
+        "descripcion": "<p><strong>Características primarias:</strong> una según la clase de aventurero y una de libre elección<br /><strong>Modificadores a las características:</strong> +1 a la fuerza (FUE), +1 a la constitución (CON), -2 en carisma (CAR)<br /><strong>Lenguajes:</strong> común, orco, goblin. A discreción del Narrador también pueden disponer de un lenguaje humano regional dependiendo del trasfondo y orígenes del aventurero<br /><strong>Tamaño:</strong> mediano<br /><strong>Rango de movimiento:</strong> 10 metros<br /><strong>Esperanza de vida:</strong> hasta 60 años. Alcanzan la edad media a los 30, y la madura a los 45<br /><strong>Clases predilectas:</strong> asesino, bárbaro, clérigo, explorador, guerrero, ladrón<br /><strong>Modificadores como explorador:</strong> +2 a rastrear</p><p>Muy rara vez, gracias a los dioses, y por avatares infaustos y terribles acontecimientos, nace una de estas criaturas, fruto de la unión del orco y el hombre. Aunque también corren rumores de experimentos a cargo de magos desequilibrados que buscan guardaespaldas eficientes en músculo y con el entendimiento justo para seguir órdenes sin cuestionarlas. Sea cual sea el origen de estos seres atribulados, son de común rechazados por las dos comunidades con las que comparten rasgos. De ahí que, la inmensa mayoría de los mismos, elija la vida errante del aventurero.</p><p>Los semiorcos, debido a su sangre híbrida, son de constitución más recia que los humanos, musculosos, altos y robustos, aunque algo desgarbados y de rasgos terribles, destacando sus mandíbulas prominentes, pómulos marcados y sienes despejadas y angulosas. Suelen pesar entre 90 y 120 kilos y medir algo más de 1,80, pudiendo llegar a los dos metros de altura con facilidad. Su piel suele adquirir una tonalidad tostada y los ojos son oscuros como la brea caliente. El cabello y vello corporal de un semiorco es parduzco y grueso.</p>",
+        "habilidades": null
+    },
+    "conjuros": [
+        {
+            "id": 1414,
+            "nombre": "Leer magia",
+            "cantidad": 1,
+            "efecto": "Permite leer escritura arcana, runas y pergaminos mágicos; ya leídos, no hace falta repetirlo.",
+            "descripcion": "<p>Este hechizo permitirá al lanzador leer cualquier escritura de índole arcana, así como runas y escritos mágicos en pergaminos y similares. No obstante, una vez que el lanzador lea un pergamino o escritura arcana, el contenido podrá releerse sin tener que lanzar de nuevo el conjuro. Todos los libros de conjuros están protegidos usando escritura arcana y solo sus propietarios pueden estudiarlos sin tener que recurrir a este sortilegio. Por tanto, los libros de conjuros pertenecientes a otros conjuradores desconocidos que los aventureros encuentren en el curso de sus exploraciones requerirán del uso de este conjuro para su lectura.</p>",
+            "alcance": "-",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1397,
+            "nombre": "Implantar emoción",
+            "cantidad": 1,
+            "efecto": "Induce desesperanza, miedo, odio o rabia en criaturas de un área de 8 por 8 metros, con salvación de CAR.",
+            "descripcion": "<p>Este hechizo induce una poderosa emoción en las mentes de las criaturas dentro de un área de 8 x 8 metros. El lanzador puede elegir qué emoción infligir, y las víctimas pueden evitar los efectos mediante una tirada de salvación de CAR:</p><p><strong>Desesperanza:</strong> -2 a todas las tiradas de salvación, característica, ataque y daño. Cancela un sentimiento de odio.</p><p><strong>Miedo:</strong> las víctimas huyen como si estuvieran bajo los efectos del conjuro miedo. Cancela un sentimiento de rabia.</p><p><strong>Odio:</strong> las criaturas se vuelven violentas y hostiles. +2 a todas las tiradas de salvación, característica, ataque y daño. Cancela un sentimiento de desesperanza.</p><p><strong>Rabia:</strong> las víctimas se ven sujetas a una intensa rabia que las empuja a combatir. Bonificador de +2 a las puntuaciones de FUE y CON. +1 a las tiradas de salvación contra miedo. -1 a la CA. Cancela un sentimiento de miedo.</p>",
+            "alcance": "50 metros",
+            "duracion": "concentración",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CAR niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1408,
+            "nombre": "Invisibilidad extendida de Dejavú",
+            "cantidad": 1,
+            "efecto": "Vuelve invisible un objeto inmóvil de hasta 3 por 3 metros, hasta que se mueva o alguien lo detecte con INT.",
+            "descripcion": "<p>Este hechizo solo funciona sobre objetos inmóviles y sin vida que no midan más de 3 metros de alto x 3 metros de ancho. Los efectos del conjuro hacen que el objeto se vuelva temporalmente invisible. La invisibilidad termina inmediatamente si el objeto se mueve o una criatura que busque activamente dicho objeto tiene éxito en una tirada de salvación de INT.</p>",
+            "alcance": "toque",
+            "duracion": "1 día/nivel",
+            "tiempoLanzamiento": "4",
+            "componentes": "V",
+            "tiradaDeSalvacion": "INT niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1512,
+            "nombre": "Prestidigitación",
+            "cantidad": 0,
+            "efecto": "Produce pequeños trucos arcanos a voluntad: limpiar, teñir, calentar, enfriar o mover objetos pequeños, o crear humo y sonidos menores.",
+            "descripcion": "<p>Este truco arcano puede originar diversos efectos a voluntad del lanzador. Por ejemplo, puede limpiar, ensuciar o alterar el color de un objeto pequeño (no más de 30 centímetros cúbicos). También es posible calentar o enfriar un objeto pequeño o sustancia (no más de un litro). Podremos igualmente empujar un objeto pequeño, o crear una voluta de humo y/o efectos de sonido no muy complejos. En fin, pequeños trucos de magia propios de un prestidigitador que se nos pudieran ocurrir.</p>",
+            "alcance": "3 metros",
+            "duracion": "1 turno/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1403,
+            "nombre": "Invisibilidad",
+            "cantidad": 1,
+            "efecto": "Vuelve invisible a una criatura y su equipo, hasta que ataque, lance un conjuro o sea descubierta.",
+            "descripcion": "<p>Este conjuro tornará invisible a cualquier individuo u objeto elegido por el lanzador, incluyéndose a sí mismo. Cuando una criatura se vuelve invisible, todos los objetos que porta también se vuelven invisibles. Un individuo invisible permanecerá en dicho estado hasta que decida atacar, lanzar un nuevo sortilegio o sea atacado por alguien que pueda localizarlo. Un objeto invisible volverá a ser visible de nuevo si es tocado por alguien. Cualquier objeto que recoja el sujeto invisible se volverá invisible a su vez. No obstante, cualquier objeto que deje caer se tornará visible. Un objeto que sobresalga más de 3 metros de la criatura invisible se volverá visible. Una fuente de luz tampoco desaparecerá del todo. La fuente será invisible, pero no así la luz proyectada a más de 3 metros del lanzador.</p>",
+            "alcance": "toque",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1233,
+            "nombre": "Bruma",
+            "cantidad": 0,
+            "efecto": "Crea una bruma de unos 15x6x6 metros que dificulta la visión, incluida la infravisión, hasta que la disipe el viento.",
+            "descripcion": "<p>El lanzador es capaz de crear una bruma mágica para cubrir un área de unos 15x6x6 metros aproximadamente, dificultando así la visión en la zona (incluyendo visión en la oscuridad e infravisión). Un viento moderado bastará para disipar la bruma.</p>",
+            "alcance": "40 metros",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1576,
+            "nombre": "Sonido fantasma",
+            "cantidad": 0,
+            "efecto": "Genera un sonido o cambia una voz, haciendo que parezca proceder del lugar elegido por el lanzador.",
+            "descripcion": "<p>Mediante este sortilegio, el lanzador podrá cambiar el tono y timbre de su voz, o la de cualquier otro. También podrá generar un determinado sonido (entrechocar de espadas, un lamento, el sonido de alguien caminando) que parecerá provenir del lugar designado por el lanzador (detrás de una puerta, una estatua, un pozo, etc.). Este hechizo no permite hablar en un idioma que no domine el lanzador.</p>",
+            "alcance": "30 metros",
+            "duracion": "24 horas",
+            "tiempoLanzamiento": "1",
+            "componentes": "V",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1618,
+            "nombre": "Vínculo telepático",
+            "cantidad": 0,
+            "efecto": "Establece comunicación telepática entre una criatura por cada tres niveles del lanzador, mantenida aunque se separen.",
+            "descripcion": "<p>El lanzador forja un vínculo telepático entre criaturas inteligentes. Solo una criatura por cada tres niveles del lanzador puede verse afectada, todas deben estar a 10 metros del lanzador y deben tener una puntuación de INT de 6 o más. El vínculo solo puede establecerse entre sujetos dispuestos. Todos los blancos podrán comunicarse telepáticamente entre ellos independientemente del idioma. Una vez creado el vínculo, se mantiene aunque los integrantes se separen, si bien no se mantendrá entre planos de existencia.</p>",
+            "alcance": "ver texto",
+            "duracion": "1 hora",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1506,
+            "nombre": "Polimorfar",
+            "cantidad": 0,
+            "efecto": "Transforma al lanzador temporalmente o a otra criatura de forma permanente (salvación de SAB) en otro ser, conservando sus puntos de golpe.",
+            "descripcion": "<p>Polimorfar es un único conjuro que puede funcionar de dos formas diferentes:</p><p>Por un lado, el conjurador es capaz de transformarse en otra criatura lanzándolo sobre sí mismo. En este caso, la transformación dura 10 minutos por nivel del lanzador. Por otro lado, el lanzador puede cambiar de forma permanente la forma de un individuo de su elección a no más de 15 metros. Si el conjuro se lanza sobre una criatura que no desea ser transformada, tendrá derecho a una tirada de salvación de SAB para evitarlo. Si falla, deberá hacer una nueva tirada de salvación cada 12 horas o perder la consciencia sobre sí misma para adoptar la de su forma actual.</p><p>La nueva forma adoptada retendrá los mismos puntos de golpe que los de la criatura de partida y debe poseer los mismos dados de golpe o menos que el nivel del lanzador. Sin embargo, todas las demás habilidades de la nueva criatura estarán presentes, incluyendo características primarias y secundarias, su nivel de inteligencia, instintos, preferencias, alineamiento, etcétera, con la excepción de las habilidades de carácter mágico, si las hubiere (en su nueva forma, la criatura será incapaz de lanzar nuevos conjuros). Por ejemplo, si el conjurador decide transformarse en una gárgola, podrá volar pero no transformarse en piedra. Del mismo modo, si decidiera polimorfarse en una medusa, sería capaz de luchar con la fuerza y habilidad de esta criatura, así como su terrible aspecto, aunque no ganaría la habilidad arcana de petrificar a sus contrincantes. Las posibilidades de este conjuro son numerosas, así que la última palabra sobre los efectos finales del conjuro y las habilidades adquiridas en la transformación, la tendrá siempre el Narrador.</p>",
+            "alcance": "ver texto",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "ver texto",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1419,
+            "nombre": "Leones ilusorios",
+            "cantidad": 1,
+            "efecto": "Invoca dos leones ilusorios que atacan como el lanzador, causando 3d6 de daño por mordisco a quien falle INT.",
+            "descripcion": "<p>Tras una orden y un chasquido de dedos del lanzador, dos enormes leones aparecen corriendo de la nada. Los felinos se mostrarán amenazantes, rugiendo y moviéndose alrededor y entre el lanzador y sus aliados. Cualquier espectador que falle su tirada de salvación de INT, creerá que los felinos son reales y luchará contra ellos como si fueran un enemigo más. Los leones atacan usando los valores del lanzador (incluyendo su iniciativa), como si fuera este el que atacara con un arma cuerpo a cuerpo. Cada ataque con éxito causa 3d6 puntos de daño por mordisco. Los leones tienen una CA de 18 y caerán al suelo ensangrentados y moribundos si sufren cualquier daño.</p>",
+            "alcance": "10 metros",
+            "duracion": "6 asaltos",
+            "tiempoLanzamiento": "2",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "INT niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1384,
+            "nombre": "Hipnosis",
+            "cantidad": 1,
+            "efecto": "Hipnotiza hasta 2d4 dados de golpe de criaturas en 8 por 8 metros para implantarles una idea breve.",
+            "descripcion": "<p>El lanzador provoca que las criaturas cercanas se detengan y le miren fijamente. El conjurador puede entonces implantar ideas y sugerencias en las víctimas, aunque estas deben ser breves y razonables. De esta forma se pueden afectar hasta 2d4 DG de criaturas en un área de 8 x 8 metros. Primero se verán afectadas las criaturas con menos DG. Solo las criaturas que pueden ver u oír al lanzador son afectadas, aunque no es necesario que comprendan lo que dice el conjurador. En cualquier caso, todas las criaturas tienen derecho a una tirada de salvación de INT para evitar los efectos, y el conjuro nunca tendrá éxito en medio del combate u otras situaciones peligrosas.</p><p>Las criaturas hipnotizadas no pueden moverse ni actuar mientras dure el conjuro, aunque pueden ser \"despertadas\" si se las ataca o perturba de alguna otra manera. Las criaturas hipnotizadas no recordarán haber estado en trance, al despertar creerán que la idea o sugerencia implantada parte de ellas mismas.</p>",
+            "alcance": "8 metros",
+            "duracion": "2 asaltos + 1 asalto/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "INT niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1471,
+            "nombre": "Niebla de oscurecimiento",
+            "cantidad": 1,
+            "efecto": "Crea una densa niebla de 6x6x6 metros que bloquea la visión y la infravisión, dispersable por el viento en 1d4 asaltos.",
+            "descripcion": "<p>El lanzador es capaz de crear una densa niebla que cubrirá su cuerpo extendiéndose por un área de 6 x 6 x 6 metros, entorpeciendo la visión, incluyendo la visión en la oscuridad y la infravisión. Un viento moderado dispersará la niebla en 1d4 asaltos.</p>",
+            "alcance": "ver texto",
+            "duracion": "1 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1232,
+            "nombre": "Borrar",
+            "cantidad": 0,
+            "efecto": "Borra escritura normal siempre; la mágica peligrosa requiere una tirada de INT al tocarla.",
+            "descripcion": "<p>El lanzador, gracias a este conjuro, puede borrar todo tipo de escritura normal y mágica incluyendo la propia del conjuro de marca arcana, ya sea en un libro, pergamino, runas, etc. La escritura no mágica será borrada siempre. En lo tocante a la escritura mágica de naturaleza peligrosa, como las runas explosivas, el conjurador deberá tocar las mismas y realizar una tirada de característica de INT. Un fallo indica que el borrado tiene éxito pero el efecto pernicioso se activa.</p>",
+            "alcance": "15 metros o toque",
+            "duracion": "ver texto",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1366,
+            "nombre": "Fuerza temporal de Dejavú",
+            "cantidad": 0,
+            "efecto": "Aumenta en +1 la Fuerza del objetivo, de forma acumulable hasta un máximo de 20.",
+            "descripcion": "<p>Este conjuro infunde al objetivo una energía y poder temporales, incrementando en +1 su puntuación de fuerza. El hechizo es acumulativo, aunque sin poder sobrepasar la puntuación máxima de 20.</p>",
+            "alcance": "toque",
+            "duracion": "1 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1382,
+            "nombre": "Hechizar persona",
+            "cantidad": 0,
+            "efecto": "Hechiza a un humanoide para que crea al lanzador su mejor amigo, hasta que este le ataque.",
+            "descripcion": "<p>Este conjuro solo afecta a criaturas humanoides inteligentes o semiinteligentes. La víctima de este conjuro tiene derecho a realizar una tirada de salvación de CAR. Si logra tener éxito, el hechizo no causará efecto alguno en su persona. En caso contrario, la víctima quedará hechizada, y creerá que el mago que lanzó el conjuro es el mejor de sus amigos, tratando, por tanto, de defenderlo ante cualquier amenaza existente.</p><p>Este encantamiento no tiene efecto alguno sobre animales, criaturas de naturaleza mágica, muertos vivientes o monstruos humanoides mayores que un ogro. El lanzador deberá hablar la lengua del blanco hechizado y nunca será obedecida una orden que obligue a la víctima a quitarse su propia vida o llevar a cabo una acción suicida.</p><p>El encantamiento queda roto de manera inmediata si el lanzador del mismo ataca deliberadamente al individuo encantado, ya sea mediante otro conjuro o apelando a la fuerza física. La víctima se defenderá de igual modo si es atacada por los aliados del conjurador.</p>",
+            "alcance": "15 metros",
+            "duracion": "1 hora/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "CAR niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1239,
+            "nombre": "Cambiar el yo",
+            "cantidad": 1,
+            "efecto": "Cambia el aspecto del lanzador a otro humanoide, sin darle propiedades especiales.",
+            "descripcion": "<p>Mediante este conjuro el lanzador puede cambiar su propio aspecto, incluyendo la ropa y el equipo que lleve en ese momento. El conjurador puede transformarse en cualquier criatura bípeda de aspecto humanoide que desee, alterando su cuerpo, aunque el tamaño no puede variar en más de 0,5 metros. Además, el lanzador mantendrá sus características, pues esta alteración no le concede ninguna propiedad, especial o no, que tenga el tipo de criatura en la que se transforme. Si el lanzador una vez transformado actúa de manera extraña en comparación a como debe actuar según su nuevo aspecto, las criaturas que lo vean tienen derecho a una tirada de salvación (INT) para percatarse del engaño.</p>",
+            "alcance": "toque",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "INT niega",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1472,
+            "nombre": "Niebla ofuscadora",
+            "cantidad": 0,
+            "efecto": "Cubre la cabeza del objetivo con niebla, cegándolo y penalizando sus ataques en -4, hasta que supere una salvación de INT.",
+            "descripcion": "<p>Mediante este conjuro, el lanzador crea una pequeña y espesa niebla que cubre la cabeza del objetivo y se desplaza con este. La víctima no podrá ver y atacará con un penalizador de -4. Sin embargo, dicha víctima puede intentar una salvación de INT al finalizar su asalto para intentar librarse de los efectos.</p>",
+            "alcance": "15 metros",
+            "duracion": "1d4+1 asaltos",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "INT niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1207,
+            "nombre": "Armadura ilusoria",
+            "cantidad": 1,
+            "efecto": "Crea una armadura ilusoria que otorga +1 a la CA del objetivo, ignorada por quien supere una salvación de INT.",
+            "descripcion": "<p>Este conjuro crea la ilusión de una armadura de placas que otorga un +1 de CA al blanco tocado por el lanzador. Los atacantes que superen una tirada de salvación de INT ignoran esa bonificación. En cualquier caso, el bonificador adicional de CA no se puede acumular a otros bonificadores mágicos (por objetos mágicos, otros conjuros, etc.).</p>",
+            "alcance": "toque",
+            "duracion": "1 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "INT niega",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1198,
+            "nombre": "Alterar el yo",
+            "cantidad": 1,
+            "efecto": "Copia la forma de una criatura similar, ganando sus ataques y habilidades no mágicas como infravisión.",
+            "descripcion": "<p>El lanzador puede copiar la forma de una criatura con el mismo tipo de forma que la suya propia. De dicha criatura ganará ataques y habilidades especiales como infravisión o visión en la oscuridad. No ganará ninguna habilidad mágica, como, por ejemplo, la capacidad de petrificar de una medusa.</p>",
+            "alcance": "personal",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1233,
+            "nombre": "Bruma",
+            "cantidad": 0,
+            "efecto": "Crea una bruma de unos 15x6x6 metros que dificulta la visión, incluida la infravisión, hasta que la disipe el viento.",
+            "descripcion": "<p>El lanzador es capaz de crear una bruma mágica para cubrir un área de unos 15x6x6 metros aproximadamente, dificultando así la visión en la zona (incluyendo visión en la oscuridad e infravisión). Un viento moderado bastará para disipar la bruma.</p>",
+            "alcance": "40 metros",
+            "duracion": "10 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "no",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1287,
+            "nombre": "Curar heridas leves/causar heridas leves",
+            "cantidad": 0,
+            "efecto": "Como la versión de nivel 1: restaura o causa 1d8 puntos de daño con un toque, reducible a la mitad con SAB.",
+            "descripcion": "<p>Este útil conjuro permitirá al lanzador sanar una herida leve. Si usamos el conjuro para curar una herida, la misma sanará 1d8 puntos de daño. Este sortilegio nunca subirá los puntos de golpe por encima del máximo actual del aventurero. En el caso particular de los ilusionistas, el blanco debe realizar una tirada de salvación de INT. Si tiene éxito, se dará cuenta de que todo es una ilusión y el conjuro fallará. En todos los casos, si es aplicado contra un muerto viviente, le provocará a la criatura 1d8 puntos de daño.</p><p>Este conjuro tiene un reverso, denominado causar heridas leves que provocará una herida de 1d8 puntos de daño en una criatura, siempre que el lanzador logre tocarla con una tirada de ataque sin armas. El blanco tendrá derecho a una tirada de salvación de SAB para reducir el daño a la mitad.</p>",
+            "alcance": "toque",
+            "duracion": "permanente",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "ver texto",
+            "resistenciaAConjuros": "sí"
+        },
+        {
+            "id": 1334,
+            "nombre": "Engaño",
+            "cantidad": 1,
+            "efecto": "Designa un señuelo que engaña los conjuros de detección lanzados contra el conjurador, salvo salvación de SAB.",
+            "descripcion": "<p>Mediante este conjuro, el lanzador elige una criatura y un objeto dentro del alcance para que sirvan como señuelos. Durante la duración del hechizo, los conjuros de detección y obtención de información lanzados sobre el conjurador o su equipo proporcionarán información basada en los señuelos, salvo que el conjurador enemigo tenga éxito en una tirada de salvación de SAB.</p>",
+            "alcance": "15 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "S",
+            "tiradaDeSalvacion": "SAB niega",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1402,
+            "nombre": "Inmovilizar persona",
+            "cantidad": 0,
+            "efecto": "Paraliza a una criatura consciente pero inmóvil si falla SAB; no afecta a muertos vivientes ni monstruos grandes.",
+            "descripcion": "<p>Este conjuro permite inmovilizar a una criatura, paralizándola en su posición. Los muertos vivientes y todos los monstruos mayores que un ogro o un trol no se ven afectados por este hechizo. Al quedar inmovilizada, la criatura seguirá respirando normalmente, siendo consciente de lo que ocurre a su alrededor, aunque no podrá hablar ni realizar acción alguna. La víctima de este conjuro tiene derecho a una tirada de salvación de SAB para evitar quedar paralizada.</p>",
+            "alcance": "40 metros",
+            "duracion": "1 asalto/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "SAB niega",
+            "resistenciaAConjuros": "no"
+        },
+        {
+            "id": 1224,
+            "nombre": "Ayuda providencial",
+            "cantidad": 1,
+            "efecto": "Invoca la ilusión de un ayudante que aparece con justo lo que necesita el lanzador en ese momento.",
+            "descripcion": "<p>El lanzador invoca la imagen de una criatura humanoide que sostiene en sus manos exactamente lo que necesita el conjurador. Si el lanzador está en un pozo, la ilusión aparece con una escala de cuerda. Si el lanzador está herido, la ilusión aparece con ungüentos que curan hasta PG. Si el lanzador lucha por su vida, la ilusión aparece con un escudo y actúa como otro objetivo contra el que combatir. Aunque en situaciones como esta última, los enemigos tienen derecho a una tirada de salvación de INT para darse cuenta del engaño. Este conjuro no puede crear objetos mágicos.</p>",
+            "alcance": "60 metros",
+            "duracion": "1 min/nivel",
+            "tiempoLanzamiento": "1",
+            "componentes": "V y S",
+            "tiradaDeSalvacion": "INT niega",
+            "resistenciaAConjuros": "sí"
+        }
+    ],
+    "equipo": [
+        {
+            "id": 522,
+            "nombre": "Daga",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 3,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": 6,
+            "ca": null,
+            "ataque": null,
+            "ve": 1,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 814,
+            "nombre": "Brazales +8",
+            "cantidad": 1,
+            "descripcion": "<p><strong>Brazales +8:</strong> igual que los brazales +4, pero conceden un bonificador de +8.</p>",
+            "tipo": {
+                "codigo": "10",
+                "texto": "Objetos maravillosos"
+            },
+            "coste": 64000,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": 8,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 648,
+            "nombre": "Comida de taberna, buena",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 1,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 778,
+            "nombre": "Gargantilla de esmeraldas",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Ilusionista aleatorio #1261",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Ilusionista",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": "Semiorco"
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 16,
+                "primaria": false,
+                "modificador": 2
+            },
+            "des": {
+                "puntuacion": 15,
+                "primaria": false,
+                "modificador": 1
+            },
+            "con": {
+                "puntuacion": 14,
+                "primaria": false,
+                "modificador": 1
+            },
+            "int": {
+                "puntuacion": 11,
+                "primaria": true,
+                "modificador": 0
+            },
+            "sab": {
+                "puntuacion": 13,
+                "primaria": true,
+                "modificador": 1
+            },
+            "car": {
+                "puntuacion": 11,
+                "primaria": false,
+                "modificador": 0
+            }
+        },
+        "pg": 18,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "167",
+                "texto": "Conjuros arcanos"
+            },
+            {
+                "codigo": "87",
+                "texto": "Disfraz"
+            },
+            {
+                "codigo": "239",
+                "texto": "Infravisión 18 m"
+            },
+            {
+                "codigo": "244",
+                "texto": "Instinto de supervivencia"
+            },
+            {
+                "codigo": "245",
+                "texto": "Olfato desarrollado"
+            },
+            {
+                "codigo": "246",
+                "texto": "Resistencia a las enfermedades"
+            },
+            {
+                "codigo": "169",
+                "texto": "Sentidos agudizados (+2)"
+            }
+        ],
+        "ba_propio": 1,
+        "mov": {
+            "base": 10,
+            "combate": 10,
+            "deprisa": 20,
+            "carrera": 40,
+            "media": 7,
+            "cargado": 3
+        },
+        "ca": {
+            "base": 10,
+            "base_sin_armadura": 10,
+            "des": 1,
+            "escudo": 0,
+            "otros": 8,
+            "armadura": 0,
+            "total": 19,
+            "sorprendido": 18
+        },
+        "conjuros": {
+            "N0": {
+                "nivel": 5,
+                "adicionales": 0
+            },
+            "N1": {
+                "nivel": 4,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Daga",
+                "ataqueCaract": 2,
+                "ataqueMagia": 0,
+                "ataque": 3,
+                "ataqueBaPropio": 1,
+                "ataqueEspecie": 0,
+                "ataqueClase": 0,
+                "dano": "1d4+2",
+                "danoCaract": 2,
+                "danoMagia": 0,
+                "maestria": null,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "lc": {
+            "ligera": 16,
+            "media": 48
+        },
+        "habilidades": null,
+        "habilidades_extendidas": null,
+        "maestrias": null,
+        "ts": null,
+        "otras_habilidades": []
+    }
+}

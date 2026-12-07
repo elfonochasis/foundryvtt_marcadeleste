@@ -1,0 +1,692 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Dracónido aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        6,
+        6,
+        8,
+        6,
+        5
+    ],
+    "idiomas": [
+        "Dracónico"
+    ],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": 14,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": null,
+        "reqCar": 12,
+        "dg": 8,
+        "nivelMaximo": 12,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "247",
+                "texto": "Inmune a su propia arma de aliento",
+                "descripcion": null
+            },
+            {
+                "codigo": "248",
+                "texto": "Idioma adicional: lengua de los dragones",
+                "descripcion": null
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "<p>Bueno</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "18",
+                "texto": "BS1 — Bestiario de Criaturas Extraordinarias",
+                "descripcion": null
+            }
+        ],
+        "slug": "draconido",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 52,
+        "nombre": "Dracónido",
+        "descripcion": "<p><strong>Requisitos:</strong> Fuerza (FUE) 14, Carisma (CAR) 12<br /><strong>Característica principal:</strong> Fuerza (FUE)<br /><strong>Dado de golpe:</strong> 1d8<br /><strong>Nivel máximo:</strong> 12</p><p>Los dracónidos, también conocidos como draconianos, emplean las tiradas de salvación de los enanos, la tabla de ataque de los guerreros y la tabla de progresión de los magos. Pueden usar todas las armas y armaduras, aunque las mismas deben ser hechas a medida, dada su particular anatomía.</p><p><strong>Cazador de dragones:</strong> están entrenados en técnicas para luchar contra dragones y ganan un +1 en sus tiradas de ataque cuando se enfrentan a ellos, aumentando a +2 a nivel 7 y +3 a nivel 12. Hablan la lengua de los dragones y pueden entenderse con todos ellos.</p><p><strong>Arma de aliento:</strong> poseen un arma de aliento propia, de un solo tipo, elegida en la creación del personaje. Provoca 1d6 de daño, una vez al día, con la mitad del área del arma de aliento del verdadero dragón. El daño mejora a 2d6 a nivel 4 y 3d6 a nivel 8; los usos diarios suben a dos en el nivel 2, tres en el 6 y cuatro en el 12, y el área se equipara a la de un dragón normal en el nivel 10. Son inmunes a su propia arma de aliento y a la de un dragón de su misma tonalidad.</p><p><strong>Conjuros:</strong> muy excepcionalmente, algunos draconianos pueden emplear conjuros de mago de nivel 1 a 5, hasta un máximo de dos por nivel. Queda al criterio del Narrador.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "suplemento"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 20000,
+            "dg": null,
+            "tsVenenos": 6,
+            "tsVaritas": 7,
+            "tsParalisis": 8,
+            "tsAliento": 10,
+            "tsConjuros": 10,
+            "conjurosN0": null,
+            "conjurosN1": 2,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": null,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "252",
+                    "texto": "Arma de aliento 2d6, mitad de área, 2/día",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "250",
+                    "texto": "+1 al ataque contra dragones",
+                    "descripcion": null
+                }
+            ],
+            "id": 869,
+            "habilidades": [],
+            "ataqueCA": {
+                "ataqueCAm6": 22,
+                "ataqueCAm5": 21,
+                "ataqueCAm4": 20,
+                "ataqueCAm3": 19,
+                "ataqueCAm2": 18,
+                "ataqueCAm1": 17,
+                "ataqueCA0": 16,
+                "ataqueCA1": 15,
+                "ataqueCA2": 14,
+                "ataqueCA3": 13,
+                "ataqueCA4": 12,
+                "ataqueCA5": 11,
+                "ataqueCA6": 10,
+                "ataqueCA7": 9,
+                "ataqueCA8": 8,
+                "ataqueCA9": 7,
+                "id": 161
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 627,
+            "nombre": "Protección contra el Mal",
+            "cantidad": 1,
+            "efecto": "Penaliza -1 el ataque de criaturas malignas y da +1 a las salvaciones del lanzador.",
+            "descripcion": "<p>Este hechizo crea una esfera invisible en torno al cuerpo del lanzador, de manera que todo ataque perpetrado por criaturas malignas será penalizado en las tiradas de ataque con -1, mientras que el conjurador ganará un +1 a todas sus tiradas de salvación mientras dure el efecto del conjuro. Adicionalmente, todo individuo bajo los efectos de un conjuro de Hechizar Persona no podrá atacar al conjurador. Este conjuro no contrarresta los efectos dañinos de un Proyectil Mágico.</p>",
+            "alcance": "0",
+            "duracion": "6 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 932,
+            "nombre": "Encontrar familiar",
+            "cantidad": 1,
+            "efecto": "Invoca un animal familiar vinculado al mago, con puntos de golpe y salvaciones propias.",
+            "descripcion": "<p>Con este conjuro el lanzador llama a un familiar para que sea su compañero, normalmente un animal pequeño. Una vez que éste aparece, se crea un vínculo entre el animal y el lanzador que permite a este último dar breves órdenes al familiar. El conjuro, adicionalmente, vincula los poderes sensoriales del familiar con los de su amo. El familiar obtenido tendrá 3 puntos de inteligencia más de lo normal, amén de 4 puntos de golpe + 1 punto de golpe por nivel de lanzador y su CA será de 6. Además sus tiradas de salvación serán las de su amo (en caso de superarlas no sufrirá daño, de lo contrario sólo la mitad). Su longevidad estará unida a la de su amo y no envejecerá mientras continúen juntos. El familiar ha de permanecer en contacto con el amo, siempre que se halle a más de 1,5 km de distancia pierde 1 pg al día, cuando llegue a cero morirá. El fallecimiento del familiar por cualquier causa obliga al amo a realizar una tirada de salvación contra muerte, si falla, el lanzador morirá, si la pasa perderá un punto de constitución (CON) de forma permanente y no podrá llamar a otro familiar hasta transcurrido un año. Las órdenes que se pueden dar al familiar son muy básicas, así como las respuestas de mismo. El familiar no puede realizar acciones complejas y tendrá todas las dificultades propias de su especie; el amo no puede ver, ni oír a través de su familiar, este le podrá transmitir de manera básica lo que escuche u observe. Cuando es conjurado este poderoso arcano, el mago ha de lanzar 1d8 y mirar en la siguiente tabla para ver que familiar encuentra. Cada uno de ellos concederá al mago un poder especial, siempre y cuando el familiar esté con él, pero no puede elegir que familiar encuentra. Si no encuentra ninguno, no podrá volver a lanzar el conjuro hasta transcurrido un año:</p><table><tbody><tr><td><b>Tirada d20</b></td><td><b>Familiar *</b></td><td><b>Poderes sensoriales</b></td></tr><tr><td>1</td><td>Gato</td><td>Visión nocturna 10 metros</td></tr><tr><td>2</td><td>Cuervo</td><td>+1 punto de inteligencia</td></tr><tr><td>3</td><td>Rata</td><td>+1 Tiradas de salvación</td></tr><tr><td>4</td><td>Búho</td><td>+1 punto de sabiduría</td></tr><tr><td>5</td><td>Sapo</td><td>+1 punto de golpe</td></tr><tr><td>6<br />7</td><td>Comadreja</td><td>+1 tiradas de sorpresa e iniciativa</td></tr><tr><td>8</td><td colspan=\"2\">Nada Ningún familiar disponible</td></tr></tbody></table><p>El Narrador puede sustituir éstos animales por otros que estime convenientes, o que sean más típicos de la zona en la que se encuentren los aventureros, en cualquier caso, con parecidas características y otorgando poderes similares.</p>",
+            "alcance": "1,5 km./nivel",
+            "duracion": "Permanente",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 912,
+            "nombre": "Truco de la cuerda",
+            "cantidad": 1,
+            "efecto": "Convierte una cuerda en acceso a un espacio extradimensional oculto para hasta diez criaturas.",
+            "descripcion": "<p>Este conjuro ha de ser lanzado sobre un trozo de cuerda, y un extremo de la misma se alzará verticalmente como si estuviera colgada de un techo. Cualquier criatura que suba por la cuerda accederá a un espacio extradimensional del que realmente cuelga la cuerda. En este espacio caben hasta diez criaturas humanoides de tamaño normal. Una vez arriba las criaturas pueden tirar de la cuerda y subirla al espacio extradimensional, con lo que su ubicación quedaría totalmente oculta. Las criaturas pueden ver perfectamente a través del espacio extradimensional y han de bajar del mismo antes de la expiración del conjuro, de lo contrario caerán desde la altura a la que subieron que será la de la cuerda, al menos 3 metros, y sufrirán el daño por caída correspondiente.</p>",
+            "alcance": "Individuo",
+            "duracion": "1 turno por nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 913,
+            "nombre": "Sordera",
+            "cantidad": 1,
+            "efecto": "Deja sordo al objetivo si falla su salvación, penalizando su CA y sus conjuros.",
+            "descripcion": "<p>El lanzador selecciona un objetivo dentro del alcance del conjuro, la víctima ha de realizar una tirada de salvación contra conjuros o quedará sorda hasta que el lanzador lo decida o lancen sobre el objetivo un conjuro de curar enfermedad o disipar magia. Una criatura sorda tiene un penalizador de -1 en su categoría de armadura y sus tiradas de sorpresa. Además cualquier lanzador de conjuros tendrá un 25% de probabilidades de fallar cualquier conjuro que intente usar.</p>",
+            "alcance": "60 metros",
+            "duracion": "Especial",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1052,
+            "nombre": "Égida Fantástica de Nébula",
+            "cantidad": 1,
+            "efecto": "Rodea al mago con un halo que absorbe daño hasta un límite según su nivel.",
+            "descripcion": "<p>Cuando el mago o elfo lanza este conjuro, siempre sobre sí mismo, un halo verdoso de fuerza lo cubrirá por completo. Dicho halo es en realidad una égida defensiva capaz de absorber hasta 3d4 puntos de daño más 1 punto de daño adicional por nivel del lanzador, que permite restar daño de un único golpe o varios golpes hasta el límite de daño tolerado por el sortilegio. La duración máxima de este conjuro, aparte del límite de daño físico o mágico, es de 1 asalto por nivel del lanzador.</p>",
+            "alcance": "El lanzador",
+            "duracion": "Especial",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 35,
+            "nombre": "Martillo ligero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 1,
+            "peso": 1,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 41,
+            "nombre": "Armadura de cuero",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 20,
+            "peso": 8,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 10,
+            "nombre": "Escudo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 10,
+            "peso": 5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": -1,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 413,
+            "nombre": "Baterías",
+            "cantidad": 1,
+            "descripcion": "<p>Cilindros de metal del tamaño de un dedo índice que permiten alimentar los distintos aparatos de la nave, para alguien que sepa lo que son.</p>",
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 100,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 185,
+            "nombre": "Pergamino de nivel 4",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "11",
+                "texto": "Pergaminos"
+            },
+            "coste": 800,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 126,
+            "nombre": "Tapiz con hilo de oro",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 2000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 90,
+            "nombre": "Vial (vacío)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 0.1,
+            "peso": 0.5,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 137,
+            "nombre": "Colgante de platino con una perla negra",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 5000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 124,
+            "nombre": "Daga enjoyada",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Dracónido aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Dracónido",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 6
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 7
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 8
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 10
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 10
+            }
+        },
+        "pg": 36,
+        "dg": 8,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "247",
+                "texto": "Inmune a su propia arma de aliento"
+            },
+            {
+                "codigo": "248",
+                "texto": "Idioma adicional: lengua de los dragones"
+            },
+            {
+                "codigo": "252",
+                "texto": "Arma de aliento 2d6, mitad de área, 2/día"
+            },
+            {
+                "codigo": "250",
+                "texto": "+1 al ataque contra dragones"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 7,
+            "escudo": -1,
+            "otros": 0,
+            "armadura": -2,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 5,
+            "sorprendido": 7
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Martillo ligero",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d4+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

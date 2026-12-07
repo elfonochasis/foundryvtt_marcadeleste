@@ -1,0 +1,571 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Clérigo aleatorio #4976",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 14,
+        "des": 15,
+        "con": 14,
+        "int": 11,
+        "sab": 13,
+        "car": 14
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        4,
+        6,
+        6,
+        4,
+        1
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": null,
+        "reqCon": null,
+        "reqInt": null,
+        "reqSab": 10,
+        "reqCar": null,
+        "dg": 6,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "1",
+                "texto": "Expulsar muertos vivientes",
+                "descripcion": "Expulsar muertos vivientes"
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "1",
+            "texto": "Regular",
+            "descripcion": "<p>Regular</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "1",
+                "texto": "Caja roja original",
+                "descripcion": null
+            },
+            {
+                "codigo": "16",
+                "texto": "Caja Roja reedición",
+                "descripcion": null
+            }
+        ],
+        "slug": "clerigo",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 5,
+        "nombre": "Clérigo",
+        "descripcion": "<p><strong>Requisitos:</strong> SAB 10<br /><strong>Característica Principal:</strong> Sabiduría (SAB)<br /><strong>Dado de golpe:</strong> 1d6<br /><strong>Nivel Máximo:</strong> Ninguno</p>\n<p>Los clérigos son humanos que han consagrado su vida a servir fielmente a una deidad, respetando el camino marcado por su fe y defendiendo su doctrina con fuerza y vehemencia, siempre dispuestos a que prevalezca la palabra y deseo de su dios. Para ello, los clérigos pueden hacer uso de conjuros que le son otorgados por sus dioses patrones; así como la fuerza impuesta por las armas marciales. La cantidad y poder de los conjuros a disposición del clérigo dependerán de su nivel de aventurero, tal y como muestra la tabla inferior. Si en alguna ocasión el clérigo contraviniera las normas de su doctrina, perdería el favor de su dios y el aventurero no podría lanzar conjuros hasta que consiguiera redimirse ante su deidad. Existen gran variedad de dioses de todos los alineamientos, un clérigo puede optar por consagrar su vida a un sólo dios o a todos los de un mismo alineamiento, el Narrador será el encargado de explicar al jugador los dioses disponibles en su campaña.</p>\n<p>Los clérigos pueden usar todo tipo de armas y armaduras, excepto aquellas que dispongan de un filo cortante, como espadas, hachas, lanzas o flechas. Por otra parte tienen libertad para utilizar armas contundentes, ya sean martillos de guerra, mazas, hondas de proyectil redondo, etc.</p>\n<p>Nota: La prohibición para los clérigos de usar armas de filo cortante se ha mantenido en nuestro juego siempre buscando mantener el espíritu del sistema de reglas original que ha inspirado Aventuras en la Marca del Este. No obstante, como regla opcional, podría permitirse que los clérigos usaran todo tipo de armas sin ningún problema.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "roja_original",
+            "roja_reeditada"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 12500,
+            "dg": null,
+            "tsVenenos": 9,
+            "tsVaritas": 10,
+            "tsParalisis": 12,
+            "tsAliento": 14,
+            "tsConjuros": 12,
+            "conjurosN0": null,
+            "conjurosN1": 3,
+            "conjurosN2": 2,
+            "conjurosN3": 1,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [],
+            "id": 16,
+            "habilidades": [],
+            "ataqueCA": {
+                "ataqueCAm6": 23,
+                "ataqueCAm5": 22,
+                "ataqueCAm4": 21,
+                "ataqueCAm3": 20,
+                "ataqueCAm2": 19,
+                "ataqueCAm1": 18,
+                "ataqueCA0": 17,
+                "ataqueCA1": 16,
+                "ataqueCA2": 15,
+                "ataqueCA3": 14,
+                "ataqueCA4": 13,
+                "ataqueCA5": 12,
+                "ataqueCA6": 11,
+                "ataqueCA7": 10,
+                "ataqueCA8": 9,
+                "ataqueCA9": 8,
+                "id": 141
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [
+        {
+            "id": 906,
+            "nombre": "Invisibilidad ante los muertos vivientes",
+            "cantidad": 1,
+            "efecto": "Vuelve invisible al receptor solo ante muertos vivientes, hasta que ataque a uno.",
+            "descripcion": "<p>Este conjuro hace que el clérigo o la criatura tocada por él sea invisible para los muertos vivientes. Si la criatura invisible ataca a algún muerto viviente, será visible para ellos a partir de ese momento.</p><p>Los muertos vivientes de 5 o más dados de golpe tienen derecho a una tirada de salvación contra conjuros para ver a la criatura. Los muertos vivientes con menos de 5 dados de golpe no verán a la criatura objeto del conjuro automáticamente.</p>",
+            "alcance": "Toque",
+            "duracion": "10 turnos",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 591,
+            "nombre": "Resistencia al frío",
+            "cantidad": 1,
+            "efecto": "Protege contra el frío, da +2 a salvaciones y reduce el daño de ataques helados.",
+            "descripcion": "<p>El receptor de este conjuro queda protegido de los efectos del frío, ya sean de naturaleza convencional o mágica. De manera adicional, el conjuro otorga un bonificador +2 a las tiradas de salvación contra conjuros y ataques de aliento basados en el frío. De igual manera, 1 punto de daño es restado de cada dado de daño producido al receptor en un ataque (aunque cada dado causa 1 punto de daño como mínimo). Por ejemplo, un dragón blanco lanza su ataque de aliento de hielo contra uno de nuestros aventureros. Éste realiza la tirada de salvación con los bonificadores y aun así la falla. El aliento gélido del dragón blanco supone 6d6 puntos de daño. Al resultado de esta tirada le restaremos un 6 (1 punto por cada dado lanzado).</p>",
+            "alcance": "10 metros",
+            "duracion": "6 turno",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1087,
+            "nombre": "Guarda Espiritual",
+            "cantidad": 1,
+            "efecto": "Avisa al clérigo cuando la persona vinculada está en peligro, sin importar la distancia.",
+            "descripcion": "<p>A partir de que un clérigo lance este hechizo sobre un individuo, podrá saber cuándo se encuentra en peligro, independientemente de la distancia que los separe, incluso si la criatura se encuentra en un plano de existencia diferente al propio del lanzador del sortilegio, aunque no sabrá el lugar exacto donde está el sujeto en cuestión.</p>",
+            "alcance": "Contacto",
+            "duracion": "1 día/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 896,
+            "nombre": "Canto",
+            "cantidad": 1,
+            "efecto": "Da +1 a ataque y salvaciones a aliados y -1 a enemigos mientras canta.",
+            "descripcion": "<p>Una vez lanzado el conjuro el clérigo comienza a cantar, este canto tiene como efecto que todas las criaturas amigas del lanzador que oyen el canto ganan una bonificación de +1 al ataque y a las tiradas de salvación y todos los enemigos que oigan el canto sufrirán un penalizador de -1 en sus tiradas de ataque y salvación. Esta salmodia arcana se puede oír en un radio de 10 metros alrededor del lanzador, y continúa durante tanto tiempo como el clérigo prosiga cantando, aunque no podrá realizar ninguna otra acción mientras lo hace. Además, si sufre algún daño por un ataque o conjuro, deja de cantar.<br />Si otro clérigo lanza el conjuro de nivel 3 de plegaria los bonificadores y penalizadores aumenta a -2.</p>",
+            "alcance": "10 metros",
+            "duracion": "Especial",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 898,
+            "nombre": "Ayuda",
+            "cantidad": 1,
+            "efecto": "Da +1 a ataque y daño y 1d8 puntos de golpe extra temporales.",
+            "descripcion": "<p>Este conjuro otorga al receptor un +1 en las tiradas de ataque y daño y 1d8 puntos de golpe adicionales durante la duración del conjuro, si estos puntos de golpe no han sido perdidos en un combate o similar, se disipan al finalizar el conjuro.</p>",
+            "alcance": "Toque",
+            "duracion": "1 asalto + 1 asalto/nivel",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        },
+        {
+            "id": 1176,
+            "nombre": "Zona de aire limpio",
+            "cantidad": 1,
+            "efecto": "Limpia el aire de vapores nocivos naturales o mágicos, haciéndolo respirable.",
+            "descripcion": "<p>Esta oración limpia el aire de la zona afectada: elimina de la misma vapores perjudiciales, tanto naturales como mágicos, y la hace respirable.</p>",
+            "alcance": "esfera con un diámetro de 12 metros",
+            "duracion": "instantánea",
+            "tiempoLanzamiento": null,
+            "componentes": null,
+            "tiradaDeSalvacion": null,
+            "resistenciaAConjuros": null
+        }
+    ],
+    "equipo": [
+        {
+            "id": 222,
+            "nombre": "Kris",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 50,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": true,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 1,
+            "nombre": "Ónice",
+            "cantidad": 1,
+            "descripcion": "<p>ónice</p>",
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 100,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 132,
+            "nombre": "Gargantilla de oro",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 200,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 115,
+            "nombre": "Perla blanca",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Clérigo aleatorio #4976",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Clérigo",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 13,
+                "modificador": 1,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 14,
+                "modificador": 1,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 1,
+                "puntuacion": 9
+            },
+            "tsvaritas": {
+                "modificador": 1,
+                "puntuacion": 10
+            },
+            "tsparalisis": {
+                "modificador": 1,
+                "puntuacion": 12
+            },
+            "tsaliento": {
+                "modificador": 1,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 1,
+                "puntuacion": 12
+            }
+        },
+        "pg": 26,
+        "dg": 6,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "1",
+                "texto": "Expulsar muertos vivientes"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 9,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": 0,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 8,
+            "sorprendido": 9
+        },
+        "conjuros": {
+            "N1": {
+                "nivel": 3,
+                "adicionales": 0
+            },
+            "N2": {
+                "nivel": 2,
+                "adicionales": 0
+            },
+            "N3": {
+                "nivel": 1,
+                "adicionales": 0
+            }
+        },
+        "armas": [
+            {
+                "nombre": "Kris",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d4+1",
+                "danoCaract": 1,
+                "danoMagia": 0,
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoClase": 0
+            }
+        ],
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}

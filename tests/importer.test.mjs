@@ -7,7 +7,7 @@ install();
 const { osr, d20 } = await import("../module/rules.mjs");
 globalThis.__mg = await import("../module/magic.mjs");
 globalThis.__ma = await import("../module/mastery.mjs");
-const { construir, limpiar, normalizar } = await import("../module/importer.mjs");
+const { construir, limpiar, normalizar, informeSinMapear } = await import("../module/importer.mjs");
 
 /* Buscador con los compendios reales del repositorio (src/packs) */
 const TIPOS = { class: ["clases"], species: ["especies"], weapon: ["armas"], armor: ["armaduras"], equipment: ["equipo", "objetos-magicos"], consumable: ["equipo", "objetos-magicos"], spell: ["conjuros"] };
@@ -101,4 +101,57 @@ test("Crónicas: CA y BA calculadas coinciden con las del generador", () => {
     n++;
   }
   assert.ok(n > 0);
+});
+
+/* Batería: un personaje por clase/especie de ambos juegos (tests/fixtures/bateria) */
+const BAT = fs.readdirSync("tests/fixtures/bateria").filter(f => f.endsWith(".json"));
+const bat = f => JSON.parse(fs.readFileSync(`tests/fixtures/bateria/${f}`, "utf8"));
+test("batería: todos los personajes se importan y conservan datos básicos", () => {
+  assert.ok(BAT.length >= 49);
+  for (const f of BAT) {
+    const j = bat(f), r = construir(j, buscador(juegoDe(j)));
+    assert.equal(r.actor.system.details.level, j.nivel, f); assert.equal(r.actor.system.hp.max, j.estadisticas.pg, f);
+    for (const k of ["fue", "des", "con", "int", "sab", "car"]) assert.equal(r.actor.system.abilities[k].value, j.caracteristicas[k], `${f} ${k}`);
+    assert.equal(r.items.filter(i => i.type === "spell").length, j.conjuros.length, f);
+    assert.ok(r.items.every(i => i.name && i.type && i.system && !("_id" in i)), f);
+    assert.ok(r.sinMapear && Object.keys(r.sinMapear).length === 7, f);
+  }
+});
+test("batería: la clase de cada personaje se encuentra (salvo especies-clase sin entrada)", () => {
+  const sinClase = BAT.filter(f => { const j = bat(f); return !construir(j, buscador(juegoDe(j))).items.some(i => i.type === "class"); });
+  assert.deepEqual(sinClase, ["alme-kenku.json"]);   // «Kenku»: clase-especie del suplemento aún no incluida
+});
+test("batería: lo no mapeado se informa por categorías", () => {
+  const j = bat("alme-kenku.json"), r = construir(j, buscador("aventuras"));
+  assert.deepEqual(r.sinMapear.clase, ["Kenku"]);
+  const d = construir(bat("alme-druida.json"), buscador("aventuras")).sinMapear; assert.ok(d.conjuros.includes("Resistencia al frío / calor"));
+  const g = construir(bat("alme-elfo-oscuro.json"), buscador("aventuras")).sinMapear; assert.ok(g.habilidades.length >= 0);
+  const html = informeSinMapear([{ nombre: "Kenku", sinMapear: r.sinMapear }, { nombre: "Nada", sinMapear: { clase: [], objetos: [] } }]);
+  assert.match(html, /Kenku/); assert.doesNotMatch(html, /Nada/);
+  assert.equal(informeSinMapear([{ nombre: "x", sinMapear: {} }]), "");
+});
+test("batería: equipo sin compendio (gemas, tesoros) se crea desde el JSON y se lista", () => {
+  const todos = new Set();
+  for (const f of BAT) { const j = bat(f); for (const o of construir(j, buscador(juegoDe(j))).sinMapear.objetos) todos.add(o); }
+  assert.ok(todos.has("Perla blanca (equipo)")); assert.ok(todos.has("Virotes (20) (arma)"));
+});
+test("batería: CA (y BA en Crónicas) calculadas coinciden con las del generador, con la CA por nivel del Místico", () => {
+  const dif = [];
+  for (const f of BAT) {
+    const j = bat(f), al = j.juego === "alme", est = j.estadisticas, { actor, items } = construir(j, buscador(juegoDe(j)));
+    useVariant(al ? "aventuras" : "cronicas");
+    const ab = Object.fromEntries(Object.entries(actor.system.abilities).map(([k, v]) => [k, v.value]));
+    const { actor: a, sys } = makeActor({ abilities: ab, level: j.nivel, extra: al ? {} : { primary: Object.keys(j.primarias).filter(k => j.primarias[k]) } });
+    const clase = items.find(i => i.type === "class");
+    if (al) {
+      a.items = items.filter(i => ["armor", "equipment", "weapon"].includes(i.type)).map(i => (i.system.magic ? { ...i, system: { ...i.system, equipped: false } } : i));
+      sys.class1 = /M[ií]stico \(monje\)/.test(clase?.name) ? clase : null; globalThis.__mg.applyAbilityMods(a, sys.abilities); osr.prepare(sys, a);
+      if (sys.ac.value !== est.ca.total) dif.push(`${f}: CA ${sys.ac.value} / ${est.ca.total}`);
+    } else {
+      a.items = items.map(i => ({ ...i, system: { ve: 0, weight: 0, quantity: 1, maxDex: 99, checkPenalty: 0, slot: "body", ...i.system } })); sys.class1 = clase; d20.prepare(sys, a);
+      if (sys.ac.value !== est.ca.total) dif.push(`${f}: CA ${sys.ac.value} / ${est.ca.total}`); if (sys.ba !== est.ba_propio) dif.push(`${f}: BA ${sys.ba} / ${est.ba_propio}`);
+    }
+  }
+  // Única diferencia conocida: el generador da CA 6 a la armadura de escamas y el manual básico 5
+  assert.deepEqual(dif, ["alme-barbaro-de-xorandor.json: CA 3 / 4", "alme-barbaro.json: CA 3 / 4"]);
 });

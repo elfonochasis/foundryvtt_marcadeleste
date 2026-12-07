@@ -39,7 +39,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 9
    },
    {
     "level": 2,
@@ -55,7 +56,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 8
    },
    {
     "level": 3,
@@ -71,7 +73,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 7
    },
    {
     "level": 4,
@@ -87,7 +90,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 6
    },
    {
     "level": 5,
@@ -103,7 +107,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 5
    },
    {
     "level": 6,
@@ -119,7 +124,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 4
    },
    {
     "level": 7,
@@ -135,7 +141,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 3
    },
    {
     "level": 8,
@@ -151,7 +158,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 2
    },
    {
     "level": 9,
@@ -167,7 +175,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 10,
@@ -183,7 +192,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 11,
@@ -199,7 +209,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 12,
@@ -215,7 +226,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 13,
@@ -231,7 +243,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 14,
@@ -247,7 +260,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 15,
@@ -263,7 +277,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 16,
@@ -279,7 +294,8 @@
     ],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 1
    },
    {
     "level": 17,
@@ -289,7 +305,8 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 0
    },
    {
     "level": 18,
@@ -299,7 +316,8 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 0
    },
    {
     "level": 19,
@@ -309,7 +327,8 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 0
    },
    {
     "level": 20,
@@ -319,7 +338,8 @@
     "saves": [],
     "slots": [],
     "cantrips": 0,
-    "features": ""
+    "features": "",
+    "ac": 0
    }
   ],
   "secondary": false,

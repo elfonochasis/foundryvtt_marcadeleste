@@ -1,0 +1,655 @@
+{
+    "formatoVersion": 3,
+    "id": null,
+    "personaje": "Ninja aleatorio #8437",
+    "jugador": null,
+    "juego": "alme",
+    "nivel": 5,
+    "origen": null,
+    "alineamiento": null,
+    "altura": null,
+    "peso": null,
+    "sexo": null,
+    "edad": null,
+    "cabello": null,
+    "ojos": null,
+    "marcas": null,
+    "descripcion": null,
+    "historia": null,
+    "notas": null,
+    "caracteristicas": {
+        "fue": 15,
+        "des": 15,
+        "con": 11,
+        "int": 16,
+        "sab": 10,
+        "car": 17
+    },
+    "primarias": {
+        "fue": false,
+        "des": false,
+        "con": false,
+        "int": false,
+        "sab": false,
+        "car": false
+    },
+    "pg": [
+        2,
+        1,
+        2,
+        4,
+        4
+    ],
+    "idiomas": [],
+    "otrasHabilidades": [],
+    "habilidadesExtendidas": [],
+    "tesoro": {
+        "mpl": null,
+        "mo": null,
+        "me": null,
+        "mp": null,
+        "mc": null
+    },
+    "reglas": {
+        "caPositiva": false,
+        "habilidadesExtendidas": false,
+        "maestrias": false
+    },
+    "armaEntrenamiento": null,
+    "armaEspecializacion": null,
+    "formasSalvajes": [],
+    "clase": {
+        "reqFue": null,
+        "reqDes": 14,
+        "reqCon": null,
+        "reqInt": 15,
+        "reqSab": null,
+        "reqCar": 14,
+        "dg": 4,
+        "nivelMaximo": 20,
+        "reqLibroConjuros": false,
+        "habilidadesEspeciales": [
+            {
+                "codigo": "18",
+                "texto": "Asesinar",
+                "descripcion": null
+            },
+            {
+                "codigo": "50",
+                "texto": "Caer",
+                "descripcion": null
+            },
+            {
+                "codigo": "51",
+                "texto": "Escapar",
+                "descripcion": null
+            },
+            {
+                "codigo": "20",
+                "texto": "Maestro del disfraz",
+                "descripcion": null
+            }
+        ],
+        "movBase": 30,
+        "movCombate": 10,
+        "movCarrera": 60,
+        "movCargado": 15,
+        "cargaMaxima": 40,
+        "iniciativa": null,
+        "ataqueDistancia": null,
+        "tsVenenos": null,
+        "tsVaritas": null,
+        "tsParalisis": null,
+        "tsAliento": null,
+        "tsConjuros": null,
+        "ataqueTipo": {
+            "codigo": "2",
+            "texto": "Bueno",
+            "descripcion": "<p>Bueno</p>"
+        },
+        "fuentes": [
+            {
+                "codigo": "2",
+                "texto": "Caja verde",
+                "descripcion": null
+            }
+        ],
+        "slug": "ninja",
+        "juego": "alme",
+        "armasPermitidasModo": null,
+        "armasPermitidas": null,
+        "numCaracteristicasPrincipales": null,
+        "caracteristicasPrincipalesElegibles": null,
+        "id": 20,
+        "nombre": "Ninja",
+        "descripcion": "<p><strong>Requisitos:</strong> DES 14, INT 15 y CAR 14<br /><strong>Característica Principal:</strong> No tiene<br /><strong>Dado de golpe:</strong> 1d4<br /><strong>Nivel Máximo:</strong> Ninguno</p>\n<p>Los ninjas son los agentes invisibles empleados por los clanes de Endo, entrenados en las artes del sigilo, el engaño y el asesinato. Las autoridades niegan su existencia, aunque el folclore popular cuenta con numerosas historias en las que aparecen ninjas con impresionantes poderes y fabulosas armas. Algunos piensan que estos relatos son exageraciones, mientras que otros consideran que han sido difundidos por los propios ninjas para crear confusión e inspirar terror entre sus víctimas.</p>\n<p>Estos aventureros deben lealtad a su clan, al que han de honrar cumpliendo con éxito todas las misiones que se les encomienden y manteniendo en secreto su condición de asesinos y espías. Si un ninja deshonrase a su familia, se le pediría que cometiese seppuku (suicidio ritual por el que el individuo restituye su honor); de no acabar con su vida, se convertiría en un Nukenin (ninja fugitivo), una mancha para el honor y una amenaza para la seguridad de su clan, que buscará su eliminación. Al no disponer de un mentor, a un Nunekin le es mucho más difícil aprender los secretos de su clase y solo gana la mitad de los puntos de experiencia que le corresponderían al final de cada partida.</p>\n<p>Los rangos de los ninja se dividen en Genin (aprendiz), Chunin (agente), Jounin (oficial) y Anbu (maestro). A partir de nivel 8, un ninja es llamado Kage (sombra), y se le honra como a un gran maestro y una figura muy influyente dentro de su clan. Aunque un ninja no tiene nivel límite, el título máximo con el que se reconoce su pericia y la sabiduría de un ninja es Tsuchikage (sombra de la tierra).</p>\n<p>La clase ninja utiliza la misma tabla de ataque que el guerrero, si bien sus tiradas de salvación son las mismas que las del ladrón. Aunque un ninja puede usar cualquier armadura o arma para disimular su auténtica clase, solo podrá emplear sus habilidades especiales y poderes de Chi cuando lleve equipo de ninja.</p>\n<p><strong>Equipo ninja</strong></p>\n<p>Los ninjas poseen armaduras, armamento y equipo propio que les permiten ser mucho más eficaces en sus misiones; es importante recordar que estas armas ni se compran ni se venden, sino que son fabricadas por los propios ninjas. Un ninja podrá usar una armadura o un arma diferente a las que aquí se muestran, pero entonces no podrá beneficiarse de ninguna de sus habilidades especiales ni de sus poderes de Chi.</p>\n<p>** NOTA: el equipo de ninja sólo estará disponible para la clase ninja, ninguna otra clase verá dichos objetos exclusivos de esta clase.</p>\n<p><strong>Consejos sobre el empleo de ninjas en campaña</strong></p>\n<p>El Narrador no debería permitir que los jugadores elijan ser ninjas sin más. En primer lugar, esta clase de personaje solo se encuentra en Endo, y debe existir una razón de peso por la que se aventuren fuera de su país. En segundo lugar, los ninjas no son aventureros (salvo los fugitivos Nukenin) sino agentes de sus clanes, por lo que siempre estarán cumpliendo misiones para los mismos.</p>\n<p>Es posible que un Narrador prefiera que la aparición de los ninjas sea algo puntual, por ejemplo, que un jugador interprete uno solamente durante una aventura por exigencias de la trama. Otra posibilidad es que todos los personajes fuesen autóctonos de Endo y perteneciesen a un mismo clan, con lo cual se justificaría la inclusión de un ninja en el grupo, aunque hay que tener en cuenta que solo los miembros más importantes de cada clan conocen la existencia de los ninjas y la identidad de los mismos.</p>",
+        "habilidadesClase": null,
+        "origenesFiltro": [
+            "verde"
+        ],
+        "nivelActual": {
+            "nivel": 5,
+            "px": 30000,
+            "dg": null,
+            "tsVenenos": 14,
+            "tsVaritas": 13,
+            "tsParalisis": 11,
+            "tsAliento": 14,
+            "tsConjuros": 12,
+            "conjurosN0": null,
+            "conjurosN1": null,
+            "conjurosN2": null,
+            "conjurosN3": null,
+            "conjurosN4": null,
+            "conjurosN5": null,
+            "conjurosN6": null,
+            "conjurosN7": null,
+            "conjurosN8": null,
+            "conjurosN9": null,
+            "baPropio": null,
+            "modifCA": null,
+            "modifMov": null,
+            "danoMistico": null,
+            "danoMisticoSecundario": null,
+            "puntosMaestria": 3,
+            "habilidadesEspeciales": [
+                {
+                    "codigo": "52",
+                    "texto": "Contener la respiración",
+                    "descripcion": null
+                },
+                {
+                    "codigo": "53",
+                    "texto": "Caminar sobre el agua",
+                    "descripcion": null
+                }
+            ],
+            "id": 262,
+            "habilidades": [
+                {
+                    "habilidad": {
+                        "codigo": "101",
+                        "texto": "Abrir cerraduras",
+                        "descripcion": "Abrir cerraduras"
+                    },
+                    "value": 45,
+                    "id": 664
+                },
+                {
+                    "habilidad": {
+                        "codigo": "102",
+                        "texto": "Encontrar / Desactivar trampas",
+                        "descripcion": "Encontrar / Desactivar trampas"
+                    },
+                    "value": 40,
+                    "id": 665
+                },
+                {
+                    "habilidad": {
+                        "codigo": "104",
+                        "texto": "Moverse en silencio",
+                        "descripcion": "Moverse en silencio"
+                    },
+                    "value": 40,
+                    "id": 666
+                },
+                {
+                    "habilidad": {
+                        "codigo": "105",
+                        "texto": "Escalar muros",
+                        "descripcion": "Escalar muros"
+                    },
+                    "value": 89,
+                    "id": 667
+                },
+                {
+                    "habilidad": {
+                        "codigo": "106",
+                        "texto": "Esconderse en las sombras",
+                        "descripcion": "Esconderse en las sombras"
+                    },
+                    "value": 36,
+                    "id": 668
+                },
+                {
+                    "habilidad": {
+                        "codigo": "2",
+                        "texto": "Escuchar ruidos",
+                        "descripcion": "Escuchar ruidos"
+                    },
+                    "value": 3,
+                    "id": 669
+                }
+            ],
+            "ataqueCA": {
+                "ataqueCAm6": 22,
+                "ataqueCAm5": 21,
+                "ataqueCAm4": 20,
+                "ataqueCAm3": 19,
+                "ataqueCAm2": 18,
+                "ataqueCAm1": 17,
+                "ataqueCA0": 16,
+                "ataqueCA1": 15,
+                "ataqueCA2": 14,
+                "ataqueCA3": 13,
+                "ataqueCA4": 12,
+                "ataqueCA5": 11,
+                "ataqueCA6": 10,
+                "ataqueCA7": 9,
+                "ataqueCA8": 8,
+                "ataqueCA9": 7,
+                "id": 161
+            }
+        }
+    },
+    "especie": null,
+    "conjuros": [],
+    "equipo": [
+        {
+            "id": 439,
+            "nombre": "Frascos de Fuego",
+            "cantidad": 1,
+            "descripcion": "<p>Los frascos de fuego son botellas de vidrio que contienen un litro de un combustible secreto con alto poder destructivo dispuestos con una pequeña mecha en el tapón. Se dice que los enanos de Mina de Fuego lo sacan de oscuros pozos subterráneos y que es el combustible de toda su red de iluminación en la mina. Uno de estos frascos, arrojado como si de una daga se tratase, allí donde impacte y en dos metros de radio en derredor, provocará grandes daños. Todos los individuos atrapados en el área de efecto deberán tirar una TS contra armas de aliento para sufrir solo mitad de un daño de 5d6 PG.</p>",
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 0,
+            "peso": null,
+            "dano": null,
+            "esArma": null,
+            "esArmaCC": null,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 236,
+            "nombre": "Shinobi shozoku",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "1",
+                "texto": "Armaduras"
+            },
+            "coste": 0,
+            "peso": 4,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": 7,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 115,
+            "nombre": "Perla blanca",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "3",
+                "texto": "Gemas"
+            },
+            "coste": 500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 135,
+            "nombre": "Brazalete de platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "5",
+                "texto": "Joyas"
+            },
+            "coste": 2000,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 21,
+            "nombre": "Dardo",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "2",
+                "texto": "Armas"
+            },
+            "coste": 0.5,
+            "peso": 0.5,
+            "dano": "1d4",
+            "esArma": true,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 129,
+            "nombre": "Ajedrez de oro y platino",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "4",
+                "texto": "Objetos de arte"
+            },
+            "coste": 7500,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        },
+        {
+            "id": 49,
+            "nombre": "Ajo (3 cabezas)",
+            "cantidad": 1,
+            "descripcion": null,
+            "tipo": {
+                "codigo": "13",
+                "texto": "Equipo"
+            },
+            "coste": 5,
+            "peso": null,
+            "dano": null,
+            "esArma": false,
+            "esArmaCC": false,
+            "alcanceBase": null,
+            "ca": null,
+            "ataque": null,
+            "ve": null,
+            "capacidad": null,
+            "bonificadorMagico": null,
+            "propiedadesMagicas": []
+        }
+    ],
+    "maestrias": [],
+    "privado": true,
+    "creadoEn": "2026-12-06T12:00:00+01:00",
+    "estadisticas": {
+        "datos": {
+            "personaje": "Ninja aleatorio #8437",
+            "jugador": null,
+            "nivel": 5,
+            "clase": "Ninja",
+            "origen": null,
+            "alineamiento": null,
+            "altura": null,
+            "peso": null,
+            "sexo": null,
+            "edad": null,
+            "cabello": null,
+            "ojos": null,
+            "marcas": null,
+            "notas": null,
+            "historia": null,
+            "especie": null
+        },
+        "caract": {
+            "fue": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "des": {
+                "puntuacion": 15,
+                "modificador": 1,
+                "primaria": null
+            },
+            "con": {
+                "puntuacion": 11,
+                "modificador": 0,
+                "primaria": null
+            },
+            "int": {
+                "puntuacion": 16,
+                "modificador": 2,
+                "primaria": null
+            },
+            "sab": {
+                "puntuacion": 10,
+                "modificador": 0,
+                "primaria": null
+            },
+            "car": {
+                "puntuacion": 17,
+                "modificador": 2,
+                "primaria": null
+            }
+        },
+        "ts": {
+            "tsvenenos": {
+                "modificador": 0,
+                "puntuacion": 14
+            },
+            "tsvaritas": {
+                "modificador": 0,
+                "puntuacion": 13
+            },
+            "tsparalisis": {
+                "modificador": 0,
+                "puntuacion": 11
+            },
+            "tsaliento": {
+                "modificador": 0,
+                "puntuacion": 14
+            },
+            "tsconjuros": {
+                "modificador": 0,
+                "puntuacion": 12
+            }
+        },
+        "pg": 13,
+        "dg": 4,
+        "iniciativa": {
+            "total": 1,
+            "caract": 1,
+            "misc": 0
+        },
+        "mov": {
+            "base": 30,
+            "combate": 10,
+            "carrera": 60,
+            "cargado": 15,
+            "media": 27,
+            "deprisa": null
+        },
+        "habilidades_especiales": [
+            {
+                "codigo": "18",
+                "texto": "Asesinar"
+            },
+            {
+                "codigo": "50",
+                "texto": "Caer"
+            },
+            {
+                "codigo": "51",
+                "texto": "Escapar"
+            },
+            {
+                "codigo": "20",
+                "texto": "Maestro del disfraz"
+            },
+            {
+                "codigo": "52",
+                "texto": "Contener la respiración"
+            },
+            {
+                "codigo": "53",
+                "texto": "Caminar sobre el agua"
+            }
+        ],
+        "ba_propio": null,
+        "habilidades": {
+            "Sorprendido": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Escuchar ruidos": {
+                "value": 3,
+                "esPorcentaje": false
+            },
+            "Derribar puertas": {
+                "value": 2,
+                "esPorcentaje": false
+            },
+            "Detectar puertas secretas": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Detectar trampas y fosos": {
+                "value": 1,
+                "esPorcentaje": false
+            },
+            "Rastrear en exteriores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Rastrear en interiores": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Ocultarse": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Orientarse bajo tierra": {
+                "value": 0,
+                "esPorcentaje": false
+            },
+            "Abrir cerraduras": {
+                "value": 45,
+                "esPorcentaje": true
+            },
+            "Encontrar / Desactivar trampas": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Hurtar": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Moverse en silencio": {
+                "value": 40,
+                "esPorcentaje": true
+            },
+            "Escalar muros": {
+                "value": 89,
+                "esPorcentaje": true
+            },
+            "Esconderse en las sombras": {
+                "value": 36,
+                "esPorcentaje": true
+            },
+            "Comprender lenguajes": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Usar pergaminos": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Encantar persona / monstruo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Conocimiento de bardo": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Resistencia a la magia": {
+                "value": 0,
+                "esPorcentaje": true
+            },
+            "Hechizar persona": {
+                "value": 0,
+                "esPorcentaje": true
+            }
+        },
+        "ca": {
+            "base": 7,
+            "escudo": 0,
+            "otros": 0,
+            "armadura": -2,
+            "base_sin_armadura": 9,
+            "des": -1,
+            "total": 6,
+            "sorprendido": 7
+        },
+        "armas": [
+            {
+                "nombre": "Frascos de Fuego",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": null,
+                "maestria": null,
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            },
+            {
+                "nombre": "Dardo",
+                "ataqueCaract": 1,
+                "ataqueMagia": 0,
+                "ataque": 1,
+                "dano": "1d4",
+                "maestria": {},
+                "ataqueBaPropio": 0,
+                "ataqueClase": 0,
+                "ataqueEspecie": 0,
+                "ataqueNoPermitida": 0,
+                "danoCaract": 0,
+                "danoMagia": 0,
+                "danoClase": 0
+            }
+        ],
+        "conjuros": null,
+        "habilidades_extendidas": null,
+        "lc": null,
+        "maestrias": null,
+        "otras_habilidades": []
+    }
+}
