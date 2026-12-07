@@ -110,7 +110,7 @@ El rasgo del clérigo y el del paladín se resuelve con la regla de cada manual:
 Consume un uso del rasgo si tiene límite. Se desactiva con el ajuste **Tablas de conjuros y rasgos**.
 
 ## Importar personajes del generador
-Botón **Importar aventurero…** en el directorio de actores (Aventuras y Crónicas): acepta uno o varios ficheros JSON del generador de personajes (formatoVersion 2 y 3) y crea los actores con características base, nivel, PG, rasgos físicos e idiomas, dinero, clase y especie del compendio, equipo (con bonificadores y propiedades mágicas), conjuros preparados, habilidades extendidas y maestrías de arma. Si el JSON trae `id`, volver a importarlo **actualiza** el mismo personaje. Lo que no se encuentra en los compendios se crea con los datos del JSON y se avisa. También disponible como `game.marca.importAventurero(json)`.
+Botón **Importar aventurero…** en el directorio de actores (Aventuras y Crónicas). **Solo sirve para héroes exportados (JSON) desde [rpgutilities.com](https://rpgutilities.com/)**, y el diálogo lo avisa. Acepta uno o varios ficheros JSON del generador de personajes (formatoVersion 2 y 3) y crea los actores con características base, nivel, PG, rasgos físicos e idiomas, dinero, clase y especie del compendio, equipo (con bonificadores y propiedades mágicas), conjuros preparados, habilidades extendidas y maestrías de arma. Si el JSON trae `id`, volver a importarlo **actualiza** el mismo personaje. Lo que no se encuentra en los compendios se crea con los datos del JSON y se avisa. También disponible como `game.marca.importAventurero(json)`.
 Al terminar, el importador muestra un **informe de lo que no se ha podido mapear**: clases o especies sin entrada en el Compendio, conjuros y objetos creados solo a partir del JSON (gemas, tesoros, munición…), maestrías sin tabla, habilidades especiales sin rasgo equivalente y datos del JSON que no se trasladan. Se prueba con una batería de 49 personajes (uno por clase y especie de Aventuras y Crónicas) en `tests/fixtures/bateria`; el Místico (Crónicas) y el Místico (monje) usan ahora la CA por nivel de su clase.
 
 ## Rasgos, usos y descanso
@@ -204,7 +204,7 @@ Todo el contenido se genera a partir de los manuales; cada juego solo ve los suy
 |---|---|---|
 | Suplemento: Conjuros | 132 | Tomo de magia, La ciudad de Xorandor y los conjuros del Compendio de reglas ausentes del manual base |
 | Suplemento: Poderes psiónicos | 124 | Manual de psiónica: maestrías y competencias de seis disciplinas, 5 modos de ataque y 5 de defensa, con su coste en PFP |
-| Suplemento: Clases | 6 | Samurái, Ninja y Místico (monje) del Compendio; Místico psiónico (Manual de psiónica); Dracónido y Tiefling (Bestiario) |
+| Suplemento: Clases | 10 | Samurái, Ninja y Místico (monje) del Compendio; Místico psiónico (Manual de psiónica); Dracónido y Tiefling (Bestiario); Kenku (K1 En compañía de cuervos); Armónico de hueso, Inventor y Viajero de las estrellas |
 | Suplemento: Rasgos y habilidades | 50 | Rasgos de esas clases, elfo oscuro de Xorandor, razas del suplemento ALMDE y reglas opcionales de la Miscelánea |
 | Suplemento: Bestiario | 221 | Bestiario (BS1) con los cinco dracoliches, Xorandor (criaturas y 17 personajes con sus listas de hechizos y poderes), bestiario ampliado del Compendio y el fantasma mejorado |
 | Suplemento: Armas / Armaduras / Equipo | 35 / 4 / 16 | Armas no usuales y orientales, equipo ninja y tienda de Xorandor |

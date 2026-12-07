@@ -117,17 +117,18 @@ test("batería: todos los personajes se importan y conservan datos básicos", ()
     assert.ok(r.sinMapear && Object.keys(r.sinMapear).length === 7, f);
   }
 });
-test("batería: la clase de cada personaje se encuentra (salvo especies-clase sin entrada)", () => {
+test("batería: la clase de cada personaje se encuentra", () => {
   const sinClase = BAT.filter(f => { const j = bat(f); return !construir(j, buscador(juegoDe(j))).items.some(i => i.type === "class"); });
-  assert.deepEqual(sinClase, ["alme-kenku.json"]);   // «Kenku»: clase-especie del suplemento aún no incluida
+  assert.deepEqual(sinClase, []);
 });
 test("batería: lo no mapeado se informa por categorías", () => {
   const j = bat("alme-kenku.json"), r = construir(j, buscador("aventuras"));
-  assert.deepEqual(r.sinMapear.clase, ["Kenku"]);
+  assert.deepEqual(r.sinMapear.clase, []); assert.deepEqual(r.sinMapear.habilidades, []);
+  r.sinMapear.clase.push("Inexistente");
   const d = construir(bat("alme-druida.json"), buscador("aventuras")).sinMapear; assert.ok(d.conjuros.includes("Resistencia al frío / calor"));
   const g = construir(bat("alme-elfo-oscuro.json"), buscador("aventuras")).sinMapear; assert.ok(g.habilidades.length >= 0);
   const html = informeSinMapear([{ nombre: "Kenku", sinMapear: r.sinMapear }, { nombre: "Nada", sinMapear: { clase: [], objetos: [] } }]);
-  assert.match(html, /Kenku/); assert.doesNotMatch(html, /Nada/);
+  assert.match(html, /Inexistente/); assert.doesNotMatch(html, /Nada/);
   assert.equal(informeSinMapear([{ nombre: "x", sinMapear: {} }]), "");
 });
 test("batería: equipo sin compendio (gemas, tesoros) se crea desde el JSON y se lista", () => {

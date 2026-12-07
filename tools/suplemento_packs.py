@@ -229,6 +229,18 @@ def clases(g, S):
             "xpIncrement": xpi, "maxLevel": maxl, "hpFixedFrom": fixed_from, "hpFixed": fixed, "progression": pr, "secondary": False})
     fuente = lambda s: f"<p><em>Fuente: {s}.</em></p>"
     # Samurái: tablas de PX, ataque y salvaciones del paladín (Compendio, p. 37)
+    # Kenku (K1 «En compañía de cuervos», pp. 3-4)
+    xp = [0, 2000, 4000, 8000, 16000, 30000, 60000, 120000, 200000, 300000, 420000, 540000, 660000, 800000, 950000, 1100000, 1200000, 1300000, 1400000, 1500000]
+    pr = prog("Ladrón", xp)
+    TSK = [(1, 3, [12, 13, 14, 10, 15]), (4, 6, [11, 11, 12, 8, 13]), (7, 9, [8, 9, 11, 6, 11]), (10, 12, [7, 7, 8, 5, 9]), (13, 15, [5, 5, 7, 4, 7]), (16, 18, [4, 4, 6, 3, 5]), (19, 20, [3, 3, 5, 2, 4])]
+    for r in pr:
+        l = r["level"]; r["ba"] = 0 if l < 5 else 2 if l < 9 else 4 if l < 13 else 6 if l < 17 else 8; r["thac0"] = 19 - r["ba"]
+        r["saves"] = next(x[2] for x in TSK if x[0] <= l <= x[1]); r["slots"] = []
+    put("Kenku", 6, "des", req(des=13, sab=10),
+        "<p><b>Requisitos:</b> DES 13 y SAB 10. <b>Características principales:</b> DES y SAB. <b>Dado de golpe:</b> 1d6 hasta el nivel 9; después +2 PG por nivel (sin bonificador de CON). <b>Nivel máximo:</b> ninguno. <b>Movimiento:</b> como un humano. <b>Alineamiento:</b> neutral o caótico.</p>"
+        "<p>Córvido mitad hombre mitad cuervo que ansía explorar otros territorios. Habla común y córvido (con este puede transmitir mensajes a cuervos y otras aves de la familia, y dar órdenes a las domesticadas). No sufre las limitaciones a las armas grandes de enanos y medianos, pero prefiere armas de una mano, arcos cortos, hondas y ballestas ligeras.</p>"
+        "<p><b>Sigilo racial:</b> moverse en silencio y esconderse en las sombras con 1-4 en 1d6 si solo lleva armadura de cuero o cuero tachonado; con cualquier otra, 1-2 en 1d6. <b>Imitación de sonidos:</b> reproduce cualquier sonido o frase que haya oído (aunque no entienda el idioma); si hay duda, quien lo oye tiene una salvación contra conjuros para detectar el engaño.</p>" + fuente("K1 En compañía de cuervos, pp. 3-4"),
+        "Cuero y cuero tachonado (otras reducen su sigilo)", "Armas de una mano, arcos cortos, hondas y ballestas ligeras", "Neutral o caótico", pr, 0, 10, 2)
     put("Samurái", 8, "fue", req(fue=12, sab=12, car=12),
         "<p><b>Requisitos:</b> FUE 12, SAB 12, CAR 12. <b>Dado de golpe:</b> 1d8 (opcional 1d10). Guerrero de Endo sujeto al «Camino del Guerrero»: dona el 20 % de sus ganancias a su señor y es siempre legal. Usa la tabla de progresión, de ataque y de salvaciones del paladín; si deshonra a su señor pasa a ser un guerrero normal.</p>"
         "<p><b>Combate:</b> lucha con dos armas sin restricciones; ataque adicional a nivel 10 y tercer ataque a nivel 15. A nivel 10 atrae 1d6 seguidores de nivel 1-2.</p>"
@@ -286,6 +298,7 @@ def clases(g, S):
 
 # ---------- RASGOS, PODERES PSIÓNICOS, ARTEFACTOS, MISCELÁNEA, PERSONAJES ----------
 FEATS = {
+ "Kenku": [("Sigilo racial", "Moverse en silencio y esconderse en las sombras con 1-4 en 1d6 si solo lleva armadura de cuero o cuero tachonado; con otra armadura, 1-2 en 1d6.", 1), ("Imitación de sonidos", "Reproduce cualquier sonido o frase que haya oído, aunque no conozca el idioma. Si hay duda, quien lo oye tiene una salvación contra conjuros: con éxito identifica el sonido como falso.", 1), ("Idioma córvido", "Habla común y córvido; con este puede transmitir mensajes a cuervos y aves de la misma familia y dar órdenes a las domesticadas.", 1)],
  "Samurái": [("Arquería", "+1 a las tiradas de ataque con arco; +2 con arco corto desde una montura.", 1), ("Daisho", "Katana y wakizashi del samurái ganan bonificador al ataque y al daño: +1 (nivel 3), +2 (6), +3 (9), +4 (12), +5 (15), +6 (20). Opcionalmente despiertan otros poderes por sus gestas (llamas, luz, detectar alineamiento o trampas, ego del arma).", 3),
              ("Montura", "+2 al ataque siempre que combate a caballo.", 1), ("Dos armas", "Puede luchar con dos armas sin restricciones. Ataque adicional a nivel 10 y tercer ataque a nivel 15.", 1), ("Seguidores", "A nivel 10 atrae 1d6 seguidores: soldados de nivel 1 o 2 (50 % de cada).", 10),
              ("Camino del Guerrero", "Código de honor: dona el 20 % de sus ganancias a su señor y es siempre legal. Si lo quebranta pierde su condición y pasa a ser un guerrero normal.", 1)],

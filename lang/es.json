@@ -66,7 +66,7 @@
  "MARCA.Magic.SpellNotFound": "No se encuentra el conjuro «{name}» en los compendios.",
  "MARCA.Import.Button": "Importar aventurero…",
  "MARCA.Import.Title": "Importar aventureros",
- "MARCA.Import.Hint": "Elige uno o varios ficheros JSON del generador de personajes (Aventuras o Crónicas). Si el personaje ya se importó antes (mismo id), se actualiza.",
+ "MARCA.Import.Hint": "Solo para héroes exportados (JSON) desde rpgutilities.com, el generador de personajes de Aventuras y Crónicas. Si el personaje ya se importó antes (mismo id), se actualiza.",
  "MARCA.Import.Go": "Importar",
  "MARCA.Import.WrongGame": "El personaje es de «{json}», pero este mundo usa «{world}».",
  "MARCA.Import.Created": "{name} importado.",

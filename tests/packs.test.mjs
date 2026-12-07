@@ -268,7 +268,7 @@ test("suplementos de Aventuras: compendios con prefijo, sin duplicar el manual b
     const base = names(`aventuras-${t}`);
     for (const n of names(`aventuras-suplemento-${t}`)) assert.ok(!base.has(n), `${t}: «${n}» ya está en el compendio base`);
   }
-  for (const c of ["Samurái", "Ninja", "Místico (monje)", "Místico psiónico", "Dracónido", "Tiefling"]) assert.ok(load("aventuras-suplemento-clases").some(d => d.name === c), c);
+  for (const c of ["Samurái", "Ninja", "Místico (monje)", "Místico psiónico", "Dracónido", "Tiefling", "Kenku"]) assert.ok(load("aventuras-suplemento-clases").some(d => d.name === c), c);
   const man = JSON.parse(fs.readFileSync(new URL("../system.json", import.meta.url))).packs;
   assert.ok(man.filter(m => m.name.includes("suplemento")).every(m => m.label.startsWith("Suplemento: ")));
 });
@@ -383,4 +383,10 @@ test("suplemento: segunda pasada de módulos (criaturas, objetos, Armónico de h
   const ob = load("aventuras-suplemento-objetos-magicos").map(d => d.name);
   for (const n of ["Escudo ocular", "Biogel de curación", "Botas de levitar"]) assert.ok(ob.includes(n), n);
   assert.ok(load("aventuras-suplemento-armas").find(d => d.name === "Rifle láser"));
+});
+test("Kenku (K1): tabla de PX, ataque y salvaciones del manual", () => {
+  const k = load("aventuras-suplemento-clases").find(d => d.name === "Kenku").system, r = l => k.progression.find(x => x.level === l);
+  assert.equal(k.hitDie, 6); assert.equal(r(5).xp, 16000); assert.equal(r(5).ba, 2); assert.deepEqual(r(5).saves, [11, 11, 12, 8, 13]);
+  assert.deepEqual(r(20).saves, [3, 3, 5, 2, 4]); assert.equal(r(20).ba, 8); assert.equal(k.hpFixedFrom, 10); assert.equal(k.hpFixed, 2);
+  assert.equal(k.features.length, 3);
 });

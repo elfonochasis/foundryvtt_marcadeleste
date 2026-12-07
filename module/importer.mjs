@@ -145,7 +145,7 @@ export function informeSinMapear(resultados) {
 /** Diálogo: elegir uno o varios ficheros .json del generador. */
 export async function importarDialogo() {
   const r = await foundry.applications.api.DialogV2.prompt({ window: { title: L("MARCA.Import.Title") }, rejectClose: false,
-    content: `<p>${L("MARCA.Import.Hint")}</p><div class="form-group"><input type="file" name="files" accept=".json,application/json" multiple></div>`,
+    content: `<p>${L("MARCA.Import.Hint")}</p><p><a href="https://rpgutilities.com/" target="_blank" rel="noopener">rpgutilities.com</a></p><div class="form-group"><input type="file" name="files" accept=".json,application/json" multiple></div>`,
     ok: { label: L("MARCA.Import.Go"), callback: (ev, btn) => [...btn.form.elements.files.files] } });
   if (!r?.length) return;
   const out = [];
