@@ -14,6 +14,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca.sheet .window-content, .marca.toolkit .window-content { color:var(--m-ink); padding:10px 12px 12px; gap:6px; font-size:16px; background:var(--m-parch); }
 .marca input,.marca select,.marca textarea { font-family:var(--m-font); color:var(--m-ink); }
 .marca input[type=text],.marca input[type=number],.marca select { background:transparent; border:none; border-bottom:1px solid var(--m-line); border-radius:0; box-shadow:none; height:24px; padding:0 3px; }
+.marca select { height:auto; min-height:26px; line-height:1.3; padding:2px 4px; text-overflow:clip; max-width:100%; }
 .marca input[type=number] { text-align:center; }
 .marca input:focus,.marca select:focus { border-bottom-color:var(--m-accent); background:color-mix(in srgb,var(--m-accent) 8%,transparent); outline:none; box-shadow:none; }
 .marca a { color:inherit; text-decoration:none; cursor:pointer; } .marca a:hover { color:var(--m-accent); }
@@ -346,7 +347,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 /* Ventana de herramientas del Director: mismo papel y tipografía que las hojas */
 .marca.toolkit .window-content { overflow-y:auto; max-height:80vh; }
 .marca.toolkit .tk { padding:6px 4px 10px; }
-.marca.toolkit .tk-row select { max-width:100%; min-width:0; text-overflow:ellipsis; }
+.marca.toolkit .tk-row select { flex:1 1 220px; max-width:100%; min-width:0; }
 .marca.toolkit table.party td, .marca.toolkit table.party th { padding:4px 6px; text-align:left; }
 .marca.toolkit table.party td a { display:inline; } .marca.toolkit table.party td a img { vertical-align:middle; margin-right:4px; }
 .marca.toolkit select, .marca.toolkit input { font-size:1rem; }
@@ -359,3 +360,17 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-battle details { margin-top:6px; } .marca-battle summary { cursor:pointer; padding:3px 0; font-weight:bold; }
 .marca-battle .chk { display:flex; align-items:flex-start; gap:6px; padding:2px 0; line-height:1.25; }
 .marca-battle .chk input { flex:none; margin-top:3px; }
+
+/* Diálogos de Foundry (DialogV2): que ningún texto ni opción se corte */
+.application.dialog { max-width:96vw; }
+.application.dialog .form-group { flex-wrap:wrap; align-items:center; gap:4px 8px; }
+.application.dialog .form-group > label { flex:1 1 150px; white-space:normal; line-height:1.3; }
+.application.dialog .form-group > select, .application.dialog .form-group > input:not([type=checkbox]):not([type=radio]), .application.dialog .form-group .form-fields { flex:1 1 180px; min-width:0; }
+.application.dialog select { height:auto; min-height:30px; line-height:1.3; padding:3px 6px; max-width:100%; text-overflow:clip; }
+.application.dialog input:not([type=checkbox]):not([type=radio]) { height:auto; min-height:30px; line-height:1.3; }
+.application.dialog .dialog-content, .application.dialog .window-content { overflow-wrap:anywhere; }
+.application.dialog p, .application.dialog li, .application.dialog legend, .application.dialog summary { white-space:normal; line-height:1.35; }
+.application.dialog fieldset { min-width:0; }
+.marca-circ label.circ { align-items:flex-start; line-height:1.3; } .marca-circ label.circ input { margin-top:3px; flex:none; }
+.application.dialog .form-group:has(> select) > label { flex:1 1 100%; }
+.application.dialog .form-group > select { flex:1 1 100%; width:100%; }
