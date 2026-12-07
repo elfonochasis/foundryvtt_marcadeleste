@@ -13,6 +13,7 @@ Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del 
 > **Criterio de diseño:** solo se automatiza lo que aparece en los manuales. No hay reglas inventadas, y cada automatismo se puede desactivar en los ajustes (ver [Ajustes](#ajustes)).
 
 ![Ficha de personaje, pestaña Combate](docs/img/combat.png)
+![Ficha de Crónicas, pestaña Combate](docs/img/cronicas-ficha.png)
 
 > Las capturas de este documento son renderizados de las plantillas y estilos reales del sistema con datos de ejemplo; el aspecto dentro de Foundry puede variar ligeramente según el tema y la versión.
 

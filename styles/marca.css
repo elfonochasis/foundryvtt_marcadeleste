@@ -8,10 +8,10 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
   --m-bar-xp:#34557f; --m-bar-hp:#97352c; --m-bar-ok:#40703a; --m-bar-mid:#8f6a12;
   --m-font-title:"Signika","Segoe UI",system-ui,sans-serif; --m-font:"Signika","Segoe UI",system-ui,sans-serif; }
 
-.marca.sheet { font-family:var(--m-font); }
-.marca.sheet .window-header { background:var(--m-leather); color:#eee3c8; border-bottom:1px solid var(--m-line); }
-.marca.sheet .window-header .window-title { font-family:var(--m-font-title); letter-spacing:.04em; }
-.marca.sheet .window-content { color:var(--m-ink); padding:10px 12px 12px; gap:6px; font-size:16px; background:var(--m-parch); }
+.marca.sheet, .marca.toolkit { font-family:var(--m-font); }
+.marca.sheet .window-header, .marca.toolkit .window-header { background:var(--m-leather); color:#eee3c8; border-bottom:1px solid var(--m-line); }
+.marca.sheet .window-header .window-title, .marca.toolkit .window-header .window-title { font-family:var(--m-font-title); letter-spacing:.04em; }
+.marca.sheet .window-content, .marca.toolkit .window-content { color:var(--m-ink); padding:10px 12px 12px; gap:6px; font-size:16px; background:var(--m-parch); }
 .marca input,.marca select,.marca textarea { font-family:var(--m-font); color:var(--m-ink); }
 .marca input[type=text],.marca input[type=number],.marca select { background:transparent; border:none; border-bottom:1px solid var(--m-line); border-radius:0; box-shadow:none; height:24px; padding:0 3px; }
 .marca input[type=number] { text-align:center; }
@@ -218,7 +218,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca ul.items li.depth1 { margin-left:18px; } .marca ul.items li.depth2 { margin-left:36px; } .marca ul.items li.depth3 { margin-left:54px; }
 
 /* Legibilidad: tinta del tema aunque el tema de Foundry sea oscuro */
-.marca.sheet { color-scheme:light; } body.marca-estelar .marca.sheet { color-scheme:dark; }
+.marca.sheet, .marca.toolkit { color-scheme:light; } body.marca-estelar .marca.sheet { color-scheme:dark; }
 .marca.sheet input, .marca.sheet select, .marca.sheet textarea, .marca.sheet label, .marca.sheet legend { color:var(--m-ink) !important; -webkit-text-fill-color:var(--m-ink); }
 .marca.sheet input::placeholder { color:var(--m-ink-soft) !important; -webkit-text-fill-color:var(--m-ink-soft); opacity:.7; }
 .marca.sheet option { color:#1a1a1a; background:#f3ead2; }
@@ -265,7 +265,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-card header { display:flex; align-items:center; gap:8px; padding:5px 8px; border-bottom:1px solid var(--c-line); }
 .marca-card header img { width:32px; height:32px; flex:none; object-fit:cover; border:1px solid var(--c-line); border-radius:2px; background:#1b1b1b; }
 .marca-card .head-text { display:flex; flex-direction:column; min-width:0; }
-.marca-card h4 { margin:0; padding:0; border:none; font-family:var(--c-title); font-weight:400; font-size:1.2rem; letter-spacing:.03em; line-height:1.1; color:var(--c-ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.marca-card h4 { margin:0; padding:0; border:none; font-family:var(--c-title); font-weight:400; font-size:1.2rem; letter-spacing:.03em; line-height:1.15; color:var(--c-ink); overflow-wrap:anywhere; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
 .marca-card header small { font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; color:var(--c-soft); }
 .marca-card .kind { margin-left:auto; color:var(--c-soft); } .marca-card .kind.gi { width:1.4em; height:1.4em; }
 .marca-card .dice-line { display:flex; align-items:center; justify-content:center; gap:8px; padding:8px 8px 0; flex-wrap:wrap; }
@@ -279,15 +279,17 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-card .eq { font-size:1.2rem; color:var(--c-soft); }
 .marca-card .total { min-width:44px; text-align:center; font-family:var(--c-title); font-weight:400; font-size:2.3rem; line-height:1.05; padding:0 6px; color:var(--c-accent); }
 .marca-card .formula { text-align:center; font-size:.8rem; letter-spacing:.04em; color:var(--c-soft); padding:2px 8px 0; }
-.marca-card .outcome { margin:6px 10px 2px; padding:1px 0; text-align:center; font-family:var(--c-title); font-size:1.05rem; letter-spacing:.16em; text-transform:uppercase; color:var(--c-ink); border-top:1px solid var(--c-line); border-bottom:1px solid var(--c-line); }
+.marca-card .outcome { margin:8px 10px 4px; padding:3px 0; text-align:center; font-family:var(--c-title); font-size:1.05rem; letter-spacing:.16em; text-transform:uppercase; color:var(--c-ink); border-top:1px solid var(--c-line); border-bottom:1px solid var(--c-line); }
 .marca-card .outcome.success { color:#4f7a48; border-color:#4f7a48; } .marca-card .outcome.fail { color:#a33a30; border-color:#a33a30; }
 .marca-card .outcome.crit { color:#8a6a22; border-color:#b58a2a; font-weight:bold; } .marca-card .outcome.fumble { color:#7a3a68; border-color:#7a3a68; font-weight:bold; }
 .marca-card.th-estelar .outcome.success { color:#7fbf75; border-color:#7fbf75; } .marca-card.th-estelar .outcome.fail { color:#e0766a; border-color:#e0766a; } .marca-card.th-estelar .outcome.crit { color:#e0a030; border-color:#e0a030; } .marca-card.th-estelar .outcome.fumble { color:#c286b0; border-color:#c286b0; }
-.marca-card .rows { list-style:none; margin:6px 10px 2px; padding:0; font-size:.95rem; }
-.marca-card .rows li { display:flex; justify-content:space-between; gap:10px; padding:1px 0; border-bottom:1px solid var(--c-line); }
+.marca-card .rows { list-style:none; margin:6px 10px 4px; padding:0; font-size:.95rem; }
+.marca-card .rows li { display:flex; justify-content:space-between; gap:10px; padding:3px 0; border-bottom:1px solid var(--c-line); }
 .marca-card .rows li span { color:var(--c-soft); } .marca-card .rows li b { font-family:var(--c-title); font-weight:400; letter-spacing:.03em; }
 .marca-card .body { padding:6px 10px 8px; font-size:.95rem; max-height:240px; overflow:auto; } .marca-card .body p { margin:.3em 0; } .marca-card .body h4 { font-size:1rem; color:var(--c-accent); white-space:normal; }
-.marca-card .actions { display:flex; gap:6px; padding:4px 10px 8px; }
+.marca-card .actions { display:flex; gap:6px; padding:6px 10px 8px; }
+.marca-card > :last-child:not(.actions):not(.body) { margin-bottom:8px; }
+.marca-card .actions button { padding:3px 8px; }
 .marca-card .actions button { flex:1; height:auto; min-height:26px; line-height:1.2; cursor:pointer; font-family:var(--c-title); letter-spacing:.06em; font-size:.98rem; color:var(--c-paper); background:var(--c-accent); border:1px solid var(--c-accent); border-radius:2px; }
 .marca-card .actions button:hover { background:var(--c-ink); border-color:var(--c-ink); }
 .marca-card .actions button .gi { width:1.1em; height:1.1em; margin-right:3px; }
@@ -341,3 +343,19 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-sheet .sanity-chip { display: flex; gap: 8px; align-items: center; font-size: .8rem; margin: 2px 0 0 4px; }
 .marca-sheet .sanity-chip a { color: inherit; cursor: pointer; }
 .marca-sheet .sanity-chip b { font-weight: 700; }
+/* Ventana de herramientas del Director: mismo papel y tipografía que las hojas */
+.marca.toolkit .window-content { overflow-y:auto; max-height:80vh; }
+.marca.toolkit .tk { padding:6px 4px 10px; }
+.marca.toolkit .tk-row select { max-width:100%; min-width:0; text-overflow:ellipsis; }
+.marca.toolkit table.party td, .marca.toolkit table.party th { padding:4px 6px; text-align:left; }
+.marca.toolkit table.party td a { display:inline; } .marca.toolkit table.party td a img { vertical-align:middle; margin-right:4px; }
+.marca.toolkit select, .marca.toolkit input { font-size:1rem; }
+.marca.toolkit .hint { margin:2px 0 6px; font-size:.95rem; color:var(--m-ink-soft); }
+/* Diálogo de Lucha de masas */
+.marca-battle fieldset { min-width:0; padding:6px 10px 8px; }
+.marca-battle legend { padding:0 6px; font-weight:bold; }
+.marca-battle select, .marca-battle input[type=text], .marca-battle input[type=number] { max-width:100%; min-width:0; }
+.marca-battle .form-group { flex-wrap:wrap; gap:4px 8px; margin-bottom:6px; }
+.marca-battle details { margin-top:6px; } .marca-battle summary { cursor:pointer; padding:3px 0; font-weight:bold; }
+.marca-battle .chk { display:flex; align-items:flex-start; gap:6px; padding:2px 0; line-height:1.25; }
+.marca-battle .chk input { flex:none; margin-top:3px; }

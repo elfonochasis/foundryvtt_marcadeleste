@@ -2,7 +2,7 @@
    (negro espacial, ámbar y cian, esquinas biseladas, rejilla y líneas de barrido). Contraste alto y tamaños de letra generosos. */
 
 /* ---------- Base común: lectura cómoda ---------- */
-.marca.sheet .window-content { font-size:17px; line-height:1.35; }
+.marca.sheet .window-content, .marca.toolkit .window-content { font-size:17px; line-height:1.35; }
 .marca .ab-name,.marca .ab-save,.marca .ab-extra,.marca .cb small,.marca .next,.marca ul.items li .n small,.marca .tag { font-size:.9rem; }
 .marca nav.tabs a { font-size:1rem; padding:7px 8px; }
 .marca .slot-label,.marca .level-orb small,.marca .badge small,.marca .shield small { font-size:.85rem; }
@@ -12,10 +12,10 @@ body {
   --m-ink:#1f150b; --m-ink-soft:#52432f; --m-accent:#7d1f17; --m-gold:#8a6414; --m-line:#b59b62;
   --paper:radial-gradient(ellipse at 50% 0%, rgba(255,250,235,.55), transparent 60%), radial-gradient(ellipse at 50% 100%, rgba(120,80,30,.22), transparent 55%),
           url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .33  0 0 0 0 .15  0 0 0 .16 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
-.marca.sheet .window-content { background-color:var(--m-parch); background-image:var(--paper); }
-.marca.sheet .window-header { background:linear-gradient(#3b2b1b,#241910); border-bottom:3px double var(--m-gold); color:#f3e6c4; }
-.marca.sheet .window-header .window-title { font-size:1.15rem; letter-spacing:.08em; text-transform:uppercase; }
-.marca.sheet { border:2px solid #241910; box-shadow:0 0 0 1px var(--m-gold), 0 6px 22px rgba(0,0,0,.55); }
+.marca.sheet .window-content, .marca.toolkit .window-content { background-color:var(--m-parch); background-image:var(--paper); }
+.marca.sheet .window-header, .marca.toolkit .window-header { background:linear-gradient(#3b2b1b,#241910); border-bottom:3px double var(--m-gold); color:#f3e6c4; }
+.marca.sheet .window-header .window-title, .marca.toolkit .window-header .window-title { font-size:1.15rem; letter-spacing:.08em; text-transform:uppercase; }
+.marca.sheet, .marca.toolkit { border:2px solid #241910; box-shadow:0 0 0 1px var(--m-gold), 0 6px 22px rgba(0,0,0,.55); }
 .marca input.name { font-size:2.3rem; height:46px; color:var(--m-accent); text-shadow:0 1px 0 rgba(255,255,255,.5); border-bottom:2px solid var(--m-gold) !important; }
 .marca .portrait { border:3px double var(--m-gold); border-radius:3px; box-shadow:0 2px 6px rgba(0,0,0,.35); }
 .marca .sheet-header { border-bottom:3px double var(--m-gold); }
@@ -52,7 +52,7 @@ body.marca-cronicas {
   --m-ink:#141e21; --m-ink-soft:#43565a; --m-accent:#17565e; --m-gold:#7f8e92; --m-line:#a9b6b2; --m-parch:#e3e8e2; --m-card:#f1f5ef;
   --paper:radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.5), transparent 60%), radial-gradient(ellipse at 50% 100%, rgba(40,70,75,.2), transparent 55%),
           url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .2  0 0 0 0 .3  0 0 0 0 .32  0 0 0 .18 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
-body.marca-cronicas .marca.sheet .window-header,body.marca-cronicas.marca.sheet .window-header { background:linear-gradient(#2c3f42,#16262a); border-bottom:3px double #9fb0b3; }
+body.marca-cronicas .marca.sheet .window-header,body.marca-cronicas.marca.sheet .window-header, body.marca-cronicas .marca.toolkit .window-header, body.marca-cronicas.marca.toolkit .window-header { background:linear-gradient(#2c3f42,#16262a); border-bottom:3px double #9fb0b3; }
 body.marca-cronicas .marca nav.tabs a.active,body.marca-cronicas .marca a.btn { background:linear-gradient(#1d6a73,#103f46); }
 body.marca-cronicas .marca .bars .bar.hp .fill { background:linear-gradient(#a8332a,#701c16); }
 body.marca-cronicas .marca h3.ribbon::after,body.marca-cronicas .marca h4.ribbon::after { content:"◆"; color:#7f8e92; }
@@ -63,12 +63,12 @@ body.marca-estelar {
   --m-ink:#eef3f6; --m-ink-soft:#a9c0cc; --m-parch:#070b10; --m-card:#0e1620; --m-accent:#ffb21f; --m-accent-2:#4fd8ff; --m-gold:#ffb21f; --m-line:#2d4a5c; --m-leather:#04070a;
   --m-bar-xp:#1f78b0; --m-bar-hp:#c23a2e; --m-bar-ok:#2f9e5a; --m-bar-mid:#c98a14;
   --m-font-title:"Signika","Eurostile","Bank Gothic","Segoe UI",system-ui,sans-serif; --m-font:"Signika","Segoe UI",system-ui,sans-serif; }
-body.marca-estelar .marca.sheet .window-content { background-color:#070b10;
+body.marca-estelar .marca.sheet .window-content, body.marca-estelar .marca.toolkit .window-content { background-color:#070b10;
   background-image:repeating-linear-gradient(0deg, rgba(79,216,255,.035) 0 1px, transparent 1px 3px), linear-gradient(rgba(79,216,255,.05) 1px, transparent 1px) 0 0/44px 44px, linear-gradient(90deg, rgba(79,216,255,.05) 1px, transparent 1px) 0 0/44px 44px,
     radial-gradient(ellipse at 50% 0%, rgba(30,90,130,.35), transparent 65%); }
-body.marca-estelar .marca.sheet .window-header { background:linear-gradient(90deg,#04070a,#102233 60%,#04070a); border-bottom:2px solid var(--m-accent); color:var(--m-accent-2); }
-body.marca-estelar .marca.sheet .window-header .window-title { letter-spacing:.2em; font-weight:700; }
-body.marca-estelar .marca.sheet { border:1px solid var(--m-accent-2); box-shadow:0 0 14px rgba(79,216,255,.35), 0 8px 24px rgba(0,0,0,.7); }
+body.marca-estelar .marca.sheet .window-header, body.marca-estelar .marca.toolkit .window-header { background:linear-gradient(90deg,#04070a,#102233 60%,#04070a); border-bottom:2px solid var(--m-accent); color:var(--m-accent-2); }
+body.marca-estelar .marca.sheet .window-header .window-title, body.marca-estelar .marca.toolkit .window-header .window-title { letter-spacing:.2em; font-weight:700; }
+body.marca-estelar .marca.sheet, body.marca-estelar .marca.toolkit { border:1px solid var(--m-accent-2); box-shadow:0 0 14px rgba(79,216,255,.35), 0 8px 24px rgba(0,0,0,.7); }
 body.marca-estelar .marca input.name { color:var(--m-accent); text-transform:uppercase; letter-spacing:.14em; font-weight:700; font-size:2.1rem; text-shadow:0 0 10px rgba(255,178,31,.55); border-bottom:2px solid var(--m-accent) !important; }
 body.marca-estelar .marca .sheet-header { border-bottom:1px solid var(--m-accent-2); }
 body.marca-estelar .marca .portrait { border:2px solid var(--m-accent-2); border-radius:0; box-shadow:0 0 10px rgba(79,216,255,.4); clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px)); }
