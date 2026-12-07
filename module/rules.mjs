@@ -5,6 +5,7 @@ import { card, ICONS, damageButtons } from "./chat.mjs";
 import { currentTargets, noteAttack, autoApply } from "./damage.mjs";
 import { attackModifiers, acStance, consumeAim } from "./status.mjs";
 import { prepareExtSkills } from "./skills.mjs";
+import { defensiveBonus, critMin, attackNotes, hasProp } from "./magic.mjs";
 import { prepareMastery, masteryFor, summaryOf } from "./mastery.mjs";
 const band = v => (v <= 3 ? 0 : v <= 5 ? 1 : v <= 8 ? 2 : v <= 12 ? 3 : v <= 15 ? 4 : v <= 17 ? 5 : 6);
 const BX = [-3, -2, -1, 0, 1, 2, 3];
@@ -17,7 +18,7 @@ export const rowFor = (cls, level) => {
 };
 const physical = a => a.items.filter(i => typeof i.system.quantity === "number");
 const equipped = (a, t) => a.items.filter(i => i.type === t && i.system.equipped);
-const armorSum = a => equipped(a, "armor").reduce((t, i) => t + i.system.acBonus, 0) + equipped(a, "equipment").reduce((t, i) => t + i.system.acBonus, 0);
+const armorSum = a => equipped(a, "armor").reduce((t, i) => t + i.system.acBonus, 0) + equipped(a, "equipment").reduce((t, i) => t + i.system.acBonus, 0) + defensiveBonus(a);
 /** Bonificadores situacionales (de especie y clase): «+3 contra conjuros», «+1 al atacar a goblins»… */
 export const situational = (actor, applies) => [actor.system, actor.system.class1, actor.system.class2, actor.system.speciesItem].filter(Boolean)
   .flatMap(i => ((i.system ?? i).situational ?? []).map(s => ({ label: s.label, value: s.value, applies: s.applies }))).filter(s => s.applies === applies);
@@ -187,24 +188,26 @@ export const osr = {
     if (ask) { const r = await circDialog(item.name, "osr", situational(actor, "attack")); if (!r) return; ({ circ, useDex, notes } = r); }
     const mod = (w.ranged || useDex) ? A.des.mod : A.fue.mod;
     const sm = attackModifiers(actor, targetActor(), "osr", item); notes = [...notes, ...sm.notes];
+    notes.push(...attackNotes(item));
     const mr = masteryFor(actor, item); if (mr) notes.push(`${L("MARCA.Mastery.Title")}: ${mr.levelName}${mr.row.extra && Object.keys(mr.row.extra).length ? " — " + summaryOf({ atk: 0, dmg: "", extra: mr.row.extra }) : ""}`);
     const roll = await new Roll("1d20 + @mod + @b + @c", { mod, b: w.bonus + s.attackBonus + (mr?.row.atk ?? 0), c: circ + sm.mod }).evaluate();
     await consumeAim(actor);
-    const crit = critOn(), nat = roll.dice[0].total, ac = targetAC(), hitAC = s.thac0Eff - roll.total;
-    const hit = (crit && nat === 20) || (!(crit && nat === 1) && ac !== undefined && roll.total >= s.thac0Eff - ac);
-    const outcome = crit && nat === 20 ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
+    const crit = critOn(), nat = roll.dice[0].total, ac = targetAC(), hitAC = s.thac0Eff - roll.total, isCrit = nat >= critMin(item);
+    const hit = (crit && isCrit) || (!(crit && nat === 1) && ac !== undefined && roll.total >= s.thac0Eff - ac);
+    const outcome = crit && isCrit ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
       : ac !== undefined ? { type: hit ? "success" : "fail", label: hitTxt(hit) } : { type: "info", label: `${L("MARCA.HitsAC")} ${Math.max(hitAC, s.thac0Eff - 20)}` };
     const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll, targets: currentTargets(),
       rows: [ascAC() ? ["BA", sgn(19 - s.thac0Eff)] : ["THAC0", s.thac0Eff], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), acShow(ac)], ["Tirada mínima", s.thac0Eff - ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
-    return followUp(osr, actor, item, msg, crit && nat === 20 ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
+    return followUp(osr, actor, item, msg, crit && isCrit ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
   },
   async rollDamage(actor, item) {
     const mod = item.system.ranged ? 0 : actor.system.abilities.fue.mod;
     const xm = await extraMod(item.name); if (xm === null) return;
-    const mr = masteryFor(actor, item), dice = mr?.row.dmg || item.system.damage;
+    const mr = masteryFor(actor, item); let dice = mr?.row.dmg || item.system.damage, bolt = false;
+    if (hasProp(item, "relampagueante")) { bolt = !!(await foundry.applications.api.DialogV2.confirm({ window: { title: item.name }, content: `<p>${L("MARCA.Magic.BoltAsk")}</p>`, rejectClose: false })); if (bolt) dice += " + 1d6 + 10"; }
     const roll = await new Roll(`max(1, ${dice} + @m + @b + @x)`, { m: mod, b: item.system.bonus, x: xm }).evaluate();
     const targets = currentTargets();
-    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: [...extraRow(xm), ...(mr?.row.dmg ? [[`${L("MARCA.Mastery.Title")} (${mr.levelName})`, mr.row.dmg]] : [])],
+    const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: [...extraRow(xm), ...(bolt ? [[L("MARCA.Magic.Lightning"), "+1d6+10"]] : []), ...(mr?.row.dmg ? [[`${L("MARCA.Mastery.Title")} (${mr.levelName})`, mr.row.dmg]] : [])],
       buttons: damageButtons(roll.total) });
     await autoApply(actor, roll.total);
     return msg;

@@ -16,7 +16,7 @@ export const rollAttack = (a, i, o) => E().rollAttack(a, i, o);
 export const rollDamage = (a, i) => E().rollDamage(a, i);
 
 export { turnUndead };
-export async function castSpell(actor, item) {
+export async function castSpell(actor, item, { free = false } = {}) {
   const s = item.system;
   if (s.type === "psi" && opt("powerPoints")) {   // La Marca Estelar: cada poder cuesta tantos puntos como el nivel de poder (NPP) con el que se usa
     const pp = actor.system.est?.pp;
@@ -26,8 +26,8 @@ export async function castSpell(actor, item) {
     if (pp) await actor.update({ "system.est.pp.value": pp.value - cost });
     s._ppCost = cost;
   }
-  if (s.level > 0 && s.used >= s.prepared) return ui.notifications.warn(game.i18n.format("MARCA.NotPrepared", { name: item.name }));
-  if (s.level > 0) await item.update({ "system.used": s.used + 1 });
+  if (!free && s.level > 0 && s.used >= s.prepared) return ui.notifications.warn(game.i18n.format("MARCA.NotPrepared", { name: item.name }));
+  if (!free && s.level > 0) await item.update({ "system.used": s.used + 1 });
   const rows = [...(s.range ? [[L("MARCA.Range"), s.range]] : []), ...(s.duration ? [[L("MARCA.Duration"), s.duration]] : [])];
   if (/concentraci/i.test(s.duration)) rows.push([L("MARCA.Man.Concentration"), L("MARCA.Man.KeepConcentration")]);
   const sv = saveButton(item), buttons = [];
@@ -99,7 +99,31 @@ export async function rest(actor) {
 }
 
 /* Consumibles y cantidades */
+/** Busca un conjuro por UUID o por nombre en los compendios de conjuros de la variante activa. */
+export async function findSpell(ref) {
+  if (!ref) return null;
+  if (/^(Compendium|Actor|Item)\./.test(ref)) return (await fromUuid(ref)) ?? null;
+  const norm = x => String(x).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s*\(.*\)\s*$/, "").trim(), want = norm(ref);
+  for (const p of game.packs.filter(p => p.documentName === "Item" && /conjuros|hechizos|spells/i.test(p.collection))) {
+    const e = (await p.getIndex()).find(i => norm(i.name) === want && (!i.type || i.type === "spell")); if (e) return p.getDocument(e._id);
+  }
+  return null;
+}
+/** Objeto con un conjuro (varita, bastón, pergamino, anillo…): lanza el conjuro sin preparar y gasta una carga (o una unidad). */
+export async function useSpellItem(actor, item) {
+  const s = item.system, spell = await findSpell(s.spell);
+  if (!spell) return ui.notifications.warn(game.i18n.format("MARCA.Magic.SpellNotFound", { name: s.spell }));
+  if (s.charges?.enabled) {
+    if (s.charges.value <= 0) return ui.notifications.warn(game.i18n.format("MARCA.NoCharges", { name: item.name }));
+    await item.update({ "system.charges.value": s.charges.value - 1 });
+  } else if (typeof s.quantity === "number" && item.type === "consumable") {
+    if (s.quantity <= 0) return ui.notifications.warn(game.i18n.format("MARCA.NoUnits", { name: item.name }));
+    await item.update({ "system.quantity": s.quantity - 1 });
+  }
+  return castSpell(actor, spell, { free: true });
+}
 export async function consume(actor, item) {
+  if (item.system.spell) return useSpellItem(actor, item);
   const s = item.system;
   if (s.charges.enabled) {
     if (s.charges.value <= 0) return ui.notifications.warn(game.i18n.format("MARCA.NoCharges", { name: item.name }));

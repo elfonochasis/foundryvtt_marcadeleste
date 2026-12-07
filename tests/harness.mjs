@@ -23,7 +23,7 @@ export function install() {
   globalThis.CONFIG = { MARCA: { ...MARCA, variant: MARCA.variants[settings.variant] }, sounds: {} };
   globalThis.Roll = FakeRoll;
   globalThis.ChatMessage = { implementation: { create: async d => { messages.push(d); return d; } }, getSpeaker: () => ({}) };
-  globalThis.foundry = { applications: { api: { DialogV2: { prompt: async () => dialogs.next.length ? dialogs.next.shift() : null } } }, utils: {} };
+  globalThis.foundry = { applications: { api: { DialogV2: { prompt: async () => dialogs.next.length ? dialogs.next.shift() : null, confirm: async () => dialogs.next.length ? dialogs.next.shift() : false } } }, utils: {} };
   globalThis.Math.clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   globalThis.Hooks = { on() {}, once() {} };
 }

@@ -357,3 +357,40 @@ test.describe("Maestría en armas", () => {
     settings.weaponMastery = false; assert.equal(masteryFor(actor, sword), null);
   });
 });
+
+/* ---------- Objetos mágicos ---------- */
+globalThis.__mg = await import("../module/magic.mjs");
+test.describe("Objetos mágicos", () => {
+  const { hasProp, defensiveBonus, critMin, applyAbilityMods } = globalThis.__mg;
+  test.beforeEach(() => useVariant("aventuras"));
+  test("propiedades: Defensiva baja la CA 2 puntos, Vorpalina amplía el crítico", () => {
+    const sw = { ...item("weapon", { name: "Espada", magic: "Defensiva, Vorpalina", equipped: true, damage: "1d8", bonus: 1 }) };
+    assert.ok(hasProp(sw, "defensiva")); assert.equal(critMin(sw), 19); assert.equal(critMin(item("weapon", { magic: "" })), 20);
+    const { actor, sys } = makeActor({ abilities: { des: 10 } }); sys.class1 = null; actor.items = [sw]; osr.prepare(sys, actor);
+    assert.equal(defensiveBonus(actor), 2); assert.equal(sys.ac.value, 7);   // 9 − 2
+    sw.system.equipped = false; osr.prepare(sys, actor); assert.equal(sys.ac.value, 9);
+  });
+  test("Vorpalina: un 19 es crítico", async () => {
+    const { actor, sys } = makeActor({ abilities: { fue: 10 }, level: 5 }); sys.class1 = null; actor.items = []; osr.prepare(sys, actor);
+    const sw = item("weapon", { name: "Espada", magic: "Vorpalina", damage: "1d8", bonus: 0 }); settings.critRule = true;
+    queue.dice.push(19); await osr.rollAttack(actor, sw, { ask: false }); assert.match(last().content, /crit/i);
+    settings.critRule = false;
+  });
+  test("Relampagueante: +1d6+10 si se descarga", async () => {
+    const { actor, sys } = makeActor({ abilities: { fue: 10 } }); sys.class1 = null; actor.items = []; osr.prepare(sys, actor);
+    const jav = item("weapon", { name: "Jabalina", magic: "Relampagueante", damage: "1d6", bonus: 2, ranged: true });
+    dialogs.next.push(true); queue.dice.push(3, 4); await osr.rollDamage(actor, jav);   // 3 + 4 + 10 + 2
+    assert.match(last().content, /class="total">19</);
+    dialogs.next.push(false); queue.dice.push(3); await osr.rollDamage(actor, jav); assert.match(last().content, /class="total">5</);
+  });
+  test("objetos que fijan o suman características", () => {
+    const belt = { system: { equipped: true, abilityMods: [{ ability: "fue", mode: "set", value: 19 }] } };
+    const ring = { system: { equipped: true, abilityMods: [{ ability: "des", mode: "add", value: 2 }] } };
+    const off = { system: { equipped: false, abilityMods: [{ ability: "con", mode: "add", value: 5 }] } };
+    const A = { fue: { value: 12 }, des: { value: 14 }, con: { value: 10 } };
+    applyAbilityMods({ items: [belt, ring, off] }, A);
+    assert.deepEqual([A.fue.value, A.des.value, A.con.value], [19, 16, 10]);
+    const strong = { fue: { value: 18 } }; applyAbilityMods({ items: [belt] }, strong); assert.equal(strong.fue.value, 19 > 18 ? 19 : 18);
+    const giant = { fue: { value: 20 } }; applyAbilityMods({ items: [belt] }, giant); assert.equal(giant.fue.value, 20);   // «fija» no empeora
+  });
+});

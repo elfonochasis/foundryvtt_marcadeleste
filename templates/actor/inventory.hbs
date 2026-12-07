@@ -19,7 +19,8 @@
       <span class="n">{{name}}{{#if inName}}<small>↳ {{inName}}</small>{{/if}}{{#if system.isContainer}}<small>{{localize "MARCA.Container"}} · {{contents}} {{localize "MARCA.Objects"}} · {{contentsLoad}} {{../unit}}</small>{{/if}}{{#if system.equipped}}<small>{{localize "MARCA.Equipped"}}</small>{{/if}}</span>
       <span class="qty"><a data-action="qtyDown"><i class="fa-solid fa-minus"></i></a><b>{{system.quantity}}</b><a data-action="qtyUp"><i class="fa-solid fa-plus"></i></a><a data-action="splitStack" title="{{localize 'MARCA.Split'}}"><i class="fa-solid fa-code-branch"></i></a></span>
       <span class="tag load">{{load}} {{../unit}}</span>
-      {{#if (or system.acBonus system.saveBonus)}}<a data-action="itemEquip" class="{{#if system.equipped}}on{{/if}}" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-ring"></i></a>{{/if}}
+      {{#if system.spell}}<span class="tag charges" title="{{system.spell}}"><i class="fa-solid fa-bolt"></i>{{#if system.charges.enabled}} {{system.charges.value}}/{{system.charges.max}}{{/if}}</span><a data-action="useSpellItem" title="{{localize 'MARCA.Magic.CastFromItem'}}"><i class="gi gi-spell"></i></a>{{/if}}
+      {{#if (or system.acBonus system.saveBonus system.abilityMods.length)}}<a data-action="itemEquip" class="{{#if system.equipped}}on{{/if}}" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-ring"></i></a>{{/if}}
       {{#if system.container}}<a data-action="ejectItem" title="{{localize 'MARCA.Eject'}}"><i class="fa-solid fa-arrow-up-from-bracket"></i></a>{{/if}}<a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a><a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>
       <div class="item-desc">{{#if system.description}}{{{system.description}}}{{else}}<em>{{localize "MARCA.NoDescription"}}</em>{{/if}}</div></li>
     {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}

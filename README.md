@@ -59,6 +59,10 @@ Hoja plana y tipográfica (papel claro con tinta oscura; en Estelar, fondo oscur
 - **Crónicas:** característica → d20 + modificador + nivel + especie contra ND; casilla CP por característica, bonos de especie, botón de salvación por característica, resumen de BA, LC y VE.
 - **Modificadores guardados** (pestaña Combate): situaciones del tipo «+2 contra veneno» que aparecen como casillas al tirar.
 - **Mayús + clic** en cualquier tirada (salvación, ataque, daño, conjuro, objeto) pide un modificador adicional.
+- **Rasgos físicos e idiomas** (pestaña Notas, todos los juegos): altura, peso, sexo, edad, cabello, ojos, marcas e idiomas.
+- **Habilidades extendidas** (Aventuras) / **habilidades secundarias** (Crónicas): pestaña «Habilidades» con el listado del Compendio. En Aventuras, 4 + bono de INT + 3 por nivel sobre el 1.º puntos a repartir; 1d20 ≤ característica + puntos. Se activan en los ajustes (o aparecen si el personaje ya tiene habilidades).
+- **Maestría en armas** (Aventuras, opcional): las 42 tablas del Compendio, opciones por clase y nivel (guerreros 4 al nivel 1, el resto 2…), nivel de maestría por arma y ataque/daño de la tabla aplicados en las tiradas. En el arma se puede elegir la tabla que usa.
+- **Objetos mágicos:** propiedades de arma del Compendio (Defensiva −2 CA, Vorpalina crítico 19-20, Mortal, Relampagueante 1/día +1d6+10, De iniciativa, Arrojadiza), objetos equipados que fijan o suman características (cinturones, guanteletes) y objetos con un conjuro y cargas (varitas, bastones, pergaminos) que lo lanzan desde el inventario.
 - **Estados** (ciego, aturdido, postrado, invisible…) como iconos conmutables sobre la ficha y el token.
 
 ## Combate
@@ -231,6 +235,8 @@ Todos los automatismos son opcionales (Configuración → Ajustes del juego → 
 | Numerar monstruos duplicados | Añade un número a cada token repetido. |
 | Ajustes de token por defecto | Barra de PG, disposición, nombre, anillo y tamaño. |
 | Infravisión en los tokens | Visión en la oscuridad según el rasgo. |
+| Habilidades extendidas | Pestaña de habilidades en Aventuras y Crónicas. |
+| Maestría en armas (Aventuras) | Opciones, nivel por arma y bonificadores de la tabla en las tiradas. |
 | Usar los suplementos (reglas opcionales) | Muestra los compendios «Suplemento» (desactivado por defecto). |
 | Recordatorio de monstruos errantes | Cada cuántos turnos recuerda tirar (0 = nunca). |
 

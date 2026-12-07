@@ -1,4 +1,5 @@
 import { deriveSlots } from "./rules.mjs";
+import { applyAbilityMods } from "./magic.mjs";
 const f = foundry.data.fields;
 const num = (initial = 0, o = {}) => new f.NumberField({ required: true, nullable: false, initial, ...o });
 const int = (initial = 0, o = {}) => num(initial, { integer: true, ...o });
@@ -34,6 +35,7 @@ class ActorBase extends foundry.abstract.TypeDataModel {
     this.class1 = actor.items.find(i => i.type === "class" && !i.system.secondary) ?? null;
     this.class2 = actor.items.find(i => i.type === "class" && i.system.secondary) ?? null;
     this.speciesItem = actor.items.find(i => i.type === "species") ?? null;
+    applyAbilityMods(actor, this.abilities);
     CONFIG.MARCA.engine.prepare(this, actor);
     deriveSlots(this);
     this.hp.pct = Math.clamp(Math.round(100 * this.hp.value / (this.hp.max || 1)), 0, 100);
@@ -86,21 +88,22 @@ export class NpcData extends foundry.abstract.TypeDataModel {
   }
 }
 
+const abilityMods = () => new f.ArrayField(new f.SchemaField({ ability: str("fue"), mode: str("set"), value: int(0) }));
 const base = () => ({ ruleset: str(), description: html() });
 const physical = () => ({ ...base(), favorite: new f.BooleanField(), isContainer: new f.BooleanField(), container: str(), quantity: int(1, { min: 0 }), weight: num(0, { min: 0 }), ve: num(0, { min: 0 }), cost: num(0, { min: 0 }) });
 export class EquipmentData extends foundry.abstract.TypeDataModel {
-  static defineSchema() { return { ...physical(), equipped: new f.BooleanField(), acBonus: int(0), saveBonus: int(0) }; }
+  static defineSchema() { return { ...physical(), equipped: new f.BooleanField(), acBonus: int(0), saveBonus: int(0), abilityMods: abilityMods(), spell: str(), charges: new f.SchemaField({ enabled: new f.BooleanField(), value: int(0, { min: 0 }), max: int(0, { min: 0 }) }) }; }
 }
 export class ConsumableData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
-    return { ...physical(), formula: str(), heals: new f.BooleanField(),
+    return { ...physical(), formula: str(), heals: new f.BooleanField(), spell: str(),
       charges: new f.SchemaField({ enabled: new f.BooleanField(), value: int(0, { min: 0 }), max: int(0, { min: 0 }) }) };
   }
 }
 export class WeaponData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return { ...physical(), damage: str("1d6"), bonus: int(0), ranged: new f.BooleanField(), thrown: new f.BooleanField(), range: str(),
-      equipped: new f.BooleanField({ initial: true }), crit: str(), size: str(), damageType: str(), properties: str(), mastery: str() };
+      equipped: new f.BooleanField({ initial: true }), crit: str(), size: str(), damageType: str(), properties: str(), mastery: str(), magic: str() };
   }
 }
 export class ArmorData extends foundry.abstract.TypeDataModel {

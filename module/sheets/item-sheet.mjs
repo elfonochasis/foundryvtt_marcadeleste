@@ -10,6 +10,8 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "item"], position: { width: 640, height: 640 }, window: { resizable: true }, form: { submitOnChange: true },
     actions: {
+      addAbilityMod: function () { const a = foundry.utils.deepClone(this.document.system.abilityMods ?? []); a.push({ ability: "fue", mode: "set", value: 19 }); return this.document.update({ "system.abilityMods": a }); },
+      delAbilityMod: function (e, t) { const a = foundry.utils.deepClone(this.document.system.abilityMods ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.abilityMods": a }); },
       addFeature: function () { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.push({ name: "", description: "", level: 1 }); return this.document.update({ "system.features": a }); },
       removeFeature: function (e, t) { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.features": a }); },
       addSituational: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 1, applies: "save" }); return this.document.update({ "system.situational": a }); },
@@ -34,7 +36,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     const t = this.document.type, sys = this.document.system, M = CONFIG.MARCA;
     return Object.assign(ctx, {
       item: this.document, system: sys, type: t, editable: this.isEditable, typeLabel: L(`TYPES.Item.${t}`), isD20: M.variant.like === "d20",
-      isFeature: t === "feature",
+      isFeature: t === "feature", abilityChoices: Object.fromEntries(M.abilities.map(k => [k, L(`MARCA.Abilities.${k}`)])), modeChoices: { set: L("MARCA.Magic.ModeSet"), add: L("MARCA.Magic.ModeAdd") },
       masteryChoices: t === "weapon" && M.variant.like === "osr" && M.variant.engine !== "estelar" ? Object.fromEntries([["", L("MARCA.Mastery.Auto")], ...MASTERY_TABLES.map(x => [x.title, x.title])]) : null,
       containerChoices: this.document.parent ? Object.fromEntries([["", "—"], ...this.document.parent.items.filter(i => i.system.isContainer && i.id !== this.document.id && !insideContainer(this.document.parent, i.id, this.document.id)).map(i => [i.id, i.name])]) : null,
       usesChoices: { "": game.i18n.localize("MARCA.UsesNone"), day: game.i18n.localize("MARCA.PerDay"), encounter: game.i18n.localize("MARCA.PerEncounter") },

@@ -83,6 +83,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       onlyFavs: function () { this._onlyFavs = !this._onlyFavs; this._applyFilter(); },
       addQuickMod: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 2, applies: "save" }); return this.document.update({ "system.situational": a }); },
       removeQuickMod: function (e, t) { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
+      useSpellItem: function (e, t) { return M.useSpellItem(this.document, itemOf(this, t)); },
       consume: function (e, t) { return M.consume(this.document, itemOf(this, t)); },
       qtyUp: function (e, t) { return M.changeQty(itemOf(this, t), 1); },
       qtyDown: function (e, t) { return M.changeQty(itemOf(this, t), -1); },

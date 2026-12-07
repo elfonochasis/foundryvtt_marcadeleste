@@ -25,6 +25,7 @@
       <label>{{localize "MARCA.Crit"}} <input type="text" name="system.crit" value="{{system.crit}}"></label>
       <label>{{localize "MARCA.Size"}} <input type="text" name="system.size" value="{{system.size}}"></label>
       <label>{{localize "MARCA.DamageType"}} <input type="text" name="system.damageType" value="{{system.damageType}}"></label>
+      <label class="wide" title="{{localize 'MARCA.Magic.PropsHint'}}">{{localize "MARCA.Magic.Props"}} <input type="text" name="system.magic" value="{{system.magic}}" placeholder="Defensiva, Vorpalina, Mortal…"></label>
       {{#if masteryChoices}}<label title="{{localize 'MARCA.Mastery.TableHint'}}">{{localize "MARCA.Mastery.Table"}} <select name="system.mastery">{{selectOptions masteryChoices selected=system.mastery}}</select></label>{{/if}}
       <label class="check"><input type="checkbox" name="system.ranged" {{checked system.ranged}}> {{localize "MARCA.Ranged"}}</label>
       <label class="check"><input type="checkbox" name="system.thrown" {{checked system.thrown}}> {{localize "MARCA.Thrown"}}</label></fieldset>{{/if}}
@@ -36,9 +37,18 @@
       <label>{{localize "MARCA.Forbidden"}} <input type="text" name="system.forbidden" value="{{system.forbidden}}"></label></fieldset>{{/if}}
     {{#if isEquipment}}<fieldset class="grid"><legend>{{localize "MARCA.MagicBonus"}}</legend>
       <label>{{localize "MARCA.ACBonus"}} <input type="number" name="system.acBonus" value="{{system.acBonus}}"></label>
-      <label>{{localize "MARCA.SaveBonus"}} <input type="number" name="system.saveBonus" value="{{system.saveBonus}}"></label></fieldset>{{/if}}
+      <label>{{localize "MARCA.SaveBonus"}} <input type="number" name="system.saveBonus" value="{{system.saveBonus}}"></label>
+      {{#each system.abilityMods}}<label class="wide">{{localize "MARCA.Magic.AbilityMod"}}
+        <select name="system.abilityMods.{{@index}}.ability">{{selectOptions ../abilityChoices selected=ability}}</select>
+        <select name="system.abilityMods.{{@index}}.mode">{{selectOptions ../modeChoices selected=mode}}</select>
+        <input type="number" name="system.abilityMods.{{@index}}.value" value="{{value}}"><a data-action="delAbilityMod" data-index="{{@index}}"><i class="fa-solid fa-trash"></i></a></label>{{/each}}
+      <a class="btn small" data-action="addAbilityMod"><i class="fa-solid fa-plus"></i> {{localize "MARCA.Magic.AddAbilityMod"}}</a>
+      <label class="wide">{{localize "MARCA.Magic.Spell"}} <input type="text" name="system.spell" value="{{system.spell}}" placeholder="{{localize 'MARCA.Magic.SpellHint'}}"></label>
+      <label class="check"><input type="checkbox" name="system.charges.enabled" {{checked system.charges.enabled}}> {{localize "MARCA.UsesCharges"}}</label>
+      <label>{{localize "MARCA.Charges"}} <input type="number" name="system.charges.value" value="{{system.charges.value}}"> / <input type="number" name="system.charges.max" value="{{system.charges.max}}"></label></fieldset>{{/if}}
     {{#if isConsumable}}<fieldset class="grid"><legend>{{localize "MARCA.Consumable"}}</legend>
       <label>{{localize "MARCA.Formula"}} <input type="text" name="system.formula" value="{{system.formula}}"></label>
+      <label class="wide">{{localize "MARCA.Magic.Spell"}} <input type="text" name="system.spell" value="{{system.spell}}" placeholder="{{localize 'MARCA.Magic.SpellHint'}}"></label>
       <label class="check"><input type="checkbox" name="system.heals" {{checked system.heals}}> {{localize "MARCA.HealsOnUse"}}</label>
       <label class="check"><input type="checkbox" name="system.charges.enabled" {{checked system.charges.enabled}}> {{localize "MARCA.UsesCharges"}}</label>
       <label>{{localize "MARCA.Charges"}} <input type="number" name="system.charges.value" value="{{system.charges.value}}"> / <input type="number" name="system.charges.max" value="{{system.charges.max}}"></label></fieldset>{{/if}}
