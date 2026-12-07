@@ -1,0 +1,34 @@
+{
+ "_id": "WIfZt6gA7r24e8Hr",
+ "name": "Lanzarredes",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artilugio</b> de nivel 5. Dispositivo de la muñeca que lanza una red que inmoviliza hasta a 6 DG de criaturas de tamaño humano o menor. Requiere recargar tras cada disparo, con plegado de 1d4 asaltos.</p><p><b>Modo de fallo simple:</b> El mecanismo se rompe y hay que repararlo antes de volver a utilizarlo.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 5,
+  "school": "Artilugio",
+  "castingTime": "",
+  "range": "Corto/medio/largo 3/6/9 m",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!WIfZt6gA7r24e8Hr"
+}

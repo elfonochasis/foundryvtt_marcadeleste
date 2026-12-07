@@ -1,0 +1,34 @@
+{
+ "_id": "dYqIVroiW7KZ1h3z",
+ "name": "Lanzagarfios trepador",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artilugio</b> de nivel 2. Un tubo con carga de pólvora que impulsa un garfio con una cuerda de 20 m. Tras fijarse, el inventor necesita al menos 1d6 asaltos para recoger la invención para un nuevo uso.</p><p><b>Modo de fallo simple:</b> El garfio se suelta nada más comenzar el ascenso y el inventor cae desde 3 m de altura (salvación contra muerte evita el daño).</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 2,
+  "school": "Artilugio",
+  "castingTime": "",
+  "range": "Largo alcance",
+  "duration": "NA",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!dYqIVroiW7KZ1h3z"
+}

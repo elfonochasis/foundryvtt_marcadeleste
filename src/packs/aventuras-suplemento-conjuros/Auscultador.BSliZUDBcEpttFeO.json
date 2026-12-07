@@ -1,0 +1,34 @@
+{
+ "_id": "BSliZUDBcEpttFeO",
+ "name": "Auscultador",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Adminículo</b> de nivel 1. Puede aplicarse a una puerta o pared para escuchar con nitidez lo que sucede tras ella. También puede almacenar el sonido y reproducirlo después.</p><p><b>Modo de fallo simple:</b> Escuchas voces de ultratumba, pero no disciernes si son reales o no.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 1,
+  "school": "Adminículo",
+  "castingTime": "",
+  "range": "Corto alcance",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BSliZUDBcEpttFeO"
+}

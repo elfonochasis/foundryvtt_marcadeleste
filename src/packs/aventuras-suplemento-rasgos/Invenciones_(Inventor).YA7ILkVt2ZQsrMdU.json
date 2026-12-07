@@ -1,0 +1,25 @@
+{
+ "_id": "YA7ILkVt2ZQsrMdU",
+ "name": "Invenciones (Inventor)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>Domina un número de invenciones por nivel (ver la tabla); las activa un número ilimitado de veces superando 1d20 − bonificador de INT + nivel de la invención < INT. Pifia con un 20 natural.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "source": "Clase: Inventor",
+  "level": 1
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YA7ILkVt2ZQsrMdU"
+}

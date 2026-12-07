@@ -1,0 +1,144 @@
+{
+ "_id": "R2P9vupDmIYWaGle",
+ "name": "Acarreador enano",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 36,
+   "max": 36
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 6,
+  "movementText": "6 m",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "5.000 mo",
+  "alignment": "Neutral",
+  "xp": 350,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Ingenio mecánico de gran tamaño que operan los enanos en sus excavaciones; de unos dos metros de alto, de metal y madera, con una cabina para un ser de porte pequeño (enano o halfling). Las extremidades multiplican la resistencia y la fuerza del minero.</p><p>El operador está protegido de los ataques que reciba y solo cuenta cuando pierde sus puntos de golpe; el acarreador deja de funcionar si se destruye. Necesita una fuente de energía, como una gema de animación o equivalente.</p>",
+  "notes": "<p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "k5WkNwWTaoKmC0KL",
+   "name": "Martillo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/warhammer.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Martillo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!R2P9vupDmIYWaGle.k5WkNwWTaoKmC0KL"
+  },
+  {
+   "_id": "jzT5GNDMUgMIMncN",
+   "name": "Pico",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Pico</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!R2P9vupDmIYWaGle.jzT5GNDMUgMIMncN"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Acarreador enano",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!R2P9vupDmIYWaGle"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "cUI0qPCgtRA0Z8EQ",
+ "name": "Bulbo cegador",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artilugio</b> de nivel 6. Un bulbo de cristal con mezclas gaseosas genera una luz intensa que ciega 1d4 asaltos a las criaturas vulnerables en 9 m (sin salvación), con −4 a sus tiradas de ataque y +4 a las tiradas de ataque contra ellas. Hay que avisar al grupo antes. No afecta a los muertos vivientes ni a quienes no ven.</p><p><b>Modo de fallo simple:</b> Quedas cegado mientras se mantenga la invención.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 6,
+  "school": "Artilugio",
+  "castingTime": "",
+  "range": "Largo alcance",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!cUI0qPCgtRA0Z8EQ"
+}

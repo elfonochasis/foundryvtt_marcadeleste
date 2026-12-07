@@ -1,0 +1,34 @@
+{
+ "_id": "YGJZdZ5RIUmTgtJA",
+ "name": "Monóculo de visión verdadera",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Adminículo</b> de nivel 3. Lupas, focos y sensores que permiten detectar las imperfecciones y marcas de puertas secretas, trampas o mecanismos ocultos: cualquier trampa, puerta secreta o mecanismo oculto en el área se encuentra siempre que se supere la tirada de Inteligencia. Requiere al menos 1d6 asaltos de búsqueda minuciosa.</p><p><b>Modo de fallo simple:</b> Si hay una puerta secreta no se detecta, y si hay una trampa se activará; si no hay, se descubren indicios de ellas que realmente no existen.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 3,
+  "school": "Adminículo",
+  "castingTime": "",
+  "range": "Corto alcance",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!YGJZdZ5RIUmTgtJA"
+}

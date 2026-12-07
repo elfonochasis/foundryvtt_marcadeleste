@@ -559,6 +559,8 @@ suplemento_packs.build(globals())
 scenes = {}; journals = {}
 import suplemento_mapa
 suplemento_mapa.build(globals())
+import supl_inventor
+supl_inventor.build(globals())
 import supl_cajaverde
 supl_cajaverde.build(globals())
 macros = {}

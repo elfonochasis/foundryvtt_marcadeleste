@@ -1,0 +1,34 @@
+{
+ "_id": "g2KsVsfSrxiOT6Uc",
+ "name": "Artillería",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artificio</b> de nivel 5. Arte de la demolición y la artillería: permite manejar y detonar cargas de pólvora, voladuras controladas de puertas, rejas, etc. Granadas de pólvora: 4d8 de daño por fuego en 3 m de radio hasta 10 m de distancia; la mecha dura 1d4 asaltos.</p><p><b>Modo de fallo simple:</b> Se desvía 1d6 m: la granada cae en dirección aleatoria (1d12, siendo el 12 el frente del inventor).</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 5,
+  "school": "Artificio",
+  "castingTime": "",
+  "range": "Medio alcance, efecto de área",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!g2KsVsfSrxiOT6Uc"
+}

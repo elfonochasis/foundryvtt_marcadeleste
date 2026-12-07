@@ -342,3 +342,13 @@ test("rasgos físicos e idiomas: esquema, hoja y textos", () => {
     assert.ok(es[`MARCA.${l}`], l);
   }
 });
+
+test("suplemento: clase Inventor con sus 24 invenciones y las criaturas del anexo", { skip: !has }, () => {
+  const c = load("aventuras-suplemento-clases").find(d => d.name === "Inventor");
+  assert.ok(c && c.system.hitDie === 4 && c.system.primaryAbility === "int" && c.system.features.length >= 5);
+  const pr = c.system.progression; assert.equal(pr[0].xp, 0); assert.equal(pr[1].xp, 2250); assert.equal(pr[19].xp, 1725000); assert.deepEqual(pr[3].slots, [2, 1, 1, 1]); assert.deepEqual(pr[11].saves, [8, 7, 8, 8, 9]);
+  const inv = load("aventuras-suplemento-conjuros").filter(d => d.system.classes === "Inventor");
+  assert.equal(inv.length, 24);
+  for (let l = 1; l <= 6; l++) assert.deepEqual(inv.filter(d => d.system.level === l).map(d => d.system.school).sort(), ["Adminículo", "Artefacto", "Artificio", "Artilugio"]);
+  const bs = load("aventuras-suplemento-bestiario"); for (const n of ["Acarreador enano", "Amalgama élfica (constructo nigromántico singular)"]) assert.ok(bs.some(d => d.name === n), n);
+});

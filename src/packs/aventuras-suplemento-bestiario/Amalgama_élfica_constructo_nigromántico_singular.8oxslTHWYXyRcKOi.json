@@ -1,0 +1,144 @@
+{
+ "_id": "8oxslTHWYXyRcKOi",
+ "name": "Amalgama élfica (constructo nigromántico singular)",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 8,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 48,
+   "max": 48
+  },
+  "ac": {
+   "value": 2,
+   "alt": "17"
+  },
+  "ba": 4,
+  "attackBonus": 0,
+  "movement": 3,
+  "movementText": "3 m",
+  "saves": {
+   "veneno": 10,
+   "varitas": 11,
+   "paralisis": 12,
+   "aliento": 13,
+   "conjuros": 14
+  },
+  "saveText": "G4",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "Ninguno",
+  "alignment": "Caótico",
+  "xp": 1100,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p>Constructo nigromántico de carne putrefacta hecho con los restos de los elfos fuera de la ciudadela prisión; su esencia y sus almas permanecen recluidas en él, por lo que los elfos no pueden reanimarlo.</p><p>Regenera 1d4 PG por asalto. Ve en total oscuridad y su visión provoca miedo (como el conjuro causar miedo, lanzado al inicio del combate). Es inmune a la enfermedad o al envenenamiento y a los efectos de desmoralizar.</p>",
+  "notes": "<p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "KLTORKEa96ozKX3k",
+   "name": "Golpe",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpe</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8oxslTHWYXyRcKOi.KLTORKEa96ozKX3k"
+  },
+  {
+   "_id": "TGjbcB7DxrK0yQNa",
+   "name": "Golpe",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/fist.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Golpe</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 200000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!8oxslTHWYXyRcKOi.TGjbcB7DxrK0yQNa"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Amalgama élfica (constructo nigromántico singular)",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!8oxslTHWYXyRcKOi"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "8KAVEfLwNn52GR28",
+ "name": "Máscara de respiración",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artilugio</b> de nivel 3. Suministra aire al inventor durante 1d6 asaltos, lo que le permite respirar bajo el agua o aislarse de gases tóxicos.</p><p><b>Modo de fallo simple:</b> El inventor sufre asfixia, perdiendo 1d4 PG por asalto, mientras no se quite la máscara.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 3,
+  "school": "Artilugio",
+  "castingTime": "",
+  "range": "NA",
+  "duration": "1d6 asaltos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!8KAVEfLwNn52GR28"
+}

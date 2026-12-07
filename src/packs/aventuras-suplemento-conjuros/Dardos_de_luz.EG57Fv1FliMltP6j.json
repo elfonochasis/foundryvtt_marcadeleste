@@ -1,0 +1,34 @@
+{
+ "_id": "EG57Fv1FliMltP6j",
+ "name": "Dardos de luz",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/eclipse.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artificio</b> de nivel 3. Un resorte lanza un dardo unido por finos cables a una mochila cargada de energía que causa 2d6 puntos de daño eléctrico (mitad con salvación contra parálisis) y, si falla, deja al objetivo inmovilizado 1d4 asaltos mientras el inventor puede seguir actuando. Requiere un asalto completo para recargar.</p><p><b>Modo de fallo simple:</b> Un compañero al azar, o el propio inventor, recibe la descarga eléctrica.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 3,
+  "school": "Artificio",
+  "castingTime": "",
+  "range": "Corto alcance",
+  "duration": "Instantánea",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!EG57Fv1FliMltP6j"
+}

@@ -1,0 +1,34 @@
+{
+ "_id": "q7Xb7Po3uHEgLYWo",
+ "name": "Detector de movimiento",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artefacto</b> de nivel 2. Detecta y rastrea a cualquier ser vivo en el área, incluso a través de paredes y bajo tierra o agua, indicando situación, velocidad y rumbo. Alcance efectivo: un círculo de hasta 100 m de diámetro.</p><p><b>Modo de fallo simple:</b> El detector no detecta o bien detecta más criaturas de las que existen, a criterio del Narrador.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 2,
+  "school": "Artefacto",
+  "castingTime": "",
+  "range": "1d50 m de radio",
+  "duration": "1d4 asaltos",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!q7Xb7Po3uHEgLYWo"
+}

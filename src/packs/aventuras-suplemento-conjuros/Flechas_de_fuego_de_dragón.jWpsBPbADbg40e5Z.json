@@ -1,0 +1,34 @@
+{
+ "_id": "jWpsBPbADbg40e5Z",
+ "name": "Flechas de fuego de dragón",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artificio</b> de nivel 1. Flechas con un poderoso propulsor químico que las hace volar con gran velocidad y un fuerte estruendo; causan 2d4+2 puntos de daño. Requiere reparación antes de poder volver a utilizarse.</p><p><b>Modo de fallo simple:</b> El lanzador se atasca y la flecha explota en su interior: 1d4 de daño (mitad con salvación contra varitas mágicas).</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 1,
+  "school": "Artificio",
+  "castingTime": "",
+  "range": "Corto/Medio/Largo 15/30/50 m (penalizador o bonificador por alcance a la tirada de Inteligencia)",
+  "duration": "Instantáneo",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!jWpsBPbADbg40e5Z"
+}

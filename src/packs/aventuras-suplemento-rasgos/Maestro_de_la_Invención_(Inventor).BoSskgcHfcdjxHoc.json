@@ -1,0 +1,25 @@
+{
+ "_id": "BoSskgcHfcdjxHoc",
+ "name": "Maestro de la Invención (Inventor)",
+ "type": "feature",
+ "img": "systems/marca-del-este/icons/gi/feature/scroll-unfurled.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p>A nivel 13 (al terminar su primera invención propia) obtiene el título de Maestro: puede abrir taller y atraer aprendices.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "source": "Clase: Inventor",
+  "level": 13
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!BoSskgcHfcdjxHoc"
+}

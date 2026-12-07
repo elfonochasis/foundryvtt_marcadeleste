@@ -1,0 +1,34 @@
+{
+ "_id": "PgEpYhfhM0S8CrcW",
+ "name": "Botas de salto",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Adminículo</b> de nivel 2. Permiten realizar grandes saltos de hasta 9 metros de distancia o altura. Antes de utilizar la invención, el personaje debe indicar la dirección.</p><p><b>Modo de fallo simple:</b> Saltas en la dirección incorrecta; el Narrador indica si hay daños colaterales.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 2,
+  "school": "Adminículo",
+  "castingTime": "",
+  "range": "Hasta 9 m de distancia o altura",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!PgEpYhfhM0S8CrcW"
+}

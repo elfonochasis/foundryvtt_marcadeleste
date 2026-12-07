@@ -1,0 +1,34 @@
+{
+ "_id": "d4BufnwUTxCXx5HW",
+ "name": "Cancelador sónico",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Artilugio</b> de nivel 4. Emite haces de sonido que crean una burbuja de silencio absoluto; ninguna criatura en ella puede comunicarse ni lanzar conjuros. Se mantiene mientras el inventor lo manipule.</p><p><b>Modo de fallo simple:</b> Burbuja de amplificación sonora que ensordece a quienes no superen una salvación contra conjuros.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 4,
+  "school": "Artilugio",
+  "castingTime": "",
+  "range": "9 m de radio",
+  "duration": "Permanente, hasta su desconexión",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!d4BufnwUTxCXx5HW"
+}

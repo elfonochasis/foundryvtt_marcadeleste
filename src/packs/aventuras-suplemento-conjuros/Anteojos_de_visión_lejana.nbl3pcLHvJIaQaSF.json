@@ -1,0 +1,34 @@
+{
+ "_id": "nbl3pcLHvJIaQaSF",
+ "name": "Anteojos de visión lejana",
+ "type": "spell",
+ "img": "systems/marca-del-este/icons/gi/arcane/magic-swirl.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "description": "<p><b>Adminículo</b> de nivel 4. Calibrados para ver con detalle a distancias de cientos de metros. Pueden trabajar con ciertas armas de proyectil: concede +1 al ataque a distancia si se supera la tirada de Inteligencia.</p><p><b>Modo de fallo simple:</b> El inventor queda completamente cegado durante el siguiente asalto.</p><p><em>Fuente: El altar impío (anexos 1 y 2).</em></p>",
+  "level": 4,
+  "school": "Adminículo",
+  "castingTime": "",
+  "range": "Largo alcance",
+  "duration": "Permanente",
+  "save": "",
+  "type": "arcane",
+  "classes": "Inventor",
+  "formula": "",
+  "prepared": 0,
+  "used": 0
+ },
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.2.0",
+  "coreVersion": "13"
+ },
+ "_key": "!items!nbl3pcLHvJIaQaSF"
+}
