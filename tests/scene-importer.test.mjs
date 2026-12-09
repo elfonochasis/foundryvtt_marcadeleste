@@ -63,3 +63,7 @@ test("revisión de la imagen: proporción deformada y dpi implícito", () => {
   assert.ok(revisarImagen(cfg, { w: 3000, h: 3000 }).avisos.length >= 1);
   assert.equal(revisarImagen({ ...cfg, tipo: "h", cols: 10, filas: 8, dpiDado: false }, { w: 1050, h: 928 }).dpiImagen, 100);
 });
+test("el botón de escenas no usa un permiso inexistente (Foundry no tiene SCENE_CREATE: solo el GM crea escenas)", async () => {
+  const fs = await import("node:fs");
+  for (const f of ["module/marca.mjs", "module/scene-importer.mjs"]) assert.ok(!fs.readFileSync(f, "utf8").includes("SCENE_CREATE"), f);
+});

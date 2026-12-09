@@ -305,7 +305,7 @@
  "MARCA.Scene.Go": "Importar",
  "MARCA.Scene.Cancel": "Cancelar",
  "MARCA.Scene.UseDpi": "Usar {dpi} dpi (el de la imagen)",
- "MARCA.Scene.NoPermission": "No tienes permiso para crear escenas.",
+ "MARCA.Scene.NoPermission": "Solo el Director de juego puede importar escenas.",
  "MARCA.Scene.NoUpload": "No tienes permiso para subir ficheros.",
  "MARCA.Scene.UploadFailed": "No se pudo subir la imagen.",
  "MARCA.Scene.Incomplete": "{n} imagen(es) sin columnas o filas: no se importan hasta completarlas.",

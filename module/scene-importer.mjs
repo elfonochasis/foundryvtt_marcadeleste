@@ -122,7 +122,7 @@ export async function crearEscena(cfg, opciones = {}) {
 
 /** Diálogo de importación: elegir imágenes (o una carpeta del servidor), revisar/editar los datos y crear las escenas. */
 export async function importarEscenasDialogo() {
-  if (!game.user.can("SCENE_CREATE")) return ui.notifications.warn(L("MARCA.Scene.NoPermission"));
+  if (!game.user.isGM) return ui.notifications.warn(L("MARCA.Scene.NoPermission"));
   const P = prefs(), dpiDef = dpiPorDefecto(), filas = [];
   const opts = (lst, sel) => lst.map(([v, t]) => `<option value="${v}" ${v === sel ? "selected" : ""}>${esc(t)}</option>`).join("");
   const contenido = `

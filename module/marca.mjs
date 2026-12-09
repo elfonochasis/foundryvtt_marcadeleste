@@ -156,7 +156,7 @@ Hooks.on("renderActorDirectory", (app, html) => {   // importar personajes del g
   (root.querySelector(".header-actions") ?? root.querySelector("header") ?? root).append(b);
 });
 Hooks.on("renderSceneDirectory", (app, html) => {   // importar escenas desde imágenes
-  if (!game.user.can("SCENE_CREATE")) return;
+  if (!game.user.isGM) return;
   const root = html instanceof HTMLElement ? html : html[0];
   if (root.querySelector(".marca-scene-btn")) return;
   const b = document.createElement("button"); b.type = "button"; b.className = "marca-scene-btn";
