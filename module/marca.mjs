@@ -19,6 +19,7 @@ import * as importer from "./importer.mjs";
 import * as sceneImporter from "./scene-importer.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 import { registrarSoporte } from "./soporte.mjs";
+import * as session from "./session.mjs";
 
 registrarSoporte({ id: "marca-del-este", tipo: "system", titulo: "La Marca del Este", repo: "https://github.com/elfonochasis/foundryvtt_marcadeleste" });
 
@@ -40,6 +41,7 @@ Hooks.once("init", () => {
     choices: { attackOnly: game.i18n.localize("MARCA.Settings.attackFlow.attackOnly"), onHit: game.i18n.localize("MARCA.Settings.attackFlow.onHit"), always: game.i18n.localize("MARCA.Settings.attackFlow.always") } });
   game.settings.register(ID, "critRule", { name: "MARCA.Settings.critRule.name", hint: "MARCA.Settings.critRule.hint", scope: "world", config: true, type: Boolean, default: true });
 
+  game.settings.register(ID, "sessionLog", { scope: "world", config: false, type: Object, default: {} });
   game.settings.register(ID, "exploration", { scope: "world", config: false, type: Object, default: {} });
   const flag = (k, def = true) => game.settings.register(ID, k, { name: `MARCA.Settings.${k}.name`, hint: `MARCA.Settings.${k}.hint`, scope: "world", config: true, type: Boolean, default: def });
   game.settings.register(ID, "initMode", { name: "MARCA.Settings.initMode.name", hint: "MARCA.Settings.initMode.hint", scope: "world", config: true, type: String,
@@ -62,7 +64,7 @@ Hooks.once("init", () => {
     spell: D.SpellData, feature: D.FeatureData, class: D.ClassData, species: D.SpeciesData };
   CONFIG.Combat.documentClass = MarcaCombat;
   CONFIG.Combat.initiative = { formula: MARCA.variant.initiative, decimals: 2 };
-  game.marca = { ...macros, importAventurero: importer.importar, importAventureroDialog: importer.importarDialogo, importScenes: sceneImporter.importarEscenasDialogo, createScene: sceneImporter.crearEscena, parseSceneFile: sceneImporter.parsearArchivo, addMastery: mastery.addMasteryDialog, removeMastery: mastery.removeMastery, rollExtSkill: skills.rollExtSkill, addExtSkill: skills.addExtSkill, removeExtSkill: skills.removeExtSkill, toolkit: openToolkit, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
+  game.marca = { ...macros, importAventurero: importer.importar, importAventureroDialog: importer.importarDialogo, importScenes: sceneImporter.importarEscenasDialogo, createScene: sceneImporter.crearEscena, parseSceneFile: sceneImporter.parsearArchivo, addMastery: mastery.addMasteryDialog, removeMastery: mastery.removeMastery, rollExtSkill: skills.rollExtSkill, addExtSkill: skills.addExtSkill, removeExtSkill: skills.removeExtSkill, toolkit: openToolkit, sessionSummary: session.postSummary, sessionJournal: session.summaryToJournal, newSession: session.resetSession, advanceTurn, groupRoll, drawAndCreate, light, assignSelected };
   game.marca.help = macros.help;
   registerStatuses();
 
@@ -198,6 +200,7 @@ Hooks.on("preCreateToken", (token) => {
 registerCombatUI();
 registerRulesetHooks();
 registerChatHooks();
+session.registerSessionHooks();
 registerStatusHooks();
 
 /* Migraciones y registro de cambios al actualizar el sistema */

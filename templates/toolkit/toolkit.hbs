@@ -11,6 +11,16 @@
     <select name="coin">{{#each coins}}<option value="{{key}}" {{#if (eq key "oro")}}selected{{/if}}>{{short}}</option>{{/each}}</select><a class="btn" data-action="giveCoins">{{localize "MARCA.Tk.ShareLoot"}}</a>
     <a class="btn" data-action="restAll"><i class="gi gi-rest"></i> {{localize "MARCA.Tk.RestAll"}}</a></div>
 
+  <h3 class="ribbon"><span>{{localize "MARCA.Session.Title"}}</span></h3>
+  <p class="hint">{{localize "MARCA.Session.Hint"}} <b>{{localize "MARCA.Session.Since"}} {{session.since}}</b></p>
+  <ul class="tk-stats">
+    <li><b>{{session.killCount}}</b> {{localize "MARCA.Session.Defeated"}}</li><li><b>{{session.foeXP}}</b> {{localize "MARCA.Session.FoeXP"}}</li>
+    <li><b>{{session.xpAwarded}}</b> {{localize "MARCA.Session.XPShared"}}</li><li><b>{{session.itemCount}}</b> {{localize "MARCA.Session.Loot"}}</li>
+    <li><b>{{session.money}}</b> {{localize "MARCA.Session.MoneyIn"}}</li></ul>
+  {{#if session.pendingXP}}<p class="hint warn">{{localize "MARCA.Session.PendingShort"}}: <b>{{session.pendingXP}}</b> <a class="btn" data-action="sessionFill">{{localize "MARCA.Session.Fill"}}</a></p>{{/if}}
+  <div class="tk-row"><a class="btn" data-action="sessionPost"><i class="gi gi-note"></i> {{localize "MARCA.Session.Post"}}</a><a class="btn" data-action="sessionWhisper">{{localize "MARCA.Session.Whisper"}}</a>
+    <a class="btn" data-action="sessionJournal">{{localize "MARCA.Session.Journal"}}</a><a class="btn" data-action="sessionRefresh" title="{{localize 'MARCA.Session.Refresh'}}">↻</a><a class="btn danger" data-action="sessionNew">{{localize "MARCA.Session.New"}}</a></div>
+
   <h3 class="ribbon"><span>{{localize "MARCA.Side.Title"}}</span></h3>
   <p class="hint">{{localize "MARCA.Side.ToolkitHint"}}</p>
   <div class="tk-row">{{#each sides}}<a class="btn side-btn side-{{key}}" data-action="setSide" data-side="{{key}}">→ {{label}}</a>{{/each}}</div>

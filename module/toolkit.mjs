@@ -5,6 +5,8 @@ import { assignSelected, SIDES } from "./combat.mjs";
 import { askNumber } from "./rules.mjs";
 import { splitAmount } from "./util.mjs";
 import { EXPLORATION } from "./manual.mjs";
+import * as S from "./session.mjs";
+import { formatCopper } from "./session-log.mjs";
 const { HandlebarsApplicationMixin, ApplicationV2, DialogV2 } = foundry.applications.api;
 const L = k => game.i18n.localize(k);
 const ID = "marca-del-este";
@@ -102,6 +104,12 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
         const adj = CONFIG.MARCA.variant.like === "osr" ? await askNumber(L("MARCA.Reaction"), L("MARCA.Man.ReactionAdj"), 0) : 0;
         if (adj !== null) return M.encounterReaction(adj);
       },
+      sessionPost: async function () { await S.postSummary(); },
+      sessionWhisper: async function () { await S.postSummary({ whisper: true }); },
+      sessionJournal: async function () { await S.summaryToJournal(); },
+      sessionNew: async function () { if (await S.resetSession()) this.render(); },
+      sessionFill: function () { const n = S.currentSummary().pendingXP; if (n > 0) this.element.querySelector("[name=xp]").value = n; },
+      sessionRefresh: function () { this.render(); },
       setSide: function (e, t) { return assignSelected(t.dataset.side); },
       openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render(true); }
     }
@@ -123,7 +131,9 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
     const tables = [];
     for (const p of game.packs.filter(p => p.documentName === "RollTable" && p.metadata.name.startsWith(CONFIG.MARCA.variantKey))) for (const x of await p.getIndex()) tables.push({ uuid: x.uuid, name: x.name });
     tables.sort((a, b) => a.name.localeCompare(b.name, "es"));
+    const ss = S.currentSummary(), coins = v.coins;
     return {
+      session: { ...ss, money: ss.gain ? "+" + formatCopper(ss.gain, coins) : "—", since: new Date(ss.start).toLocaleString(game.i18n.lang || "es", { dateStyle: "short", timeStyle: "short" }) },
       members: party().map(a => ({ id: a.id, name: a.name, img: a.img, hp: a.system.hp.value, max: a.system.hp.max, ac: a.system.acShown ?? a.system.ac?.value, xp: a.system.details.xp.value,
         gold: a.system.wealth?.gold ?? 0, cls: a.system.class1?.name ?? "" })),
       sides: SIDES.map(k => ({ key: k, label: L(`MARCA.Side.${k}`) })), coins: v.coins, exp: e, tables, isOSR: osr,

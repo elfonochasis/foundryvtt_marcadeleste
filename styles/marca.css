@@ -398,3 +398,9 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-scene-import .scene-opts label { display:flex; flex-direction:column; gap:2px; font-size:.85rem; white-space:normal; }
 .marca-scene-import .scene-opts label.check { flex-direction:row; align-items:center; gap:.4rem; }
 .marca-scene-import .scene-opts select, .marca-scene-import .scene-opts input[type=text], .marca-scene-import .scene-opts input[type=number] { height:auto; min-height:26px; }
+/* Resumen de sesión */
+.marca.toolkit .tk-stats { list-style:none; display:flex; flex-wrap:wrap; gap:6px 14px; margin:4px 0; padding:0; } .marca.toolkit .tk-stats b { font-size:1.15em; }
+.marca.toolkit .hint.warn { color:var(--m-accent); } .marca.toolkit .btn.danger { border-color:#a31515; }
+.marca-card.session-summary .body { max-height:none; } .marca-card.session-summary .body h5 { margin:8px 0 2px; font-size:.95rem; letter-spacing:.04em; text-transform:uppercase; color:var(--c-accent); }
+.marca-card.session-summary .body ul { margin:0; padding-left:18px; } .marca-card.session-summary .body li { margin:2px 0; }
+.marca.toolkit select[name=coin] { width:auto; min-width:64px; flex:none; } .marca.toolkit .hint.warn .btn { margin-left:6px; }

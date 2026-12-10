@@ -24,13 +24,13 @@ export function diceLine(roll) {
 }
 
 /* Construye el HTML de una tarjeta */
-export function buildCard({ actor, item, title, subtitle, icon = ICONS.note, roll, rows = [], outcome, body, buttons = [], theme } = {}) {
+export function buildCard({ actor, item, title, subtitle, icon = ICONS.note, roll, rows = [], outcome, body, buttons = [], theme, cls = "" } = {}) {
   const th = theme ?? CONFIG.MARCA.variant.theme;
   const img = item?.img ?? actor?.img;
   const out = outcome ? `<div class="outcome ${outcome.type ?? "info"}">${esc(outcome.label)}</div>` : "";
   const rws = rows.length ? `<ul class="rows">${rows.map(([k, v]) => `<li><span>${esc(k)}</span><b>${esc(v)}</b></li>`).join("")}</ul>` : "";
   const btn = buttons.length ? `<div class="actions">${buttons.map(b => `<button type="button" data-marca="${b.action}" data-amount="${b.amount ?? ""}"${Object.entries(b.data ?? {}).map(([k, v]) => ` data-${k}="${esc(v)}"`).join("")}><i class="gi gi-${b.icon}"></i> ${esc(b.label)}</button>`).join("")}</div>` : "";
-  return `<div class="marca-card th-${th} ${outcome?.type ?? ""}">
+  return `<div class="marca-card th-${th} ${outcome?.type ?? ""} ${cls}">
     <header>${img ? `<img src="${img}" alt="">` : ""}<div class="head-text"><h4>${esc(title)}</h4>${subtitle ? `<small>${esc(subtitle)}</small>` : ""}</div><i class="kind gi gi-${icon}"></i></header>
     ${roll ? diceLine(roll) : ""}${out}${rws}${body ? `<div class="body">${body}</div>` : ""}${btn}</div>`;
 }
