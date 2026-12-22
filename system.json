@@ -2,7 +2,7 @@
   "id": "marca-del-este",
   "title": "La Marca del Este",
   "description": "Sistema multivariante para los juegos de La Marca del Este: Aventuras en la Marca del Este, Crónicas de la Marca y Marca Estelar.",
-  "version": "0.15.0",
+  "version": "0.15.78",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -490,5 +490,9 @@
         "estelar-transporte"
       ]
     }
-  ]
+  ],
+  "url": "https://github.com/elfonochasis/foundryvtt_marcadeleste",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/download/v0.15.78/marca-del-este.zip",
+  "bugs": "https://github.com/elfonochasis/foundryvtt_marcadeleste/issues"
 }
