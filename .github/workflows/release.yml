@@ -54,6 +54,19 @@ jobs:
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           cat system.json | head -20
 
+      - name: Guardar la versión en system.json del repositorio
+        id: bump
+        run: |
+          # El manifest del repositorio debe llevar la misma versión que la release (el commit lleva [skip release] para no volver a lanzar el flujo)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- system.json; then
+            git add system.json
+            git commit -m "Versión ${{ steps.ver.outputs.version }} en system.json [skip release]"
+            for i in 1 2 3; do git push origin HEAD:main && break || { git pull --rebase origin main; sleep 3; }; done
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
       - name: Empaquetar
         run: |
           zip -r marca-del-este.zip system.json module styles templates lang icons assets packs \
@@ -64,9 +77,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ steps.ver.outputs.version }}
+          TARGET_SHA: ${{ steps.bump.outputs.sha }}
         run: |
           gh release create "v${VERSION}" marca-del-este.zip system.json \
-            --target "${GITHUB_SHA}" \
+            --target "${TARGET_SHA}" \
             --title "v${VERSION}" \
             --notes "$(git log -1 --pretty=%B)" \
             --latest
