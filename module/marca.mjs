@@ -127,7 +127,9 @@ Hooks.on("hotbarDrop", (bar, data, slot) => {
   })();
   return false;
 });
-Hooks.on("preUpdateActor", (actor, changes) => {   // aviso al alcanzar los PX del siguiente nivel
+Hooks.on("preUpdateActor", (actor, changes) => {   // aviso al alcanzar los PX del siguiente nivel; ajuste de PG al cambiar el bonificador de CON
+  const dhp = macros.conHpChange(actor, changes);
+  if (dhp) ui.notifications.info(game.i18n.format("MARCA.ConHpAdjust", { name: actor.name, n: (dhp > 0 ? "+" : "") + dhp }));
   if (actor.type !== "character" || foundry.utils.getProperty(changes, "system.details.xp.value") === undefined) return;
   actor._marcaCanLevel = !!actor.system.canLevel;
 });

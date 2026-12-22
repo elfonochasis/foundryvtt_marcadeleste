@@ -119,7 +119,7 @@ function common(sys, actor) {
 }
 
 export const osr = {
-  id: "osr",
+  id: "osr", modOf: v => BX[band(v)],
   prepare(sys, actor) {
     const A = sys.abilities, v = CONFIG.MARCA.variant;
     for (const a of Object.values(A)) { a.mod = BX[band(a.value)]; a.isPrimary = a.primary; a.speciesTotal = 0; }
@@ -222,7 +222,7 @@ export const osr = {
 };
 
 export const d20 = {
-  id: "d20",
+  id: "d20", modOf: d20mod,
   prepare(sys, actor) {
     const A = sys.abilities, v = CONFIG.MARCA.variant, c1 = sys.class1, c2 = sys.class2, sp = sys.speciesItem;
     for (const [k, a] of Object.entries(A)) {
@@ -231,6 +231,8 @@ export const d20 = {
       a.speciesTotal = a.species;   // «Esp»: otros bonificadores de especie a las tiradas (la especie ya modifica la puntuación)
     }
     sys.level2 = c2 ? Math.floor(sys.details.level / 2) : 0;
+    const spMove = sp?.system.movement || 0;   // rango de movimiento de la especie (humano 10, enano 6…) mientras no se haya cambiado a mano
+    if (spMove > 0 && sys.movement === 12) sys.movement = spMove;
     const w = common(sys, actor);
     const lc = A.fue.value + (A.fue.isPrimary ? 3 : 0) + (A.fue.isPrimary && A.con.isPrimary ? 3 : 0);
     const ve = Math.round((w.filter(i => !i.system.container).reduce((t, i) => t + i.system.ve * i.system.quantity, 0) + sys.coinCount / v.coinsPerUnit) * 100) / 100;
@@ -246,6 +248,7 @@ export const d20 = {
     const noBody = !equipped(actor, "armor").some(i => (i.system.slot || "body") === "body" && i.system.acBonus > 0);
     const innate = noBody ? Math.max(sp?.system.acNoArmor || 0, (c1?.system.acTable ? rowFor(c1, sys.details.level).ac - 10 : 0)) : 0;   // especie (Semiorco) o CA por nivel de la clase (Místico)
     sys.ac.value = 10 + des + armorSum(actor) + innate + sys.ac.bonus + acStance(actor, "d20");
+    sys.acShown = sys.ac.value;   // el escudo de la cabecera de la hoja muestra acShown
     sys.hp.deathAt = -10; sys.saveBonus = saveBonus(actor);
     const f = CONFIG.MARCA.hdFaces, d1 = c1?.system.hitDie || sys.details.hd, d2 = c2?.system.hitDie || 0;
     const i = f.indexOf(d1), j = f.indexOf(d2);
@@ -318,7 +321,7 @@ const MUTT = v => { const b = band(v), x = v >= 18 ? Math.floor((v - 18) / 2) : 
 const PSIT = v => { const b = band(v), x = v >= 18 ? Math.floor((v - 18) / 2) : 0; return { npp: [-2, -1, 0, 1, 2, 3, 4][b] + x, powers: [0, 0, 0, 1, 2, 3, 4][b] + x, deform: [0, 0, 0, 0, 0, 1, 2][b] + x }; };
 export const SKILL_BASE = (sys, sk) => (sk.base ? sys.abilities[sk.base].mod : 0);
 export const estelar = {
-  ...osr, id: "estelar",
+  ...osr, id: "estelar", modOf: v => emod(v),
   prepare(sys, actor) {
     const A = sys.abilities, v = CONFIG.MARCA.variant;
     for (const [k, a] of Object.entries(A)) { a.mod = emod(a.value); a.isPrimary = a.primary || sys.class1?.system.primaryAbility?.toLowerCase().includes(k) ; a.speciesTotal = 0; }

@@ -731,5 +731,6 @@
  "MARCA.Session.New": "Nueva sesión",
  "MARCA.Session.NewConfirm": "Se borrará el registro de la sesión actual. ¿Empezar una sesión nueva?",
  "MARCA.Session.Empty": "Todavía no hay nada anotado en esta sesión.",
- "MARCA.Session.Saved": "Diario creado: {name}"
+ "MARCA.Session.Saved": "Diario creado: {name}",
+ "MARCA.ConHpAdjust": "{name}: cambia el bonificador de CON y los PG máximos se ajustan ({n})."
 }

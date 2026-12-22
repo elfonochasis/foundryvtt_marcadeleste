@@ -173,6 +173,25 @@ export async function moneyDialog(actor, mode) {
 }
 
 /* PG y niveles */
+/** Niveles que recibieron el bonificador de CON a los PG (hasta que los PG pasan a ser fijos) */
+export function conLevels(s) {
+  const [, fixed, from = 10] = s.hdEff ?? [], lvl = s.details.level;
+  const cap = fixed ? from - 1 : CONFIG.MARCA.variant.like === "d20" ? 12 : lvl;
+  return Math.max(0, Math.min(lvl, cap));
+}
+/** Si la actualización cambia la CON y con ello su bonificador, ajusta PG máximos y actuales (Manual: se reajustan al momento). Devuelve el cambio en PG o 0. */
+export function conHpChange(actor, changes) {
+  const path = "system.abilities.con.value", s = actor.system, E = CONFIG.MARCA.engine;
+  if (actor.type !== "character" || !E?.modOf || foundry.utils.getProperty(changes, path) === undefined) return 0;
+  if (foundry.utils.getProperty(changes, "system.hp.max") !== undefined || !s.class1 || !s.hdEff?.[0] || !(s.hp.max > 0)) return 0;
+  const con = s.abilities.con, next = E.modOf(con.value + (Number(foundry.utils.getProperty(changes, path)) - con.base));
+  const diff = (next - con.mod) * conLevels(s);
+  if (!diff) return 0;
+  const max = Math.max(1, s.hp.max + diff), real = max - s.hp.max;
+  foundry.utils.setProperty(changes, "system.hp.max", max);
+  foundry.utils.setProperty(changes, "system.hp.value", Math.min(max, s.hp.value + real));
+  return real;
+}
 export async function initialHP(actor) {
   const s = actor.system, die = s.hdEff[0], con = s.abilities.con.mod;
   if (!die) return ui.notifications.warn(L("MARCA.NoHitDie"));
@@ -301,6 +320,7 @@ export async function assignItem(actor, item, secondary = false) {
   if (item.type === "species") {
     await actor.deleteEmbeddedDocuments("Item", actor.items.filter(i => i.type === "species").map(i => i.id));
     const [created] = await actor.createEmbeddedDocuments("Item", [data]);
+    if (CONFIG.MARCA.variant.like === "d20" && created.system.movement > 0) await actor.update({ "system.movement": created.system.movement });   // Crónicas: el rango de movimiento lo da la especie
     if (opt("autoFeatures")) await grantFeatures(actor, created);
     return created;
   }

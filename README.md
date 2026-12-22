@@ -66,6 +66,7 @@ Crea un mundo con este sistema. Al entrar por primera vez, el Director elige el 
 Hoja plana y tipográfica (papel claro con tinta oscura; en Estelar, fondo oscuro con acento ámbar) y seis pestañas: **Ficha** (características, salvaciones y datos derivados), **Combate**, **Equipo**, **Conjuros** (solo los juegos con magia), **Rasgos** y **Biografía**. En Estelar se añade **Habilidades**. Si las pestañas no caben en una fila, pasan a una segunda.
 
 - **Cabecera:** retrato, clase y especie, nivel, barras de PX y PG, CA, iniciativa y movimiento. Aviso de «Subir de nivel» cuando los PX alcanzan el siguiente nivel (desactivable).
+- **PG y Constitución:** si cambias la CON de un personaje con clase y eso cambia su bonificador, los PG máximos y actuales se reajustan al momento (bonificador × niveles que tiraron dado; mínimo 1 PG máximo) y se avisa con una notificación. En Crónicas el movimiento base lo da la especie (humano y elfo 10 m, enano, gnomo y halfling 6 m) mientras no lo cambies a mano.
 - **Aventuras:** característica → tirada bajo el valor; 5 salvaciones calculadas desde la clase (editables); THAC0 o BA (CA descendente/ascendente, ajuste).
 - **Crónicas:** característica → d20 + modificador + nivel + especie contra ND; casilla CP por característica, bonos de especie, botón de salvación por característica, resumen de BA, LC y VE.
 - **Modificadores guardados** (pestaña Combate): situaciones del tipo «+2 contra veneno» que aparecen como casillas al tirar.
