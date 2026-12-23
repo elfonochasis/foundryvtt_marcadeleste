@@ -1,5 +1,7 @@
 # La Marca del Este para FoundryVTT
 
+[![Versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=versi%C3%B3n&color=2b6cb0)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest) [![Foundry](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Felfonochasis%2Ffoundryvtt_marcadeleste%2Fmain%2Fsystem.json&query=%24.compatibility.verified&label=Foundry&prefix=v&color=ff6400)](https://github.com/elfonochasis/foundryvtt_marcadeleste) [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_marcadeleste/total?label=descargas&color=4c9a2a)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 Sistema de [FoundryVTT](https://foundryvtt.com) (v13 y v14) para **La Marca del Este** en sus tres ediciones jugables:
 
 | Juego | Motor | Resumen |
@@ -291,11 +293,11 @@ Revisados los manuales, no existe regla para: conjuros a nivel superior, conjuro
 
 ## Soporte y otros sistemas
 
-¿Has encontrado un problema o tienes una sugerencia? Dentro de Foundry, en **Configurar ajustes → La Marca del Este → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, puedes:
+Dentro de Foundry, en **Configurar ajustes → La Marca del Este → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, tienes:
 
-- **Abrir una incidencia** en [GitHub](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues) con las versiones ya rellenadas.
-- **Escribir un correo** a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) si no tienes cuenta de GitHub.
-- **Descubrir el resto de sistemas y módulos** del autor en el [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt).
+- **Informar de un error:** abre una [incidencia en GitHub](https://github.com/elfonochasis/foundryvtt_marcadeleste/issues) o un correo a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) con el diagnóstico ya rellenado (versiones, módulos activos y últimos errores de la consola). También puedes copiarlo para pegarlo donde quieras.
+- **Más sistemas y módulos:** el catálogo del [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt), con lo que ya usas marcado, aviso cuando hay una versión nueva y el manifiesto de cada uno listo para copiar.
+- **Apoyar el proyecto** en [Ko-fi](https://ko-fi.com/elfonochasis): todo esto se hace en ratos libres y es gratis.
 
 ## Desarrollo y publicación
 - `npm install && npm run build:packs && npm test` (Node 22). Las pruebas (`tests/`) simulan lo mínimo de Foundry con `tests/harness.mjs` y cubren reglas, usos, maniobras, botones de chat, estados, compendios, idioma y tablas de conjuros.
