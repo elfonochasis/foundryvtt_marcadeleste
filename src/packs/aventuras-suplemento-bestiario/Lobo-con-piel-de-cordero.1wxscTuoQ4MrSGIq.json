@@ -1,0 +1,107 @@
+{
+ "_id": "1wxscTuoQ4MrSGIq",
+ "name": "Lobo-con-piel-de-cordero",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 5,
+   "alt": "14"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 1,
+  "movementText": "1 metro",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 1600,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><p>Monstruo caótico casi inmóvil (1 m): su cuerpo tiene CA 5 y sus tres tentáculos-raíz CA 3; ataca con siete tentáculos.</p></p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 5 cuerpo, 3 tentáculos-raíz; DG 9; MV 1 metro; ATQ 7 tentáculos (1d4 + 1 cada tentáculo); TS G9; ML 8.</p><p><em>Fuente: Criaturas de la Marca (suplemento no oficial, trad. Sc8rpi8n).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "QkhoU7D1mZQzJSp5",
+   "name": "Cada tentáculo",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/tentacle-strike.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Cada tentáculo</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d4+1",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!1wxscTuoQ4MrSGIq.QkhoU7D1mZQzJSp5"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Lobo-con-piel-de-cordero",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!1wxscTuoQ4MrSGIq"
+}

@@ -1,0 +1,107 @@
+{
+ "_id": "yMcpWu1fxAj90vZB",
+ "name": "Nagpa",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 9,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 40,
+   "max": 40
+  },
+  "ac": {
+   "value": 3,
+   "alt": "16"
+  },
+  "ba": 5,
+  "attackBonus": 0,
+  "movement": 12,
+  "movementText": "12 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G9",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 3700,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><p>Humanoide marchito con cabeza de buitre y talento natural para la magia arcana (nivel de mago 9-12, 1d4+8). Evita a otras razas y empuña un bastón de madera y hierro que almacena hasta 3 conjuros de nivel 1 a 3; tiene poderes innatos que usa tres veces al día.</p></p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 3; DG 9; MV 12 metros; ATQ 1 arma (normalmente bastón) (según arma (bastón 1d8)); TS M9; ML 8.</p><p><em>Fuente: Criaturas de la Marca (suplemento no oficial, trad. Sc8rpi8n).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "3iZjEVKSwAoj72i3",
+   "name": "Según arma bastón",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Según arma bastón</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "1d8",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!yMcpWu1fxAj90vZB.3iZjEVKSwAoj72i3"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Nagpa",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!yMcpWu1fxAj90vZB"
+}

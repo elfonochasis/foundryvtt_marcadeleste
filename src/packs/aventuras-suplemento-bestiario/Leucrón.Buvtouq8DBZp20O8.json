@@ -1,0 +1,107 @@
+{
+ "_id": "Buvtouq8DBZp20O8",
+ "name": "Leucrón",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 6,
+   "faces": 8,
+   "bonus": 1
+  },
+  "hp": {
+   "value": 28,
+   "max": 28
+  },
+  "ac": {
+   "value": 4,
+   "alt": "15"
+  },
+  "ba": 3,
+  "attackBonus": 0,
+  "movement": 18,
+  "movementText": "18 metros",
+  "saves": {
+   "veneno": 8,
+   "varitas": 9,
+   "paralisis": 10,
+   "aliento": 9,
+   "conjuros": 12
+  },
+  "saveText": "G7",
+  "saveCat": "F",
+  "morale": 8,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 650,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><p>Astuto depredador con cuerpo de ciervo, cola de león, cabeza de tejón y una hilera de puntas de hueso en lugar de dientes. Imita voces humanas y de animales en apuros para atraer presas, y habla la lengua común. Su mordisco puede destruir el escudo (o la armadura) si falla la salvación contra aliento; al retirarse cocea (1d6 por casco). Su piel se usa para botas mágicas.</p></p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA 4; DG 6 + 1; MV 18 metros; ATQ 1 mordisco (3d6); TS G7; ML 8.</p><p><em>Fuente: Criaturas de la Marca (suplemento no oficial, trad. Sc8rpi8n).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "AI7rJntURi5TdCz7",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d6",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!Buvtouq8DBZp20O8.AI7rJntURi5TdCz7"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Leucrón",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!Buvtouq8DBZp20O8"
+}

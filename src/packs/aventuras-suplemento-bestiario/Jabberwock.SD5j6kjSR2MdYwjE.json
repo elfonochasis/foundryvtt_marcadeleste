@@ -1,0 +1,107 @@
+{
+ "_id": "SD5j6kjSR2MdYwjE",
+ "name": "Jabberwock",
+ "type": "npc",
+ "img": "systems/marca-del-este/icons/gi/monster/ogre.svg",
+ "system": {
+  "ruleset": "aventuras",
+  "hd": {
+   "count": 15,
+   "faces": 8,
+   "bonus": 0
+  },
+  "hp": {
+   "value": 68,
+   "max": 68
+  },
+  "ac": {
+   "value": -10,
+   "alt": "29"
+  },
+  "ba": 9,
+  "attackBonus": 0,
+  "movement": 15,
+  "movementText": "15 metros, 15 volando",
+  "saves": {
+   "veneno": 4,
+   "varitas": 5,
+   "paralisis": 6,
+   "aliento": 5,
+   "conjuros": 8
+  },
+  "saveText": "G15",
+  "saveCat": "F",
+  "morale": 12,
+  "treasure": "",
+  "alignment": "Caótico",
+  "xp": 5850,
+  "count": "",
+  "size": "",
+  "intelligence": "",
+  "kind": "",
+  "special": "<p><p>Criatura parecida a un dragón sin aliento ni afán de atesorar, que habita bosques vírgenes. Muy territorial, devora a cualquier intruso; su extraño murmullo hace que los supervivientes solo recuerden fragmentos de su aspecto.</p></p>",
+  "notes": "<p><em>CA descendente; la ascendente equivalente es 19 − CA.</em></p><p><b>Ficha:</b> CA -10; DG 15; MV 15 metros, 15 volando; ATQ 1 mordisco (3d10); TS G15; ML 12.</p><p><em>Fuente: Criaturas de la Marca (suplemento no oficial, trad. Sc8rpi8n).</em></p>"
+ },
+ "items": [
+  {
+   "_id": "dQgVKHclk3YdddNf",
+   "name": "Ataque 1",
+   "type": "weapon",
+   "img": "systems/marca-del-este/icons/gi/weapon/broadsword.svg",
+   "system": {
+    "ruleset": "aventuras",
+    "description": "<p>Ataque 1</p>",
+    "quantity": 1,
+    "weight": 0,
+    "ve": 0,
+    "cost": 0,
+    "damage": "3d10",
+    "bonus": 0,
+    "ranged": false,
+    "thrown": false,
+    "range": "",
+    "equipped": true,
+    "crit": "",
+    "size": "",
+    "damageType": "",
+    "properties": ""
+   },
+   "effects": [],
+   "folder": null,
+   "sort": 100000,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.7.0",
+    "coreVersion": "13"
+   },
+   "_key": "!actors.items!SD5j6kjSR2MdYwjE.dQgVKHclk3YdddNf"
+  }
+ ],
+ "effects": [],
+ "folder": null,
+ "sort": 0,
+ "prototypeToken": {
+  "name": "Jabberwock",
+  "actorLink": false,
+  "disposition": -1,
+  "displayName": 20,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "hp"
+  }
+ },
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.7.0",
+  "coreVersion": "13"
+ },
+ "_key": "!actors!SD5j6kjSR2MdYwjE"
+}

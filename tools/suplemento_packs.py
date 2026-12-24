@@ -65,7 +65,7 @@ def build(g):
             seen[kind] = {norm(re.sub(r"\(.*?\)", "", d["name"])) for k in packs if k.startswith("aventuras-" + kind) and not k.startswith(S) for d in packs[k]} | \
                          {norm(re.sub(r"\(.*?\)", "", d["name"])) for k in actors if k.startswith("aventuras-" + kind) and not k.startswith(S) for d in actors[k]}
         return norm(re.sub(r"\(.*?\)", "", name)) in seen[kind]
-    SRC = {"ps1": "Manual de psiónica (PS1)", "tomo": "Tomo de magia (SP1)", "xor": "La ciudad de Xorandor (XR1)", "comp": "Compendio de reglas", "bs1": "Bestiario (BS1)", "ps1": "Manual de psiónica (PS1)"}
+    SRC = {"ps1": "Manual de psiónica (PS1)", "tomo": "Tomo de magia (SP1)", "xor": "La ciudad de Xorandor (XR1)", "comp": "Compendio de reglas", "bs1": "Bestiario (BS1)", "crit": "Criaturas de la Marca (suplemento no oficial, trad. Sc8rpi8n)", "ps1": "Manual de psiónica (PS1)"}
     def fuente(k): return f"<p><em>Fuente: {SRC[k]}.</em></p>"
     counts = {}
 
@@ -179,7 +179,8 @@ def bestiario(g, S, have, SRC, fuente):
     JUNK = {"Negro", "Pardo", "Polar", "Cavernas", "Balor  mayor (opcional)", "Gigantes de las Colinas", "Gigantes de la Piedra", "Gigantes de la Escarcha", "Gigantes de Fuego", "Gigantes de las Nubes",
             "Gigantes de las Tormentas", "Elemental de Aire", "Elemental de Fuego", "Elemental de Agua", "Elemental de Tierra", "Lobos comunes", "Lobos gigantes", "Hombres-Lagarto", "Jabalí  Gigante"}
     recs = [(m, "bs1") for m in J("suplemento_bestiario.json")["BS1"]] + [(m, "xor") for m in J("suplemento_xorandor.json")["bestiary"]] + \
-           [(m, "comp") for m in J("suplemento_compendium.json")["monsters"] if m["name"] not in JUNK]
+           [(m, "comp") for m in J("suplemento_compendium.json")["monsters"] if m["name"] not in JUNK] + \
+           [(m, "crit") for m in J("suplemento_criaturas.json")["crit"]]
     done = set()
     for m, src in recs:
         name = g_title(clean(m["name"]))

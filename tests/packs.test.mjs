@@ -421,3 +421,11 @@ test("lore de Valion: diarios para Aventuras y Crónicas con los diez dioses y l
   }
   assert.notEqual(load("aventuras-suplemento-lore")[0]._id, load("cronicas-suplemento-lore")[0]._id, "los ids de ambos juegos deben ser distintos");
 });
+
+test("criaturas de la Marca: bestiario del suplemento incluye las criaturas añadidas", { skip: !has }, () => {
+    const docs = load("aventuras-suplemento-bestiario"), names = docs.map(d => d.name);
+    for (const n of ["Basilisco mayor", "Centauro", "Desuellamentes", "Gorgimera", "Jabberwock", "Nagpa", "Wyste", "Tortuga dragón"]) assert.ok(names.includes(n), n);
+    assert.equal(new Set(names).size, names.length, "sin duplicados");
+    const c = docs.find(d => d.name === "Centauro");
+    assert.equal(c.system.ac.value, 5); assert.equal(c.system.xp, 75);
+});
