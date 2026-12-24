@@ -206,66 +206,10 @@ def semillas():
     return h
 
 # ---------------------------------------------------------------- Cronología
-CRONO_FUENTE = ("<p><em>Resumen de la línea de tiempo «La Marca del Este: cronología» (logoff.github.io/lmde-timeline), que reúne fechas del Gazetteer y otros suplementos. "
+CRONO_FUENTE = ("<p><em>Acontecimientos de la línea de tiempo «Cronología de La Marca del Este» (github.com/logoff/lmde-timeline, logoff.github.io/lmde-timeline), que reúne fechas del Gazetteer, Xorandor y Dioses y clérigos; cada acontecimiento cita su libro y página en el repositorio original. Los años sin fecha exacta aparecen con «—» dentro de su siglo; el orden de cada tabla es el cronológico del original. "
                 "Las fechas son <strong>C.V.</strong> (Calendario de Valion; los elfos oscuros usan el de la Venganza, <strong>a.V.</strong>). Donde las fuentes se contradicen, se indica.</em></p>")
-ERAS = [
-("Tiempos inmemoriales", [
- ["—", "La esfera primigenia estalla con el «Hágase». Dominan los Primordiales."],
- ["—", "El Hacedor separa el caos para formar la Ley y crea a los Muktaatma, que encierran a los Primordiales."],
- ["—", "El Hacedor duerme tras crear a los Diez Divinos. Aithra da origen a la magia. (El prólogo de «Dioses y clérigos» ordena esto de otra forma.)"],
- ["—", "Valion trae la Llama, ilumina Penumbra y funda los Luceros en Esmeril; las fuentes no coinciden en el orden."],
- ["—", "Guerra de Luz y Sombra, con dos desenlaces en «Dioses y clérigos»: tablas (p. 8) o victoria de la Llama (p. 44)."],
- ["—", "Armisticio de los dioses; Valion se casa con Aneirin y nacen el día, la noche y el tiempo; la masa del mundo se convierte en Valion."],
- ["—", "El grito de los Muktaatma materializa los huevos de los primeros dragones."],
- ["—", "Los dioses crean a los primeros pueblos (elfos, enanos, elfos oscuros, orcos, gnolls…). Penumbra crea razas en su Palacio de las Sombras y les enseña la maldad."],
- ["—", "El continente primitivo se fragmenta en Valion, Cirinea, Zafiria y Ziyarid."],
- ["—", "El Gran Cataclismo hunde el continente zafirio; otro cataclismo parte la jungla de Cirinea, alza las montañas Mukantagara y forma el archipiélago de Taranga."],
- ["—", "Los Primordiales se liberan y los titanes los vuelven a encerrar; los titanes se retiran al norte (Marca de los Titanes) y nacen los gigantes."],
- ["—", "Nace Tzar, el dragón bicéfalo, deidad joven."]]),
-("Antes del Calendario de Valion", [
- ["−1384 a −1382", "Los Arkenai llegan a Shar-drosa, Talice es asesinada y se establecen en Xorandor."],
- ["−1363", "Estratificación social en casas nobles."],
- ["−1268", "Incursión aboleth: se crean las Puertas, la Academia de Zhaun, las patrullas de túnel y la esclavitud."],
- ["−1057", "Se construye Orb'Inthig, templo a Penumbra, y empieza el reinado matriarcal."],
- ["−970 / −969", "Penumbra llama al Largo Viaje; Xorandor queda abandonada. Primer amanecer de Valion y Guerra de los Hermanos."],
- ["—", "Guerra del Farallón de los Gigantes; los enanos se establecen en Losang-Ranpa; fundación de Moru; las fraguas convierten el lago en el Lamedal; Kang unifica a los pastores; primeros pobladores de Endo."],
- ["−70 (1 a.V.)", "Fin del Largo Viaje, expulsión a la Suboscuridad y Pacto de la Sangre, origen del calendario de la Venganza."],
- ["−9 (62 a.V.)", "Los elfos oscuros regresan a Xorandor, nace el Consejo de la Araña y despierta Xarzgusul."]]),
-("1–100 C.V.", [
- ["1", "Valion funda Esmeril y comienza el calendario."],
- ["≈5", "Gurudas funda Sundar."],
- ["53 (123 a.V.)", "La casa Gress aniquila a la Maru en Xorandor."],
- ["—", "Guerra de las Castas, fundación de Ming, Nefertem faraón de Neferu, Guerras Trasgo (destrucción de Calvera), alianza entre humanos y elfos, batalla de trasgos y elfos, ataque a Myrthis, primer rey mono de Barambali y Usumgali-gali."]]),
-("100–200 C.V.", [
- ["105 (175 a.V.)", "Termina la Pirámide Negra y empiezan las razias a la superficie."],
- ["122", "Terremoto en Xorandor y hallazgo de galerías con metales preciosos."],
- ["144–146", "Guerra del Guante de Hierro (guerra civil en Xorandor), ataque de Sund, «diezmo de la vergüenza» y comienzo del Siglo del Edicto."],
- ["—", "Fundación de Utmose, rebelión de Khaboras (Día de la Ruina), cisma de los hombres cobra y Reino Cobra, fundación de Marvalar, expulsión de los gnolls de Montrasgo y nacimiento de Seif-Al-Din."],
- ["≈200", "Fundación de Salmanasar."]]),
-("200–300 C.V.", [
- ["210–222", "Fundación, arrasamiento y refundación de Robleda; Alianza del Roble."],
- ["211", "Seif-Al-Din es califa de Visirtán y funda Urusal-Din."],
- ["231", "Primer Consejo del País de Nirmala y fundación de Rangaraján."],
- ["267 (337 a.V.)", "Entran devoradores de intelecto en Xorandor y se purga la Hermandad Psiónica."],
- ["—", "Batalla de Pasoraudo y nacimiento de Reino Bosque; la espada Fatana y el reinado de Iras; Ungoloz y coronación de Uriens; batalla de Kusandra."]]),
-("300–400 C.V.", [
- ["308 (378 a.V.)", "Año del Rencor en Xorandor."],
- ["312", "Fundación de Ôsman."],
- ["342 (412 a.V.)", "Sequía del río Feyr y guerra por los manantiales."],
- ["391", "Ataque de elfos oscuros a Marvalar."],
- ["393", "Salmanasar se constituye en república."],
- ["—", "Piratas en el mar del Dragón, fundación de Augelmir, Alameda, Carda y Nidaros, descubrimiento del Valle Sagrado, ataque de Ungoloz a Robleda, Ûr-Gumla y Pacto de Hierro entre los Ermegar y los Vangelos (anterior a 527)."]]),
-("400–527 C.V.", [
- ["401 (420)", "Batalla del Río Sombrío; el Gazetteer da 401 en la p. 72 y 420 en la p. 68."],
- ["413 (483 a.V.)", "Tres gusanos púrpura atacan Xorandor."],
- ["—", "Guerra de Dormunder y fundación de la nación de Dormunder."],
- ["506–508", "Dos kobolds bajo una capa ejercen de maese tiniebla."],
- ["527", "Batalla del Sagrario o de los Tres Ejércitos; se cierra la Puerta Negra."]]),
-("Era de la Exploración", [
- ["—", "Prosperidad de Reino Bosque, Esmeril y Visirtán; comienza la Era de la Exploración."],
- ["≈547", "Coronación de Aura Tiberias Vigdis I."],
- ["—", "Reginbrad es duque de Robleda; Varos Ermegar recibe su título; Aura Valeris Vigdis II sube al trono."]]),
-]
+import json as _json, os as _os
+ERAS = [(e["era"], e["rows"]) for e in _json.load(open(_os.path.join(_os.path.dirname(__file__), "data", "lore_cronologia.json"), encoding="utf-8"))]
 
 def _mk(mkid, pack, nombre, paginas, orden):
     jid = mkid(f"{pack}:{nombre}")

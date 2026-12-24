@@ -417,6 +417,8 @@ test("lore de Valion: diarios para Aventuras y Crónicas con los diez dioses y l
     for (const d of ["Legis", "Orión", "Valion", "Leviatán", "Nébula", "Rivulus", "Velex", "Orcus", "Penumbra", "Taranis", "Tzar, el Dragón Bicéfalo"]) assert.ok(dioses.includes(d), d);
     const ids = new Set(); for (const d of docs) for (const p of [d, ...d.pages]) { assert.ok(!ids.has(p._id), "id repetido"); ids.add(p._id); }
     assert.ok(by("Cronología de Valion").pages.length >= 8);
+    const filas = by("Cronología de Valion").pages.reduce((n, p) => n + (p.text.content.match(/<tr>/g) || []).length - 1, 0);
+    assert.ok(filas >= 90, `filas de cronología: ${filas}`);
     for (const d of docs) for (const p of d.pages) assert.ok(p.text.content.length > 200, `${d.name}/${p.name} vacía`);
   }
   assert.notEqual(load("aventuras-suplemento-lore")[0]._id, load("cronicas-suplemento-lore")[0]._id, "los ids de ambos juegos deben ser distintos");
