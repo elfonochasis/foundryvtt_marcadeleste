@@ -8,7 +8,7 @@ const SRC = path.join(ROOT, "src", "packs");
 const has = fs.existsSync(SRC);
 const load = pack => fs.readdirSync(path.join(SRC, pack)).map(f => JSON.parse(fs.readFileSync(path.join(SRC, pack, f), "utf8")));
 const allPacks = has ? fs.readdirSync(SRC) : [];
-const packs = allPacks.filter(p => !p.endsWith("-tablas") && !p.endsWith("-escenas") && !p.endsWith("-diarios") && !p.endsWith("-macros"));
+const packs = allPacks.filter(p => !p.endsWith("-tablas") && !p.endsWith("-escenas") && !p.endsWith("-diarios") && !p.endsWith("-lore") && !p.endsWith("-macros"));
 const exists = img => fs.existsSync(path.join(ROOT, img.replace(/^systems\/marca-del-este\//, "")));
 const FORMULA = /^[\d\s@\w.()+\-*,]+$/;
 
@@ -408,4 +408,16 @@ test("especies de Crónicas: modificadores a las características según el manu
   assert.deepEqual(m("Elfo"), { des: 1, con: -1 }); assert.deepEqual(m("Elfo oscuro"), { des: 1, con: -1 }); assert.deepEqual(m("Enano"), { des: -1, con: 1 });
   assert.deepEqual(m("Gnomo"), { fue: -1, int: 1 }); assert.deepEqual(m("Halfling"), { fue: -1, des: 1 }); assert.deepEqual(m("Humano"), {});
   assert.deepEqual(m("Semielfo"), { des: 1, con: -1 }); assert.deepEqual(m("Semiorco"), { fue: 1, con: 1, car: -2 });
+});
+test("lore de Valion: diarios para Aventuras y Crónicas con los diez dioses y la cronología", { skip: !has }, () => {
+  for (const g of ["aventuras", "cronicas"]) {
+    const docs = load(`${g}-suplemento-lore`), by = n => docs.find(d => d.name === n);
+    assert.deepEqual(docs.map(d => d.name).sort(), ["Cosmogonía de Valion", "Cronología de Valion", "Iglesias y clérigos", "Los Diez Divinos", "Otros dioses y cultos", "Semillas de aventuras divinas"]);
+    const dioses = by("Los Diez Divinos").pages.map(p => p.name);
+    for (const d of ["Legis", "Orión", "Valion", "Leviatán", "Nébula", "Rivulus", "Velex", "Orcus", "Penumbra", "Taranis", "Tzar, el Dragón Bicéfalo"]) assert.ok(dioses.includes(d), d);
+    const ids = new Set(); for (const d of docs) for (const p of [d, ...d.pages]) { assert.ok(!ids.has(p._id), "id repetido"); ids.add(p._id); }
+    assert.ok(by("Cronología de Valion").pages.length >= 8);
+    for (const d of docs) for (const p of d.pages) assert.ok(p.text.content.length > 200, `${d.name}/${p.name} vacía`);
+  }
+  assert.notEqual(load("aventuras-suplemento-lore")[0]._id, load("cronicas-suplemento-lore")[0]._id, "los ids de ambos juegos deben ser distintos");
 });

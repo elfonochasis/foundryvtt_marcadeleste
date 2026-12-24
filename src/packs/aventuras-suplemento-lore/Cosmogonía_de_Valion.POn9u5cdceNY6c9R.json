@@ -1,0 +1,236 @@
+{
+ "_id": "POn9u5cdceNY6c9R",
+ "name": "Cosmogonía de Valion",
+ "pages": [
+  {
+   "_id": "D0ZEXWMjIGsgxlSm",
+   "name": "El Caos y el Hacedor",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p>Antes de todo hubo un Caos sin forma, sin arriba ni abajo, sin tiempo ni espacio. De él brotó una chispa de Orden: una Idea que cobró conciencia de sí misma, midió el tiempo, trazó el espacio y concibió la Ley. Esa conciencia se bautizó <strong>el Hacedor</strong>.</p><p>Para imponer la Ley al Caos, el Hacedor cortó el desorden en cinco partes y creó a los <strong>Muktaatma</strong>, los Elementos Fundamentales: <strong>Pyriah</strong> (Fuego), <strong>Quala</strong> (Agua), <strong>Lapeesi</strong> (Tierra), <strong>Aventio</strong> (Aire) y <strong>Aithra</strong> (Éter). Los cuatro primeros se pusieron a jugar con sus elementos —una esfera de fuego chocó con una esfera de roca, las nubes apagaron incendios, las montañas se alzaron y el viento las deshizo— y el resultado fue más desorden que orden. Aithra, en cambio, se limitó a observar y esperar.</p><p>Cuando el Hacedor volvió a comprobar su obra, encerró a los Muktaatma en prisiones planares (menos a Aithra, libre por su buena conducta) y, agotado, creó a los Diez Divinos para que arreglaran el desastre. Después se retiró a dormir «un sueño de mil eternidades» del que aún no ha despertado.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!POn9u5cdceNY6c9R.D0ZEXWMjIGsgxlSm"
+  },
+  {
+   "_id": "ZHUZ0Sq5dkW1wVGK",
+   "name": "Los Primordiales",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Hay una versión más antigua y más inquietante. En la <em>cronología teogónica</em> del archivero visirtaní Korv-Halán, antes de los dioses una esfera diminuta de materia, éter y tiempo estalló cuando un intelecto superior susurró «Hágase». De aquel caos medraron los <strong>Primordiales</strong>: criaturas incognoscibles, de poder inconmensurable, que se negaron a formar parte del mundo ordenado.</p><p>Los Muktaatma los combatieron (para ellos fue casi un juego) y los encerraron en las entrañas de la masa del mundo. Los Primordiales siguen ahí, y de ellos apenas queda memoria, salvo unos símbolos e imágenes que, en malas manos, podrían causar calamidades inmensas.</p><p><strong>Para el Director:</strong> los Primordiales son un gancho de horror cósmico (cultos que quieren liberarlos, sellos que se debilitan). Los Muktaatma encerrados «gritan» a su Padre desde sus cárceles planares: ese clamor, mezclado con el éter, materializó los huevos de los primeros dragones.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!POn9u5cdceNY6c9R.ZHUZ0Sq5dkW1wVGK"
+  },
+  {
+   "_id": "2l00shqtt1mJrKCA",
+   "name": "Los Diez Divinos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Del Hacedor y de elementos del Caos nacieron diez divinidades. Por eso hay <strong>tres Legales, tres Caóticas y cuatro Neutrales</strong>: el equilibrio quedó fijado desde el origen. Los Legales proclamaron rey a Valion.</p><table><thead><tr><th>Divinidad</th><th>Origen</th><th>Ámbito</th></tr></thead><tbody><tr><td>Valion</td><td>Chispa de la esfera llameante; «el Primero»</td><td>Luz, fuego y protección. Rey de los dioses</td></tr><tr><td>Orión</td><td>Del aire</td><td>Viento, viaje, estrellas y mapas</td></tr><tr><td>Rivulus y Leviatán</td><td>Del agua (hermanos mellizos, enemistados)</td><td>Ríos y lagos / océanos y abismos</td></tr><tr><td>Velex</td><td>De la roca</td><td>Guerra, fuerza y honor; moldeó montañas y valles</td></tr><tr><td>Legis</td><td>Del deseo de Orden</td><td>Ley, comercio y conocimiento; escribió el Magno Codex</td></tr><tr><td>Taranis</td><td>De la Tormenta Original</td><td>Tormentas, volcanes, terremotos y venganza</td></tr><tr><td>Penumbra</td><td>De los rincones oscuros, con chispas perdidas del Hacedor</td><td>Sombras, mentira y crimen</td></tr><tr><td>Nébula</td><td>Con ayuda de Aithra</td><td>La magia, lo arcano y el conocimiento oculto</td></tr><tr><td>Orcus</td><td>De las esquirlas de entropía</td><td>Destrucción, no muerte y mal; rival de Valion</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!POn9u5cdceNY6c9R.2l00shqtt1mJrKCA"
+  },
+  {
+   "_id": "litsAcMS8EYgoznp",
+   "name": "La creación del mundo",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Los Diez separaron el cielo de la tierra. <strong>Valion</strong> detuvo la esfera ardiente (el sol) y la de roca pálida (la luna) y las puso a girar: nació el ciclo de día y noche. Del sueño del Hacedor, al pasar la luna, nació <strong>Aneirin</strong>, y ella y Valion se enamoraron al instante.</p><p><strong>Rivulus y Leviatán</strong> ordenaron el agua con ideas opuestas (inmóvil o fluyente, grandes mares o hilos de plata, dulce o salada) y acabaron a golpes; Legis los separó y se juraron odio eterno, aunque inconscientemente dejaron que sus aguas se tocaran. <strong>Velex</strong> modeló el relieve. <strong>Taranis</strong>, aburrido, estornudó y creó las tormentas, escondió fuego en las montañas (los volcanes) y golpeó el suelo de frustración (los terremotos). <strong>Orión</strong> creó los puntos cardinales, dibujó el primer mapa y fijó las estrellas formando mensajes. <strong>Nébula</strong>, con Aithra, impregnó la Creación de magia. <strong>Orcus</strong> y <strong>Penumbra</strong> apenas crearon nada: él envidiaba a Valion y planeaba deshacer su obra; ella sembró rincones de oscuridad donde medrarían otras criaturas.</p><p><strong>Legis</strong> anotó todo en el <strong>Magno Codex</strong>, el libro del saber supremo. Algunos dicen que se perdió en las guerras divinas y que quien lo sostenga tendrá poder de dios: un artefacto ideal para campañas de alto nivel.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!POn9u5cdceNY6c9R.litsAcMS8EYgoznp"
+  },
+  {
+   "_id": "VHecMuZPzdh9Azgg",
+   "name": "La creación de los pueblos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Valion hizo surgir la Arcilla Primigenia y con ella modeló plantas y bestias. Los dioses encontraron en ella unos huevos materializados por el grito de los Muktaatma: los <strong>dragones</strong>. Otros dioses moldearon sus propios dragones, y después krakens, mantícoras, quimeras, aboleth…</p><p>Valion y Aneirin crearon a los <strong>elfos</strong>; los demás dioses los imitaron: <strong>enanos, halflings, gnomos</strong>. De los dedos de Orcus y Penumbra salieron copias burlonas: <strong>orcos, gnolls, trasgos</strong>. Un último puñado de arcilla, tocado por todos los dioses sin querer, dio origen a la <strong>humanidad</strong>, que se expandiría más rápido que nadie, para bien y para mal.</p><p>Valion les dio consciencia y cada dios les enseñó algo: Legis, las leyes; Orión, los caminos y el cielo; Rivulus, a vivir de los ríos; Leviatán, los mares; Velex, el honor y el combate; Nébula, la magia; Taranis, a temer la furia de los elementos; Orcus los tentó con secretos oscuros; Penumbra, a vivir en las sombras y la codicia.</p><p>Los dioses dieron un único mandato: <em>«Adoradnos y os cuidaremos. Sed fieles y os daremos poder. Y cuando nuestro Padre Hacedor despierte, que juzgue si sois dignos de seguir existiendo»</em>. Ese juicio pendiente es un buen telón de fondo para campañas apocalípticas.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!POn9u5cdceNY6c9R.VHecMuZPzdh9Azgg"
+  },
+  {
+   "_id": "s5yNIKNGzeec8j3Z",
+   "name": "Cronología teogónica",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Momento</th><th>Suceso</th></tr></thead><tbody><tr><td>La Nada y el «Hágase»</td><td>Una esfera de materia, éter y tiempo estalla y la Nada se vuelve Algo.</td></tr><tr><td>Tiempo de Primordiales</td><td>Criaturas inconcebibles dominan el caos primigenio.</td></tr><tr><td>Chispa de divinidad</td><td>El Hacedor despierta, separa el Caos para formar la Ley y crea a los Muktaatma, que lo empeoran. Los encierra (salvo a Aithra, origen de la magia) y cae dormido.</td></tr><tr><td>Dioses, naced</td><td>Nacen los Diez Divinos; pasarán eras antes de que sean lo bastante poderosos para articular el Universo y los Planos.</td></tr><tr><td>Grito y dragón</td><td>Los Muktaatma gritan desde sus cárceles; el eco materializa los huevos de los primeros dragones.</td></tr><tr><td>Nacen los pueblos</td><td>Los dioses Legales crean a los elfos (los primeros en ver la luz), después enanos, halflings y humanos. Los dioses del Caos crean elfos oscuros, orcos, gnolls…</td></tr><tr><td>La llegada de la Llama</td><td>Guerra cósmica entre la Llama (Valion) y la Sombra (Penumbra y Orcus). Las fuentes difieren: unas hablan de tablas, otras de victoria de la Llama; las deidades caóticas vencidas se exilian a las profundidades planares.</td></tr><tr><td>Armisticio y boda divina</td><td>Valion se une a Aneirin; nacen el día, la noche y el tiempo. La masa del mundo se convierte en Valion.</td></tr><tr><td>La batalla de titanes y Primordiales</td><td>Los Primordiales se liberan y los titanes los vuelven a encerrar. Los pueblos menores huyen y pierden la memoria de sus hogares.</td></tr><tr><td>La Marca de los Titanes</td><td>Los titanes se retiran al extremo norte, crece una muralla de hielo y empiezan a menguar; algunos engendran a los gigantes.</td></tr><tr><td>Esmeril y el calendario</td><td>Valion lleva la Llama a un gran bosque, funda Esmeril y comienza el calendario de Valion.</td></tr></tbody></table><p><em>Sobre los Primordiales casi no quedó memoria.</em></p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!POn9u5cdceNY6c9R.s5yNIKNGzeec8j3Z"
+  },
+  {
+   "_id": "00mduHq3phkzFYxh",
+   "name": "Los continentes",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Según estas tradiciones el continente primitivo se fragmentó en <strong>Valion, Cirinea, Zafiria y Ziyarid</strong>. Un Gran Cataclismo hundió el continente zafirio y devastó el mundo; otro partió la jungla de Cirinea, alzó las montañas Mukantagara y formó el archipiélago de Taranga. Las fuentes no coinciden en cuánto tiempo tardó cada cosa, así que el Director puede situarlo donde convenga.</p><p>Marjalnegro es una pequeña región de Zafiria, al oeste de Valion, separada de ella por el mar desde el cataclismo; piratas y comerciantes cruzan de una costa a otra.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!POn9u5cdceNY6c9R.00mduHq3phkzFYxh"
+  }
+ ],
+ "folder": null,
+ "sort": 100000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!POn9u5cdceNY6c9R"
+}

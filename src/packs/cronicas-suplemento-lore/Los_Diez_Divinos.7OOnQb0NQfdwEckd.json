@@ -1,0 +1,391 @@
+{
+ "_id": "7OOnQb0NQfdwEckd",
+ "name": "Los Diez Divinos",
+ "pages": [
+  {
+   "_id": "6pbJrMSEw7PuIcxW",
+   "name": "El panteón de un vistazo",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><table><thead><tr><th>Dios</th><th>Alineamiento</th><th>Ámbito</th><th>Símbolo</th><th>Credos</th></tr></thead><tbody><tr><td>Legis</td><td>Legal</td><td>Ley, comercio, conocimiento</td><td>Balanza</td><td>Moneda · Justicia · Conocimiento</td></tr><tr><td>Orión</td><td>Legal</td><td>Viento, viaje, estrellas</td><td>Brújula de las estrellas</td><td>Libertad · Firmamento · Vientos</td></tr><tr><td>Valion</td><td>Legal</td><td>Luz, fuego, protección</td><td>Disco solar</td><td>Sol · Sanación · Exorcismo de no muertos</td></tr><tr><td>Leviatán</td><td>Neutral</td><td>Océanos y abismos</td><td>Caracola</td><td>Lobo de mar · Criaturas oceánicas · Abismos</td></tr><tr><td>Nébula</td><td>Neutral</td><td>Magia</td><td>Novilunio</td><td>Magia · Arcanos · Enigmas</td></tr><tr><td>Rivulus</td><td>Neutral</td><td>Ríos, lagos, lluvia</td><td>Carpa de plata</td><td>Agua dulce · Lluvia · Peces</td></tr><tr><td>Velex</td><td>Neutral</td><td>Guerra, honor</td><td>Juramento de hierro</td><td>Poder · Guerra · Honor</td></tr><tr><td>Orcus</td><td>Caótico</td><td>No muerte, destrucción</td><td>Matraca de huesos</td><td>Maldad · Nigromancia · Destrucción</td></tr><tr><td>Penumbra</td><td>Caótico</td><td>Sombras, crimen</td><td>Piedra sombra</td><td>Sombras · Embustes · Venenoso</td></tr><tr><td>Taranis</td><td>Caótico</td><td>Tormenta, venganza</td><td>Cicatriz de relámpago</td><td>Tormenta · Ira · Venganza</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.6pbJrMSEw7PuIcxW"
+  },
+  {
+   "_id": "Ck8cgnb2lsjfACqC",
+   "name": "Legis",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Legal · <strong>Ámbito:</strong> Ley, justicia, comercio y conocimiento</p><p><strong>Otros nombres:</strong> El Gran Juez, Señor de la Moneda, el Bibliotecario</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>La balanza, un dije triangular de bronce, plata u oro según el rango; permite crear una moneda al día</td></tr><tr><td>Armas consagradas</td><td>Martillos y espadas</td></tr><tr><td>Armas anatema</td><td>Látigos (esclavistas) y dagas (submundo criminal)</td></tr><tr><td>Credos</td><td>Moneda, Justicia y Conocimiento</td></tr><tr><td>Templo principal</td><td>Suus Lex, salón de justicia supremo</td></tr></tbody></table><h3>Preceptos</h3><ul><li>Jamás quebrantarás las leyes y siempre actuarás con justicia.</li><li>Practicarás el comercio de manera justa y tus negocios serán limpios (aborrece la esclavitud y la estafa).</li><li>Adquiere, descubre y recupera conocimiento para transmitirlo a otros.</li></ul><h3>La iglesia</h3><p>Los legisladores forman la iglesia más compleja y burocrática: decenas de rangos (juramentados, cuestores, honoratos, deanes, prefectos, penitenciarios, archiveros, tribunos…) y trámites que pueden durar meses. Aspirantes estudian años el <em>Codex Legum</em> y se examinan con el <em>Electio</em>, un juicio real. Sus templos son tribunales, bibliotecas y, un día a la semana, el «Mercadillo de Legis». Se cuenta que ninguno cae mientras reine la justicia dentro, y que se derrumba ante la menor injusticia. A su cabeza está el magistrado superior.</p><h3>Para el Director</h3><p>Legis encaja como patrón de gremios, magistrados y eruditos, y como fuente de misterios (el Magno Codex). Su burocracia es un obstáculo con gracia: conseguir una audiencia puede ser una aventura en sí.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.Ck8cgnb2lsjfACqC"
+  },
+  {
+   "_id": "ayPxn0PHg98bSmTl",
+   "name": "Orión",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Legal · <strong>Ámbito:</strong> Viento, viaje, estrellas y mapas</p><p><strong>Otros nombres:</strong> El Curioso, el Incansable, el Libre, Jinete Ventar</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>La brújula de las estrellas, un disco ligero con la rosa de los vientos; invoca una brisa que refresca y aleja los malos olores</td></tr><tr><td>Armas consagradas</td><td>Arcos y ballestas</td></tr><tr><td>Armas anatema</td><td>Armas pesadas y lentas (cuerpo a cuerpo de más de 3 kg)</td></tr><tr><td>Credos</td><td>Libertad, Firmamento y Vientos</td></tr><tr><td>Templo principal</td><td>Encrucijada, un poste tallado de una encina bendecida en la confluencia de siete caminos</td></tr></tbody></table><h3>Preceptos</h3><ul><li>Camina, viaja y no eches raíces.</li><li>Muévete liviano y deja que el viento te respalde.</li><li>Las estrellas serán tu mejor alcoba (prefiere dormir al raso).</li></ul><h3>La iglesia</h3><p>Casi no hay organización. Su autoridad es «El Nómada», un misterioso clérigo que no para de moverse y cuenta historias de maravillas y peligros a quien comparte su hoguera. Los cónclaves son raros y se convocan con un ave o un susurro del viento. No hay templos: hay altares en cruces de caminos, postes de los que se cuelgan prendas por un viaje seguro (si es sin regreso, la prenda corona el poste) y, entre los jóvenes, «Observatorios» acristalados para ver las estrellas.</p><h3>Para el Director</h3><p>Ideal para clérigos viajeros y exploradores. Colgar una prenda en un poste y que desaparezca es un buen presagio de cambio.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.ayPxn0PHg98bSmTl"
+  },
+  {
+   "_id": "Bng9W9OIeC6bDAU8",
+   "name": "Valion",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Legal · <strong>Ámbito:</strong> Luz, fuego y protección; rey de los dioses, el más venerado</p><p><strong>Otros nombres:</strong> El Primer Hijo, el Luminoso, el Resplandeciente, Rey de Todos</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>El disco solar, un aro de ocho puntas de oro (o pan de oro); varía según el rango</td></tr><tr><td>Armas consagradas</td><td>Maza (poca sangre) y honda (arma del pueblo llano)</td></tr><tr><td>Armas anatema</td><td>Hacha y lucero del alba</td></tr><tr><td>Credos</td><td>Sol, Sanación y Exorcismo de no muertos</td></tr><tr><td>Templo principal</td><td>La Catedral Resplandeciente, de alabastros brillantes, lámparas de oro y retablos dorados</td></tr></tbody></table><h3>Preceptos</h3><ul><li>Recibirás al alba la primera luz.</li><li>Auxiliarás al menesteroso y escudarás al vulnerable.</li><li>Concederás el descanso al no muerto y rezarás por su alma.</li></ul><h3>La iglesia</h3><p>Fuertemente jerarquizada. La encabeza el supremo sol, elegido por mayoría de dos tercios en cónclave por los Diecinueve Luceros, clérigos de alto rango repartidos por el mundo (dos en Reino Bosque, uno en Visirtán, otro en el lejano Endo…). Los luceros de las Marcas y de Reino Bosque son los más codiciados: allí la fe es más sólida.</p><h3>Para el Director</h3><p>Valion es el rival natural de Orcus. Si necesitas una iglesia poderosa, política y a veces corrupta, es esta. La herejía de unir a Valion y Aneirin en un solo ser se persigue con dureza.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.Bng9W9OIeC6bDAU8"
+  },
+  {
+   "_id": "VS4KnhiG4X2alQth",
+   "name": "Leviatán",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Neutral · <strong>Ámbito:</strong> Océanos y abismos</p><p><strong>Otros nombres:</strong> Dios de las Profundidades, Padre Oceánico, Deidad Abisal</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>La caracola; cuanto mayor la que consiga, más respeto entre los suyos</td></tr><tr><td>Armas consagradas</td><td>Tridente y cimitarra (mar y piratería)</td></tr><tr><td>Armas anatema</td><td>—</td></tr><tr><td>Credos</td><td>Lobo de mar, Criaturas oceánicas y Abismos</td></tr><tr><td>Templo principal</td><td>El Galeón del Arrecife, un navío anclado para siempre en alta mar</td></tr></tbody></table><h3>Preceptos</h3><ul><li>Vive cerca del océano; él te proveerá.</li><li>Rinde tributo apropiado a las profundidades abisales.</li><li>El mar provee de una forma u otra.</li></ul><h3>La iglesia</h3><p>Casi sin estructura: cada clérigo responde solo ante el mar. Se distinguen por apelativos: la <strong>ballena blanca</strong> (la mayor), las <strong>orcas negras</strong> y los <strong>tiburones grises</strong>. Los santuarios son pobres capillas de litoral hechas con restos de naufragios; los más ermitaños viven en islas perdidas, barcos anclados o sumergidos. Solo quien respeta de verdad el mar puede ser sacerdote.</p><h3>Para el Director</h3><p>Patrón de marinos, piratas y gentes de costa. Rival de su hermano Rivulus. La ballena blanca casi nunca está donde la buscas.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.VS4KnhiG4X2alQth"
+  },
+  {
+   "_id": "tIadKhJ5TfdiL1f3",
+   "name": "Nébula",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Neutral · <strong>Ámbito:</strong> Magia y conocimiento arcano</p><p><strong>Otros nombres:</strong> Señora de lo Arcano, la Diosa Mágica, la Maravillosa Artífice</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>El novilunio, amuleto con forma de luna de material pálido (plata, adularia); no se lo quitan jamás</td></tr><tr><td>Armas consagradas</td><td>Bastón y daga</td></tr><tr><td>Armas anatema</td><td>Espadas y hachas</td></tr><tr><td>Credos</td><td>Magia, Arcanos y Enigmas</td></tr><tr><td>Templo principal</td><td>La Torre de los Paradigmas</td></tr></tbody></table><h3>Preceptos</h3><ul><li>Los practicantes del arte son tus hermanos: respétalos.</li><li>Preserva las maravillas mágicas del mundo y su conocimiento.</li><li>La magia será tu primera y última compañera.</li></ul><h3>La iglesia</h3><p>Hermética y numerológica. Se divide en cinco <strong>Conciliábulos</strong>: de la Inmanencia, del Eterno Cosmos, del Monte Gnóstico, de la Psicoguardiana y de la Tercera Palabra. Se comunican con los Salones de las Cinco Encrucijadas (cinco espejos). Su máxima autoridad es la <em>bana-bhuidseach</em>, que convoca asambleas solo en casos extremos; cada cincuenta años, los cinco maestros de la llave reciben una convocatoria psíquica a la Torre de los Paradigmas. Sus templos parecen laboratorios de piedra jade con luces de colores imposibles.</p><h3>Para el Director</h3><p>Sus clérigos son casi magos. Cuidado con los pactos de equilibrio: ver la semilla «Equilibrio en las torres».</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.tIadKhJ5TfdiL1f3"
+  },
+  {
+   "_id": "qxYs2gxIa4VHqE02",
+   "name": "Rivulus",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Neutral · <strong>Ámbito:</strong> Ríos, lagos, lluvia y vida fluvial</p><p><strong>Otros nombres:</strong> Padre Pescador, Maestro Fluvial</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>La carpa de plata, colgante en forma de pez</td></tr><tr><td>Armas consagradas</td><td>Lanza y dardos</td></tr><tr><td>Armas anatema</td><td>Tridente (símbolo de su hermano Leviatán), arcos y ballestas</td></tr><tr><td>Credos</td><td>Agua dulce, Lluvia y Peces</td></tr><tr><td>Templo principal</td><td>El Gran Afluente (lugar de concilio, sin sede fija)</td></tr></tbody></table><h3>Preceptos</h3><ul><li>Protegerás las fuentes de agua dulce y la fauna que las habita.</li><li>Sé uno con el río; diluyéte en el lago.</li><li>Las riadas y las lluvias torrenciales son de Rivulus: reverénciala.</li></ul><h3>La iglesia</h3><p>Informal e individualista. Su cabeza es el <strong>martín pescador</strong>, elegido en el único concilio conocido, el <em>Gran Afluente</em>, que se celebra junto a un río o lago importante cada cierto tiempo y cuyo desarrollo solo conocen sus sacerdotes (rumores de grandes festines). Sus santuarios son frágiles plataformas de ramas junto al agua.</p><h3>Para el Director</h3><p>Útil para tramas de contaminación de aguas, sequías, riadas y enfrentamientos con la iglesia de Leviatán.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.qxYs2gxIa4VHqE02"
+  },
+  {
+   "_id": "mpsKTMazhwMGdgKY",
+   "name": "Velex",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Neutral · <strong>Ámbito:</strong> Guerra, fuerza y honor</p><p><strong>Otros nombres:</strong> Señor de las Batallas, el Honorable</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>El juramento de hierro, hoja de espada de acero puro, pesada; tienen prohibido deshacerse de ella</td></tr><tr><td>Armas consagradas</td><td>Cualquiera: cada clérigo elige un arma simbólica</td></tr><tr><td>Armas anatema</td><td>Ninguna</td></tr><tr><td>Credos</td><td>Poder, Guerra y Honor</td></tr><tr><td>Templo principal</td><td>El Baluarte de la Última Colina</td></tr></tbody></table><h3>Preceptos</h3><ul><li>Ni un paso atrás.</li><li>Las armas serán tus palabras.</li><li>El honor será tu armadura.</li></ul><h3>La iglesia</h3><p>Organizada como un ejército regular. Su cabeza es el <strong>thane de los mil ejércitos</strong>; bajo él, oficiales, suboficiales y clérigos rasos con obediencia estricta. Sus juicios militares quedan dentro de la iglesia, sin intervención de Legis (una vieja protesta). Sus templos son bastiones de caliza o tapial con pendones y casamatas, de los lugares más seguros en tiempo de guerra.</p><h3>Para el Director</h3><p>Sus clérigos acompañan ejércitos y fronteras. El honor es un conflicto narrativo excelente: ¿qué hace un velexio ante una orden deshonrosa?</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.mpsKTMazhwMGdgKY"
+  },
+  {
+   "_id": "tEKCwS3Yxqnkzeye",
+   "name": "Orcus",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Caótico · <strong>Ámbito:</strong> Destrucción, no muerte y maldad</p><p><strong>Otros nombres:</strong> El Gran Adversario, el Nigromante, el Destructor, la Antivida</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>La matraca de huesos, hecha con el cráneo de alguien que el clérigo ha matado con sus manos; envuelve al portador en un aura roja</td></tr><tr><td>Armas consagradas</td><td>Hacha y lucero del alba</td></tr><tr><td>Armas anatema</td><td>Mazas y martillos</td></tr><tr><td>Credos</td><td>Maldad, Nigromancia y Destrucción</td></tr><tr><td>Templo principal</td><td>La Basílica de los Huesos Despreciados, un mausoleo con decenas de miles de muertos en sus criptas</td></tr></tbody></table><h3>Preceptos</h3><ul><li>La no muerte es la verdadera vida.</li><li>La piedad es para los débiles.</li><li>El honor es una mentira; la palabra no vale nada.</li></ul><h3>La iglesia</h3><p>Su organización es una parodia de la iglesia de Valion, su archienemigo. La cabeza es el <strong>supremo necrosador</strong> (vestiduras negras y verdes). Tiene versiones oscuras de los cargos valionari: <strong>guadañas</strong> (clérigos de combate y magia dañina), <strong>banshees</strong> (administradores y cantores de salmos oscuros), etc. Sus templos son monumentos retorcidos de jaspe y obsidiana, llenos de púas, cadenas y luces verdosas.</p><h3>Para el Director</h3><p>Antagonista clásico de campañas largas. Su corrupción de la iglesia de Valion (y viceversa) es un buen motor de tramas.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.tEKCwS3Yxqnkzeye"
+  },
+  {
+   "_id": "A7mElkzz4yMKPZRr",
+   "name": "Penumbra",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Caótica · <strong>Ámbito:</strong> Sombras, mentira, robo y veneno</p><p><strong>Otros nombres:</strong> Asesina Sibilina, Señora de las Sombras, la Venenosa Impostora, la Ladrona</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>La piedra sombra, medallón de obsidiana u ónice que no refleja el brillo; permite manipular la propia sombra</td></tr><tr><td>Armas consagradas</td><td>Dagas y ballestas ligeras</td></tr><tr><td>Armas anatema</td><td>Armas grandes y pesadas (nada que no quepa en una bota o bajo una capa)</td></tr><tr><td>Credos</td><td>Sombras, Embustes y Venenoso</td></tr><tr><td>Templo principal</td><td>Oculto; el Director lo sitúa donde quiera. En el Inframundo, su palacio es Tenebras</td></tr></tbody></table><h3>Preceptos</h3><ul><li>La verdad es relativa, la mentira es más auténtica.</li><li>En las sombras nadie puede verte.</li><li>No subsistas de tu trabajo, sino del sudor de los estúpidos.</li></ul><h3>La iglesia</h3><p>Funciona como un gremio de religiosos. Su dirigente es <strong>maese tiniebla</strong>, cuya identidad es un misterio (puede ser una figura legendaria o un suplente: entre los años 506 y 508 c.V. fueron dos kobolds bajo una capa). Sus templos están tan ocultos que no se hallan sin una indicación concreta.</p><h3>Para el Director</h3><p>En la Suboscuridad se la adora como Dregol, la Tejedora. Es la patrona natural de gremios de ladrones y tramas de engaño.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.A7mElkzz4yMKPZRr"
+  },
+  {
+   "_id": "nJapYyYn0d0OtbGK",
+   "name": "Taranis",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Alineamiento:</strong> Caótico · <strong>Ámbito:</strong> Tormentas, furia y venganza</p><p><strong>Otros nombres:</strong> Malleus Tormentosa, Señor de la Venganza, el Dios Colérico</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo sagrado</td><td>La cicatriz de relámpago, una roca o madera con una grieta carbonizada por un rayo: no se fabrica, se encuentra, y así escoge Taranis a los suyos; los ojos del clérigo chisporrotean</td></tr><tr><td>Armas consagradas</td><td>Martillo de guerra y espada bastarda</td></tr><tr><td>Armas anatema</td><td>Dagas y hondas (armas pequeñas)</td></tr><tr><td>Credos</td><td>Tormenta, Ira y Venganza</td></tr><tr><td>Templo principal</td><td>El Trono de las Tormentas</td></tr></tbody></table><h3>Preceptos</h3><ul><li>¡Exponte a la tormenta, cobarde!</li><li>¡No te contengas, libera tus emociones!</li><li>¡Jamás dejes una afrenta sin responder!</li></ul><h3>La iglesia</h3><p>Jerarquía cohesionada y leal. Por encima de todos, el <strong>cabeza de trueno</strong>, que se sienta en el Trono de las Tormentas; bajo él los <strong>thanes</strong> (uno por reino) y los <strong>djalmor</strong> (autoridades provinciales). Cada cinco años convoca el Consejo de la Ira y la Venganza. Los templos se alzan donde el clima o la geología son extremos: cumbres con tormentas, llanuras de tornados, cerca de volcanes.</p><h3>Para el Director</h3><p>Para sus fieles reprimir las emociones es una ofensa al dios. Fuente de historias de venganza heredada.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 1100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.nJapYyYn0d0OtbGK"
+  },
+  {
+   "_id": "fHTDNFDzUaOZneQq",
+   "name": "Tzar, el Dragón Bicéfalo",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p><strong>Tzar, el Dragón Bicéfalo</strong> (también «el Dios Disconforme», nombres surgidos fuera de su iglesia) es una deidad joven, nacida durante la historia de Valion, y su fe es discreta y nueva. Sus fieles no han mostrado inclinación por ningún eje moral: se les ve junto a canallas y junto a aspirantes a santos, por lo que muchos lo consideran Neutral.</p><p>Su doctrina mira en dos direcciones a la vez: <em>«todo lo pasado fue mejor, mira al ayer»</em> y <em>«el futuro trae promesas, reverencíalo»</em>, mientras <em>«el hoy es hostil, incomprensible, absurdo»</em>. Ingresar al sacerdocio no exige estudio: el aspirante se presenta y se le acepta, sin preguntas, pero debe renunciar a toda su vida anterior (familia, amistades, compromisos). Muchos llegan hartos del mundo y buscan retirarse a «una inmensa franja gris».</p><table><thead><tr><th>Dato</th><th></th></tr></thead><tbody><tr><td>Símbolo</td><td>El <em>draco ianus</em>: dos cabezas de dragón simétricas que miran en direcciones opuestas, de cualquier material</td></tr><tr><td>Armas consagradas</td><td>Bumerán y mayal de doble cabeza</td></tr><tr><td>Armas anatema</td><td>Las que solo van en una dirección: arcos, ballestas y arrojadizas salvo el bumerán</td></tr><tr><td>Credos</td><td>Aparecen en el suplemento original junto con su regla propia</td></tr><tr><td>Templo principal</td><td>El Analéptikon</td></tr></tbody></table><p>Todo templo de Tzar debe llevar a la vista, en el exterior, la efigie del dragón bicéfalo, sea cual sea el material o el estilo. La fe casi no se implica en los problemas del presente, por lo que le cuesta organizarse.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 1200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!7OOnQb0NQfdwEckd.fHTDNFDzUaOZneQq"
+  }
+ ],
+ "folder": null,
+ "sort": 200000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!7OOnQb0NQfdwEckd"
+}

@@ -211,6 +211,13 @@
       "system": "marca-del-este"
     },
     {
+      "name": "aventuras-suplemento-lore",
+      "label": "Suplemento: Lore de Valion",
+      "type": "JournalEntry",
+      "path": "packs/aventuras-suplemento-lore",
+      "system": "marca-del-este"
+    },
+    {
       "name": "aventuras-suplemento-maestria",
       "label": "Suplemento: Maestría en armas",
       "type": "Item",
@@ -330,6 +337,13 @@
       "system": "marca-del-este"
     },
     {
+      "name": "cronicas-suplemento-lore",
+      "label": "Suplemento: Lore de Valion",
+      "type": "JournalEntry",
+      "path": "packs/cronicas-suplemento-lore",
+      "system": "marca-del-este"
+    },
+    {
       "name": "cronicas-tablas",
       "label": "Tablas aleatorias",
       "type": "RollTable",
@@ -444,6 +458,7 @@
         "aventuras-suplemento-diarios",
         "aventuras-suplemento-equipo",
         "aventuras-suplemento-escenas",
+        "aventuras-suplemento-lore",
         "aventuras-suplemento-maestria",
         "aventuras-suplemento-objetos-magicos",
         "aventuras-suplemento-poderes",
@@ -468,6 +483,7 @@
         "cronicas-macros",
         "cronicas-objetos-magicos",
         "cronicas-rasgos",
+        "cronicas-suplemento-lore",
         "cronicas-tablas",
         "cronicas-transporte"
       ]

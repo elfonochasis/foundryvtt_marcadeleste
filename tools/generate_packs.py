@@ -506,7 +506,7 @@ for _g in ("aventuras", "cronicas"):
             _d["system"]["features"] = [{"name": re.sub(r"\s*\([^)]*\)\s*$", "", f["name"]), "description": f["system"]["description"], "level": f["system"]["level"]}
                                       for f in sorted(_by.get(_pre + _d["name"], []), key=lambda x: (x["system"]["level"], x["name"]))]
 
-LAB2={"suplemento-conjuros":"Suplemento: Conjuros","suplemento-poderes":"Suplemento: Poderes psiónicos","suplemento-rasgos":"Suplemento: Rasgos y habilidades","suplemento-maestria":"Suplemento: Maestría en armas","suplemento-clases":"Suplemento: Clases","suplemento-bestiario":"Suplemento: Bestiario","suplemento-armas":"Suplemento: Armas","suplemento-armaduras":"Suplemento: Armaduras","suplemento-equipo":"Suplemento: Equipo","suplemento-objetos-magicos":"Suplemento: Objetos mágicos","suplemento-tablas":"Suplemento: Tablas aleatorias","suplemento-escenas":"Suplemento: Escenas","suplemento-diarios":"Suplemento: Diarios","macros":"Macros","bestiario":"Bestiario","armas":"Armas","armaduras":"Armaduras","equipo":"Equipo","transporte":"Transporte y servicios","conjuros":"Conjuros","objetos-magicos":"Objetos mágicos","clases":"Clases","especies":"Especies","tablas":"Tablas aleatorias","rasgos":"Rasgos y habilidades"}
+LAB2={"suplemento-conjuros":"Suplemento: Conjuros","suplemento-poderes":"Suplemento: Poderes psiónicos","suplemento-rasgos":"Suplemento: Rasgos y habilidades","suplemento-maestria":"Suplemento: Maestría en armas","suplemento-clases":"Suplemento: Clases","suplemento-bestiario":"Suplemento: Bestiario","suplemento-armas":"Suplemento: Armas","suplemento-armaduras":"Suplemento: Armaduras","suplemento-equipo":"Suplemento: Equipo","suplemento-objetos-magicos":"Suplemento: Objetos mágicos","suplemento-tablas":"Suplemento: Tablas aleatorias","suplemento-escenas":"Suplemento: Escenas","suplemento-diarios":"Suplemento: Diarios","suplemento-lore":"Suplemento: Lore de Valion","macros":"Macros","bestiario":"Bestiario","armas":"Armas","armaduras":"Armaduras","equipo":"Equipo","transporte":"Transporte y servicios","conjuros":"Conjuros","objetos-magicos":"Objetos mágicos","clases":"Clases","especies":"Especies","tablas":"Tablas aleatorias","rasgos":"Rasgos y habilidades"}
 # ================= TABLAS ALEATORIAS (RollTable) =================
 import tables_data
 tables = {}
@@ -569,6 +569,8 @@ import supl_modulos
 supl_modulos.build(globals())
 import supl_cajaverde
 supl_cajaverde.build(globals())
+import supl_lore
+supl_lore.build(globals())
 macros = {}
 import macros_packs
 macros_packs.build(globals())

@@ -119,6 +119,13 @@
   "system": "marca-del-este"
  },
  {
+  "name": "aventuras-suplemento-lore",
+  "label": "Suplemento: Lore de Valion",
+  "type": "JournalEntry",
+  "path": "packs/aventuras-suplemento-lore",
+  "system": "marca-del-este"
+ },
+ {
   "name": "aventuras-suplemento-maestria",
   "label": "Suplemento: Maestría en armas",
   "type": "Item",
@@ -235,6 +242,13 @@
   "label": "Rasgos y habilidades",
   "type": "Item",
   "path": "packs/cronicas-rasgos",
+  "system": "marca-del-este"
+ },
+ {
+  "name": "cronicas-suplemento-lore",
+  "label": "Suplemento: Lore de Valion",
+  "type": "JournalEntry",
+  "path": "packs/cronicas-suplemento-lore",
   "system": "marca-del-este"
  },
  {

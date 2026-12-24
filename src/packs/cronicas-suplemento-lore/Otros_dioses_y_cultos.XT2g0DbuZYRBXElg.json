@@ -1,0 +1,236 @@
+{
+ "_id": "XT2g0DbuZYRBXElg",
+ "name": "Otros dioses y cultos",
+ "pages": [
+  {
+   "_id": "X99kacwHMIQTAxZ7",
+   "name": "El Hacedor",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p>El Hacedor es el padre de los Diez, y duerme. Pocos se atreven a decir que existe; para otros, es un dios indolente y holgazán, patrón de gandules y tunantes, que tienen un dicho: <em>«Que el Hacedor impida que trabaje un solo día de mi vida»</em>. Solo cuando despierte se juzgará si las criaturas merecen seguir existiendo.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XT2g0DbuZYRBXElg.X99kacwHMIQTAxZ7"
+  },
+  {
+   "_id": "3fVS8IbqgUdZAEPU",
+   "name": "Aneirin",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>La Dama Luna, esposa de Valion, nacida del sueño del Hacedor al pasar la luna. La teología discute si es la noche, complemento del día de Valion (y juntos representan el ciclo del tiempo), o una diosa independiente eclipsada por su esposo. Una secta sostiene que Aneirin y Valion son el mismo ser con dos rostros, herejía perseguida con dureza por la iglesia de Valion.</p><p>Su culto es doméstico: protectora del hogar y la familia, con pequeños altares en rincones de casa. Hoy surgen movimientos liderados por mujeres que reclaman para ella un lugar como Reina Divina junto a Valion; llevan tintes simbólicos en la piel y predican en plazas, y algunos sectores las miran con recelo.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XT2g0DbuZYRBXElg.3fVS8IbqgUdZAEPU"
+  },
+  {
+   "_id": "yTuftMNp1MNqV2ds",
+   "name": "Deceval",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Hija de Valion y Aneirin, fue secuestrada por Sa'Nna (en realidad Penumbra enmascarada) y encerrada en el semiplano <strong>Vermigor</strong> para corromperla y herir a sus padres. Pero heredó la fortaleza de Valion y la entereza de Aneirin y se convirtió en la diosa de la Luz y el Bien, necesaria en un lugar tan oscuro. El Director decide si en Valion se sospecha siquiera su existencia; de existir, su culto sería minoritario y hasta herético para los fundamentalistas valionari.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XT2g0DbuZYRBXElg.yTuftMNp1MNqV2ds"
+  },
+  {
+   "_id": "PXgzjMJdyI2kVWmp",
+   "name": "Dregol, la Tejedora",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Tras perder la guerra cósmica, Penumbra se exilió a la Suboscuridad y, por soledad y entretenimiento, dio vida a los elfos oscuros, los <em>Dul'Thar</em> o <em>duzar</em>. Estos la llamaron <strong>Dregol</strong>, «Tejedora», y la representan como una araña matriarcal de obsidiana. Rige la sociedad duzari a través de una estructura matriarcal con sacerdotisas en la cima y rituales impíos (orgías, alucinógenos y peores excesos). Más detalle en el suplemento <em>La ciudad de Xorandor</em>.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XT2g0DbuZYRBXElg.PXgzjMJdyI2kVWmp"
+  },
+  {
+   "_id": "HeR3vJ3IM1CvMwET",
+   "name": "Isephan, el Rey Conejo",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Deidad menor de los gnomos, que viven en madrigueras junto a topos, comadrejas y conejos. Para ellos todos los conejos del universo sirven a Isephan, un conejo gigantesco y ágil con poderes telepáticos que les transmite edictos. Los gnomos temen que un día ordene un ataque masivo de millones de conejos a los pueblos civilizados, por eso lo apaciguan: en primavera, durante la cría, está prohibido comer su carne hasta el verano. El <strong>Día del Rey Conejo</strong> se disfraza a los niños, se les dan zanahorias asadas con chocolate y se levanta una efigie del dios hecha con pelo de muda; se cree que es la época del año con más embarazos.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XT2g0DbuZYRBXElg.HeR3vJ3IM1CvMwET"
+  },
+  {
+   "_id": "Rwibq0pKw03svkJQ",
+   "name": "Aithra y los Muktaatma",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Los cinco Elementos Fundamentales siguen vivos, encerrados en distintos planos (Pyriah, Quala, Lapeesi y Aventio) o libres, como Aithra, la Muktaatma del Éter, que recorre la masa del mundo y es la sustancia misma de la magia. Los cultos a elementos primordiales y los exclérigos «descorazonados» pueden acabar en brazos de entes antiguos y olvidados.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XT2g0DbuZYRBXElg.Rwibq0pKw03svkJQ"
+  },
+  {
+   "_id": "mXO2O6cb86yHlb5d",
+   "name": "Dioses de más lejos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Valion no es el único sitio con dioses. En <strong>Marjalnegro</strong> (Zafiria, al oeste), tras la caída del Imperio Refulgente, cuyos dioses eran una familia corrupta de pasiones humanas, se mezclaron creencias: Thor entre los ostrobardos del Salvaje Norte, Thoth en el Sur Resplandeciente, Manann entre los piratas vasanios y Solus Invicto como último resto religioso del Imperio. Los ostrobardos tienen su propio panteón; el Gran Reino practica un culto casi monoteísta; elfos y enanos conservan sus dioses ancestrales con diferencias regionales. Para más detalle, los suplementos de Marjalnegro.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!XT2g0DbuZYRBXElg.mXO2O6cb86yHlb5d"
+  }
+ ],
+ "folder": null,
+ "sort": 400000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!XT2g0DbuZYRBXElg"
+}

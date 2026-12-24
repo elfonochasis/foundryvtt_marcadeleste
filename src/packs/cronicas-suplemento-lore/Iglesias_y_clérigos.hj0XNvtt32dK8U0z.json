@@ -1,0 +1,112 @@
+{
+ "_id": "hj0XNvtt32dK8U0z",
+ "name": "Iglesias y clérigos",
+ "pages": [
+  {
+   "_id": "f1ao5Eh89ZPhpTms",
+   "name": "La vida clerical",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de campaña basado en «Dioses y clérigos», suplemento de campaña de Aventuras en la Marca del Este (Juanmi Férez, 2025; edición de Pedro Gil y Eduardo Antúnez). Úsalo como inspiración: el Director decide qué es cierto en su mesa.</em></p><p>Un clérigo parte de una vocación hacia un dios concreto, innata, sobrevenida por un hecho relevante o una revelación silenciosa. Elige uno de los Diez como patrón; puede rezar a otros ocasionalmente, pero su alma pertenece a su dios. Cada deidad rige tres <strong>credos</strong> (aspectos de su mística) y el clérigo elige uno al ordenarse.</p><p>Cada iglesia impone <strong>preceptos</strong>; quebrantarlos o actuar contra el alineamiento del dios trae castigos. Un clérigo que se aparta del camino pierde sus poderes: puede hacer penitencia o buscar redención. Quien prefiere no hacerlo empieza otra clase en nivel 1 conservando sus PG hasta alcanzar el nivel que tenía, pero será evitado por su fe y otras de su alineamiento. Muchos expulsados se convierten en <strong>descorazonados</strong>: seres rotos que aún aman a su dios, se retiran a sitios apartados y se mortifican hasta morir; otros caen en cultos a entidades antiguas y olvidadas.</p><p>Todo clérigo porta el <strong>símbolo sagrado</strong> de su dios, fijado en el único cónclave de todas las fes mayores, el <em>Sínodo de la Absolutidad</em>. Cada fe tiene un templo principal; el suplemento no los sitúa, para que cada Director los ubique donde quiera.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!hj0XNvtt32dK8U0z.f1ao5Eh89ZPhpTms"
+  },
+  {
+   "_id": "Fbbsyt8LXQZe4qyi",
+   "name": "Jerarquías y templos principales",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dios</th><th>Cabeza de la fe</th><th>Templo principal</th><th>Carácter de la iglesia</th></tr></thead><tbody><tr><td>Legis</td><td>Magistrado superior</td><td>Suus Lex</td><td>Compleja y burocrática</td></tr><tr><td>Orión</td><td>El Nómada</td><td>Encrucijada (poste en siete caminos)</td><td>Nómada e informal</td></tr><tr><td>Valion</td><td>Supremo sol (elegido por los Diecinueve Luceros)</td><td>Catedral Resplandeciente</td><td>Muy jerarquizada</td></tr><tr><td>Leviatán</td><td>Ballena blanca</td><td>Galeón del Arrecife</td><td>Individualista</td></tr><tr><td>Nébula</td><td>Bana-bhuidseach</td><td>Torre de los Paradigmas</td><td>Hermética, cinco Conciliábulos</td></tr><tr><td>Rivulus</td><td>Martín pescador (concilio del Gran Afluente)</td><td>—</td><td>Informal</td></tr><tr><td>Velex</td><td>Thane de los mil ejércitos</td><td>Baluarte de la Última Colina</td><td>Militar</td></tr><tr><td>Orcus</td><td>Supremo necrosador</td><td>Basílica de los Huesos Despreciados</td><td>Parodia de la iglesia de Valion</td></tr><tr><td>Penumbra</td><td>Maese tiniebla</td><td>Oculto</td><td>Gremio de religiosos</td></tr><tr><td>Taranis</td><td>Cabeza de trueno (con thanes y djalmor)</td><td>Trono de las Tormentas</td><td>Vertical y leal</td></tr><tr><td>Tzar</td><td>—</td><td>Analéptikon</td><td>Casi sin estructura</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!hj0XNvtt32dK8U0z.Fbbsyt8LXQZe4qyi"
+  },
+  {
+   "_id": "LUbbUSyV3mWYAfrV",
+   "name": "Dioses y alineamiento",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p>Los dioses obedecen al eje de Ley y Caos igual que los mortales: los clérigos tienen el alineamiento de su dios.</p><table><thead><tr><th>Alineamiento</th><th>Dioses</th></tr></thead><tbody><tr><td>Ley</td><td>Legis, Orión, Valion</td></tr><tr><td>Neutralidad</td><td>Leviatán, Nébula, Rivulus, Velex (Tzar, según se interpreta)</td></tr><tr><td>Caos</td><td>Orcus, Penumbra, Taranis</td></tr></tbody></table><p>Cuando se rompe un precepto o el alineamiento, los castigos varían: lo habitual es penitencia o una búsqueda de redención; solo las faltas graves y flagrantes provocan la ira divina.</p>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!hj0XNvtt32dK8U0z.LUbbUSyV3mWYAfrV"
+  }
+ ],
+ "folder": null,
+ "sort": 300000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!hj0XNvtt32dK8U0z"
+}

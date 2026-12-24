@@ -1,0 +1,267 @@
+{
+ "_id": "sZH6afwz7eWzYj8R",
+ "name": "Cronología de Valion",
+ "pages": [
+  {
+   "_id": "pHsUKrXkL64j9n2R",
+   "name": "Tiempos inmemoriales",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<p><em>Resumen de la línea de tiempo «La Marca del Este: cronología» (logoff.github.io/lmde-timeline), que reúne fechas del Gazetteer y otros suplementos. Las fechas son <strong>C.V.</strong> (Calendario de Valion; los elfos oscuros usan el de la Venganza, <strong>a.V.</strong>). Donde las fuentes se contradicen, se indica.</em></p><table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>—</td><td>La esfera primigenia estalla con el «Hágase». Dominan los Primordiales.</td></tr><tr><td>—</td><td>El Hacedor separa el caos para formar la Ley y crea a los Muktaatma, que encierran a los Primordiales.</td></tr><tr><td>—</td><td>El Hacedor duerme tras crear a los Diez Divinos. Aithra da origen a la magia. (El prólogo de «Dioses y clérigos» ordena esto de otra forma.)</td></tr><tr><td>—</td><td>Valion trae la Llama, ilumina Penumbra y funda los Luceros en Esmeril; las fuentes no coinciden en el orden.</td></tr><tr><td>—</td><td>Guerra de Luz y Sombra, con dos desenlaces en «Dioses y clérigos»: tablas (p. 8) o victoria de la Llama (p. 44).</td></tr><tr><td>—</td><td>Armisticio de los dioses; Valion se casa con Aneirin y nacen el día, la noche y el tiempo; la masa del mundo se convierte en Valion.</td></tr><tr><td>—</td><td>El grito de los Muktaatma materializa los huevos de los primeros dragones.</td></tr><tr><td>—</td><td>Los dioses crean a los primeros pueblos (elfos, enanos, elfos oscuros, orcos, gnolls…). Penumbra crea razas en su Palacio de las Sombras y les enseña la maldad.</td></tr><tr><td>—</td><td>El continente primitivo se fragmenta en Valion, Cirinea, Zafiria y Ziyarid.</td></tr><tr><td>—</td><td>El Gran Cataclismo hunde el continente zafirio; otro cataclismo parte la jungla de Cirinea, alza las montañas Mukantagara y forma el archipiélago de Taranga.</td></tr><tr><td>—</td><td>Los Primordiales se liberan y los titanes los vuelven a encerrar; los titanes se retiran al norte (Marca de los Titanes) y nacen los gigantes.</td></tr><tr><td>—</td><td>Nace Tzar, el dragón bicéfalo, deidad joven.</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.pHsUKrXkL64j9n2R"
+  },
+  {
+   "_id": "7MobgsdR4S3RkhUl",
+   "name": "Antes del Calendario de Valion",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>−1384 a −1382</td><td>Los Arkenai llegan a Shar-drosa, Talice es asesinada y se establecen en Xorandor.</td></tr><tr><td>−1363</td><td>Estratificación social en casas nobles.</td></tr><tr><td>−1268</td><td>Incursión aboleth: se crean las Puertas, la Academia de Zhaun, las patrullas de túnel y la esclavitud.</td></tr><tr><td>−1057</td><td>Se construye Orb'Inthig, templo a Penumbra, y empieza el reinado matriarcal.</td></tr><tr><td>−970 / −969</td><td>Penumbra llama al Largo Viaje; Xorandor queda abandonada. Primer amanecer de Valion y Guerra de los Hermanos.</td></tr><tr><td>—</td><td>Guerra del Farallón de los Gigantes; los enanos se establecen en Losang-Ranpa; fundación de Moru; las fraguas convierten el lago en el Lamedal; Kang unifica a los pastores; primeros pobladores de Endo.</td></tr><tr><td>−70 (1 a.V.)</td><td>Fin del Largo Viaje, expulsión a la Suboscuridad y Pacto de la Sangre, origen del calendario de la Venganza.</td></tr><tr><td>−9 (62 a.V.)</td><td>Los elfos oscuros regresan a Xorandor, nace el Consejo de la Araña y despierta Xarzgusul.</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.7MobgsdR4S3RkhUl"
+  },
+  {
+   "_id": "KD2SbWKLY1XQyyUa",
+   "name": "1–100 C.V.",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>1</td><td>Valion funda Esmeril y comienza el calendario.</td></tr><tr><td>≈5</td><td>Gurudas funda Sundar.</td></tr><tr><td>53 (123 a.V.)</td><td>La casa Gress aniquila a la Maru en Xorandor.</td></tr><tr><td>—</td><td>Guerra de las Castas, fundación de Ming, Nefertem faraón de Neferu, Guerras Trasgo (destrucción de Calvera), alianza entre humanos y elfos, batalla de trasgos y elfos, ataque a Myrthis, primer rey mono de Barambali y Usumgali-gali.</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.KD2SbWKLY1XQyyUa"
+  },
+  {
+   "_id": "8ftY6krKZrzp1lui",
+   "name": "100–200 C.V.",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>105 (175 a.V.)</td><td>Termina la Pirámide Negra y empiezan las razias a la superficie.</td></tr><tr><td>122</td><td>Terremoto en Xorandor y hallazgo de galerías con metales preciosos.</td></tr><tr><td>144–146</td><td>Guerra del Guante de Hierro (guerra civil en Xorandor), ataque de Sund, «diezmo de la vergüenza» y comienzo del Siglo del Edicto.</td></tr><tr><td>—</td><td>Fundación de Utmose, rebelión de Khaboras (Día de la Ruina), cisma de los hombres cobra y Reino Cobra, fundación de Marvalar, expulsión de los gnolls de Montrasgo y nacimiento de Seif-Al-Din.</td></tr><tr><td>≈200</td><td>Fundación de Salmanasar.</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.8ftY6krKZrzp1lui"
+  },
+  {
+   "_id": "y5gAkFG1EXsOraii",
+   "name": "200–300 C.V.",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>210–222</td><td>Fundación, arrasamiento y refundación de Robleda; Alianza del Roble.</td></tr><tr><td>211</td><td>Seif-Al-Din es califa de Visirtán y funda Urusal-Din.</td></tr><tr><td>231</td><td>Primer Consejo del País de Nirmala y fundación de Rangaraján.</td></tr><tr><td>267 (337 a.V.)</td><td>Entran devoradores de intelecto en Xorandor y se purga la Hermandad Psiónica.</td></tr><tr><td>—</td><td>Batalla de Pasoraudo y nacimiento de Reino Bosque; la espada Fatana y el reinado de Iras; Ungoloz y coronación de Uriens; batalla de Kusandra.</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.y5gAkFG1EXsOraii"
+  },
+  {
+   "_id": "aT3jqQLzVj1LDWyW",
+   "name": "300–400 C.V.",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>308 (378 a.V.)</td><td>Año del Rencor en Xorandor.</td></tr><tr><td>312</td><td>Fundación de Ôsman.</td></tr><tr><td>342 (412 a.V.)</td><td>Sequía del río Feyr y guerra por los manantiales.</td></tr><tr><td>391</td><td>Ataque de elfos oscuros a Marvalar.</td></tr><tr><td>393</td><td>Salmanasar se constituye en república.</td></tr><tr><td>—</td><td>Piratas en el mar del Dragón, fundación de Augelmir, Alameda, Carda y Nidaros, descubrimiento del Valle Sagrado, ataque de Ungoloz a Robleda, Ûr-Gumla y Pacto de Hierro entre los Ermegar y los Vangelos (anterior a 527).</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.aT3jqQLzVj1LDWyW"
+  },
+  {
+   "_id": "NswixE6wSIW5RauM",
+   "name": "400–527 C.V.",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>401 (420)</td><td>Batalla del Río Sombrío; el Gazetteer da 401 en la p. 72 y 420 en la p. 68.</td></tr><tr><td>413 (483 a.V.)</td><td>Tres gusanos púrpura atacan Xorandor.</td></tr><tr><td>—</td><td>Guerra de Dormunder y fundación de la nación de Dormunder.</td></tr><tr><td>506–508</td><td>Dos kobolds bajo una capa ejercen de maese tiniebla.</td></tr><tr><td>527</td><td>Batalla del Sagrario o de los Tres Ejércitos; se cierra la Puerta Negra.</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.NswixE6wSIW5RauM"
+  },
+  {
+   "_id": "l2U7rcips5L9hUH8",
+   "name": "Era de la Exploración",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Año</th><th>Suceso</th></tr></thead><tbody><tr><td>—</td><td>Prosperidad de Reino Bosque, Esmeril y Visirtán; comienza la Era de la Exploración.</td></tr><tr><td>≈547</td><td>Coronación de Aura Tiberias Vigdis I.</td></tr><tr><td>—</td><td>Reginbrad es duque de Robleda; Varos Ermegar recibe su título; Aura Valeris Vigdis II sube al trono.</td></tr></tbody></table>"
+   },
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "marca-del-este",
+    "systemVersion": "0.15.0",
+    "coreVersion": "13"
+   },
+   "_key": "!journal.pages!sZH6afwz7eWzYj8R.l2U7rcips5L9hUH8"
+  }
+ ],
+ "folder": null,
+ "sort": 600000,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "categories": [],
+ "_stats": {
+  "systemId": "marca-del-este",
+  "systemVersion": "0.15.0",
+  "coreVersion": "13"
+ },
+ "_key": "!journal!sZH6afwz7eWzYj8R"
+}
