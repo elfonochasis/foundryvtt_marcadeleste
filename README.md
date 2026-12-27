@@ -315,4 +315,5 @@ Dentro de Foundry, en **Configurar ajustes → La Marca del Este → Soporte y o
 ## Créditos
 - Suplementos oficiales de Aventuras en la Marca del Este: Tomo de magia, Manual de psiónica, Bestiario, La ciudad de Xorandor, Vestir el megadungeon y Compendio de reglas.
 - Basado en **Aventuras en la Marca del Este** (Caja Roja) y **Crónicas de la Marca**. Proyecto de aficionados, sin ánimo de lucro; no incluye los manuales.
+- Texturas de papel, cuero y chapa de [ambientCG](https://ambientcg.com) (CC0) y tipografías Cinzel, Cormorant SC y Rajdhani (SIL OFL), autoalojadas; detalle en `assets/CREDITS.md`.
 - Iconos de [game-icons.net](https://game-icons.net) (licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); autores en `icons/gi/CREDITS.md`).

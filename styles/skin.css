@@ -1,0 +1,60 @@
+/* Piel: texturas reales (ambientCG, CC0), tipografías de título autoalojadas (Fontsource, SIL OFL 1.1) y chat con papel.
+   Créditos en assets/CREDITS.md. Va después de themes.css: solo cambia superficies y tipografía de títulos. */
+@font-face { font-family:"Cinzel"; font-weight:600; font-style:normal; font-display:swap; src:url("../assets/fonts/cinzel-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family:"Cormorant SC"; font-weight:700; font-style:normal; font-display:swap; src:url("../assets/fonts/cormorant-sc-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family:"Rajdhani"; font-weight:700; font-style:normal; font-display:swap; src:url("../assets/fonts/rajdhani-latin-700-normal.woff2") format("woff2"); }
+
+body { --m-font-title:"Cinzel","Modesto Condensed","Palatino Linotype",Georgia,serif;
+  --tex-papel:url("../assets/tex/papel.webp"); --tex-cuero:url("../assets/tex/cuero.webp"); --tex-cuero-negro:url("../assets/tex/cuero-negro.webp"); --tex-metal:url("../assets/tex/metal.webp"); }
+body.marca-cronicas { --m-font-title:"Cormorant SC","Palatino Linotype",Georgia,serif; }
+body.marca-estelar { --m-font-title:"Rajdhani","Signika","Segoe UI",system-ui,sans-serif; }
+/* Cinzel y Rajdhani son más anchas que Modesto: se ajusta el tamaño de los títulos */
+.marca input.name { font-size:1.9rem; letter-spacing:.01em; }
+body.marca-cronicas .marca input.name { font-size:2.3rem; letter-spacing:.02em; }
+body.marca-estelar .marca input.name { font-size:2.2rem; letter-spacing:.1em; }
+.marca .ribbon > span { font-size:1.1rem; letter-spacing:.1em; }
+body.marca-cronicas .marca .ribbon > span { font-size:1.35rem; letter-spacing:.08em; }
+body.marca-estelar .marca .ribbon > span { font-size:1.3rem; }
+.marca nav.tabs a { font-size:.82rem; letter-spacing:.04em; }
+body.marca-cronicas .marca nav.tabs a { font-size:1rem; letter-spacing:.05em; }
+body.marca-estelar .marca nav.tabs a { font-size:1rem; }
+.marca .ab-score input, .marca .cb b, .marca .shield b, .marca .total, .marca .coin input { font-variant-numeric:lining-nums tabular-nums; }
+
+/* Papel real bajo el brillo: multiplica el grano sobre el color de cada ambientación */
+.marca.sheet .window-content, .marca.toolkit .window-content {
+  background-image:radial-gradient(ellipse at 50% 0%, rgba(255,250,235,.45), transparent 60%), radial-gradient(ellipse at 50% 100%, rgba(120,80,30,.16), transparent 55%), var(--tex-papel);
+  background-size:auto, auto, 384px; background-blend-mode:normal, normal, multiply; }
+body.marca-cronicas .marca.sheet .window-content, body.marca-cronicas .marca.toolkit .window-content {
+  background-image:radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.4), transparent 60%), radial-gradient(ellipse at 50% 100%, rgba(40,70,75,.14), transparent 55%), var(--tex-papel); }
+/* Cabeceras de ventana: cuero repujado (Aventuras), cuero negro (Crónicas), chapa (Estelar) */
+.marca.sheet .window-header, .marca.toolkit .window-header { background:linear-gradient(rgba(30,18,10,.5),rgba(18,10,6,.68)), var(--tex-cuero); background-size:auto, 160px; }
+body.marca-cronicas .marca.sheet .window-header, body.marca-cronicas .marca.toolkit .window-header { background:linear-gradient(rgba(20,40,44,.45),rgba(10,24,28,.6)), var(--tex-cuero-negro); background-size:auto, 160px; background-color:#16262a; }
+body.marca-estelar .marca.sheet .window-header, body.marca-estelar .marca.toolkit .window-header { background:linear-gradient(90deg,rgba(4,7,10,.9),rgba(16,34,51,.72) 60%,rgba(4,7,10,.9)), var(--tex-metal); background-size:auto, 256px; background-color:#04070a; }
+body.marca-estelar .marca.sheet .window-header .window-title { font-size:1.3rem; }
+
+/* Chat: papel y cabecera de la ambientación; el resultado colorea el borde entero, no una franja */
+.marca-card { background-color:var(--c-paper); background-image:var(--tex-papel); background-size:320px; background-blend-mode:multiply; border:1px solid var(--c-line); border-radius:3px; box-shadow:0 1px 3px rgba(0,0,0,.25); }
+.marca-card.th-estelar { background-image:none; border-color:#4fd8ff55; box-shadow:0 0 8px rgba(79,216,255,.18); }
+.marca-card header { background:linear-gradient(rgba(30,18,10,.55),rgba(18,10,6,.7)), var(--tex-cuero); background-size:auto,160px; border-bottom:1px solid var(--c-line); color:#f3e6c4; }
+.marca-card.th-cronicas header { background:linear-gradient(rgba(20,40,44,.45),rgba(10,24,28,.6)), var(--tex-cuero-negro); background-size:auto,160px; background-color:#16262a; }
+.marca-card.th-estelar header { background:linear-gradient(90deg,rgba(4,7,10,.9),rgba(16,34,51,.7)), var(--tex-metal); background-size:auto,256px; background-color:#04070a; border-bottom:1px solid var(--c-accent); }
+.marca-card header h4, .marca-card header small { color:#f3e6c4; }
+.marca-card.th-estelar header h4 { color:var(--c-accent); } .marca-card.th-estelar header small { color:#7fcfe8; }
+.marca-card h4 { font-family:var(--c-title); font-weight:600; font-size:1.05rem; letter-spacing:.06em; }
+.marca-card.success { border-color:#4f7a48; } .marca-card.fail { border-color:#a33a30; } .marca-card.crit { border-color:#b58a2a; box-shadow:0 0 0 1px #b58a2a66; } .marca-card.fumble { border-color:#5a2a4a; }
+.marca-card .kind { color:#f3e6c4aa; }
+body { --c-title-aventuras:"Cinzel",Georgia,serif; }
+.marca-card { --c-title:"Cinzel","Modesto Condensed",Georgia,serif; }
+.marca-card.th-cronicas { --c-title:"Cormorant SC",Georgia,serif; }
+.marca-card.th-estelar { --c-title:"Rajdhani","Signika",system-ui,sans-serif; }
+.marca-card .total { font-variant-numeric:lining-nums tabular-nums; }
+
+/* Cifras: los títulos usan caras con numerales de estilo antiguo (Cinzel, Cormorant); los números se leen mejor con la cara de texto */
+body { --m-font-num:"Amiri","Palatino Linotype",Georgia,serif; } body.marca-cronicas { --m-font-num:"Amiri","Palatino Linotype",Georgia,serif; } body.marca-estelar { --m-font-num:"Rajdhani","Signika",system-ui,sans-serif; }
+.marca .ab-score input, .marca .ab-mod, .marca .shield b, .marca .badge b, .marca .badge i, .marca .cb b, .marca .cb input, .marca .coin input, .marca .qty b, .marca .level-orb input,
+.marca ul.saves li input, .marca ul.extras b, .marca table.prog td, .marca .tag.dmg, .marca .ribbon > em, .marca .tk-stats b { font-family:var(--m-font-num); font-weight:700; }
+.marca-card .total, .marca-card .die, .marca-card .mod { font-family:"Amiri","Palatino Linotype",Georgia,serif; font-weight:700; }
+.marca-card.th-estelar .total, .marca-card.th-estelar .die, .marca-card.th-estelar .mod { font-family:"Rajdhani","Signika",system-ui,sans-serif; }
+.marca-card .rows li b { font-family:"Amiri","Palatino Linotype",Georgia,serif; font-weight:700; letter-spacing:0; }
+.marca-card.th-estelar .rows li b { font-family:"Rajdhani","Signika",system-ui,sans-serif; }
+.marca-card header small { font-size:.78rem; letter-spacing:.06em; }
