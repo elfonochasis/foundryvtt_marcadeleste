@@ -18,6 +18,6 @@
       {{/each}}
     </ul>
   </div>
-  {{else}}<p class="hint">{{localize "MARCA.NoSpells"}}</p>{{/each}}
-  <p class="hint">{{localize "MARCA.DropHint"}}</p>
+  {{else}}<a class="info" tabindex="0" data-tooltip="{{localize \'MARCA.NoSpells\'}}" aria-label="{{localize \'MARCA.NoSpells\'}}"><i class="fa-solid fa-circle-info"></i></a>{{/each}}
+  <a class="info" tabindex="0" data-tooltip="{{localize \'MARCA.DropHint\'}}" aria-label="{{localize \'MARCA.DropHint\'}}"><i class="fa-solid fa-circle-info"></i></a>
 </section>

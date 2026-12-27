@@ -41,7 +41,7 @@
   {{#each others}}<a class="stance on cond" data-action="toggleStatus" data-status="{{id}}" title="{{localize 'MARCA.RemoveStatus'}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
 </div>
 <h3 class="ribbon"><span>{{localize "MARCA.Npc.Attacks"}}</span></h3>
-<p class="hint">{{localize "MARCA.ShiftHint"}}</p>
+<a class="info" tabindex="0" data-tooltip="{{localize \'MARCA.ShiftHint\'}}" aria-label="{{localize \'MARCA.ShiftHint\'}}"><i class="fa-solid fa-circle-info"></i></a>
 <ul class="items">
   {{#each attacks}}
   <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">

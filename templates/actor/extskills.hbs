@@ -16,5 +16,5 @@
     {{/each}}
   </ul>
   {{else}}<p class="hint">{{localize "MARCA.Skills.Empty"}}</p>{{/if}}
-  <p class="hint">{{#if system.ext.points}}{{localize "MARCA.Skills.HintOSR"}}{{else}}{{localize "MARCA.Skills.HintD20"}}{{/if}}</p>
+  <a class="info" tabindex="0" data-tooltip="{{#if system.ext.points}}{{localize 'MARCA.Skills.HintOSR'}}{{else}}{{localize 'MARCA.Skills.HintD20'}}{{/if}}"><i class="fa-solid fa-circle-info"></i></a>
 </section>
