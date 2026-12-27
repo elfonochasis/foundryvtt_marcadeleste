@@ -95,3 +95,10 @@ body.marca-estelar .marca .ability { border-radius:0; }
 .marca a.info { float:right; margin:0 0 0 6px; width:20px; height:20px; display:inline-flex; align-items:center; justify-content:center; color:var(--m-ink-soft); cursor:help; border-radius:50%; }
 .marca a.info:hover, .marca a.info:focus-visible { color:var(--m-accent); }
 body.marca-cronicas .marca .ab-delta { right:auto; left:8px; top:50px; }
+
+/* Medallón: la cifra se centra aunque el tema del navegador o de Foundry añada relleno o flechas al campo numérico */
+.marca .ab-score input { width:100%; height:100%; padding:0; margin:0; box-sizing:border-box; text-align:center; line-height:1; -moz-appearance:textfield; appearance:textfield; }
+.marca .ab-score input::-webkit-inner-spin-button, .marca .ab-score input::-webkit-outer-spin-button { -webkit-appearance:none; margin:0; }
+body.marca-cronicas .marca .ab-score input, body.marca-estelar .marca .ab-score input { width:64px; height:46px; }
+.marca .ab-name { font-size:.8rem; letter-spacing:.02em; white-space:nowrap; max-width:100%; }
+body.marca-cronicas .marca .ab-name, body.marca-estelar .marca .ab-name { font-size:.86rem; }

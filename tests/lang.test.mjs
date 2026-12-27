@@ -18,3 +18,14 @@ test("todas las claves MARCA.* usadas existen en es.json", () => {
   const dyn = [...missing].filter(k => !/\$\{|Abilities\.|Saves\.|Variants|SaveHint|Slot\./.test(k));
   assert.deepEqual(dyn, []);
 });
+
+test("etiquetas dinámicas: cada salvación y característica de la configuración tiene texto (la hoja no muestra claves internas)", () => {
+  const lang = JSON.parse(fs.readFileSync(path.join(ROOT, "lang/es.json"), "utf8"));
+  const cfg = fs.readFileSync(path.join(ROOT, "module/config.mjs"), "utf8");
+  const lists = [...cfg.matchAll(/(saves|abilities): (\[[^\]]+\])/g)].map(m => [m[1], JSON.parse(m[2].replace(/'/g, '"'))]);
+  assert.ok(lists.length >= 3);
+  for (const [kind, keys] of lists) for (const k of keys) {
+    const base = kind === "saves" ? "Saves" : "Abilities";
+    for (const p of kind === "saves" ? [base] : [base, "AbilitiesShort", "SaveHint"]) assert.ok(`MARCA.${p}.${k}` in lang, `MARCA.${p}.${k}`);
+  }
+});
