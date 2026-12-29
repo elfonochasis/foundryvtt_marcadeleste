@@ -260,3 +260,43 @@ body.marca-estelar .marca-card.crit { box-shadow:0 0 0 1px #ffb000, 0 0 18px rgb
 .marca-cronicas .marca.sheet nav.tabs a { -webkit-text-fill-color:#cfe0dc !important; opacity:1; }
 .marca-cronicas .marca.sheet nav.tabs a.active { -webkit-text-fill-color:#241a03 !important; }
 .marca-cronicas .marca.sheet nav.tabs a.active { background:#b08d3c !important; border-bottom-color:transparent !important; }
+
+/* ===== Rediseño 5: todas las pestañas con el mismo lenguaje que la de atributos ===== */
+/* Estelar: pestañas legibles */
+.marca-estelar .marca.sheet nav.tabs { background:#05090e; padding:4px 6px 0; border-bottom:2px solid #ffb000; }
+.marca-estelar .marca.sheet nav.tabs a { color:#9fe3f7 !important; -webkit-text-fill-color:#9fe3f7 !important; background:rgba(79,216,255,.08); border-color:#4fd8ff55; opacity:1; }
+.marca-estelar .marca.sheet nav.tabs a.active { background:#ffb000 !important; color:#10131a !important; -webkit-text-fill-color:#10131a !important; border-color:#ffb000; }
+/* Botones dentro de cintas */
+.marca-estelar .marca h3.ribbon .btn, .marca-estelar .marca h4.ribbon .btn { background:#10131a; color:#ffb000; border:1px solid #10131a; -webkit-text-fill-color:#ffb000; }
+.marca-aventuras .marca h3.ribbon .btn, .marca-aventuras .marca h4.ribbon .btn { background:#f6e7bb; color:#7d1f17; border-color:#b8892b; -webkit-text-fill-color:#7d1f17; text-shadow:none; }
+.marca-cronicas .marca h3.ribbon .btn, .marca-cronicas .marca h4.ribbon .btn { background:#12383e; color:#f3e6c4; -webkit-text-fill-color:#f3e6c4; }
+.marca h3.ribbon > em { display:flex; align-items:center; gap:10px; }
+
+/* Cuadros de combate: mismo vocabulario que las características */
+.marca-aventuras .marca .cb { background:linear-gradient(rgba(40,14,10,.7),rgba(25,8,6,.9)), var(--tex-cuero); background-size:auto,180px; border:none; border-radius:4px; box-shadow:inset 0 0 0 2px #b8892b, inset 0 0 0 4px rgba(0,0,0,.5), 0 3px 6px rgba(0,0,0,.3); }
+.marca-aventuras .marca .cb small { color:#d9b45a; } .marca-aventuras .marca .cb b, .marca-aventuras .marca .cb input { color:#fff2cf; -webkit-text-fill-color:#fff2cf; font-size:1.8rem; }
+.marca-cronicas .marca .cb { background:#fff; border:2px solid #b08d3c; border-top:none; padding-top:0; overflow:hidden; clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%); }
+.marca-cronicas .marca .cb small { display:block; background:var(--m-accent); color:var(--m-parch); padding:3px 6px; margin:0 0 4px; letter-spacing:.08em; }
+.marca-cronicas .marca .cb b { font-size:2rem; color:var(--m-accent); }
+.marca-estelar .marca .cb b { font-size:2rem; text-shadow:0 0 10px rgba(255,176,0,.5); }
+
+/* Filas de lista: tarjetas con relieve y retrato enmarcado */
+.marca ul.items li { padding:6px 8px; margin:0 0 6px; border-radius:3px; border-bottom:none; background:color-mix(in srgb,var(--m-card) 70%,transparent); box-shadow:0 1px 0 rgba(255,255,255,.4) inset, 0 1px 3px rgba(0,0,0,.18); }
+.marca ul.items li > img { border:2px solid var(--m-gold); border-radius:3px; box-shadow:0 1px 3px rgba(0,0,0,.4); background:#1b1b1b; }
+.marca-aventuras .marca ul.items li { border-left:4px solid #8f1f17; }
+.marca-cronicas .marca ul.items li { border-left:4px solid #1d5a63; clip-path:none; border-radius:0 8px 0 0; }
+.marca-estelar .marca ul.items li { background:rgba(8,16,24,.7); border:1px solid #4fd8ff33; border-left:3px solid #ffb000; border-radius:0; box-shadow:none; }
+.marca-estelar .marca ul.items li > img { border-color:#4fd8ff; border-radius:0; }
+.marca-estelar .marca ul.items li.empty-row, .marca ul.items li.empty-row { box-shadow:none; background:transparent; border:1px dashed var(--m-line); }
+
+/* Tarjetas de clase/especie y biografía */
+.marca .card > header { margin:-8px -8px 8px; padding:8px 10px; background:linear-gradient(rgba(40,14,10,.7),rgba(25,8,6,.9)), var(--tex-cuero); background-size:auto,180px; color:#f6e7bb; box-shadow:inset 0 -2px 0 #b8892b; }
+.marca .card > header h3, .marca .card > header a { color:#f6e7bb; -webkit-text-fill-color:#f6e7bb; }
+.marca-cronicas .marca .card > header { background:#12383e; box-shadow:inset 0 -2px 0 #b08d3c; }
+.marca-estelar .marca .card > header { background:#05090e; box-shadow:inset 0 -2px 0 #ffb000; } .marca-estelar .marca .card > header h3, .marca-estelar .marca .card > header a { color:#ffb000; -webkit-text-fill-color:#ffb000; }
+.marca fieldset.physical { border:2px solid var(--m-gold); border-radius:3px; background:color-mix(in srgb,var(--m-card) 60%,transparent); }
+.marca fieldset.physical legend { padding:1px 14px; background:#7d1f17; color:#fbeed0; letter-spacing:.1em; text-transform:uppercase; }
+.marca-cronicas .marca fieldset.physical legend { background:#b08d3c; color:#241a03; } .marca-estelar .marca fieldset.physical legend { background:#ffb000; color:#10131a; }
+.marca-aventuras .marca.sheet nav.tabs a.active { background:#f1e6c8 !important; border-bottom-color:transparent !important; }
+.marca .card > header small { color:#d9b45a; -webkit-text-fill-color:#d9b45a; }
+.marca .card > header .tag { background:rgba(0,0,0,.35); color:#f6e7bb; border-color:#d9b45a99; -webkit-text-fill-color:#f6e7bb; }
