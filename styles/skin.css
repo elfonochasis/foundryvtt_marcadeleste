@@ -150,3 +150,63 @@ body[class*="marca-"] .application.dialog button { font-family:var(--m-font-titl
 body[class*="marca-"] .application.dialog button.default, body[class*="marca-"] .application.dialog button[data-action="ok"], body[class*="marca-"] .application.dialog button[data-action="yes"] { background:var(--m-accent); color:var(--m-parch); }
 body[class*="marca-"] .application.dialog button:hover { background:var(--m-ink); color:var(--m-parch); border-color:var(--m-ink); }
 body[class*="marca-"] .application.dialog button:focus-visible { outline:2px solid var(--m-accent); outline-offset:2px; }
+
+/* ===== Rediseño 3: mucho más contraste y presencia =====
+   Cabecera de héroe oscura, cintas de sección con relieve, sello de nivel y marco propio de cada ambientación. */
+.marca .sheet-header { position:relative; margin:-4px -6px 8px; padding:14px 14px 12px; border:none; color:#f3e6c4;
+  background:linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.5)), linear-gradient(rgba(34,20,10,.62),rgba(18,10,6,.82)), var(--tex-cuero); background-size:auto,auto,170px; box-shadow:inset 0 -3px 0 #b8892b, inset 0 -5px 0 rgba(0,0,0,.45), 0 4px 10px rgba(0,0,0,.28); }
+body.marca-cronicas .marca .sheet-header { background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.45)), linear-gradient(rgba(14,40,46,.7),rgba(8,24,28,.88)), var(--tex-cuero-negro); background-size:auto,auto,170px; background-color:#12282c; box-shadow:inset 0 -3px 0 #c9a24a, inset 0 -4px 0 #3f3210, 0 4px 10px rgba(0,0,0,.28); color:#e9f0ea; }
+body.marca-estelar .marca .sheet-header { background:linear-gradient(90deg,rgba(4,7,10,.96),rgba(14,32,48,.8) 55%,rgba(4,7,10,.96)), var(--tex-metal); background-size:auto,256px; background-color:#04070a; box-shadow:inset 0 -2px 0 #ffb000, 0 0 0 1px #4fd8ff55, 0 4px 14px rgba(0,0,0,.5); color:#dfe9ef; }
+.marca .sheet-header input.name { font-size:2.2rem; color:#f6e7bb; -webkit-text-fill-color:#f6e7bb; text-shadow:0 2px 0 rgba(0,0,0,.6); border-bottom:1px solid rgba(240,214,140,.45); background:transparent; }
+body.marca-cronicas .marca .sheet-header input.name { font-size:2.7rem; color:#f1f6ee; -webkit-text-fill-color:#f1f6ee; border-bottom-color:#c9a24a99; }
+body.marca-estelar .marca .sheet-header input.name { font-size:2.4rem; color:#fff; -webkit-text-fill-color:#fff; text-shadow:0 0 10px rgba(79,216,255,.55); border-bottom-color:#4fd8ff88; }
+.marca .sheet-header .slot { background:rgba(0,0,0,.32); border-color:rgba(240,214,140,.4); color:#f3e6c4; }
+.marca .sheet-header .slot-label { color:#d9b45a; } .marca .sheet-header .slot-name, .marca .sheet-header .slot-pick { color:#f6e7bb; }
+body.marca-cronicas .marca .sheet-header .slot { border-color:#c9a24a88; } body.marca-cronicas .marca .sheet-header .slot-label { color:#c9a24a; }
+body.marca-estelar .marca .sheet-header .slot { background:rgba(79,216,255,.06); border-color:#4fd8ff66; } body.marca-estelar .marca .sheet-header .slot-label { color:#ffb000; }
+.marca .sheet-header .slot.empty { border-style:dashed; }
+.marca .sheet-header .portrait { border:3px double #d9b45a; box-shadow:0 3px 8px rgba(0,0,0,.6), 0 0 0 4px rgba(0,0,0,.4); background:#1b1b1b; }
+body.marca-cronicas .marca .sheet-header .portrait { border-color:#c9a24a; } body.marca-estelar .marca .sheet-header .portrait { border:1px solid #4fd8ff; box-shadow:0 0 12px rgba(79,216,255,.35); }
+/* Sello de lacre con el nivel */
+.marca .sheet-header .level-orb { width:60px; height:60px; border:none; border-radius:46% 54% 50% 50% / 52% 46% 54% 48%; background:radial-gradient(circle at 35% 30%, #d85a45, #8f1f17 62%, #5e120d); box-shadow:inset 0 0 0 3px rgba(255,200,170,.25), inset 0 -3px 5px rgba(0,0,0,.5), 0 3px 6px rgba(0,0,0,.55); }
+.marca .sheet-header .level-orb small { color:#ffd9c9; top:5px; font-size:.7rem; }
+.marca .sheet-header .level-orb input { color:#fff2e2 !important; -webkit-text-fill-color:#fff2e2; bottom:3px; left:11px; width:38px; text-shadow:0 1px 1px rgba(0,0,0,.5); background:transparent; }
+body.marca-cronicas .marca .sheet-header .level-orb { border-radius:0; clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%); background:linear-gradient(145deg,#e2c46a,#9a7522); box-shadow:none; width:64px; height:64px; }
+body.marca-cronicas .marca .sheet-header .level-orb small { color:#3a2c08; } body.marca-cronicas .marca .sheet-header .level-orb input { color:#2a1f04 !important; -webkit-text-fill-color:#2a1f04; text-shadow:none; }
+body.marca-estelar .marca .sheet-header .level-orb { border-radius:0; clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px); background:#0b1824; box-shadow:inset 0 0 0 1px #4fd8ff; }
+body.marca-estelar .marca .sheet-header .level-orb small { color:#4fd8ff; } body.marca-estelar .marca .sheet-header .level-orb input { color:#ffb000 !important; -webkit-text-fill-color:#ffb000; }
+
+/* Cintas de sección con relieve */
+.marca h3.ribbon, .marca h4.ribbon { width:max-content; min-width:min(70%,100%); max-width:100%; padding:3px 34px 3px 16px; margin:18px 0 10px -6px; border:none;
+  background:linear-gradient(180deg,#a8392d,#7d1f17 55%,#5e150f); box-shadow:0 2px 0 #b8892b, 0 4px 6px rgba(0,0,0,.3); clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%); position:relative; }
+.marca h3.ribbon::after, .marca h4.ribbon::after { content:none; }
+.marca h3.ribbon > span, .marca h4.ribbon > span { color:#fbeed0 !important; -webkit-text-fill-color:#fbeed0; text-shadow:0 1px 1px rgba(0,0,0,.6); font-size:1.05rem; }
+.marca h3.ribbon > em, .marca h4.ribbon > em { color:#f1d9a6; -webkit-text-fill-color:#f1d9a6; } .marca h3.ribbon > em b { color:#fff2cf; }
+body.marca-cronicas .marca h3.ribbon, body.marca-cronicas .marca h4.ribbon { background:linear-gradient(180deg,#e2c46a,#b08d3c 55%,#8a6a22); box-shadow:0 2px 0 #3a2c08, 0 4px 6px rgba(0,0,0,.25); clip-path:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%); padding:3px 30px; margin-left:0; }
+body.marca-cronicas .marca h3.ribbon > span, body.marca-cronicas .marca h4.ribbon > span { color:#2a1f04 !important; -webkit-text-fill-color:#2a1f04; text-shadow:0 1px 0 rgba(255,240,190,.5); }
+body.marca-cronicas .marca h3.ribbon > em, body.marca-cronicas .marca h4.ribbon > em { color:#3a2c08; -webkit-text-fill-color:#3a2c08; }
+body.marca-estelar .marca h3.ribbon, body.marca-estelar .marca h4.ribbon { background:#ffb000; box-shadow:none; border-left:none; clip-path:polygon(0 0,calc(100% - 12px) 0,100% 100%,0 100%); padding:2px 30px 2px 12px; margin-left:0; min-width:40%; }
+body.marca-estelar .marca h3.ribbon > span, body.marca-estelar .marca h4.ribbon > span { color:#10131a !important; -webkit-text-fill-color:#10131a; text-shadow:none; font-size:1rem; }
+body.marca-estelar .marca h3.ribbon > em, body.marca-estelar .marca h4.ribbon > em { color:#10131a; -webkit-text-fill-color:#10131a; }
+
+/* Marcos: costura de cuero, filete de latón y esquinas biseladas */
+.marca.sheet .window-content { outline:1px dashed rgba(138,106,34,.75); outline-offset:-7px; }
+body.marca-cronicas .marca.sheet { border:3px solid #b08d3c; box-shadow:0 0 0 1px #3a2c08, inset 0 0 0 1px #3a2c08, 0 8px 24px rgba(0,0,0,.55); }
+body.marca-cronicas .marca.sheet .window-content { outline:1px solid rgba(176,141,60,.55); outline-offset:-7px; }
+body.marca-estelar .marca.sheet { clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px); }
+body.marca-estelar .marca.sheet .window-content { outline:1px solid rgba(79,216,255,.3); outline-offset:-7px; }
+body.marca-estelar .marca.sheet::after { background:repeating-linear-gradient(0deg, rgba(120,200,255,.06) 0 1px, transparent 1px 3px); }
+.marca .sheet-header .badge { background:rgba(0,0,0,.38); border-color:rgba(240,214,140,.55); color:#f6e7bb; }
+.marca .sheet-header .badge b, .marca .sheet-header .badge i { color:#fff2cf; } .marca .sheet-header .badge small { color:#d9b45a; }
+body.marca-cronicas .marca .sheet-header .badge { border-color:#c9a24a88; } body.marca-estelar .marca .sheet-header .badge { background:rgba(79,216,255,.08); border-color:#4fd8ff88; } body.marca-estelar .marca .sheet-header .badge small { color:#ffb000; }
+.marca .sheet-header .hp-tools a, .marca .sheet-header .sanity-chip { color:#f6e7bb; opacity:.85; }
+
+/* Chat 3: la tirada es el protagonista */
+.marca-card .dice-line { margin:0 -1px; padding:10px 8px 6px; background:radial-gradient(ellipse at 50% 0, rgba(184,137,43,.22), transparent 70%); }
+.marca-card .dice-line .total { font-size:2.9rem; line-height:1; }
+.marca-card .outcome { font-size:1.15rem; letter-spacing:.2em; padding:5px 34px; }
+.marca-card.crit { box-shadow:0 0 0 1px #d9b45a, 0 0 16px rgba(217,180,90,.55); }
+.marca-card.fumble { box-shadow:0 0 0 1px #7a3a78, 0 0 14px rgba(122,58,120,.45); }
+.marca-card > header { padding-block:8px; box-shadow:inset 0 -2px 0 #b8892b; }
+.marca-card > header h4 { font-size:1.05rem; }
+body.marca-estelar .marca-card.crit { box-shadow:0 0 0 1px #ffb000, 0 0 18px rgba(255,176,0,.5); }
