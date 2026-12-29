@@ -102,3 +102,51 @@ body.marca-cronicas .marca .ab-delta { right:auto; left:8px; top:50px; }
 body.marca-cronicas .marca .ab-score input, body.marca-estelar .marca .ab-score input { width:64px; height:46px; }
 .marca .ab-name { font-size:.8rem; letter-spacing:.02em; white-space:nowrap; max-width:100%; }
 body.marca-cronicas .marca .ab-name, body.marca-estelar .marca .ab-name { font-size:.86rem; }
+
+/* ===== Rediseño 2: cada ambientación es un objeto distinto =====
+   Aventuras: cuaderno de aventurero encuadernado en cuero, con remaches y cintas heráldicas.
+   Crónicas: pliego de campaña con placas de latón y fichas hexagonales.
+   Estelar: terminal de expediente con lectura en pantalla, pilotos y marcas técnicas. */
+:root { --rivet:radial-gradient(circle at 10px 50%, #d2a64c 0 2.5px, #5a3f12 3.5px, transparent 4.5px), radial-gradient(circle at calc(100% - 10px) 50%, #d2a64c 0 2.5px, #5a3f12 3.5px, transparent 4.5px); }
+.marca.sheet .window-header { background-image:var(--rivet), linear-gradient(rgba(30,18,10,.5),rgba(18,10,6,.68)), var(--tex-cuero); background-size:auto, auto, 160px; padding-inline:22px; }
+body.marca-cronicas .marca.sheet .window-header { background-image:radial-gradient(circle at 10px 50%, #c9a24a 0 2.5px, #5b4a1a 3.5px, transparent 4.5px), radial-gradient(circle at calc(100% - 10px) 50%, #c9a24a 0 2.5px, #5b4a1a 3.5px, transparent 4.5px), linear-gradient(rgba(20,40,44,.45),rgba(10,24,28,.6)), var(--tex-cuero-negro); background-size:auto, auto, auto, 160px; border-bottom:2px solid #b08d3c; }
+body.marca-estelar .marca.sheet .window-header { background-image:radial-gradient(circle at 14px 50%, #ffb000 0 3px, transparent 4px), radial-gradient(circle at 28px 50%, #4fd8ff 0 3px, transparent 4px), radial-gradient(circle at 42px 50%, #3a4654 0 3px, transparent 4px), linear-gradient(90deg,rgba(4,7,10,.9),rgba(16,34,51,.72) 60%,rgba(4,7,10,.9)), var(--tex-metal); background-size:auto, auto, auto, auto, 256px; padding-inline:58px 14px; }
+body.marca-estelar .marca.sheet::after { content:""; position:absolute; inset:0; z-index:3; pointer-events:none; background:repeating-linear-gradient(0deg, rgba(120,200,255,.035) 0 1px, transparent 1px 3px); }
+
+/* Chat: dados, total y resultado propios de cada ambientación */
+.marca-card .die { border-radius:50%; box-shadow:inset 0 0 0 2px var(--c-card), inset 0 0 0 3px var(--c-line); background:var(--c-card); }
+.marca-card .die.d20 { box-shadow:inset 0 0 0 3px var(--c-card), inset 0 0 0 4px #b8892b; }
+.marca-card .total { border-bottom:3px double #b8892b; }
+.marca-card .outcome { border:none; margin:10px 0 6px; padding:4px 26px; width:max-content; max-width:calc(100% - 20px); margin-inline:auto; letter-spacing:.14em; color:#f6efdc; background:var(--c-dark);
+  clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%,14px 50%); }
+.marca-card .outcome.success { background:#3f6b3a; color:#f6efdc; } .marca-card .outcome.fail { background:#8f2f26; color:#f6efdc; }
+.marca-card .outcome.crit { background:#b58a2a; color:#2a1d05; } .marca-card .outcome.fumble { background:#5a2a4a; color:#f6efdc; }
+.marca-card .outcome.info { background:var(--c-dark); }
+/* Crónicas: fichas hexagonales y placa achaflanada */
+.marca-card.th-cronicas .die { border-radius:0; clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%); background:var(--c-accent); color:#fff; box-shadow:none; min-width:36px; height:36px; }
+.marca-card.th-cronicas .die.d20 { min-width:42px; height:42px; background:#14464b; }
+.marca-card.th-cronicas .die.max { background:#3f6b3a; color:#fff; } .marca-card.th-cronicas .die.min { background:#8f2f26; color:#fff; }
+.marca-card.th-cronicas .total { background:var(--c-accent); color:#fff; border:none; padding:0 14px; clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px); }
+.marca-card.th-cronicas .outcome { clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,10px 100%,0 50%); }
+/* Estelar: lectura de terminal */
+.marca-card.th-estelar .die { border-radius:0; background:transparent; border:none; box-shadow:inset 0 0 0 1px #4fd8ff99; clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px); color:#cfeffa; }
+.marca-card.th-estelar .total { border:none; color:#ffb000; text-shadow:0 0 6px rgba(255,176,0,.35); }
+.marca-card.th-estelar .outcome { clip-path:none; background:transparent; border:1px solid currentColor; border-radius:0; letter-spacing:.2em; padding:2px 14px; }
+.marca-card.th-estelar .outcome::before { content:"["; margin-right:.5em; } .marca-card.th-estelar .outcome::after { content:"]"; margin-left:.5em; }
+.marca-card.th-estelar .outcome.success { background:transparent; color:#7fbf75; } .marca-card.th-estelar .outcome.fail { background:transparent; color:#e0766a; }
+.marca-card.th-estelar .outcome.crit { background:transparent; color:#ffb000; } .marca-card.th-estelar .outcome.fumble { background:transparent; color:#c78ae0; } .marca-card.th-estelar .outcome.info { background:transparent; color:#4fd8ff; }
+.marca-card.th-estelar .rows li { border-bottom:1px dashed #36404d; } .marca-card.th-estelar .rows li span { text-transform:uppercase; letter-spacing:.08em; font-size:.82rem; }
+
+/* Ventanas y diálogos: mismo material que la hoja */
+body[class*="marca-"] .application.dialog { border:1px solid var(--m-line); border-radius:3px; box-shadow:0 6px 22px rgba(0,0,0,.55); background:var(--m-parch); }
+body[class*="marca-"] .application.dialog .window-header { background:linear-gradient(rgba(30,18,10,.5),rgba(18,10,6,.68)), var(--tex-cuero); background-size:auto,160px; color:#f3e6c4; border-bottom:1px solid var(--m-line); }
+body.marca-cronicas .application.dialog .window-header { background:linear-gradient(rgba(20,40,44,.45),rgba(10,24,28,.6)), var(--tex-cuero-negro); background-size:auto,160px; background-color:#16262a; border-bottom:2px solid #b08d3c; }
+body.marca-estelar .application.dialog .window-header { background:linear-gradient(90deg,rgba(4,7,10,.9),rgba(16,34,51,.72) 60%,rgba(4,7,10,.9)), var(--tex-metal); background-size:auto,256px; background-color:#04070a; border-bottom:1px solid #ffb000; }
+body[class*="marca-"] .application.dialog .window-title { font-family:var(--m-font-title); letter-spacing:.06em; }
+body[class*="marca-"] .application.dialog .window-content { background:var(--m-parch) var(--tex-papel); background-size:320px; background-blend-mode:multiply; color:var(--m-ink); }
+body.marca-estelar .application.dialog .window-content { background-image:none; }
+body[class*="marca-"] .application.dialog input:not([type=checkbox]):not([type=radio]), body[class*="marca-"] .application.dialog select, body[class*="marca-"] .application.dialog textarea { background:var(--m-card); color:var(--m-ink); border:1px solid var(--m-line); border-radius:2px; }
+body[class*="marca-"] .application.dialog button { font-family:var(--m-font-title); letter-spacing:.06em; background:transparent; color:var(--m-ink); border:1px solid var(--m-accent); border-radius:2px; }
+body[class*="marca-"] .application.dialog button.default, body[class*="marca-"] .application.dialog button[data-action="ok"], body[class*="marca-"] .application.dialog button[data-action="yes"] { background:var(--m-accent); color:var(--m-parch); }
+body[class*="marca-"] .application.dialog button:hover { background:var(--m-ink); color:var(--m-parch); border-color:var(--m-ink); }
+body[class*="marca-"] .application.dialog button:focus-visible { outline:2px solid var(--m-accent); outline-offset:2px; }

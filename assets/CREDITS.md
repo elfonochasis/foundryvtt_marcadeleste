@@ -15,3 +15,6 @@ Los textos completos de la licencia están junto a cada fuente (`OFL-*.txt`).
 
 ## Iconos
 Ver `icons/gi/CREDITS.md` (game-icons.net, CC BY 3.0).
+
+## Diseño propio
+Esquinas, remaches, pilotos, fichas hexagonales, cintas y marcas técnicas están dibujados con CSS y SVG para este módulo; no proceden de bancos de imágenes.
