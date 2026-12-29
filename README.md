@@ -312,6 +312,8 @@ Dentro de Foundry, en **Configurar ajustes → La Marca del Este → Soporte y o
 - Estructura: `module/` (reglas, hojas, chat, combate, macros, herramientas), `templates/` (Handlebars), `styles/`, `lang/es.json`, `icons/`, `tools/` y `tests/`.
 - Los iconos de interfaz se regeneran con `python3 tools/build_icons.py <clon de github.com/game-icons/icons>` y `tools/icon_map.py`.
 
+Las capturas de `docs/img` se generan sin Foundry, con las plantillas reales y los datos de los compendios: `npm install --no-save handlebars jsdom playwright` y `node tools/capturas/capturar.mjs` (Chrome o Chromium; ruta en `CHROME` si no se encuentra). Qué se captura está en `tools/capturas/capturas.config.mjs`.
+
 ## Créditos
 - Suplementos oficiales de Aventuras en la Marca del Este: Tomo de magia, Manual de psiónica, Bestiario, La ciudad de Xorandor, Vestir el megadungeon y Compendio de reglas.
 - Basado en **Aventuras en la Marca del Este** (Caja Roja) y **Crónicas de la Marca**. Proyecto de aficionados, sin ánimo de lucro; no incluye los manuales.
