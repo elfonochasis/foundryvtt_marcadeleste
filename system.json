@@ -2,8 +2,47 @@
   "id": "marca-del-este",
   "title": "La Marca del Este",
   "description": "Aventuras en la Marca del Este (Caja Roja), Crónicas de la Marca y la Marca Estelar en un solo sistema, con asistente de creación, subida de nivel, importadores, resumen de sesión y 47 compendios.",
-  "media": [{"type": "setup", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png"}, {"type": "cover", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png"}, {"type": "screenshot", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png", "caption": "Ficha de personaje, pestaña Combate"}, {"type": "screenshot", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/cronicas-ficha.png", "caption": "Ficha de Crónicas, pestaña Combate"}, {"type": "screenshot", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/spells.png", "caption": "Pestaña Conjuros"}, {"type": "screenshot", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/chat.png", "caption": "Tarjetas de chat"}, {"type": "screenshot", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/estelar-ficha.png", "caption": "Ficha de La Marca Estelar"}, {"type": "screenshot", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/toolkit.png", "caption": "Herramientas del Director"}],
-  "version": "0.15.119",
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/combat.png",
+      "caption": "Ficha de personaje, pestaña Combate"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/cronicas-ficha.png",
+      "caption": "Ficha de Crónicas, pestaña Combate"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/spells.png",
+      "caption": "Pestaña Conjuros"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/chat.png",
+      "caption": "Tarjetas de chat"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/estelar-ficha.png",
+      "caption": "Ficha de La Marca Estelar"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_marcadeleste/main/docs/img/toolkit.png",
+      "caption": "Herramientas del Director"
+    }
+  ],
+  "version": "0.15.123",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -511,6 +550,6 @@
   ],
   "url": "https://github.com/elfonochasis/foundryvtt_marcadeleste",
   "manifest": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
-  "download": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/download/v0.15.119/marca-del-este.zip",
+  "download": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/download/v0.15.123/marca-del-este.zip",
   "bugs": "https://github.com/elfonochasis/foundryvtt_marcadeleste/issues"
 }
