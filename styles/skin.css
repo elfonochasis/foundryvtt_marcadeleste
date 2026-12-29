@@ -321,3 +321,19 @@ body.marca-cronicas .marca .tk table.party th { background:#12383e; } body.marca
 .marca .bar.enc { margin-bottom:44px; }
 body.marca-cronicas .marca.toolkit { border:3px solid #b08d3c; box-shadow:0 0 0 1px #3a2c08, 0 8px 24px rgba(0,0,0,.55); }
 body.marca-estelar .marca.toolkit { clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px); }
+
+/* ===== Rediseño 7: importador de escenas y diálogos del núcleo ===== */
+body[class*="marca-"] .marca-scene-import .window-content, body[class*="marca-"] .marca-scene-import .dialog-content { color:var(--m-ink); }
+body[class*="marca-"] .marca-scene-import .scene-drop { color:var(--m-ink); opacity:1; border:2px dashed var(--m-accent); background:color-mix(in srgb,var(--m-card) 60%,transparent); font-family:var(--m-font-title); letter-spacing:.06em; padding:1.1rem; }
+body[class*="marca-"] .marca-scene-import .scene-drop.over { background:color-mix(in srgb,var(--m-accent) 18%,transparent); }
+body[class*="marca-"] .marca-scene-import .scene-pattern { color:var(--m-ink); background:color-mix(in srgb,var(--m-card) 70%,transparent); border-color:var(--m-line); }
+body[class*="marca-"] .marca-scene-import .scene-actions button { color:var(--m-ink); }
+body[class*="marca-"] .marca-scene-import .scene-table th { background:#7d1f17; color:#fbeed0; font-family:var(--m-font-title); letter-spacing:.08em; text-transform:uppercase; padding:3px 6px; }
+body.marca-cronicas .marca-scene-import .scene-table th { background:#12383e; }
+body.marca-estelar .marca-scene-import .scene-table th { background:#ffb000; color:#10131a; }
+body[class*="marca-"] .marca-scene-import .scene-opts { border:none; border-top:2px solid var(--m-gold); background:color-mix(in srgb,var(--m-card) 55%,transparent); }
+body[class*="marca-"] .marca-scene-import .scene-opts legend { padding:1px 14px; background:#7d1f17; color:#fbeed0; font-family:var(--m-font-title); letter-spacing:.1em; text-transform:uppercase; font-size:.85rem; }
+body.marca-cronicas .marca-scene-import .scene-opts legend { background:#b08d3c; color:#241a03; } body.marca-estelar .marca-scene-import .scene-opts legend { background:#ffb000; color:#10131a; }
+body[class*="marca-"] .application.dialog .form-group > label, body[class*="marca-"] .application.dialog .form-group .hint { color:var(--m-ink); }
+body[class*="marca-"] .application.dialog .window-header .header-control { color:#f3e6c4; opacity:.85; }
+body[class*="marca-"] .application.dialog .window-header .header-control:hover { opacity:1; color:#fff; }

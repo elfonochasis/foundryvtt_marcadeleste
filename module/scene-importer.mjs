@@ -126,7 +126,7 @@ export async function importarEscenasDialogo() {
   const P = prefs(), dpiDef = dpiPorDefecto(), filas = [];
   const opts = (lst, sel) => lst.map(([v, t]) => `<option value="${v}" ${v === sel ? "selected" : ""}>${esc(t)}</option>`).join("");
   const contenido = `
-    <p class="hint">${L("MARCA.Scene.Hint")}</p>
+    <a class="info" tabindex="0" data-tooltip="${esc(L("MARCA.Scene.Hint"))}" aria-label="${esc(L("MARCA.Scene.Hint"))}"><i class="fa-solid fa-circle-info"></i></a>
     <p class="scene-pattern"><code>${L("MARCA.Scene.Pattern")}</code><br><small>${L("MARCA.Scene.Example", { dpi: dpiDef })}</small></p>
     <div class="scene-drop" tabindex="0"><i class="fa-solid fa-images"></i> <span>${L("MARCA.Scene.Drop")}</span>
       <input type="file" data-files accept="image/*,video/webm,video/mp4" multiple hidden></div>
