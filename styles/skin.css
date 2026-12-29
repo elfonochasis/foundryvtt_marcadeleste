@@ -210,3 +210,53 @@ body.marca-cronicas .marca .sheet-header .badge { border-color:#c9a24a88; } body
 .marca-card > header { padding-block:8px; box-shadow:inset 0 -2px 0 #b8892b; }
 .marca-card > header h4 { font-size:1.05rem; }
 body.marca-estelar .marca-card.crit { box-shadow:0 0 0 1px #ffb000, 0 0 18px rgba(255,176,0,.5); }
+
+/* ===== Rediseño 4: composición propia de la pestaña de atributos =====
+   Aventuras: franja de medallones. Crónicas: placas horizontales. Estelar: lectura con anillo de progreso. */
+.marca.sheet [data-tab="stats"] .two-col { grid-template-columns:1fr; gap:6px; }
+
+/* Aventuras: la caja roja, seis medallones sobre cuero */
+.marca-aventuras .marca.sheet .abilities { grid-template-columns:repeat(6,minmax(0,1fr)); gap:10px; padding:16px 12px 14px; border-radius:4px;
+  background:linear-gradient(rgba(40,14,10,.55),rgba(25,8,6,.8)), var(--tex-cuero); background-size:auto,180px; box-shadow:inset 0 0 0 2px #b8892b, inset 0 0 0 5px rgba(0,0,0,.5), 0 4px 10px rgba(0,0,0,.3); }
+.marca-aventuras .marca.sheet .ability { background:transparent; border:none; box-shadow:none; padding:0; }
+.marca-aventuras .marca.sheet .ab-name { color:#f3dca0; text-shadow:0 1px 1px #000; font-size:.78rem; letter-spacing:.08em; }
+.marca-aventuras .marca.sheet .ab-name .gi { color:#d9b45a; }
+.marca-aventuras .marca.sheet .ab-score { width:78px; height:78px; box-shadow:inset 0 0 0 3px #d9b45a, inset 0 0 0 7px #f6e7bb, inset 0 0 0 8px #8a6a22, 0 4px 8px rgba(0,0,0,.6); }
+.marca-aventuras .marca.sheet .ab-score input { font-size:2.4rem; }
+.marca-aventuras .marca.sheet .ab-mod { position:static; margin-top:-8px; padding:1px 12px; border-radius:10px; background:#b8892b; color:#2a1a04; font-size:1.05rem; box-shadow:0 2px 3px rgba(0,0,0,.5); -webkit-text-fill-color:#2a1a04; }
+.marca-aventuras .marca.sheet .ability.primary .ab-score { box-shadow:inset 0 0 0 3px #e0583f, inset 0 0 0 7px #f6e7bb, inset 0 0 0 8px #8f1f17, 0 0 12px rgba(224,88,63,.6); }
+
+/* Crónicas: placas horizontales, número a la izquierda */
+.marca-cronicas .marca.sheet .abilities { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 14px; }
+.marca-cronicas .marca.sheet .ability { display:grid; grid-template-columns:96px 1fr; grid-template-areas:"name name" "score side" "score save"; align-items:center; justify-items:stretch; row-gap:0; column-gap:6px; padding:0 8px 8px 0; border:2px solid #b08d3c; box-shadow:0 3px 6px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.5); clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%); }
+.marca-cronicas .marca.sheet .ab-name { grid-area:name; flex-direction:row; justify-content:flex-start; gap:8px; margin:0 -8px 6px 0; padding:5px 12px; font-size:.95rem; letter-spacing:.06em; }
+.marca-cronicas .marca.sheet .ab-score { grid-area:score; justify-self:center; width:80px; height:64px; position:relative; }
+.marca-cronicas .marca.sheet .ab-score input { width:80px; height:64px; font-size:3.2rem; color:var(--m-accent) !important; -webkit-text-fill-color:var(--m-accent); }
+.marca-cronicas .marca.sheet .ab-mod { position:static; grid-area:side; display:inline-block; justify-self:start; padding:0 12px; font-size:1.6rem; color:#2a1f04; background:linear-gradient(#e2c46a,#b08d3c); clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%); -webkit-text-fill-color:#2a1f04; }
+.marca-cronicas .marca.sheet .ab-extra { grid-area:side; justify-self:end; }
+.marca-cronicas .marca.sheet .ab-save { grid-area:save; justify-self:start; }
+.marca-cronicas .marca.sheet .ab-delta { left:66px; top:42px; right:auto; }
+
+/* Estelar: lectura de terminal con anillo de progreso (valor sobre 20) */
+.marca-estelar .marca.sheet .abilities { grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.marca-estelar .marca.sheet .ability { background:rgba(8,16,24,.7); border:1px solid #4fd8ff55; padding:12px 6px 8px; }
+.marca-estelar .marca.sheet .ab-score { width:86px; height:86px; border-radius:50%; position:relative;
+  background:radial-gradient(circle,#050b12 58%,transparent 60%), conic-gradient(#ffb000 calc(var(--v,10)*5%), #17303f 0); box-shadow:0 0 14px rgba(255,176,0,.25); }
+.marca-estelar .marca.sheet .ab-score input { width:60px; height:60px; margin:13px; font-size:2.4rem; }
+.marca-estelar .marca.sheet .ab-name { color:#4fd8ff; letter-spacing:.14em; font-size:.8rem; }
+.marca-estelar .marca.sheet .ab-mod { position:static; font-size:1.3rem; color:#ffb000; text-shadow:0 0 8px rgba(255,176,0,.5); }
+.marca-estelar .marca.sheet .ability.primary { border-color:#ffb000; }
+
+/* Pestañas más contundentes */
+.marca.sheet nav.tabs a { font-size:.98rem; }
+.marca-aventuras .marca.sheet nav.tabs { background:linear-gradient(rgba(40,14,10,.9),rgba(25,8,6,.95)), var(--tex-cuero); background-size:auto,180px; padding:4px 6px 0; border-bottom:3px solid #b8892b; }
+.marca-aventuras .marca.sheet nav.tabs a { color:#e8d3a0; }
+.marca-aventuras .marca.sheet nav.tabs a.active { background:var(--m-parch); color:#7d1f17; border-radius:4px 4px 0 0; }
+.marca-cronicas .marca.sheet nav.tabs { background:#10262b; border-bottom:3px solid #b08d3c; padding:4px 6px 0; }
+.marca-cronicas .marca.sheet nav.tabs a { color:#cfe0dc !important; background:transparent; -webkit-text-fill-color:currentColor; }
+.marca-cronicas .marca.sheet nav.tabs a.active { background:#b08d3c; color:#241a03 !important; clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 100%,0 100%); }
+.marca-aventuras .marca.sheet nav.tabs a { color:#f0dcaa !important; -webkit-text-fill-color:#f0dcaa !important; opacity:1; }
+.marca-aventuras .marca.sheet nav.tabs a.active { background:var(--m-parch); color:#7d1f17 !important; -webkit-text-fill-color:#7d1f17 !important; }
+.marca-cronicas .marca.sheet nav.tabs a { -webkit-text-fill-color:#cfe0dc !important; opacity:1; }
+.marca-cronicas .marca.sheet nav.tabs a.active { -webkit-text-fill-color:#241a03 !important; }
+.marca-cronicas .marca.sheet nav.tabs a.active { background:#b08d3c !important; border-bottom-color:transparent !important; }
