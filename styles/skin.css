@@ -340,3 +340,34 @@ body[class*="marca-"] .application.dialog .window-header .header-control:hover {
 /* Característica principal en Estelar: borde ámbar, sin relleno */
 .marca-estelar .marca.sheet .ability.primary { background:rgba(8,16,24,.7) !important; background-image:none !important; border-color:#ffb000; box-shadow:inset 0 3px 0 #ffb000, 0 0 12px rgba(255,176,0,.2); }
 .marca-estelar .marca.sheet .ability.primary .ab-name { color:#ffb000; }
+
+/* ===== Rediseño 8: centrado de cifras y ajustes de cabecera y pestañas ===== */
+.marca .sheet-header .level-orb input { left:0; right:0; width:100%; margin:0; padding:0; text-align:center; -moz-appearance:textfield; appearance:textfield; }
+.marca .sheet-header .level-orb input::-webkit-inner-spin-button, .marca .sheet-header .level-orb input::-webkit-outer-spin-button { -webkit-appearance:none; margin:0; }
+.marca .sheet-header .level-orb em { right:2px; top:2px; }
+.marca .badge { padding:3px 0; } .marca .badge b, .marca .badge i { line-height:1.15; }
+.marca .badge small { font-size:.7rem; letter-spacing:.02em; white-space:nowrap; line-height:1.1; }
+.marca .shield small { letter-spacing:.1em; }
+.marca .bar span input { text-align:center; padding:0; min-width:0; } .marca .bar.xp span input { width:58px; } .marca .bar.hp span input { width:40px; }
+.marca .cb b, .marca .cb input { text-align:center; } .marca .cb { text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.marca ul.saves li input, .marca ul.skill-list li input[type=number], .marca .coin input, .marca .qty input { text-align:right; }
+.marca .coin input { text-align:center; }
+body.marca-cronicas .marca.sheet nav.tabs a { font-size:.9rem; letter-spacing:.03em; padding:5px 12px; }
+body.marca-cronicas .marca.sheet nav.tabs a.active { clip-path:polygon(6px 0,calc(100% - 6px) 0,100% 100%,0 100%); }
+.marca.sheet nav.tabs a { text-align:center; }
+body.marca-estelar .marca.sheet nav.tabs a { font-size:.86rem; letter-spacing:.02em; padding-inline:6px; }
+body .marca h3.ribbon::after, body .marca h4.ribbon::after { content:none !important; display:none; }
+/* Cuadros de combate: etiqueta arriba, cifra abajo y centrada, misma altura */
+.marca .combat-banner { align-items:stretch; }
+.marca .combat-banner .cb { min-height:76px; justify-content:space-between; padding-block:4px 6px; }
+.marca .combat-banner .cb small { line-height:1.15; min-height:2.3em; display:flex; align-items:center; justify-content:center; text-align:center; }
+.marca .combat-banner .cb b, .marca .combat-banner .cb > input { margin-top:auto; line-height:1; }
+.marca .combat-banner .cb > input { width:60px; height:34px; font-size:1.8rem; text-align:center; font-family:var(--m-font-title); }
+/* Campos dentro de las cintas: legibles sobre el color de la cinta */
+.marca h3.ribbon input, .marca h4.ribbon input { width:44px; text-align:center; background:rgba(0,0,0,.28); color:#fff2cf !important; -webkit-text-fill-color:#fff2cf; border:none; border-radius:2px; padding:0 2px; }
+body.marca-cronicas .marca h3.ribbon input { background:rgba(0,0,0,.2); color:#241a03 !important; -webkit-text-fill-color:#241a03; }
+body.marca-estelar .marca h3.ribbon input { background:rgba(0,0,0,.18); color:#10131a !important; -webkit-text-fill-color:#10131a; }
+body.marca-cronicas .marca .combat-banner .cb small { align-self:stretch; width:100%; margin:0; }
+body.marca-cronicas .marca .combat-banner .cb > input { font-size:2rem; color:var(--m-accent); -webkit-text-fill-color:var(--m-accent); }
+.marca .combat-banner .cb b { height:34px; display:flex; align-items:center; justify-content:center; }
+.marca .combat-banner .cb > input { font-family:var(--m-font-num, var(--m-font-title)) !important; font-size:2rem !important; font-variant-numeric:lining-nums tabular-nums; }
