@@ -300,3 +300,24 @@ body.marca-estelar .marca-card.crit { box-shadow:0 0 0 1px #ffb000, 0 0 18px rgb
 .marca-aventuras .marca.sheet nav.tabs a.active { background:#f1e6c8 !important; border-bottom-color:transparent !important; }
 .marca .card > header small { color:#d9b45a; -webkit-text-fill-color:#d9b45a; }
 .marca .card > header .tag { background:rgba(0,0,0,.35); color:#f6e7bb; border-color:#d9b45a99; -webkit-text-fill-color:#f6e7bb; }
+
+/* ===== Rediseño 6: hojas de objeto, PNJ y herramientas del director ===== */
+.marca .sheet-header .tag, .marca .sheet-header .chip { background:rgba(0,0,0,.38); color:#f6e7bb; border:1px solid rgba(240,214,140,.5); -webkit-text-fill-color:#f6e7bb; padding:1px 8px; }
+.marca .sheet-header .chip select { background:transparent; color:#f6e7bb; border:none; -webkit-text-fill-color:#f6e7bb; }
+.marca .sheet-header .chip select option { color:#222; }
+body.marca-estelar .marca .sheet-header .tag, body.marca-estelar .marca .sheet-header .chip { border-color:#4fd8ff88; background:rgba(79,216,255,.08); }
+.marca fieldset.grid, .marca fieldset.one { border:none; border-top:2px solid var(--m-gold); background:color-mix(in srgb,var(--m-card) 55%,transparent); padding:14px 10px 8px; margin:16px 0 8px; position:relative; box-shadow:0 1px 3px rgba(0,0,0,.15); }
+.marca fieldset.grid > legend, .marca fieldset.one > legend { padding:1px 14px; margin-left:6px; background:#7d1f17; color:#fbeed0; font-family:var(--m-font-title); letter-spacing:.12em; text-transform:uppercase; font-size:.85rem; clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%); border:none; -webkit-text-fill-color:#fbeed0; }
+body.marca-cronicas .marca fieldset.grid > legend, body.marca-cronicas .marca fieldset.one > legend { background:#b08d3c; color:#241a03; -webkit-text-fill-color:#241a03; }
+body.marca-estelar .marca fieldset.grid, body.marca-estelar .marca fieldset.one { border-top-color:#ffb000; background:rgba(8,16,24,.55); }
+body.marca-estelar .marca fieldset.grid > legend, body.marca-estelar .marca fieldset.one > legend { background:#ffb000; color:#10131a; -webkit-text-fill-color:#10131a; }
+/* Herramientas del director: tabla y cifras de sesión */
+.marca .tk table.party th { background:#7d1f17; color:#fbeed0; font-family:var(--m-font-title); letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; padding:3px 6px; }
+body.marca-cronicas .marca .tk table.party th { background:#12383e; } body.marca-estelar .marca .tk table.party th { background:#ffb000; color:#10131a; }
+.marca .tk table.party td { padding:4px 6px; border-bottom:1px solid var(--m-line); }
+.marca .tk .since { margin:4px 0; text-align:left; }
+.marca .tk-stats li { padding:4px 10px; border:1px solid var(--m-line); background:color-mix(in srgb,var(--m-card) 65%,transparent); box-shadow:0 1px 3px rgba(0,0,0,.15); }
+.marca .tk-stats b { font-size:1.6rem; color:var(--m-accent); }
+.marca .bar.enc { margin-bottom:44px; }
+body.marca-cronicas .marca.toolkit { border:3px solid #b08d3c; box-shadow:0 0 0 1px #3a2c08, 0 8px 24px rgba(0,0,0,.55); }
+body.marca-estelar .marca.toolkit { clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px); }

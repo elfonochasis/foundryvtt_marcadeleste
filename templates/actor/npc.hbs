@@ -66,7 +66,7 @@
     <option value="M" {{#if (eq system.saveCat "M")}}selected{{/if}}>{{localize "MARCA.Npc.SaveM"}}</option>
     <option value="FM" {{#if (eq system.saveCat "FM")}}selected{{/if}}>{{localize "MARCA.Npc.SaveFM"}}</option>
     <option value="N" {{#if (eq system.saveCat "N")}}selected{{/if}}>{{localize "MARCA.Npc.SaveN"}}</option>
-  </select></label><span class="hint">{{localize "MARCA.Npc.SaveHint"}}</span></div>
+  </select></label><a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.Npc.SaveHint'}}" aria-label="{{localize 'MARCA.Npc.SaveHint'}}"><i class="fa-solid fa-circle-info"></i></a></div>
 <div class="npc-abilities">
   {{#each abilities}}<a class="ab-save {{#if primary}}primary{{/if}}" data-action="rollSave" data-key="{{key}}"><i class="gi gi-{{key}}"></i> {{localize label}} <small>{{#if primary}}12{{else}}18{{/if}}+GD</small></a>{{/each}}
 </div>

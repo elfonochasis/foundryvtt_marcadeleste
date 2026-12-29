@@ -12,7 +12,7 @@
     <a class="btn" data-action="restAll"><i class="gi gi-rest"></i> {{localize "MARCA.Tk.RestAll"}}</a></div>
 
   <h3 class="ribbon"><span>{{localize "MARCA.Session.Title"}}</span></h3>
-  <p class="hint">{{localize "MARCA.Session.Hint"}} <b>{{localize "MARCA.Session.Since"}} {{session.since}}</b></p>
+  <p class="since"><a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.Session.Hint'}}" aria-label="{{localize 'MARCA.Session.Hint'}}"><i class="fa-solid fa-circle-info"></i></a> <b>{{localize "MARCA.Session.Since"}} {{session.since}}</b></p>
   <ul class="tk-stats">
     <li><b>{{session.killCount}}</b> {{localize "MARCA.Session.Defeated"}}</li><li><b>{{session.foeXP}}</b> {{localize "MARCA.Session.FoeXP"}}</li>
     <li><b>{{session.xpAwarded}}</b> {{localize "MARCA.Session.XPShared"}}</li><li><b>{{session.itemCount}}</b> {{localize "MARCA.Session.Loot"}}</li>
@@ -22,7 +22,7 @@
     <a class="btn" data-action="sessionJournal">{{localize "MARCA.Session.Journal"}}</a><a class="btn" data-action="sessionRefresh" title="{{localize 'MARCA.Session.Refresh'}}">↻</a><a class="btn danger" data-action="sessionNew">{{localize "MARCA.Session.New"}}</a></div>
 
   <h3 class="ribbon"><span>{{localize "MARCA.Side.Title"}}</span></h3>
-  <p class="hint">{{localize "MARCA.Side.ToolkitHint"}}</p>
+  <a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.Side.ToolkitHint'}}" aria-label="{{localize 'MARCA.Side.ToolkitHint'}}"><i class="fa-solid fa-circle-info"></i></a>
   <div class="tk-row">{{#each sides}}<a class="btn side-btn side-{{key}}" data-action="setSide" data-side="{{key}}">→ {{label}}</a>{{/each}}</div>
   <h3 class="ribbon"><span>{{localize "MARCA.Tk.Exploration"}}</span></h3>
   <div class="tk-row"><b>{{localize "MARCA.Tk.TurnN"}} {{exp.turns}}</b>
@@ -32,7 +32,7 @@
 
   <h3 class="ribbon"><span>{{localize "MARCA.Tk.GroupRolls"}}</span></h3>
   <div class="tk-row"><select name="roll">{{#each rolls}}<option value="{{v}}">{{label}}</option>{{/each}}</select><label class="check"><input type="checkbox" name="secret"> {{localize "MARCA.Tk.Secret"}}</label><a class="btn" data-action="groupRoll"><i class="gi gi-d20"></i> {{localize "MARCA.Tk.RollGroup"}}</a></div>
-  <p class="hint">{{localize "MARCA.Tk.GroupHint"}}</p>
+  <a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.Tk.GroupHint'}}" aria-label="{{localize 'MARCA.Tk.GroupHint'}}"><i class="fa-solid fa-circle-info"></i></a>
 
   <div class="tk-row"><a class="btn" data-action="encounterReaction"><i class="gi gi-reaction"></i> {{localize "MARCA.Man.EncounterReaction"}}</a></div>
   <h3 class="ribbon"><span>{{localize "MARCA.Tk.Generators"}}</span></h3>
