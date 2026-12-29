@@ -10,7 +10,7 @@
   {{#each stance}}<a class="stance {{#if on}}on{{/if}}" data-action="toggleStatus" data-status="{{id}}" title="{{localize hint}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
   {{#each others}}<a class="stance on cond" data-action="toggleStatus" data-status="{{id}}" title="{{localize 'MARCA.RemoveStatus'}}"><img src="{{img}}" alt=""> {{localize label}}</a>{{/each}}
 </div>
-  <a class="info" tabindex="0" data-tooltip="{{localize \'MARCA.ShiftHint\'}}" aria-label="{{localize \'MARCA.ShiftHint\'}}"><i class="fa-solid fa-circle-info"></i></a>
+  <a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.ShiftHint'}}" aria-label="{{localize 'MARCA.ShiftHint'}}"><i class="fa-solid fa-circle-info"></i></a>
   {{#if isD20}}<div class="tk-row maneuvers"><b>{{localize "MARCA.Man.Title"}}</b>
     <a class="btn" data-action="disarm"><i class="gi gi-attack"></i> {{localize "MARCA.Man.Disarm"}}</a><a class="btn" data-action="grapple"><i class="gi gi-attack"></i> {{localize "MARCA.Man.Grapple"}}</a></div>{{/if}}
   <h3 class="ribbon"><span>{{localize "MARCA.Weapons"}}</span></h3>
@@ -40,7 +40,7 @@
     {{else}}<li class="empty-row">{{localize "MARCA.Mastery.Empty"}}</li>{{/each}}
   </ul>
   {{#if mastery.firstLevel}}<p class="hint warn">{{localize "MARCA.Mastery.FirstLevel"}}</p>{{/if}}
-  <a class="info" tabindex="0" data-tooltip="{{localize \'MARCA.Mastery.Hint\'}}" aria-label="{{localize \'MARCA.Mastery.Hint\'}}"><i class="fa-solid fa-circle-info"></i></a>
+  <a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.Mastery.Hint'}}" aria-label="{{localize 'MARCA.Mastery.Hint'}}"><i class="fa-solid fa-circle-info"></i></a>
   {{/if}}
   <h3 class="ribbon"><span>{{localize "MARCA.Armor"}}</span></h3>
   <ul class="items">
@@ -54,7 +54,7 @@
     {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
   </ul>
   <h3 class="ribbon"><span>{{localize "MARCA.QuickMods"}}</span><em><a class="btn small" data-action="addQuickMod"><i class="fa-solid fa-plus"></i> {{localize "MARCA.AddQuickMod"}}</a></em></h3>
-  <a class="info" tabindex="0" data-tooltip="{{localize \'MARCA.QuickModsHint\'}}" aria-label="{{localize \'MARCA.QuickModsHint\'}}"><i class="fa-solid fa-circle-info"></i></a>
+  <a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.QuickModsHint'}}" aria-label="{{localize 'MARCA.QuickModsHint'}}"><i class="fa-solid fa-circle-info"></i></a>
   {{#each system.situational}}<div class="feat-row sit">
     <input type="text" name="system.situational.{{@index}}.label" value="{{label}}" placeholder="{{localize 'MARCA.Name'}}">
     <input type="number" name="system.situational.{{@index}}.value" value="{{value}}">
