@@ -117,7 +117,7 @@ Los conjuros que remiten a una tabla del manual muestran en su tarjeta un botón
 
 En la hoja de cualquier conjuro o rasgo, el campo **Tabla asociada** admite el nombre o el UUID de otra tabla para enlazar las tuyas.
 
-![Tarjetas de chat](docs/img/chat.png)
+![Tarjetas de chat de Aventuras](docs/img/chat.png) ![Tarjetas de chat de Crónicas](docs/img/chat-cronicas.png) ![Tarjetas de chat de La Marca Estelar](docs/img/chat-estelar.png)
 
 ### Expulsar muertos vivientes
 El rasgo del clérigo y el del paladín se resuelve con la regla de cada manual:

@@ -8,6 +8,15 @@ const pj = (leer, juego, { nombre, clase, nivel = 4, xp = 2900, pg = [14, 22], c
     items: [busca("clases", clase), ...objetos.map(([n, x]) => ({ ...busca(n, x), system: { ...busca(n, x).system, equipped: true } }))]
   };
 };
+// Tarjetas de chat (éxito, crítico y pifia) con la tirada de un ataque.
+async function chat(nombre, actor) {
+  const { buildCard } = await import("../../module/chat.mjs");
+  const tirada = (total, dado) => ({ total, formula: "1d20 + 5", dice: [{ faces: 20, results: [{ result: dado, active: true }] }] });
+  const fila = [["Daño", "1d8+2"], ["CA objetivo", "15"]], botones = [{ action: "damage", icon: "damage", label: "Daño" }, { action: "crit", icon: "attack", label: "Crítico" }];
+  const tarjetas = [[17, "success", "ÉXITO"], [20, "crit", "CRÍTICO"], [1, "fumble", "PIFIA"]].map(([d, tipo, etiqueta]) =>
+    buildCard({ actor, title: "Ataque con espada larga", subtitle: actor.name, icon: "attack", roll: tirada(d + 5, d), outcome: { type: tipo, label: etiqueta }, rows: fila, buttons: botones }));
+  return { nombre, html: `<div style="width:360px;display:flex;flex-direction:column;gap:10px">${tarjetas.join("")}</div>` };
+}
 // Herramientas del Director con el grupo de las capturas.
 async function herramientas(grupo) {
   for (const a of grupo) Object.defineProperty(a, "hasPlayerOwner", { value: true });
@@ -33,7 +42,8 @@ export default {
         return [
           { nombre: "combat", html: await pintar(aldric, { pestana: "combat" }) },
           { nombre: "spells", html: await pintar(ysolde, { pestana: "spells" }) },
-          await herramientas([aldric, ysolde])
+          await herramientas([aldric, ysolde]),
+          await chat("chat", aldric)
         ];
       }
     },
@@ -41,7 +51,7 @@ export default {
       id: "cronicas", ajustes: { variant: "cronicas", variantChosen: true },
       async capturas({ crear, pintar, leerCarpeta }) {
         const aldric = await crear("Actor", pj(leerCarpeta, "cronicas", { nombre: "Aldric de Valdemar", clase: "Guerrero", car: CAR, objetos: [["armas", "Espada larga"], ["armas", "Daga"], ["armaduras", "Armadura de placas y mallas"]] }));
-        return [{ nombre: "cronicas-ficha", html: await pintar(aldric, { pestana: "combat" }) }];
+        return [{ nombre: "cronicas-ficha", html: await pintar(aldric, { pestana: "combat" }) }, await chat("chat-cronicas", aldric)];
       }
     },
     {
@@ -50,7 +60,8 @@ export default {
         const kara = await crear("Actor", pj(leerCarpeta, "estelar", { nombre: "Kara Voss", clase: "Marine Espacial", car: CAR, objetos: [["armas", "Pistola Láser"], ["armaduras", "Armadura Reflex"]] }));
         return [
           { nombre: "estelar-ficha", html: await pintar(kara, { pestana: "stats" }) },
-          { nombre: "estelar-habilidades", html: await pintar(kara, { pestana: "skills" }) }
+          { nombre: "estelar-habilidades", html: await pintar(kara, { pestana: "skills" }) },
+          await chat("chat-estelar", kara)
         ];
       }
     }

@@ -337,3 +337,6 @@ body.marca-cronicas .marca-scene-import .scene-opts legend { background:#b08d3c;
 body[class*="marca-"] .application.dialog .form-group > label, body[class*="marca-"] .application.dialog .form-group .hint { color:var(--m-ink); }
 body[class*="marca-"] .application.dialog .window-header .header-control { color:#f3e6c4; opacity:.85; }
 body[class*="marca-"] .application.dialog .window-header .header-control:hover { opacity:1; color:#fff; }
+/* Característica principal en Estelar: borde ámbar, sin relleno */
+.marca-estelar .marca.sheet .ability.primary { background:rgba(8,16,24,.7) !important; background-image:none !important; border-color:#ffb000; box-shadow:inset 0 3px 0 #ffb000, 0 0 12px rgba(255,176,0,.2); }
+.marca-estelar .marca.sheet .ability.primary .ab-name { color:#ffb000; }
