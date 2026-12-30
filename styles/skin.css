@@ -64,8 +64,8 @@ body { --m-font-num:"Amiri","Palatino Linotype",Georgia,serif; } body.marca-cron
 .marca.sheet .window-content::before, .marca.sheet .window-content::after { content:""; position:absolute; width:50px; height:50px; background:no-repeat center/contain; pointer-events:none; z-index:2; opacity:.9; }
 .marca.sheet .window-content::before { bottom:3px; left:3px; transform:scaleY(-1); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M3 3H46M3 3V46' stroke='%23b8892b' stroke-width='2' fill='none'/%3E%3Cpath d='M9 9H34M9 9V34' stroke='%23b8892b' stroke-width='1' fill='none'/%3E%3Cpath d='M3 -1 7 3 3 7 -1 3Z' fill='%23b8892b'/%3E%3Ccircle cx='46' cy='3' r='2' fill='%23b8892b'/%3E%3Ccircle cx='3' cy='46' r='2' fill='%23b8892b'/%3E%3C/svg%3E"); }
 .marca.sheet .window-content::after { bottom:3px; right:3px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M3 3H46M3 3V46' stroke='%23b8892b' stroke-width='2' fill='none'/%3E%3Cpath d='M9 9H34M9 9V34' stroke='%23b8892b' stroke-width='1' fill='none'/%3E%3Cpath d='M3 -1 7 3 3 7 -1 3Z' fill='%23b8892b'/%3E%3Ccircle cx='46' cy='3' r='2' fill='%23b8892b'/%3E%3Ccircle cx='3' cy='46' r='2' fill='%23b8892b'/%3E%3C/svg%3E"); transform:rotate(180deg); }
-body.marca-cronicas .marca.sheet .window-content::before { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M3 40V3H40' stroke='%232b5599' stroke-width='1.5' fill='none'/%3E%3Cpath d='M3 3 11 3 3 11Z' fill='%232b5599'/%3E%3C/svg%3E"); }
-body.marca-cronicas .marca.sheet .window-content::after { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M3 40V3H40' stroke='%232b5599' stroke-width='1.5' fill='none'/%3E%3Cpath d='M3 3 11 3 3 11Z' fill='%232b5599'/%3E%3C/svg%3E"); }
+body.marca-cronicas .marca.sheet .window-content::before { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M3 40V3H40' stroke='%23b8892b' stroke-width='1.5' fill='none'/%3E%3Cpath d='M3 3 11 3 3 11Z' fill='%23b8892b'/%3E%3C/svg%3E"); }
+body.marca-cronicas .marca.sheet .window-content::after { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M3 40V3H40' stroke='%23b8892b' stroke-width='1.5' fill='none'/%3E%3Cpath d='M3 3 11 3 3 11Z' fill='%23b8892b'/%3E%3C/svg%3E"); }
 body.marca-estelar .marca.sheet .window-content::before { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M2 30V10L10 2H30' stroke='%23ffb000' stroke-width='2' fill='none'/%3E%3Cpath d='M2 38H8M38 2V8' stroke='%23ffb000' stroke-width='2'/%3E%3C/svg%3E"); }
 body.marca-estelar .marca.sheet .window-content::after { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M2 30V10L10 2H30' stroke='%23ffb000' stroke-width='2' fill='none'/%3E%3Cpath d='M2 38H8M38 2V8' stroke='%23ffb000' stroke-width='2'/%3E%3C/svg%3E"); }
 
@@ -557,3 +557,82 @@ body.marca-cronicas .marca .sheet-header .shield { background:linear-gradient(#f
 body.marca-cronicas .marca .sheet-header .shield b { color:#1a1204 !important; -webkit-text-fill-color:#1a1204; text-shadow:0 1px 0 rgba(255,240,190,.6); }
 body.marca-cronicas .marca .sheet-header .shield small { color:#3a2c08 !important; -webkit-text-fill-color:#3a2c08; }
 .marca-card.th-cronicas button, .marca-card.th-cronicas a.btn, .marca-card.th-cronicas .buttons > * { color:#fff !important; -webkit-text-fill-color:#fff; background:linear-gradient(#3b66b0,#17305e); border:1px solid #c9a24a; }
+
+/* ===== Rediseño 12: Crónicas, fantasía heroica medieval (Warhammer, D&D, Pathfinder) =====
+   Hierro negro y cuero, carmesí heráldico, oro viejo y pergamino; escudos en lugar de gemas. Sustituye al azul del rediseño 11. */
+body.marca-cronicas { --m-ink:#2a1a10; --m-ink-soft:#5a4630; --m-parch:#e9dcbc; --m-card:#f4ead0; --m-line:#a98a4a; --m-accent:#8f1d1d; --m-gold:#b8892b; }
+body.marca-cronicas .marca.sheet .window-content, body.marca-cronicas .marca.toolkit .window-content { color:#2a1a10; background-color:#e9dcbc;
+  background-image:radial-gradient(ellipse at 50% 0%, rgba(255,246,220,.55), transparent 62%), radial-gradient(ellipse at 50% 100%, rgba(110,50,20,.28), transparent 60%), var(--tex-papel);
+  background-size:auto,auto,384px; background-blend-mode:normal,normal,multiply; outline:2px solid rgba(138,106,34,.7); outline-offset:-7px; }
+body.marca-cronicas .marca.sheet .window-header, body.marca-cronicas .marca.toolkit .window-header, body.marca-cronicas .application.dialog .window-header { background:linear-gradient(rgba(10,8,6,.55),rgba(10,8,6,.8)), var(--tex-cuero-negro); background-size:auto,160px; background-color:#14100d; border-bottom:3px solid #b8892b; }
+body.marca-cronicas .marca.sheet, body.marca-cronicas .marca.toolkit { border:3px solid #b8892b; box-shadow:0 0 0 1px #2a1a04, 0 8px 24px rgba(0,0,0,.65); }
+body.marca-cronicas .marca input, body.marca-cronicas .marca select, body.marca-cronicas .marca textarea { color:#2a1a10; border-color:#a98a4a; }
+body.marca-cronicas .marca input:not(.name):not([type=checkbox]):not([type=radio]) { background:rgba(255,255,255,.35); }
+body.marca-cronicas .marca a:not(.btn):not(.badge) { color:#8f1d1d; }
+body.marca-cronicas .marca .sheet-header { background:radial-gradient(ellipse at 90% 0, rgba(150,25,25,.5), transparent 58%), linear-gradient(180deg,rgba(255,255,255,.05),rgba(0,0,0,.45)), linear-gradient(rgba(24,18,14,.7),rgba(10,8,6,.9)), var(--tex-cuero-negro); background-size:auto,auto,auto,170px; background-color:#14100d; box-shadow:inset 0 -3px 0 #b8892b, inset 0 -5px 0 rgba(0,0,0,.5), 0 6px 14px rgba(0,0,0,.5); }
+body.marca-cronicas .marca .sheet-header input.name { color:#f7e9c4; -webkit-text-fill-color:#f7e9c4; text-shadow:0 3px 0 rgba(0,0,0,.75); border-bottom-color:#b8892b99; }
+body.marca-cronicas .marca .sheet-header .slot-label, body.marca-cronicas .marca .sheet-header .badge small { color:#d9b45a; }
+body.marca-cronicas .marca .sheet-header .portrait { border:3px double #d9b45a; box-shadow:0 0 0 3px #0a0806, 0 4px 10px rgba(0,0,0,.7); }
+body.marca-cronicas .marca .sheet-header .level-orb { clip-path:none; border-radius:50%; background:radial-gradient(circle at 35% 30%,#c23a30,#7a1414 65%,#4a0c0c); box-shadow:0 0 0 3px #b8892b, 0 0 0 5px #0a0806, 0 3px 8px rgba(0,0,0,.7); width:62px; height:62px; }
+body.marca-cronicas .marca .sheet-header .level-orb small { color:#f3d9a0; } body.marca-cronicas .marca .sheet-header .level-orb input { color:#fff2cf !important; -webkit-text-fill-color:#fff2cf; text-shadow:0 1px 2px rgba(0,0,0,.7); }
+body.marca-cronicas .marca .sheet-header .shield { background:linear-gradient(#e8cd78,#8a6a22) !important; filter:drop-shadow(0 3px 4px rgba(0,0,0,.6)); }
+body.marca-cronicas .marca .bar { border:2px solid #b8892b; border-radius:2px; background:#0f0b08; box-shadow:inset 0 2px 4px rgba(0,0,0,.8), 0 0 0 1px #2a1a04; }
+body.marca-cronicas .marca .bar.hp .fill { background:linear-gradient(#d8453a,#9c1f1a 50%,#5e0f0d); box-shadow:none; }
+body.marca-cronicas .marca .bar.xp .fill { background:linear-gradient(#e0b858,#a47c28 50%,#6a4e14); box-shadow:none; }
+/* Cintas: estandarte carmesí con remate de oro */
+body.marca-cronicas .marca h3.ribbon, body.marca-cronicas .marca h4.ribbon { background:linear-gradient(#b02a2a,#7a1616 55%,#561010); box-shadow:0 0 0 2px #b8892b, 0 3px 8px rgba(0,0,0,.5); clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%); }
+body.marca-cronicas .marca h3.ribbon > span, body.marca-cronicas .marca h4.ribbon > span { color:#f7e9c4 !important; -webkit-text-fill-color:#f7e9c4; text-shadow:0 2px 0 rgba(0,0,0,.6); }
+body.marca-cronicas .marca h3.ribbon > em, body.marca-cronicas .marca h4.ribbon > em { color:#f3d9a0; -webkit-text-fill-color:#f3d9a0; }
+body.marca-cronicas .marca h3.ribbon input, body.marca-cronicas .marca h4.ribbon input { background:rgba(0,0,0,.35); color:#fff2cf !important; -webkit-text-fill-color:#fff2cf; }
+body.marca-cronicas .marca h3.ribbon .btn, body.marca-cronicas .marca h4.ribbon .btn { background:#f4ead0; color:#5a1010; -webkit-text-fill-color:#5a1010; border:1px solid #b8892b; }
+/* Pestañas: hierro y oro */
+body.marca-cronicas .marca nav.tabs, body.marca-cronicas .marca.sheet nav.tabs { background:linear-gradient(#0c0907,#1c1510); border-bottom:3px solid #b8892b; box-shadow:0 3px 8px rgba(0,0,0,.5); }
+body.marca-cronicas .marca.sheet nav.tabs a { color:#e6d3a0 !important; -webkit-text-fill-color:#e6d3a0 !important; }
+body.marca-cronicas .marca.sheet nav.tabs a.active { background:linear-gradient(#e8cd78,#a47c28) !important; color:#1c1206 !important; -webkit-text-fill-color:#1c1206 !important; box-shadow:none; }
+body.marca-cronicas .marca nav.tabs a:not(.active):hover { background:rgba(184,137,43,.2); color:#fff !important; -webkit-text-fill-color:#fff !important; }
+/* Características: tablilla de pergamino con marco de hierro y escudo heráldico */
+body.marca-cronicas .marca.sheet .ability { background:linear-gradient(#f6edd2,#e3d2a8); border:3px solid #1c1510; box-shadow:inset 0 0 0 1px #b8892b, 0 3px 6px rgba(0,0,0,.4); }
+body.marca-cronicas .marca.sheet .ability:hover { box-shadow:inset 0 0 0 1px #b8892b, 0 0 0 2px #b8892b, 0 6px 12px rgba(0,0,0,.45); }
+body.marca-cronicas .marca.sheet .ab-name { background:linear-gradient(#b02a2a,#6b1414); color:#f7e9c4; text-shadow:0 1px 0 #000; border-bottom:2px solid #b8892b; }
+body.marca-cronicas .marca.sheet .ab-name .gi { color:#f3d9a0; }
+body.marca-cronicas .marca.sheet .ab-score { width:72px; height:82px; }
+body.marca-cronicas .marca.sheet .ab-score::before, body.marca-cronicas .marca.sheet .ab-score::after { clip-path:polygon(0 0,100% 0,100% 58%,50% 100%,0 58%); }
+body.marca-cronicas .marca.sheet .ab-score::before { background:linear-gradient(#e8cd78,#7a5a18); }
+body.marca-cronicas .marca.sheet .ab-score::after { inset:4px; background:linear-gradient(#2a211a,#0c0907); box-shadow:none; }
+body.marca-cronicas .marca.sheet .ab-score input { width:72px; height:66px; font-size:2.5rem; color:#f7e9c4 !important; -webkit-text-fill-color:#f7e9c4; text-shadow:0 2px 0 #000; }
+body.marca-cronicas .marca.sheet .ab-mod { background:linear-gradient(#e8cd78,#a47c28); color:#1c1206; box-shadow:0 1px 3px rgba(0,0,0,.5); }
+body.marca-cronicas .marca .ab-extra, body.marca-cronicas .marca .ab-save, body.marca-cronicas .marca .ab-extra label { color:#4a3a28; }
+body.marca-cronicas .marca .ab-extra .cp, body.marca-cronicas .marca .ab-extra .cp span { background:rgba(255,255,255,.4); border-color:#a98a4a; color:#2a1a10; }
+body.marca-cronicas .marca .cb { background:linear-gradient(#f6edd2,#e3d2a8); border:3px solid #1c1510; box-shadow:inset 0 0 0 1px #b8892b; }
+body.marca-cronicas .marca .cb small { background:linear-gradient(#b02a2a,#6b1414); color:#f7e9c4; }
+body.marca-cronicas .marca .cb b, body.marca-cronicas .marca .cb > input { color:#2a1a10 !important; -webkit-text-fill-color:#2a1a10; text-shadow:none; }
+body.marca-cronicas .marca ul.items li { background:linear-gradient(#f6edd2,#e8d9b0); border:2px solid #1c1510; border-left:6px solid #8f1d1d; box-shadow:0 2px 5px rgba(0,0,0,.35); color:#2a1a10; }
+body.marca-cronicas .marca ul.items li small, body.marca-cronicas .marca ul.items li .n small { color:#5a4630; }
+body.marca-cronicas .marca ul.items li .tag { background:rgba(138,29,29,.1); color:#6b1414; border-color:#8f1d1d88; }
+body.marca-cronicas .marca ul.items li .tag.dmg { background:linear-gradient(#b02a2a,#6b1414); color:#f7e9c4; }
+body.marca-cronicas .marca ul.items li > img { background:radial-gradient(circle at 50% 30%,#4a3a2a,#120d09); border:2px solid #b8892b; border-radius:3px; box-shadow:inset 0 0 8px rgba(0,0,0,.8); }
+body.marca-cronicas .marca ul.items li:hover { box-shadow:0 0 0 2px #b8892b, 0 4px 10px rgba(0,0,0,.45); }
+body.marca-cronicas .marca a.btn, body.marca-cronicas .marca button.btn { background:linear-gradient(#b02a2a,#6b1414); border:1px solid #b8892b; color:#f7e9c4; box-shadow:inset 0 1px 0 rgba(255,255,255,.3), 0 2px 4px rgba(0,0,0,.45); }
+body.marca-cronicas .marca a.btn:hover { box-shadow:inset 0 1px 0 rgba(255,255,255,.4), 0 0 0 2px #b8892b; }
+body.marca-cronicas .marca .card, body.marca-cronicas .marca .purse, body.marca-cronicas .marca fieldset.physical { background:linear-gradient(#f6edd2,#e8d9b0); border:2px solid #1c1510; box-shadow:inset 0 0 0 1px #b8892b; color:#2a1a10; }
+body.marca-cronicas .marca .card > header { background:linear-gradient(#b02a2a,#6b1414); box-shadow:inset 0 -2px 0 #b8892b; }
+body.marca-cronicas .marca .card > header h3, body.marca-cronicas .marca .card > header a { color:#f7e9c4; -webkit-text-fill-color:#f7e9c4; }
+body.marca-cronicas .marca fieldset.grid, body.marca-cronicas .marca fieldset.one { background:rgba(246,237,210,.6); border-top:3px solid #1c1510; }
+body.marca-cronicas .marca fieldset.grid > legend, body.marca-cronicas .marca fieldset.one > legend, body.marca-cronicas .marca fieldset.physical legend { background:linear-gradient(#b02a2a,#6b1414); color:#f7e9c4; -webkit-text-fill-color:#f7e9c4; }
+body.marca-cronicas .marca ul.saves li, body.marca-cronicas .marca ul.skill-list li, body.marca-cronicas .marca table.prog td, body.marca-cronicas .marca ul.extras li { border-color:#a98a4a; color:#2a1a10; }
+body.marca-cronicas .marca table.prog th { background:#1c1510; color:#e8cd78; }
+body.marca-cronicas .marca .tag, body.marca-cronicas .marca .chip { color:#2a1a10; } body.marca-cronicas .marca .info, body.marca-cronicas .marca a.info { color:#5a4630; }
+/* Chat: pergamino con cabecera de hierro */
+.marca-card.th-cronicas { background-color:#e9dcbc; background-image:var(--tex-papel); background-size:320px; background-blend-mode:multiply; border:2px solid #1c1510; color:#2a1a10; box-shadow:0 0 0 1px #b8892b, 0 4px 12px rgba(0,0,0,.5); }
+.marca-card.th-cronicas > header { background:linear-gradient(rgba(10,8,6,.55),rgba(10,8,6,.8)), var(--tex-cuero-negro); background-size:auto,160px; box-shadow:inset 0 -3px 0 #b8892b; }
+.marca-card.th-cronicas .total { color:#fff2cf; text-shadow:0 2px 0 #000; background:linear-gradient(#b02a2a,#6b1414); }
+.marca-card.th-cronicas .die { background:linear-gradient(#2a211a,#0c0907); color:#f7e9c4; clip-path:none; border-radius:50%; box-shadow:0 0 0 2px #b8892b; }
+.marca-card.th-cronicas .die.d20 { background:linear-gradient(#b02a2a,#6b1414); }
+.marca-card.th-cronicas .rows li { border-color:#a98a4a; } .marca-card.th-cronicas .dice-line small, .marca-card.th-cronicas .rows li span { color:#5a4630; }
+.marca-card.th-cronicas button, .marca-card.th-cronicas a.btn, .marca-card.th-cronicas .buttons > * { background:linear-gradient(#b02a2a,#6b1414); border:1px solid #b8892b; color:#f7e9c4 !important; -webkit-text-fill-color:#f7e9c4; }
+body.marca-cronicas .marca.sheet .ab-name { color:#f7e9c4 !important; -webkit-text-fill-color:#f7e9c4; }
+body.marca-cronicas .marca.sheet .ab-score, body.marca-cronicas .marca.sheet .ab-score input, body.marca-cronicas .marca .sheet-header input, body.marca-cronicas .marca .bar input { background-color:transparent !important; }
+body.marca-cronicas .marca.sheet .ab-score input { background:none !important; }
+body.marca-cronicas .marca .sheet-header a, body.marca-cronicas .marca .sheet-header .slot-name, body.marca-cronicas .marca .sheet-header .slot-pick { color:#f7e9c4 !important; -webkit-text-fill-color:#f7e9c4; }
+body.marca-cronicas .marca .sheet-header .hp-tools a { color:#d9b45a !important; -webkit-text-fill-color:#d9b45a; }
+body.marca-cronicas .marca .sheet-header .portrait { clip-path:none; border-radius:2px; }
