@@ -42,7 +42,7 @@
       "caption": "Herramientas del Director"
     }
   ],
-  "version": "0.15.131",
+  "version": "0.15.133",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -550,6 +550,6 @@
   ],
   "url": "https://github.com/elfonochasis/foundryvtt_marcadeleste",
   "manifest": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download/system.json",
-  "download": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/download/v0.15.131/marca-del-este.zip",
+  "download": "https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/download/v0.15.133/marca-del-este.zip",
   "bugs": "https://github.com/elfonochasis/foundryvtt_marcadeleste/issues"
 }
