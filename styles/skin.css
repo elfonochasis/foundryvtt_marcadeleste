@@ -673,3 +673,28 @@ body.marca-estelar .marca ul.items li.empty-row, body.marca-estelar .marca .empt
 .marca .coin .disc { color:#1c1206 !important; -webkit-text-fill-color:#1c1206; }
 .marca .bar.enc span input { border:1px solid var(--m-ink-soft); background:rgba(255,255,255,.45); color:var(--m-ink) !important; -webkit-text-fill-color:var(--m-ink); text-align:center; }
 body.marca-estelar .marca .bar.enc span input { background:rgba(79,216,255,.08); border-color:#4fd8ff88; color:#fff !important; -webkit-text-fill-color:#fff; }
+
+/* ===== Rediseño 14: hojas de objeto, PNJ y fondo de Estelar ===== */
+body.marca-estelar .marca.sheet .window-content, body.marca-estelar .marca.toolkit .window-content {
+  background-image:repeating-linear-gradient(0deg,rgba(79,216,255,.035) 0 1px,transparent 1px 3px), radial-gradient(ellipse at 50% 0%, rgba(30,70,100,.35), transparent 65%), linear-gradient(#0a1119,#070c12); background-size:auto; background-blend-mode:normal; background-color:#070c12; }
+/* Selector de ambientación en la cabecera del objeto */
+.marca .chip select { background:transparent; border:0; color:inherit; -webkit-text-fill-color:currentColor; font:inherit; opacity:1; }
+body.marca-aventuras .marca .chip { color:#15110e; background:#fff6dc; border:2px solid #15110e; border-radius:0; }
+body.marca-cronicas .marca .chip { color:#f4ead0; background:rgba(20,10,6,.7); border:1px solid #b8892b; }
+body.marca-estelar .marca .chip { color:#dff6ff; background:rgba(79,216,255,.08); border:1px solid #4fd8ff88; border-radius:0; }
+body.marca-cronicas .marca .chip option, body.marca-estelar .marca .chip option { color:#15110e; }
+/* Campos de las fichas de objeto: etiqueta en una línea y caja visible */
+.marca fieldset.grid > label:not(.check) { display:flex; align-items:center; gap:8px; white-space:nowrap; }
+.marca fieldset.grid > label:not(.check) > input, .marca fieldset.grid > label:not(.check) > select { flex:1; min-width:0; border:1px solid var(--m-ink-soft); border-radius:2px; background:rgba(255,255,255,.4); color:var(--m-ink); padding:2px 6px; height:26px; }
+body.marca-estelar .marca fieldset.grid > label:not(.check) > input, body.marca-estelar .marca fieldset.grid > label:not(.check) > select { background:rgba(79,216,255,.07); border:1px solid #4fd8ff77; color:#e6f4fa; border-radius:0; }
+.marca fieldset.grid > label.wide { grid-column:1/-1; }
+/* PNJ: los recuadros de combate se reparten en una sola fila */
+.marca.npc .combat-banner { grid-template-columns:repeat(auto-fit,minmax(92px,1fr)); }
+.marca fieldset.grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.marca fieldset.grid > label:not(.check) { min-width:0; }
+body.marca-aventuras .marca .chip select, body.marca-aventuras .marca .item-header .chip select { color:#15110e !important; -webkit-text-fill-color:#15110e !important; }
+body.marca-cronicas .marca .chip select { color:#f4ead0 !important; -webkit-text-fill-color:#f4ead0 !important; }
+body.marca-estelar .marca .chip select { color:#dff6ff !important; -webkit-text-fill-color:#dff6ff !important; }
+/* Toolkit: campos con caja visible */
+.marca.toolkit input:not([type=checkbox]), .marca.toolkit select { border:1px solid var(--m-ink-soft); border-radius:2px; background:rgba(255,255,255,.4); color:var(--m-ink); padding:1px 6px; height:26px; }
+body.marca-estelar .marca.toolkit input:not([type=checkbox]), body.marca-estelar .marca.toolkit select { background:rgba(79,216,255,.07); border:1px solid #4fd8ff77; color:#e6f4fa; border-radius:0; }
