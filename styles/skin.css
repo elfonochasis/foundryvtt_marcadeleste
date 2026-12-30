@@ -709,3 +709,15 @@ body[class*="marca-"] .application.dialog .form-group > input, body[class*="marc
 body.marca-cronicas .marca-scene-import .scene-table th { background:#561010; color:#f7e9c4; }
 body.marca-cronicas .marca-scene-import .scene-opts legend { background:#b8892b; }
 body.marca-cronicas .application.dialog .window-header { background:linear-gradient(rgba(30,12,8,.5),rgba(14,6,4,.7)), var(--tex-cuero-negro); background-color:#1a0d08; border-bottom:3px solid #b8892b; }
+/* Diálogos: etiquetas largas que se parten, enlaces, selector de archivos y títulos */
+body[class*="marca-"] .application.dialog .form-group { flex-wrap:wrap; }
+body[class*="marca-"] .application.dialog .form-group > label { flex:0 1 auto; max-width:100%; }
+body[class*="marca-"] .application.dialog .form-group > input, body[class*="marca-"] .application.dialog .form-group > select { flex:1 1 140px; }
+body[class*="marca-"] .application.dialog a { color:var(--m-accent); text-decoration:underline; }
+body.marca-estelar .application.dialog a { color:#4fd8ff; }
+body[class*="marca-"] .application.dialog input[type=file]::file-selector-button { font-family:var(--m-font-title); background:var(--m-accent); color:#fbeed0; border:0; padding:4px 12px; margin-right:10px; cursor:pointer; }
+body.marca-estelar .application.dialog input[type=file]::file-selector-button { background:#ffb000; color:#10131a; }
+body[class*="marca-"] .application.dialog h2, body[class*="marca-"] .application.dialog h3 { font-family:var(--m-font-title); letter-spacing:.06em; color:var(--m-accent); border-bottom:1px solid var(--m-line); padding-bottom:2px; }
+body.marca-estelar .application.dialog h2, body.marca-estelar .application.dialog h3 { color:#ffb000; }
+body[class*="marca-"] .marca-scene-import .scene-opts { margin-top:14px; }
+body[class*="marca-"] .application.dialog .form-group > input[type=checkbox] { flex:0 0 auto; }
