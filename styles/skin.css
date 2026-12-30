@@ -636,3 +636,40 @@ body.marca-cronicas .marca.sheet .ab-score input { background:none !important; }
 body.marca-cronicas .marca .sheet-header a, body.marca-cronicas .marca .sheet-header .slot-name, body.marca-cronicas .marca .sheet-header .slot-pick { color:#f7e9c4 !important; -webkit-text-fill-color:#f7e9c4; }
 body.marca-cronicas .marca .sheet-header .hp-tools a { color:#d9b45a !important; -webkit-text-fill-color:#d9b45a; }
 body.marca-cronicas .marca .sheet-header .portrait { clip-path:none; border-radius:2px; }
+
+/* ===== Rediseño 13: contraste y detalles pobres (revisión de todas las pestañas) ===== */
+.marca ::placeholder { opacity:1; color:#6b5a3e; }
+body.marca-estelar .marca ::placeholder { color:#8fb0c0; }
+body.marca-cronicas .marca ::placeholder { color:#6b5a3e; }
+/* Monedas: fichas metálicas con la cifra debajo */
+.marca .purse { padding:10px 8px 8px; }
+.marca .coins { gap:6px; }
+.marca .coin .disc { width:46px; height:46px; min-width:0; padding:0; border:2px solid #15110e; border-radius:50%; display:grid; place-items:center; font-size:.8rem; font-weight:700; letter-spacing:.04em; color:#1c1206;
+  background:radial-gradient(circle at 35% 30%,#f4de8e,#c9a24a 60%,#8a6a22); box-shadow:inset 0 0 0 3px rgba(255,255,255,.25), 0 2px 3px rgba(0,0,0,.45); text-shadow:0 1px 0 rgba(255,255,255,.4); }
+.marca .coin.pt .disc, .marca .coin.platino .disc { background:radial-gradient(circle at 35% 30%,#f2f7fa,#a9bcc7 60%,#6d808c); }
+.marca .coin.electrum .disc { background:radial-gradient(circle at 35% 30%,#efe6a8,#c1b25a 60%,#857a2a); }
+.marca .coin.plata .disc { background:radial-gradient(circle at 35% 30%,#fafafa,#c4c7cb 60%,#868a90); }
+.marca .coin.cobre .disc { background:radial-gradient(circle at 35% 30%,#f0b48a,#c07a44 60%,#7e4624); }
+.marca .coin input { width:64px; height:30px; text-align:center; font-size:1.2rem; border:2px solid var(--m-ink-soft); border-radius:2px; background:rgba(255,255,255,.45); color:var(--m-ink); }
+body.marca-estelar .marca .coin input { background:rgba(79,216,255,.08); border-color:#4fd8ff88; color:#fff; border-radius:0; }
+body.marca-estelar .marca .coin .disc { border-color:#04070a; }
+body.marca-aventuras .marca .purse { background:#fff6dc; border:3px solid #15110e; border-radius:0; box-shadow:3px 3px 0 #15110e; }
+body.marca-cronicas .marca .coin input { color:#2a1a10; }
+/* Notas y datos físicos: campos con caja visible */
+.marca fieldset.physical input, .marca .journal-search, .marca .journal-entry input, .marca .journal-entry textarea, .marca .bio-field input { border:1px solid var(--m-ink-soft); border-radius:2px; background:rgba(255,255,255,.4); padding:3px 6px; color:var(--m-ink); }
+body.marca-estelar .marca fieldset.physical input, body.marca-estelar .marca .journal-search, body.marca-estelar .marca .journal-entry input, body.marca-estelar .marca .journal-entry textarea { background:rgba(79,216,255,.07); border:1px solid #4fd8ff77; color:#e6f4fa; border-radius:0; }
+.marca prose-mirror { display:block; min-height:90px; border:1px solid var(--m-ink-soft); background:rgba(255,255,255,.3); padding:6px; border-radius:2px; }
+body.marca-estelar .marca prose-mirror { background:rgba(79,216,255,.05); border-color:#4fd8ff77; }
+/* Cifras dentro de cintas en Estelar: texto claro sobre pastilla oscura */
+body.marca-estelar .marca h3.ribbon input, body.marca-estelar .marca h4.ribbon input { background:#10131a; color:#ffb000 !important; -webkit-text-fill-color:#ffb000; }
+/* Etiqueta NIV del sello */
+.marca .sheet-header .level-orb small { font-size:.78rem; font-weight:700; letter-spacing:.06em; }
+body.marca-aventuras .marca .sheet-header .level-orb small { color:#8f1d14; }
+/* Crónicas: sin mancha en el fondo */
+body.marca-cronicas .marca.sheet .window-content, body.marca-cronicas .marca.toolkit .window-content { background-image:radial-gradient(ellipse at 50% 0%, rgba(255,246,220,.5), transparent 62%), radial-gradient(ellipse at 50% 100%, rgba(110,50,20,.1), transparent 60%), var(--tex-papel); }
+/* Frases de lista vacía y avisos: más legibles */
+.marca ul.items li.empty-row, .marca .empty { color:var(--m-ink); opacity:.85; }
+body.marca-estelar .marca ul.items li.empty-row, body.marca-estelar .marca .empty { color:#cfe6f0; }
+.marca .coin .disc { color:#1c1206 !important; -webkit-text-fill-color:#1c1206; }
+.marca .bar.enc span input { border:1px solid var(--m-ink-soft); background:rgba(255,255,255,.45); color:var(--m-ink) !important; -webkit-text-fill-color:var(--m-ink); text-align:center; }
+body.marca-estelar .marca .bar.enc span input { background:rgba(79,216,255,.08); border-color:#4fd8ff88; color:#fff !important; -webkit-text-fill-color:#fff; }
