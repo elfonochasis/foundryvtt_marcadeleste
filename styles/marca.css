@@ -258,7 +258,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-card { --c-ink:#231a10; --c-soft:#5f5444; --c-paper:#f1e9d6; --c-card:#f8f3e6; --c-accent:#8a2b22; --c-line:#c9b98f; --c-dark:#2e2318;
   --c-title:"Modesto Condensed","Palatino Linotype","Book Antiqua",Georgia,serif; --c-font:"Amiri","Palatino Linotype","Book Antiqua",Georgia,serif;
   font-family:var(--c-font); color:var(--c-ink); text-align:left; line-height:1.3; font-size:1rem; background:var(--c-paper); border:1px solid var(--c-line); border-left:4px solid var(--c-accent); border-radius:2px; overflow:hidden; }
-.marca-card.th-cronicas { --c-ink:#1b2628; --c-soft:#506063; --c-paper:#e9ece4; --c-card:#f4f6f0; --c-accent:#1d5a60; --c-line:#b4beb4; --c-dark:#1d2e30; }
+.marca-card.th-cronicas { --c-ink:#e8eefc; --c-soft:#a8b6d6; --c-paper:#0f1a2e; --c-card:#15233f; --c-accent:#2b55a0; --c-line:#34476f; --c-dark:#14274a; }
 .marca-card.th-estelar { --c-ink:#e4e0d4; --c-soft:#9a978c; --c-paper:#15181d; --c-card:#1d2128; --c-accent:#e0a030; --c-line:#363c47; --c-dark:#0d0f12; --c-title:"Signika","Segoe UI",system-ui,sans-serif; --c-font:"Signika","Segoe UI",system-ui,sans-serif; }
 .marca-card.success { border-left-color:#4f7a48; } .marca-card.fail { border-left-color:#a33a30; } .marca-card.crit { border-left-color:#b58a2a; } .marca-card.fumble { border-left-color:#5a2a4a; }
 .marca-card header { display:flex; align-items:center; gap:8px; padding:5px 8px; border-bottom:1px solid var(--c-line); }
