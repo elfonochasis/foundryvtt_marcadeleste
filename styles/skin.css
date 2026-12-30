@@ -698,3 +698,14 @@ body.marca-estelar .marca .chip select { color:#dff6ff !important; -webkit-text-
 /* Toolkit: campos con caja visible */
 .marca.toolkit input:not([type=checkbox]), .marca.toolkit select { border:1px solid var(--m-ink-soft); border-radius:2px; background:rgba(255,255,255,.4); color:var(--m-ink); padding:1px 6px; height:26px; }
 body.marca-estelar .marca.toolkit input:not([type=checkbox]), body.marca-estelar .marca.toolkit select { background:rgba(79,216,255,.07); border:1px solid #4fd8ff77; color:#e6f4fa; border-radius:0; }
+
+/* ===== Rediseño 15: diálogos de Foundry ===== */
+body[class*="marca-"] .application.dialog .window-header button.header-control { border:0 !important; background:none !important; box-shadow:none !important; padding:0; width:24px; height:24px; letter-spacing:0; color:#f3e6c4 !important; }
+body[class*="marca-"] .application.dialog .form-footer { display:flex; gap:10px; justify-content:flex-end; margin-top:12px; }
+body[class*="marca-"] .application.dialog .form-footer button { flex:0 0 auto; min-width:92px; padding:6px 16px; font-size:.95rem; line-height:1.2; }
+body[class*="marca-"] .application.dialog .form-group { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+body[class*="marca-"] .application.dialog .form-group > label { flex:0 0 auto; }
+body[class*="marca-"] .application.dialog .form-group > input, body[class*="marca-"] .application.dialog .form-group > select { flex:1; min-width:0; }
+body.marca-cronicas .marca-scene-import .scene-table th { background:#561010; color:#f7e9c4; }
+body.marca-cronicas .marca-scene-import .scene-opts legend { background:#b8892b; }
+body.marca-cronicas .application.dialog .window-header { background:linear-gradient(rgba(30,12,8,.5),rgba(14,6,4,.7)), var(--tex-cuero-negro); background-color:#1a0d08; border-bottom:3px solid #b8892b; }
