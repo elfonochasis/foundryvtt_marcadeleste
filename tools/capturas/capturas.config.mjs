@@ -41,6 +41,8 @@ export default {
           objetos: [["armas", "Daga"], ["conjuros", "Proyectil Mágico"], ["conjuros", "Dormir"], ["conjuros", "Escudo"], ["conjuros", "Leer Magia"], ["conjuros", "Luz (Mago, Elfo)"]] }));
         return [
           { nombre: "combat", html: await pintar(aldric, { pestana: "combat" }) },
+          { nombre: "stats", html: await pintar(aldric, { pestana: "stats" }) },
+          { nombre: "items", html: await pintar(aldric, { pestana: "inventory" }) },
           { nombre: "spells", html: await pintar(ysolde, { pestana: "spells" }) },
           await herramientas([aldric, ysolde]),
           await chat("chat", aldric)
@@ -51,7 +53,7 @@ export default {
       id: "cronicas", ajustes: { variant: "cronicas", variantChosen: true },
       async capturas({ crear, pintar, leerCarpeta }) {
         const aldric = await crear("Actor", pj(leerCarpeta, "cronicas", { nombre: "Aldric de Valdemar", clase: "Guerrero", car: CAR, objetos: [["armas", "Espada larga"], ["armas", "Daga"], ["armaduras", "Armadura de placas y mallas"]] }));
-        return [{ nombre: "cronicas-ficha", html: await pintar(aldric, { pestana: "combat" }) }, await chat("chat-cronicas", aldric)];
+        return [{ nombre: "cronicas-ficha", html: await pintar(aldric, { pestana: "combat" }) }, { nombre: "cronicas-stats", html: await pintar(aldric, { pestana: "stats" }) }, await chat("chat-cronicas", aldric)];
       }
     },
     {
