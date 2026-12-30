@@ -451,3 +451,55 @@ body.marca-cronicas .marca.sheet .ab-score::before, body.marca-cronicas .marca.s
 body.marca-cronicas .marca.sheet .ab-score::before { inset:0; background:linear-gradient(#e8cd78,#8a6a22); }
 body.marca-cronicas .marca.sheet .ab-score::after { inset:4px; background:radial-gradient(circle at 50% 25%,#3a64ac,#0f1f3d 75%); }
 body.marca-cronicas .marca.sheet .ab-score input { position:relative; z-index:1; width:80px; height:70px; font-size:2.6rem; color:#fff !important; -webkit-text-fill-color:#fff; text-shadow:0 2px 2px rgba(0,0,0,.6); }
+
+/* ===== Rediseño 10: lenguaje de interfaz de videojuego =====
+   Aventuras: RPG clásico (cajas de oro). Crónicas: RPG moderno. Estelar: HUD de nave.
+   Barras con brillo o segmentos, ranuras de objeto, botones biselados con estados y marcos de retrato. */
+.marca .bar { overflow:hidden; }
+.marca .bar .fill { position:relative; }
+.marca .bar .fill::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(rgba(255,255,255,.35),rgba(255,255,255,0) 48%,rgba(0,0,0,.25)); }
+.marca a.btn, .marca button.btn { transition:transform .08s, box-shadow .12s, filter .12s; }
+.marca a.btn:hover { filter:brightness(1.12); } .marca a.btn:active { transform:translateY(1px) scale(.98); }
+.marca ul.items li { transition:transform .1s, box-shadow .12s; } .marca ul.items li:hover { transform:translateX(3px); }
+.marca .ability { transition:transform .12s, box-shadow .12s; } .marca .ability:hover { transform:translateY(-2px); }
+.marca ul.items li > img { padding:2px; }
+
+/* --- Aventuras: caja de oro, ranuras de inventario y botones de piedra --- */
+body.marca-aventuras .marca .bar.hp .fill { background:linear-gradient(#e0402e,#a3241a 55%,#7d1b13); }
+body.marca-aventuras .marca .bar.xp .fill { background:linear-gradient(#5b86c4,#3a5a8a 55%,#2c486f); }
+body.marca-aventuras .marca a.btn, body.marca-aventuras .marca button.btn { background:linear-gradient(#c93a2a,#8f1d14); border:2px solid #15110e; border-radius:0; box-shadow:inset 0 2px 0 rgba(255,255,255,.35), inset 0 -2px 0 rgba(0,0,0,.35), 2px 2px 0 #15110e; color:#fff6dc; }
+body.marca-aventuras .marca ul.items li > img { background:radial-gradient(circle at 50% 35%,#4a3d2e,#17110b); box-shadow:inset 0 0 0 2px #8a7650, inset 0 3px 6px rgba(0,0,0,.7); }
+body.marca-aventuras .marca ul.items li:hover { box-shadow:5px 5px 0 #a3241a; background:#fffaf0; }
+body.marca-aventuras .marca .sheet-header .portrait { box-shadow:4px 4px 0 #15110e, inset 0 0 0 2px #f3ead0; }
+body.marca-aventuras .marca .sheet-header .level-orb::after { content:""; position:absolute; inset:5px; border-radius:50%; border:1px dashed #8a7650; pointer-events:none; }
+body.marca-aventuras .marca .sheet-header .bar .fill::before { content:""; position:absolute; inset:0; background:repeating-linear-gradient(90deg,transparent 0 24px,rgba(0,0,0,.35) 24px 26px); z-index:1; }
+
+/* --- Crónicas: RPG moderno, vidrio, oro y gemas --- */
+body.marca-cronicas .marca .bar { border:2px solid #c9a24a; border-radius:3px; background:linear-gradient(#05080f,#0c1424); box-shadow:inset 0 2px 4px rgba(0,0,0,.8), 0 0 0 1px #3a2c08; }
+body.marca-cronicas .marca .bar.hp .fill { background:linear-gradient(#ff5a4a,#b5271f 50%,#7a1511); box-shadow:0 0 10px rgba(255,80,60,.6); }
+body.marca-cronicas .marca .bar.xp .fill { background:linear-gradient(#6fa2ff,#2f5fb8 50%,#1b3a76); box-shadow:0 0 10px rgba(80,140,255,.5); }
+body.marca-cronicas .marca a.btn, body.marca-cronicas .marca button.btn { background:linear-gradient(#3b66b0,#17305e); border:1px solid #c9a24a; border-radius:3px; box-shadow:inset 0 1px 0 rgba(255,255,255,.4), 0 2px 4px rgba(0,0,0,.4); color:#fff; }
+body.marca-cronicas .marca a.btn:hover { box-shadow:inset 0 1px 0 rgba(255,255,255,.5), 0 0 10px rgba(201,162,74,.8); }
+body.marca-cronicas .marca ul.items li > img { background:radial-gradient(circle at 50% 30%,#31456e,#0b1224); border:2px solid #c9a24a; border-radius:4px; box-shadow:inset 0 0 8px rgba(0,0,0,.8), 0 0 6px rgba(201,162,74,.4); }
+body.marca-cronicas .marca ul.items li:hover { box-shadow:0 0 0 1px #c9a24a, 0 4px 12px rgba(31,63,115,.35); }
+body.marca-cronicas .marca .sheet-header .portrait { box-shadow:0 0 0 2px #0f1a2e, 0 0 0 4px #c9a24a, 0 0 16px rgba(201,162,74,.5); }
+body.marca-cronicas .marca .sheet-header .shield { background:linear-gradient(#e8cd78,#8a6a22); border:none; color:#0f1a2e; filter:drop-shadow(0 0 8px rgba(201,162,74,.6)); }
+body.marca-cronicas .marca .sheet-header .shield b { color:#0f1a2e; } body.marca-cronicas .marca .sheet-header .shield small { color:#3a2c08; }
+body.marca-cronicas .marca.sheet .ability:hover { box-shadow:inset 0 2px 0 #fff, 0 0 0 2px #c9a24a, 0 6px 14px rgba(15,26,46,.4); }
+body.marca-cronicas .marca nav.tabs a.active { box-shadow:0 0 12px rgba(201,162,74,.7); }
+
+/* --- Estelar: HUD de nave, barras segmentadas, soportes de esquina --- */
+body.marca-estelar .marca .bar { border:1px solid #4fd8ff; border-radius:0; background:#04080d; box-shadow:0 0 8px rgba(79,216,255,.25); }
+body.marca-estelar .marca .bar .fill { background:repeating-linear-gradient(90deg,#4fd8ff 0 9px,transparent 9px 11px); }
+body.marca-estelar .marca .bar.hp .fill { background:repeating-linear-gradient(90deg,#ff5a4a 0 9px,transparent 9px 11px); filter:drop-shadow(0 0 4px rgba(255,90,74,.7)); }
+body.marca-estelar .marca .bar.xp .fill { filter:drop-shadow(0 0 4px rgba(79,216,255,.7)); }
+body.marca-estelar .marca .bar .fill::after { background:linear-gradient(rgba(255,255,255,.25),transparent 50%); }
+body.marca-estelar .marca a.btn, body.marca-estelar .marca button.btn { background:transparent; border:1px solid #4fd8ff; border-radius:0; color:#9fe3f7; clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px); letter-spacing:.08em; text-transform:uppercase; }
+body.marca-estelar .marca a.btn:hover { background:rgba(79,216,255,.18); color:#fff; box-shadow:0 0 10px rgba(79,216,255,.6); }
+body.marca-estelar .marca .ability { background-image:linear-gradient(#4fd8ff,#4fd8ff),linear-gradient(#4fd8ff,#4fd8ff),linear-gradient(#4fd8ff,#4fd8ff),linear-gradient(#4fd8ff,#4fd8ff),linear-gradient(#4fd8ff,#4fd8ff),linear-gradient(#4fd8ff,#4fd8ff),linear-gradient(#4fd8ff,#4fd8ff),linear-gradient(#4fd8ff,#4fd8ff); background-repeat:no-repeat;
+  background-size:12px 2px,2px 12px,12px 2px,2px 12px,12px 2px,2px 12px,12px 2px,2px 12px; background-position:0 0,0 0,100% 0,100% 0,0 100%,0 100%,100% 100%,100% 100%; }
+body.marca-estelar .marca .ability:hover { box-shadow:0 0 14px rgba(79,216,255,.4), inset 0 0 18px rgba(79,216,255,.1); }
+body.marca-estelar .marca ul.items li > img { background:#06101a; border:1px solid #4fd8ff; box-shadow:inset 0 0 8px rgba(79,216,255,.35); }
+body.marca-estelar .marca ul.items li:hover { box-shadow:0 0 12px rgba(79,216,255,.3); border-left-color:#4fd8ff; }
+body.marca-estelar .marca .sheet-header .shield { filter:drop-shadow(0 0 8px rgba(255,176,0,.55)); }
+body.marca-estelar .marca .sheet-header .level-orb { box-shadow:inset 0 0 0 1px #4fd8ff, 0 0 10px rgba(79,216,255,.4); }
