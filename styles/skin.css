@@ -914,3 +914,55 @@ body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges
   body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges .shield { width:70px!important; min-width:70px; height:78px!important; }
   body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges .badge { min-width:50px; }
 }
+
+/* ===== Rediseño 21: la barra lateral llena la altura, y barra, pestañas y contenido comparten materiales ===== */
+@container ficha (min-width:780px){
+  /* el retrato absorbe la altura sobrante: no queda hueco bajo las barras */
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap { flex:1 1 0!important; min-height:230px; display:flex; align-self:stretch; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header img.portrait { aspect-ratio:auto!important; height:100%!important; min-height:230px; object-position:50% 20%; }
+  /* etiquetas de ranura sin pisar el contenido */
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot { min-height:46px!important; padding:19px 8px 5px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot > label,
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot > span:first-child { top:3px; line-height:1; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot .slot-name,
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot .slot-pick { display:flex; align-items:center; gap:6px; line-height:1.15; }
+  /* conjuros: botones en fila, sin columna estrecha */
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) .spell-top { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) .spell-top .btn { white-space:nowrap; flex:0 0 auto; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) section.tab { padding-inline:20px; }
+}
+
+/* Aventuras: la tinta y el papel se tocan; la pestaña activa es la propia hoja */
+@container ficha (min-width:780px){
+  body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs { box-shadow:0 6px 8px -6px rgba(26,17,10,.45); position:relative; z-index:1; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header { box-shadow:inset -10px 0 14px -10px #000; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .portrait { border:3px solid #b8892b; box-shadow:0 0 0 2px #1a110a, 0 6px 14px rgba(0,0,0,.55); }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header input.name { border-bottom:1px solid #b8892b; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ribbon > em { color:#f4e6c2; -webkit-text-fill-color:#f4e6c2; }
+}
+
+/* Crónicas: hierro y carmesí también en el contenido */
+@container ficha (min-width:780px){
+  body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header { box-shadow:inset -12px 0 16px -12px #000; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) nav.tabs { box-shadow:0 5px 8px -5px rgba(0,0,0,.55); position:relative; z-index:1; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .ribbon > em { color:#3a2a1c; -webkit-text-fill-color:#3a2a1c; font-weight:700; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .spell-level h3.ribbon { align-items:center; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .spell-level h3.ribbon em input { background:#f1ecdc; color:#3a2a1c; border:2px ridge #7a8089; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) section.tab { background:linear-gradient(#cfc7b2 0,transparent 26px); }
+}
+
+/* Estelar: el contenido es otro panel de cristal, con el mismo borde cian que la barra */
+@container ficha (min-width:780px){
+  body.marca-estelar .marca.sheet.actor:not(.npc) section.tab { background:linear-gradient(rgba(79,216,255,.10),transparent 120px); }
+  body.marca-estelar .marca.sheet.actor:not(.npc) nav.tabs { border-bottom:1px solid rgba(79,216,255,.45); box-shadow:0 8px 14px -10px rgba(79,216,255,.5); }
+  body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header { box-shadow:inset -14px 0 18px -14px rgba(79,216,255,.35); }
+  body.marca-estelar .marca.sheet.actor:not(.npc) .spell-level h3.ribbon em,
+  body.marca-estelar .marca.sheet.actor:not(.npc) .spell-level h3.ribbon em input { color:#bfeeff; -webkit-text-fill-color:#bfeeff; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) .spell-level h3.ribbon em input { background:rgba(79,216,255,.10); border:1px solid rgba(79,216,255,.5); }
+}
+@container ficha (min-width:780px){
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .abilities { display:grid!important; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px!important; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ability .ab-name { letter-spacing:.04em; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) h3.ribbon > em,
+  body.marca-estelar .marca.sheet.actor:not(.npc) h3.ribbon > em b { color:#bfeeff!important; -webkit-text-fill-color:#bfeeff!important; }
+}
