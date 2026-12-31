@@ -680,6 +680,8 @@
  "MARCA.Est.MutScore": "Característica de Mutación (MUT)",
  "MARCA.Est.PsiScore": "Característica Psiónica (PSI)",
  "MARCA.Est.PP": "Puntos de poder",
+ "MARCA.Est.NMutHint": "NMut: valor derivado de la característica de Mutación.",
+ "MARCA.Est.NPPHint": "NPP: valor derivado de la característica Psiónica; los psíquicos suman además la mitad de su nivel.",
  "MARCA.Est.Power": "Poder psiónico",
  "MARCA.Est.PowerLevel": "Nivel de poder (coste en puntos de poder)",
  "MARCA.Est.NoPP": "{name} cuesta {cost} puntos de poder y solo quedan {have}.",

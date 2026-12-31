@@ -47,10 +47,10 @@ function stanceList(actor) {
 }
 
 /** Reduce el tamaño del nombre de la cabecera hasta que quepa entero. */
-export function ajustarNombre(root) {
+export function ajustarNombre(root, min = 15) {
   const el = root?.querySelector?.("input.name"); if (!el) return;
   const fit = () => { el.style.fontSize = ""; let fs = parseFloat(getComputedStyle(el).fontSize);
-    for (let i = 0; i < 12 && el.scrollWidth > el.clientWidth + 1 && fs > 15; i++) { fs *= 0.92; el.style.fontSize = fs + "px"; }
+    for (let i = 0; i < 40 && el.scrollWidth > el.clientWidth + 1 && fs > min; i++) { fs *= 0.92; el.style.fontSize = fs + "px"; }
     el.title = el.value; };
   fit(); el.addEventListener("input", fit);
 }

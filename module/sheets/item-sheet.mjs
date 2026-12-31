@@ -5,7 +5,7 @@ const TE = () => foundry.applications.ux.TextEditor.implementation;
 const L = k => game.i18n.localize(k);
 
 import { MASTERY_TABLES } from "../mastery.mjs";
-import { insideContainer } from "./actor-sheets.mjs";
+import { insideContainer, ajustarNombre } from "./actor-sheets.mjs";
 export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "item"], position: { width: 640, height: 640 }, window: { resizable: true }, form: { submitOnChange: true },
@@ -30,6 +30,11 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   };
   static PARTS = { body: { template: "systems/marca-del-este/templates/item/item-sheet.hbs", scrollable: [".item-scroll"] } };
   async render(options = {}, _options = {}) { if (foreign(this.document)) return this; return super.render(options, _options); }
+
+  _onRender(context, options) {
+    super._onRender?.(context, options);
+    ajustarNombre(this.element, 12);
+  }
 
   async _prepareContext(options) {
     const ctx = await super._prepareContext(options);

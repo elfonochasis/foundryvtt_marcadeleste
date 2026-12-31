@@ -750,3 +750,7 @@ body.marca-estelar .marca.toolkit table td[colspan] { background:rgba(79,216,255
 .marca-card .actions button { flex:1 1 auto; min-width:max-content; white-space:nowrap; letter-spacing:.03em; font-size:.9rem; padding:3px 6px; }
 .marca-card .actions button .gi { display:none; }
 body.marca-estelar .marca .spell-level h3.ribbon em { font-size:.78rem; font-style:normal; letter-spacing:.1em; text-transform:uppercase; font-variant-numeric:tabular-nums; }
+.combat-sidebar .marca-side-note { color:#b9ab8d; }
+body.marca-estelar .combat-sidebar .marca-side-note { color:#8fb7c9; }
+body[class*="marca-"] .journal-entry-page .journal-page-content table { display:block; max-width:100%; overflow-x:auto; font-size:.92em; }
+body[class*="marca-"] .journal-entry-page .journal-page-content :is(th,td) { padding:3px 6px; }
