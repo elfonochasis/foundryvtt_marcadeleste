@@ -264,7 +264,7 @@ body.marca-estelar { --m-ink:#e4e0d4; --m-ink-soft:#9a978c; --m-parch:#15181d; -
 .marca-card header { display:flex; align-items:center; gap:8px; padding:5px 8px; border-bottom:1px solid var(--c-line); }
 .marca-card header img { width:32px; height:32px; flex:none; object-fit:cover; border:1px solid var(--c-line); border-radius:2px; background:#1b1b1b; }
 .marca-card .head-text { display:flex; flex-direction:column; min-width:0; }
-.marca-card h4 { margin:0; padding:0; border:none; font-family:var(--c-title); font-weight:400; font-size:1.2rem; letter-spacing:.03em; line-height:1.15; color:var(--c-ink); overflow-wrap:anywhere; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.marca-card h4 { margin:0; padding:0; border:none; font-family:var(--c-title); font-weight:400; font-size:1.2rem; letter-spacing:.03em; line-height:1.15; color:var(--c-ink); overflow-wrap:anywhere; display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden; }
 .marca-card header small { font-size:.85rem; letter-spacing:.12em; text-transform:uppercase; color:var(--c-soft); }
 .marca-card .kind { margin-left:auto; color:var(--c-soft); } .marca-card .kind.gi { width:1.4em; height:1.4em; }
 .marca-card .dice-line { display:flex; align-items:center; justify-content:center; gap:8px; padding:8px 8px 0; flex-wrap:wrap; }

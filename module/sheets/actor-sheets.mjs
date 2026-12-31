@@ -46,6 +46,15 @@ function stanceList(actor) {
   return { stance, others };
 }
 
+/** Reduce el tamaño del nombre de la cabecera hasta que quepa entero. */
+export function ajustarNombre(root) {
+  const el = root?.querySelector?.("input.name"); if (!el) return;
+  const fit = () => { el.style.fontSize = ""; let fs = parseFloat(getComputedStyle(el).fontSize);
+    for (let i = 0; i < 12 && el.scrollWidth > el.clientWidth + 1 && fs > 15; i++) { fs *= 0.92; el.style.fontSize = fs + "px"; }
+    el.title = el.value; };
+  fit(); el.addEventListener("input", fit);
+}
+
 export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "actor"], position: { width: 860, height: 900 }, window: { resizable: true },
@@ -189,6 +198,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   _onRender(context, options) {
     super._onRender?.(context, options);
+    ajustarNombre(this.element);
     const DD = foundry.applications.ux.DragDrop.implementation;
     if (!this._marcaDD) this._marcaDD = new DD({ dragSelector: "[data-item-id]", dropSelector: null,
       permissions: { dragstart: () => this.isEditable, drop: () => this.isEditable },
@@ -314,6 +324,7 @@ export class MarcaNpcSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   }
   _onRender(context, options) {
     super._onRender?.(context, options);
+    ajustarNombre(this.element);
     const DD = foundry.applications.ux.DragDrop.implementation;
     if (!this._marcaDD) this._marcaDD = new DD({ dragSelector: "[data-item-id]", dropSelector: null,
       permissions: { dragstart: () => this.isEditable, drop: () => this.isEditable },
