@@ -966,3 +966,29 @@ body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges
   body.marca-estelar .marca.sheet.actor:not(.npc) h3.ribbon > em,
   body.marca-estelar .marca.sheet.actor:not(.npc) h3.ribbon > em b { color:#bfeeff!important; -webkit-text-fill-color:#bfeeff!important; }
 }
+
+/* ===== Rediseño 22: el retrato es el fondo de toda la barra lateral, sin marco, con un filtro de color y los datos encima ===== */
+@container ficha (min-width:780px){
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header { position:relative; overflow:hidden; isolation:isolate; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header > *:not(.portrait-wrap) { position:relative; z-index:1; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap { position:absolute!important; inset:0; z-index:0!important; width:auto!important; min-height:0!important; flex:none!important; align-self:auto!important; margin:0; padding:0; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header img.portrait { position:absolute; inset:0; width:100%!important; height:100%!important; min-height:0!important; object-fit:cover; object-position:50% 25%; border:0!important; border-radius:0!important; box-shadow:none!important; outline:0; clip-path:none!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap::after { content:""; position:absolute; inset:0; pointer-events:none; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header input.name { text-shadow:0 2px 6px rgba(0,0,0,.85); background:transparent!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-main { margin-top:auto; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot { backdrop-filter:blur(3px); }
+}
+@container ficha (min-width:780px){
+  body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header { background:#1a110a; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap::after { background:linear-gradient(rgba(26,17,10,.55) 0,rgba(26,17,10,0) 22%,rgba(26,17,10,.15) 45%,rgba(26,17,10,.88) 72%,#1a110a 100%), linear-gradient(rgba(184,137,43,.18),rgba(184,137,43,.18)); mix-blend-mode:normal; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header img.portrait { filter:sepia(.35) contrast(1.05) saturate(.9); }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .slot { background:rgba(26,17,10,.62)!important; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header { background:#1b1e22; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap::after { background:linear-gradient(rgba(27,30,34,.6) 0,rgba(27,30,34,0) 22%,rgba(27,30,34,.2) 45%,rgba(20,22,26,.9) 72%,#14161a 100%), linear-gradient(rgba(142,27,27,.16),rgba(142,27,27,.16)); }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header img.portrait { filter:grayscale(.3) contrast(1.08); }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .slot { background:rgba(27,30,34,.7)!important; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header { background:#050a12; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap::after { background:linear-gradient(rgba(5,10,18,.6) 0,rgba(5,10,18,0) 22%,rgba(8,30,48,.25) 45%,rgba(5,10,18,.9) 72%,#050a12 100%), linear-gradient(rgba(79,216,255,.16),rgba(79,216,255,.16)); mix-blend-mode:normal; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header img.portrait { filter:saturate(.8) contrast(1.1) hue-rotate(-8deg); }
+  body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .slot { background:rgba(5,10,18,.62)!important; }
+}
