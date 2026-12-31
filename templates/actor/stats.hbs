@@ -18,6 +18,25 @@
         </div>
         {{/each}}
       </div>
+      <h3 class="ribbon"><span>{{localize "MARCA.Equipped"}}</span></h3>
+      <ul class="items equipped-gear">
+        {{#each equippedGear}}
+        <li data-item-id="{{id}}"><img src="{{img}}" alt="">
+          {{#if isWeapon}}
+          <span class="n">{{name}}<small>{{system.properties}}{{#if system.crit}} · {{system.crit}}{{/if}}</small></span>
+          <span class="tag dmg">{{system.damage}}{{#if system.bonus}} {{numberFormat system.bonus sign=true}}{{/if}}</span>
+          <a data-action="rollAttack" title="{{localize 'MARCA.Attack'}}"><i class="gi gi-attack"></i></a>
+          <a data-action="rollDamage" title="{{localize 'MARCA.Damage'}}"><i class="gi gi-damage"></i></a>
+          <a data-action="itemEquip" class="on" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-weapon"></i></a>
+          {{else}}
+          <span class="n">{{name}}<small>{{system.onlyFor}}</small></span>
+          <span class="tag">{{numberFormat system.acBonus sign=true}} {{localize "MARCA.AC"}}</span>
+          {{#if ../isD20}}{{#if system.checkPenalty}}<span class="tag pen">{{system.checkPenalty}}</span>{{/if}}{{/if}}
+          <a data-action="itemEquip" class="on" title="{{localize 'MARCA.Equipped'}}"><i class="gi gi-equip-armor"></i></a>
+          {{/if}}
+        </li>
+        {{else}}<li class="empty-row">{{localize "MARCA.DropHint"}}</li>{{/each}}
+      </ul>
     </div>
     <div class="col">
       {{#if isOSR}}

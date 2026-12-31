@@ -185,7 +185,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       saves: M_.saves.map(k => ({ key: k, label: `MARCA.Saves.${k}`, value: sys.saves[k] })),
       sanity: OP.sanityOn() ? OP.sanityOf(actor) : null, extras: sys.extras, mastery: this._showMastery() ? sys.mastery : null,
       reqWarnings: sys.class1 ? M.requirementWarnings(actor, sys.class1) : [],
-      weapons: rows(byType("weapon")), armors: rows(byType("armor")), gear: arrange(actor, rows(byType("equipment"))), consumables: arrange(actor, rows(byType("consumable"))),
+      weapons: rows(byType("weapon")), armors: rows(byType("armor")), equippedGear: [...rows(byType("weapon")).filter(r => r.system.equipped).map(r => ({ ...r, isWeapon: true })), ...rows(byType("armor")).filter(r => r.system.equipped)], gear: arrange(actor, rows(byType("equipment"))), consumables: arrange(actor, rows(byType("consumable"))),
       coins: v.coins.map(c => ({ ...c, count: sys.money[c.key] })),
       spellLevels: levels, ...stanceList(actor),
       classCards: [classCard(sys.class1, lvl), classCard(sys.class2, sys.level2)].filter(Boolean),

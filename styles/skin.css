@@ -992,3 +992,32 @@ body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges
   body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header img.portrait { filter:saturate(.8) contrast(1.1) hue-rotate(-8deg); }
   body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .slot { background:rgba(5,10,18,.62)!important; }
 }
+
+/* ===== Rediseño 23: características compactas; la primera pestaña deja sitio al equipo en uso ===== */
+@container ficha (min-width:780px){
+  .marca.sheet.actor:not(.npc) .equipped-gear { margin-bottom:6px; }
+  .marca.sheet.actor:not(.npc) .equipped-gear li.empty-row { font-size:.85rem; }
+  .marca.sheet.actor:not(.npc) [data-tab="stats"] .abilities { gap:8px!important; }
+  /* Aventuras: nombre arriba, cifra y modificador en la misma fila */
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ability { display:grid!important; grid-template-columns:1fr auto; grid-template-areas:"name name" "score mod"; align-items:center; justify-items:center; padding:0 0 6px!important; box-shadow:3px 3px 0 #15110e; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ability.primary { box-shadow:3px 3px 0 #a3241a; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ability .ab-name { grid-area:name; justify-self:stretch; padding:3px 4px; font-size:.72rem; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ability .ab-score { grid-area:score; width:auto; height:46px; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ability .ab-score input { width:64px; height:46px; font-size:2.2rem; }
+  body.marca-aventuras .marca.sheet.actor:not(.npc) .ability .ab-mod { grid-area:mod; margin:0 12px 0 0; width:32px; height:32px; line-height:32px; font-size:1.1rem; }
+  /* Crónicas: escudo y modificador más pequeños, mismas áreas */
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .ability { grid-template-columns:78px 1fr!important; row-gap:2px!important; padding-bottom:6px!important; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .ability .ab-score { width:60px!important; height:52px!important; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .ability .ab-score input { width:60px!important; height:52px!important; font-size:2rem!important; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .ability .ab-mod { font-size:1.2rem!important; padding:0 10px!important; }
+  body.marca-cronicas .marca.sheet.actor:not(.npc) .ability .ab-extra { font-size:.8rem; }
+  /* Estelar: anillo más pequeño */
+  body.marca-estelar .marca.sheet.actor:not(.npc) .ability { padding:8px 6px 6px!important; gap:0; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) .ability .ab-score { width:64px!important; height:64px!important; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) .ability .ab-score input { width:44px!important; height:44px!important; margin:10px!important; font-size:1.7rem!important; }
+  body.marca-estelar .marca.sheet.actor:not(.npc) .ability .ab-mod { font-size:1.05rem!important; }
+}
+@container ficha (min-width:780px){
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) section.tab[data-tab="stats"] { padding-top:8px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) section.tab[data-tab="stats"] .col > h3.ribbon:first-child { margin-top:0!important; }
+}
