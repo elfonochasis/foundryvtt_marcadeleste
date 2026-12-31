@@ -1021,3 +1021,35 @@ body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges
   body[class*="marca-"] .marca.sheet.actor:not(.npc) section.tab[data-tab="stats"] { padding-top:8px!important; }
   body[class*="marca-"] .marca.sheet.actor:not(.npc) section.tab[data-tab="stats"] .col > h3.ribbon:first-child { margin-top:0!important; }
 }
+
+/* ===== Rediseño 24: valores centrados, cajas alineadas y sin solapes ===== */
+/* barras de PX y PG de la cabecera: contenido centrado sobre el relleno */
+.marca.sheet.actor header.sheet-header .bar:not(.enc) { display:flex; align-items:center; justify-content:center; min-height:26px; }
+.marca.sheet.actor header.sheet-header .bar:not(.enc) > span { position:relative; z-index:1; display:inline-flex; align-items:center; justify-content:center; gap:5px; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.marca.sheet.actor header.sheet-header .bar:not(.enc) input { width:4.4ch; min-width:0; padding:0; text-align:center; font-variant-numeric:tabular-nums; }
+.marca.sheet.actor header.sheet-header .bar:not(.enc) .levelup { position:absolute; right:4px; z-index:2; }
+.marca.sheet.actor header.sheet-header .vitals { gap:8px; align-items:center; }
+@container ficha (min-width:780px){
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot { min-height:50px!important; padding:22px 8px 6px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot > .slot-label { top:4px; }
+}
+/* cajas de combate: etiqueta de dos líneas para todas, valor siempre centrado en el mismo sitio */
+.marca.sheet.actor .combat-banner .cb { display:flex; flex-direction:column; justify-content:flex-start; align-items:stretch; }
+.marca.sheet.actor .combat-banner .cb > small:first-child { display:flex; align-items:center; justify-content:center; min-height:2.5em; text-align:center; line-height:1.15; }
+.marca.sheet.actor .combat-banner .cb > b, .marca.sheet.actor .combat-banner .cb > input { display:block; width:100%; text-align:center; font-variant-numeric:tabular-nums; box-sizing:border-box; }
+.marca.sheet.actor .combat-banner .cb > input { max-width:none; margin:0; }
+.marca.sheet.actor .combat-banner .cb > b + input { width:60%; margin:2px auto 0; font-size:.85rem; }
+.marca.sheet.actor .combat-banner .cb > small.alt { text-align:center; }
+/* equipo: buscador y botón de favoritos a la misma altura, movimiento alineado a la derecha */
+.marca.sheet.actor .inv-tools { display:flex; align-items:stretch; gap:6px; }
+.marca.sheet.actor .inv-tools .inv-search { flex:1 1 auto; min-width:0; height:34px; margin:0; box-sizing:border-box; }
+.marca.sheet.actor .inv-tools .btn { flex:0 0 40px; height:34px; padding:0; display:inline-flex; align-items:center; justify-content:center; margin:0; }
+.marca.sheet.actor .line.mov { display:flex; justify-content:flex-end; align-items:center; margin:2px 0 4px; }
+.marca.sheet.actor .line.mov label { display:inline-flex; align-items:center; gap:6px; }
+.marca.sheet.actor .line.mov input { width:56px; text-align:center; }
+/* cintas largas: una sola línea */
+.marca.sheet.actor h3.ribbon > span { white-space:nowrap; }
+.marca.sheet.actor header.sheet-header .bar:not(.enc) input { box-sizing:content-box!important; width:4.6ch!important; padding:0 2px!important; flex:none; }
+.marca.sheet.actor .line.mov { margin:0!important; min-height:0!important; }
+.marca.sheet.actor header.sheet-header .bar.xp:not(.enc) input { width:60px!important; }
+.marca.sheet.actor header.sheet-header .bar.hp:not(.enc) input { width:44px!important; }
