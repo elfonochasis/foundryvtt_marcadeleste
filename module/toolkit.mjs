@@ -1,6 +1,7 @@
 /* Herramientas del Director: hoja de grupo, exploración, tiradas de grupo y generadores */
 import * as M from "./macros.mjs";
 import { card, ICONS, buildCard } from "./chat.mjs";
+import { aplicarModo } from "./compat.mjs";
 import { assignSelected, SIDES } from "./combat.mjs";
 import { askNumber } from "./rules.mjs";
 import { splitAmount } from "./util.mjs";
@@ -39,18 +40,18 @@ export async function light(kind = "torch") { const X = tkEngine(); return light
 /** Tirada de grupo: cada actor tira su salvación (Aventuras) o prueba (Crónicas) */
 export async function groupRoll(actors, kind, key, { secret = false } = {}) {
   const E = CONFIG.MARCA.engine, rows = [], title = kind === "save" ? L("MARCA.Saves." + key) : L("MARCA.Abilities." + key);
-  CONFIG.MARCA.rollMode = secret ? "gmroll" : null;
+  CONFIG.MARCA.messageMode = secret ? "gm" : null;
   try {
     for (const a of actors) {
       const msg = await (kind === "save" ? E.rollSave(a, key) : E.rollAbility(a, key));
       const out = msg?.flags?.["marca-del-este"]?.outcome, total = msg?.rolls?.[0]?.total;
       if (msg) rows.push([a.name, `${total ?? "—"} ${out === "success" ? "✔" : out === "fail" ? "✘" : ""}`]);
     }
-  } finally { CONFIG.MARCA.rollMode = null; }
+  } finally { CONFIG.MARCA.messageMode = null; }
   if (!rows.length) return;
   const ok = rows.filter(r => r[1].includes("✔")).length;
   const data = { content: buildCard({ title: L("MARCA.Tk.GroupSummary"), subtitle: title, icon: ICONS.save, rows, outcome: { type: "info", label: `${ok} / ${rows.length} ✔` } }) };
-  if (secret) ChatMessage.applyRollMode?.(data, "gmroll");
+  if (secret) aplicarModo(data, "gm");
   return ChatMessage.implementation.create(data);
 }
 

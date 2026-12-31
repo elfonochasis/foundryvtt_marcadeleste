@@ -1,5 +1,6 @@
 /* Tarjetas de chat con el estilo de la hoja y del juego activo */
 import { resolveTargets, applyTo } from "./damage.mjs";
+import { aplicarModo } from "./compat.mjs";
 const L = k => game.i18n.localize(k);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const sgn = n => (n < 0 ? "−" : "+") + Math.abs(n);
@@ -41,7 +42,7 @@ export function card(opts) {
   const tg = (opts.targets ?? []).filter(t => t.actor);
   if (tg.length) opts = { ...opts, rows: [[L("MARCA.Chat.TargetName"), tg.map(t => t.name).join(", ")], ...(opts.rows ?? [])] };
   const data = { content: buildCard(opts), flags: { "marca-del-este": { theme: CONFIG.MARCA.variant.theme, outcome: opts.outcome?.type ?? null, targets: tg.map(t => t.document?.uuid).filter(Boolean) } } };
-  if (CONFIG.MARCA.rollMode && ChatMessage.applyRollMode) ChatMessage.applyRollMode(data, CONFIG.MARCA.rollMode);
+  if (CONFIG.MARCA.messageMode) aplicarModo(data, CONFIG.MARCA.messageMode);
   if (actor) data.speaker = ChatMessage.getSpeaker({ actor });
   if (roll) { data.rolls = [roll]; data.sound = CONFIG.sounds.dice; }
   return ChatMessage.implementation.create(data);
