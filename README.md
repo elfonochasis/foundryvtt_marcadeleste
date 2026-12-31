@@ -2,6 +2,8 @@
 
 # La Marca del Este para FoundryVTT
 
+> **Sistema oficial**, publicado con la autorización expresa de la editorial. *La Marca del Este* y sus textos pertenecen a sus autores y editoriales; para jugar necesitas los manuales originales. El sistema lo recuerda al iniciar un mundo.
+
 [![Última versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_marcadeleste?label=versi%C3%B3n)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest)
 ![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
 [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_marcadeleste/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_marcadeleste/releases)
@@ -316,7 +318,7 @@ Las capturas de `docs/img` se generan sin Foundry, con las plantillas reales y l
 
 ## Créditos
 - Suplementos oficiales de Aventuras en la Marca del Este: Tomo de magia, Manual de psiónica, Bestiario, La ciudad de Xorandor, Vestir el megadungeon y Compendio de reglas.
-- Basado en **Aventuras en la Marca del Este** (Caja Roja) y **Crónicas de la Marca**. Proyecto de aficionados, sin ánimo de lucro; no incluye los manuales.
+- Basado en **Aventuras en la Marca del Este** (Caja Roja) y **Crónicas de la Marca**. Sistema oficial, publicado con la autorización expresa de la editorial, sin ánimo de lucro; no incluye los manuales.
 - Texturas de papel, cuero y chapa de [ambientCG](https://ambientcg.com) (CC0) y tipografías Cinzel, Cormorant SC y Rajdhani (SIL OFL), autoalojadas; detalle en `assets/CREDITS.md`.
 - Aspecto por ambientación (`styles/skin.css`): cabecera de héroe oscura con retrato enmarcado y sello de nivel (lacre en Aventuras, hexágono dorado en Crónicas, celda biselada en La Marca Estelar), cintas de sección en relieve, marcos propios (costura de cuero, filete de latón, esquinas cortadas) y tarjetas de chat con la tirada como protagonista. El importador de escenas y los diálogos de confirmación y tirada usan también la piel de cada ambientación (con la ayuda del importador en un tooltip). Inventario, hojas de objeto y PNJ y herramientas del director siguen el mismo lenguaje (leyendas de sección con forma propia, tablas y cifras de sesión con relieve, notas explicativas pasadas a tooltips). La pestaña de atributos tiene composición propia: franja de medallones sobre cuero en Aventuras, placas horizontales con número y modificador en Crónicas y lecturas con anillo de progreso en La Marca Estelar; los mismos campos y acciones en las tres. Combate, habilidades, conjuros, rasgos y biografía usan el mismo lenguaje: cintas, cuadros de combate, filas con retrato enmarcado, tarjetas de clase y pestañas propias de cada ambientación. Solo CSS/SVG propio y las texturas y tipografías libres anteriores. Última revisión (Rediseño 9): Aventuras imita el D&D clásico (papel cuadriculado crema, tinta negra y rojo, sombras duras, características como casillas de hoja de personaje); Crónicas, la fantasía moderna tipo 3.5 (azul real, acero y oro, placas biseladas y gemas hexagonales); La Marca Estelar conserva su terminal y solo recibe ajustes.
 - Iconos de [game-icons.net](https://game-icons.net) (licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); autores en `icons/gi/CREDITS.md`).
