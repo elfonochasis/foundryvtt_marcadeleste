@@ -759,3 +759,158 @@ body[class*="marca-"] .journal-entry-page .journal-page-content :is(th,td) { pad
 prose-mirror.inactive { height: auto; overflow: visible; }
 prose-mirror.inactive > .editor-content { position: relative; height: auto; overflow: visible; inset: auto; }
 prose-mirror.active { min-height: 260px; }
+/* ===== Rediseño 20: hoja de personaje con barra lateral (Aventuras 1, Crónicas 2, Estelar 2). El retrato manda; la ventana ancha usa el espacio, la estrecha vuelve a la maqueta anterior. ===== */
+.marca.sheet.actor:not(.npc){container:ficha / inline-size}
+@container ficha (min-width:780px){
+body.marca-aventuras .marca.sheet.actor:not(.npc) .window-content{padding:0!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs{display:flex;gap:0;margin:0}
+body.marca-aventuras .marca.sheet.actor:not(.npc) section.tab{overflow:auto}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .slot{min-height:50px!important;height:auto!important;padding-top:20px!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .bar span{text-shadow:0 0 3px #000,0 0 3px #000!important}
+
+body.marca-aventuras .marca.sheet.actor:not(.npc) .window-content{display:grid!important;grid-template-columns:300px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header{grid-column:1;grid-row:1/3;display:flex!important;flex-direction:column;align-items:stretch;gap:12px;padding:16px 16px 18px;overflow:auto;position:relative}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .head-main{display:flex;flex-direction:column;gap:10px;min-width:0;width:100%}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header input.name{width:100%;font-size:1.35rem!important;text-align:center}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .slots{display:flex;flex-direction:column;gap:6px}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .slot{flex:0 0 auto}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .vitals{display:flex;flex-direction:column;align-items:stretch;gap:10px;position:static}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .bars{width:100%}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .level-orb{align-self:center}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .hp-tools{display:flex;justify-content:center;gap:14px;flex-direction:row}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .head-badges{display:flex;justify-content:center;align-items:flex-end;gap:10px;position:static;order:-1}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs{grid-column:2;grid-row:1;flex-wrap:wrap}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs a{font-size:.78rem!important;letter-spacing:.03em!important;padding:8px 9px!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) section.tab{grid-column:2;grid-row:2;padding:14px 20px 20px}
+
+body.marca-aventuras .marca.sheet.actor:not(.npc){--lat:#2b1d12}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header{background:linear-gradient(#2b1d12,#1a110a)!important;color:#efe1bf;-webkit-text-fill-color:#efe1bf;border-right:4px double #b8892b;border-bottom:none!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header input.name{color:#f4e6c2!important;-webkit-text-fill-color:#f4e6c2!important;text-shadow:none;border-bottom:1px solid #b8892b!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .portrait{border:3px double #b8892b}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .slot,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .badge,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .level-orb{background:#3a2917!important;color:#f4e6c2!important;-webkit-text-fill-color:#f4e6c2!important;border-color:#8a6414!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .slot-label,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .badge small,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .level-orb small{color:#d8b76a!important;-webkit-text-fill-color:#d8b76a!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .shield{transform:scale(1.15)}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .hp-tools a{color:#d8b76a;-webkit-text-fill-color:#d8b76a}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs{background:#e9dcb8;border-bottom:3px solid #2b1d12;padding:0 8px}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs a{border:none;background:transparent;color:#3a2917;-webkit-text-fill-color:#3a2917;border-bottom:4px solid transparent;border-radius:0;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs a.active{border-bottom-color:#7d1f17;color:#7d1f17;-webkit-text-fill-color:#7d1f17;background:rgba(125,31,23,.08)}
+
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .slot-name,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .level-orb input,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .badge b{color:#f4e6c2!important;-webkit-text-fill-color:#f4e6c2!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .bar span,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .bar span input{color:#fff!important;-webkit-text-fill-color:#fff!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .shield b,body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .shield small{color:#7d1f17!important;-webkit-text-fill-color:#7d1f17!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs{height:auto!important;flex-wrap:nowrap!important;padding:0 4px!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs a:not(.active){color:#3a2917!important;-webkit-text-fill-color:#3a2917!important;background:transparent!important;opacity:1!important}
+body.marca-aventuras .marca.sheet.actor:not(.npc) nav.tabs a{flex:1 1 auto!important;white-space:nowrap;font-size:.7rem!important;letter-spacing:0!important;padding:9px 5px!important}
+
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap{align-self:stretch;width:100%}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header img.portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+body.marca-aventuras .marca.sheet.actor:not(.npc) header.sheet-header .head-badges{flex-direction:row!important;justify-content:center;align-items:center}
+}
+@container ficha (min-width:780px){
+body.marca-cronicas .marca.sheet.actor:not(.npc) .window-content{padding:0!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) nav.tabs{display:flex;gap:0;margin:0}
+body.marca-cronicas .marca.sheet.actor:not(.npc) section.tab{overflow:auto}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .slot{min-height:50px!important;height:auto!important;padding-top:20px!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .bar span{text-shadow:0 0 3px #000,0 0 3px #000!important}
+
+body.marca-cronicas .marca.sheet.actor:not(.npc) .window-content{display:grid!important;grid-template-columns:300px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header{grid-column:1;grid-row:1/3;display:flex!important;flex-direction:column;align-items:stretch;gap:12px;padding:16px 16px 18px;overflow:auto;position:relative}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .head-main{display:flex;flex-direction:column;gap:10px;min-width:0;width:100%}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header input.name{width:100%;font-size:1.35rem!important;text-align:center}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .slots{display:flex;flex-direction:column;gap:6px}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .slot{flex:0 0 auto}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .vitals{display:flex;flex-direction:column;align-items:stretch;gap:10px;position:static}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .bars{width:100%}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .level-orb{align-self:center}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .hp-tools{display:flex;justify-content:center;gap:14px;flex-direction:row}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .head-badges{display:flex;justify-content:center;align-items:flex-end;gap:10px;position:static;order:-1}
+body.marca-cronicas .marca.sheet.actor:not(.npc) nav.tabs{grid-column:2;grid-row:1;flex-wrap:wrap}
+body.marca-cronicas .marca.sheet.actor:not(.npc) nav.tabs a{font-size:.78rem!important;letter-spacing:.03em!important;padding:8px 9px!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) section.tab{grid-column:2;grid-row:2;padding:14px 20px 20px}
+
+body.marca-cronicas .marca.sheet.actor:not(.npc) .window-content{background:#d9d2c0!important;background-image:none!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header{background:repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 2px,transparent 2px 6px),linear-gradient(#2e3238,#1b1e22)!important;border-right:6px ridge #6d737c;border-bottom:none!important;color:#e3e0d6;-webkit-text-fill-color:#e3e0d6}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header input.name{color:#f1e6c8!important;-webkit-text-fill-color:#f1e6c8!important;text-shadow:0 2px 0 #000;font-size:1.6rem!important;border-bottom:2px solid #8e1b1b!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .portrait{border:4px ridge #8a9099;border-radius:90px 90px 6px 6px}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .slot,body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .badge,body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .level-orb{background:#3a3f47!important;color:#efe9d6!important;-webkit-text-fill-color:#efe9d6!important;border:2px ridge #7a8089!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .slot-label,body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header small{color:#c9b57a!important;-webkit-text-fill-color:#c9b57a!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .bar{background:#0f1113!important;border:2px solid #6d737c!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .hp-tools a{color:#d8c88f;-webkit-text-fill-color:#d8c88f}
+body.marca-cronicas .marca.sheet.actor:not(.npc) nav.tabs{background:#23272c;padding:0 10px;gap:4px;border-bottom:4px ridge #6d737c}
+body.marca-cronicas .marca.sheet.actor:not(.npc) nav.tabs a{background:linear-gradient(#4a5058,#31363c);color:#e5dcc0;-webkit-text-fill-color:#e5dcc0;border:2px solid #14171a;border-bottom:none;border-radius:3px 3px 0 0;text-transform:uppercase;letter-spacing:.07em;font-size:.8rem!important;font-weight:700;margin-top:8px}
+body.marca-cronicas .marca.sheet.actor:not(.npc) nav.tabs a.active{background:linear-gradient(#8e1b1b,#661212);color:#fff;-webkit-text-fill-color:#fff}
+body.marca-cronicas .marca.sheet.actor:not(.npc) h3.ribbon{background:none!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) h3.ribbon>span{background:linear-gradient(#8e1b1b,#661212)!important;color:#f6e7bd!important;-webkit-text-fill-color:#f6e7bd!important;padding:4px 18px!important;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 50%,100% 100%,0 100%)}
+body.marca-cronicas .marca.sheet.actor:not(.npc) .ability,body.marca-cronicas .marca.sheet.actor:not(.npc) .cb{background:#f1ecdc!important;border:3px ridge #7a8089!important;border-radius:2px}
+
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .slot-name,body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .level-orb input,body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .badge b{color:#f1e6c8!important;-webkit-text-fill-color:#f1e6c8!important}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .bar span,body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .bar span input{color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap{align-self:stretch;width:100%}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header img.portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+body.marca-cronicas .marca.sheet.actor:not(.npc) header.sheet-header .head-badges{flex-direction:row!important;justify-content:center;align-items:center}
+}
+@container ficha (min-width:780px){
+body.marca-estelar .marca.sheet.actor:not(.npc) .window-content{padding:0!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) nav.tabs{display:flex;gap:0;margin:0}
+body.marca-estelar .marca.sheet.actor:not(.npc) section.tab{overflow:auto}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .slot{min-height:50px!important;height:auto!important;padding-top:20px!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .bar span{text-shadow:0 0 3px #000,0 0 3px #000!important}
+
+body.marca-estelar .marca.sheet.actor:not(.npc) .window-content{display:grid!important;grid-template-columns:300px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header{grid-column:1;grid-row:1/3;display:flex!important;flex-direction:column;align-items:stretch;gap:12px;padding:16px 16px 18px;overflow:auto;position:relative}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-main{display:flex;flex-direction:column;gap:10px;min-width:0;width:100%}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header input.name{width:100%;font-size:1.35rem!important;text-align:center}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .slots{display:flex;flex-direction:column;gap:6px}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .slot{flex:0 0 auto}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .vitals{display:flex;flex-direction:column;align-items:stretch;gap:10px;position:static}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .bars{width:100%}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .level-orb{align-self:center}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .hp-tools{display:flex;justify-content:center;gap:14px;flex-direction:row}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges{display:flex;justify-content:center;align-items:flex-end;gap:10px;position:static;order:-1}
+body.marca-estelar .marca.sheet.actor:not(.npc) nav.tabs{grid-column:2;grid-row:1;flex-wrap:wrap}
+body.marca-estelar .marca.sheet.actor:not(.npc) nav.tabs a{font-size:.78rem!important;letter-spacing:.03em!important;padding:8px 9px!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) section.tab{grid-column:2;grid-row:2;padding:14px 20px 20px}
+
+body.marca-estelar .marca.sheet.actor:not(.npc) .window-content{background:radial-gradient(ellipse at 20% 0,#0f2a3d,#050a12 70%)!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header{background:linear-gradient(180deg,rgba(79,216,255,.10),rgba(79,216,255,.02))!important;border-right:1px solid rgba(79,216,255,.5);border-bottom:none!important;backdrop-filter:blur(4px);box-shadow:inset -20px 0 40px -30px #4fd8ff}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header input.name{color:#dff6ff!important;-webkit-text-fill-color:#dff6ff!important;text-shadow:0 0 12px #4fd8ff;letter-spacing:.14em;font-size:1.45rem!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .portrait{border-radius:50%;border:2px solid #4fd8ff;box-shadow:0 0 18px #4fd8ff88}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .bar{background:rgba(4,12,20,.8)!important;border:1px solid #4fd8ff!important;border-radius:3px}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .bar.hp .fill{background:linear-gradient(90deg,#ff5a4d,#ff8a5c)!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .bar.xp .fill{background:linear-gradient(90deg,#1e90ff,#4fd8ff)!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .slot,body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .badge,body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .level-orb{background:rgba(79,216,255,.08)!important;border:1px solid rgba(79,216,255,.6)!important;color:#dff6ff!important;-webkit-text-fill-color:#dff6ff!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .shield{filter:drop-shadow(0 0 10px #ffb00088)}
+body.marca-estelar .marca.sheet.actor:not(.npc) nav.tabs{padding:12px 20px 0;gap:8px;background:transparent;flex-wrap:wrap}
+body.marca-estelar .marca.sheet.actor:not(.npc) nav.tabs a{background:rgba(79,216,255,.08);border:1px solid rgba(79,216,255,.4);border-radius:999px;color:#bfeaff;-webkit-text-fill-color:#bfeaff;padding:5px 9px;clip-path:none;letter-spacing:.04em;font-size:.7rem!important;text-transform:uppercase}
+body.marca-estelar .marca.sheet.actor:not(.npc) nav.tabs a.active{background:#4fd8ff;color:#04111a;-webkit-text-fill-color:#04111a;box-shadow:0 0 14px #4fd8ff;font-weight:700}
+body.marca-estelar .marca.sheet.actor:not(.npc) .ability,body.marca-estelar .marca.sheet.actor:not(.npc) .cb,body.marca-estelar .marca.sheet.actor:not(.npc) .purse,body.marca-estelar .marca.sheet.actor:not(.npc) li{background:rgba(79,216,255,.06)!important;border:1px solid rgba(79,216,255,.35)!important;backdrop-filter:blur(3px);border-radius:6px!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) h3.ribbon{background:none!important;border-bottom:1px solid rgba(79,216,255,.5)!important}
+body.marca-estelar .marca.sheet.actor:not(.npc) h3.ribbon>span{background:none!important;color:#4fd8ff!important;-webkit-text-fill-color:#4fd8ff!important;letter-spacing:.22em}
+
+body.marca-estelar .marca.sheet.actor:not(.npc) h3.ribbon>span{color:#4fd8ff!important;-webkit-text-fill-color:#4fd8ff!important}
+
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .portrait-wrap{align-self:stretch;width:100%}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header img.portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges{flex-direction:row!important;justify-content:center;align-items:center}
+}
+@container ficha (min-width:780px){
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header img.portrait { aspect-ratio:5/6!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header { gap:10px!important; padding:14px 14px 14px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges { display:flex!important; flex-direction:row!important; flex-wrap:nowrap!important; justify-content:center!important; align-items:center!important; gap:8px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges .shield { transform:none!important; flex:none; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slots { gap:4px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .slot { min-height:40px!important; padding:15px 8px 4px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .vitals { display:grid!important; grid-template-columns:56px minmax(0,1fr); align-items:center; gap:8px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .vitals > .sanity-chip, body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .vitals > .hp-tools { grid-column:1 / -1; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .level-orb { align-self:center!important; }
+}
+@container ficha (min-width:780px){
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges .shield { width:76px!important; min-width:76px; height:84px!important; flex:none!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges .badge { flex:none; min-width:54px; }
+}
+@container ficha (min-width:780px){
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges { width:100%!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges .shield { width:70px!important; min-width:70px; height:78px!important; }
+  body[class*="marca-"] .marca.sheet.actor:not(.npc) header.sheet-header .head-badges .badge { min-width:50px; }
+}

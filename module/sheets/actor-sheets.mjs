@@ -57,7 +57,7 @@ export function ajustarNombre(root, min = 15) {
 
 export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   static DEFAULT_OPTIONS = {
-    classes: ["marca", "sheet", "actor"], position: { width: 860, height: 900 }, window: { resizable: true },
+    classes: ["marca", "sheet", "actor"], position: { width: 1000, height: 880 }, window: { resizable: true },
     form: { submitOnChange: true },
     actions: {
       addMastery: function () { return MA.addMasteryDialog(this.document); },
@@ -198,7 +198,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   _onRender(context, options) {
     super._onRender?.(context, options);
-    ajustarNombre(this.element);
+    ajustarNombre(this.element, 12);
     const DD = foundry.applications.ux.DragDrop.implementation;
     if (!this._marcaDD) this._marcaDD = new DD({ dragSelector: "[data-item-id]", dropSelector: null,
       permissions: { dragstart: () => this.isEditable, drop: () => this.isEditable },

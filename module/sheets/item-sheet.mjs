@@ -33,7 +33,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
 
   _onRender(context, options) {
     super._onRender?.(context, options);
-    ajustarNombre(this.element, 12);
+    
   }
 
   async _prepareContext(options) {
