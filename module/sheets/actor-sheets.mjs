@@ -105,7 +105,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       levelUp: function () { return M.levelUp(this.document); },
       chooseSlot: function (e, t) { return M.chooseFromList(t.dataset.slot, this.document); },
       removeSlot: function (e, t) { return this.document.items.get(t.dataset.id)?.delete(); },
-      itemEdit: function (e, t) { return itemOf(this, t).sheet.render(true); },
+      itemEdit: function (e, t) { return itemOf(this, t).sheet.render({ force: true }); },
       itemChat: function (e, t) { return M.chatFeature(this.document, itemOf(this, t)); },
       useFeature: function (e, t) { return M.useFeature(this.document, itemOf(this, t)); },
       usesUp: function (e, t) { const i = itemOf(this, t); return i.update({ "system.uses.value": Math.min(i.system.uses.max, i.system.uses.value + 1) }); },
@@ -119,7 +119,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         const i = itemOf(this, t);
         if (await foundry.applications.api.DialogV2.confirm({ window: { title: L("MARCA.Delete") }, content: `<p>${i.name}</p>` })) return i.delete();
       },
-      itemOpen: function (e, t) { return fromUuid(t.dataset.uuid).then(d => d?.sheet.render(true)); }
+      itemOpen: function (e, t) { return fromUuid(t.dataset.uuid).then(d => d?.sheet.render({ force: true })); }
     }
   };
   static PARTS = {
@@ -302,7 +302,7 @@ export class MarcaNpcSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
         await this.document.update({ "system.hp.value": v, "system.hp.max": v });
         return card({ actor: this.document, title: L("MARCA.HP"), subtitle: s.hdText, icon: ICONS.hp, roll: r });
       },
-      itemEdit: function (e, t) { return itemOf(this, t).sheet.render(true); },
+      itemEdit: function (e, t) { return itemOf(this, t).sheet.render({ force: true }); },
       itemChat: function (e, t) { return M.chatFeature(this.document, itemOf(this, t)); },
       itemDelete: async function (e, t) {
         const i = itemOf(this, t);

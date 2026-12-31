@@ -373,7 +373,7 @@ export async function useItem(uuid) {
   if (item.type === "spell") return castSpell(item.actor, item);
   if (item.type === "weapon") return rollAttack(item.actor, item);
   if (item.type === "consumable") return consume(item.actor, item);
-  return item.sheet.render(true);
+  return item.sheet.render({ force: true });
 }
 
 /* Asistente de creación de personaje (reglas de los manuales) */
