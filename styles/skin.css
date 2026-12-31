@@ -1053,3 +1053,10 @@ body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges
 .marca.sheet.actor .line.mov { margin:0!important; min-height:0!important; }
 .marca.sheet.actor header.sheet-header .bar.xp:not(.enc) input { width:60px!important; }
 .marca.sheet.actor header.sheet-header .bar.hp:not(.enc) input { width:44px!important; }
+
+/* ===== Rediseño 25: nada achatado ni recortado ===== */
+.marca.sheet.actor h3.ribbon { flex-wrap:wrap; row-gap:4px; overflow:visible; }
+.marca.sheet.actor h3.ribbon > em { white-space:nowrap; }
+.marca.sheet.actor .combat-banner .cb > small:first-child { font-size:.74rem; letter-spacing:.05em; }
+.marca.sheet.actor .spell-level h3.ribbon em input { box-sizing:border-box; display:inline-block; vertical-align:middle; width:46px; height:26px; min-height:26px; padding:0 4px; text-align:center; font-variant-numeric:tabular-nums; }
+body.marca-cronicas .marca.sheet.actor .spell-level h3.ribbon em input { color:#3a2a1c!important; -webkit-text-fill-color:#3a2a1c!important; }
