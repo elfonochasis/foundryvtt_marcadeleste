@@ -21,7 +21,7 @@ import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 import { registrarSoporte } from "./soporte.mjs";
 import * as session from "./session.mjs";
 
-registrarSoporte({ id: "marca-del-este", tipo: "system", titulo: "La Marca del Este", repo: "https://github.com/elfonochasis/foundryvtt_marcadeleste" });
+registrarSoporte({ id: "marca-del-este", tipo: "system", titulo: "La Marca del Este", repo: "https://github.com/elfonochasis/foundryvtt_marcadeleste", oficial: true });
 
 const ID = "marca-del-este";
 
