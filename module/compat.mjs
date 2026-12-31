@@ -11,6 +11,8 @@ const A_V13 = { public: "publicroll", gm: "gmroll", blind: "blindroll", self: "s
  * @param {string|null} modo  public, gm, blind o self; si falta, el elegido en el chat
  */
 export function aplicarModo(datos, modo = null) {
+  // El modo pisa los destinatarios: un susurro que ya sabe para quién es se queda como está.
+  if (!modo && datos.whisper?.length) return datos;
   if (typeof ChatMessage.applyMode === "function") {
     const r = ChatMessage.applyMode(datos, modo ?? game.settings.get("core", "messageMode"));
     if (r && r !== datos) Object.assign(datos, r);

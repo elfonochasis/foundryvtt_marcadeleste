@@ -754,3 +754,8 @@ body.marca-estelar .marca .spell-level h3.ribbon em { font-size:.78rem; font-sty
 body.marca-estelar .combat-sidebar .marca-side-note { color:#8fb7c9; }
 body[class*="marca-"] .journal-entry-page .journal-page-content table { display:block; max-width:100%; overflow-x:auto; font-size:.92em; }
 body[class*="marca-"] .journal-entry-page .journal-page-content :is(th,td) { padding:3px 6px; }
+
+/* Texto largo de un <prose-mirror toggled> cerrado: que crezca con la hoja en vez de quedarse en un recuadro con su propio scroll. */
+prose-mirror.inactive { height: auto; overflow: visible; }
+prose-mirror.inactive > .editor-content { position: relative; height: auto; overflow: visible; inset: auto; }
+prose-mirror.active { min-height: 260px; }

@@ -138,7 +138,7 @@ Hooks.on("updateActor", (actor, changes, opts, userId) => {
   if (game.settings.get(ID, "levelUpNotice") && !actor._marcaCanLevel && actor.system.canLevel) ui.notifications.info(game.i18n.format("MARCA.CanLevelUpName", { name: actor.name }));
 });
 Hooks.on("deleteCombat", combat => {   // fin de combate: los rasgos "por encuentro" se recuperan
-  if (!game.user.isGM) return;
+  if (game.user !== game.users.activeGM) return;   // con dos directores, solo uno
   for (const c of combat.combatants) if (c.actor) macros.resetEncounterUses(c.actor);
 });
 Hooks.on("renderActorDirectory", (app, html) => {   // botón de herramientas del Director
