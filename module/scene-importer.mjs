@@ -196,7 +196,7 @@ function enlazar(el, filas, dpiDef) {
       new (FP())({ type: "folder", callback: async (ruta, picker) => {
         const origen = picker?.activeSource ?? "data", res = await FP().browse(origen, ruta);
         for (const f of res.files.filter(f => EXT_IMAGEN.includes(f.split(".").pop().toLowerCase()))) await añadir(null, f, f);
-      } }).render(true);
+      } }).render({ force: true });
     }
   });
   el.addEventListener("change", async ev => {

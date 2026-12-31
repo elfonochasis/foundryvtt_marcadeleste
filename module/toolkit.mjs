@@ -112,7 +112,7 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
       sessionFill: function () { const n = S.currentSummary().pendingXP; if (n > 0) this.element.querySelector("[name=xp]").value = n; },
       sessionRefresh: function () { this.render(); },
       setSide: function (e, t) { return assignSelected(t.dataset.side); },
-      openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render(true); }
+      openActor: function (e, t) { return game.actors.get(t.dataset.id)?.sheet.render({ force: true }); }
     }
   };
   static PARTS = { body: { template: "systems/marca-del-este/templates/toolkit/toolkit.hbs" } };
@@ -143,4 +143,4 @@ class Toolkit extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 }
 let app = null;
-export const openToolkit = () => { if (!game.user.isGM) return ui.notifications.warn(L("MARCA.Tk.GMOnly")); (app ??= new Toolkit()).render(true); return app; };
+export const openToolkit = () => { if (!game.user.isGM) return ui.notifications.warn(L("MARCA.Tk.GMOnly")); (app ??= new Toolkit()).render({ force: true }); return app; };
