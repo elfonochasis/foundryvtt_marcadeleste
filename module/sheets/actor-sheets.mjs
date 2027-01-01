@@ -5,6 +5,7 @@ import { statusList } from "../status.mjs";
 import * as SK from "../skills.mjs";
 import * as MA from "../mastery.mjs";
 import * as OP from "../optional.mjs";
+import { delFormulario, listaViva } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 const TE = () => foundry.applications.ux.TextEditor.implementation;
@@ -56,6 +57,8 @@ export function ajustarNombre(root, min = 15) {
 }
 
 export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "actor"], position: { width: 1000, height: 880 }, window: { resizable: true },
     form: { submitOnChange: true },
@@ -93,8 +96,8 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       toggleFav: function (e, t) { const i = itemOf(this, t); return i.update({ "system.favorite": !i.system.favorite }); },
       splitStack: function (e, t) { return M.splitStack(this.document, itemOf(this, t)); },
       onlyFavs: function () { this._onlyFavs = !this._onlyFavs; this._applyFilter(); },
-      addQuickMod: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 2, applies: "save" }); return this.document.update({ "system.situational": a }); },
-      removeQuickMod: function (e, t) { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
+      addQuickMod: function () { const a = listaViva(this, "system.situational"); a.push({ label: "", value: 2, applies: "save" }); return this.document.update({ "system.situational": a }); },
+      removeQuickMod: function (e, t) { const a = listaViva(this, "system.situational"); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
       useSpellItem: function (e, t) { return M.useSpellItem(this.document, itemOf(this, t)); },
       consume: function (e, t) { return M.consume(this.document, itemOf(this, t)); },
       qtyUp: function (e, t) { return M.changeQty(itemOf(this, t), 1); },
@@ -284,6 +287,8 @@ export class EstelarSheet extends MarcaActorSheet {
 
 /* ---- Hoja de monstruo ---- */
 export class MarcaNpcSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "actor", "npc"], position: { width: 640, height: 780 }, window: { resizable: true }, form: { submitOnChange: true },
     actions: {

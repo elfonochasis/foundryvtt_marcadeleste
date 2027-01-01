@@ -7,18 +7,19 @@ const L = k => game.i18n.localize(k);
 import { MASTERY_TABLES } from "../mastery.mjs";
 import { extraSaveKeys } from "../extras.mjs";
 import { insideContainer, ajustarNombre } from "./actor-sheets.mjs";
+import { delFormulario, listaViva } from "../guardado.mjs";
 export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: ["marca", "sheet", "item"], position: { width: 640, height: 640 }, window: { resizable: true }, form: { submitOnChange: true },
     actions: {
-      addAbilityMod: function () { const a = foundry.utils.deepClone(this.document.system.abilityMods ?? []); a.push({ ability: "fue", mode: "set", value: 19 }); return this.document.update({ "system.abilityMods": a }); },
-      delAbilityMod: function (e, t) { const a = foundry.utils.deepClone(this.document.system.abilityMods ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.abilityMods": a }); },
-      addFeature: function () { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.push({ name: "", description: "", level: 1 }); return this.document.update({ "system.features": a }); },
-      removeFeature: function (e, t) { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.features": a }); },
-      addExtra: function () { const a = foundry.utils.deepClone(this.document.system.extras ?? []); a.push({ label: "", damage: "", type: "", save: "", onSave: "", effect: "" }); return this.document.update({ "system.extras": a }); },
-      removeExtra: function (e, t) { const a = foundry.utils.deepClone(this.document.system.extras ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.extras": a }); },
-      addSituational: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 1, applies: "save" }); return this.document.update({ "system.situational": a }); },
-      removeSituational: function (e, t) { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
+      addAbilityMod: function () { const a = listaViva(this, "system.abilityMods"); a.push({ ability: "fue", mode: "set", value: 19 }); return this.document.update({ "system.abilityMods": a }); },
+      delAbilityMod: function (e, t) { const a = listaViva(this, "system.abilityMods"); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.abilityMods": a }); },
+      addFeature: function () { const a = listaViva(this, "system.features"); a.push({ name: "", description: "", level: 1 }); return this.document.update({ "system.features": a }); },
+      removeFeature: function (e, t) { const a = listaViva(this, "system.features"); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.features": a }); },
+      addExtra: function () { const a = listaViva(this, "system.extras"); a.push({ label: "", damage: "", type: "", save: "", onSave: "", effect: "" }); return this.document.update({ "system.extras": a }); },
+      removeExtra: function (e, t) { const a = listaViva(this, "system.extras"); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.extras": a }); },
+      addSituational: function () { const a = listaViva(this, "system.situational"); a.push({ label: "", value: 1, applies: "save" }); return this.document.update({ "system.situational": a }); },
+      removeSituational: function (e, t) { const a = listaViva(this, "system.situational"); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
       /* Tabla de progresión de una clase propia: añadir el siguiente nivel (copia el anterior y suma el incremento de PX) o quitar el último */
       addLevel: function () {
         const sys = this.document.system, a = foundry.utils.deepClone(sys.progression ?? []), last = a.at(-1), prev = a.at(-2);
@@ -28,7 +29,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
           : { level: 1, xp: 0, ba: 0, thac0: 0, saves: Array(nsave).fill(0), slots: [], cantrips: 0, features: "" });
         return this.document.update({ "system.progression": a });
       },
-      removeLevel: function () { const a = foundry.utils.deepClone(this.document.system.progression ?? []); a.pop(); return this.document.update({ "system.progression": a }); }
+      removeLevel: function () { const a = listaViva(this, "system.progression"); a.pop(); return this.document.update({ "system.progression": a }); }
     }
   };
   static PARTS = { body: { template: "systems/marca-del-este/templates/item/item-sheet.hbs", scrollable: [".item-scroll"] } };
@@ -66,7 +67,8 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   }
   /** "12,13,14" -> [12,13,14] en la tabla de progresión. */
   _processFormData(event, form, formData) {
-    const data = super._processFormData(event, form, formData);
+    // Lo que el esquema rechazaría se ajusta o se queda como estaba, y las listas se funden con lo guardado.
+    const data = delFormulario(this, super._processFormData(event, form, formData));
     const prog = data.system?.progression;
     if (prog) {
       const toArr = v => (typeof v === "string" ? v.split(/[,\s]+/).filter(x => x !== "").map(Number).filter(n => !Number.isNaN(n)) : v);
