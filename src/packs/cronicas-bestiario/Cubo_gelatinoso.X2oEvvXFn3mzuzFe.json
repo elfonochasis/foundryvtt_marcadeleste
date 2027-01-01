@@ -57,7 +57,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "1d4) más ácido (1d6"
+    "properties": "1d4) más ácido (1d6",
+    "extras": [
+     {
+      "label": "Ácido",
+      "damage": "1d6",
+      "type": "Ácido",
+      "save": "",
+      "onSave": "",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

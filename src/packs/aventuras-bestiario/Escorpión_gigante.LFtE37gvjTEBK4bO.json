@@ -101,7 +101,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "1d4 + veneno"
+    "properties": "1d4 + veneno",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "Veneno",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

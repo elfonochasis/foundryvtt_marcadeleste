@@ -57,7 +57,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "más 2d6 fuego"
+    "properties": "más 2d6 fuego",
+    "extras": [
+     {
+      "label": "Fuego",
+      "damage": "",
+      "type": "Fuego",
+      "save": "",
+      "onSave": "",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

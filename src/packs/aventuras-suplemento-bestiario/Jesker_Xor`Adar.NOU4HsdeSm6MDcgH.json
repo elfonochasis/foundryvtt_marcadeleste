@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "Veneno"
+    "properties": "Veneno",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "Veneno",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

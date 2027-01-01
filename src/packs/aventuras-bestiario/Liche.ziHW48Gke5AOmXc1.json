@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "TS contra parálisis o inmovilizado 1d100 días"
+    "properties": "TS contra parálisis o inmovilizado 1d100 días",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "paralisis",
+      "onSave": "negates",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

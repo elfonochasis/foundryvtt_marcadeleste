@@ -432,3 +432,12 @@ test("criaturas de la Marca: bestiario del suplemento incluye las criaturas aña
     const c = docs.find(d => d.name === "Centauro");
     assert.equal(c.system.ac.value, 5); assert.equal(c.system.xp, 75);
 });
+
+test("los ataques de monstruos con veneno o parálisis traen sus efectos añadidos", async () => {
+  const fs = await import("node:fs"), path = await import("node:path");
+  const dir = path.join(import.meta.dirname, "..", "src", "packs", "aventuras-bestiario");
+  const f = fs.readdirSync(dir).find(n => n.startsWith("Cobra_escupidora"));
+  const npc = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+  const ex = npc.items.find(i => i.type === "weapon").system.extras;
+  assert.equal(ex[0].label, "Veneno"); assert.equal(ex[0].save, "veneno"); assert.equal(ex[0].onSave, "negates");
+});

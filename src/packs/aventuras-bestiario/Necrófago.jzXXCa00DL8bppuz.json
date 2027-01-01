@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "1d4/1d4 + parálisis"
+    "properties": "1d4/1d4 + parálisis",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "1d4",
+      "type": "",
+      "save": "paralisis",
+      "onSave": "negates",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,
@@ -101,7 +111,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "1d4 + parálisis"
+    "properties": "1d4 + parálisis",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "paralisis",
+      "onSave": "negates",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

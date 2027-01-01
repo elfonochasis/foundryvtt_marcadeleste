@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "×2 por asalto; 1d4 + veneno"
+    "properties": "×2 por asalto; 1d4 + veneno",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "Veneno",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

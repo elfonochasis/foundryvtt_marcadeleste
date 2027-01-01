@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "2d6 + 1d4 ácido fórmico"
+    "properties": "2d6 + 1d4 ácido fórmico",
+    "extras": [
+     {
+      "label": "Ácido",
+      "damage": "1d4",
+      "type": "Ácido",
+      "save": "",
+      "onSave": "",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,

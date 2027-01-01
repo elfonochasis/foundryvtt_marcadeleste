@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "especial (rayo)"
+    "properties": "especial (rayo)",
+    "extras": [
+     {
+      "label": "Electricidad",
+      "damage": "",
+      "type": "Electricidad",
+      "save": "",
+      "onSave": "",
+      "effect": ""
+     }
+    ]
    },
    "effects": [],
    "folder": null,
