@@ -24,3 +24,17 @@ test("créditos: texturas y fuentes tienen licencia documentada", () => {
   for (const f of fs.readdirSync(path.join(ROOT, "assets", "tex"))) assert.ok(cr.includes(f), f);
   assert.ok(fs.readdirSync(path.join(ROOT, "assets", "fonts")).filter(f => f.startsWith("OFL-")).length >= 3);
 });
+
+test("habilidades opcionales: el formulario reenvía el nombre (si no, al editar otro valor se borra)", async () => {
+  const fs = await import("node:fs"), path = await import("node:path");
+  const t = fs.readFileSync(path.join(import.meta.dirname, "..", "templates/actor/extskills.hbs"), "utf8");
+  for (const campo of ["name", "ability", "points"]) assert.match(t, new RegExp(`name="system\\.extSkills\\.\\{\\{index\\}\\}\\.${campo}"`));
+});
+
+test("listas editables: cada fila reenvía todos los campos de su esquema (si no, editar uno borra los demás)", async () => {
+  const fs = await import("node:fs"), path = await import("node:path");
+  const R = f => fs.readFileSync(path.join(import.meta.dirname, "..", f), "utf8");
+  const casos = [["templates/actor/combat.hbs", "masteries", ["weapon", "level"]], ["templates/actor/bio.hbs", "journal", ["world", "real", "title", "text", "tags"]],
+    ["templates/item/item-sheet.hbs", "progression", ["level", "xp", "ba", "thac0", "ac", "saves", "slots", "cantrips", "features", "sp", "extra"]]];
+  for (const [f, lista, campos] of casos) for (const c of campos) assert.match(R(f), new RegExp(`system\\.${lista}\\.\\{\\{@?\\w+\\}\\}\\.${c}"`), `${f}: falta ${lista}.${c}`);
+});

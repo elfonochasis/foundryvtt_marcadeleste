@@ -124,7 +124,7 @@
     <div class="prog-wrap"><table class="prog">
       <thead><tr><th>{{localize "MARCA.LevelShort"}}</th><th>{{localize "marca-del-este.UI.Px"}}</th><th>{{localize "marca-del-este.UI.Ba"}}</th><th>{{localize "marca-del-este.UI.Thac0"}}</th><th>{{localize "MARCA.Saves.title"}}</th><th>{{localize "MARCA.SlotsPerDay"}}</th><th>{{localize "MARCA.Cantrips"}}</th><th>{{localize "MARCA.Features"}}</th></tr></thead>
       <tbody>{{#each progression}}<tr>
-        <td><input type="hidden" name="system.progression.{{i}}.level" value="{{level}}"><b>{{level}}</b></td>
+        <td><input type="hidden" name="system.progression.{{i}}.level" value="{{level}}"><input type="hidden" name="system.progression.{{i}}.ac" value="{{ac}}"><input type="hidden" name="system.progression.{{i}}.sp" value="{{sp}}"><input type="hidden" name="system.progression.{{i}}.extra" value="{{extraText}}"><b>{{level}}</b></td>
         <td><input type="number" name="system.progression.{{i}}.xp" value="{{xp}}"></td><td><input type="number" name="system.progression.{{i}}.ba" value="{{ba}}"></td>
         <td><input type="number" name="system.progression.{{i}}.thac0" value="{{thac0}}"></td><td><input type="text" name="system.progression.{{i}}.saves" value="{{savesText}}"></td>
         <td><input type="text" name="system.progression.{{i}}.slots" value="{{slotsText}}"></td><td><input type="number" name="system.progression.{{i}}.cantrips" value="{{cantrips}}"></td>

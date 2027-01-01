@@ -60,7 +60,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       castingChoices: { "": "—", arcane: L("MARCA.Arcane"), divine: L("MARCA.Divine"), ...(CONFIG.MARCA.variant.engine === "estelar" ? { biogel: "Biogel" } : {}) },
       primaryChoices: Object.fromEntries([["", "—"], ...M.abilities.map(k => [k, L(`MARCA.Abilities.${k}`)])]),
       rulesetChoices: Object.fromEntries(M.rulesets.map(r => [r, L(M.variants[r].label)])),
-      progression: t === "class" ? sys.progression.map((r, i) => ({ ...r, i, savesText: r.saves.join(","), slotsText: r.slots.join(",") })) : [],
+      progression: t === "class" ? sys.progression.map((r, i) => ({ ...r, i, savesText: r.saves.join(","), slotsText: r.slots.join(","), extraText: (r.extra ?? []).join(",") })) : [],
       enriched: await TE().enrichHTML(sys.description, { relativeTo: this.document })
     });
   }
@@ -70,7 +70,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     const prog = data.system?.progression;
     if (prog) {
       const toArr = v => (typeof v === "string" ? v.split(/[,\s]+/).filter(x => x !== "").map(Number).filter(n => !Number.isNaN(n)) : v);
-      for (const r of Object.values(prog)) { r.saves = toArr(r.saves ?? ""); r.slots = toArr(r.slots ?? ""); }
+      for (const r of Object.values(prog)) { r.saves = toArr(r.saves ?? ""); r.slots = toArr(r.slots ?? ""); r.extra = toArr(r.extra ?? ""); }
     }
     return data;
   }

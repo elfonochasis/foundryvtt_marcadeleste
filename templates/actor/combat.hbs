@@ -31,7 +31,7 @@
       {{#if editable}}<a class="btn small" data-action="addMastery"><i class="fa-solid fa-plus"></i> {{localize "MARCA.Mastery.Add"}}</a>{{/if}}</em></h3>
   <ul class="items mastery">
     {{#each mastery.list}}
-    <li><span class="n">{{weapon}}<small>{{summary}}</small></span>
+    <li><input type="hidden" name="system.masteries.{{index}}.weapon" value="{{weapon}}"><span class="n">{{weapon}}<small>{{summary}}</small></span>
       <select name="system.masteries.{{index}}.level" title="{{localize 'MARCA.Mastery.Level'}}">
         <option value="0" {{#if (eq level 0)}}selected{{/if}}>{{localize "MARCA.Mastery.L0"}}</option><option value="1" {{#if (eq level 1)}}selected{{/if}}>{{localize "MARCA.Mastery.L1"}}</option>
         <option value="2" {{#if (eq level 2)}}selected{{/if}}>{{localize "MARCA.Mastery.L2"}}</option><option value="3" {{#if (eq level 3)}}selected{{/if}}>{{localize "MARCA.Mastery.L3"}}</option>

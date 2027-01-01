@@ -5,7 +5,7 @@
   {{#if system.ext.list.length}}
   <ul class="skill-list ext">
     {{#each system.ext.list}}
-    <li><a class="roll" data-action="rollExtSkill" data-index="{{index}}" title="{{#if ../system.ext.points}}1d20 ≤ {{target}}{{else}}{{abilityLabel}}{{/if}}"><i class="gi gi-d20"></i> {{name}}</a>
+    <li><input type="hidden" name="system.extSkills.{{index}}.name" value="{{name}}"><a class="roll" data-action="rollExtSkill" data-index="{{index}}" title="{{#if ../system.ext.points}}1d20 ≤ {{target}}{{else}}{{abilityLabel}}{{/if}}"><i class="gi gi-d20"></i> {{name}}</a>
       <select name="system.extSkills.{{index}}.ability" title="{{localize 'MARCA.Skills.Ability'}}">
         {{#each ../abilities}}<option value="{{key}}" {{#if (eq key ../ability)}}selected{{/if}}>{{localize (mconcat "MARCA.AbilitiesShort." key)}}</option>{{/each}}</select>
       {{#if ../system.ext.points}}
