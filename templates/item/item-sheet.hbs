@@ -25,7 +25,7 @@
       <label>{{localize "MARCA.Crit"}} <input type="text" name="system.crit" value="{{system.crit}}"></label>
       <label>{{localize "MARCA.Size"}} <input type="text" name="system.size" value="{{system.size}}"></label>
       <label>{{localize "MARCA.DamageType"}} <input type="text" name="system.damageType" value="{{system.damageType}}"></label>
-      <label class="wide" title="{{localize 'MARCA.Magic.PropsHint'}}">{{localize "MARCA.Magic.Props"}} <input type="text" name="system.magic" value="{{system.magic}}" placeholder="Defensiva, Vorpalina, Mortal…"></label>
+      <label class="wide" title="{{localize 'MARCA.Magic.PropsHint'}}">{{localize "MARCA.Magic.Props"}} <input type="text" name="system.magic" value="{{system.magic}}" placeholder="{{localize "marca-del-este.UI.DefensivaVorpalinaMortal"}}"></label>
       {{#if masteryChoices}}<label title="{{localize 'MARCA.Mastery.TableHint'}}">{{localize "MARCA.Mastery.Table"}} <select name="system.mastery">{{selectOptions masteryChoices selected=system.mastery}}</select></label>{{/if}}
       <label class="check"><input type="checkbox" name="system.ranged" {{checked system.ranged}}> {{localize "MARCA.Ranged"}}</label>
       <label class="check"><input type="checkbox" name="system.thrown" {{checked system.thrown}}> {{localize "MARCA.Thrown"}}</label></fieldset>{{/if}}
@@ -97,7 +97,7 @@
         <input type="text" name="system.features.{{@index}}.name" value="{{name}}" placeholder="{{localize 'MARCA.Name'}}">
         <label class="lvl">{{localize "MARCA.LevelShort"}} <input type="number" min="1" name="system.features.{{@index}}.level" value="{{level}}"></label>
         <a data-action="removeFeature" data-index="{{@index}}" title="{{localize 'MARCA.Delete'}}"><i class="fa-solid fa-trash"></i></a>
-        <textarea rows="3" name="system.features.{{@index}}.description" placeholder="{{localize 'MARCA.Description'}} (HTML)">{{description}}</textarea></div>{{/each}}</fieldset>
+        <textarea rows="3" name="system.features.{{@index}}.description" placeholder="{{localize "marca-del-este.UI.LocalizeHtml" localize=(localize 'MARCA.Description')}}">{{description}}</textarea></div>{{/each}}</fieldset>
     <fieldset class="one"><legend>{{localize "MARCA.Situational"}} <a class="btn small" data-action="addSituational" title="{{localize 'MARCA.AddSituational'}}"><i class="fa-solid fa-plus"></i></a></legend>
       <p class="hint">{{localize "MARCA.SituationalHint"}}</p>
       {{#each system.situational}}<div class="feat-row sit">
@@ -111,7 +111,7 @@
     {{#if isClass}}
     <h4 class="ribbon"><span>{{localize "MARCA.Progression"}}</span><em><a class="btn small" data-action="addLevel"><i class="fa-solid fa-plus"></i> {{localize "MARCA.AddLevel"}}</a> <a class="btn small" data-action="removeLevel"><i class="fa-solid fa-minus"></i> {{localize "MARCA.RemoveLevel"}}</a></em></h4><p class="hint">{{localize "MARCA.ProgressionHint"}}</p>
     <div class="prog-wrap"><table class="prog">
-      <thead><tr><th>{{localize "MARCA.LevelShort"}}</th><th>PX</th><th>BA</th><th>THAC0</th><th>{{localize "MARCA.Saves.title"}}</th><th>{{localize "MARCA.SlotsPerDay"}}</th><th>{{localize "MARCA.Cantrips"}}</th><th>{{localize "MARCA.Features"}}</th></tr></thead>
+      <thead><tr><th>{{localize "MARCA.LevelShort"}}</th><th>{{localize "marca-del-este.UI.Px"}}</th><th>{{localize "marca-del-este.UI.Ba"}}</th><th>{{localize "marca-del-este.UI.Thac0"}}</th><th>{{localize "MARCA.Saves.title"}}</th><th>{{localize "MARCA.SlotsPerDay"}}</th><th>{{localize "MARCA.Cantrips"}}</th><th>{{localize "MARCA.Features"}}</th></tr></thead>
       <tbody>{{#each progression}}<tr>
         <td><input type="hidden" name="system.progression.{{i}}.level" value="{{level}}"><b>{{level}}</b></td>
         <td><input type="number" name="system.progression.{{i}}.xp" value="{{xp}}"></td><td><input type="number" name="system.progression.{{i}}.ba" value="{{ba}}"></td>

@@ -9,7 +9,7 @@
       {{#if system.alignmentText}}<dt>{{localize "MARCA.AlignmentAllowed"}}</dt><dd>{{system.alignmentText}}</dd>{{/if}}
     </dl>
     {{#each rows}}<div class="lvl-feature"><b>{{localize "MARCA.Level"}} {{level}}</b>{{{features}}}</div>{{/each}}
-    {{#if next}}<p class="next">{{localize "MARCA.NextLevel"}}: {{#if next.ba}}BA {{numberFormat next.ba sign=true}} {{/if}}{{#if next.thac0}}THAC0 {{next.thac0}}{{/if}}</p>{{/if}}
+    {{#if next}}<p class="next">{{localize "MARCA.NextLevel"}}: {{#if next.ba}}{{localize "marca-del-este.UI.BaNumberformat" numberFormat=(numberFormat next.ba sign=true)}} {{/if}}{{#if next.thac0}}{{localize "marca-del-este.UI.Thac0Thac0" thac0=next.thac0}}{{/if}}</p>{{/if}}
   </article>
   {{/each}}
   {{#if speciesCard}}

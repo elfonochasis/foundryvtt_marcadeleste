@@ -1,3 +1,4 @@
+import { registraDatos, D } from "./i18n.mjs";
 /** Configuración de runtime. Las tablas por clase viven en los objetos "Clase" (compendios). */
 const OSR_COINS = [
   { key: "pt", short: "mpt", label: "Platino", value: 1000 }, { key: "oro", short: "mo", label: "Oro", value: 100 },
@@ -13,10 +14,10 @@ const ESTELAR_COINS = [
   { key: "oro", short: "Cr", label: "Créditos", value: 100 }, { key: "plata", short: "Ch", label: "Chips", value: 10 }, { key: "cobre", short: "Bt", label: "Bits", value: 1 }];
 /** Habilidades de Estelar: generales (todos) y de clase. «base» = característica que da el valor inicial. */
 const ESTELAR_SKILLS = [
-  ["acrobacias", "Acrobacias", "des"], ["aguante", "Aguante", "con"], ["averiguar", "Averiguar Intenciones"], ["escalar", "Escalar", "fue"], ["intimidar", "Intimidar"], ["nadar", "Nadar", "fue"],
-  ["percepcion", "Percepción", "sab"], ["persuasion", "Persuasión", "car"], ["sigilo", "Sigilo"], ["supervivencia", "Supervivencia"]].map(([key, label, base]) => ({ key, label, base, cls: false }))
+  ["acrobacias", "Acrobacias", "des"], ["aguante", "Aguante", "con"], ["averiguar", D("marca-del-este.Datos._.AveriguarIntenciones", "Averiguar Intenciones")], ["escalar", "Escalar", "fue"], ["intimidar", "Intimidar"], ["nadar", "Nadar", "fue"],
+  ["percepcion", D("marca-del-este.Datos._.Percepcion", "Percepción"), "sab"], ["persuasion", D("marca-del-este.Datos._.Persuasion", "Persuasión"), "car"], ["sigilo", "Sigilo"], ["supervivencia", "Supervivencia"]].map(([key, label, base]) => ({ key, label, base, cls: false }))
   .concat([["ciencia", "Ciencia"], ["computadora", "Computadora"], ["comunicaciones", "Comunicaciones"], ["delito", "Delito"], ["demoliciones", "Demoliciones"], ["evaluar", "Evaluar"], ["medicina", "Medicina"],
-    ["pilotar", "Pilotar"], ["trampas", "Poner/Quitar Trampas"], ["rastrear", "Rastrear"], ["reparar", "Reparar"], ["aparatos", "Usar Aparatos Alienígenas"], ["sustancias", "Usar Sustancias Peligrosas"]]
+    ["pilotar", "Pilotar"], ["trampas", D("marca-del-este.Datos._.PonerQuitarTrampas", "Poner/Quitar Trampas")], ["rastrear", "Rastrear"], ["reparar", "Reparar"], ["aparatos", D("marca-del-este.Datos._.UsarAparatosAlienigenas", "Usar Aparatos Alienígenas")], ["sustancias", D("marca-del-este.Datos._.UsarSustanciasPeligrosas", "Usar Sustancias Peligrosas")]]
     .map(([key, label]) => ({ key, label, base: "", cls: true })));
 
 const GI = "systems/marca-del-este/icons/gi";
@@ -41,3 +42,5 @@ export const MARCA = {
   hdMatrix: [[[4,1],[4,1],[6,2],[6,2],[8,3]],[[4,1],[6,2],[6,2],[8,3],[8,3]],[[6,2],[6,2],[8,3],[8,3],[10,4]],[[6,2],[8,3],[8,3],[10,4],[10,4]],[[8,3],[8,3],[10,4],[10,4],[12,3]]],
   reaction: [[2, "Amistoso, servicial."], [5, "Indiferente, dispuesto a parlamentar."], [8, "Neutral, incierto."], [11, "Desconfiado, intratable, puede atacar."], [12, "Hostil, ataca inmediatamente."]]
 };
+
+registraDatos({ OSR_COINS, D20_COINS, ESTELAR_COINS, ESTELAR_SKILLS, MARCA });

@@ -1,5 +1,6 @@
 /* Lucha de masas (Caja Verde, cap. 5): calcula la Puntuación de Batalla, los Puntos de Victoria y el resultado. Regla opcional. */
 import { card, ICONS } from "./chat.mjs";
+import { t as tr, registraDatos } from "./i18n.mjs";
 const L = k => game.i18n.localize(k);
 
 /** [clave, nombre, calidad base, bonificación por factor] */
@@ -68,35 +69,37 @@ export function resolveBattle(A, B, rolls = [null, null]) {
   const bajasW = Math.min(100, Math.max(0, row[1] + extra(aWins ? ta : tb))) / (fort(W) ? 2 : 1);
   const bajasL = Math.min(100, Math.max(0, row[4] + extra(aWins ? tb : ta))) / (fort(Lz) ? 2 : 1);
   return { noCombat: false, a: { ...va, roll: ra, score: sa }, b: { ...vb, roll: rb, score: sb }, winner: aWins ? "A" : "B", diff: Math.abs(sa - sb),
-    win: { bajas: bajasW, situacion: row[2], fatiga: row[3] }, lose: { bajas: bajasL, situacion: fort(Lz) && /Retirada|Desbandada/.test(row[5]) ? "Mantiene posición" : row[5], fatiga: fort(Lz) ? "Ninguna" : row[6] } };
+    win: { bajas: bajasW, situacion: row[2], fatiga: row[3] }, lose: { bajas: bajasL, situacion: fort(Lz) && /Retirada|Desbandada/.test(row[5]) ? tr("marca-del-este.UI.MantienePosicion") : row[5], fatiga: fort(Lz) ? "Ninguna" : row[6] } };
 }
 
 /* ---------- Diálogo y tarjeta ---------- */
 const side = (p, n) => `<fieldset><legend>${n}</legend>
-  <div class="form-group"><label>Nombre</label><input type="text" name="${p}name" value="${n}"></div>
-  <div class="form-group"><label>Nivel de ejército</label><select name="${p}level">${LEVELS.map(l => `<option value="${l[0]}" ${l[0] === "normal" ? "selected" : ""}>${l[1]} (${l[2]})</option>`).join("")}</select></div>
-  <div class="form-group"><label>Efectivos</label><input type="number" name="${p}size" value="100" min="1"></div>
-  <div class="form-group"><label>Táctica</label><select name="${p}tactic">${TACTICS.map(t => `<option value="${t}">${TACTIC_NAMES[t]}</option>`).join("")}</select></div>
-  <div class="form-group"><label>Fortificado (defiende mantener posición)</label><input type="checkbox" name="${p}fortified"></div>
-  <details><summary>Bonificaciones de calidad</summary>${QUALITY.map(q => `<label class="chk"><input type="checkbox" name="${p}q_${q[0]}"> ${q[1]}</label>`).join("")}</details>
-  <details><summary>Factores de Puntos de Victoria</summary>${FACTORS.map(f => `<label class="chk"><input type="checkbox" name="${p}f_${f[0]}"> ${f[1]} (${f[2] > 0 ? "+" : ""}${f[2]})</label>`).join("")}</details></fieldset>`;
+  <div class="form-group"><label>${tr("marca-del-este.UI.Nombre")}</label><input type="text" name="${p}name" value="${n}"></div>
+  <div class="form-group"><label>${tr("marca-del-este.UI.NivelDeEjercito")}</label><select name="${p}level">${LEVELS.map(l => `<option value="${l[0]}" ${l[0] === "normal" ? "selected" : ""}>${l[1]} (${l[2]})</option>`).join("")}</select></div>
+  <div class="form-group"><label>${tr("marca-del-este.UI.Efectivos")}</label><input type="number" name="${p}size" value="100" min="1"></div>
+  <div class="form-group"><label>${tr("marca-del-este.UI.Tactica")}</label><select name="${p}tactic">${TACTICS.map(t => `<option value="${t}">${TACTIC_NAMES[t]}</option>`).join("")}</select></div>
+  <div class="form-group"><label>${tr("marca-del-este.UI.FortificadoDefiendeMantenerPosicion")}</label><input type="checkbox" name="${p}fortified"></div>
+  <details><summary>${tr("marca-del-este.UI.BonificacionesDeCalidad")}</summary>${QUALITY.map(q => `<label class="chk"><input type="checkbox" name="${p}q_${q[0]}"> ${q[1]}</label>`).join("")}</details>
+  <details><summary>${tr("marca-del-este.UI.FactoresDePuntosDeVictoria")}</summary>${FACTORS.map(f => `<label class="chk"><input type="checkbox" name="${p}f_${f[0]}"> ${f[1]} (${f[2] > 0 ? "+" : ""}${f[2]})</label>`).join("")}</details></fieldset>`;
 export function readSide(el, p) {
   const g = k => el[p + k];
   return { name: g("name").value || p, level: g("level").value, size: Math.max(1, Number(g("size").value) || 1), tactic: g("tactic").value, fortified: g("fortified").checked,
     quality: QUALITY.filter(q => el[`${p}q_${q[0]}`].checked).map(q => q[0]), factors: FACTORS.filter(f => el[`${p}f_${f[0]}`].checked).map(f => f[0]) };
 }
 export async function battleDialog() {
-  const res = await foundry.applications.api.DialogV2.prompt({ window: { title: "Lucha de masas" }, position: { width: 720 }, rejectClose: false,
-    content: `<div class="marca-battle" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;max-height:70vh;overflow:auto">${side("a_", "Ejército A")}${side("b_", "Ejército B")}</div>`,
-    ok: { label: "Resolver", callback: (e, btn) => ({ A: readSide(btn.form.elements, "a_"), B: readSide(btn.form.elements, "b_") }) } });
+  const res = await foundry.applications.api.DialogV2.prompt({ window: { title: tr("marca-del-este.UI.LuchaDeMasas") }, position: { width: 720 }, rejectClose: false,
+    content: `<div class="marca-battle" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;max-height:70vh;overflow:auto">${side("a_", tr("marca-del-este.UI.EjercitoA"))}${side("b_", tr("marca-del-este.UI.EjercitoB"))}</div>`,
+    ok: { label: tr("marca-del-este.UI.Resolver"), callback: (e, btn) => ({ A: readSide(btn.form.elements, "a_"), B: readSide(btn.form.elements, "b_") }) } });
   if (!res) return null;
   return postBattle(res.A, res.B);
 }
 export async function postBattle(A, B, rolls) {
   const r = resolveBattle(A, B, rolls);
-  if (r.noCombat) return card({ title: "Lucha de masas", subtitle: `${A.name} contra ${B.name}`, icon: ICONS.check, rows: [["Táctica", `${TACTIC_NAMES[A.tactic]} / ${TACTIC_NAMES[B.tactic]}`]], body: "<p>No se traba combate.</p>" });
+  if (r.noCombat) return card({ title: tr("marca-del-este.UI.LuchaDeMasas"), subtitle: `${A.name} contra ${B.name}`, icon: ICONS.check, rows: [[tr("marca-del-este.UI.Tactica"), `${TACTIC_NAMES[A.tactic]} / ${TACTIC_NAMES[B.tactic]}`]], body: `<p>${tr("marca-del-este.UI.NoSeTrabaCombate")}</p>` });
   const W = r.winner === "A" ? A : B, Lz = r.winner === "A" ? B : A, fmt = x => `${x.bajas}% bajas · ${x.situacion} · fatiga ${x.fatiga}`;
-  return card({ title: "Lucha de masas", subtitle: `${A.name} contra ${B.name}`, icon: ICONS.check,
+  return card({ title: tr("marca-del-este.UI.LuchaDeMasas"), subtitle: `${A.name} contra ${B.name}`, icon: ICONS.check,
     rows: [[A.name, `${r.a.total} PV + ${r.a.roll} = ${r.a.score}`], [B.name, `${r.b.total} PV + ${r.b.roll} = ${r.b.score}`], ["Diferencia", String(r.diff)], [`${W.name} (vence)`, fmt(r.win)], [`${Lz.name} (pierde)`, fmt(r.lose)]],
-    outcome: { type: "success", label: `Vence ${W.name}` } });
+    outcome: { type: "success", label: tr("marca-del-este.UI.VenceName", { name: W.name }) } });
 }
+
+registraDatos({ LEVELS, QUALITY, FACTORS, TACTIC_NAMES, RESULTS });

@@ -1,3 +1,4 @@
+import "./i18n-simulado.mjs";
 /* Integridad de los compendios generados (requiere src/packs; se regenera con tools/generate_packs.py) */
 import test from "node:test";
 import assert from "node:assert/strict";

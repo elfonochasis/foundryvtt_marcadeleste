@@ -2,6 +2,7 @@
    `construir` es una función pura (recibe un buscador de objetos) para poder probarla sin Foundry; `importar` la conecta con los compendios y crea el actor. */
 import { defaultAbility } from "./skills.mjs";
 import { tableFor, MASTERY_TABLES } from "./mastery.mjs";
+import { t as tr, registraDatos } from "./i18n.mjs";
 
 const ENT = { "&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'", "&nbsp;": " ", "&aacute;": "á", "&eacute;": "é", "&iacute;": "í", "&oacute;": "ó", "&uacute;": "ú", "&ntilde;": "ñ" };
 export const limpiar = s => (s == null ? "" : String(s).replace(/&#?\w+;/g, m => ENT[m] ?? m).trim());
@@ -39,7 +40,7 @@ export function construir(json, buscar) {
   const avisos = [], sin = { clase: [], especie: [], objetos: [], conjuros: [], maestrias: [], habilidades: [], campos: [] };
   const nuevos = [];   // objetos sin entrada en el Compendio: se crean también como Items del mundo
   const est = json.estadisticas ?? {}, juego = JUEGOS[json.juego];
-  if (!juego) throw new Error(`Juego desconocido: ${json.juego}`);
+  if (!juego) throw new Error(tr("marca-del-este.UI.JuegoDesconocidoJuego", { juego: json.juego }));
   const aventuras = juego === "aventuras", A = json.caracteristicas ?? {};
   const hpTotal = num(est.pg) || lista(json.pg).reduce((t, n) => t + num(n), 0) || 1;
   const sys = {
@@ -49,10 +50,10 @@ export function construir(json, buscar) {
       languages: lista(json.idiomas).map(limpiar).filter(i => i && !/^\d+$/.test(i)).join(", ") },
     hp: { value: hpTotal, max: hpTotal },
     money: Object.fromEntries(Object.entries(MONEDAS).map(([k, v]) => [v, num(json.tesoro?.[k])])),
-    notes: [json.descripcion && `<h3>Descripción</h3>${html(json.descripcion)}`, json.historia && `<h3>Historia</h3>${html(json.historia)}`, json.notas && `<h3>Notas</h3>${html(json.notas)}`].filter(Boolean).join("")
+    notes: [json.descripcion && `<h3>${tr("marca-del-este.UI.Descripcion")}</h3>${html(json.descripcion)}`, json.historia && `<h3>${tr("marca-del-este.UI.Historia")}</h3>${html(json.historia)}`, json.notas && `<h3>${tr("marca-del-este.UI.Notas")}</h3>${html(json.notas)}`].filter(Boolean).join("")
   };
-  if (lista(json.idiomas).some(i => /^\d+$/.test(String(i)))) sin.campos.push("Idiomas (vienen como códigos numéricos)");
-  if (lista(json.idiomas).some(i => /^\d+$/.test(String(i)))) avisos.push("Los idiomas vienen como códigos numéricos y no se han importado.");
+  if (lista(json.idiomas).some(i => /^\d+$/.test(String(i)))) sin.campos.push(tr("marca-del-este.UI.IdiomasVienenComoCodigosNumericos"));
+  if (lista(json.idiomas).some(i => /^\d+$/.test(String(i)))) avisos.push(tr("marca-del-este.UI.LosIdiomasVienenComoCodigosNumericos"));
   if (est.pg && lista(json.pg).length) sys.hp.max = sys.hp.value = num(est.pg);
   // Habilidades extendidas: {"1":{nivel,nombre}} — «nivel» son los puntos gastados
   sys.extSkills = lista(json.habilidadesExtendidas).filter(h => h?.nombre).map(h => ({ name: limpiar(h.nombre), ability: defaultAbility(h.nombre), points: num(h.nivel) }));
@@ -61,7 +62,7 @@ export function construir(json, buscar) {
   for (const m of lista(json.maestrias)) {
     if (!(num(m.nivel) > 0)) continue;
     const nombre = limpiar(m.nombre).replace(/^maestr[ií]a (?:en|con) /i, ""), t = MASTERY_TABLES.find(t => t.names.some(a => normalizar(a) === normalizar(nombre)));
-    if (t) sys.masteries.push({ weapon: t.title, level: Math.min(5, num(m.nivel)) }); else { avisos.push(`Maestría sin tabla en el Compendio: ${nombre}`); sin.maestrias.push(nombre); }
+    if (t) sys.masteries.push({ weapon: t.title, level: Math.min(5, num(m.nivel)) }); else { avisos.push(tr("marca-del-este.UI.MaestriaSinTablaEnElCompendio", { nombre })); sin.maestrias.push(nombre); }
   }
   const items = [];
   const clonar = o => JSON.parse(JSON.stringify(o));
@@ -74,10 +75,10 @@ export function construir(json, buscar) {
   // Clase y especie
   const c = typeof json.clase === "object" ? json.clase?.nombre : json.clase, nc = nombresClase(c ?? est.datos?.clase);
   const clase = nc.map(n => buscar("class", n)).find(Boolean);
-  if (clase) { const it = clonar(clase); delete it._id; items.push(it); if (nc[0] !== clase.name) avisos.push(`Clase «${nc[0]}» no existe: se usa «${clase.name}».`); }
-  else { avisos.push(`Clase no encontrada: ${nc[0]}`); sin.clase.push(nc[0]); }
+  if (clase) { const it = clonar(clase); delete it._id; items.push(it); if (nc[0] !== clase.name) avisos.push(tr("marca-del-este.UI.ClasePNoExisteSeUsa", { p: nc[0], name: clase.name })); }
+  else { avisos.push(tr("marca-del-este.UI.ClaseNoEncontradaP", { p: nc[0] })); sin.clase.push(nc[0]); }
   const esp = est.datos?.especie ?? json.especie?.nombre;
-  if (!aventuras && esp) { const e = buscar("species", esp); if (e) { const it = clonar(e); delete it._id; items.push(it); } else { avisos.push(`Especie no encontrada: ${esp}`); sin.especie.push(limpiar(esp)); } }
+  if (!aventuras && esp) { const e = buscar("species", esp); if (e) { const it = clonar(e); delete it._id; items.push(it); } else { avisos.push(tr("marca-del-este.UI.EspecieNoEncontradaEsp", { esp })); sin.especie.push(limpiar(esp)); } }
   // Equipo
   let cuerpo = false, escudo = false;
   for (const e of lista(json.equipo)) {
@@ -102,7 +103,7 @@ export function construir(json, buscar) {
   // Conjuros: se preparan tantos como indica «cantidad»
   for (const s of lista(json.conjuros)) {
     const base = buscar("spell", s.nombre);
-    if (!base) { avisos.push(`Conjuro no encontrado (se crea sin nivel): ${limpiar(s.nombre)}`); sin.conjuros.push(limpiar(s.nombre)); }
+    if (!base) { avisos.push(tr("marca-del-este.UI.ConjuroNoEncontradoSeCreaSin", { nombre: limpiar(s.nombre) })); sin.conjuros.push(limpiar(s.nombre)); }
     poner("spell", s.nombre, { prepared: Math.max(1, num(s.cantidad) || 1), used: 0 }, { level: 1, range: limpiar(s.alcance), duration: limpiar(s.duracion), description: s.descripcion ?? html(s.efecto) });
   }
   // Habilidades especiales (clase y especie) que no tienen rasgo equivalente en el Compendio
@@ -119,15 +120,15 @@ export function construir(json, buscar) {
     if (r) { if (!items.some(i => i.name === r.name)) { const it = clonar(r); delete it._id; items.push(it); } continue; }
     // sin equivalente: se crea a partir de los datos del JSON si traen descripción
     const d = descJson.get(t);
-    if (d && d !== limpiar(h.texto)) { const nuevo = { name: limpiar(h.texto), type: "feature", system: { ruleset: juego, description: html(d), source: "Importado", level: 1 } }; items.push(nuevo); nuevos.push(nuevo); sin.habilidades.push(`${limpiar(h.texto)} (creada desde el JSON)`); }
+    if (d && d !== limpiar(h.texto)) { const nuevo = { name: limpiar(h.texto), type: "feature", system: { ruleset: juego, description: html(d), source: "Importado", level: 1 } }; items.push(nuevo); nuevos.push(nuevo); sin.habilidades.push(tr("marca-del-este.UI.TextoCreadaDesdeElJson", { texto: limpiar(h.texto) })); }
     else sin.habilidades.push(limpiar(h.texto));
   }
   // Campos del JSON con contenido que el importador no traslada
-  for (const [k, et] of [["armaEntrenamiento", "Arma de entrenamiento"], ["armaEspecializacion", "Arma de especialización"], ["formasSalvajes", "Formas salvajes"], ["otrasHabilidades", "Otras habilidades"]]) {
+  for (const [k, et] of [["armaEntrenamiento", tr("marca-del-este.UI.ArmaDeEntrenamiento")], ["armaEspecializacion", tr("marca-del-este.UI.ArmaDeEspecializacion")], ["formasSalvajes", tr("marca-del-este.UI.FormasSalvajes")], ["otrasHabilidades", tr("marca-del-este.UI.OtrasHabilidades")]]) {
     const v = json[k]; if (v != null && v !== "" && !(Array.isArray(v) && !v.length) && !(typeof v === "object" && !Object.keys(v).length)) sin.campos.push(et);
   }
-  if (lista(est.otras_habilidades).length) sin.campos.push("Otras habilidades");
-  const actor = { name: limpiar(json.personaje) || "Aventurero", type: "character", system: sys,
+  if (lista(est.otras_habilidades).length) sin.campos.push(tr("marca-del-este.UI.OtrasHabilidades"));
+  const actor = { name: limpiar(json.personaje) || tr("marca-del-este.UI.Aventurero"), type: "character", system: sys,
     flags: { "marca-del-este": { importacion: { id: json.id ?? null, formatoVersion: json.formatoVersion ?? null, juego: json.juego, creadoEn: json.creadoEn ?? null, reglas: json.reglas ?? null } } } };
   return { actor, items, avisos, nuevos, sinMapear: Object.fromEntries(Object.entries(sin).map(([k, v]) => [k, [...new Set(v)]])) };
 }
@@ -200,3 +201,5 @@ export async function importarDialogo() {
   }
   return out;
 }
+
+registraDatos({ ALIAS_HABILIDADES, ETIQUETAS });

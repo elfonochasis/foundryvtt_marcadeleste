@@ -15,9 +15,9 @@
       <h3 class="ribbon"><span>{{localize "MARCA.Est.Mut"}} y {{localize "MARCA.Est.Psi"}}</span></h3>
       <ul class="extras">
         <li><span>{{localize "MARCA.Est.MutScore"}}</span><input type="number" name="system.est.mut" value="{{system.est.mut}}"></li>
-        <li data-tooltip="{{localize 'MARCA.Est.NMutHint'}}"><span>NMut</span><b>{{system.est.nmut}}</b></li>
+        <li data-tooltip="{{localize 'MARCA.Est.NMutHint'}}"><span>{{localize "marca-del-este.UI.Nmut"}}</span><b>{{system.est.nmut}}</b></li>
         <li><span>{{localize "MARCA.Est.PsiScore"}}</span><input type="number" name="system.est.psi" value="{{system.est.psi}}"></li>
-        <li data-tooltip="{{localize 'MARCA.Est.NPPHint'}}"><span>NPP</span><b>{{numberFormat system.est.npp sign=true}}</b></li>
+        <li data-tooltip="{{localize 'MARCA.Est.NPPHint'}}"><span>{{localize "marca-del-este.UI.Npp"}}</span><b>{{numberFormat system.est.npp sign=true}}</b></li>
         <li><span>{{localize "MARCA.Est.PP"}}</span><span class="pp"><a data-action="ppMinus"><i class="fa-solid fa-minus"></i></a> <input type="number" name="system.est.pp.value" value="{{system.est.pp.value}}"> / <input type="number" name="system.est.pp.max" value="{{system.est.pp.max}}" {{#if system.est.psyClass}}readonly title="{{localize 'MARCA.AutoFromClass'}}"{{/if}}> <a data-action="ppPlus"><i class="fa-solid fa-plus"></i></a></span></li>
       </ul>
     </div>

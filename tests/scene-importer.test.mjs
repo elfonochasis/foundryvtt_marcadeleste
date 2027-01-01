@@ -1,3 +1,4 @@
+import "./i18n-simulado.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 const { parsearArchivo, dimensiones, calcularEscena, tipoCuadricula, revisarImagen } = await import("../module/scene-importer.mjs");

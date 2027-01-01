@@ -1,3 +1,4 @@
+import "./i18n-simulado.mjs";
 import test from "node:test"; import assert from "node:assert/strict";
 import { usesFor, usesUpdate } from "../module/uses.mjs";
 test("tabla de usos", () => {

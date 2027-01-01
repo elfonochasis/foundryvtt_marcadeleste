@@ -10,6 +10,7 @@ import { battleDialog } from "./battle.mjs";
 export { rollSanity, loseSanity, restoreSanity } from "./optional.mjs";
 export const battle = () => battleDialog();
 import { card, ICONS, damageButtons, healButton, saveButton } from "./chat.mjs";
+import { t as tr } from "./i18n.mjs";
 const speaker = a => ChatMessage.getSpeaker({ actor: a });
 const L = k => game.i18n.localize(k);
 const Dialog = () => foundry.applications.api.DialogV2;
@@ -348,11 +349,11 @@ export async function reaction() {
 }
 /* Moral (regla opcional): 2d6 superior a la Moral → huye o se rinde. Moral 2 nunca lucha; 12 no chequea */
 export async function morale(value, actor) {
-  const m = value ?? await askNumber(L("MARCA.Morale"), "Moral de la criatura (2–12)", 7);
+  const m = value ?? await askNumber(L("MARCA.Morale"), tr("marca-del-este.UI.MoralDeLaCriatura212"), 7);
   if (m === null) return;
-  if (m >= 12 || m <= 2) return card({ actor, title: L("MARCA.Morale"), icon: ICONS.reaction, outcome: { type: "info", label: m >= 12 ? "Lucha hasta la muerte" : "Nunca lucha" } });
+  if (m >= 12 || m <= 2) return card({ actor, title: L("MARCA.Morale"), icon: ICONS.reaction, outcome: { type: "info", label: m >= 12 ? tr("marca-del-este.UI.LuchaHastaLaMuerte") : tr("marca-del-este.UI.NuncaLucha") } });
   const r = await new Roll("2d6").evaluate(), flee = r.total > m;
-  return card({ actor, title: L("MARCA.Morale"), subtitle: "2d6 > " + m, icon: ICONS.reaction, roll: r, outcome: { type: flee ? "success" : "fail", label: flee ? "Huye o se rinde" : "Sigue luchando" } });
+  return card({ actor, title: L("MARCA.Morale"), subtitle: "2d6 > " + m, icon: ICONS.reaction, roll: r, outcome: { type: flee ? "success" : "fail", label: flee ? tr("marca-del-este.UI.HuyeOSeRinde") : tr("marca-del-este.UI.SigueLuchando") } });
 }
 export async function distance() { const r = await new Roll("2d6 * 3").evaluate(); return card({ title: L("MARCA.InitialDistance"), subtitle: "2d6 × 3 m", icon: ICONS.distance, roll: r, outcome: { type: "info", label: `${r.total} m` } }); }
 export async function surprise() {
@@ -452,7 +453,7 @@ export function worldDate() {
 export async function journalDialog(actor) {
   const res = await Dialog().prompt({ window: { title: L("MARCA.AddJournal") }, rejectClose: false,
     content: `<div class="form-group"><label>${L("MARCA.Name")}</label><input type="text" name="t" autofocus></div>
-      <div class="form-group"><label>${L("MARCA.Tags")}</label><input type="text" name="g" placeholder="sesión 3, mazmorra"></div>
+      <div class="form-group"><label>${L("MARCA.Tags")}</label><input type="text" name="g" placeholder="${tr("marca-del-este.UI.Sesion3Mazmorra")}"></div>
       <div class="form-group"><textarea name="x" rows="6"></textarea></div>`,
     ok: { label: L("MARCA.Accept"), callback: (e, b) => ({ title: b.form.elements.t.value, tags: b.form.elements.g.value, text: b.form.elements.x.value }) } });
   if (!res) return;

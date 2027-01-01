@@ -1,3 +1,4 @@
+import { t as tr } from "./i18n.mjs";
 /* Importador de escenas: convierte imágenes de mapas en escenas con la cuadrícula (cuadrada o hexagonal) y el tamaño ya configurados.
    El nombre del fichero lleva los datos:  nombre_[c|h]_columnas_filas_[dpi].extensión
      · nombre    nombre de la escena (los «_» extra se convierten en espacios)
@@ -86,7 +87,7 @@ export function revisarImagen(cfg, img) {
 const ID = "marca-del-este";
 const esc = t => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 const FP = () => foundry.applications.apps.FilePicker.implementation;
-const prefs = () => ({ orientacion: "rows", paridad: "odd", existente: "actualizar", carpeta: "Escenas importadas", activar: false, ...(game.settings.get(ID, "sceneImportPrefs") ?? {}) });
+const prefs = () => ({ orientacion: "rows", paridad: "odd", existente: "actualizar", carpeta: tr("marca-del-este.UI.EscenasImportadas"), activar: false, ...(game.settings.get(ID, "sceneImportPrefs") ?? {}) });
 
 export const dpiPorDefecto = () => Number(game.settings.get(ID, "sceneDefaultDpi")) || DPI_DEFECTO;
 
@@ -165,7 +166,7 @@ function enlazar(el, filas, dpiDef) {
       <td><input type="number" data-k="dpi" min="10" max="1000" value="${r.dpi}"></td>
       <td><input type="number" data-k="desplX" value="${r.desplX ?? 0}"></td><td><input type="number" data-k="desplY" value="${r.desplY ?? 0}"></td>
       <td><button type="button" data-act="del" title="${L("MARCA.Scene.Remove")}"><i class="fa-solid fa-trash"></i></button></td></tr>
-      <tr data-i="${i}" class="info ${r.avisos.length || r.img ? "" : "empty"}"><td colspan="8">${r.img ? `<span class="dims">${r.img.w}×${r.img.h} px</span> ` : ""}${r.avisos.map(a => `<span class="w">${esc(a)}</span>`).join(" ")}${r.sugerencia ? ` <a data-act="usar" data-dpi="${r.sugerencia}">${L("MARCA.Scene.UseDpi", { dpi: r.sugerencia })}</a>` : ""}</td></tr>`).join("");
+      <tr data-i="${i}" class="info ${r.avisos.length || r.img ? "" : "empty"}"><td colspan="8">${r.img ? `<span class="dims">${tr("marca-del-este.UI.WHPx", { w: r.img.w, h: r.img.h })}</span> ` : ""}${r.avisos.map(a => `<span class="w">${esc(a)}</span>`).join(" ")}${r.sugerencia ? ` <a data-act="usar" data-dpi="${r.sugerencia}">${L("MARCA.Scene.UseDpi", { dpi: r.sugerencia })}</a>` : ""}</td></tr>`).join("");
   };
   const reevaluar = async r => {
     const rev = revisarImagen({ ...r, orientacion: el.querySelector("[name=orientacion]").value }, r.img);

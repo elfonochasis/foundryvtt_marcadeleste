@@ -20,8 +20,9 @@ import * as sceneImporter from "./scene-importer.mjs";
 import { MarcaItemSheet } from "./sheets/item-sheet.mjs";
 import { registrarSoporte } from "./soporte.mjs";
 import * as session from "./session.mjs";
+import { D as Dtxt } from "./i18n.mjs";
 
-registrarSoporte({ id: "marca-del-este", tipo: "system", titulo: "La Marca del Este", repo: "https://github.com/elfonochasis/foundryvtt_marcadeleste", oficial: true });
+registrarSoporte({ id: "marca-del-este", tipo: "system", titulo: Dtxt("marca-del-este.Datos._.LaMarcaDelEste", "La Marca del Este"), repo: "https://github.com/elfonochasis/foundryvtt_marcadeleste", oficial: true });
 
 const ID = "marca-del-este";
 

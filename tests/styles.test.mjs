@@ -1,3 +1,4 @@
+import "./i18n-simulado.mjs";
 /* Las hojas de estilo declaradas existen y todos sus recursos (texturas, tipografías) están en el repositorio */
 import test from "node:test";
 import assert from "node:assert/strict";

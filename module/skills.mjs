@@ -4,6 +4,7 @@
    Crónicas: «habilidades secundarias»: conocimientos sin puntos; la tirada es una prueba de la característica asociada. */
 import { askNumber, extraMod } from "./rules.mjs";
 import { card, ICONS } from "./chat.mjs";
+import { registraDatos } from "./i18n.mjs";
 const L = k => game.i18n.localize(k);
 const sgn = n => (n >= 0 ? `+${n}` : `${n}`);
 
@@ -67,3 +68,5 @@ export async function addExtSkillDialog(actor) {
   const name = r.custom || r.pick; if (!name) return;
   return addExtSkill(actor, name);
 }
+
+registraDatos({ EXT_SKILLS });

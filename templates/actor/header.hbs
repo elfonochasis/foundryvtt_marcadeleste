@@ -18,7 +18,7 @@
         <input type="number" name="system.details.level" value="{{system.details.level}}">{{#if system.level2}}<em>{{system.level2}}</em>{{/if}}</div>
       <div class="bars">
         <div class="bar xp"><div class="fill" style="width:{{xpPercent}}%"></div>
-          <span>XP <input type="number" name="system.details.xp.value" value="{{system.details.xp.value}}"> /
+          <span>{{localize "marca-del-este.UI.Xp"}} <input type="number" name="system.details.xp.value" value="{{system.details.xp.value}}"> /
             {{#if system.classXpKnown}}<b>{{system.xpNext}}</b>{{else}}<input type="number" name="system.details.xp.next" value="{{system.details.xp.next}}">{{/if}}</span>
           {{#if system.canLevel}}<a class="levelup" data-action="levelUp"><i class="gi gi-levelup"></i> {{localize "MARCA.LevelUp"}}</a>{{/if}}</div>
         <div class="bar hp {{system.status}}"><div class="fill" style="width:{{system.hp.pct}}%"></div>

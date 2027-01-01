@@ -4,12 +4,12 @@
     <div class="purse-tools">
       <a class="btn" data-action="payMoney"><i class="gi gi-pay"></i> {{localize "MARCA.Pay"}}</a>
       <a class="btn" data-action="receiveMoney"><i class="gi gi-receive"></i> {{localize "MARCA.Receive"}}</a>
-      <span class="wealth">≈ {{system.wealth.gold}} {{#if isEst}}Cr{{else}}{{#if isD20}}MO{{else}}PO{{/if}}{{/if}}</span>
+      <span class="wealth">≈ {{system.wealth.gold}} {{#if isEst}}{{localize "marca-del-este.UI.Cr"}}{{else}}{{#if isD20}}{{localize "marca-del-este.UI.Mo"}}{{else}}{{localize "marca-del-este.UI.Po"}}{{/if}}{{/if}}</span>
     </div>
   </div>
   <div class="bar enc {{system.encumbrance.cat}}"><div class="fill" style="width:{{system.encumbrance.pct}}%"></div>
-    <span>{{#if isD20}}{{localize "MARCA.VE"}}: {{system.encumbrance.value}} · LC {{system.encumbrance.max}} · {{localize (mconcat "MARCA.Load." system.encumbrance.cat)}}
-      {{else}}{{localize "MARCA.Encumbrance"}}: {{system.encumbrance.value}} {{unit}} (máx. {{system.encumbrance.max}}) · {{localize "MARCA.HeavyFrom"}} <input type="number" name="system.capacity" value="{{system.capacity}}" placeholder="{{system.encumbrance.heavy}}" title="{{localize 'MARCA.CapacityHint'}}"> · {{localize (mconcat "MARCA.Load." system.encumbrance.cat)}}{{/if}}</span></div>
+    <span>{{#if isD20}}{{localize "marca-del-este.UI.LocalizeValueLcMaxLocalize2" localize=(localize "MARCA.VE") value=system.encumbrance.value max=system.encumbrance.max localize2=(localize (mconcat "MARCA.Load." system.encumbrance.cat))}}
+      {{else}}{{localize "marca-del-este.UI.LocalizeValueUnitMaxMaxLocalize2" localize=(localize "MARCA.Encumbrance") value=system.encumbrance.value unit=unit max=system.encumbrance.max localize2=(localize "MARCA.HeavyFrom")}} <input type="number" name="system.capacity" value="{{system.capacity}}" placeholder="{{system.encumbrance.heavy}}" title="{{localize 'MARCA.CapacityHint'}}"> · {{localize (mconcat "MARCA.Load." system.encumbrance.cat)}}{{/if}}</span></div>
   <div class="line mov"><label>{{localize "MARCA.Move"}} <input type="number" name="system.movement" value="{{system.movement}}"></label></div>
   <div class="inv-tools"><input type="search" class="inv-search" placeholder="{{localize 'MARCA.Search'}}"><a class="btn small" data-action="onlyFavs" title="{{localize 'MARCA.OnlyFavs'}}"><i class="fa-solid fa-star"></i></a></div>
   <h3 class="ribbon"><span>{{localize "MARCA.Gear"}}</span></h3>
