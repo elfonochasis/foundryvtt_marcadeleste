@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno paralizante",
+      "damage": "",
+      "type": "",
+      "save": "",
+      "onSave": "",
+      "effect": "Veneno paralizante; el manual no detalla la salvación."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

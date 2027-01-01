@@ -101,7 +101,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Quien falla la salvación contra venenos muere."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

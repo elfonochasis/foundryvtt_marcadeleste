@@ -101,7 +101,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno mortal",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "La cola inocula un veneno mortal si se falla la salvación."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

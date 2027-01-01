@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "",
+      "save": "",
+      "onSave": "",
+      "effect": "No mata: espasmos musculares que incapacitan de inmediato. Quien los contemple debe superar una salvación contra conjuros o caerá en el mismo frenesí."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

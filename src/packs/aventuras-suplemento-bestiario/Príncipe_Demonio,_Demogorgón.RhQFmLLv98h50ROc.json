@@ -101,7 +101,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno letal",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "El aguijón inocula un veneno letal."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

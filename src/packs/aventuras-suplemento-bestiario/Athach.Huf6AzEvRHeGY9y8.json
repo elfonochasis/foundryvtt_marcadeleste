@@ -175,7 +175,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Salvación con −4: quien falla queda indefenso 1d6 turnos."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

@@ -175,7 +175,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno mortal",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Mortal si se falla la salvación."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

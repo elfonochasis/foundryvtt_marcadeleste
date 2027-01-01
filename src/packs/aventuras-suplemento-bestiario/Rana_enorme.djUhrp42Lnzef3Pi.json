@@ -101,7 +101,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "1d6",
+      "type": "Veneno",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Daño adicional del escupitajo venenoso."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

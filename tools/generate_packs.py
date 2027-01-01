@@ -408,7 +408,7 @@ def add_actor(pack, rs, name, system, attacks, desc_special, img_name, notes="")
     for i, (an, dmg, props) in enumerate(attacks):
         iid = mkid(f"{pack}:{name}:atq:{i}:{an}")
         items.append({"_id": iid, "name": an, "type": "weapon", "img": icon_for("weapon", an, "", "")[0], "system": {"ruleset": rs, "description": p(props or an), "quantity": 1, "weight": 0, "ve": 0, "cost": 0,
-            "damage": dmg, "bonus": 0, "ranged": False, "thrown": False, "range": "", "equipped": True, "crit": "", "size": "", "damageType": "", "properties": props, "extras": extras_para(rs, name, an)},
+            "damage": dmg, "bonus": 0, "ranged": False, "thrown": False, "range": "", "equipped": True, "crit": "", "size": "", "damageType": "", "properties": props, "extras": extras_para(rs, name, an, i)},
             "effects": [], "folder": None, "sort": (i + 1) * 100000, "ownership": {"default": 0}, "flags": {}, "_stats": {"systemId": SYS, "systemVersion": "0.7.0", "coreVersion": "13"}, "_key": f"!actors.items!{aid}.{iid}"})
     system = {"ruleset": rs, **system, "special": desc_special, "notes": notes}
     actors.setdefault(pack, []).append({"_id": aid, "name": name, "type": "npc", "img": icon_for("monster", img_name, "", "")[0], "system": system, "items": items, "effects": [], "folder": None, "sort": 0,

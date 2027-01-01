@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Pinza",
+      "damage": "",
+      "type": "",
+      "save": "paralisis",
+      "onSave": "negates",
+      "effect": "Quien falla sufre 1d6+6 de daño automático en cada asalto siguiente; puede intentar escapar de nuevo."
+     }
+    ]
    },
    "effects": [],
    "folder": null,
@@ -101,7 +111,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno paralizante",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Tarda 2d12 asaltos en surtir efecto y dura 2d6 horas; se supera con una salvación contra venenos."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

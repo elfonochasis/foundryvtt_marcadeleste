@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "1d6",
+      "type": "Veneno",
+      "save": "",
+      "onSave": "",
+      "effect": "Con un crítico engulle a la víctima: 1d10 + 1d6 de veneno + 3d6 de ácido."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

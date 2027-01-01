@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Salvación de veneno (categoría «Veneno o muerte»); el manual no detalla más el efecto."
+     }
+    ]
    },
    "effects": [],
    "folder": null,
@@ -101,7 +111,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Salvación de veneno (categoría «Veneno o muerte»); el manual no detalla más el efecto."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

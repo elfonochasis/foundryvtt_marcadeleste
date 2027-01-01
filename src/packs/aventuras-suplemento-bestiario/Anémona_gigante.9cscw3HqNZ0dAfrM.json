@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "paralisis",
+      "onSave": "negates",
+      "effect": "La víctima apresada queda paralizada y es engullida; sufre 1d12 de daño por asalto."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

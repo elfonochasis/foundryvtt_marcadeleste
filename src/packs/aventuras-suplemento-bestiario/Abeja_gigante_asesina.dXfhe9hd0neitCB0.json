@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno mortal",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Quien falla la salvación contra veneno muere en 1d4+1 asaltos."
+     }
+    ]
    },
    "effects": [],
    "folder": null,
