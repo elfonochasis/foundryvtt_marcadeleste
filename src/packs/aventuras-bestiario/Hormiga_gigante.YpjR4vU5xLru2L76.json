@@ -67,12 +67,12 @@
     "properties": "2d6 + 1d4 ácido fórmico",
     "extras": [
      {
-      "label": "Ácido",
+      "label": "Ácido fórmico",
       "damage": "1d4",
       "type": "Ácido",
       "save": "",
       "onSave": "",
-      "effect": ""
+      "effect": "Daño adicional de las hormigas soldado."
      }
     ]
    },

@@ -57,7 +57,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Miedo",
+      "damage": "",
+      "type": "",
+      "save": "car",
+      "onSave": "negates",
+      "effect": "Huye durante 2d4 asaltos (el mismo efecto que su aura de miedo)."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

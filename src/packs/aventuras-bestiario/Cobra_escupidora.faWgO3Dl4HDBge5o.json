@@ -69,10 +69,10 @@
      {
       "label": "Veneno",
       "damage": "",
-      "type": "Veneno",
+      "type": "",
       "save": "veneno",
       "onSave": "negates",
-      "effect": ""
+      "effect": "Salvación de veneno (categoría «Veneno o muerte»); el manual no detalla más el efecto."
      }
     ]
    },
@@ -116,10 +116,10 @@
      {
       "label": "Veneno",
       "damage": "",
-      "type": "Veneno",
+      "type": "",
       "save": "veneno",
       "onSave": "negates",
-      "effect": ""
+      "effect": "Salvación de veneno (categoría «Veneno o muerte»); el manual no detalla más el efecto."
      }
     ]
    },

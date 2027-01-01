@@ -131,7 +131,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "",
+      "type": "",
+      "save": "con",
+      "onSave": "negates",
+      "effect": "Quien falla la salvación muere sin remedio en 1d4 minutos."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

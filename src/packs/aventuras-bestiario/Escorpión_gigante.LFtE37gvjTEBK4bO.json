@@ -106,10 +106,10 @@
      {
       "label": "Veneno",
       "damage": "",
-      "type": "Veneno",
+      "type": "",
       "save": "veneno",
       "onSave": "negates",
-      "effect": ""
+      "effect": "Quien falla la salvación muere en 1d4 asaltos."
      }
     ]
    },

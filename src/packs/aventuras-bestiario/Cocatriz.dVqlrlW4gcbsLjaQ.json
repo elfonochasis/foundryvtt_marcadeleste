@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Petrificación",
+      "damage": "",
+      "type": "",
+      "save": "paralisis",
+      "onSave": "negates",
+      "effect": "Quien falla la salvación queda petrificado."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

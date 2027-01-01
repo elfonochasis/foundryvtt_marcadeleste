@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "paralisis",
+      "onSave": "negates",
+      "effect": "Inmovilizada 2d4 asaltos; solo la magia la cura antes."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

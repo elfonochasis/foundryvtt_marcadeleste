@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "×2 por asalto; 1d8/1d8"
+    "properties": "×2 por asalto; 1d8/1d8",
+    "extras": [
+     {
+      "label": "Fiebre de la mugre",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Solo con el primer ataque con éxito: enfermedad mortal que quita 1d4 puntos de vida cada día hasta la muerte."
+     }
+    ]
    },
    "effects": [],
    "folder": null,
@@ -101,7 +111,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Fiebre de la mugre",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "Solo con el primer ataque con éxito: enfermedad mortal que quita 1d4 puntos de vida cada día hasta la muerte."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

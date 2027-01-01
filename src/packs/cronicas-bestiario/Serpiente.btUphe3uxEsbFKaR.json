@@ -61,11 +61,11 @@
     "extras": [
      {
       "label": "Veneno",
-      "damage": "",
+      "damage": "1d8",
       "type": "Veneno",
       "save": "con",
       "onSave": "negates",
-      "effect": ""
+      "effect": "Quien falla la salvación muere 1d6 asaltos después."
      }
     ]
    },

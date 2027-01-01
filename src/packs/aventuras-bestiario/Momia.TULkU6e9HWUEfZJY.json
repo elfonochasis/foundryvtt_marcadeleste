@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "1d12 + enfermedad"
+    "properties": "1d12 + enfermedad",
+    "extras": [
+     {
+      "label": "Enfermedad",
+      "damage": "",
+      "type": "",
+      "save": "",
+      "onSave": "",
+      "effect": "Enfermedad sin tirada de salvación: no admite curación mágica; solo Quitar maldición la elimina."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

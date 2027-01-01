@@ -67,12 +67,12 @@
     "properties": "parálisis/especial",
     "extras": [
      {
-      "label": "Parálisis",
+      "label": "Mirada",
       "damage": "",
       "type": "",
-      "save": "paralisis",
+      "save": "conjuros",
       "onSave": "negates",
-      "effect": ""
+      "effect": "Quien falla la salvación contra conjuros queda paralizado 2d4 asaltos."
      }
     ]
    },

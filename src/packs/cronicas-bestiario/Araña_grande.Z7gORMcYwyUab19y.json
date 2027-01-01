@@ -61,11 +61,11 @@
     "extras": [
      {
       "label": "Veneno",
-      "damage": "",
+      "damage": "1d10",
       "type": "Veneno",
       "save": "con",
       "onSave": "negates",
-      "effect": ""
+      "effect": "Segundo asalto: 1d8 de daño y parálisis durante 3d6 horas. Se inocula en cada ataque con éxito."
      }
     ]
    },

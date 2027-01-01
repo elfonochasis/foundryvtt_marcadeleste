@@ -57,7 +57,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Veneno",
+      "damage": "1d4",
+      "type": "Veneno",
+      "save": "con",
+      "onSave": "negates",
+      "effect": "Se aplica siempre que la mordedura cause daño."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

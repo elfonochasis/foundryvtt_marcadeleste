@@ -57,7 +57,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "×2 por asalto"
+    "properties": "×2 por asalto",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "fue",
+      "onSave": "negates",
+      "effect": "Inmovilizada 2d4 asaltos, salvo que se cure mágicamente."
+     }
+    ]
    },
    "effects": [],
    "folder": null,
@@ -94,7 +104,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "fue",
+      "onSave": "negates",
+      "effect": "Inmovilizada 2d4 asaltos, salvo que se cure mágicamente."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

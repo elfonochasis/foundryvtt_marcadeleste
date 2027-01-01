@@ -64,7 +64,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": "×4 por asalto; 1d6 cada uno"
+    "properties": "×4 por asalto; 1d6 cada uno",
+    "extras": [
+     {
+      "label": "Espumario",
+      "damage": "",
+      "type": "",
+      "save": "veneno",
+      "onSave": "negates",
+      "effect": "La presa sufre una agónica transformación en moho purulento (espumario)."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

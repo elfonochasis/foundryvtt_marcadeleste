@@ -65,7 +65,15 @@
       "type": "Ácido",
       "save": "",
       "onSave": "",
-      "effect": ""
+      "effect": "Daño adicional por ácido."
+     },
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "con",
+      "onSave": "negates",
+      "effect": "Inmovilizada 2d4 asaltos; solo la magia la revierte antes. La engulle en el asalto siguiente y sufre 1d6 de ácido por asalto."
      }
     ]
    },

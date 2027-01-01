@@ -57,7 +57,17 @@
     "crit": "",
     "size": "",
     "damageType": "",
-    "properties": ""
+    "properties": "",
+    "extras": [
+     {
+      "label": "Parálisis",
+      "damage": "",
+      "type": "",
+      "save": "fue",
+      "onSave": "negates",
+      "effect": "Paraliza como un necrófago."
+     }
+    ]
    },
    "effects": [],
    "folder": null,

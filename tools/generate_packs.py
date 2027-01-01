@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Genera los JSON fuente de los compendios (src/packs/*) a partir de los manuales transcritos. Luego: node tools/build_packs.mjs"""
-import json, hashlib, os, re, shutil, string, sys
+import json, hashlib, os, shutil, string, sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 OUT = os.path.join(ROOT, "src", "packs"); SYS = "marca-del-este"
 ALPH = string.ascii_letters + string.digits
@@ -402,28 +402,13 @@ print("conjuros desde PDF:", {"aventuras": build_spells("A", "aventuras-conjuros
 
 # ================= BESTIARIOS (actores) =================
 actors = {}
-# Efectos que acompañan al daño de un ataque («1d6 + veneno», «1d10 + parálisis»): (patrón, nombre, tipo de daño, salvación en Aventuras, en Crónicas)
-EFECTOS = [(r"veneno(?! paraliz)", "Veneno", "Veneno", "veneno", "con"), (r"par[aá]lisis|paraliz", "Parálisis", "", "paralisis", "con"),
-           (r"fuego|llamas", "Fuego", "Fuego", "", ""), (r"[aá]cido", "Ácido", "Ácido", "", ""), (r"\bfr[ií]o|hielo", "Frío", "Frío", "", ""), (r"electricidad|rayo", "Electricidad", "Electricidad", "", "")]
-def efectos_de(rs, dmg, props):
-    """Lee la nota de un ataque y devuelve los efectos añadidos (sistema.extras). Solo reconoce lo que el manual nombra."""
-    txt = re.sub(r"<[^>]+>", "", props or "")
-    rest = txt.replace(dmg, "", 1) if dmg and dmg != "0" else txt
-    extra_dice = re.findall(r"\b\d+d\d+(?:[+-]\d+)?", rest)
-    out = []
-    for pat, label, typ, s_osr, s_d20 in EFECTOS:
-        if not re.search(pat, txt, re.I): continue
-        save = s_osr if rs == A else s_d20
-        out.append({"label": label, "damage": "", "type": typ, "save": save, "onSave": "negates" if save else "", "effect": ""})
-    if out and extra_dice: out[0]["damage"] = extra_dice[0]
-    return out
-
+from aplicar_efectos import extras_para   # efectos añadidos de los ataques, tomados del manual
 def add_actor(pack, rs, name, system, attacks, desc_special, img_name, notes=""):
     aid = mkid(f"{pack}:{name}"); items = []
     for i, (an, dmg, props) in enumerate(attacks):
         iid = mkid(f"{pack}:{name}:atq:{i}:{an}")
         items.append({"_id": iid, "name": an, "type": "weapon", "img": icon_for("weapon", an, "", "")[0], "system": {"ruleset": rs, "description": p(props or an), "quantity": 1, "weight": 0, "ve": 0, "cost": 0,
-            "damage": dmg, "bonus": 0, "ranged": False, "thrown": False, "range": "", "equipped": True, "crit": "", "size": "", "damageType": "", "properties": props, "extras": efectos_de(rs, dmg, props)},
+            "damage": dmg, "bonus": 0, "ranged": False, "thrown": False, "range": "", "equipped": True, "crit": "", "size": "", "damageType": "", "properties": props, "extras": extras_para(rs, name, an)},
             "effects": [], "folder": None, "sort": (i + 1) * 100000, "ownership": {"default": 0}, "flags": {}, "_stats": {"systemId": SYS, "systemVersion": "0.7.0", "coreVersion": "13"}, "_key": f"!actors.items!{aid}.{iid}"})
     system = {"ruleset": rs, **system, "special": desc_special, "notes": notes}
     actors.setdefault(pack, []).append({"_id": aid, "name": name, "type": "npc", "img": icon_for("monster", img_name, "", "")[0], "system": system, "items": items, "effects": [], "folder": None, "sort": 0,

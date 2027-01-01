@@ -69,10 +69,10 @@
      {
       "label": "Veneno",
       "damage": "",
-      "type": "Veneno",
+      "type": "",
       "save": "veneno",
       "onSave": "negates",
-      "effect": ""
+      "effect": "La espada está emponzoñada con un veneno a elección del Narrador o al azar."
      }
     ]
    },

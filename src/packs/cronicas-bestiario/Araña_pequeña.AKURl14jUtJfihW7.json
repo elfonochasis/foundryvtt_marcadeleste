@@ -61,11 +61,11 @@
     "extras": [
      {
       "label": "Veneno",
-      "damage": "",
+      "damage": "1d2",
       "type": "Veneno",
       "save": "con",
       "onSave": "negates",
-      "effect": ""
+      "effect": "Segundo asalto: 1d2 de daño y −1d2 FUE durante 1d12 horas. Se inocula en cada ataque con éxito."
      }
     ]
    },
