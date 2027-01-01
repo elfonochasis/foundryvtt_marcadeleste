@@ -10,7 +10,7 @@
           <div class="ab-mod" title="{{localize 'MARCA.Modifier'}}">{{numberFormat mod sign=true}}</div>
           {{#if ../isD20}}
           <div class="ab-extra">
-            <label class="cp" title="{{localize 'MARCA.PrimaryHint'}}"><input type="checkbox" name="system.abilities.{{key}}.primary" {{checked primary}}><span>CP</span></label>
+            <label class="cp" title="{{localize 'MARCA.PrimaryHint'}}"><input type="checkbox" name="system.abilities.{{key}}.primary" {{checked primary}}><span>{{localize "marca-del-este.UI.Cp"}}</span></label>
             <label class="sp" title="{{localize 'MARCA.SpeciesMod'}}"><span>{{localize "MARCA.SpeciesShort"}}</span><input type="number" name="system.abilities.{{key}}.species" value="{{species}}"></label>
           </div>
           <a class="ab-save" data-action="rollSave" data-key="{{key}}" title="{{localize (mconcat 'MARCA.SaveHint.' key)}}"><i class="gi gi-save"></i> {{localize "MARCA.Save"}}</a>
@@ -54,7 +54,7 @@
         <li><span>{{localize "MARCA.LC"}}</span><b>{{system.encumbrance.max}}</b></li>
         <li><span>{{localize "MARCA.VE"}}</span><b>{{system.encumbrance.value}}</b></li>
         <li><span>{{localize "MARCA.HD"}}</span><b>d{{system.hdEff.[0]}}{{#if system.hdEff.[1]}}/{{system.hdEff.[1]}}{{/if}}</b></li>
-        <li><span>ND</span><b>CP 12 · CS 18 + GD</b></li>
+        <li><span>{{localize "marca-del-este.UI.Nd"}}</span><b>{{localize "marca-del-este.UI.Cp12Cs18Gd"}}</b></li>
       </ul>
       {{/if}}
       {{#if reqWarnings.length}}<p class="warn"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "MARCA.ReqNotMet"}}: {{#each reqWarnings}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</p>{{/if}}

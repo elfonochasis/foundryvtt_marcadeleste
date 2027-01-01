@@ -25,8 +25,8 @@
 </header>
 
 <div class="combat-banner">
-  <div class="cb"><small>{{#if isOSR}}BA{{else}}BA (= DG){{/if}}</small>{{#if isOSR}}<input type="number" name="system.ba" value="{{system.ba}}">{{else}}<b>{{numberFormat system.ba sign=true}}</b>{{/if}}</div>
-  {{#if isOSR}}<div class="cb"><small>{{#if system.ascAC}}BA (THAC0){{else}}THAC0{{/if}}</small><b>{{#if system.ascAC}}{{numberFormat system.baShown sign=true}}{{else}}{{system.thac0Eff}}{{/if}}</b></div>{{/if}}
+  <div class="cb"><small>{{#if isOSR}}{{localize "marca-del-este.UI.Ba"}}{{else}}{{localize "marca-del-este.UI.BaDg"}}{{/if}}</small>{{#if isOSR}}<input type="number" name="system.ba" value="{{system.ba}}">{{else}}<b>{{numberFormat system.ba sign=true}}</b>{{/if}}</div>
+  {{#if isOSR}}<div class="cb"><small>{{#if system.ascAC}}{{localize "marca-del-este.UI.BaThac0"}}{{else}}{{localize "marca-del-este.UI.Thac0"}}{{/if}}</small><b>{{#if system.ascAC}}{{numberFormat system.baShown sign=true}}{{else}}{{system.thac0Eff}}{{/if}}</b></div>{{/if}}
   <div class="cb"><small>{{localize "MARCA.Npc.ACField"}}</small><input type="number" name="system.ac.value" value="{{system.ac.value}}">{{#if system.altAC}}<small class="alt" title="{{localize 'MARCA.AscACHint'}}">= [{{system.acShown}}]</small>{{/if}}</div>
   <div class="cb"><small>{{localize "MARCA.Npc.Morale"}}</small><a class="roll" data-action="rollMorale" title="{{localize 'MARCA.Morale'}}"><i class="gi gi-reaction"></i> <input type="number" name="system.morale" value="{{system.morale}}"></a></div>
   <div class="cb"><small>{{localize "MARCA.Npc.XP"}}</small><input type="number" name="system.xp" value="{{system.xp}}"></div>
@@ -68,7 +68,7 @@
     <option value="N" {{#if (eq system.saveCat "N")}}selected{{/if}}>{{localize "MARCA.Npc.SaveN"}}</option>
   </select></label><a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.Npc.SaveHint'}}" aria-label="{{localize 'MARCA.Npc.SaveHint'}}"><i class="fa-solid fa-circle-info"></i></a></div>
 <div class="npc-abilities">
-  {{#each abilities}}<a class="ab-save {{#if primary}}primary{{/if}}" data-action="rollSave" data-key="{{key}}"><i class="gi gi-{{key}}"></i> {{localize label}} <small>{{#if primary}}12{{else}}18{{/if}}+GD</small></a>{{/each}}
+  {{#each abilities}}<a class="ab-save {{#if primary}}primary{{/if}}" data-action="rollSave" data-key="{{key}}"><i class="gi gi-{{key}}"></i> {{localize label}} <small>{{#if primary}}12{{else}}18{{/if}}{{localize "marca-del-este.UI.Gd"}}</small></a>{{/each}}
 </div>
 {{/if}}
 

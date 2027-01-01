@@ -1,3 +1,4 @@
+import "./i18n-simulado.mjs";
 /* Incidencias de GitHub: #3 (CA y movimiento del elfo ladrón) y #4 (PG al cambiar la CON) */
 import test from "node:test";
 import assert from "node:assert/strict";

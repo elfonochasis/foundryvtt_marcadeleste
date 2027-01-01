@@ -1,3 +1,4 @@
+import "./i18n-simulado.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -174,7 +175,7 @@ test("lo que no existe en el Compendio se devuelve como «nuevos» y se crea una
   assert.ok(!r.nuevos.some(n => n.type === "class"));
   const { crearEnMundo } = await import("../module/importer.mjs");
   const mundo = [], carpetas = [], previo = { game: globalThis.game, Folder: globalThis.Folder, Item: globalThis.Item };
-  globalThis.game = { ...(previo.game ?? {}), items: mundo, folders: carpetas, i18n: { localize: k => k, format: k => k } };
+  globalThis.game = { ...(previo.game ?? {}), items: mundo, folders: carpetas, i18n: { localize: k => (k.startsWith("marca-del-este.") ? previo.game.i18n.localize(k) : k), format: k => k, has: k => k.startsWith("marca-del-este.") && previo.game.i18n.has(k) } };
   globalThis.Folder = { create: async d => { const f = { id: "f1", ...d }; carpetas.push(f); return f; } };
   globalThis.Item = { createDocuments: async ds => { for (const d of ds) mundo.push({ ...d, type: d.type, name: d.name }); return ds; } };
   try {

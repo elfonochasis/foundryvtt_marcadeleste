@@ -3,6 +3,7 @@
    o en subir el nivel de maestría de un arma que ya conoce (Sin entrenar 0, Básico 1, Entrenado 2, Experto 3, Maestro 4, Gran Maestro 5).
    Cada nivel de maestría de un arma cuesta 1 opción por nivel (un arma a nivel Experto cuesta 3). */
 import { MASTERY_TABLES } from "./mastery-data.mjs";
+import { registraDatos } from "./i18n.mjs";
 const L = k => game.i18n.localize(k);
 export { MASTERY_TABLES };
 export const LEVELS = ["Sin entrenar", "Básico", "Entrenado", "Experto", "Maestro", "Gran Maestro"];
@@ -65,3 +66,5 @@ export async function addMasteryDialog(actor) {
     ok: { label: L("MARCA.Add"), callback: (ev, btn) => btn.form.elements.w.value } });
   if (r) return addMastery(actor, r);
 }
+
+registraDatos({ LEVELS });

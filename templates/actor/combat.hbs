@@ -1,6 +1,6 @@
 <section class="tab {{tab.cssClass}}" data-tab="combat" data-group="primary">
   <div class="combat-banner">
-    <div class="cb"><small>{{#if isOSR}}{{#if system.ascAC}}BA{{else}}THAC0{{/if}}{{else}}BA{{/if}}</small><b>{{#if isOSR}}{{#if system.ascAC}}{{numberFormat system.baShown sign=true}}{{else}}{{system.thac0Eff}}{{/if}}{{else}}{{numberFormat system.ba sign=true}}{{/if}}</b>
+    <div class="cb"><small>{{#if isOSR}}{{#if system.ascAC}}{{localize "marca-del-este.UI.Ba"}}{{else}}{{localize "marca-del-este.UI.Thac0"}}{{/if}}{{else}}{{localize "marca-del-este.UI.Ba"}}{{/if}}</small><b>{{#if isOSR}}{{#if system.ascAC}}{{numberFormat system.baShown sign=true}}{{else}}{{system.thac0Eff}}{{/if}}{{else}}{{numberFormat system.ba sign=true}}{{/if}}</b>
       {{#if isOSR}}{{#unless system.thac0Auto}}<input type="number" name="system.thac0" value="{{system.thac0}}" title="{{localize 'MARCA.Thac0Manual'}}">{{/unless}}{{/if}}</div>
     <div class="cb"><small>{{localize "MARCA.OtherAttackBonus"}}</small><input type="number" name="system.attackBonus" value="{{system.attackBonus}}"></div>
     <div class="cb"><small>{{localize "MARCA.ACBonus"}}</small><input type="number" name="system.ac.bonus" value="{{system.ac.bonus}}"></div>

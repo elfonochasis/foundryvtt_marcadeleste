@@ -1,3 +1,4 @@
+import { registraDatos } from "./i18n.mjs";
 /* GENERADO por tools/gen_mastery_js.py — tablas de maestría en armas del Compendio de reglas (cap. 5). No editar a mano. */
 export const MASTERY_TABLES = [
  {
@@ -2283,3 +2284,5 @@ export const MASTERY_TABLES = [
   ]
  }
 ];
+
+registraDatos({ MASTERY_TABLES });

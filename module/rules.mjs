@@ -7,6 +7,7 @@ import { attackModifiers, acStance, consumeAim } from "./status.mjs";
 import { prepareExtSkills } from "./skills.mjs";
 import { defensiveBonus, critMin, attackNotes, hasProp } from "./magic.mjs";
 import { prepareMastery, masteryFor, summaryOf } from "./mastery.mjs";
+import { t as tr, registraDatos } from "./i18n.mjs";
 const band = v => (v <= 3 ? 0 : v <= 5 ? 1 : v <= 8 ? 2 : v <= 12 ? 3 : v <= 15 ? 4 : v <= 17 ? 5 : 6);
 const BX = [-3, -2, -1, 0, 1, 2, 3];
 const d20mod = v => (v <= 1 ? -4 : v <= 3 ? -3 : v <= 5 ? -2 : v <= 8 ? -1 : v <= 12 ? 0 : v <= 15 ? 1 : v <= 17 ? 2 : v <= 19 ? 3 : 3 + Math.floor((v - 19) / 2));
@@ -127,14 +128,14 @@ export const osr = {
     A.des.acMod = -BX[b("des")];
     A.des.init = [-2, -1, -1, 0, 1, 1, 2][b("des")];
     A.car.react = [2, 1, 1, 0, -1, -1, -2][b("car")];
-    const lit = ["No puede hablar, leer ni escribir", "No puede leer ni escribir", "No puede escribir", "Sabe leer y escribir"];
+    const lit = [tr("marca-del-este.UI.NoPuedeHablarLeerNiEscribir"), tr("marca-del-este.UI.NoPuedeLeerNiEscribir"), tr("marca-del-este.UI.NoPuedeEscribir"), tr("marca-del-este.UI.SabeLeerYEscribir")];
     sys.extras = [
-      { label: "Ataque, daño y forzar puertas (FUE)", value: sgn(A.fue.mod) }, { label: "Ataque a distancia (DES)", value: sgn(A.des.mod) },
-      { label: "Modificador a la CA (DES)", value: sgn(A.des.acMod) }, { label: "Iniciativa opcional (DES)", value: sgn(A.des.init) },
-      { label: "PG por DG (CON)", value: sgn(A.con.mod) }, { label: "TS contra magia (SAB)", value: sgn(A.sab.mod) },
-      { label: "Idiomas adicionales (INT)", value: `+${[0, 0, 0, 0, 1, 2, 3][b("int")]}` }, { label: "Comunicación (INT)", value: lit[Math.min(b("int"), 3)] },
-      { label: "Reacción (CAR)", value: sgn([2, 1, 1, 0, -1, -1, -2][b("car")]) }, { label: "Ayudantes máx. (CAR)", value: [1, 2, 3, 4, 5, 6, 7][b("car")] },
-      { label: "Moral ayudantes (CAR)", value: [4, 5, 6, 7, 8, 9, 10][b("car")] }];
+      { label: tr("marca-del-este.UI.AtaqueDanoYForzarPuertasFue"), value: sgn(A.fue.mod) }, { label: tr("marca-del-este.UI.AtaqueADistanciaDes"), value: sgn(A.des.mod) },
+      { label: tr("marca-del-este.UI.ModificadorALaCaDes"), value: sgn(A.des.acMod) }, { label: tr("marca-del-este.UI.IniciativaOpcionalDes"), value: sgn(A.des.init) },
+      { label: tr("marca-del-este.UI.PgPorDgCon"), value: sgn(A.con.mod) }, { label: "TS contra magia (SAB)", value: sgn(A.sab.mod) },
+      { label: tr("marca-del-este.UI.IdiomasAdicionalesInt"), value: `+${[0, 0, 0, 0, 1, 2, 3][b("int")]}` }, { label: tr("marca-del-este.UI.ComunicacionInt"), value: lit[Math.min(b("int"), 3)] },
+      { label: tr("marca-del-este.UI.ReaccionCar"), value: sgn([2, 1, 1, 0, -1, -1, -2][b("car")]) }, { label: tr("marca-del-este.UI.AyudantesMaxCar"), value: [1, 2, 3, 4, 5, 6, 7][b("car")] },
+      { label: tr("marca-del-este.UI.MoralAyudantesCar"), value: [4, 5, 6, 7, 8, 9, 10][b("car")] }];
     sys.level2 = 0;
     sys.ac.value = (sys.class1?.system.acTable ? rowFor(sys.class1, sys.details.level).ac : 9) - armorSum(actor) - sys.ac.bonus + A.des.acMod + acStance(actor, "osr");
     sys.hp.deathAt = -3;
@@ -168,7 +169,7 @@ export const osr = {
     const roll = await new Roll("1d20 + @a + @m", { a: adj, m: auto }).evaluate();
     const ok = roll.total <= val;
     return card({ actor, title: L("MARCA.Abilities." + key), subtitle: L("MARCA.Chat.CheckOSR"), icon: ICONS.check, roll,
-      rows: [[L("MARCA.Chat.Target"), `≤ ${val}`], ...(adj ? [[L("MARCA.Chat.Adjust"), sgn(adj)]] : []), ...(auto ? [[key === "des" ? "Ajuste CA (DES)" : "Reacción (CAR)", sgn(auto)]] : [])],
+      rows: [[L("MARCA.Chat.Target"), `≤ ${val}`], ...(adj ? [[L("MARCA.Chat.Adjust"), sgn(adj)]] : []), ...(auto ? [[key === "des" ? tr("marca-del-este.UI.AjusteCaDes") : tr("marca-del-este.UI.ReaccionCar"), sgn(auto)]] : [])],
       outcome: { type: ok ? "success" : "fail", label: ok ? L("MARCA.Success") : L("MARCA.Failure") } });
   },
   async rollSave(actor, key) {
@@ -204,7 +205,7 @@ export const osr = {
     const outcome = crit && isCrit ? { type: "crit", label: L("MARCA.Chat.Crit") } : crit && nat === 1 ? { type: "fumble", label: L("MARCA.Chat.Fumble") }
       : ac !== undefined ? { type: hit ? "success" : "fail", label: hitTxt(hit) } : { type: "info", label: `${L("MARCA.HitsAC")} ${Math.max(hitAC, s.thac0Eff - 20)}` };
     const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Chat.Attack"), icon: ICONS.attack, roll, targets: currentTargets(),
-      rows: [ascAC() ? ["BA", sgn(19 - s.thac0Eff)] : ["THAC0", s.thac0Eff], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), acShow(ac)], ["Tirada mínima", s.thac0Eff - ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
+      rows: [ascAC() ? ["BA", sgn(19 - s.thac0Eff)] : ["THAC0", s.thac0Eff], ...(ac !== undefined ? [[L("MARCA.Chat.TargetAC"), acShow(ac)], [tr("marca-del-este.UI.TiradaMinima"), s.thac0Eff - ac]] : []), ...(circ ? [[L("MARCA.Circumstance"), sgn(circ)]] : []), ...notes.map(n => ["•", n])], outcome });
     return followUp(osr, actor, item, msg, crit && isCrit ? true : crit && nat === 1 ? false : ac !== undefined ? hit : undefined);
   },
   async rollDamage(actor, item) {
@@ -257,15 +258,15 @@ export const d20 = {
     const ba = (cls, lvl) => rowFor(cls, lvl)?.ba ?? 0;
     sys.ba = Math.max(ba(c1, sys.details.level), ba(c2, sys.level2));
     sys.savesAuto = false; sys.thac0Auto = false; sys.thac0Eff = 0;
-    sys.extras = [{ label: "Movimiento (m/asalto)", value: sys.moveEff }, { label: "Marcha deprisa (×2)", value: sys.moveEff * 2 }, { label: "Correr (×4)", value: sys.moveEff * 4 },
-      { label: "Límite de Carga (LC)", value: lc }];
+    sys.extras = [{ label: tr("marca-del-este.UI.MovimientoMAsalto"), value: sys.moveEff }, { label: tr("marca-del-este.UI.MarchaDeprisa2"), value: sys.moveEff * 2 }, { label: tr("marca-del-este.UI.Correr4"), value: sys.moveEff * 4 },
+      { label: tr("marca-del-este.UI.LimiteDeCargaLc"), value: lc }];
     prepareExtSkills(sys, { points: false });
   },
   async roll(actor, key, kind) {
     const sit = situational(actor, kind === "save" ? "save" : "check");
     const dlg = await foundry.applications.api.DialogV2.prompt({ window: { title: L(`MARCA.Abilities.${key}`) }, rejectClose: false,
       content: `<div class="form-group"><label>${L("MARCA.GD")}</label><input type="number" name="n" value="1" autofocus></div>
-        <div class="form-group"><label>Sumar nivel (si no, la acción es ajena a su experiencia o exclusiva de otra clase)</label><input type="checkbox" name="lvl" checked></div>
+        <div class="form-group"><label>${tr("marca-del-este.UI.SumarNivelSiNoLaAccion")}</label><input type="checkbox" name="lvl" checked></div>
         <div class="marca-circ">${sitRows(sit)}</div>`,
       ok: { label: L("MARCA.Roll"), callback: (ev, btn) => ({ gd: Number(btn.form.elements.n.value), lvl: btn.form.elements.lvl.checked, ...(() => { const p = sitPick(sit, btn.form.elements); return { sit: p.total, sitNotes: p.notes }; })() }) } });
     if (!dlg) return;
@@ -279,7 +280,7 @@ export const d20 = {
     const ok = !(key === "des" && s.dexAutoFail) && roll.total >= nd;
     const name = kind === "save" ? `${L("MARCA.Save")}: ${L("MARCA.Abilities." + key)}` : L("MARCA.Abilities." + key);
     return card({ actor, title: L("MARCA.Abilities." + key), subtitle: kind === "save" ? L("MARCA.Save") : L("MARCA.Chat.Check"), icon: kind === "save" ? ICONS.save : ICONS.check, roll,
-      rows: [["ND", nd], [L("MARCA.Chat.Category"), a.isPrimary ? "CP" : "CS"], ...(lvl ? [] : [["Nivel", "no se suma"]]), ...(pen ? [[L("MARCA.Chat.Penalty"), sgn(pen)]] : []), ...(dlg.sit ? [[dlg.sitNotes.join(", "), sgn(dlg.sit)]] : []), ...(key === "des" && s.dexAutoFail ? [[L("MARCA.Overloaded"), "✗"]] : [])],
+      rows: [["ND", nd], [L("MARCA.Chat.Category"), a.isPrimary ? "CP" : "CS"], ...(lvl ? [] : [[tr("marca-del-este.UI.Nivel"), tr("marca-del-este.UI.NoSeSuma")]]), ...(pen ? [[L("MARCA.Chat.Penalty"), sgn(pen)]] : []), ...(dlg.sit ? [[dlg.sitNotes.join(", "), sgn(dlg.sit)]] : []), ...(key === "des" && s.dexAutoFail ? [[L("MARCA.Overloaded"), "✗"]] : [])],
       outcome: { type: ok ? "success" : "fail", label: ok ? L("MARCA.Success") : L("MARCA.Failure") } });
   },
   rollAbility(actor, key) { return this.roll(actor, key, "check"); },
@@ -351,11 +352,11 @@ export const estelar = {
     if (psy && ex.length >= 2) sys.est.pp.max = ex[1];
     sys.est.psyClass = psy; sys.est.mutClass = /mutante/i.test(sys.class1?.name ?? "");
     sys.extras = [
-      { label: "Ataque y daño cuerpo a cuerpo, forzar puertas (FUE)", value: sgn(A.fue.mod) }, { label: "CA y ataque a distancia (DES)", value: sgn(A.des.mod) },
-      { label: "Iniciativa (DES)", value: sgn(A.des.init) }, { label: "PV por nivel y Aguante (CON)", value: sgn(A.con.mod) }, { label: "TS contra psiónica (SAB)", value: sgn(A.sab.mod) },
-      { label: "Idiomas (INT)", value: [0, 0, 1, 1, 2, 3, 4][band(A.int.value)] + (A.int.value >= 18 ? Math.floor((A.int.value - 18) / 2) : 0) },
-      { label: "Ayudantes máx. / moral (CAR)", value: `${[1, 2, 3, 4, 5, 6, 7][band(A.car.value)]} / ${[4, 5, 6, 7, 8, 9, 10][band(A.car.value)]}` },
-      { label: "Movimiento (9 + DES)", value: sys.moveEff }];
+      { label: tr("marca-del-este.UI.AtaqueYDanoCuerpoACuerpo"), value: sgn(A.fue.mod) }, { label: tr("marca-del-este.UI.CaYAtaqueADistanciaDes"), value: sgn(A.des.mod) },
+      { label: tr("marca-del-este.UI.IniciativaDes"), value: sgn(A.des.init) }, { label: tr("marca-del-este.UI.PvPorNivelYAguanteCon"), value: sgn(A.con.mod) }, { label: tr("marca-del-este.UI.TsContraPsionicaSab"), value: sgn(A.sab.mod) },
+      { label: tr("marca-del-este.UI.IdiomasInt"), value: [0, 0, 1, 1, 2, 3, 4][band(A.int.value)] + (A.int.value >= 18 ? Math.floor((A.int.value - 18) / 2) : 0) },
+      { label: tr("marca-del-este.UI.AyudantesMaxMoralCar"), value: `${[1, 2, 3, 4, 5, 6, 7][band(A.car.value)]} / ${[4, 5, 6, 7, 8, 9, 10][band(A.car.value)]}` },
+      { label: tr("marca-del-este.UI.Movimiento9Des"), value: sys.moveEff }];
     // Habilidades: valor inicial por característica + puntos gastados (máx. 5); puntos disponibles = clase + INT
     const classSkills = new Set((sys.class1?.system.skills ?? []).map(x => x.toLowerCase()));
     const intPts = [0, 0, 0, 1, 2, 4, 6][band(A.int.value)] + (A.int.value >= 18 ? 2 * Math.floor((A.int.value - 18) / 2) : 0);
@@ -420,3 +421,5 @@ export const estelar = {
   }
 };
 export const ENGINES = { osr, d20, estelar };
+
+registraDatos({ CIRC });

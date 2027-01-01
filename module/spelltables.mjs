@@ -1,6 +1,7 @@
 /* Tablas de conjuros y rasgos: enlace con las RollTable del compendio y expulsión de muertos vivientes (reglas de los manuales) */
 import { card, ICONS } from "./chat.mjs";
 import { extraMod } from "./rules.mjs";
+import { registraDatos } from "./i18n.mjs";
 const L = k => game.i18n.localize(k);
 const opt = k => game.settings.get("marca-del-este", k);
 
@@ -100,3 +101,5 @@ export async function tableButton(item) {
   const t = await findTable(tableRefFor(item)); if (!t) return null;
   return { action: "table", icon: ICONS.note, label: game.i18n.format("MARCA.Turn.RollTable", { name: t.name }), data: { uuid: t.uuid } };
 }
+
+registraDatos({ SPELL_TABLES });

@@ -64,6 +64,8 @@ https://github.com/elfonochasis/foundryvtt_marcadeleste/releases/latest/download
 
 Crea un mundo con este sistema. Al entrar por primera vez, el Director elige el juego en **Configuración → Ajustes del juego → Juego / Variante de reglas** (requiere recargar). Cada commit en `main` genera una versión nueva; Foundry avisa de la actualización y el Director recibe un resumen de cambios (desactivable).
 
+La [wiki](https://github.com/elfonochasis/foundryvtt_marcadeleste/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## Primeros pasos
 1. **Crea un Actor** de tipo personaje. Pulsa la **varita** de la cabecera para abrir el **asistente de creación**: tira características (Aventuras: 3d6 por orden o 4d6 opcional; Crónicas: 3d6 ×6 con asignación sugerida o libre), elige clase y especie, calcula los PG iniciales y el dinero inicial según el manual.
 2. **Clase y especie** se asignan arrastrándolas a las ranuras de la cabecera o con *Elegir*. Se crean automáticamente los **rasgos** del nivel actual; al **subir de nivel** se añaden los nuevos y se anuncian en el chat. La segunda clase (Crónicas) usa la mitad del nivel.
@@ -300,6 +302,10 @@ Todos los automatismos son opcionales (Configuración → Ajustes del juego → 
 
 ## Reglas no incluidas
 Revisados los manuales, no existe regla para: conjuros a nivel superior, conjuros rituales, recarga de objetos mágicos por día o fase lunar ni flanqueo como regla propia (solo el +1 de la tabla de circunstancias). Por eso no se han añadido. La traducción al inglés no está hecha.
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_marcadeleste/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Soporte y otros sistemas
 

@@ -1,3 +1,4 @@
+import "./i18n-simulado.mjs";
 import test from "node:test"; import assert from "node:assert/strict";
 import { install, useVariant, makeActor, messages, queue, dialogs, rowsOf, outcome, last } from "./harness.mjs";
 install(); globalThis.Actor = class {}; globalThis.Item = class {};
