@@ -1123,5 +1123,15 @@
  "marca-del-este.Datos.SPELL_TABLES.cronicas.encontrar familiar": "Posibles familiares",
  "marca-del-este.Datos.SPELL_TABLES.cronicas.rociada prismática": "Rociada prismática",
  "marca-del-este.Datos.SPELL_TABLES.cronicas.quitar maldición - lanzar maldición (clérigo)": "Maldición",
- "marca-del-este.Datos.SPELL_TABLES.cronicas.quitar maldición - lanzar maldición (mago)": "Maldición"
+ "marca-del-este.Datos.SPELL_TABLES.cronicas.quitar maldición - lanzar maldición (mago)": "Maldición",
+ "MARCA.Extra.Title": "Efectos añadidos",
+ "MARCA.Extra.Hint": "Daño o efecto que se suma al del arma: veneno, parálisis, fuego… Al tirar el daño se saca una tarjeta por cada efecto, con su tirada de daño, su salvación y su texto.",
+ "MARCA.Extra.Label": "Nombre (Veneno)",
+ "MARCA.Extra.Damage": "Daño (1d6)",
+ "MARCA.Extra.Effect": "Efecto (Parálisis durante 2d4 asaltos)",
+ "MARCA.Extra.Add": "Añadir efecto",
+ "MARCA.Extra.BadFormula": "fórmula de daño no válida",
+ "MARCA.Extra.OnSaveTitle": "Si se supera la salvación",
+ "MARCA.Extra.OnSave.negates": "niega el efecto",
+ "MARCA.Extra.OnSave.half": "mitad del daño"
 }

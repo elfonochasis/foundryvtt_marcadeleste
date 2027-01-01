@@ -7,6 +7,7 @@ export const queue = { dice: [] };       // valores naturales del siguiente dado
 export const settings = { fixedND: false, critRule: true, variant: "aventuras", chatButtons: true, spellTables: true, autoFeatures: true, limitedUses: true, slotLimit: true, restHeal: true };
 export const dialogs = { next: [] };     // respuestas de DialogV2.prompt
 class FakeRoll {
+  static validate(f) { return typeof f === "string" && /^[\d\sd+\-*()@\w.]+$/.test(f) && !/[^\d\sd+\-*()@\w.]/.test(f); }
   constructor(formula, data = {}) { this.formula = formula; this.data = data; }
   async evaluate() {
     this.dice = [];

@@ -1071,3 +1071,24 @@ body.marca-cronicas .marca.sheet.actor .spell-level h3.ribbon em input { color:#
 .marca.sheet.item fieldset label:has(> input[name="system.forbidden"]) input,
 .marca.sheet.item fieldset label:has(> input[name="system.onlyFor"]) input,
 .marca.sheet.item fieldset label:has(> select[name="system.mastery"]) select { flex:1 1 auto; min-width:0; }
+
+/* ===== Rediseño 27: enlaces a elementos legibles y fila de efectos añadidos ===== */
+.marca a.content-link, .marca a.entity-link, .marca a.inline-roll,
+.chat-message.marca-msg a.content-link, .chat-message.marca-msg a.inline-roll {
+  display:inline-block; padding:0 6px; border-radius:3px; line-height:1.5; text-decoration:none; cursor:pointer;
+  color:var(--m-ink); -webkit-text-fill-color:var(--m-ink);
+  background:color-mix(in srgb, var(--m-accent) 14%, var(--m-card)); border:1px solid color-mix(in srgb, var(--m-accent) 60%, transparent);
+}
+.marca a.content-link:hover, .marca a.entity-link:hover, .marca a.inline-roll:hover,
+.chat-message.marca-msg a.content-link:hover, .chat-message.marca-msg a.inline-roll:hover,
+.marca a.content-link:focus-visible, .marca a.inline-roll:focus-visible {
+  color:var(--m-parch); -webkit-text-fill-color:var(--m-parch); background:var(--m-accent); border-color:var(--m-accent);
+}
+.marca a.content-link > i, .marca a.inline-roll > i { color:inherit; margin-right:3px; }
+.marca fieldset.extras { display:block; }
+.marca fieldset.extras .extra-row { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:4px 6px; align-items:center; margin-bottom:8px; padding-bottom:8px; border-bottom:1px dotted var(--m-line); }
+.marca fieldset.extras .extra-row .x-label { grid-column:span 5; } .marca fieldset.extras .extra-row .x-dmg { grid-column:span 3; } .marca fieldset.extras .extra-row .x-type { grid-column:span 4; }
+.marca fieldset.extras .extra-row .x-save { grid-column:span 6; } .marca fieldset.extras .extra-row .x-on { grid-column:span 5; } .marca fieldset.extras .extra-row a[data-action="removeExtra"] { grid-column:span 1; }
+.marca fieldset.extras .extra-row .x-effect { grid-column:1 / -1; }
+.marca fieldset.extras .extra-row input, .marca fieldset.extras .extra-row select { min-width:0; width:100%; box-sizing:border-box; }
+.marca fieldset.extras .extra-row a[data-action="removeExtra"] { text-align:center; }

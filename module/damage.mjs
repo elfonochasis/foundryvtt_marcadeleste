@@ -47,10 +47,13 @@ export async function resolveTargets(msg, mode) {
 /** Resultado del último ataque, para no descontar daño tras un fallo cuando se tira siempre ataque y daño. */
 let last = null;
 export const noteAttack = (actor, hit) => { last = { id: actor.id, hit }; };
-export async function autoApply(actor, amount) {
+let missedLast = false;
+/** `extra`: efecto añadido del arma; respeta el resultado del ataque ya consumido por el daño principal. */
+export async function autoApply(actor, amount, { extra = false } = {}) {
   if (!game.settings.get(ID, "autoDamage")) return;
   const targets = currentTargets().filter(t => t.actor);
-  const missed = last?.id === actor.id && last.hit === false; last = null;
+  const missed = extra ? missedLast : last?.id === actor.id && last.hit === false;
+  if (!extra) { last = null; missedLast = missed; }
   if (!targets.length || missed) return;
   for (const t of targets) await applyTo(t.actor, "damage", amount);
 }

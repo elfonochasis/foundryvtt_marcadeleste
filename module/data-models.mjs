@@ -108,7 +108,9 @@ export class ConsumableData extends foundry.abstract.TypeDataModel {
 export class WeaponData extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return { ...physical(), damage: str("1d6"), bonus: int(0), ranged: new f.BooleanField(), thrown: new f.BooleanField(), range: str(),
-      equipped: new f.BooleanField({ initial: true }), crit: str(), size: str(), damageType: str(), properties: str(), mastery: str(), magic: str() };
+      equipped: new f.BooleanField({ initial: true }), crit: str(), size: str(), damageType: str(), properties: str(), mastery: str(), magic: str(),
+      /* Efectos añadidos al daño del arma: veneno, parálisis… (daño extra opcional, salvación opcional y texto del efecto) */
+      extras: new f.ArrayField(new f.SchemaField({ label: str(), damage: str(), type: str(), save: str(), onSave: str(), effect: str() })) };
   }
 }
 export class ArmorData extends foundry.abstract.TypeDataModel {

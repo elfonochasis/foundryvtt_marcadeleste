@@ -28,7 +28,18 @@
       <label class="wide" title="{{localize 'MARCA.Magic.PropsHint'}}">{{localize "MARCA.Magic.Props"}} <input type="text" name="system.magic" value="{{system.magic}}" placeholder="{{localize "marca-del-este.UI.DefensivaVorpalinaMortal"}}"></label>
       {{#if masteryChoices}}<label title="{{localize 'MARCA.Mastery.TableHint'}}">{{localize "MARCA.Mastery.Table"}} <select name="system.mastery">{{selectOptions masteryChoices selected=system.mastery}}</select></label>{{/if}}
       <label class="check"><input type="checkbox" name="system.ranged" {{checked system.ranged}}> {{localize "MARCA.Ranged"}}</label>
-      <label class="check"><input type="checkbox" name="system.thrown" {{checked system.thrown}}> {{localize "MARCA.Thrown"}}</label></fieldset>{{/if}}
+      <label class="check"><input type="checkbox" name="system.thrown" {{checked system.thrown}}> {{localize "MARCA.Thrown"}}</label></fieldset>
+    <fieldset class="extras"><legend>{{localize "MARCA.Extra.Title"}} <a class="info" tabindex="0" data-tooltip="{{localize 'MARCA.Extra.Hint'}}" aria-label="{{localize 'MARCA.Extra.Hint'}}"><i class="fa-solid fa-circle-info"></i></a></legend>
+      {{#each extras}}<div class="extra-row">
+        <input type="text" class="x-label" name="system.extras.{{i}}.label" value="{{label}}" placeholder="{{localize 'MARCA.Extra.Label'}}">
+        <input type="text" class="x-dmg" name="system.extras.{{i}}.damage" value="{{damage}}" placeholder="{{localize 'MARCA.Extra.Damage'}}">
+        <input type="text" class="x-type" name="system.extras.{{i}}.type" value="{{type}}" placeholder="{{localize 'MARCA.DamageType'}}">
+        <select class="x-save" name="system.extras.{{i}}.save" title="{{localize 'MARCA.Save'}}">{{selectOptions ../extraSaveChoices selected=save}}</select>
+        <select class="x-on" name="system.extras.{{i}}.onSave" title="{{localize 'MARCA.Extra.OnSaveTitle'}}">{{selectOptions ../extraOnSaveChoices selected=onSave}}</select>
+        <a data-action="removeExtra" data-index="{{i}}" title="{{localize 'MARCA.Remove'}}" aria-label="{{localize 'MARCA.Remove'}}"><i class="fa-solid fa-trash"></i></a>
+        <input type="text" class="x-effect" name="system.extras.{{i}}.effect" value="{{effect}}" placeholder="{{localize 'MARCA.Extra.Effect'}}">
+      </div>{{/each}}
+      <a class="btn" data-action="addExtra"><i class="fa-solid fa-plus"></i> {{localize "MARCA.Extra.Add"}}</a></fieldset>{{/if}}
     {{#if isArmor}}<fieldset class="grid"><legend>{{localize "MARCA.Armor"}}</legend>
       <label title="{{localize 'MARCA.ACBonusHint'}}">{{localize "MARCA.ACBonus"}} <input type="number" name="system.acBonus" value="{{system.acBonus}}"></label>
       <label>{{localize "MARCA.MaxDex"}} <input type="number" name="system.maxDex" value="{{system.maxDex}}"></label>

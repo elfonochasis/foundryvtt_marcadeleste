@@ -5,6 +5,7 @@ import { card, ICONS, damageButtons } from "./chat.mjs";
 import { currentTargets, noteAttack, autoApply } from "./damage.mjs";
 import { attackModifiers, acStance, consumeAim } from "./status.mjs";
 import { prepareExtSkills } from "./skills.mjs";
+import { rollExtras } from "./extras.mjs";
 import { defensiveBonus, critMin, attackNotes, hasProp } from "./magic.mjs";
 import { prepareMastery, masteryFor, summaryOf } from "./mastery.mjs";
 import { t as tr, registraDatos } from "./i18n.mjs";
@@ -218,6 +219,7 @@ export const osr = {
     const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: [...extraRow(xm), ...(bolt ? [[L("MARCA.Magic.Lightning"), "+1d6+10"]] : []), ...(mr?.row.dmg ? [[`${L("MARCA.Mastery.Title")} (${mr.levelName})`, mr.row.dmg]] : [])],
       buttons: damageButtons(roll.total) });
     await autoApply(actor, roll.total);
+    await rollExtras(actor, item);
     return msg;
   }
 };
@@ -311,6 +313,7 @@ export const d20 = {
     const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets, rows: extraRow(xm),
       buttons: damageButtons(roll.total) });
     await autoApply(actor, roll.total);
+    await rollExtras(actor, item);
     return msg;
   }
 };
@@ -417,6 +420,7 @@ export const estelar = {
     const roll = await new Roll(crit ? `2 * ${base}` : base, { m: useStr ? actor.system.abilities.fue.mod : 0, b: w.bonus, x: xm }).evaluate();
     const msg = await card({ actor, item, title: item.name, subtitle: L("MARCA.Damage"), icon: ICONS.damage, roll, targets: currentTargets(), rows: [...extraRow(xm), ...(crit ? [[L("MARCA.Chat.Crit"), "×2"]] : [])], buttons: damageButtons(roll.total) });
     await autoApply(actor, roll.total);
+    await rollExtras(actor, item);
     return msg;
   }
 };

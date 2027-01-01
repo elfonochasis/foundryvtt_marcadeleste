@@ -395,3 +395,29 @@ test.describe("Objetos mágicos", () => {
     const giant = { fue: { value: 20 } }; applyAbilityMods({ items: [belt] }, giant); assert.equal(giant.fue.value, 20);   // «fija» no empeora
   });
 });
+
+test("efectos añadidos al daño: una tarjeta por efecto, con su tirada, salvación y texto", async () => {
+  useVariant("aventuras");
+  const { actor: a, sys } = makeActor({ abilities: { fue: 10 } }); sys.class1 = null; a.items = []; osr.prepare(sys, a);
+  const w = item("weapon", { ranged: false, bonus: 0, damage: "1d8", extras: [
+    { label: "Veneno", damage: "1d6", type: "Veneno", save: "veneno", onSave: "half", effect: "Náuseas 1d4 asaltos" },
+    { label: "Parálisis", damage: "", type: "", save: "paralisis", onSave: "negates", effect: "Paralizado 2d4 asaltos" },
+    { label: "", damage: "", type: "", save: "", onSave: "", effect: "" }] });
+  queue.dice.push(5, 3);
+  await osr.rollDamage(a, w);
+  assert.equal(messages.length, 3, "daño principal + 2 efectos (el vacío se ignora)");
+  assert.match(messages[0].content, /class="total">5</);
+  assert.match(messages[1].content, /Veneno/); assert.match(messages[1].content, /class="total">3</);
+  assert.match(messages[1].content, /data-marca="save" data-amount="" data-key="veneno"/);
+  assert.match(messages[1].content, /data-marca="half"/);   // botones de daño
+  assert.match(messages[1].content, /mitad del daño/); assert.match(messages[1].content, /Náuseas/);
+  assert.doesNotMatch(messages[2].content, /data-marca="damage"/);   // sin fórmula no hay daño que aplicar
+  assert.match(messages[2].content, /data-key="paralisis"/); assert.match(messages[2].content, /niega el efecto/); assert.match(messages[2].content, /Paralizado 2d4/);
+  assert.equal(messages[2].rolls, undefined);
+});
+test("armas sin efectos: el daño sale igual que antes", async () => {
+  useVariant("aventuras");
+  const { actor: a, sys } = makeActor({ abilities: { fue: 10 } }); sys.class1 = null; a.items = []; osr.prepare(sys, a);
+  queue.dice.push(4); await osr.rollDamage(a, item("weapon", { ranged: false, bonus: 0, damage: "1d6" }));
+  assert.equal(messages.length, 1);
+});

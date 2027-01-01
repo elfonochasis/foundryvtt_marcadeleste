@@ -17,7 +17,7 @@
   <ul class="items">
     {{#each weapons}}
     <li data-item-id="{{id}}" draggable="true"><img src="{{img}}" alt="">
-      <span class="n">{{name}}<small>{{system.properties}}{{#if system.crit}} · {{system.crit}}{{/if}}</small></span>
+      <span class="n">{{name}}<small>{{system.properties}}{{#if system.crit}} · {{system.crit}}{{/if}}{{#each system.extras}} · +{{#if damage}}{{damage}} {{/if}}{{label}}{{#unless label}}{{type}}{{/unless}}{{/each}}</small></span>
       <span class="tag dmg">{{system.damage}}{{#if system.bonus}} {{numberFormat system.bonus sign=true}}{{/if}}</span>
       <a data-action="rollAttack" title="{{localize 'MARCA.Attack'}}"><i class="gi gi-attack"></i></a>
       <a data-action="rollDamage" title="{{localize 'MARCA.Damage'}}"><i class="gi gi-damage"></i></a>

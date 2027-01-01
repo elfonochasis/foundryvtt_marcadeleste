@@ -5,6 +5,7 @@ const TE = () => foundry.applications.ux.TextEditor.implementation;
 const L = k => game.i18n.localize(k);
 
 import { MASTERY_TABLES } from "../mastery.mjs";
+import { extraSaveKeys } from "../extras.mjs";
 import { insideContainer, ajustarNombre } from "./actor-sheets.mjs";
 export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = {
@@ -14,6 +15,8 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       delAbilityMod: function (e, t) { const a = foundry.utils.deepClone(this.document.system.abilityMods ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.abilityMods": a }); },
       addFeature: function () { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.push({ name: "", description: "", level: 1 }); return this.document.update({ "system.features": a }); },
       removeFeature: function (e, t) { const a = foundry.utils.deepClone(this.document.system.features ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.features": a }); },
+      addExtra: function () { const a = foundry.utils.deepClone(this.document.system.extras ?? []); a.push({ label: "", damage: "", type: "", save: "", onSave: "", effect: "" }); return this.document.update({ "system.extras": a }); },
+      removeExtra: function (e, t) { const a = foundry.utils.deepClone(this.document.system.extras ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.extras": a }); },
       addSituational: function () { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.push({ label: "", value: 1, applies: "save" }); return this.document.update({ "system.situational": a }); },
       removeSituational: function (e, t) { const a = foundry.utils.deepClone(this.document.system.situational ?? []); a.splice(Number(t.dataset.index), 1); return this.document.update({ "system.situational": a }); },
       /* Tabla de progresión de una clase propia: añadir el siguiente nivel (copia el anterior y suma el incremento de PX) o quitar el último */
@@ -33,7 +36,7 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
 
   _onRender(context, options) {
     super._onRender?.(context, options);
-    
+    ajustarNombre(this.element, 12);
   }
 
   async _prepareContext(options) {
@@ -45,6 +48,9 @@ export class MarcaItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
       masteryChoices: t === "weapon" && M.variant.like === "osr" && M.variant.engine !== "estelar" ? Object.fromEntries([["", L("MARCA.Mastery.Auto")], ...MASTERY_TABLES.map(x => [x.title, x.title])]) : null,
       containerChoices: this.document.parent ? Object.fromEntries([["", "—"], ...this.document.parent.items.filter(i => i.system.isContainer && i.id !== this.document.id && !insideContainer(this.document.parent, i.id, this.document.id)).map(i => [i.id, i.name])]) : null,
       usesChoices: { "": game.i18n.localize("MARCA.UsesNone"), day: game.i18n.localize("MARCA.PerDay"), encounter: game.i18n.localize("MARCA.PerEncounter") },
+      extraSaveChoices: Object.fromEntries([["", "—"], ...extraSaveKeys().map(([k, l]) => [k, L(l)])]),
+      extraOnSaveChoices: { "": "—", negates: L("MARCA.Extra.OnSave.negates"), half: L("MARCA.Extra.OnSave.half") },
+      extras: (sys.extras ?? []).map((e, i) => ({ ...e, i })),
       isPhysical: ["weapon", "armor", "equipment", "consumable"].includes(t),
       isWeapon: t === "weapon", isArmor: t === "armor", isEquipment: t === "equipment", isConsumable: t === "consumable",
       appliesChoices: { save: L("MARCA.AppliesSave"), check: L("MARCA.AppliesCheck"), attack: L("MARCA.AppliesAttack") },
