@@ -170,7 +170,7 @@ export class MarcaActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       const prepared = spells.reduce((t, s) => t + s.system.prepared, 0), max = sys.spells.slots[l].max;
       if (sys.slotsAuto ? (max === 0 && !spells.length) : (l > 3 && !spells.length && !max)) continue;
       levels.push({ level: l, max, prepared, over: prepared > max,
-        spells: spells.map(s => ({ id: s.id, name: s.name, img: s.img, system: s.system, pips: Array.from({ length: s.system.prepared }, (_, i) => ({ spent: i < s.system.used })) })) });
+        spells: spells.map(s => ({ id: s.id, name: s.name, img: s.img, system: s.system, pips: Array.from({ length: Math.min(200, s.system.prepared) }, (_, i) => ({ spent: i < s.system.used })) })) });
     }
     const classCard = (cls, level) => cls && { id: cls.id, uuid: cls.uuid, name: cls.name, img: cls.img, system: cls.system, level,
       reqs: Object.entries(cls.system.requirements).filter(([, n]) => n).map(([k, n]) => `${L("MARCA.AbilitiesShort." + k)} ${n}`).join(", "),
