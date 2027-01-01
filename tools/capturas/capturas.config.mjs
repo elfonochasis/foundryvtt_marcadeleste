@@ -40,10 +40,10 @@ export default {
         const ysolde = await crear("Actor", pj(leerCarpeta, "aventuras", { nombre: "Ysolde la Gris", clase: "Mago", pg: [9, 11], car: { fue: 8, des: 14, con: 12, int: 17, sab: 13, car: 10 },
           objetos: [["armas", "Daga"], ["conjuros", "Proyectil Mágico"], ["conjuros", "Dormir"], ["conjuros", "Escudo"], ["conjuros", "Leer Magia"], ["conjuros", "Luz (Mago, Elfo)"]] }));
         return [
-          { nombre: "combat", html: await pintar(aldric, { pestana: "combat" }) },
-          { nombre: "stats", html: await pintar(aldric, { pestana: "stats" }) },
-          { nombre: "items", html: await pintar(aldric, { pestana: "inventory" }) },
-          { nombre: "spells", html: await pintar(ysolde, { pestana: "spells" }) },
+          { nombre: "combat", html: await pintar(aldric, { pestana: "combat", ancho: 1000, alto: 880 }) },
+          { nombre: "stats", html: await pintar(aldric, { pestana: "stats", ancho: 1000, alto: 880 }) },
+          { nombre: "items", html: await pintar(aldric, { pestana: "inventory", ancho: 1000, alto: 880 }) },
+          { nombre: "spells", html: await pintar(ysolde, { pestana: "spells", ancho: 1000, alto: 880 }) },
           await herramientas([aldric, ysolde]),
           await chat("chat", aldric)
         ];
@@ -53,7 +53,7 @@ export default {
       id: "cronicas", ajustes: { variant: "cronicas", variantChosen: true },
       async capturas({ crear, pintar, leerCarpeta }) {
         const aldric = await crear("Actor", pj(leerCarpeta, "cronicas", { nombre: "Aldric de Valdemar", clase: "Guerrero", car: CAR, objetos: [["armas", "Espada larga"], ["armas", "Daga"], ["armaduras", "Armadura de placas y mallas"]] }));
-        return [{ nombre: "cronicas-ficha", html: await pintar(aldric, { pestana: "combat" }) }, { nombre: "cronicas-stats", html: await pintar(aldric, { pestana: "stats" }) }, await chat("chat-cronicas", aldric)];
+        return [{ nombre: "cronicas-ficha", html: await pintar(aldric, { pestana: "combat", ancho: 1000, alto: 880 }) }, { nombre: "cronicas-stats", html: await pintar(aldric, { pestana: "stats", ancho: 1000, alto: 880 }) }, await chat("chat-cronicas", aldric)];
       }
     },
     {
@@ -61,8 +61,8 @@ export default {
       async capturas({ crear, pintar, leerCarpeta }) {
         const kara = await crear("Actor", pj(leerCarpeta, "estelar", { nombre: "Kara Voss", clase: "Marine Espacial", car: CAR, objetos: [["armas", "Pistola Láser"], ["armaduras", "Armadura Reflex"]] }));
         return [
-          { nombre: "estelar-ficha", html: await pintar(kara, { pestana: "stats" }) },
-          { nombre: "estelar-habilidades", html: await pintar(kara, { pestana: "skills" }) },
+          { nombre: "estelar-ficha", html: await pintar(kara, { pestana: "stats", ancho: 1000, alto: 880 }) },
+          { nombre: "estelar-habilidades", html: await pintar(kara, { pestana: "skills", ancho: 1000, alto: 880 }) },
           await chat("chat-estelar", kara)
         ];
       }

@@ -1060,3 +1060,14 @@ body.marca-estelar .marca.sheet.actor:not(.npc) header.sheet-header .head-badges
 .marca.sheet.actor .combat-banner .cb > small:first-child { font-size:.74rem; letter-spacing:.05em; }
 .marca.sheet.actor .spell-level h3.ribbon em input { box-sizing:border-box; display:inline-block; vertical-align:middle; width:46px; height:26px; min-height:26px; padding:0 4px; text-align:center; font-variant-numeric:tabular-nums; }
 body.marca-cronicas .marca.sheet.actor .spell-level h3.ribbon em input { color:#3a2a1c!important; -webkit-text-fill-color:#3a2a1c!important; }
+
+/* ===== Rediseño 26: PNJ y objetos sin recortes ===== */
+.marca.npc .npc-abilities { display:flex; flex-wrap:wrap; gap:6px; }
+.marca.npc .npc-abilities .ab-save { grid-area:auto!important; justify-self:auto!important; flex:0 1 auto; white-space:nowrap; }
+.marca.sheet.item fieldset label:has(> input[name="system.forbidden"]),
+.marca.sheet.item fieldset label:has(> input[name="system.onlyFor"]),
+.marca.sheet.item fieldset label:has(> input[name="system.magicProps"]),
+.marca.sheet.item fieldset label:has(> select[name="system.mastery"]) { grid-column:1 / -1; }
+.marca.sheet.item fieldset label:has(> input[name="system.forbidden"]) input,
+.marca.sheet.item fieldset label:has(> input[name="system.onlyFor"]) input,
+.marca.sheet.item fieldset label:has(> select[name="system.mastery"]) select { flex:1 1 auto; min-width:0; }
