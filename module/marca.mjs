@@ -75,8 +75,7 @@ Hooks.once("init", () => {
 
   const sheets = { aventuras: AventurasSheet, cronicas: CronicasSheet, estelar: EstelarSheet };
   const { DocumentSheetConfig } = foundry.applications.apps;
-  DocumentSheetConfig.unregisterSheet(Actor, "core", foundry.appv1.sheets.ActorSheet);
-  DocumentSheetConfig.unregisterSheet(Item, "core", foundry.appv1.sheets.ItemSheet);
+  if (game.release.generation < 14) { const { ActorSheet, ItemSheet } = foundry.appv1.sheets; DocumentSheetConfig.unregisterSheet(Actor, "core", ActorSheet); DocumentSheetConfig.unregisterSheet(Item, "core", ItemSheet); } // v13: solo ella registra hojas propias del núcleo
   DocumentSheetConfig.registerSheet(Actor, ID, sheets[key], { types: ["character"], makeDefault: true, label: MARCA.variant.label });
   DocumentSheetConfig.registerSheet(Actor, ID, MarcaNpcSheet, { types: ["npc"], makeDefault: true, label: "MARCA.NpcSheet" });
   DocumentSheetConfig.registerSheet(Item, ID, MarcaItemSheet, { makeDefault: true, label: "MARCA.ItemSheet" });
